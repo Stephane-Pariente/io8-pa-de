@@ -1,0 +1,13 @@
+@de_kappelgrafenhausen|48.1|7.6|de|Kappel-Grafenhausen
+Euro-Hotel|h|||Hauptstraße 198-200|77966||1e3|1d5|o
+Kanta|h||||||1es|1b6|o
+Krone|h|||Mühlenstraße 10|77966||1h5|139|o
+Zum Löwen|h|||Löwenstraße 6|77966||1hl|13i|o
+Apartment Santos Ferienwohnung|ap||||||1ep|1be|mo
+Die 19|ap|||Untergarten 19|77966||1id|14k|mo
+Ferienwohnung Mühle Kunz|ap||||||1h8|12y|mo
+Ferienwohnung Rheintal|ap|||Lessingstraße 16|77966||1e8|1a0|mo
+Ferienwohnung-Wieber|ap|||Heinrich-Beiser-Straße 10|77966||1gm|13y|mo
+Gästehaus Jeurissen|ch||||||1gm|12o|mo
+Im Mühlgarten|ap||||||1h6|132|mo
+Löwen|ap||||||1hl|13m|mo

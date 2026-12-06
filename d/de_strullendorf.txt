@@ -1,0 +1,7 @@
+@de_strullendorf|49.7|10.8|de|Strullendorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Christel|h|||Forchheimer Straße 20|96129||13p|1bq|o
+Hotel Landgasthof Büttel|h|||Litzendorfer Straße 3|96129||1eh|1n6|o
+Landhotel Gasthof Schiller|h||||||17w|1l0|o
+Luisenhof|mh|||Alte Dorfstraße 1|96129||1ef|1n8|o
+Ferienwohnung Geisbergblick|x|||Geisbergblick 8|96129||||m|1

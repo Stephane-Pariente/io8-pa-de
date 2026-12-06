@@ -1,0 +1,5 @@
+@de_radeburg|51.0|13.6|de|Radeburg
+Am Waldesrand|mh|||Bodener Straße 29a|01471||1l1|1c3|o
+Deutsches Haus|h|||Heinrich-Zille-Straße 5|01471||1nr|yq|o
+Landgasthof Berbisdorf|h|||Berbisdorfer Hauptstraße 38|01471||1ft|yg|o
+Zum Hirsch|h||||||1nu|yc|o

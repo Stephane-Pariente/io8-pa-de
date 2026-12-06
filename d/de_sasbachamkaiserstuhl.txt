@@ -1,0 +1,5 @@
+@de_sasbachamkaiserstuhl|48.0|7.5|de|Sasbach am Kaiserstuhl
+Bürgerstube|h|||Hauptstraße 48|79361||12m|xc|o
+EOS-Schullandheim Seminarhaus-Kaiserstuhl|ah|||Am Lindenbuck 1|79361||y3|11i|o
+Sasbach am Kaiserstuhl|h|||Meerweinstraße 3|79361||zh|125|o
+Ferienhof Schlössle|ch|||Schlößle 1|79361||11u|ym|mo

@@ -1,0 +1,4 @@
+@de_reichersbeuern|47.6|11.5|de|Reichersbeuern
+Broselhof|mh|||Herdergasse 10|83677||18y|11w|o
+Gästehaus Reichersbeuern|mh||||||1ce|12h|o
+Landhaus Ritter|mh|||Am Kirchberg Nord 4|83677||19z|11n|o

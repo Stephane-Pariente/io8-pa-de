@@ -1,0 +1,26 @@
+@de_rudolstadt|50.5|11.1|de|Rudolstadt
+Ru Hotel Rudolstadt|h||21|Prof.-Hermann-Klare-Straße 1|07407||1jd|1sc|o
+Ferienzimmer "Waldesruh"|mh||3|Am Roten Berg 6|07407||1uh|1rs|o
+Aparthotel Rudolstadt|h|||Am Gatter 8|07407||1pi|1vp|o
+Aparthotel Rudolstadt|h|||Markt 13|07407||1p6|1uu|o
+Begegnungs- und Bildungsstätte Schwarzenshof|ah|||Schwarzenshofer Weg 10|07407||1lu|1fo|o
+Erlebnishäuser Saalemaxx|mh||||||1l3|1nk|o
+Gast- und Pensions-Haus Hodes|mh|||Mörla 1|07407||1pv|1lv|o
+Hotel Adler|h|||Markt 17|07407||1p4|1um|o
+Hotel Marienturm|h|4||1|07407||1lk|20o|o
+Pension Castellan|mh|||Schwarzburger Straße 53|||1g8|1ou|o
+Thüringer Hof|h|||Bahnhofsgasse 3|07407||1ow|1ui|o
+Truppelsburg|ah|||24|07407||1id|1w2|o
+Zimmervermietung Oppel|mh||||||1gc|1p8|o
+Zum Hopfgarten|mh|||Mühlenstraße 1|07407||1z0|1l3|o
+AR Apartments 1|ap|||Ackerstraße 7|07407||1nv|1is|mo
+Appartement touristique (nom non renseigné)|ap|||Am Stutenrand 47|07407||1n4|1ub|mo
+Appartement touristique (nom non renseigné)|ap||||||1zw|1je|mo
+Domäne Groschwitz|ap||||||1t8|14l|mo
+Ferienhaus Rentsch|ch|||5|07407||1pn|1uq|mo
+Ferienwohnung Jahns Hof|ap|||Erfurter Straße 42|07407||1nu|1i1|mo
+Ferienwohnung Obermühle|ap||||||1zv|1jg|mo
+Ferienwohnung am Saaleradweg|ap|||Flursteinweg 10|07407||1mo|1x8|mo
+Gästehaus Mondschein|ap|||Jenaische Straße 23|07407||1pu|1wz|mo
+Landkulturhof Glücksbringer|ap|||Kirchremda 5|07407||21t|11c|mo
+Pagenhäuser|ch|||Schloßaufgang IV 7|07407||1pm|1ul|mo

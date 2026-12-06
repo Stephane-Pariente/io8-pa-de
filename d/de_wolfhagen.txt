@@ -1,0 +1,5 @@
+@de_wolfhagen|51.1|9.0|de|Wolfhagen
+Altes Rathaus|h||14|Kirchplatz 1|34466||1qj|1ap|o
+Landhotel Mulot|h|||Hugenottenstraße 15|||1k8|14m|o
+Zum Chattenturm|h|||Schützeberger Straße 67|34466||1r7|1bh|o
+Zur Weidelsburg|mh||||||1ec|14h|o

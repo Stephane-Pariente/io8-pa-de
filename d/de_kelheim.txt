@@ -1,0 +1,23 @@
+@de_kelheim|48.7|11.7|de|Kelheim
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+DORMERO Hotel Kelheim|h||84|Donaustraße 24|93309||1oc|1be|o
+Weißes Lamm|h||31|Ludwigstraße 12|93309||1ot|1be|o
+Altstadtpension Dietz|mh||10|Ludwigsplatz 11|93309||1ok|1c6|o
+Turmhotel "Zum Erasmus"|h||9|Matthias-Kraus-Gasse 35|93309||1ov|1cm|o
+Café am Donautor|mh||6|Donaustraße 19|93309||1ob|1bo|o
+Anita's Altstadtpension|mh|||Benifiziatengasse 2|||1or|1c7|o
+Frischeisen|h|||Regensburger Straße 69|93309||1l8|1io|o
+Gasthof Berzl|mh|||Hafnergasse 2|93309||1p6|1c0|o
+Gasthof Stockhammer|h|||Am Oberen Zweck 2|93309||1ph|1c8|o
+Hotel Sperger|h|||Regensburger Straße 190|93309||1kw|1kg|o
+KEH Hotel|h|||Am Kastlacker 1a|93309||1ow|1ht|o
+Pension Böswald|pe|||Reichenbacher Straße 65|93309|||||1
+Pension zum Carlsbauer|mh|||Schloßbuckl 4|93309||1ld|1ig|o
+Probst|mh|||Auf der Weiß 10|93309||1h7|100|o
+Bungaloase|ap|||Friedhofstraße 11|93309||||m|1
+Ferienhaus am Mittertor|ap|4||Stadtgrabengasse 6|93309||1oy|1bf|mo
+Gästehaus|ch||||||1gq|zu|mo
+Haus Fichte|ch||||||1gp|102|mo
+Haus Tanne|ch||||||1go|101|mo
+Pension Miranda|ap|||Friedhofstraße 17|93309||||m|1
+dreamcation Apartments|ap|||Kleiberstraße 16|93309||1nu|1ic|mo

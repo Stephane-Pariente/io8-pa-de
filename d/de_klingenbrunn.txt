@@ -1,0 +1,4 @@
+@de_klingenbrunn|48.8|13.2|de|Klingenbrunn
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel & Residence Hochriegel|h|||Frauenauerstr. 31|94518||xw|wz||1
+Hotel Bayernstern|h|||Klingenbrunn-Bahnhof 14|||146|121|o

@@ -1,0 +1,18 @@
+@de_rottweil|48.0|8.5|de|Rottweil
+Pension Haas - Hotel am Turm|h||28|Balinger Straße 131|78628||1e4|114|o
+Landgasthof "Zum Seehof"|h||8||||1de|115|o
+Café Lehre|mh|||Waldtorstraße 5|78628||1ab|yk|o
+Garni Hotel Sailer|h|||Karlstraße 3|78628||19k|108|o
+Goldener Apfel|mh||||||1am|y6|o
+Gästezimmer|mh|||Marxstraße 10|78628||19p|yz|o
+Hotel Bären|h||||||17g|12v|o
+Hotel Johanniterbad|h||||||1a9|zw|o
+Hotel Krone|h||||||za|yv|o
+Hotel Lamm|h||||||1aq|zg|o
+Jugendherberge Rottweil|ah|||Oberamteigasse 13|78628||1au|yf|o
+Naturfreundehaus Jungbrunnen|ah|||Jungbrunnenstraße 1|78628||1ci|1jm|o
+Parkhotel Rottweil|h||||||19h|108|o
+Privatzimmer Kubik|mh|||Helvetierstraße 35|78628||17q|14u|o
+Ferienwohnung Behr|ap||||||1bz|wa|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17t|11g|mo
+Viersindhier|ap|||Pfarrgasse 2|78628||1aq|yx|mo

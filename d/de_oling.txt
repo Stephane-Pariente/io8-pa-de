@@ -1,0 +1,4 @@
+@de_oling|51.2|14.0|de|Oßling
+Pärchenclub Schiedel|h||||||vp|127|o
+Gasthof "Zur Einkehr" Weißig|ap||1|Dorfstraße 9|01920||15j|xp|mo
+Bauernhof Aurich|ap|||Mittelstraße 29|01920||ym|18v|mo

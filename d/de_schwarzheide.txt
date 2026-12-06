@@ -1,0 +1,6 @@
+@de_schwarzheide|51.3|13.7|de|Schwarzheide
+ACHAT Premium Schwarzheide/Spreewald|h|4||Ruhlander Straße 75|01987||1bm|1au|o
+MR Hotel|h|||Ruhlander Straße 49|01987||1dn|16m|o
+Pension Am Pössnitzbogen|mh|||Senftenberger Straße 6|01987||1by|1hi|o
+Pension Meinel|mh|||Senftenberger Straße 18|01987||1c9|1ic|o
+Pension Werner|h||||||1aj|1ez|o

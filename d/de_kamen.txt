@@ -1,0 +1,9 @@
+@de_kamen|51.4|7.5|de|Kamen
+Hotel Stadt Kamen|h||30|Markt 11|59174||1hd|19z|o
+Admiral|h||||||1hp|19y|o
+Designhotel Im Südfeld|h|||Südfeld 9a|59174||1bh|1o3|o
+Gasthaus Kautz|h|||Ängelholmer Straße 16|59174||1iv|1al|o
+Haus Jahnke|mh|||Auf dem Spiek 5|59174||1i9|169|o
+Mercure Hotel Kamen Unna|h|||Kamen Karree 2|59174||1bt|1bh|o
+Restaurant und Pension "Fenglers Im Südfeld"|mh|||Südfeld 5a|59174||1bj|1nm|o
+Sportschule|h|||Jakob-Koenen-Straße 2|59174||1by|vd|o

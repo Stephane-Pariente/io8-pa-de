@@ -1,0 +1,5 @@
+@de_groheubach|49.6|9.1|de|Großheubach
+Hotel Rosenbusch|h|3|21|Engelbergweg 6|63920||yo|z4|o
+Paradeismühle|h|3|||||19e|v6|o
+Zur Krone|h|3||Miltenberger Straße 1|63920||yo|yu|o
+Appartement touristique (nom non renseigné)|ap|||Roßhof 3|63920||14t|y5|mo

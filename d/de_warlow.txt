@@ -1,0 +1,4 @@
+@de_warlow|53.2|11.3|de|Warlow
+Ferienwohnung Aronia|ap|||Ludwigsluster Straße 6|19288||140|un|mo
+Ferienwohnung Lietz|ap|||Straße der Jugend 4|19288||152|rx|mo
+Maison d'hôtes (nom non renseigné)|mh||||||142|u6|mo

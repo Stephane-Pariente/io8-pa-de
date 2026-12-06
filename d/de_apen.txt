@@ -1,0 +1,9 @@
+@de_apen|53.0|7.6|de|Apen
+Landgasthof Hengstforder Mühle|h||24|Hauptstraße 304|26689||1oc|1fw|o
+Bikerhotel Zur Schanze|h||19|Hauptstraße 717|26689||1my|vx|o
+Hotel AM DEICH|mh||10|An der Wiek 42|26689||1n1|1kr|o
+Gasthof Bucksande|h|||Bucksande 1|26689||1ch|173|o
+Landhaus Friesenrose|h|||Industriestraße 9|26689||1oa|1b4|o
+Schützenhof Dubrovnik|h|2||Nordloher Straße 26|26689||1cr|1qe|o
+Ferienhof Oltmanns|ap|4||Tanger Hauptstraße 85|26689||1h0|ys|mo
+Ferienwohnung Haus Alma|ap|||Traubenstraße 35|26689||1j4|1k9|mo

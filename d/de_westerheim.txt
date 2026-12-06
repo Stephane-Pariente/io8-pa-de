@@ -1,0 +1,10 @@
+@de_westerheim|47.8|9.5|de|Westerheim
+BioPension Kirschenfee|mh||||||1ij|6gw|o
+Brauerei-Gasthof Laupheimer|h|||Dorfstraße 19|87784||1u3|63y|o
+Erkheimer Landhaus|h||||||1ud|6f8|o
+Hotel Garni|h|||Gartenstraße 1|72589||5ji|yb|o
+Rössle Hotel Gasthof|h|||Donnstetter Straße 10|||5io|y2|o
+Chalet (nom non renseigné)|ch|||Feriendorf 88|72589||5i3|vp|mo
+Chalet (nom non renseigné)|ch|||Feriendorf 73|72589||5hq|vs|mo
+Chalet (nom non renseigné)|ch|||Feriendorf 29|72589||5hc|w0|mo
+Chalet (nom non renseigné)|ch|||Feriendorf 42|72589||5hv|wd|mo

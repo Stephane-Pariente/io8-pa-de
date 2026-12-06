@@ -1,0 +1,3 @@
+@de_aichhalden|48.2|8.3|de|Aichhalden
+Gasthaus Pflug|h||14|Alpirsbacher Straße 24|78733||tf|y3|o
+Ferienwohnung Hettich|ch||2|Mühleweg 1|78733||ui|y4|mo

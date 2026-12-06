@@ -1,0 +1,19 @@
+@de_hohenau|48.7|13.3|de|Hohenau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus Riedl|mh|||Kapfham 12|94545||15d|15g|o
+Hohenauer Hof|h|||Dorfplatz 18|94545||15k|1gf|o
+Landhotel / Gasthof Schreiner|pe|||Dorfplatz 17|94545|||||1
+Appartement touristique (nom non renseigné)|ap|||Haager Weg 1|94545||15b|1g5|mo
+Appartement touristique (nom non renseigné)|ap|||Breittrümmerstraße 1|94545||15u|1hl|mo
+Doddels Landhaus|ap|||Kirchl Siedlung 200|94545||||m|1
+FeWo Radi|ap|||50|94545||vr|1jb|mo
+Ferienhaus Kirchl|ap|||Kirchl 35|94545||||m|1
+Ferienwohnung Biebl|ap|||Breittrümmerstr. 1|94545||||m|1
+Ferienwohnung Hopfinger|ap|||Sägmühle 31|94545||||m|1
+Ferienwohnung Mirtei|ap|||Buchberg 17|94545||||m|1
+Ferienwohnung Piller|ap|||Glashütte 30|94545||||m|1
+Fewo Schreiner Franziska|ap|||Haslach 2|94545||||m|1
+Haus Panorama|ap|||Kapfham 41|94545||||m|1
+Haus Schönbrunner|ap|||Kirchl/Siedlung 259|94545||||m|1
+Hôtel (nom non renseigné)|h||||||15c|1gj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15i|1gi|mo

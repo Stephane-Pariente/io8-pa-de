@@ -1,0 +1,5 @@
+@de_saulgrub|47.5|10.9|de|Saulgrub
+Ammertaler Hof|h||7|Alte Römerstraße 10|82442||144|zn|o
+Hotel Aura Kur- und Begegnungsstätte|h|||Alte Römerstraße 43|82442||16s|zf|o
+Hotel Gasthof zur Post|h|||Römerweg 1|82442||1am|yk|o
+Naturfreundehaus Saulgrub|ah|||Achelestraße 11|82442||19m|xf|o

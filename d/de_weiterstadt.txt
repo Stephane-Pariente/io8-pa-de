@@ -1,0 +1,10 @@
+@de_weiterstadt|49.7|8.4|de|Weiterstadt
+Gästehaus Roth|mh||16|Falltorstraße 9|64331||1ru|1il|o
+Haus Gutenberg|h|||Gutenbergstraße 28|64331||1gc|1lt|o
+Hotel & Gaststätte „Zum Löwen"|h|||Darmstädter Landstraße 11|64331||1rt|1jc|o
+Hotel Garni Linnert|h||||||1l7|1g7|o
+Pension August Hof|mh||||||1s0|1js|o
+Zimmervermietung Knauf|h||||||1rw|1jh|o
+hamm|h|3||Kreuzstraße 26-28|64331||1lp|1ej|o
+Ferienwohnung Appel|ap|||Lahnstraße 2|64331||1rr|1ii|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1t0|1or|mo

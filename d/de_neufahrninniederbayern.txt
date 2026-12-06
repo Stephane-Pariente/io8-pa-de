@@ -1,0 +1,5 @@
+@de_neufahrninniederbayern|48.6|12.0|de|Neufahrn in Niederbayern
+Hotel - Gasthof Steinrain|h||||||1af|1j2|o
+Landgasthof Forstner|mh|||30|84088||xl|yg|o
+Pension & Monteurzimmer Toni|mh|||Winklsaß 18|84088||114|1bx|o
+Schloßhotel Neufahrn|h|||Schloßweg 2|84088||125|1gt|o

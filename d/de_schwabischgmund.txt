@@ -1,0 +1,17 @@
+@de_schwabischgmund|48.6|9.6|de|Schwäbisch Gmünd
+Hotel am Remspark|h||108|1|73525||1jk|1g9|o
+Hotel Einhorn|h||18|Rinderbacher Gasse 10|73525||1jh|1jk|o
+Villa Hirzel|h||9|2|73525||1jl|1go|o
+Das Pelikan|h|||Türlensteg 9|73525||1jn|1i8|o
+Gasthaus Zum Rechberg|mh|||Hohenstaufenstraße 91|73529||16u|1eh|o
+Gästehaus Adler|mh|||Einhornstraße 29|73529||1dv|1i8|o
+Hornberg-Hostel|ah|||Hornberg 4|73529||14c|20f|o
+Hotel Fortuna|h|4||Hauberweg 4|73525||1j7|1fz|o
+Hotel Kreuz|h|||Hauptstraße 75|73527||1m7|1yh|o
+Hotel Krone|h|||Einhornstraße 12|73529||1dl|1if|o
+Hotel Rosengarten|h||||||1h4|1xs|o
+Jägerhof|h|||Hohenstaufenstraße 22|73529||16l|1h7|o
+Mutlangerhof|h||||||1px|1g2|o
+Pension Königsturm|mh|||Hochstraße 7|73525||1j4|1jf|o
+Schönblick Gästehaus|h|||Willy-Schenk-Straße 9|73527||1n1|1e1|o
+Weißer Ochsen Ferienwohnung|ap|||Parlerstraße 47|73525||1ig|1j8|mo

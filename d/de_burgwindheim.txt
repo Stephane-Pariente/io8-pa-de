@@ -1,0 +1,4 @@
+@de_burgwindheim|49.7|10.5|de|Burgwindheim
+Am Römigswäldchen|ap|||Siedlungsstraße 35|96154||105|rx|mo
+Ferienwohnung R&R Scheureich|ap||||||183|1g6|mo
+Ferienwohnung Schmitt|ap||||||u8|12w|mo

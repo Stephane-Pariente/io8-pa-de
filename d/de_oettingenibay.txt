@@ -1,0 +1,4 @@
+@de_oettingenibay|48.8|10.5|de|Oettingen i.Bay.
+Hotel Goldene Gans|h|||5|86732||15x|sq|o
+Hotel Krone Oettingen|h|||Schloßstraße 34|86732||16d|sr|o
+Hôtel (nom non renseigné)|h||||||16e|sp|mo

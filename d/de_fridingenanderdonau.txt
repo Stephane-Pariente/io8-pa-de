@@ -1,0 +1,7 @@
+@de_fridingenanderdonau|47.9|8.8|de|Fridingen an der Donau
+Berghaus Knopfmacher|h||||||zx|15v|o
+Hotel Gasthof Sonne|h|3||Bahnhofstraße 22|78567||xw|117|o
+Hotel Landhaus Donautal|h|||1|78567||u2|wh|o
+Jägerhaus|mh|||Bronnen 7|78567||107|19f|o
+Löwen|mh|||Mittlere Gasse 3|78567||xh|10n|o
+Ferienwohnung Buschle|ap||||||x5|10f|mo

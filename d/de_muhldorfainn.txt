@@ -1,0 +1,10 @@
+@de_muhldorfainn|48.1|12.4|de|Mühldorf a. Inn
+Barths Bed and Breakfast|mh|||Innstraße 55|84453||11s|yg|o
+Fischberger|mh|||Ahamer Straße 40|84453||138|12c|o
+Gästezimmer Bichlmeier|mh||||||13k|111|o
+Hotel Restaurant Bastei|h|||Münchener Straße 69|84453||14f|u0|o
+Jugendgästehaus|ah|||Friedrich-Ludwig-Jahn-Straße 19|84453||12n|11h|o
+Kyrer-Hof|mh||||||15y|1di|o
+PLAZA INN Mühldorf am Inn|h|||Rheinstraße 44|84453||118|14u|o
+Ferienwohnung Büchler|ap|||Eichkapellenstraße 12|84453||143|zz|mo
+Ferienwohnungen Alpenblick|ap||||||174|ye|mo

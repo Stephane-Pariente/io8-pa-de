@@ -1,0 +1,5 @@
+@de_carlsberg|49.3|7.9|de|Carlsberg
+Haus Carla|mh|||Hintergasse 3b|67316||1gy|ys|o
+Hotel Garni Am Waldesrand|mh||||||1jv|106|o
+Chalet (nom non renseigné)|ch||||||1ko|ti|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ji|109|mo

@@ -1,0 +1,4 @@
+@de_hiltpoltstein|49.5|11.1|de|Hiltpoltstein
+Gasthof Aures|h|||Schulstraße 11|91355||190|1p3|o
+Ferienhof Hohe|ap|||22|91355||1bk|1gk|mo
+Westrock|ap||||||1be|1wx|mo

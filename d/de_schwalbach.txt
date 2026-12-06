@@ -1,0 +1,9 @@
+@de_schwalbach|49.1|6.7|de|Schwalbach
+Handelshof|ah||||||1ov|uy|o
+Hotel Mühlenthal|h||||||1i7|139|o
+Neuzeit|h|||Carl-Benz-Straße 10|66773||1ql|wg|o
+Restaurant Landhaus Thea|h|||Köllner Straße 3|66773||1lf|173|o
+Strauß|h|||Fraulauterner Straße 50|66773||1oz|su|o
+Turnerheim TV Griesborn|mh|||Jahnstraße 33|66773||1iw|uf|o
+Waldhotel-Restaurant “Zur Freilichtbühne”|h|||Zur Freilichtbühne 51|66773||1or|101|o
+Monteurzimmer Saar|ap|||Bachtalstraße 218|66773||1ic|13o|mo

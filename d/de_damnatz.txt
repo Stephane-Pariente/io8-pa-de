@@ -1,0 +1,3 @@
+@de_damnatz|53.0|11.0|de|Damnatz
+Hotel garni Sonnenhof|mh|||Achter Höfe 5|29472||109|1dd|o
+Steinhagen|h|||Am Elbdeich 6|29472||10f|1dw|o

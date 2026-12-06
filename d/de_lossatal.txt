@@ -1,0 +1,7 @@
+@de_lossatal|51.2|12.7|de|Lossatal
+Hotel Am Schloßpark|h||||||1d1|1rw|o
+Landpension mit Heuhotel|mh|||Dorfstraße 36|||19b|1mx|o
+Pension Sälzer|mh|||Karl-Marx-Straße 45|04808||1i6|1d2|o
+Zu den Schildbürgern|h||||||1kk|1q8|o
+Ferienwohnung Falkenhain|ap|||Karl-Marx-Straße 24|04808||1iz|1c8|mo
+Ferienwohnung Familie Dudek|ap||||||152|123|mo

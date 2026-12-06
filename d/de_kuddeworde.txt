@@ -1,0 +1,4 @@
+@de_kuddeworde|53.4|10.2|de|Kuddewörde
+Grander Mühle|h|||Lauenburger Straße 1|22958||1dn|1gw|o
+Hoppelino Heuherberge|ah||||||176|1lu|o
+Hôtel (nom non renseigné)|h|||Lauenburger Straße 1|22958||1dn|1h0|mo

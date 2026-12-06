@@ -1,0 +1,14 @@
+@de_neuisenburg|49.9|8.5|de|Neu-Isenburg
+Best Western Hotel Frankfurt Airport Neu-Isenburg|h|4|222|Herzogstraße 61-63|63263||15q|1jp|o
+Mercure Hotel Frankfurt Airport Neu-Isenburg|h|4|143|Frankfurter Straße 190|63263||14z|1if|o
+Isenburger Hof|h||17||||17b|1ic|o
+ALFA Apartment Hotel|ap|||Eigenheimstraße 8|63263||15z|1i0|o
+Hotel Casa|h||||||151|1g3|o
+Hotel Dietrich|h|||Frankfurter Straße 11|63263||17r|1i5|o
+Hotel Haus Isenburg|h|||Ludwigstraße 8|63263||17t|1i0|o
+Hotel Holiday Inn Frankfurt Neu Isenburg|h|||Wernher-von-Braun-Straße 12|63263||14s|1n5|o
+Hotel Sauer - Garni|h|||Offenbacher Straße 83|63263||16t|1k0|o
+Hotel Wessinger|h|||Alicestraße 2|63263||17f|1d2|o
+Naturfreundehaus Karl-Demmer-Haus|ah|||Neuhöfer Straße 55|63263||13r|1ka|o
+RA Hostel|ah||||||159|1id|o
+Tulip Inn Frankfurt Airport|h|3||Carl-Ulrich-Straße 161|63263||157|1dh|o

@@ -1,0 +1,3 @@
+@de_burggen|47.6|10.7|de|Burggen
+Gasthaus Fichtl|mh|||Auf der Burg 12|86977||1f7|wu|o
+Ferienwohnung Gasthaus Fichtl|ap|||Auf der Burg 12|86977||1fb|wv|mo

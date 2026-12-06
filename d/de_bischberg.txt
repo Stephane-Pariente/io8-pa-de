@@ -1,0 +1,6 @@
+@de_bischberg|49.7|10.6|de|Bischberg
+Altes Kurhaus|h||||||1ha|z0|o
+Gästehaus Kundmüller|mh||||||1n5|160|o
+Ferienwohnungen Kolb "Am Schloß"|ap||2|Schloßstraße 6|96120||1mq|1qt|mo
+Ferienwohnung Bergblick|ap||||||1lp|1sb|mo
+Oberes Schloß|ch||||||1mq|1rp|mo

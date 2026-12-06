@@ -1,0 +1,8 @@
+@de_sprockhovel|51.2|7.1|de|Sprockhövel
+Eggers|h||15|Hauptstraße 78|45549||19m|14i|o
+Am Schlagbaum|h|||Haßlinghauser Straße 65|45549||14b|17y|o
+Bauernhof Hassel|mh||||||14g|19n|o
+Golfhotel Vesper|h|||Frielinghausen|45549||vv|112|o
+Hotel Villa Dong-Hai|h|||Mittelstraße 47|45549||10p|1cf|o
+Landgasthof Obersteberg|mh|||Alte Bergstraße 27|||1ce|159|o
+Naturfreundehaus Hagelsiepen|ah|||Kaninchenweg 36|45549||14u|1dy|o

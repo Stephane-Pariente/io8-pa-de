@@ -1,0 +1,8 @@
+@de_zeven|53.1|9.0|de|Zeven
+Hotel Landhaus Radler|h||16|Kastanienweg 17|27404||1lq|245|o
+Fremdenzimmer|h||||||12n|10t|o
+Gästehaus Zeven|ah|||An der Reithalle 2|||1l5|268|o
+Hotel Central|h|3||Alte Poststraße 2|27404||1im|24h|o
+Jugendherberge Zeven-Bademühlen|ah|||Tarmstedter Straße|27404||1gj|1pd|o
+Ringhotel Paulsen|h|||Meyerstraße 22|27404||1iq|24c|o
+Hôtel (nom non renseigné)|h||||||1cr|2bm|mo

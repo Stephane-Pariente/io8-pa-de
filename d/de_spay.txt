@@ -1,0 +1,5 @@
+@de_spay|50.1|7.5|de|Spay
+Hotel & Gasthof "Anker"|h||15|Rheinufer 25|56322||16k|158|o
+Alter Posthof|h|3||Mainzer Straße 47|56322||16l|14s|o
+Zur Schottel|mh|||Rheinufer 22|56322||16g|154|o
+Weingart Ferienwohnungen|ap|||Rheinufer 23|56322||16i|155|mo

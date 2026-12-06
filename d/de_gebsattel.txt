@@ -1,0 +1,16 @@
+@de_gebsattel|49.2|10.0|de|Gebsattel
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus Schwarzer Adler - Gebsattel|pe|||Kirchdorfstraße 4|91607|||||1
+Gasthaus Zum Lamm - Gebsattel|pe|||Schlossstraße 4|91607|||||1
+Gasthaus Zur Linde - Kirnberg|pe|||Kirnberg 25|91607|||||1
+Gasthaus zum Lamm|mh|||Schloßstraße 4|91607||161|1k9|o
+Gasthaus zur Linde|mh|||25|91607||14r|1tc|o
+Gasthof Schwarzer Adler|mh|||Kirchdorfstraße 4|91607||163|1j6|o
+Gaststätte Zur Waldesruh|mh||||||uy|1u8|o
+Gästehaus Albrecht|mh|||Blumenstraße 25|91607||17l|1k6|o
+Gästehaus Lamm Gästezimmer|mh||||||16v|1k1|o
+Gästehaus Schwarzer Adler|mh|||Comburgweg 6|91607||168|1i3|o
+Bauernhofurlaub in Pleikartshof bei Familie Rohn - Gebsattel|x|||Pleikartshof 3|91607||||m|1
+Ferienbauernhof Rohn|ap|||3|91607||111|1tp|mo
+Ferienhaus CHEEKY BIRD - Gebsattel|x|||Neusitzer Str. 7|91607||||m|1
+Ferienwohnung Block|x|||Bockenfeld 60|91607||||m|1

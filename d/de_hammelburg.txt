@@ -1,0 +1,17 @@
+@de_hammelburg|50.0|9.7|de|Hammelburg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof und Weingut Schultheis|mh||8|Zum Riedbrunnen 30|97762||14l|1sj|o
+Frühstückspension Schaupp|h|||Ofenthaler Weg 30|97762||xw|1i9|o
+Hotel Deutsches Haus|h|||Kissinger Straße 24|97762||w2|1hk|o
+Hotel Kaiser|h|||An der Walkmühle 11|97762||w3|1k1|o
+Hotel Neumühle Resort & SPA|h|5||Neumühle 54|97762||zi|yg|o
+Hotel Nöth|h|||Morlesauer Straße 3|97762||ws|t7|o
+Müller! Das Weingut und Weinhotel|x|||Am Marktplatz 12|97762|||||1
+Stadtcafe|h||||||w2|1gv|o
+Weinhotel Müller|h||||||w0|1h2|o
+Ferienhaus Helene|ap|||Cyriakusweg 5 & 8|97762||wp|sv|mo
+Ferienwohnung Rödermühle|ap|||Reuthweg 25|97762||yk|12k|mo
+Haus am Sodenberg|ap|||Weickersgrübener Straße 10|97762||vy|ue|mo
+Haus am Waldrand|ap|||Ochsenthaler Straße 7|97762||vi|va|mo
+Wohnmobilstellplatz am Bleichrasen Hammelburg|x|||Am Bleichrasen|97762||||m|1
+Wohnmobilstellplatz am Saaletalbad Hammelburg|x|||Am Sportzentrum 8|97762||||m|1

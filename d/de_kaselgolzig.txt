@@ -1,0 +1,4 @@
+@de_kaselgolzig|51.8|13.6|de|Kasel-Golzig
+Ferienhof Tillich|ch|||Schiebsdorf 16|15938||12t|14b|mo
+Landurlaub S. Tillich|ap|3||Schiebsdorf 8|15938||12m|13f|mo
+Rockin Blacksmith Inn|ap||||||s3|w5|mo

@@ -1,0 +1,25 @@
+@de_badblankenburg|50.5|11.1|de|Bad Blankenburg
+Villa Frieden **** Hotel & Seminarhaus|h||19|Esplanade 6|07422||1fi|19o|o
+Haus Hoffnung|h|||Esplanade 8|07422||1fj|19e|o
+Haus Liebe|h|||Esplanade 7|07422||1fj|19i|o
+Haus Treue|h|||Esplanade 10a|07422||1fm|19j|o
+Herberge und Pfadfinderzentrum "Zum Greifenstein"|ah|||Jugendherberge 1|07422||1hc|1af|o
+Hotel Zum Steinhof|h|3||Wirbacher Straße 6|07422||1e9|1cd|o
+Landessportschule|h|||Wirbacher Straße 10|07422||1cz|1d0|o
+Morgenroth|h|||Gustav-Töpfer-Straße 4|07422||1fa|1e6|o
+Pension "shabby chic"|mh|||Hermann-Petersilge-Straße 14|07422||1fe|1dg|o
+Pension Büttner|mh|||Heinrich-Heine-Straße 3|07422||1d3|1ax|o
+Sporthotel|h||||||1d8|1ct|o
+Weinhaus Eberitzsch|h|||Schwarzburger Straße 19|07422||1cz|1b2|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1d2|1cy|mo
+Ferienhaus Böttger|ch|||Wirbacher Straße 20|07422||1cc|1e6|mo
+Ferienhaus Kehrwald|ap|||Griesbachstraße 18|07422||1ea|18k|mo
+Haus "Anna"|ch||||||1fd|1ak|mo
+Nr. 1|ch||||||1hc|1am|mo
+Nr. 2|ch||||||1hb|1an|mo
+Nr. 3|ch||||||1hb|1ap|mo
+Nr. 4|ch||||||1ha|1an|mo
+Nr. 5|ch||||||1ha|1ap|mo
+Nr. 6|ch||||||1ha|1aq|mo
+Nr. 7|ch||||||1h9|1ao|mo
+Nr. 8|ch||||||1h9|1ap|mo

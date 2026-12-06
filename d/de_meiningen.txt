@@ -1,0 +1,27 @@
+@de_meiningen|50.4|10.2|de|Meiningen
+Aliyyas Village|h||||||1ec|1of|o
+Altstadthotel|h|||Baumbachstraße 2|98617||1a6|1lx|o
+Herrschaftswäldchen|mh||||||1dg|1qv|o
+Hotel Fronfeste|h|||An der Oberen Mauer 5|98617||19u|1nw|o
+Hotel Harmony|h||||||1am|1o6|o
+Hotel Kaiserpark|h|||Günter-Raphael-Straße 1|98617||1b9|1ps|o
+Hotel an der Kapelle|h||||||1a6|1nl|o
+Palais am Prinzenberg|mh||||||1b5|1lq|o
+Pension|h||||||1au|1nb|o
+Pension Carola|h||||||1dt|1og|o
+Pension Greiner|mh||||||1ad|1oc|o
+Pension Schlemmerstube|mh||||||1b2|1re|o
+Pension Schmidt|mh|||An der Hauptstraße 10|98617||18c|1fx|o
+Pension Waldblick|mh||||||190|1bt|o
+Rautenkranz|h||||||1al|1n8|o
+Schlundhaus|h|||Schlundgasse 4|98617||1aj|1nd|o
+Sächsischer Hof|h||||||1bg|1o2|o
+Werratal|ah||||||1by|1q0|o
+Wolke|h|||Goethestraße 18|98617||1e9|1qe|o
+Zum Sonnegarten|h||||||1bk|1r1|o
+Chalet (nom non renseigné)|ch||||||1g0|1js|mo
+Ferienhaus Taube|ch|||Wiebersgasse 21|98617||1dg|11q|mo
+Ferienwohnung John|ap||||||1ep|11e|mo
+Ferienwohnung in der Rhön|ap|||Zum Eichig 8|98617||1e1|113|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1gs|1s9|mo
+Maison d'hôtes (nom non renseigné)|mh|||An der Sandsteinhöhle 4|98617||1n2|1et|mo

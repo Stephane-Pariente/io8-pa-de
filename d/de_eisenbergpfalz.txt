@@ -1,0 +1,7 @@
+@de_eisenbergpfalz|49.4|7.9|de|Eisenberg (Pfalz)
+Gasthaus & Pension Engel|mh||||||17z|1d4|o
+Gästehaus Mielke|mh||||||18u|18b|o
+Gästehaus Stauf|h||||||15y|z8|o
+Hotel 10|h|||Bahnhofstraße 10|67304||17c|1bm|o
+Waldhotel|h|||Martin-Luther-Straße 20|67304||17o|181|o
+Zur schönen Aussicht|h|||Ebersteinstraße 16|67304||16c|zq|o

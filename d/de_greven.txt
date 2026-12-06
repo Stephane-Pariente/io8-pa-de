@@ -1,0 +1,14 @@
+@de_greven|51.9|7.4|de|Greven
+Hotel Zur Kroner Heide|h||32|Kroner Heide 7|48268||1i4|1sn|o
+Altes Wirtshaus Gimbte|h|||Alter Fährweg 6|48268||18j|1vl|o
+Gästehaus|mh|||Alter Fährweg 1|48268||18m|1vf|o
+Hotel Hoeker Hof|h|||Münsterstraße 44|48268||1gn|1n8|o
+Hotel und Restaurant Wermelt|h|||Nordwalder Straße 160|48268||1ic|18f|o
+Kaltefleiter|h|||Alter Fährweg 6|||18k|1vl|o
+Landhotel Zur Gronenburg|mh|||Dansenbörger Heide 61|48268||1ep|1g5|o
+Landkomfort Hotel Große Drieling|h|||Hüttruper Straße 189|48268||1ul|20n|o
+Schraeder|h|||Dorfstraße 29|48268||18k|1vc|o
+Braun|ap|||Schmedhausener Straße 62|48268||1lx|2dm|mo
+Hof Brockmeyer|ch||||48268||1eq|245|mo
+Hof Wesselmann|ch|||Überwasserstraße 23|48268||18g|1u6|mo
+Kinderbauernhof Wigger|ch|||Maestruper Brook 8|48268||1hg|1t5|mo

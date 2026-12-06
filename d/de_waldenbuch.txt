@@ -1,0 +1,5 @@
+@de_waldenbuch|48.5|8.9|de|Waldenbuch
+Gasthof Traube|h||20|Auf dem Graben 32|71111||128|1s3|o
+Baumhaushotel|h||||||10a|1i1|o
+Hotel Restaurant Lamm-Alte Post|h||||||u0|1k3|o
+Landgasthof Rössle|h||||71111||11z|1rk|o

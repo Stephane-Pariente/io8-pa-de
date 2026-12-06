@@ -1,0 +1,44 @@
+@de_wismar|53.7|11.3|de|Wismar
+Hotel New Orleans|h||42|Runde Grube 3|23966||1ia|18n|o
+Abenteuercamp Wagenburg|ah||||||1ej|z3|o
+B&B Hotels|h||||||1fe|186|o
+Bertramshof|h|||Bertramsweg 2|23966||1g2|143|o
+Café 28 & Pension am Markt|h|||Am Markt 28|23966||1hc|1ae|o
+Chez Fasan|mh||||||1hq|1ab|o
+DJH Jugendherberge Wismar|ah|2||Juri-Gagarin-Ring 30a|23966||1gk|12l|o
+Das Kittchen (Ehm. JAA Wismar)|h|||Kellerstraße 1|23966||1h0|194|o
+Das Motel!|mh|||Poeler Straße 138|23970||1lq|1de|o
+Fründt's Hotel|h|||Schweinsbrücke 1-3|23966||1i3|1af|o
+Gästehaus Altstadtidylle|mh|||Lübsche Straße 53|23966||1ha|189|o
+Hanse House Wismar|h|||Bohrstraße 12|23966||1hx|19n|o
+Hotel Am Alten Hafen|h|3||Spiegelberg 61-65|23966||1il|18x|o
+Hotel Aridus|h||||||1hk|1sr|o
+Hotel Knöpel|h||||||1g9|18s|o
+Hotel Reingard|h|3||Weberstraße 18|23966||1hw|1av|o
+Hotel Schwedenhaus Wismar|h|||Sella-Hasse-Straße 11|23966||1ej|15c|o
+Hotel Stern|h|||Lübsche Straße 9|23966||1hf|19k|o
+Hotel Willert|h|||Schweriner Straße 9|23970||1fy|18y|o
+Landhaus Streeck|h||||||1io|1wc|o
+Lübsche Thorweide|h||||||1fl|15r|o
+Park Inn|h|||Alter Holzhafen 28|23966||1ic|17r|o
+Pension "Am Haffeld"|mh|||Poeler Straße 115|23970||1mv|1fi|o
+Pension Apostel|mh|||Neustadt 2-4|23966||1hd|18p|o
+Pension Wolfgang Klein|mh|||Friedrich-Wolf-Straße 7|23966||1fq|11w|o
+Pension am Burgwall|mh||||||1hu|14w|o
+Pension am Wassertor|mh||||||1ij|18v|o
+Phönix Hotel Seeblick Wendorf|h|||Ernst-Scheel-Straße 27|23968||1mr|zx|o
+Restaurant & Hotel Wismar|h||||||1hs|19e|o
+Reuterhaus|h||||||1h4|1ae|o
+To'n Zägenkrog|mh|||Ziegenmarkt 10|23966||1i3|18n|o
+Townhouse|h|||Am Markt 24|23966||1h9|1ad|o
+Westphal's|mh||||||1hl|18l|o
+Zur Glocke|mh||||||1lw|1eo|o
+chalet nautique|h|3||Stockholmer Straße 22|23966||1je|182|o
+Chalet (nom non renseigné)|ch||4|Speicherstraße 12|23966||1hq|18v|mo
+Achtern Karpendiek|ap|||Schweriner Straße 46|23970||1do|17n|mo
+Apartment unterm Dach|ap|||Schweriner Straße 3|23970||1g1|18z|mo
+Ferienwohnungen im Gewölbe|ap||||||1i8|18m|mo
+Kruse-Speicher|ap|||Stockholmer Straße 18|23966||1jb|18c|mo
+MyBed.eu|ap|||Frische Grube 31|23966||1i4|18y|mo
+Ohlerich-Speicher|ap|||Stockholmer Straße 20|23966||1ja|182|mo
+Wismarer Ferienwohnungen|ap|||Baustraße 70|23966||1h5|186|mo

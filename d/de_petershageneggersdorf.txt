@@ -1,0 +1,7 @@
+@de_petershageneggersdorf|52.4|13.6|de|Petershagen/Eggersdorf
+Hotel Seeschloss am Bötzsee|h||8|Altlandsberger Chaussee 102|15345||17q|1s0|o
+Hotel Blaufuchs|h|||Wilhelm-Pieck-Straße 42|15370||x6|1f8|o
+Hotel Flora|h||||||xw|14z|o
+Landgasthof zum Mühlenteich|h|||Karl-Marx-Straße 32|15345||12l|1nz|o
+Seehotel Villago|h|||Altlandsberger Chaussee 89|15345||176|1sy|o
+Ferienwohnung Bötzsee|ap|||Pappelstraße 44|15345||16h|1qo|mo

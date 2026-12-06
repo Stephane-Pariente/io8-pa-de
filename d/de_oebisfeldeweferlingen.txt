@@ -1,0 +1,10 @@
+@de_oebisfeldeweferlingen|52.1|10.8|de|Oebisfelde-Weferlingen
+Hotel & Restaurant "Hildebrandt"|h||26|Bauernende 12|39646||2qr|1d8|o
+Hotel am Markt|h||16|Marktplatz 3|39646||2j8|1fu|o
+Zur Goldenen Gans|h||14|Dorfstraße 1|39359||2bn|2ez|o
+Gasthaus "Zur Sonne"|mh|||Bergstraße 16|39356||1o2|1zs|o
+Hotel Krüger|h||||||2nb|15f|o
+Hotel Villa Barriere Rehm|h|||Barriere 167|39356||1i5|26x|o
+Pension Peters|mh||||||2jv|1f7|o
+Pension im Royal|mh|||Gardelegener Straße 16|39646||2kx|1f4|o
+Visepha Monteursunterkünfte|mh|||Bahnhofstraße 17|39646||2le|1fy|o

@@ -1,0 +1,16 @@
+@de_wesel|51.5|6.3|de|Wesel
+Haus Erika|h|2|6|Im Großen Feld 4|46485||11c|2no|o
+Am Nordturm|h||||||114|2wi|o
+Hotel Haus Duden|h|||Konrad-Duden-Straße 99|46485||1ff|2lk|o
+Hotel Hohe Mark|h|||Am Reitplatz 9a|46485||17c|2vu|o
+Hotel Restaurant Kaiserhof|h|||Kaiserring 1|46483||17k|2i6|o
+Hotel Restaurant Wacht am Rhein|h|||Rheinallee 30|46487||zb|278|o
+Pension Haus Pooth|mh|||Dorfstraße 3|46487||1d9|1fy|o
+Pension Offizierskasino|mh|||Friedenstraße 80|46485||18z|2ju|o
+Waldhotel Tannenhäuschen|h|||Am Tannenhäuschen 7|46487||1ff|2c4|o
+Waldhotel am Jäger|h|||Am Jäger 1|46487||1i8|1y8|o
+Welcome Hotel|h|4||Rheinpromenade 10|46487||188|29o|o
+Zur Aue|h|||Reeser Landstraße 14|46483||19b|2e7|o
+Hausboot Niederrhein|ch||8|Schüttwich 19|46487||1gl|1pi|mo
+Haus Holunderhain|ap|||Holunderhain 11|46487||1ht|2em|mo
+Motel (nom non renseigné)|mo|||Ullrichstraße 43|46485||10j|2o0|mo

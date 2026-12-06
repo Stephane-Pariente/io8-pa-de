@@ -1,0 +1,8 @@
+@de_langenwetzendorf|50.5|11.9|de|Langenwetzendorf
+Antikherberge Zum Gutsauszügler|mh|||Kühdorf 20|07957||1l5|1mk|o
+Gasthof "Drei Schwanen"|mh|||Wildetaubener Hauptstraße 7|07957||1nv|1ns|o
+Pension "Waldschlößchen"|mh|||Neuärgerniß 57|07957||18i|17z|o
+Pension Zum alten Brunnen|mh|||Hauptstraße 142|07957||1fa|1fn|o
+Schullandheim Wellsdorf|ah|||Wellsdorf 1|07957||zr|1iv|o
+Ferienwohnung Feifarek|ap|||Wellsdorf 34a|07957||z3|1ij|mo
+Ferienwohnung Fleischer|ap|||Zoghaus 64a|07957||19b|1qt|mo

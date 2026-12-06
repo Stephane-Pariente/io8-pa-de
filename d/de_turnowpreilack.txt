@@ -1,0 +1,5 @@
+@de_turnowpreilack|51.7|14.2|de|Turnow-Preilack
+Haus|ah||||||18z|1j8|o
+Landhotel Turnow|h|||Frankfurter Straße 22|03185||1b8|1ed|o
+Landpension u. Gasthof Pösch|mh||||||1a9|18b|o
+Regenbogen|mh||||||1a6|19i|o

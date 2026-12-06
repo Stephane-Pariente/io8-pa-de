@@ -1,0 +1,6 @@
+@de_lahnau|50.4|8.4|de|Lahnau
+Das kleine Hotel Lahnau|h||15|Rodheimer Straße 50a|35633||1g7|16d|o
+Pension zur alten Furt|mh|||Hinterstraße 12|35633||1cy|18v|o
+Alte Backhaus|ap|4||Hinstein 1|35633||1dr|190|mo
+Ferienwohnung am Apfelberg|ap|||Apfelberg 14|35633||1d0|1ei|mo
+Gästewohnung Lahntalblick|ap|||Bergstraße 26|35633||1do|1he|mo

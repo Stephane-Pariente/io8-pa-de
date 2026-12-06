@@ -1,0 +1,12 @@
+@de_selb|50.0|12.0|de|Selb
+Bockelberg- Appartements|mh|||Christoph-Krautheim-Straße|||1g1|108|o
+Boutique Hotel|h|||Ludwigstraße 24|95100||1bb|10n|o
+Bräustübl|mh|||Ludwigstraße 8|95100||1b3|106|o
+Bäslers Haus Hotel|h|||Ludwigstraße 24|95100||1bb|10n|o
+Cafe Pension Egerstau|h||||||v5|1bl|o
+Haus Silberbach|h|||Sommerhauer Straße 1-5|95100||10w|19e|o
+Hotel Fontana|h|||Martin-Luther-Platz 5|95100||1b8|10p|o
+Hotel Schade|h||||||1ez|u8|o
+Hotel Schmidt|h|||Bahnhofstraße 19|||1be|ze|o
+Hotel Schmidt - Hotel und Restaurant|h|||Bahnhofstraße 19|95100||1bd|zd|o
+Rosenthal Casino|h|||Kasinostraße 3|95100||1cx|10w|o

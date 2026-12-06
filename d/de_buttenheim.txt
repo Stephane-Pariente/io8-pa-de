@@ -1,0 +1,6 @@
+@de_buttenheim|49.7|10.9|de|Buttenheim
+Hotel Am Markt|h|||Marktstraße 19|96155||se|10q|o
+Hotel Schuberths am Schloss|h|||Schloßstraße 18|96155||rw|101|o
+Kramer|h|||19|96155||102|17e|o
+Landhotel Schloß Buttenheim|h|||Schloßstraße 16|96155||s1|101|o
+Pfadfinderheim Christliche Pfadfinderschaft Bamberg e.V.|ah||||||13r|12t|o

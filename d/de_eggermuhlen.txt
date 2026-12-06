@@ -1,0 +1,7 @@
+@de_eggermuhlen|52.4|7.6|de|Eggermühlen
+Reiterhotel Vox|h|||Bockradener Schulstraße 2|49577||1bx|1hy|o
+Reiterhotel Vox Appartments|ch|||Bockradener Schulstraße 6|49577||1df|1iy|o
+Gärtnerei - Schloß Eggermühlen|ch||||||1aa|1na|mo
+Landhaus am Striekel|ap|||Bestener Transformatorenweg 1|49577||179|1nw|mo
+Schloß Eggermühlen|ap|||Große Allee 1|49577||19p|1nr|mo
+Zehnthaus/Melkerwohnung/Haferscheune/Tischlerei/Schäferei/Remise - Schloß Eggermühlen|ap||||||19q|1nc|mo

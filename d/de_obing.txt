@@ -1,0 +1,8 @@
+@de_obing|47.8|12.2|de|Obing
+Berndlhof|mh|||3|83119||1m5|153|o
+Hotel Seeblick|h|||Altenmarkter Straße 26|83119||1jk|1mw|o
+Kaiserhof|mh|||1|83119||1gt|1x8|o
+Landgasthof Griessee|h||||||1hi|1s0|o
+Ferienwohnungen Chiemgauer Seenglück|ap|||Laurentiusstraße 7|83119||1jc|1nd|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1jp|1lj|mo
+Schmiedhof Wolfsberg|ap|||Wolfsberg 3|83123||1lk|109|mo

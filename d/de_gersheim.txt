@@ -1,0 +1,7 @@
+@de_gersheim|49.0|7.0|de|Gersheim
+Hotel Bliesbrück|h|||Rubenheimer Straße 13|66453||1ag|1pj|o
+Mehler|mh|||Bayernstraße 2|66453||133|1ds|o
+Walsheimer Hof|h|||Bliesdalheimer Weg 4|66453||178|1sl|o
+Ökologisches Schullandheim "Spohn's Haus"|ah|||Dekan-Schindler-Straße 14|66453||15o|1kx|o
+Casa Martha|ap|||Bebelsheimer Straße 3|66453||12o|1de|mo
+Chalet (nom non renseigné)|ch|||Oben am Dorf 64|66453||17j|1ra|mo

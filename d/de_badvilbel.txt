@@ -1,0 +1,10 @@
+@de_badvilbel|50.0|8.6|de|Bad Vilbel
+Dorint Parkhotel|h||180||||1eg|124|o
+City Hotel Frankfurt/M - Bad Vilbel|h||90|Alte Frankfurter Straße 13|61118||1as|zr|o
+Golfhotel Lindenhof|h||19|Lehnfurther Weg 1|61118||1lj|19c|o
+Hotel Garni Tannenblick|h||17|Eibenstraße 12|61118||1m1|154|o
+Pension No 8|mh||6|Obergasse 8|61118||1la|17p|o
+Tante Berg B&B|mh||1|Obergasse 6|61118||1lb|17p|o
+Hotel Kreilingshöfchen|h|||Ritterstraße 3|61118||1dl|11w|o
+Pension Pauswang|mh|||Kastanienstraße 6|61118||1lp|15k|o
+FeWo Familie Scheibel|ap|||Obergasse 7|61118||1l7|17n|mo

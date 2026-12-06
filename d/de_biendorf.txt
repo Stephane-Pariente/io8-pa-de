@@ -1,0 +1,7 @@
+@de_biendorf|53.9|11.5|de|Biendorf
+Hotel Störtebeker|h|||Hauptstraße 18|18230||15k|1qb|o
+Ostsee-Seminarhaus|mh||||||1gm|1mt|o
+Ostseehotel|h||||||10l|1c2|o
+BacksteinHuus|ch|||Am Stangenberg 15|18230||1ik|1fx|mo
+Hof Schwalbennest|ap|||Zum Pferdehof 7|18230||14z|1q3|mo
+Springborn|ch|||Am Stangenberg 11|18230||1if|1g1|mo

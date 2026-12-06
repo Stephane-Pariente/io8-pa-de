@@ -1,0 +1,5 @@
+@de_niederdorla|51.0|10.3|de|Niederdorla
+Chalet (nom non renseigné)|ch||||||164|1bx|mo
+Haus Dreiklang|ch|||Am Stausee 1|99986||163|1br|mo
+Holzhaus|ch||||||165|1ax|mo
+Veranstaltungshalle 1 Palumpablick|ch||||||16c|1b4|mo

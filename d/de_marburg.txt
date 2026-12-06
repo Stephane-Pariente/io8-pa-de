@@ -1,0 +1,50 @@
+@de_marburg|50.6|8.5|de|Marburg
+Vila Vita Rosenpark|h|5|178||||1or|22i|o
+Welcome Hotel|h|4|150|Pilgrimstein 29|35037||1m7|23p|o
+Marburger Hof|h|3|101|Elisabethstraße 12|35037||1nw|22l|o
+Begegnungszentrum Sonneck|ah||88|Hebronberg 7|35041||1sf|20n|o
+Jugendherberge Marburg|ah||50|Jahnstraße 1|35037||1ko|23y|o
+Landeck-Center|ah||42|Oberweg 49|35041||1s4|20b|o
+Hotel Fasanerie|h||40|Zur Fasanerie 15|35043||1b5|1vn|o
+Hotel-Restaurant Carle|h||33|Ronhäuser Straße 8|35043||1cp|223|o
+Hotel im Kornspeicher|h||25|Molkereistraße 6|35039||1hb|219|o
+Cala Luna|h||12|Alte Kasseler Straße 66|35039||1r9|23u|o
+Hotel zur Sonne|h||9||||1m5|235|o
+Pilgerherberge in der Waggonhalle|ah||4||||1oa|25f|o
+B&B Hotel|h||||||1ld|22q|o
+Dammühle|h||||||1kt|1nq|o
+Elisabeth Apartments|mh||||||1nk|22t|o
+F/07 Gästehaus|mh|||Deutschhausstraße 17 1/2|35037||1n8|242|o
+Freizeitheim Nesselbrunn|ah||||||1lx|17k|o
+Gartenlaube|h|||Steinweg 38|35037||1ng|22r|o
+Gästehaus 2|mh|||Dürerstraße 30|35039||1oz|272|o
+Gästehaus Balzer|mh||||||1er|2jq|o
+Gästehaus TABOR|mh|||Dürerstraße 43|35039||1p5|270|o
+Gästehaus der Philipps-Universität Marburg|h|||Hansenhäuserweg 11|35039||1k4|28h|o
+Hesse-Stübche|h|||Untergasse 10|35037||1lq|22x|o
+Hostaria Del Castello|h||||||1m8|234|o
+Hostel-Marburg-one|ah||||||1ot|24d|o
+Hotel & Pension Grebe|h|||Gießener Straße 9|35043||1c2|1xk|o
+Hotel Tusculum|h|||Gutenbergstraße 25|35037||1kw|22r|o
+Metzgers|mh||||||1fy|2k7|o
+Noxx|h|||Rudolf-Bultmann-Straße 4m|35039||1oc|255|o
+Pension Harmony|mh|||Mühltreppe 1|35037||1ly|23m|o
+Schlafgut|h|||Im Dorfe 14|35041||1p2|1jg|o
+Stümpelstal|h|||Stümpelstal 2-6|35041||1vu|1nv|o
+Vila Vita Hotel & Residenz Rosenpark|h|||Anneliese-Pohl-Allee 9|35037||1os|22j|o
+Village Stadthotel|h|||Bahnhofstraße 14|35037||1ob|234|o
+Zum alten Schneider|h|||Elnhäuser Straße 13|35041||1m4|1gl|o
+Ferienwohnung Fischer|ap||1||||1mn|1xe|mo
+AyCatcherHomes - Nova Boutique|ap|||Weidenhäuser Straße 73|35037||1l6|24n|mo
+Ferienwohnung "Im Grünen"|ap|||Landgrafenweg 9|35041||1n4|1yo|mo
+Ferienwohnung Am Brückchen|ap|||Weidenhäuser Straße 63|35037||1l8|24k|mo
+Ferienwohnung Arends|ap||||||1cp|24a|mo
+Ferienwohnung Schneider|ap||||||188|1tc|mo
+Ferienwohnung Seeblick|ap||||||19i|1te|mo
+Freizeitgelände Stadtwald|ch|||Zum Runden Baum 2|35037||1ed|1sz|mo
+Landhaus Falkenhof|ap||||||1bv|1bb|mo
+Landhaus Stümpelstal|ap|||Stümpelstal 1|35041||1vw|1np|mo
+Landhaus am Hitzborn|ch|||Zum Hirtzborn 9|35041||1mn|1qr|mo
+Naturfreundehaus Steinkautenhütte|ch||||||1pp|1vs|mo
+Stammesheim Camelot des BdP Stamm Löwenherz e.V.|ch||||||1pq|1vt|mo
+dionisi|ap||||||1n0|25t|mo

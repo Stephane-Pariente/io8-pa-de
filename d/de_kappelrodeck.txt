@@ -1,0 +1,6 @@
+@de_kappelrodeck|48.4|8.0|de|Kappelrodeck
+Hirsch|h|||Grüner Winkel 24|77876||1ge|x7|o
+Schwarzwälder Hof "Faxe"|h|||Weinstraße 79|77876||1fd|sn|o
+Ferienwohnung Josi|ap||4|Schlossbergstraße 58|77876||1fv|vl|mo
+Ferienwohnung am Mühlenbach|ap|||Mühlenbach 4|77876||1cy|sq|mo
+Roselinde Schneider|ap|||Untere Widigstraße 6|77876||1gu|v9|mo

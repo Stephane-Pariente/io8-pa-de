@@ -1,0 +1,17 @@
+@de_sudheide|52.6|9.9|de|Südheide
+PLAZA INN Heidehof|h||104|Billingstraße 29|29320||1tj|1gj|o
+Hotel Ohlendorfs Gasthaus|h||5|Welfenstraße 2|29320||1sr|1gl|o
+Drei Linden|h|||Billingstraße 102|29320||1w1|1dz|o
+Gut Landliebe|h||||||1sm|1td|o
+Gutshof im Örtzetal|h||||||1j8|1fg|o
+Hotel im Wiesengrund|h|3||Weesener Straße 17|||1tg|1tl|o
+Landhotel Helms|h||||||13f|1c8|o
+Misselhorner Hof|h|||Misselhorn 1|29320||1qi|1p9|o
+Pension Scharnebecks Mühle|mh||||||1n3|1i3|o
+Waldhotel|h|||Lotharstraße 64|29320||1r3|1le|o
+Zur alten Fuhrmannsschänke|h|||Dehningshof 1|29320||1e9|1pu|o
+Forsthaus Rehwinkel|ch||||||14t|1k8|mo
+Hof Grauen|ap|||Hof Grauen 1|29320||1sb|160|mo
+Hôtel (nom non renseigné)|h|||Müdener Straße 25|29345||1uh|328|mo
+Meyerhöms Bauernstube Schlaffässer|ch||||||1n4|18p|mo
+Villa Duck-Dich-Südheide|ap|||Peter-Schütze-Weg 11|29320||1q8|1jw|mo

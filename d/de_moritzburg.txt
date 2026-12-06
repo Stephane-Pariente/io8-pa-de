@@ -1,0 +1,29 @@
+@de_moritzburg|51.0|13.5|de|Moritzburg
+Churfürstliche Waldschänke|h|4|33|Große Fasanenstraße 1|01468||1a4|1k6|o
+Gästehaus Moritzburg|mh||28|Bahnhofstraße 9|01468||17k|1fu|o
+Hotel "Eisenberger Hof"|h|3|22|Kötzschenbrodaer Straße 8|01468||18e|1cy|o
+Landhaus|h||15|Schloßallee 37a|01468||17q|1ef|o
+Waldpension Moritzburg|mh||6|Fasanerie 1|01468||19t|1k5|o
+Hof Türke|mh||4|Schulgasse 1|01468||185|1e0|o
+Alte Backstube|mh|||Roßmarkt 7|01468||18i|1dm|o
+Bräuer|mh|||Kötzschenbrodaer Straße 30|01468||17b|1cm|o
+Haus Moritz|h|||Große Fasanenstraße|01468||1a1|1kb|o
+Hotel garni Sonnenhof|h|||August-Bebel-Straße 69|01468||105|1du|o
+Kleine Landpension Zerbin|mh|||Bahnhofstraße 1a|01468||182|1eh|o
+Pension "Alte Posthalterei"|mh|||Bahnhofstraße 1|01468||187|1e9|o
+Pension Am Stadtrand|mh|||Wahnsdorfer Straße 22|01468||x2|1fh|o
+Pension Marlis|mh|||August-Bebel-Straße 86|01468||10c|1e6|o
+Pension Villa Lenz|mh|||Markt 11|01468||19s|1db|o
+"Alter Brauhof"|ap|3|2|Brauhofstraße 13|01468||175|1cw|mo
+Ferienwohung Reichenberg "Am Gallberg"|ap||2|Großer Gallberg 11|01468||y8|1h6|mo
+Bergmann Ferienwohnung|ap||1|Waldstraße 10|01468||16t|1fc|mo
+FeWo "An der Lössnitzbahn"|ap|||Bahnhofstraße 11d|01468||17f|1fm|mo
+Ferienhaus "Am Bildchen"|ch|||Am Bildchen 24|01468||163|1d3|mo
+Ferienhaus Familie Schülke|ch|||Bergstraße 10|01468||184|1db|mo
+Ferienhaus Lars|ch||||||xm|1hj|mo
+Ferienwohnung Benn Moritzburg|ap|||Emil-Rieck-Straße 10|01468||18j|1ez|mo
+Ferienwohnung Brauer|ap|||Moritzburger Birkenweg 16|01468||16k|1hj|mo
+Ferienwohnung Klopfer|ap|||Käthe-Kollwitz-Platz 1|01468||18a|1e7|mo
+Ferienwohnung Naumann|ap|||Pferdeweg 12|01468||169|1gz|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kötzschenbrodaer Straße 44|01468||174|1bv|mo
+Teichhaus|ch||||||1aj|1e9|mo

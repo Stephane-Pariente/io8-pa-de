@@ -1,0 +1,10 @@
+@de_georgenthal|50.7|10.5|de|Georgenthal
+Gästehaus Tobias|mh||||||zn|1u5|o
+Landpension Hohenkirchen|mh|||Mittelröder Weg 4|99887||15e|1mr|o
+Lohmühle|h||||||ut|zh|o
+Pension Intizam Karaev|mh||||||zx|1so|o
+Pension Schlossblick|h||||||zr|1u9|o
+Rodebachmühle|h|||Rodebachmühle 1|99887||wz|136|o
+Thüringer Waldblick|h|||Boxberg 86|99887||1iy|17m|o
+Alte Tischlerei Engelsbach|ch|||Talstraße 26|99887||160|t1|mo
+Ferienwohnung Am Schusterbrunnen|ap||||||zd|1t6|mo

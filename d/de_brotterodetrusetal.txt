@@ -1,0 +1,39 @@
+@de_brotterodetrusetal|50.6|10.2|de|Brotterode-Trusetal
+Berggarten|h|||Inselbergstraße 59|98596||1qx|1xw|o
+Café "Ober der Eller"|mh|||Erzstraße 40|98596||1lh|1lo|o
+Café & Pension Carmen|mh|||Rosenthal 2|98596||1d6|1k4|o
+Haus am Reitstein|mh|||Kleiner Inselberg 2|98596||1w5|25m|o
+Haus am Seimberg|h|||Am Seimberg 10|98596||1oh|1tb|o
+Herberge Großer Inselsberg|ah|||Inselsbergstraße 126|98596||1xn|22b|o
+Herberge zur Rose am Reitstein|mh|||Kleiner Inselberg 2|98596||1w4|25l|o
+Landhotel Waldschlösschen|h|||Gehegsweg 12|98596||1qj|1o2|o
+Pfefferstübchen|mh||||||1rg|1vr|o
+Turmschlösschen|h|||Schöne Aussicht 12|98596||1r8|1up|o
+Zur guten Quelle|h|||Schmalkalder Straße 27|98596||1q7|1vh|o
+Appartement touristique (nom non renseigné)|ap|||Bernsbachstraße 31|98596||1rh|1w1|mo
+Appartement touristique (nom non renseigné)|ap||||||1nb|1iu|mo
+Chalet (nom non renseigné)|ch|||Inselsbergstraße 127|98596||1wa|25y|mo
+Chalet (nom non renseigné)|ch||||||1ej|1kp|mo
+Chalet (nom non renseigné)|ch||||||19c|1nv|mo
+Ferienhaus "Haus Sonnenschein"|ap|||Köhlerweg 19|98596||1i6|1ld|mo
+Ferienhaus Auwallenburg|ap|||Eisensteinstraße 61|98596||1fv|1ny|mo
+Ferienhaus Heppsburg|ap|||Gartenweg 17|98596||1i7|1js|mo
+Ferienhaus Marthold|ch|||Am Seimberg 11|98596||1ok|1tr|mo
+Ferienhaus Oelze|ap|||Oberer Grund 1|98596||1kj|1n0|mo
+Ferienhaus Peter|ch|||Straße der Einheit 69|98596||1ip|1k6|mo
+Ferienhaus Ullrich|ch|||Thälmannplatz 3|98596||1ft|1m4|mo
+Ferienhaus Unterwiese|ap|||Wiesenweg 9|98596||1hk|1le|mo
+Ferienhaus am Zainhammer|ch||||||1os|1rk|mo
+Feriensiedlung Nüßleshof|ch||||||1a9|1oh|mo
+Ferienwohnung "Im Gelben Haus"|ap|||Zeile 9|98596||1dv|1jg|mo
+Ferienwohnung Etterer|ap|||Karl-Marx-Straße 28|98596||1dy|1j5|mo
+Ferienwohnung Frieda|ap|||Schenkgasse 13|98596||1ga|1mb|mo
+Ferienwohnung Lieselotte|ap|||Kreuzweg 19|98596||1f6|1jm|mo
+Ferienwohnung Lotti|ap|||Straße der Einheit 39|98596||1hy|1kp|mo
+Ferienwohnung Pietzsch|ap|||Erzstraße 1 A|98596||1kg|1mp|mo
+Ferienwohnung am Höhnberg|ap|||Feldweg 13 A|98596||1k7|1m5|mo
+Ferienwohnung am Stadtberg|ap|||Stadtberg 14|98596||1fg|1n8|mo
+Ferienwohnungen Trusetal|ap|||Erzstraße 1|98596||1kd|1ml|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1rg|1vw|mo
+Pension Hauschild|ap|||Waldstraße 18a|98596||1l8|1mr|mo
+Thüringer Waldidyll|ap|||Am Viereck 24|||1oc|1qy|mo

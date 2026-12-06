@@ -1,0 +1,5 @@
+@de_oberdachstetten|49.3|10.3|de|Oberdachstetten
+LandGastHaus Hofmann|mh|||Würzburger Straße 9|91617||wr|wd|o
+Landgasthof Dietz|mh|||1|91617||vl|sd|o
+Ferienhaus Hochreuthers Hof|ch|||Uffenheimer Straße 1|91617||vh|xt|mo
+Ferienwohnungen "Stilles Eck"|ap||||||11l|14x|mo

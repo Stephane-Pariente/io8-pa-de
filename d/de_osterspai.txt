@@ -1,0 +1,4 @@
+@de_osterspai|50.1|7.5|de|Osterspai
+Landgasthof Liebeneck|h|||Hauptstraße 29|56340||14e|wi|o
+Zum Anker|h|||Hauptstraße 14|56340||14d|wp|o
+Hof Liebeneck - bed & breakfast|ap|||Hof Liebeneck|56340||133|wt|mo

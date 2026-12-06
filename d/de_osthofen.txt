@@ -1,0 +1,6 @@
+@de_osthofen|49.6|8.1|de|Osthofen
+Landhotel Zum Schwanen|h||30||||st|1pm|o
+Landgut Schill Hotel|h|||Am Mühlpfad 10|67574||tj|1io|o
+Weingasthof Zum weißen Roß|mh|||Friedrich-Ebert-Straße 50|||ss|1pe|o
+Weingut Wagner-Stahl|mh||||||zr|1i9|o
+Zum Altbachstüb'l|mh|||Altbach 29|67574||t1|1o7|o

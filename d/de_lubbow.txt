@@ -1,0 +1,4 @@
+@de_lubbow|52.8|11.1|de|Lübbow
+Landgasthof Rieger|h|||Dörpstroat 33|29488||wz|10c|o
+Weidenbaum & Wildhecke|mh|||Dörpstroat 25|29488||x8|10k|o
+Wendland-Zimmer|ap||||||x5|ym|mo

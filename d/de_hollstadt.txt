@@ -1,0 +1,3 @@
+@de_hollstadt|50.2|10.1|de|Hollstadt
+Ferienhof Herrnmühle|ap|||Herrenmühle 1|97618||15j|1j2|mo
+Omas Häuschen|ap||||||16o|18d|mo

@@ -1,0 +1,6 @@
+@de_auhagen|52.2|9.1|de|Auhagen
+Hotel Restaurant Zur Erholung|h||7|Vor dem Berge 11|31553||1nm|1ju|o
+Gästehaus im Grünen|mh||||||1o2|1j4|o
+Gästehaus Auhagen|ap|||Vor den Toren 20|31553||1j0|1h1|mo
+Susi's Ferienwohnung|ap||||||1hm|1fh|mo
+Tom's Hütte|ap||||||1he|1f0|mo

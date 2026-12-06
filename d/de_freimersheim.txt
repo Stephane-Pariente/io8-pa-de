@@ -1,0 +1,6 @@
+@de_freimersheim|49.1|7.9|de|Freimersheim
+Dreger|mh|||Hauptstraße 27|55234||4p9|1g1|o
+Gästehaus Vinetum|mh||||||1g7|2fr|o
+Weingut Spelzenhof|mh||||||1fz|2h1|o
+Appartement touristique (nom non renseigné)|ap|||Ackergasse 10|67482||1ax|2iz|mo
+Zur kleinen Reblaus|ap||||||4k2|1c7|mo

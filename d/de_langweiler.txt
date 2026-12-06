@@ -1,0 +1,5 @@
+@de_langweiler|49.6|7.0|de|Langweiler
+Klosterhotel Marienhöh|h|4|||||1er|1fb|o
+Chalet (nom non renseigné)|ch||||||1ck|1dr|mo
+Chalet (nom non renseigné)|ch|||Grüner Weg 5|55758||1ee|1gd|mo
+Haus am Wald|ch|||Am Forsthaus 2|55758||1dq|1f8|mo

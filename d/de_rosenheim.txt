@@ -1,0 +1,21 @@
+@de_rosenheim|47.7|11.9|de|Rosenheim
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Landgasthof Huberwirt|h||23|Am Wasen 72|83026||xw|1dj|o
+Alpina Home - Rosenheim|h|||Äußere Münchener Straße 54|83026||16i|1jj|o
+Alpina Hotel|h|||Trainsjochweg 12|83026||122|1pa|o
+Alt Fürstätt|h||||||171|1iv|o
+Ariadne|h|||Kirchenweg 38|83026||11q|1pj|o
+B&B Hotel Rosenheim|h|||Eduard-Rüber-Straße 1|83022||161|1od|o
+Gasthof Esterer|mo||||||1h8|1q7|o
+Holiday Inn Express|h|||Gießereistraße 2|83022||15n|1r4|o
+Hotel Flötzinger Bräu|h|||Kaiserstraße 5|83022||17q|1rf|o
+Hotel Wendelstein|h||||||16f|1pe|o
+Landgasthof Höhensteiger|h|||Westerndorfer Straße 101|83024||1dc|1mx|o
+Lindlweberhof|mh|||Raublinger Straße 10|83026||z7|1kx|o
+My Hotel|h|||Am Oberfeld 25|83026||wm|1pd|o
+Parkhotel Crombach|h|3||Kufsteiner Straße 2|83022||16o|1qk||1
+Pension Ziegler|mo|||Hohenofener Straße 58|83026||11h|1gt|o
+Premier Inn Rosenheim City Lokhöfe Hotel|h|||Münchener Straße 67|83022||16m|1ms|o
+Restaurant & Pension Ocakbasi im Schützenhaus|h|||Küpferlingstraße 62|83024||181|1lv|o
+San Gabriele|h|||Zellerhornstraße 16|83026||12d|1ox|o
+ibis Styles Rosenheim (ehem. TRYP)|h|4||Brixstraße 3|83022||16m|1r5|o

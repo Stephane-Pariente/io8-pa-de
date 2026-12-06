@@ -1,0 +1,5 @@
+@de_gammertingen|48.0|9.0|de|Gammertingen
+Gästehaus Stelle|h||||||1xk|1o9|o
+Hotel Gasthof Adler|h|3||Sigmaringer Straße 2|72513||1gm|258|o
+Hotel und Gästehaus Kreuz|h|3||Marktstraße 6|72501||1x6|1o2|o
+Roders Landhotel|h||||||24y|19r|o

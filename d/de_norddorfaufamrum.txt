@@ -1,0 +1,66 @@
+@de_norddorfaufamrum|54.5|8.2|de|Norddorf auf Amrum
+Seeblick|h|4|41|Strunwai 13|25946||1ed|10d|o
+ADS Schullandheim Ban Horn|ah|||Oodwai|25946||1i0|10s|o
+Dorfhotel Ütjkiek|h|||Ual Jaat 4|25946||1e6|11g|o
+Ferienglück|mh|||Dünemwai 15|25946||1e0|zu|o
+Haus Amanda|h|||Bräätlun 6|25946||1dt|12o|o
+Haus Bela|mh|||Nei Stich 12|25946||1d0|11l|o
+Hotel Anka|h|2||Nei Stich 8|25946||1d6|11n|o
+Hotel Hüttmann|h|||Taft 9|25946||1ds|119|o
+Hüttmanns Eck|h|4|||||1e2|111|o
+Letj Briis|h|||Degelk 7|25946||1db|110|o
+Meeresbrise|h|||Dünemwai 14|25946||1e3|zx|o
+Mein Inselhotel|h|||Madelwai 4|25946||1e6|10a|o
+Min Aran|mh|||Degelk 6|25946||1dg|119|o
+Pension Auguste|h|||Ual Saarepswai 16|25946||1e5|11w|o
+Pension Flor|h|||Ual Saarepswai 11|||1dy|11n|o
+Pension Sturmmöwe|mh|||Nei Stich 15|25946||1d6|11g|o
+Pidder-Lyng|h|4||Bideelen 5|25946||1e9|11k|o
+Sonnenresort Hüttmann|h|5||Ual Saarepswai 2-6|25946||1e0|11a|o
+Ual Öömrang Wiartshues|h|||Bräätlun 4|25946||1dt|12i|o
+Üs Eilun|mh|||Nei Stich 14|25946||1cx|11l|o
+Die kleine Burg|ch||3|Boragwai 2|25946||1cw|154|mo
+Anker mal|ap||||||1ej|10d|mo
+Antje Sammen|ap|||Elwen Deemat 1|25946||1cf|11c|mo
+Bi Oome|ap|||Letj Nuurd 8|25946||1d6|115|mo
+Dreimädelhaus|ap|||Dünemwai 17|25946||1e0|zq|mo
+Düne 13|ap|||Dünemwai 13|25946||1dz|zx|mo
+Elwandemat|ap|||Elwen Deemat 7|25946||1ce|10v|mo
+Ferienwohnung Oddeblick|ap||||||1dy|120|mo
+Glück im Winkel|ap|||Haag 11|25946||1e0|107|mo
+Hark Olufs|ap|||Elwen Deemat 8|25946||1ck|10t|mo
+Haus Amrum|ap|||K.-J.-Clement-Wai 7|25946||1eb|10u|mo
+Haus Anka|ap|||Nei Stich 10|25946||1d3|11m|mo
+Haus Barbara|ap|||Taft 19|25946||1do|11t|mo
+Haus Birte|ap|||Bräätlun 2|25946||1du|12c|mo
+Haus Dünenblick|ap|||Hiaswai 8|25946||1c7|10w|mo
+Haus Findus|ap|||Dünemwai 11|25946||1dy|101|mo
+Haus Fleegam|ap|||Fleegamwai 13|25946||1e9|zo|mo
+Haus Heckenrose|ap|||Soorenhuuch 7|25946||1cy|11u|mo
+Haus Ingeborg|ap|||Blöögam 3|25946||1d3|11q|mo
+Haus Jannen|ap|||Sjüürenwai 28|25946||1c9|10k|mo
+Haus Katrin|ap|||Ual Saarepswai 29|25946||1dq|125|mo
+Haus Manning Schult|ap|||Taft 23|25946||1dn|11y|mo
+Haus Meeresleuchten|ap|||Oodwai 2|25946||1e4|116|mo
+Haus Oddeblick|ap|||Uasteraanj 4|25946||1dw|12e|mo
+Haus Sonnenschein|ap|||Dünemwai 12|25946||1e2|100|mo
+Haus Stal Huk|ap|||Sjüürenwai 22|25946||1ci|10n|mo
+Haus Strandvogt|ap|||Madelwai 9|25946||1e7|102|mo
+Haus Tampen|ap|||Soorenhuuch 9|25946||1cw|11t|mo
+Haus Thekla|ap|||Nei Stich 21|25946||1cy|11g|mo
+Haus Waltraud|ap|||Hiaswai 6|25946||1c6|112|mo
+Haus Wena|ap|||Green Stich 6|25946||1ec|118|mo
+Haus am Deich|ap|||Bräätlun 15|25946||1dl|13a|mo
+Heideblick|ap|||Hiaswai 4|25946||1c6|117|mo
+Heidehaus|ap|||Sjüürenwai 8|25946||1d0|10o|mo
+Leineweber|ap|||Taft 16|25946||1dr|11x|mo
+Miadhüs|ap|||K.-J.-Clement-Wai 10|25946||1ed|112|mo
+Nord-Süd|ap|||Blinjwai 3|25946||1dk|11f|mo
+Oomes Lun|ap|||Letj Nuurd 10|25946||1d7|111|mo
+Popenhüs|ap|||Wäädenaask 4|25946||1cv|11o|mo
+Schimmelreiter|ap|||Nei Stich 7|25946||1di|11j|mo
+Strandperle-Amrum|ap|||Nei Stich 5|25946||1dk|11k|mo
+Sütjers Hüs|ap|||K.-J.-Clement-Wai 9|25946||1ee|10x|mo
+Trollhüs|ap|||Wäädenaask 4a|25946||1d0|11p|mo
+Waldesruh|ap|||Elwen Deemat 9|25946||1ce|10q|mo
+Wikinger|ap|||Elwen Deemat 3|25946||1cf|114|mo

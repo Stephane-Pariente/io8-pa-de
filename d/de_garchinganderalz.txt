@@ -1,0 +1,6 @@
+@de_garchinganderalz|47.9|12.4|de|Garching an der Alz
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Heimfelderstraße|h||||||1rr|1d8|o
+Landgasthof Holzhauser|mh|||11|84518||1oe|1jn|o
+AMAROT Tiny Maisonette|x|||Wartenbergstraße 7|84518||||m|1
+Hôtel (nom non renseigné)|h||||||1fi|1vj|mo

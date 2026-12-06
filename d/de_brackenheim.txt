@@ -1,0 +1,9 @@
+@de_brackenheim|48.9|8.9|de|Brackenheim
+Gasthaus zum Ochsen|mh|||Bahnhofstraße 5|74336||19p|1ga|o
+Gästehaus Garni Familie Geiger|mh|||Sankt-Ulrich-Straße 11|74336||1fh|w5|o
+Hotel Adler|h|||Hindenburgstraße 4|74336||19u|1a2|o
+Landpension Kohler|mh|||Meimsheimer Straße 17|74336||1f5|1e2|o
+Ferienwohnungen Winzercafé Neipperg|ap|||Wilhelmshof 1|74336||1kr|15c|mo
+Ferienwohnungen Winzerhof Wein|ap|||Schleifweg 60|74336||178|178|mo
+Landhaus Hoffmann|ap|||Hipfpfad 7|74336||1f6|199|mo
+Mönchsberghof|ap|||Im Rohracker 1|74336||1i2|1b6|mo

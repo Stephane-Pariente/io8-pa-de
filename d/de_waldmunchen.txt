@@ -1,0 +1,53 @@
+@de_waldmunchen|49.2|7.7|de|Waldmünchen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Braun|mh||||||1lz|128n|o
+Haus Napoleon|mh|||Arnstein 8|93449||1k9|12rd|o
+Hotel Frankenschleif|h|||Heinzlgrün 4|93449||191|12vw||1
+Hotel Garni zum Schwan|h|||Hammerstraße 1|93449||1d5|12mn||1
+Jugendherberge Waldmünchen|ah||||||1dr|12ng|o
+Landgasthof "Altes Haus"|pe|||Hauptstraße 9, OT Geigant|93449|||||1
+Landgasthof Spielberger Wirt|pe|||Spielberg 9|93449|||||1
+Landgasthof Waldcafé|pe|||Hagbügerl 20|93449|||||1
+Landhotel Großeiberhof|h|||Hocha 9|93449||1f8|12he||1
+Landhotel Gruber|h|||Von-Voithenberg-Straße 7|93449||171|12qp||1
+Sonnenhotel Bayerischer Hof|h|||Torweiherweg 5|93449||1ee|12nb||1
+Talblickhof|pe|||Lengau 2|93449|||||1
+Waldcafe|h||||||1fv|12qr|o
+Wellnesshaus Waldmünchen|pe|||Pechhansenstraße 14|93449|||||1
+Am Rückerlhof|ap|||Rannersdorf 4|93449||||m|1
+Apartment Gruber|x|||Schächtelstraße 8|93449||||m|1
+Böhm Annette - Elefantenhäuserl|ap|||Arnsteiner Str. 13|93449||||m|1
+Feriendorf Ulrichsgrün – Familie Wutz|ap|||Ulrichsgrün 10a|93449||||m|1
+Ferienerlebnis Ullrichsgrün|ap|||Ulrichsgrün 22|93449||||m|1
+Ferienhaus Haffelt|ap|||Ulrichsgrün 70|93449||||m|1
+Ferienhaus Liegl|ap|||Ast 1|93449||||m|1
+Ferienhaus Napoleon|ap|||Arnstein 8|93449||||m|1
+Ferienhaus Zillendorf|ap|||Zillendorf 5a|93449||||m|1
+Ferienhaus am Johannesbühl|ap|||Rieselhängstraße 4-6|93449||||m|1
+Ferienhof Jägersteig|ap|||Eglsee 8|93449||||m|1
+Ferienhof Schlag|ap|||Hocha 7|93449||1fb|12hl|m|1
+Ferienpark Hagbügerl|ap|||Hagbügerl 19|93449||||m|1
+Ferienpark Perlsee|cp|||Alte Ziegelhütte 6|93449||||m|1
+Ferienpark Perlsee Ferienhäuser, Camping, Mobilheime|ap|||Alte Ziegelhütte 6|93449||||m|1
+Ferienpension Posthof|ap|||Posthof 5|93449||||m|1
+Ferienwohnung - Seeblick Knopf Christine|ap|||Arnsteiner Straße 1|93449||||m|1
+Ferienwohnung Bucher Ursula|ap|||Ölbergweg 2|93449||||m|1
+Ferienwohnung Bücherl|ap|||Am Rohrgarten 2|93449||||m|1
+Ferienwohnung Freudentanz|ap|||Krankenhausstraße 8|93449||||m|1
+Ferienwohnung Huglbauer|ap|||Sinzendorf 23|93449||||m|1
+Ferienwohnung Hutter Prosdorf|ap|||Prosdorf 6|93449||||m|1
+Ferienwohnung Michalski|ap|||Seeblickstraße 9|93449||||m|1
+Ferienwohnung Rita|ap|||Am Leerenhäusl 4a|93449||sds|17u|m|1
+Ferienwohnung Schneider|ap|||Bgm.-Betz-Straße 7|93449||||m|1
+Ferienwohnung Spachtholz - Manuela Ruhland|ap|||Kümmersmühle 10|93449||||m|1
+Ferienwohnung auf d. Bablsäge|ap|||Neue Ziegelhütte 4|93449||||m|1
+Ferienwohnungen Hildegard und Martina|ap|||Obere Ölbergstraße 6|93449||||m|1
+Ferienwohnungen am Johannesbühl|ap|4|||||1g3|12p3|mo
+Fewo Böhmerwaldblick|ap|||Waffenschleife 6|93449||||m|1
+Fewo Schächtelschleif|ap|||Posthof 8|93449||||m|1
+Fewo Wiesenblick|ap|||Höll 27|93449||||m|1
+Haus Monika|ap|||Feriendorf Ulrichsgrün 88|93449||||m|1
+Lukashof|ap|||Von-Voithenberg-Straße 14|93449||||m|1
+Naturlaub.pur|ap|||Moosdorf 6|93449||||m|1
+Pony- und Reiterhof Blumlohe|ap|||Blumlohe 1|93449||||m|1
+Wouznhof|ap|||Spielberg 11|93449||||m|1

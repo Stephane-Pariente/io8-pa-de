@@ -1,0 +1,4 @@
+@de_hattstedtermarsch|54.4|8.8|de|Hattstedtermarsch
+Hotel Arlau-Schleuse|h|||Hattstedter Koog 43|25856||163|123|o
+Ferienhof Kohn|ap|||Altendeich 26|25856||16o|18l|mo
+Kleiner Deichhof|ap|||Hattstedter Koog 45|25856||148|14y|mo

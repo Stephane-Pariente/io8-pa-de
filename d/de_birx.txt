@@ -1,0 +1,6 @@
+@de_birx|50.4|9.9|de|Birx
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Flechsenberger Hof|mh|||Seifertser Straße 18|98634||zu|152|o
+Pension Dreiländereck|h|||Am Sportplatz 7|98634||10b|155|o
+Landgasthof Rhönstübchen|x|||Seifertser Straße 3|98634||||m|1
+Rhönstübchen|ch|||Seifertser Straße 3|98634||zm|155|mo

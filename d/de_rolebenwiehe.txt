@@ -1,0 +1,16 @@
+@de_rolebenwiehe|51.1|11.2|de|Roßleben-Wiehe
+Garnbacher Hof|h|||Im Leintal 15|06571||18s|1g4|o
+Gasthaus "Zum Fröhlichen Wanderer"|mh|||Im Leintal 6a|06571||18t|1gd|o
+Gaststätte & Pension „Zur Tanne“|mo|||Leopold-von-Ranke-Straße 42|06571||19w|1ne|o
+Horn´s Heuherberge & Erlebnisgastronomie|mh|||Im Leintal 29|06571||18m|1f4|o
+Klefferbach Schänke|mh||||||139|1vx|o
+Lambada Park|h|||Ziegelrodaer Straße 7a|||1jg|1sv|o
+Pension „Zum Schlossteich“|h|||Leopold-von-Ranke-Straße 31|06571||19q|1nl|o
+Zimmervermietung & Pferdepension Brehmer|mh|||Leopold-von-Ranke-Straße 14|06571||19o|1nz|o
+Zimmervermietung und Ferienwohnung Böhme|mh|||Im Leintal 28|06571||18j|1ex|o
+Ferienhaus Triasland|ch|||Alte Gartenstraße 1|06571||1hj|1ce|mo
+Ferienwohnung Kelterei im Bahnhof|ap|||Bahnhofstraße 46|06571||1j1|1d7|mo
+Ferienwohnung Roßleben|ap|||Heinrich-Heine-Straße 15d|06571||1kq|1su|mo
+Ferienwohnung Ruppe|ap|||Pfarrgasse 8|06571||1hq|1at|mo
+Maison d'hôtes (nom non renseigné)|mh||||||18l|1f2|mo
+Personenbeförderung Mittelbach und Ferienhaus Hanna|ch|||Hasenwinkel 9|06571||1l5|20n|mo

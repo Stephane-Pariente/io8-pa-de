@@ -1,0 +1,10 @@
+@de_philippsthal|50.7|9.8|de|Philippsthal
+Am Salzberg|h|||Hattorfer Straße 60|36269||13r|1bl|o
+Fahrrad- und Monteurpension|mh|||Am Zollhaus 1|36269||12t|1hv|o
+Rhönblick|h|||Vachaer Straße 2a|36269||131|1li|o
+Ferienwohnung Clute-Simon|ap|||Weidenhain 5|36269||10o|1q1|mo
+Ferienwohnung Zimmer|ap|||Burgholzstraße 25|36269||17m|1cj|mo
+Thüringer Hütte|ch||||||145|1pg|mo
+Tor zur Rhön|ap|||Kaisergraben 1|36269||13p|1ii|mo
+Werrablick|ap|||Am Eichacker 9|36269||14m|18s|mo
+Zum Öchsenberg|ap|||Ufflanger Weg 29|36269||120|1nt|mo

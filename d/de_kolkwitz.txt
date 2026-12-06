@@ -1,0 +1,6 @@
+@de_kolkwitz|51.6|14.0|de|Kolkwitz
+Hotel & Restaurant Haus Irmer|h|||Berliner Straße 88|03099||15q|24i|o
+Radlerhof Spreewald|ah|||Lausitzer Straße 10a|03099||17f|161|o
+Hôtel (nom non renseigné)|h||||||181|1gc|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17f|1g3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||185|1g9|mo

@@ -1,0 +1,8 @@
+@de_elbeparey|52.2|11.8|de|Elbe-Parey
+Ferienwohnungen Gästehaus Kiefernblick|ah||6|Genthiner Straße 37|39317||1uv|1n3|o
+Zimmervermietung Fischer|mh||2|Parchener Straße 34|39317||1dl|1fs|o
+Lieblingsplatz Parey|h|||Bittkauer Weg 8D|39317||1fw|1du|o
+Zimmervermietung Lutzky|mh|||Am Park 3A|39317||1f5|1g5|o
+Villa Zerben|ch||6|Karl-Marx-Straße 1|39317||17u|16s|mo
+Ferienhaus Claudia|ch|||An der Alten Elbe 4|39317||1gt|1dv|mo
+Ferienwohnung Köppe|ap|||Zerbener Straße 20|39317||1cv|1e3|mo

@@ -1,0 +1,7 @@
+@de_stiefenhofen|47.4|9.8|de|Stiefenhofen
+Bachhof|mh|||10|88167||1e1|1kt|o
+Ferienhof Baur|mh||||||1c0|1cz|o
+Rössle|mh|||Hauptstraße 14|88167||1hg|1kg|o
+Appartement touristique (nom non renseigné)|ap|||Lautenberg 10 1/2|88167||1fg|1i2|mo
+Ferienhof Roth-Kennerknecht|ap|||Lautenberg 2|88167||1h3|1jd|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1bw|1cx|mo

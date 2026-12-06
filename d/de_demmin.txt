@@ -1,0 +1,7 @@
+@de_demmin|53.7|12.9|de|Demmin
+Demminer Mühle|h|||An der Mühle 3|17109||1lr|167|o
+Hotel Pommernland|h|||Meisengrund 13|17109||1kg|vx|o
+Hotel Trebeltal|h|||Klänhammer-Weg 3|17109||1pd|ya|o
+Pension Reichelt|mh|||Clara-Zetkin-Straße 29|17109||1le|12y|o
+Amazonas des Nordens|ap|||1|||1fp|u4|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1lx|113|mo

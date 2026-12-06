@@ -1,0 +1,7 @@
+@de_heldburg|50.1|10.5|de|Heldburg
+Altes Schützenhaus|h||||||1ex|1r7|o
+Country Scheune|mh|||Einöd 385|98663||19f|1ub|o
+Landgasthaus zum Seysingshof|h||||||1c5|2ay|o
+Appartement touristique (nom non renseigné)|ap||||||1hc|1hb|mo
+Appartement touristique (nom non renseigné)|ap||||||1e3|1qg|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1dp|1r3|mo

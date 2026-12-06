@@ -1,0 +1,4 @@
+@de_habichtswald|51.2|9.2|de|Habichtswald
+Pension Dörnberg|mh||3|Wolfhager Straße 57|34317||137|133|o
+Ehlener Poststuben|mh|||Kasseler Straße 11|34317||z0|uk|o
+Ferienwohnung Schunder|ap|||Friedrich-Ebert-Straße 2|34317||xt|u9|mo

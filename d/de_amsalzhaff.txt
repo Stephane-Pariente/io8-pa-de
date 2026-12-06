@@ -1,0 +1,29 @@
+@de_amsalzhaff|53.9|11.4|de|Am Salzhaff
+Captain`s Rest|mh||||||ws|19n|o
+Ostsee-Gutshaus|h|||Hauptstraße 1|18233||10f|1gs|o
+Anni|ch|||Haffdroom 27|18233||11j|1gy|mo
+Aviva|ch|||Haffdroom 13|18233||11l|1hj|mo
+Balthasar|ch|||Haffdroom 18|18233||11i|1ha|mo
+De Henkieker|ch|||Haffdroom 12|18233||11l|1hm|mo
+Elisa|ch|||Haffdroom 4|18233||11m|1h5|mo
+Ferdinand|ch|||Haffdroom 25|18233||11i|1h1|mo
+Ferienwohnung Am Radwanderweg|ap||||||12z|1of|mo
+Haffbrise|ch|||Haffdroom 6|18233||11m|1h8|mo
+Haffkoje|ch|||Haffdroom 24|18233||11k|1h2|mo
+Heimathafen 1|ch|||Haffdroom 1|18233||11n|1h0|mo
+Heimathafen 2|ch|||Oberdorf 11g|18233||11c|1im|mo
+Hygge|ch|||Haffdroom 19|18233||11f|1h8|mo
+KiteZeit|ch|||Haffdroom 21|18233||11g|1gz|mo
+Kleine Binsenjungfer|ch|||Haffdroom 16|18233||11h|1hf|mo
+Lotta|ch|||Haffdroom 14|18233||11m|1hf|mo
+Lütt Lenneke|ch|||Haffdroom 22|18233||11g|1h4|mo
+Reetsnacker|ch|||Haffdroom 20|18233||11e|1h4|mo
+San Pepelone|ch|||Sandweg 1|18233||11l|1e1|mo
+Seegras|ch|||Haffdroom 10|18233||11o|1hj|mo
+Strandsegler|ch|||Haffdroom 23|18233||11i|1h5|mo
+Villa Haffblick|ch|||Haffdroom 7|18233||11o|1h8|mo
+Wanderfalke|ch|||Haffdroom 5|18233||11k|1h8|mo
+Weitblick|ch|||Oberdorf 11h|18233||11c|1im|mo
+Weltenbummler|ch|||Haffdroom 21|18233||11g|1h0|mo
+Wiesenpieper|ch|||Haffdroom 11|18233||11o|1hn|mo
+Wippezopel|ch|||Haffdroom 3|18233||11p|1h5|mo

@@ -1,0 +1,6 @@
+@de_heusweiler|49.2|6.7|de|Heusweiler
+Hotel L'Adresse|h|3|17|Saarbrücker Straße 13|66265||11u|1s6|o
+Hotel Heusweiler Hof|h|||Winterscheidtstraße 2|66265||149|1ti|o
+Ferienwohnung|ap||||||143|1hw|mo
+Ferienwohnung Heusweiler|ch|||Lessingstraße 12|66265||126|1qr|mo
+Gästehaus Ziegler|ap|||Hohlstraße 47|66265||12t|2cu|mo

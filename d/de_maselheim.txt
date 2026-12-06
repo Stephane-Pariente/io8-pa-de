@@ -1,0 +1,3 @@
+@de_maselheim|48.0|9.7|de|Maselheim
+Adler|h|||Ulmer Straße 3|||17u|17d|o
+Landhotel Maselheimer Hof|h|||Kronenstraße 1|||11d|1f1|o

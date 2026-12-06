@@ -1,0 +1,11 @@
+@de_ayl|49.5|6.4|de|Ayl
+Ferienhaus Gerhard|mh|||Wiesenweg 32|54441||10c|17f|o
+Gästehaus Kiefer|mh|||Wiesenweg 11|54441||zz|17w|o
+Pension Linden|mh|||Neustraße 2|54441||zj|16t|o
+Weingut Raevenhof|mh|||Im Brühl 24|54441||10u|16f|o
+Weinhotel Ayler Kupp|h|||Trierer Straße 49|54441||zv|16o|o
+Familie Eilenz|ch|||Im Wiegenthal 12|54441||10h|161|mo
+Ferienwohnung Familie Fischer|ap|||Biebelhausener Straße 30|54441||10t|184|mo
+Ferienwohnung Fisch|ap|||Im Brühl 3|54441||zs|17p|mo
+Ferienwohnung Reinert|ap|||Trierer Straße 17|54441||zn|17k|mo
+Ferienwohnungen Zur Alten Ayler Pflasterei|ap|||Biebelhausener Straße 5|54441||10f|173|mo

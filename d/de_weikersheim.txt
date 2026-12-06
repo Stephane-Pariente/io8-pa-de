@@ -1,0 +1,10 @@
+@de_weikersheim|49.3|9.7|de|Weikersheim
+Deutschherrenstuben|h|||Marktplatz 9|97990||1e4|1is|o
+Grüner Hof|h|||Marktplatz 10|97990||1e9|1it|o
+Haus Gutekunst|mh|||Lerchenweg 4|97990||1f8|1lp|o
+Hotel Laurentius|h|||Marktplatz 5|97990||1e4|1iy|o
+Logierhaus der Musikakademie Schloss Weikersheim|ah|||Heiliges Wöhr 1|97990||1eo|1iu|o
+FeWo Weikersheim - Pelkmann|ap||6|Bismarckstraße 24|97990||1eq|1kl|mo
+FeWo Weikersheim - taubertal|ap||3|Bahnhofstrasse 18|97990||1dr|1k7|mo
+Appartement touristique (nom non renseigné)|ap|||Turmstraße 1|97990||1a0|23h|mo
+Taubermühle|ap|||Taubermühle 1|97990||1cf|1ik|mo

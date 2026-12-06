@@ -1,0 +1,9 @@
+@de_illmensee|47.7|9.2|de|Illmensee
+Saatkornhof|ah||12|Neubrunner Straße 5|88636||1cg|1b6|o
+Adler|h||11|Hauptstraße 2|||18l|1bq|o
+Alte Mühle|h||||||1m6|15q|o
+Berggasthof Höchsten|h|3||Höchsten 1|88636||wp|1kt|o
+Gästehaus Karpfen|mh|||Hauptstraße 22|88636||19h|1d1|o
+Seehof|mh|||Hauptstraße 8|88636||18r|1c7|o
+Jugendbegegnungsstätte am Höchsten|ch|||Glashütten 8|88636||y8|1jt|mo
+Landhüsli|ch||||||1h3|18e|mo

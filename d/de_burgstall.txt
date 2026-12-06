@@ -1,0 +1,4 @@
+@de_burgstall|52.3|11.5|de|Burgstall
+Heide Trail|mh||6|Lindenstraße 22a|39517||vk|yh|o
+Deutsches Haus|h|||Magdeburger Straße 25|39517||u4|z1|o
+Hotel Restaurant "Brauner Hirsch"|h|||Lindenstraße 19|39517||ve|yn|o

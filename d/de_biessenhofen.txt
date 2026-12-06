@@ -1,0 +1,5 @@
+@de_biessenhofen|47.7|10.5|de|Biessenhofen
+Gästehaus Talblick|mh||||||10j|12b|o
+Holdersberg|mh|||Am Holdersberg 13|87640||y9|vj|o
+Naturfreundehaus Kaufbeuren|ah||||||10m|129|o
+Reiterhof Weber|mh||||||xp|t8|o

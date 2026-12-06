@@ -1,0 +1,28 @@
+@de_lauterbach|48.1|8.1|de|Lauterbach
+Jugendherberge Lauterbach|ah||49|Fritz-Ebel-Allee 50|36341||jp2|a5v|o
+Ringhotel Schubert|h||33||||jkd|a07|o
+Pension Hühn|mh||12||||jn4|9v1|o
+Landgasthof Zur Tenne|h||9||||jr2|9xh|o
+Posthotel Johannesberg|h||9|Bahnhofstraße 39|36341||jl7|a0v|o
+Gasthof Zur Mühle|mh||7|Lauterbacher Straße 10|36341||jnk|9u6|o
+Landgasthaus Ludwigshof|mh||7|Alsfelder Straße 2|||jvn|9o1|o
+Gasthof zur Burg|mh||5|Burg 3|36341||jkz|9zm|o
+Ferienhof Zinn|mh||4|Alte Dorfstraße 4|36341||jne|9u0|o
+Haus für Gäste|mh||3|Elbestraße 12|36341||jkk|a2w|o
+Badehaus Goor|h|||Fürst-Malte-Allee 1|18581||1c6h|15r6|o
+Basler Hof Vital- & Wellnesshotel|h|4|||||12t|1xn|o
+Bio-Hof Buchholz|mo|||Welschdorf 2|78730||13w|1m8|o
+DJH Jugendherberge "Urwald-Life-Camp" Lauterbach|ah|||Harsbergstraße 4|99826||my1|hkx|o
+Fehrenbacherhof Naturgästehaus|mh||||||13t|1tp|o
+Ferienhof Wiegel|mh|||Lauterbacher Straße 4|36341||jo0|9u4|o
+Gasthof Waldhorn|h||||||z9|1z7|o
+Hotel Liebers|h|||Schlitzer Straße 4|36341||jmf|a3k|o
+Höhengasthof Adler|h|||Fohrenbühl 1|78730||11o|1i4|o
+Käppelehof|h||||||10g|1oj|o
+Pension Heimpel|mh|||Hochstraße 4|36341||jk1|a1o|o
+Sieben Linden|h|3|||||z1|1zc|o
+Tannenhof|h|||Schramberger Straße 61|||z4|1zh|o
+FeWo Neele|ap||||||jkh|a0k|mo
+Haus Ortwein|ch|||Am Kirchberg 3|36341||jje|a2f|mo
+Maison d'hôtes (nom non renseigné)|mh|||1|||13z|1qd|mo
+Wanderhütte Bienen-Häusle|ch||||||16i|1hy|mo

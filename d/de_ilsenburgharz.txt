@@ -1,0 +1,18 @@
+@de_ilsenburgharz|51.7|10.5|de|Ilsenburg (Harz)
+Hotel Landhaus Zu den Rothen Forellen|h|5|76||||19m|1cv|o
+Altstadthotel|h|3||Wernigeröder Straße 1|||19t|1eb|o
+Ilsenburger Hof|h||||||1a6|1dt|o
+Kurparkhotel im Ilsetal|h|3||Ilsetal 16|38871||16e|1b5|o
+Pension & Restaurant Stadt Hamburg|h|||Karl-Marx-Straße 16|38871||1aq|1es|o
+Pension Stellwerk|h|||Karl-Marx-Straße 1|38871||1at|1ex|o
+Appartement touristique (nom non renseigné)|ap||||||1b6|1e9|mo
+Appartement touristique (nom non renseigné)|ap||||||19e|1dq|mo
+Appartement touristique (nom non renseigné)|ap||||||19k|1ch|mo
+Appartement touristique (nom non renseigné)|ap||||||19y|1ea|mo
+Appartement touristique (nom non renseigné)|ap||||||19t|1gl|mo
+Appartement touristique (nom non renseigné)|ap||||||1al|1de|mo
+Chalet (nom non renseigné)|ch||||||1ad|1dq|mo
+Chalet (nom non renseigné)|ch|||Ilsetal 16|38871||16f|1bc|mo
+Fam Dannhauer|ch||||||19o|1f9|mo
+Ferienwohnung Hoppe|ap|||Marktplatz 3|38871||19k|1d8|mo
+Hexenhaus|ch||||||19s|1e8|mo

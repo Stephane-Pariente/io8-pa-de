@@ -1,0 +1,12 @@
+@de_konigsberginbayern|49.9|10.4|de|Königsberg in Bayern
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+KreAktivHaus Unfinden|mh||3|Königsberger Straße 3|97486||1hc|1b9|o
+Graserhof|mh|||Neue Gasse 1|||1hm|1au|o
+Herrenschenke|h||||||1ek|1aw|o
+Hotel Goldener Stern|h|||Marktplatz 6|97486||1ef|1bc|o
+Pension Wohlgemuth|mh|||Schönaustraße 19|||1hc|1bn|o
+Bramberger Mühle|ch|||Bramberger Mühle 1|||1k5|23k|mo
+FWE Eva|ap|||Zum Plan 18|97486||1hr|1a0|mo
+Geburtshaus Regiomontanus (J. Müller), Astromon 15. Jhd.|ap||||||1eb|1bd|mo
+UFO47 Ferienhaus|ch|||Köslau 2|||18k|23r|mo
+Ufo47|x|||Köslau 3|97486||||m|1

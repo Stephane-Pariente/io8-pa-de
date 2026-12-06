@@ -1,0 +1,7 @@
+@de_waldrach|49.6|6.6|de|Waldrach
+Weinhaus Dawen-Weibler|mh||2|Thommer Straße 1|54320||158|14m|o
+Landgasthof Simon|h|||Bahnhofstraße 12-14|||15c|13c|o
+Ferienwohnung Bonert|ap||3|Beim Heiligenhäuschen 18|54320||14w|15g|mo
+Ferienwohnung Preusser|ap|||Am Stadion 10|54320||14t|15n|mo
+Ferienwohnung Thömmes|ap||||||153|14b|mo
+Fewo Kleinert|ch|||Hermeskeiler Straße 43|||13h|14q|mo

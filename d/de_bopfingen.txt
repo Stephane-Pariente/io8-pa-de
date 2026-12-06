@@ -1,0 +1,4 @@
+@de_bopfingen|48.7|10.2|de|Bopfingen
+Hotel Dietz|h|||Hauptstraße 63|73441||18c|15q|o
+Hotel Dietz Ferien-Appartements|ap||||||185|15q|o
+Hotel zum Sonnenwirt|h|3||Hauptstraße 3|73441||17w|16j|o

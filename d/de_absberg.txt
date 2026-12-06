@@ -1,0 +1,4 @@
+@de_absberg|49.0|10.7|de|Absberg
+Ferienhaus Hofmann|mh||||||15l|1fx|o
+Landgasthaus Jägerhof|mh|||Deutschordenstraße 4|91720||14c|1ez|o
+Pension Igelsbach|mh||||||189|169|o

@@ -1,0 +1,28 @@
+@de_lubbenspreewald|51.8|13.7|de|Lübben (Spreewald)
+Goldener Löwe|mh|||Hauptstraße 14|15907||139|1ik|o
+Hotel & Restaurant Spreeblick|h|||Gubener Straße 53|15907||13f|1jx|o
+Hotel-Gästehaus Spreeufer|h||||||132|1i8|o
+Jugendherberge Lübben|ah|||Zum Wendenfürst 8|15907||zp|1mf|o
+Lindengarten|h||||||128|18l|o
+Pension Villa Fortuna|h|||Treppendorfer Straße 1|15907||11j|1ew|o
+Pension am Markt|mh||||||139|1i5|o
+Pension am Spreewaldhafen|mh||||||12t|1iv|o
+Stephanshof|h||||||14b|1go|o
+Strandcafé|h|||Ernst-von-Houwald-Damm 16|||12n|1il|o
+Strandhaus|h|||Ernst-von-Houwald-Damm 16|||12n|1il|o
+Strandhaus - Boutique Resort & Spa|h|4||Ernst-von-Houwald-Damm 16|15907||12j|1in|o
+Wellness-Pension & Gasthaus Lehnigksberg|mh||||||16u|1i1|o
+"Spreeewald"|ch|||Dreilindenweg 15B|15907||12g|1ko|mo
+Appartement touristique (nom non renseigné)|ap||||||138|1ob|mo
+Appartement touristique (nom non renseigné)|ap|||Ernst-von-Houwald-Damm 6|15907||12u|1ix|mo
+BluGarden Apartments|ch||||||tm|16d|mo
+Ferienhaus Konezka|ch|||Berliner Chaussee 3B|15907||14d|1g2|mo
+Ferienhaus Lehnigksberg|ch|||Lehnigksberg 1|15907||16x|1hy|mo
+Ferienhof Jung|ch||||||zq|1io|mo
+Ferienwohnung "Fährmannsruh"|ap|||Thomas-Müntzer-Straße 1|||158|1nq|mo
+Ferienwohnung Konetzka|ap||||||14c|1g2|mo
+Ferienwohnung Wollgast|ap||||||13f|1kb|mo
+Ferienwohnungen Unikat|ap|||Neuendorfer Dorfstraße 26|15907||u1|180|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16w|1i3|mo
+Pension "Am Schloß"|ap|||Ernst-von-Houwald-Damm 8|15907||12x|1j0|mo
+Vier Jahreszeiten Appartments|ap|||Podeckaweg 1|15907||y8|1jh|mo

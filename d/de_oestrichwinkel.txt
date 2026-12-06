@@ -1,0 +1,21 @@
+@de_oestrichwinkel|49.8|7.9|de|Oestrich-Winkel
+Nägler's Fine Lounge Hotel|h|4|42|Hauptstraße 1|65375||1jn|va|o
+Wein- und Sekthaus F.B. Schönleber|h||17|Hauptstraße 1b|65375||1jq|vh|o
+Hotel Zum Rebhang|h||14|Rebhangstraße 53|65375||1uu|zs|o
+Liegen;Schaft|mh||8|Hauptstraße 37|65375||1j2|tw|o
+Hallgarter Zange by Weingut Meine Freiheit|mh||3|1|65375||1x8|vu|o
+Schumacherei|mh||3|Marktgäßchen 3|65375||1ky|102|o
+Gästehaus Gottesthaler Mühle|mh|||Gottesthal 115|65375||1ox|ue|o
+Gästehaus Ilse|mh|||Rheinallee 7|65375||1ko|10b|o
+Gästehaus Weingut Querbach|mh|||Lenchenstraße 19|65375||1n4|103|o
+Gästehaus Weingut Strieth|mh|||Hauptstraße 128|65375||1ik|s7|o
+Hotel Ruthmann|h|||Rheingaustraße 109|65375||1k7|x1|o
+Hotel Schwan|h|||Rheinallee 5|65375||1ks|10e|o
+Kühn's Mühle|mh|||Gottestal 116|65375||1pg|t5|o
+Pension Berg|mh|||Weinheimer Straße 2|65375||1jy|wv|o
+Pension Schäferhof im Weinberg|mh|||Waldstraße 10|65375||1ms|zm|o
+Rheingauer Hof|mh|||Hauptstraße 21|65375||1ja|uf|o
+Weingut Pension Dornbach|mh|4||Feldstraße 1|65375||1lp|10r|o
+Ferienwohnung Ippendorf|ap||||||1lv|10o|mo
+Pension & Ferienwohnungen Allendorf|ap|||Kirchstraße 26|65375||1jm|th|mo
+Vogtscher Speicher|ap|||Brandpfad 8|65375||1lu|zf|mo

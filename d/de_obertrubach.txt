@@ -1,0 +1,14 @@
+@de_obertrubach|49.5|11.2|de|Obertrubach
+Alte Post|h|||Trubachtalstraße 1|91286||1i3|15j|o
+Café-Pension Leistner|mh|||Trubachtalstraße 29|91286||1ho|14l|o
+Der Friedrichshof|h|||15|91286||1j9|zy|o
+Drei Linden|h|3|||||1nr|13x|o
+Gasthof Fränkische Schweiz|h|||Bergstraße 1|91286||1i6|15o|o
+Gasthof Pension Treiber|mh|||5|91286||1gs|z9|o
+Gästehaus Brütting|mh|||Bärnfels-Dorfstraße 24|91286||1nc|13i|o
+Stangl-Wirt|mh|||6|91286||1jc|zg|o
+Appartement touristique (nom non renseigné)|ap||||||1ib|14w|mo
+Chalet (nom non renseigné)|ch|||Hundsdorf 21|91286||1j6|103|mo
+Haus Ann-Kathrin|ch|||Hundsdorf 22|91286||1j8|105|mo
+Haus Oliver|ch|||Hundsdorf 23|91286||1j9|104|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bärnfels-Dorfstraße 21|||1nt|13s|mo

@@ -1,0 +1,18 @@
+@de_lanckengranitz|54.2|13.4|de|Lancken-Granitz
+Pension Jägerhof|h||38|Dorfstraße 37|18586||1at|1t1|o
+Alte Mühle|h|||Am Mühlengrund 1|18586||1a1|1rc|o
+Granitzgrund|mh|||Dorfstraße 2a|18586||1au|1sv|o
+Preetzer Hof|h|||Preetz 4a|18586||17j|1tp|o
+Apartmentanlage Lancken-Granitz|ap|||Dorfstraße 27|18586||19c|1u0|mo
+Appartement touristique (nom non renseigné)|ap||||||1d9|1u7|mo
+Appartementanlage Lancken-Granitz|ch|||Dorfstraße 27|18586||19e|1tw|mo
+Chalet (nom non renseigné)|ch|||Dorfstraße 28|18586||19h|1u0|mo
+Das Vogelhaus|ch|4||1b, 1a, 1|18586||14f|1pp|mo
+Feriendorf Klein Stresow|ch||||||17e|1gq|mo
+Ferienhof Arkadia|ch||||||15g|1p7|mo
+Haus Buttje|ch|||Dorfstraße 21|18586||1a8|1sd|mo
+Haus Hafenblick|ch|||Dorfstraße 27c|18586||19d|1u6|mo
+Haus Möwe|ch|||Dorfstraße 21a|18586||1a8|1sh|mo
+Reethaus Rügen|ch|4||Dorfstraße 27b|18586||19g|1tp|mo
+Sandleben|ch|||Dorfstraße 4|18586||11l|1nv|mo
+Zum Neuensiener See|ch|||Dorfstraße 27a|18586||19b|1u3|mo

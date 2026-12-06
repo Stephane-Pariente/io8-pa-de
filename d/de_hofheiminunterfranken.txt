@@ -1,0 +1,9 @@
+@de_hofheiminunterfranken|50.0|10.3|de|Hofheim in Unterfranken
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Fränkischer Hof|h|||Hauptstraße 4|97461||12b|1pt|o
+Landhotel Rügheim|h|4||Schlossweg 1|97461||ts|1np|o
+Ferienhaus im Fachwerhof|ap||||||18i|1g8|mo
+Ferienwohnungen Dünninger|ap|||Im Steig 1|97461||10a|1yr|mo
+Motel (nom non renseigné)|mo||||||122|1pv|mo
+Schullandheim des Alexander-von-Humboldt-Gymnasiums Schweinfurt|ch|||Haßbergstraße 20|97461||197|1ru|mo
+TopPlatz Wohnmobilstellplatz Hofheim i. UFr.|cp|||Johannisstr. 28|97461||||m|1

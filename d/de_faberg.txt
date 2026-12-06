@@ -1,0 +1,9 @@
+@de_faberg|52.7|10.0|de|Faßberg
+Heidehotel Herrenbrücke|h|3|40|Müdener Weg 30|||1ga|14r|o
+DJH Jugendherberge Müden|ah|||Wiesenweg 32|29328||1af|x6|o
+Hotel Eichhornkobel|h||||||1dw|yn|o
+Landhotel Bauernwald|h||||||1ct|w2|o
+Winkelhof Müden|h|||Alte Dorfstraße 12|29328||1ck|w6|o
+Auberge de jeunesse (nom non renseigné)|ah|||Wietzendorfer Weg 19|29328||1d3|rt|mo
+Chalet (nom non renseigné)|ch||||||1co|1r9|mo
+Maison d'hôtes (nom non renseigné)|mh|||Oberohe 8|29328||1ay|1qy|mo

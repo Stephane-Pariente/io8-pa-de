@@ -1,0 +1,24 @@
+@de_geisa|50.5|9.7|de|Geisa
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Schloss Geisa|h||23|Schlossplatz 4|36419||1n7|1xh|o
+Ferienwohnungen Lützenbachshof|mh|||Lützenbachshof 155|36419||1qr|26t|o
+Heile Schern|mh|||Zum Geisaer Berg 1|36419||17s|1nd|o
+Landpension "Geisschänke"|mh|||An der Geis 27|36419||1mm|1w7|o
+Pension Göb|mh|||Kettener Straße 4|36419||18d|1n6|o
+Pension Kött|mh|||Meritzer Weg 6|36419||184|1mk|o
+Pension Oberlützenbachshof|mh|||Lützenbachshof 156|36419||1qr|272|o
+Zum Rössberg|mh|||Am Ried 14|36419||17b|1mk|o
+Borsch Ferienwohnungen|ap|||Bremer Straße 111a|36419||1t7|22l|mo
+Ferienwohnung Drescher|ap|||Schulstraße 8|36419||1nu|1x8|mo
+Ferienwohnung Galerieblick|ap||||||1nd|1x7|mo
+Ferienwohnung Kirchturmblick|ap|||Papiermühlenweg 10|36419||1os|1xg|mo
+Ferienwohnung Riemer|ap|||Sankt-Ursula-Straße 11|36419||1kj|1qz|mo
+Ferienwohnung Seeleshof|ap|||Kettener Straße 60|36419||17a|1of|mo
+Ferienwohnungen am Dorfbrunnen|ap|||Hauptstraße 25|36419||1eh|1rb|mo
+Gästewohnung Zur Handwerkervorstadt|ap||||||1o4|1xl|mo
+Hüttenchalets Rhön|ch||||||1ax|1qn|mo
+Pension Alpakawiese Rhön|ap|||Auf der Gröbe 9|36419||1tk|226|mo
+Stadt Apartement Geisa|ap|||Alleestraße 6|36419||1n1|1wu|mo
+Stadtappartement Geisa|x|||Alleestraße 6|36419||||m|1
+Wassermannshof|ap|||6|36419||13o|1fy|mo
+Wohnung am Wald|ap|||Im Brückental 32|36419||1dv|1ta|mo

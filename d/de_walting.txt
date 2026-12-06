@@ -1,0 +1,15 @@
+@de_walting|48.7|11.1|de|Walting
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus Fischerwirt|mh|||Martinstraße 5|85137||1j2|1cf|o
+Gästehaus Osiander|mh|||Sandweg 11|85137||1fi|18q|o
+Haus Biber|mh|||Schulweg 3|85137||1qt|1wg|o
+Hüttenlager Pfünz|ah||||||1i2|197|o
+Jugendhaus Schloss Pfünz|ah|||Waltinger Straße 3|85137||1go|1a9|o
+Landgasthof Hotel Zum Alten Wirt|mh|||St-Marien-Straße 4|85137||1q6|1xa|o
+Ferienwohnung "Haus Panorama"|ap|||Gartenstraße 21|85137||||m|1
+Ferienwohnung Erika Eder|ap||||||1rx|1s4|mo
+Ferienwohnung Kunert|ap||||||1nn|1jl|mo
+Ferienwohnung Otto und Brigitte Pfaller|ap|4||Almosmühlstraße 14|85137||1ix|1bc|mo
+Ferienwohnung Schneider|ap||||||1nx|1jc|mo
+Ferienwohnung Tratz|ap||||||1n7|1iq|mo
+Mein Herzenshaus im Altmühltal|ap|||Martinstraße 4|85137||||m|1

@@ -1,0 +1,11 @@
+@de_rheinau|48.5|7.7|de|Rheinau
+Landgasthof Ratz|h|3|28|Ziegelhof 3|77866||1jb|25t|o
+RHE Hotel Rheinau|h||21|Im Bahnwörtel 15|77866||1cs|1sd|o
+Gasthaus zum Waldhorn|mh|||Bahnhofstraße 18|77866||1bf|1un|o
+Hotel La Provence|h|||Hanauer Straße 1|77866||14u|1ib|o
+Hotel Restaurant Napoleon|h|||Hauptstraße 210|77866||16x|1rc|o
+Ferienhaus Im Birkenweg|ch|||Birkenweg 2|77866||xi|1ho|mo
+Ferienwohnung Haus Lara|ap|||Dorfstraße 10|77866||1ko|23w|mo
+Ferienwohnung Karin Bayer|ap||||||15k|1sv|mo
+Monteurzimmer Rheinau|ch|||Dorfstraße 123|77866||1lt|225|mo
+Radler-Ferienwohnung Hartmann|ap|||Mühlenstraße 28|77866||1e1|1v0|mo

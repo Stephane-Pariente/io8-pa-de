@@ -1,0 +1,4 @@
+@de_gangkofen|48.3|12.4|de|Gangkofen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienhof Eggensberger|pe|||Holzhäuseln 1|84140|||||1
+Ferienhof Wiesbach|mh|||1|84140||1e2|11h|o

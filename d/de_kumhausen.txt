@@ -1,0 +1,6 @@
+@de_kumhausen|48.3|12.0|de|Kumhausen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Landgasthof-Hotel Hachelstuhl|pe||33|Kramerstaße 2|84036||1cp|17t|o
+Asylunterkunft|mh||||||1g1|1fn|o
+Landgasthof Hahn|mh||||||1ep|10t|o
+Zimmervermietung Thaler|x|||Oberfimbach 27|84036||||m|1

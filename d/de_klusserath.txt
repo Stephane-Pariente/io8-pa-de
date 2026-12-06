@@ -1,0 +1,7 @@
+@de_klusserath|49.7|6.7|de|Klüsserath
+Ferienweingut Scholtes-Welter|mh||4|Hauptstraße 168|54340||14d|182|o
+Ferienweingut Herres|mh|||Hauptstraße 117|54340||14d|17c|o
+Pension Hildegard Lex|mh|||Mittelstraße 5|54340||13n|150|o
+Appartement touristique (nom non renseigné)|ap||||||1da|su|mo
+Chalet (nom non renseigné)|ch||||||14e|14h|mo
+Ferienweingut Berweiler|ch|||Mittelstraße 109|54340||148|19e|mo

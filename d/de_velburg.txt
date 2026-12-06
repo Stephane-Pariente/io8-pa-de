@@ -1,0 +1,8 @@
+@de_velburg|49.1|11.5|de|Velburg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Brauerei Gutshof Winkler|h|||Sankt-Martin-Straße 6|92355||126|zs|o
+Hotel zum Löwen|h|||Stadtplatz 11|92355||110|1bh|o
+Hotel-Gasthof "Zur Post"|h|||Parsberger Straße 2|92355||10q|1bm||1
+Campingplatz am Hauenstein|cp|||Seestraße 9-11|92355||||m|1
+Ferienwohnung Götz|ap|||Alte Seubersdorfer Straße 20|92355||||m|1
+Landhaus Finest Haus Weickenhof|ap|||Unterweickenhof 11|92355||||m|1

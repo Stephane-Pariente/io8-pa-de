@@ -1,0 +1,11 @@
+@de_ebern|49.9|10.6|de|Ebern
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Frankenstuben|h||||||1h6|1i8|o
+Gästehaus Glaubenstein|mh||||||1id|1ho|o
+Landhotel zur Alten Kaserne / Gasthaus Zum Stadl|h|||Im Frauengrund 3|96106||1hy|1ct|o
+Pension Bauer|mh||||||1hu|1j4|o
+Pension Forster|mh|||Kapellenstraße 12|96106||1id|1hz|o
+bei Peppo|mh|||Sandhof 1|96106||1hk|1fl|o
+Feriendomizil Villa Bomama|x|||Kellerhausstr. 10|96106||||m|1
+Ferienwohnung "Nebenan"|x|||Schönhengststraße 11|96106||||m|1
+Ferienwohnungen Bei Peppo|x|||Sandhof 1|96106||||m|1

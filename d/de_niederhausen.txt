@@ -1,0 +1,3 @@
+@de_niederhausen|49.7|7.6|de|Niederhausen
+Alte Schule|mh|||Kirchgasse 2|55585||sf|1ev|o
+Weingut Franzmann Gästehaus|ah|||Winzerstraße 22|55585||sn|1ej|o

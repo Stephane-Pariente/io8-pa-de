@@ -1,0 +1,68 @@
+@de_magdeburg|51.9|11.4|de|Magdeburg
+ACHAT Hotel Magdeburg|h||243|Hansapark 2|39116||1kj|1h7|o
+Hotel Ratswaage|h|4|174|Ratswaageplatz 1-4|39104||1sv|1ue|o
+B&B HOTEL Magdeburg-City|h||113|Otto-von-Guericke-Straße 34|39104||1qs|1rl|o
+sleep & go|h|3|45|Rogätzer Straße 5a|||1vl|1yd|o
+Hotel ElbRivera|h|3|35|Alt Prester 102|39114||1k1|24j|o
+MDG Hotel|mo||32|August-Bebel-Damm 56|39126||2dm|23k|o
+Hotel Ottersleben|h||29|Magdeburger Straße 27|39116||1h2|1bk|o
+MDS Hotel|h||21|Reinhard-Mannesmann-Weg 6|39116||1ee|1f0|o
+Zum Lindenweiler|h||20|Vogelbreite 27|39110||1u9|1fg|o
+Hotel am Ring|h||14|Fermersleber Weg 71|39112||1lq|1lw|o
+Pension Lincke|mh||10|Berliner Chaussee 175|39114||1sp|29i|o
+Reform Pension Magdeburg|mh||10|Otto-Baer-Straße 2|39118||1gp|1nm|o
+Pension Am Birkenweiler|mh||6|Süplinger Weg 52|39128||20m|1oy|o
+Zur alten Schmiede|mh||4|Am Teich 1|39130||1zn|1ac|o
+Alte Wache|mh|||Brandenburger Straße 2|39104||1sf|1rv|o
+Best Western Hotel Geheimer Rat|h|4||Goethestraße 38|39108||1sq|1mg|o
+City-Pension Magdeburg|mh||||||1m2|1s5|o
+CityHotel Magdeburg|h|3||Konrad-Adenauer-Platz 1|39104||1s4|1qe|o
+Classik Hotel Magdeburg|h|||Leipziger Chaussee 141|39120||1aj|1o2|o
+DJH Jugendherberge Magdeburg|ah|||Leiterstraße 10|39104||1re|1si|o
+Das ELB|h|||Seilerweg 19|39114||1m6|1z8|o
+Garni Hotel Eastside|h|||Zur Muttereiche 2|39114||1ti|2f2|o
+Gasthaus Kelly|mh|||Breite Straße 11|39114||1g8|2gk|o
+Golden Pearl Hotel & Restaurant|h|||Otto-von-Guericke-Straße 56a|39104||1ph|1r9|o
+Herrenkrug Parkhotel|h|||Herrenkrug 3|39114||1yg|25i|o
+Hotel City Inn|h|||Carnotstraße 5|39120||1eg|1q5|o
+Hotel Deutsches Haus und Restaurant Olympia|h|||Halberstädter Chaussee 123|39116||1j4|1cl|o
+Hotel Magdeburg City Center by Leonardo Hotels|h|||Bahnhofstraße 69|39104||1rp|1ra|o
+Hotel Medaillon|h|||Braunschweiger Straße 8|39112||1na|1kk|o
+Hotel Merkur|h|||Kometenweg 69|39118||1ep|1n5|o
+Hotel Olymp|h|||Dorfplatz 10|39122||159|1u9|o
+Hotel Residenz Joop|h|4||Jean-Burger-Straße 16|39112||1nq|1pu|o
+Hotel Stadtfeld|h|||Maxim-Gorki-Straße 31/37|39108||1s7|1nu|o
+Hotel am Flugplatz|mh|||Ottersleber Chaussee 95|39120||1dm|1pb|o
+Ibis Styles|h|||Julius-Bremer-Straße 15|39104||1sv|1t2|o
+Internationales Jugendbegegnungszentrum|ah|||Am Mittellandkanal 5|39126||2j0|1yg|o
+Löwenhof|h|||Halberstädter Chaussee 19|39116||1g8|1aj|o
+Maritim Hotel|h|4||Otto-von-Guericke-Straße 87|39104||1rp|1sg|o
+Mercure Hotel Plaza|h|||Halberstädter Straße 146-150|39112||1m1|1iq|o
+Motel One|h|||Domplatz 5|39104||1qt|1tr|o
+Pension "Am Krug"|mo|||Krugstraße 8|39126||26v|20k|o
+Pension "Zum Engel"|mh|||Leipziger Chaussee 139|39120||1as|1o0|o
+Pension Albergo|mh|||Lübecker Straße 124|39124||1y3|1uf|o
+Pension Am Walmberg|mh||||||1l9|1h9|o
+Pension Bethge|mh|||Ehlegrund 11|39114||1t7|2ge|o
+Pension Fries|mh|||Zur Muttereiche 1|39114||1tf|2en|o
+Pension Lara|h|||Werner-von-Siemens-Ring 16a|39116||1ep|1eu|o
+Pension Lerchenwuhne|mh|||Lerchenwuhne 189|39128||21v|1nm|o
+Pension Sara|h||||||1ek|1mm|o
+Pension Zur Gilde|mh||||||1lg|1h5|o
+Premier Inn|h||||||1rl|1sx|o
+Privatzimmer MOHR (B&B)|mh|||Rosenweg 1|39120||1hi|1qk|o
+Roatel Magdeburg (A2)|h|||Glindenberger Weg 5|39126||2eb|238|o
+Roncalli-Haus|h|||Max-Josef-Metzger-Straße 12|39104||1qz|1s5|o
+Sudenburger Hof|h|||Wolfenbütteler Straße 67|39112||1no|1jj|o
+Villa Fermersleben|mh||||||1h2|1zf|o
+Wehrturm hinter der Auffahrt Möllenvogtei|mh|||Fürstenwall 3a|39104||1q6|1tk|o
+artHOTEL Magdeburg|h||||||1r2|1sz|o
+Ferienwohnung Kunterbunt|ap||4|Halberstädter Chaussee 66|39116||1j9|1d7|mo
+FeWo Wiese|ap||2|Olvenstedter Graseweg 15|39128||1zs|1oq|mo
+Forsthaus 51|ap|||Forsthausstraße 51|39126||25d|21j|mo
+Glow Apartment|ap|||Lübecker Straße 23A|39124||1za|1tk|mo
+L&C-Elbresidenzen & Suites|ap|||Coquistraße 19|39104||1ll|1tn|mo
+N-City Apartment|ap|||Zielitzer Straße 5|39124||20a|1tr|mo
+Pension "Im Gang"|ap|||Forsthausstraße 44|39126||25o|21j|mo
+Pension Lüder|ap||||||1kx|24c|mo
+Sahneröschen|ap|||Schönebecker Straße 1a|39104||1n5|1s7|mo

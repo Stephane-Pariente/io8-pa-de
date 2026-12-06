@@ -1,0 +1,29 @@
+@de_badpeterstalgriesbach|48.3|8.0|de|Bad Peterstal-Griesbach
+Gasthaus Linde Löcherberg|mh||3||||10a|1d4|o
+Adlerbad|h|||Kniebisstraße 55|77740||16g|1ui|o
+Café Räpple|h|||Renchtalstraße 1|77740||zu|1l6|o
+Das Bad Peterstal|h|||Schwarzwaldstraße 40|77740||10x|1n5|o
+Döttelbacher Mühle|h||||||14w|1rv|o
+Faißt|h|||Am Ackerköpfle 1|77740||15d|1sc|o
+Ferienhotel Faißt|h|||Am Eckenacker 5|77740||ym|1id|o
+Gasthaus Rose|h|||Schwarzwaldstraße 39|77740||10p|1mv|o
+Gasthaus Schützen|h|||Renchtalstraße 21|77740||zi|1kb|o
+Herbstwasen|mh|||Wilde Rench 68|77740||1ch|1y7|o
+Hotel Dollenberg|h|5||Dollenberg 3|77740||17n|1xp|o
+Hotel Hirsch|h|3||Insel 1|77740||zr|1kd|o
+Hotel Hubertus|h|||Insel 3|77740||zq|1ki|o
+Hotel Schauinsland|h||||||zy|1is|o
+Hotel St. Anna|h||||||168|1v1|o
+Kimmig|h|3||Kniebisstraße 57|77740||16f|1un|o
+Martinshof|mh|||Breitenberg 7a|77740||19b|1qk|o
+Zuflucht|h|3||1|72250||1hf|1vu|o
+zum Breitenberg|h|||Breitenberg 9|77740||19r|1ps|o
+Appartement touristique (nom non renseigné)|ap||||||18d|1nx|mo
+Hexenhäuschen|ch|||Wilde Rench 64|77740||1bm|1yj|mo
+Hoferperterhof|ap||||||xr|1op|mo
+Löcherhansenhof|ap|4||Breitsodstraße 11|77740||x8|1cn|mo
+Maison d'hôtes (nom non renseigné)|mh|||Breitenberg 8|77740||19m|1q3|mo
+Paradies|ap|5|||||zh|1tp|mo
+Schafberg|ap||||||16u|1rh|mo
+Schwarzwald Chalet - Wilde Rench|ap||||||18a|1vx|mo
+Spinnertonihof|ap||||||z8|1fk|mo

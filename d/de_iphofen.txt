@@ -1,0 +1,23 @@
+@de_iphofen|49.5|10.1|de|Iphofen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Das kleine Hotel|h|||Geräthengasse 19|97346||1kt|18t|o
+Das kleine Hotel Iphofen, Iphofens kleines Secret|h|||Mainbernheimer Straße 10|97346||1k8|171|o
+Erlebnisbauernhof Stierhof|mh||||||16a|1re|o
+Gasthof Goldener Stern - Gästezimmer|pe|||Maxstraße 22|97346|||||1
+Gasthof Weißes Roß|h||||||1km|18f|o
+Goldene Krone|h|||Marktplatz 2|97346||1kx|18p|o
+Gästehaus Düring|mh||||||1mi|1g2|o
+Gästehaus Fröhlich|mh||||||1kt|18x|o
+Gästehaus Rotes Ross|mh||||||1g6|1hk|o
+Gästehaus Weinhof am Nussbaum|mh|||Hüttenheim 164|||160|16e|o
+Gästehaus Zum Kronsberg|mh|||Valentin-Arnold-Straße 8|97346||1lz|194|o
+Gästehaus in den Weinbergen|mh||||||1m6|19l|o
+Hotel Bausewein|h|||Breite Gasse 1|97346||1kq|19b|o
+Hotel Steinruck|h|||Ludwigstraße 10|97346||1kb|18g|o
+Ilmbacher Hof|mh|||Lange Gasse 34|97346||1kh|19b|o
+Weingut Weigand|mh||||||1kj|19a|o
+Zehntkeller|h|||Bahnhofstraße 12|97346||1k6|183|o
+Zum Hirschen|h|||Lange Gasse 23|97346||1kj|194|o
+FeWo Seufert|ap|||Bahnhofstraße 33|97346||1jg|18k|mo
+Ferienwohnung Kilianshof|ap|||Hüttenheimer Straße 1|97346||144|1eo|mo
+Hôtel (nom non renseigné)|h||||||1k7|19j|mo

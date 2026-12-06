@@ -1,0 +1,63 @@
+@de_radolfzellambodensee|47.6|8.8|de|Radolfzell am Bodensee
+K99|h||60|Kasernenstraße 99|78315||15q|171|o
+Gasthaus Adler|mh||30|Jägerpfad 4|78315||1cc|1hy|o
+Hotel aquaturm|h||20|Güttinger Straße 15|78315||138|1c9|o
+Amelie CHEZ INEZ|h||||||142|1lq|o
+Gaestehaus Deggelmann|mh|3|||||13t|1jg|o
+Gasthof Seerose|h||||||12x|18g|o
+Gästehaus Alfred und Gertrud Jäckle|mh|3|||||13w|1md|o
+Gästehaus Diana|mh||||||16p|11e|o
+Haus Schmetterling|mh|3|||||130|1k7|o
+Hotel ArtVilla am See|h|||Rebsteig 2/2|78315||10w|1fe|o
+Hotel Christine|h|||Strandbadstraße 62|78315||11q|1fj|o
+Hotel Garni Iris am See|h|3||Rebsteig 2|78315||10w|1fa|o
+Hotel Kapelle|h|||Zur Kapelle 4|78315||14q|1l7|o
+Hotel Kreuz|h||||||122|1bk|o
+Hotel Sternen|h||||||16f|114|o
+Hotel am Stadtgarten|h||||||127|1bn|o
+Landgasthaus Adler|mh|||Bodanrückstraße 18|78315||1ci|1rd|o
+Mögginger Adler|h|||Liggeringer Straße 7|78315||1a7|1kh|o
+Naturfreundehaus Bodensee|h|||Radolfzeller Straße 1|78315||10w|1nk|o
+Naturfreundehaus Radolfzell|ah|||Karl-Wolf-Straße 19|78315||125|17o|o
+Pension Edeltraud|mo||||||11w|1f7|o
+Pension Seemuschel|mh||||||12x|1kd|o
+Petra|h|||Hermann-Sernatinger-Straße 2|78315||116|1fd|o
+Radhotel + Einkehr am Gleis|h|||Unterdorfstraße 24|78315||12s|1ka|o
+Zur Schmiede / Altes Zollamt|h|||Friedrich-Werber-Straße 24|78315||125|1a2|o
+Zur Schmiede HOTEL GARNI|h|3||Friedrich-Werber-Straße 22|78315||124|1a6|o
+bora HotSpaResort|h|||Karl-Wolf-Straße 35|78315||12b|16z|o
+Bauernhof Blum|ch||||||11s|1oa|mo
+Braun|ap||||||168|1aj|mo
+Dürrenhof|ap|||Dürrenhof 1|78315||18l|1q4|mo
+Ferienwohnung Anni Wernicke|ap||||||142|1l9|mo
+Ferienwohnung Barbara Greulich|ap||||||13b|1jq|mo
+Ferienwohnung Denzel|ap||||||14c|1ks|mo
+Ferienwohnung Frank|ap||||||147|1lv|mo
+Ferienwohnung Fuchs|ap||||||14e|1jb|mo
+Ferienwohnung Gnadensee|ap||||||144|1j8|mo
+Ferienwohnung Gottfried und Edeltraud Blum|ap||||||13t|1j9|mo
+Ferienwohnung Heidi Hennemann|ap|3|||||14q|1jw|mo
+Ferienwohnung Ingrid Pokorski|ap||||||13z|1m6|mo
+Ferienwohnung Irmtraud Häßler|ap||||||14s|1jx|mo
+Ferienwohnung Jentsch|ap||||||13w|1jf|mo
+Ferienwohnung Karl Manns|ap||||||135|1kp|mo
+Ferienwohnung Kleeblatt|ap||||||13d|1k3|mo
+Ferienwohnung Kohmann|ap||||||13w|1kt|mo
+Ferienwohnung Lisa Banzer|ap||||||13t|1ku|mo
+Ferienwohnung Margret Fecht-Nischak|ap||||||13s|1k0|mo
+Ferienwohnung Melanie Bohl|ap||||||146|1lr|mo
+Ferienwohnung Mühlbach|ap||||||13u|1lf|mo
+Ferienwohnung Petra Wacker|ap||||||144|1lb|mo
+Ferienwohnung Ruth Schmidt|ap||||||13p|1mq|mo
+Ferienwohnung Schauber|ap|3|||||14j|1jh|mo
+Ferienwohnung Schmidt|ap||||||13z|1jr|mo
+Ferienwohnung Sigrid Roth|ap||||||14f|1me|mo
+Ferienwohnung Sylvia Matern|ap||||||14m|1k5|mo
+Ferienwohnung Ziegenbein|ap||||||14b|1jo|mo
+Ferienwohnungen Bachblick|ap||||||13u|1lj|mo
+Ferienwohnungen Haus Mettnau|ap|||Mettnaustraße 33|78315||10x|1f4|mo
+Ferienwohnungen Seestern|ap|4||Häuslegarten 1|78315||112|1fk|mo
+Gästehaus am Bodensee Rolf Oßwald|ch||||||13z|1jc|mo
+Haus Seeblick|ch||||||140|1ma|mo
+Privatzimmer Ilse u. Thomas Rombach|ch||||||12z|1kd|mo
+Vogthaus Güttingen|ap|||Zur Schmiede 2|78315||1bw|1hk|mo

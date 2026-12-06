@@ -1,0 +1,10 @@
+@de_elsteraue|50.9|12.0|de|Elsteraue
+Hotel & Gasthof Draschwitz|h|||Zeitzer Straße 112|06729||1iw|1dd|o
+Hotel Elsterblick|h|||Grenzstraße 18|06729||189|1b8|o
+Landpension Nißma|mh|||Friedensburgstraße 4|06729||wl|25h|o
+Mühlenvilla|mh||||||1fn|1ee|o
+Pension "Zur Eiche"|mh|||Markt 14|06729||1qr|1o4|o
+Pension Draschwitz|mh|||Zeitzer Straße 91|06729||1ii|1cu|o
+Beherbergung Gebhardt|ap|||Nißmaer Hauptstraße 40|06729||x2|268|mo
+Chalet (nom non renseigné)|ch||||||1jk|1co|mo
+Zimmervermietung Oelsen|ap|||Mühlenweg 9|06729||11h|1xd|mo

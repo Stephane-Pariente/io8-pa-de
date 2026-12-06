@@ -1,0 +1,4 @@
+@de_barnstorf|52.6|8.4|de|Barnstorf
+Mühlenhof Barnstorf|h||9|Lange Straße 11|49406||uf|t7|o
+Hotel Roshop|h|||Am Markt 6|49406||uq|ti|o
+Mühlenhof|mh||||||ue|t7|o

@@ -1,0 +1,5 @@
+@de_mutterstadt|49.3|8.2|de|Mutterstadt
+Gästehaus Elisabeth|mh|||Ludwigshafener Straße 2a|67112||13i|177|o
+Hotel Ebnet|h|3||Neustadter Straße 53|67112||134|15h|o
+Hotel garni Pension Ruth|mh|||Friedensstraße 8|67112||151|175|o
+Hotel+Restaurant Jägerhof Mutterstadt|h|||An der Fohlenweide 29|67112||xw|1ab|o

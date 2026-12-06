@@ -1,0 +1,7 @@
+@de_westoverledingen|53.0|7.2|de|Westoverledingen
+Friesenhof|h|||Bahnhofstraße 10|26810||1a2|1xk|o
+Gasthof Fährhaus|mh|||Fährpad 7|26810||142|1d4|o
+Gästehaus am Deich|mh|||Friesenstraße 33|26826||196|1au|o
+Hotel-Restaurant Rotbuche|h|||Leerer Straße 10|26810||1bt|251|o
+Pension Harmonie|h||||||19c|19i|o
+Ferienwohnung Baumann|ap||2|Mühlenstraße 31|26810||v3|1zf|mo

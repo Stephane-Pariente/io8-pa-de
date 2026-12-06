@@ -1,0 +1,6 @@
+@de_kuchelmi|53.5|12.2|de|Kuchelmiß
+Haus am Schloßpark|mh||||||1fa|14n|o
+Ich weiß ein Haus am See|h|||Paradiesweg 3|||1au|rs|o
+Pension Nebeltal|mh|||Mühlenweg 2|18292||1f0|156|o
+Maison d'hôtes (nom non renseigné)|mh|||Mühlenweg 3|||1f0|155|mo
+Wasserturm Kuchelmiß|ch|||Mühlenweg 5b|18292||1fv|143|mo

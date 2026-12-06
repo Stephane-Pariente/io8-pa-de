@@ -1,0 +1,6 @@
+@de_stavenhagen|53.5|12.7|de|Stavenhagen
+Kutzbach|h|||Malchiner Straße 2|17153||1if|1lv|o
+Pribbenower Bauernstube|mh||||||1ba|1fj|o
+Radhaus|h||||||187|1ke|o
+Reuterhof|h|3||Werdohler Straße 7|17153||1g9|1ms|o
+Ferienwohnung ViaNova 14|ap|||Neue Straße 14|17153||1ic|1l3|mo

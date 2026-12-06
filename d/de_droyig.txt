@@ -1,0 +1,7 @@
+@de_droyig|50.9|11.8|de|Droyßig
+Waldpension Droyßig|mh||7|Friedensstraße 5|06722||12p|1sd|o
+Heidegrund|mh|||Droyßiger Straße 2|06721||14g|19v|o
+Bahnhofsgaststätte|ap||||||140|1qv|mo
+Ferienwohnung "Altes Bahnhäuschen" - Bahnhof Droyßig|ap|||Bahnhofsweg 8|06722||143|1qv|mo
+Ferienwohnung "Bahnhof Droyßig - Übernachten im Denkmal"|ap|||Bahnhofsweg 8|06722||142|1qq|mo
+Villa Hierschel|ap|||Schloßstraße 6|06722||141|1rf|mo

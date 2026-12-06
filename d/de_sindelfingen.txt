@@ -1,0 +1,34 @@
+@de_sindelfingen|48.5|8.8|de|Sindelfingen
+Waldhorn|h||35||||1gw|16c|o
+Waldhotel Eichholz|h|3|23|Friedrich-Ebert-Straße 40|71067||1s0|1kg|o
+City Vibes|h||17||||1mi|1j2|o
+Hotel Wettbachplatz|h||11|Grabenstraße 2|71063||1lx|1jg|o
+Abakus|h||||||1r1|1ca|o
+Ariston|h||||||1ko|1jd|o
+Bühlmeyer Living|h|||Nagoldstraße 15|71065||1l4|1ne|o
+CityHotel Sindelfingen|h|||Bahnhofstraße 37|71063||1kp|1kb|o
+Gasthof Keilbach|h|||Arthur-Gruber-Straße 4|71065||1m2|1mk|o
+Gasthof Post|mh||||||1lj|1k3|o
+Haus Sommerhof|h|||Eschenriedstraße 40|71067||1qu|1pj|o
+Holiday Inn Express|h|||Neckarstraße 44|71065||1l9|1od|o
+Hotel Berlin|h|||Berliner Platz 1|71065||1jj|1ob|o
+Hotel Erikson|h|4||Hanns-Martin-Schleyer-Straße 8|71063||1ko|1js|o
+Hotel Haus Mechthild|h|||Johann-Widmann-Straße 14|71069||1pf|195|o
+Hotel Knote|h|||Vaihinger Straße 14|71063||1lu|1l8|o
+Hotel am Klostersee|h||||||1mj|1l9|o
+Hotel am Stadtpark|h|||Vaihinger Straße 38|71065||1lx|1mc|o
+Hotel garni Zielinski|h||||||1p2|1az|o
+Krone|h||||||1qn|194|o
+Mercure Hotel Stuttgart Sindelfingen an der Messe|h|||Schwertstraße 65|71065||1kx|1un|o
+Pension Gann|mh||||||1gw|130|o
+Pension Ingrid|mh|||Fichtenstraße 2|||1ux|1b3|o
+Pension Strobl|mh|||Berner Straße 4|71069||1hg|10y|o
+Pension zur Margarete|mh|||Otto-Hahn-Straße 31-33|71069||1r5|1dl|o
+Spark by Hilton Stuttgart Sindelfingen|h|||Riedmühlestraße 18-20|71063||1l4|1iq|o
+Stuttgart Marriott Hotel Sindelfingen|h|||Mahdentalstraße 68|71065||1lf|1pk|o
+Terminal One Hotel|h|||Am Hirnach 2|||1jd|1l9|o
+Tulip Inn|h|||Waldenbucher Straße 84|71065||1iz|1ov|o
+the niu Star|h|3||Neckarstraße 38|71065||1l4|1ny|o
+Appartement touristique (nom non renseigné)|ap||||||1mg|1kd|mo
+Hôtel (nom non renseigné)|h|||Neckarstraße 46|71065||1lb|1oh|mo
+Pension Belina|ap|||Lützelwiesenstraße 11|71063||1mp|1in|mo

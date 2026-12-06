@@ -1,0 +1,64 @@
+@de_meien|51.0|13.3|de|Meißen
+Siebeneichen|h||63|Wilsdruffer Straße 35|01662||160|1cm|o
+Goldener Löwe|h|4|36|Heinrichsplatz 6|01662||19c|1br|o
+Knorre|h|3|23|Elbtalstraße 3|01662||1cm|1aa|o
+Schwerter Schankhaus & Hotel|h|3|11|Markt 6|01662||198|1bd|o
+Manu|mh||8|Talstraße 5|01662||17s|1af|o
+Alte Klavierfabrik|h|||Ferdinandstraße 2|01662||1a5|1hm|o
+Altstadt Herberge|mh|||Baderberg 8|||19r|1bq|o
+Am Markt Residenz|h|3||An der Frauenkirche 1|01662||195|1ba|o
+Am Weinberg|mh|||Oberspaarer Straße 36|01662||169|1jo|o
+An der Porzellan-Manufaktur|mh||||||17n|1al|o
+Anja Heil|mh|||Leipziger Straße 8|01662||19m|1bz|o
+Burgkeller|h|4||Domplatz 11|01662||1a2|1b8|o
+Burkhardt|mh|||Neugasse 29|01662||188|1b8|o
+Domherrenhof|h|||Freiheit 10|01662||192|1at|o
+Domplatz Residenz|h|||Domplatz 6|01662||1a3|1bj|o
+Dorint Parkhotel Meißen|h|||Hafenstraße 27|01662||1ao|1d2|o
+Elbdamm|h||||||167|1ec|o
+Fährhaus Meißen|h||||||1ah|1da|o
+Gaststätte Winkelkrug|mh|||Schloßberg 13|01662||19v|1bk|o
+Goldenes Fass Meissen|h|||Vorbrücker Straße 1|01662||1a7|1dz|o
+Gästehaus Märker|mh|||Nossener Straße 26|01662||19d|19m|o
+Gästehaus Wittig|mh|||Meisastraße 26|01662||1a0|1aj|o
+Göckert|mh|||Bohnitzscher Straße 12|01662||1d9|1iz|o
+Herberge 39|mh|||Leipziger Straße 48|01662||1av|1bc|o
+Hotel Schlossberg|h|||Theaterplatz 13|01662||19v|1bq|o
+Hotel und Schankwirtschaft Burgblick|h||||||16k|1ae|o
+Landhaus Nassau|h|3||Nassauweg 1|01662||1bo|1oi|o
+Meissen|mh|||Ratsweinberg 4a|01662||19p|1dl|o
+Meissen|mh|||Nossener Straße 10|01662||19o|1a8|o
+Orange|ah|||Siebeneichener Straße 34|01662||16l|1e1|o
+Pension 22|mh|||Neugasse 22|01662||18e|1bc|o
+Pension am Markt 8|mh|||Markt 8|01662||19a|1b9|o
+Rebenhaus Meissen|mh|||Plossenweg 4|01662||18e|1cp|o
+Ross|h|||Großenhainer Straße 9|01662||19h|1ek|o
+Schweizerhaus|h|||Rauhentalstraße 1|01662||17o|19o|o
+Triebischtal|mh|||Talstraße 60|01662||15y|183|o
+Weinterassen Kämpfe|mh|||Elbtalstraße 28|01662||1dm|191|o
+Zimmervermietung Familie Kupke|mh|||Dammweg 8|01662||1b5|1cx|o
+Kunstvoll - Apartment beim Lutherplatz|ap||4|Zaschendorfer Straße 5|01662||18o|1f7|mo
+Weis|ap||4|Gartenstraße 27|01662||1aj|1gv|mo
+Mey|ap||3|Siebeneichener Straße 42|01662||16a|1ea|mo
+Meissen Apartments|ap||2|Lutherplatz 7|01662||18n|1fe|mo
+4 Jahreszeiten|ap|||Neugasse 2|01662||18w|1br|mo
+Altstadtidyll|ap|||Gerbergasse 4|01662||19g|1cb|mo
+Am Triebischbrunnen|ap|||Uferstraße 4|01662||19b|1cr|mo
+Appartement touristique (nom non renseigné)|ap|||Jahnastraße 24|01662||19n|181|mo
+Cöllner Viertel|ch|||Dresdner Straße 20|01662||18p|1eq|mo
+Ferienhof Gräfe|ap|||Neuzaschendorf 6|01662||165|1o1|mo
+Ferienwohnung Strohbach|ap|||Neuzaschendorf 12|01662||16c|1o3|mo
+Ferienwohnung Struppi|ap|||Heinrich-Heine-Straße 42|01662||16h|1mp|mo
+Ferienwohnung am Fleischertor|ap|||Roßmarkt 6|01662||18z|1bo|mo
+Ferienwohnungen Striegler|ap|||Neumarkt 8|01662||185|1bp|mo
+Ferienwohung 1|ap|||Fleischergasse 4|01662||194|1bi|mo
+Ferienwohung 2|ap|||Fleischergasse 4|01662||194|1bi|mo
+Fewo Claus|ap|||Wettinstraße 3|01662||183|1b7|mo
+Freiheit 5|ch|||Freiheit 5|01662||19m|1ax|mo
+Gästezimmer Gewölbekeller Meissen|ap|||Rosa-Luxemburg-Straße 23|01662||1ab|1g7|mo
+Haus Stadtgrün|ch|||Etzlerstraße 18|01662||139|18b|mo
+Jahnaischer Hof|ap|||Freiheit 1|01662||19r|1at|mo
+Romantisches Winzerhaus|ap|||Rote Gasse 16|01662||16o|1gn|mo
+Stadthaus Rosengasse|ap|||Rosengasse 6|01662||18v|1b0|mo
+Weingut Schwarz|ap||||||165|1h4|mo
+Zimmervermietung Leipner|ap|||Meisastraße 23|01662||1a1|1al|mo

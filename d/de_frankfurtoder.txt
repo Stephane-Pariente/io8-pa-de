@@ -1,0 +1,27 @@
+@de_frankfurtoder|52.1|14.3|de|Frankfurt (Oder)
+B&B Hotel Frankfurt/Oder|h||91|Dresdener Platz 1|15232||1tu|1vh|o
+Hotel Zur Alten Oder - Frankfurt (Oder)|h|3|29|Fischerstraße 32|15230||1t4|1yu|o
+Landhotel Pagram|h||14|Bodenreform 21|15234||1qq|189|o
+Altberesinchen|h|||Leipziger Straße 38|15232||1t1|1t7|o
+Bikerzimmer|mh|||Kliestower Straße 61|15234||22j|1tg|o
+City Park Hotel|h|3||Lindenstraße 12|15230||1uf|1xz|o
+City Residence Hotel Frankfurt-Oder|h|||Bahnhofstraße 11|15230||1u7|1wg|o
+Gasthaus & Hotel Grünhof|h|||August-Bebel-Straße 54|15234||1wi|1k5|o
+Gasthaus Kliestow|mh||||||23b|1m3|o
+Gasthof "Goldener Hahn"|h|||Marie-Curie-Straße 10|15236||1nn|1eq|o
+Hotel Pension Senftleben|mh||||||1vo|1mr|o
+Hotel Polonia|h|3||Leipziger Straße 178|15232||1tk|1u1|o
+Hotel am Schloss|h|||Berliner Straße 48|15234||23g|1cd|o
+Landhof Rosengarten|mh||||||1sx|1bu|o
+Oderblick|h|||Ziegelstraße 19|15230||1y2|1xx|o
+Palais am Kleistpark|h||||||1ve|1tv|o
+Pension Am Kleistpark|mh|||Humboldtstraße 14|15230||1w2|1tl|o
+Pension Leu|mh|||Neubauernweg 5|15236||1my|1g3|o
+Pension Nethe|h||||||1p6|1uh|o
+Pension Stadt Frankfurt|mh|||Am Winterhafen 2|15234||1zo|1wn|o
+Auberge de jeunesse (nom non renseigné)|ah|||Am Helenesee 1a|||1e2|1md|mo
+Bungalowsiedlung|ch||||||1cw|1nk|mo
+Chalet (nom non renseigné)|ch||||||1cp|1l0|mo
+Ferienhaus Reimer|ch|||Burgwallstraße 3B|15236||1ga|1wi|mo
+Ferienwohnung Frankfurt (Oder) am Park im Zentrum|ap|||Walter-Korsing-Straße 33|15230||1t5|1yr|mo
+Kossätenhof|ap|||An den Teichen 16|15236||1gn|1xx|mo

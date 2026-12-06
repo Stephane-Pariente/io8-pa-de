@@ -1,0 +1,6 @@
+@de_everswinkel|51.7|7.7|de|Everswinkel
+Landhaus Bisping|h||14|St.-Agatha-Platz 8|48351||1n7|ue|o
+Gasthof Everswinkel|h|||Vitusstraße 10|48351||1qh|14f|o
+Gästehaus Diepenbrock|mh|||Vitusstraße 7|48351||1qk|14l|o
+Sauwohlfühlhof Winkelkötter|mh||||||1iy|106|o
+Hof König|ap|||Wieningen 1|48351||1ou|1av|mo

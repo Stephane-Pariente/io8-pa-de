@@ -1,0 +1,7 @@
+@de_weilmunster|50.2|8.2|de|Weilmünster
+Landhaus Einhaus|h||12|1|35789||1xr|1hh|o
+DJH Jugendherberge Grävenwiesbach|ah||||||1hy|216|o
+Gasthaus Zum Iserbachtal|mh|||Bornstraße 3|35789||1q4|1r5|o
+Fachwerkhof|ap|3||Erlenbachweg 3|35789||1sn|yc|mo
+Ferienwohnung "Bei Beichert's"|ap|3||Oberstraße 13|35789||1io|115|mo
+Ferienwohnung "Bei Beichert's"|ap|||Auweg 3|35789||1j1|12c|mo

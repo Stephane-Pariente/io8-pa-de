@@ -1,0 +1,7 @@
+@de_wardenburg|52.9|8.0|de|Wardenburg
+Hof Oberlethe|mh|||Wardenburger Straße 24|26203||1av|1c8|o
+Hotel Wardenburger Hof|h|3||Oldenburger Straße 255|26203||18l|1j2|o
+Hotel zum Tüdick|h|||Oldenburger Straße 576|26203||y4|1jm|o
+Ferienwohnung E. Muhle|ap|||Swarten Pool 3|26203||z3|19e|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ammerländer Straße 1|26203||1be|19o|mo
+Sophienhof Ferienwohnungen|ap|||Wassermühlenweg 73|26203||175|17w|mo

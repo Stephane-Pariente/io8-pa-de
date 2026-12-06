@@ -1,0 +1,5 @@
+@de_zschopau|50.6|12.9|de|Zschopau
+Jagdschänke|mh|||Scharfensteiner Straße 1|09405||yy|187|o
+Schönstein|mh|||Neumarkt 1|09405||14x|1aw|o
+Ferienwohnung Hohndorf|ap|||Hohndorfer Berg 1|09434||y4|1i8|mo
+Golf.intersaxonia|ap|||Thumer Straße 430d|09405||13m|16o|mo

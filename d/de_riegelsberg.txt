@@ -1,0 +1,6 @@
+@de_riegelsberg|49.1|6.8|de|Riegelsberg
+Hotel Wunsch|h|||Rathausstraße 49|66292||1jj|123|o
+Hotel-Restaurant Haus Gabriel|h|||Saarbrücker Straße 140|66292||1ly|13l|o
+Casa Silvia|ap|||Köllner Straße 24a|66292||1iq|yy|mo
+Chris’s parents|ap|||Elbinger Straße 11|66292||1i9|zm|mo
+Ferienwohnung "Haus Anja"|ap|||Herchenbacher Straße 15|66292||1pz|wu|mo

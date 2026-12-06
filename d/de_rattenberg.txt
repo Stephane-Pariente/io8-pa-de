@@ -1,0 +1,10 @@
+@de_rattenberg|48.9|12.6|de|Rattenberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Posthotel Rattenberg ****|h|4|49|Dorfplatz 2|94371||1fu|15z|o
+Gasthof Wieswirt|pe|||Wies 18|94371|||||1
+Gasthof-Hotel Dilger|h|||Maierhof 1|94371||1ds|188||1
+Hotel-Gasthof Dilger|h|||Engelsdorf 2|94371||1ds|188||1
+Wirtshaus in Neurandsberg|h|||Neurandsberg 25|94371||1iw|18g|o
+FeWos Pongratz|ap|||Untergschwandt 20|94371||||m|1
+Ferienhof Santl / Six|ap|||Hauptstraße 11|94371||||m|1
+Naturcampingplatz Perlbach|cp|||Unterholzen 7|94371||1dr|15n|m|1

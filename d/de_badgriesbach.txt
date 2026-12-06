@@ -1,0 +1,4 @@
+@de_badgriesbach|0|0|de|Bad Griesbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gesundheitshotel Summerhof***|h|3||Thermalbadstr. 6|94086|||||1
+Apartment Donau|ap|||Aunhamer Weg 50 a|94086||||m|1

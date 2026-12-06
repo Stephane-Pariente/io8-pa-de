@@ -1,0 +1,8 @@
+@de_kalbemilde|52.5|11.1|de|Kalbe (Milde)
+Hotel Ratsstuben Kalbe|h|||Rathausstraße 2|39624||16d|28n|o
+Landhotel "Zum Pottkuchen"|h|||Marktstraße 9|39624||15x|28e|o
+Maison d'hôtes (nom non renseigné)|mh||5|Dorfstraße 31|39624||1ko|1h3|mo
+Appartement touristique (nom non renseigné)|ap|||Dorfstraße 30|39624||1kq|1gx|mo
+Erlebnishaus Altmark|ch|||Dorfstraße 28|39624||1kr|1go|mo
+Ferienhof Bühne|ap|||12|39624||1gz|1wr|mo
+Schweriner Kuhstall|ch||||||xq|20y|mo

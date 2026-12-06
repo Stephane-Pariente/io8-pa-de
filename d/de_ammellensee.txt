@@ -1,0 +1,15 @@
+@de_ammellensee|52.0|13.2|de|Am Mellensee
+Pension Petersohn|mh||12|Alte Neuendorfer Straße 1|15838||16x|1lb|o
+Märkischer Landmann|h||10|Neuendorfer Straße 38a|15838||121|1a2|o
+Doris Herrmann|mh||||||14h|1ab|o
+Familie Hoffmann-Bärensprung|mh||||||12n|18m|o
+Familie Meißner|mh|||Wiesenweg 2|15838||140|18h|o
+Familie Schirmer|mh||||||12p|1a3|o
+Morada Hotel Am Mellensee|h|||Zossener Straße 76|15838||1b2|1k9|o
+Pension H&W Sperenberg|mh||||||140|19q|o
+Pension am Mellensee|mh||||||1hn|1ez|o
+St. Hildegard|mh||||||1a2|z8|o
+St. Josef|mh||||||1a1|zc|o
+Valentin|mh||||||119|1bz|o
+Zimmervermietung im Hotel Märkischer Landmann|mh||||||121|1a3|o
+Landhaus im Grünen|ap||||||zd|1el|mo

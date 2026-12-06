@@ -1,0 +1,61 @@
+@de_langenargen|47.4|9.4|de|Langenargen
+Bodensee-Pension Kleine Welt|mh|||Lindauer Straße 1|88085||1ir|13l|o
+Familienferiendorf Langenargen|h||||||1ku|10n|o
+Gasthof Dorfkrug|h|||Dorfstraße 9|88085||1ob|1c9|o
+Gästehaus Charlotte|mh||||||1ie|13i|o
+Gästehaus Seeblick|mh|||Obere Seestraße 18|88085||1if|13e|o
+Gästehaus Sonneneck|mh|||Eichendorffstraße 1|88085||1i6|14i|o
+Gästehaus Sonnenstube|mh|2||Colsmanstraße 8|88085||1lf|114|o
+Haus Janisch|mh|||Hirschweg 13|88085||1j1|13e|o
+Hirsch 1783|h|3||Ortsstraße 1|88085||1ns|1c3|o
+Hotel Im Winkel Garni|h|3||Im Winkel 9|88085||1iq|138|o
+Hotel Klett|h|||Obere Seestraße 15|88085||1ii|138|o
+Hotel Löwen|h|4||Obere Seestraße 4|88085||1il|12v|o
+Hotel Meschenmoser|h|3||Fischerstraße 3|88085||1i1|14d|o
+Hotel Restaurant Engel|h|3||Marktplatz 3|88085||1iq|12n|o
+Hotel Restaurant Karr|h|||Oberdorfer Straße 11|88085||1j0|12z|o
+Hotel Schwedi|h|3||Schwedi 1|88085||1nl|zn|o
+Hotel Seeperle|h|||Untere Seestraße 46|88085||1jw|11d|o
+Hotel Seeterrasse|h|3||Obere Seestraße 50/52|88085||1hq|147|o
+Hotel Strand-Café Lang|h|||Obere Seestraße 32|88085||1ia|13t|o
+Krone|h|||Marktplatz 10|88085||1it|12s|o
+Seehotel Amtshof|h|||Obere Seestraße 43|88085||1i3|145|o
+Seehotel Litz|h|||Obere Seestraße 11|88085||1il|133|o
+Seevital Hotel|h|4||Marktplatz 1|88085||1io|12o|o
+Appartement touristique (nom non renseigné)|ap||||||1jw|11i|mo
+Appartement touristique (nom non renseigné)|ap|||Rosenstraße 41|88085||1ls|10b|mo
+Appartementhaus Knöpfler u. Erika|ap|3||Obere Seestraße 66|88085||1hh|14n|mo
+Bella Casa|ap|||Mooser Weg 1|88085||1m3|10d|mo
+Bodensee Ferienwohnungen Reifschneider|ap|||Kiefernweg 8|88085||1mo|14f|mo
+Christine|ap||||||1jj|12f|mo
+Domizil am Naturschutzpark|ap|||Narzissenweg 4|88085||1hq|16e|mo
+FeWo Seehof|ap|||Untere Seestraße 34|88085||1jm|11i|mo
+FeWo in LA|ap|||Amthausstraße 39|88085||1j0|15b|mo
+Ferien- u. Gästehaus Wilma|ch|3|||||1jk|12k|mo
+Ferienwohnung Frick ****|ap|||Alpenblickweg 5|88085||1jm|149|mo
+Ferienwohnung Haus Alina|ap|||Hungerberg 12|88085||1ny|12r|mo
+Ferienwohnung Medek|ap|||Eugen-Kauffmann-Straße 29|88085||1ih|16j|mo
+Ferienwohnung Monninger|ap|||Wiesenweg 8|88085||1jn|14k|mo
+Ferienwohnung Oberdorf|ap|||Dahlienweg 4|88085||1nr|1cb|mo
+Ferienwohnung Strobel-Ernst|ap||||||1ii|164|mo
+Ferienwohnung Wittmann|ap||||||1jj|11m|mo
+Ferienwohnungen Haus Kübler|ap|||Fichtenweg 13|88085||1ms|13t|mo
+Fewo "Im Seepalais"|ap||||||1in|12x|mo
+Fewo Christiane|ap||||||1in|12v|mo
+Gästehaus Bellevue|ap|||Föhrenweg 21/2|88085||1n7|12x|mo
+Gästehaus Bernhard|ap|3||Untere Seestraße 20|88085||1jd|11x|mo
+Gästehaus Heinemann|ap|4||Untere Seestraße 24|88085||1jg|11t|mo
+Haus Ammann|ap|||Untere Seestraße 38|88085||1jp|11g|mo
+Haus Apfelblüte|ch|4||Ortsstraße 7|88085||1nx|1c8|mo
+Haus Heilig|ap||||||1jt|12p|mo
+Haus Kehle|ap|||Am Rosenstock 8|88085||1kj|10s|mo
+Haus Kubus|ap||||||1l4|11h|mo
+Haus Kölle|ap||||||1gz|152|mo
+Haus Malerecke|ap||||||1h9|14t|mo
+Haus Munding|ap|||von-Kiene-Straße 7|88085||1jq|121|mo
+Haus Spannagel|ap||||||1if|13n|mo
+Haus Wocher|ap|||Untere Seestraße 44|88085||1ju|11e|mo
+Kapps Ferienwohnungen|ap||||||1jl|12d|mo
+Neubauer|ap||||||1jm|11n|mo
+Residenz am See|ap||||||1hl|14b|mo
+Sieber Ferienappartements|ap|3||Untere Seestraße 28|88085||1ji|11p|mo

@@ -1,0 +1,186 @@
+@de_friedrichshafen|47.5|9.3|de|Friedrichshafen
+Ringhotel Krone|h||145|Untere Mühlbachstraße 1|88045||1ct|13b|o
+Hotel City-Krone|h|4|111|Schanzstraße 7|88045||15y|1dr|o
+Hotel Traube am See|h|4|91|Meersburger Straße 11|88048||1b7|us|o
+Hotel Knoblauch|h|4|80||||1bj|1c9|o
+Graf-Zeppelin-Jugendherberge Friedrichshafen|ah||70|Lindauer Straße 3|88046||15t|1io|o
+Seegut Zeppelin|h||62|Ziegelstraße 5/1|88048||1ay|tm|o
+Garner|h|4|53|Karlstraße 43|88045||15o|1ea|o
+Don-Bosco-Haus (Tagungshaus)|ah||19|Rotenmoos 18|88046||12s|1n8|o
+Seeadler|h||17||||16c|1cj|o
+Alpha|h||12||||1g7|1g8|o
+Hotel Heuschober|h|3|12|Allmannsweilerstraße 108|88046||1br|1kp|o
+Hotel-Garni Traube|h|1|11||||1g9|1gr|o
+Gästehaus Stock|mh||8||||1gj|ti|o
+Adler|h||||||1hp|1fw|o
+Antalya Pension|mh||||||17f|1gs|o
+CAP Rotach|mh|||Lindauer Straße 2|88046||15n|1il|o
+Capitol|mh||||||16u|1ch|o
+Central Hotel|h|||Olgastraße 64|88045||176|1bj|o
+Gasthof Rebstock|mh|||Werastraße 35|88045||16z|1a6|o
+Gerbe|h|4||Hirschlatter Straße 14|88048||1g5|1hf|o
+Gerbehof|h|4||Gerbehof 4|88048||1ff|1kt|o
+Gästehaus zur Mühle Dehm|mh||||||1bn|uk|o
+Hacienda|mh|||Am Seewald 36|88046||186|1l1|o
+Hellers Twenty Four II|h||||||1aj|18w|o
+Hellers Twenty-Four|h|3||Hauptstraße 37|88048||1h9|1g7|o
+Hey Lou Hotel Friedrichshafen|h|||Ailinger Straße 128|88046||1a3|1gd|o
+Holiday Inn Express|h|3||Allmannsweilerstraße 79|88046||1bc|1iz|o
+Hotel Löwental|h|||Adelheidstraße 22|88046||190|1k3|o
+Hotel Maier|h|||Poststraße 1-3|88048||1b7|vx|o
+Hotel Sonne|h|||Blankenrieder Straße 2|88048||1lc|1n5|o
+Hotel Waldhorn|h|||Dornierstraße 2|88048||19x|zz|o
+Hotel-Gasthof Schwanen|h|3|||||165|1dn|o
+Ibis|h|1||Am Flugplatz 72|88046||1bt|1pt|o
+Ibis styles|h|3|||||1a9|14a|o
+Island-Ponyhof 'Isenburg'|mh||||||1fn|1dn|o
+Koenigsaecker|h||||||1b6|vk|o
+Kreuz|mh||||||1cd|1ty|o
+Krone|h|||Fichtenburgstraße 10|88048||1i0|13p|o
+Landgut Apfelrose|h||||||1d7|16i|o
+Lukullum|h|3||Friedrichstraße 21|88045||16d|1az|o
+Merian|h|||Merianstraße 10|88045||16x|19x|o
+Naturfreundehaus an der Rotach|ah|||Untereschstraße 11|88046||166|1is|o
+PLAZA Hotel Buchhorner Hof|h|||Friedrichstraße 33|88045||16c|1bm|o
+PLAZA Hotel Föhr am Bodensee|h|3||Albrechtstraße 73|88045||17p|16v|o
+Seehotel Friedrichshafen|h|||Bahnhofplatz 2|88045||16d|1cd|o
+Stadthotel Kleiner Berg|h|||Moltkestraße 20|88046||16q|1fg|o
+Villa Schmid|mh||||||1a0|17e|o
+Villa Von Soden|h|||Zeppelinstraße 32|88045||16q|18k|o
+Wirtshaus Krone|h||||||1ly|1op|o
+Wurster|mh||||||16j|1hc|o
+aika seaside living hotel|h||||||15m|1eg|o
+H12|ap||6||||1gi|1gs|mo
+A40 Business-Apartments|ap||||||199|1ht|mo
+ANYTIME Apartments|ap||||||1d5|1ck|mo
+AlphaMonteurZimmer|ap||||||170|1b1|mo
+Apartment 1 an der Messe Friedrichshafen|ap||||||1bo|1ja|mo
+Apartment Fischbach|ap||||||1bb|w0|mo
+Apartment am Rohrbach|ap||||||1cc|1do|mo
+Apartments im s'Wirthaus|ap||||||15i|1e8|mo
+Apollonia Falow|ap||||||1a8|zk|mo
+Appartement Turan|ap||||||16c|1dh|mo
+Appartement touristique (nom non renseigné)|ap||||||146|1la|mo
+Appartement touristique (nom non renseigné)|ap||||||1br|wj|mo
+Bikers 12|ap||||||16n|1f8|mo
+Bio-Inn am See|ap||||||1b5|wp|mo
+Boardinghouse Friedrichshafen|ap||||||1hc|w9|mo
+BodenSEE Apartment Meckenbeuren Rehwinkel|ap||||||1eo|1rp|mo
+BodenSEE Penthouse|ap|||Katharinenstraße 17/2|88045||170|1d7|mo
+Bodensee Ferienwohnung Hartmann|ap||||||1ce|wx|mo
+Bodensee-Idylle|ap||||||18h|146|mo
+Bodenseestrand|ap||||||17t|149|mo
+Britts Ferienwohnung|ap||||||185|16u|mo
+Carli's Base Camp|ap||||||16c|1df|mo
+Carli's Bed-no-Breakfast|ap||||||16f|1d9|mo
+Casa Dieto|ap||||||18w|1jz|mo
+Casa Friedolin & Co|ap||||||1cc|1jo|mo
+Casa Sofia|ap||||||1bk|t5|mo
+Casita Amann|ap|||Sensenweg 22|88046||1bs|1j7|mo
+Charlotte|ap||||||15t|1eh|mo
+City Apartment Residence|ap||||||1bw|1bw|mo
+City-Apartment am Bodensee|ap|||Friedrichstraße 95|88045||166|1e7|mo
+Claudia 3|ap||||||1ao|19v|mo
+Claudia 4|ap||||||1cp|13d|mo
+Das Platanenhaus - Ferienwohnung am Bodensee|ap||||||187|1ji|mo
+David’s Apartment|ap||||||1en|1rz|mo
+Deutschle am Bodensee|ap||||||16g|1h0|mo
+FN City Bungalow|ch|||Wachirweg 5/1|88045||1ah|19p|mo
+FN Oak Bungalow|ch|||Wachirweg 5|88045||1ah|19n|mo
+Fairschlafen am See|ap||||||16n|1gy|mo
+Familie Anton Epple|ap||||||1e2|v1|mo
+Farbenfrohe Altbauwohnung|ap||||||18i|1jh|mo
+FeWo Aurora am Bodensee|ap||||||1g5|1cu|mo
+FeWo Graf|ap||||||1c0|1ju|mo
+Ferien Domizil TOSKANA - Gästehaus Lago|ap||||||17z|13n|mo
+Ferien Domizil Toskana - Gästehaus Toskana|ap||||||17t|14p|mo
+Ferienapartment Braun Bodensee|ap||||||1c1|1jb|mo
+Ferienhaus Jäger|ap|||Heimatstraße 44|88046||1cx|1ie|mo
+Ferienhof Haas|ap||||||1i7|1h6|mo
+Ferienwohnung "Direkt am See"|ap||||||15q|1i8|mo
+Ferienwohnung - Erhard Maurer|ap||||||1b7|1dk|mo
+Ferienwohnung Alvino|ap||||||1ch|1jl|mo
+Ferienwohnung Amann|ap||||||183|15n|mo
+Ferienwohnung Anette Koller|ap||||||18k|14b|mo
+Ferienwohnung Anna-Lena|ap||||||1b5|1cz|mo
+Ferienwohnung Bachmann|ap||||||17n|18c|mo
+Ferienwohnung Beutel|ap||||||16w|1fm|mo
+Ferienwohnung Buchenbach|ap||||||1a7|zs|mo
+Ferienwohnung Bucher|ap||||||1b9|1df|mo
+Ferienwohnung Busch|ap||||||18k|168|mo
+Ferienwohnung Cifci|ap||||||19l|1gc|mo
+Ferienwohnung City|ap||||||16d|1a2|mo
+Ferienwohnung Familie Fissl|ap||||||183|170|mo
+Ferienwohnung Fleck|ap||||||176|1b9|mo
+Ferienwohnung Kienzle|ap|||Polozker Straße 3|88045||18s|15b|mo
+Ferienwohnung Marschall|ap|||1/1|88048||1n1|1p2|mo
+Ferienwohnung Maurer|ap||||||1b0|1do|mo
+Ferienwohnung Pentzlin|ap||||||16t|1dr|mo
+Ferienwohnung Rinne|ap||||||19q|11l|mo
+Ferienwohnung Unterraderach|ap||||||1fv|13k|mo
+Ferienwohnung Weigl|ap||||||1bh|ve|mo
+Ferienwohnung am Zeppelin Hangar|ap|||Pflugweg 22|88046||1cf|1k1|mo
+Ferienwohnungen Bode|ap||||||16p|1f0|mo
+Ferienwohnungen Sarah|ap||||||171|1gq|mo
+Ferienwohnungen Wünsche|ap||||||1bi|1fo|mo
+Ferienwohnungen am Seewald|ap||||||1bu|1rj|mo
+Ferienzimmer Ellisee|ap||||||1b6|w3|mo
+Gaby´s Ferienwohnungen|ap||||||1b8|wi|mo
+Gehrenbergblick|ap||||||1g6|ua|mo
+Gästehaus Uezel|ap||||||16o|1dm|mo
+Haus Renate|ap||||||16n|1fy|mo
+Haus See- und Alpenblick|ap||||||18j|158|mo
+Haus See- und Säntisblick|ap||||||187|15s|mo
+Haus Sohl 1|ap||||||1ea|1gh|mo
+Haus am Garten|ch||||||1a1|10n|mo
+Haus am Nussbaum|ch||||||1a0|10n|mo
+Hof Köstenbach|ap||||||1eh|1a9|mo
+Kling am See|ap||||||17v|141|mo
+Krapf|ap|||Eugenstraße 6/1|88045||172|1af|mo
+Könighof|ch||||||1a0|10p|mo
+Landhaus Haug|ap||||||1as|114|mo
+Lio|ap||||||16g|1bl|mo
+Loft Appartement Seven|ap||||||16s|1h1|mo
+Loft-FN|ap||||||17a|1c2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1eu|1af|mo
+Mila am Bodensee nähe Messe|ap||||||1bz|1k4|mo
+Monika|ap||||||178|1av|mo
+Motel42 - Temporary Living|ap||||||19a|1hq|mo
+Obst & Ferienhof Fahr|ap||||||1bt|st|mo
+Obst- und Ferienhof Katzenmaier|ap|||Weiherstraße 35|88048||1io|1h6|mo
+Pano|ap||||||1hf|1ft|mo
+Panorama-Appartement|ap||||||18j|168|mo
+Pension Baur|ap||||||19v|17x|mo
+Prestige 2 & 3|ap|||Waldstraße 4|88045||1bz|1bv|mo
+Prestige 4|ap||||||1ao|19u|mo
+Privatzimmer Haus Probst|ap||||||17s|193|mo
+RAUCH - Ferienwohnungen|ap||||||1bv|wg|mo
+Rebholz|ap||||||16b|1he|mo
+Residenz am See|ap|||Friedrichstraße 83|88045||167|1dr|mo
+Riedlepark Apartments|ap||||||16z|1cn|mo
+Rose No. 1-4|ap||||||180|1d7|mo
+SA-Grandeur|ap||||||179|1c6|mo
+SEVINA Apartments|ap||||||1b7|ui|mo
+STERK Apartments|ap||||||1er|1ra|mo
+Scapaflow|ap||||||1c0|1kc|mo
+See-Alpenblick|ap||||||16g|1fr|mo
+Seenah|ap||||||1bi|wn|mo
+Sky Hostel|ap||||||164|1ec|mo
+Stadthaus Seeblick E75|ap||||||16c|1h6|mo
+Stadthaus Seeblick G5|ap||||||16g|1h6|mo
+TimeOut-Appartment - am Bodensee|ap||||||1cb|1jx|mo
+Tiryaki|ap||||||17p|1f7|mo
+Viktoria 2|ap||||||171|1lb|mo
+Villa Natalia|ap|||Moltkestraße 15|88046||16s|1ff|mo
+Vogelhaus Bodensee|ap||||||1ba|wd|mo
+Webers "alte Backstube"|ap||||||17k|1hq|mo
+Wohnen an der Messe|ap|||Heimatstraße 20|88046||1ci|1i0|mo
+Wohnen im City Tower|ap||||||164|1eb|mo
+Wohnung 1|ap||||||1e0|1hj|mo
+Wohnung 2|ap||||||1dz|1hj|mo
+Wohnung 3|ap||||||1dz|1hj|mo
+Wohnung 5|ap||||||1dz|1hc|mo
+Wohnung 6|ap||||||1dz|1hc|mo
+Zeitlos Bodensee|ap||||||1gj|1hr|mo
+Zur Weilermühle|ch||||||1jo|1au|mo
+relax & sleep|ap||||||1et|1at|mo

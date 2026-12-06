@@ -1,0 +1,4 @@
+@de_wadersloh|51.6|8.0|de|Wadersloh
+Da Giovanni Restaurant & Pizzeria|h|||Kirchplatz 7|59329||122|1wg|o
+Gasthof Norhaus-Lemkerberg|h|||Winkelhorster Straße 17|59329||tj|1e1|o
+Appartement touristique (nom non renseigné)|ap||||||wk|1xu|mo

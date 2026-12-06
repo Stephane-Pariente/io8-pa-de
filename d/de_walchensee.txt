@@ -1,0 +1,16 @@
+@de_walchensee|47.4|11.2|de|Walchensee
+Haus Stefanie|mh|||Seestraße 88|||1g2|ub|o
+Pension Cafe Edeltraut|mh|||Seestraße 90|82432||1g0|u4|o
+Seehof|mh|||Seestraße 44|82432||1go|wg|o
+Seehotel zur Post|h|||Seestraße 52|||1gh|w4|o
+Wallerei|h|||Seestraße 42|||1gr|wg|o
+B.& M. Sperr|ap|||Am Tanneneck 27|82432||1i9|vy|mo
+E. Sperr|ap|||Dainingsbachweg 5|||1i3|wg|mo
+Fahrenberg|ap|||Am Tanneneck 31|||1i8|vs|mo
+Ferienhaus Vital|ap|||Kastanienallee 6|82432||1h5|uq|mo
+Ferienwohnung Lenich|ap||||||1hl|vy|mo
+Gistl am See|ap|||Seestraße 13|||1gm|wk|mo
+Grünwald|ap|||Dainingsbachweg 7|82432||1i3|wd|mo
+Hofmann|ap|||Am Tanneneck 19|82432||1id|vz|mo
+Rieß|ap|||Dainingsbachweg 23|||1hf|wb|mo
+Waldwinkl|ap|||Seestraße 8|82432||1i8|wp|mo

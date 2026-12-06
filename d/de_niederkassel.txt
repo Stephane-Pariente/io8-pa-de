@@ -1,0 +1,12 @@
+@de_niederkassel|50.6|6.9|de|Niederkassel
+Monteurunterkunft Schürheck|mh||5||||1lb|y3|o
+Clostermannshof|h||||||1ov|1ab|o
+Gasthaus Prinzenhof|mh||||||1ch|12x|o
+Hotel Clostermanns Hof|h|||Heerstraße 2a|53859||1ov|1ac|o
+Monteurzimmer & Pension Bains|mh||||||1gt|yw|o
+Rheingold|h|||Rheinallee 27|53859||1co|18z|o
+Rheinterrassen|h||||||1h3|zr|o
+Zur Börsch|h||||||1c8|1c7|o
+Zur Krone|h|||Kronenweg 1|53859||1ti|10x|o
+Zur alten Apotheke|h|||Spicher Straße 9|53859||1n3|12n|o
+Hôtel (nom non renseigné)|h||||||1cj|1bh|mo

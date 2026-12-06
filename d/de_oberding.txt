@@ -1,0 +1,12 @@
+@de_oberding|48.2|11.7|de|Oberding
+Landgasthof Constantin|mh||5||||xp|14w|o
+Akzent Hotel Aufkirchen|h|3||Dorfstraße 15a|85445||u3|19p|o
+Grand Excelsior Hotel München Airport|h|||Freisinger Straße 80|85445||13i|10z|o
+Haus Brandmayerhof|h|3|||||y0|198|o
+Hotel Regent|h||||||13h|12q|o
+Joes Polo Ranch Hostel|ah||||||13g|12t|o
+Moxy Hotel Munich Airport|h|||Eichenstraße 1|85445||16d|10m|o
+NH München Airport|h|||Lohstraße 21|85445||167|zx|o
+Pension Dangl|mh|||Dorfstraße 33|85445||tw|1ag|o
+Premier Inn München Airport Ost|h|||Freisinger Straße 94|85445||14a|10j|o
+Ramada München Airport|h|||Freisinger Straße 77|85445||136|10v|o

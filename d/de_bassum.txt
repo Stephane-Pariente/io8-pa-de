@@ -1,0 +1,8 @@
+@de_bassum|52.7|8.6|de|Bassum
+Zum Mühlenteich|h||11|Am Mühlenteich 1|27211||12t|1vp|o
+Brokate|h|||Bremer Straße 3|27211||14f|xv|o
+Frida Hotel & Café|h|||Bahnhofstraße 42|27211||14o|105|o
+Gasthaus Zur Post - Gasthaus & Gästehaus|mh|||Hauptstraße 16|27211||131|1v3|o
+Seminar- und Tagungshaus "Die Freudenburg"|mh|||Amtsfreiheit 1a|27211||14c|wg|o
+Ferienhof Pankalla|ap||||||108|21j|mo
+Maison d'hôtes (nom non renseigné)|mh||||||143|wc|mo

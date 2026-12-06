@@ -1,0 +1,48 @@
+@de_naumburgsaale|51.0|11.6|de|Naumburg (Saale)
+Gasthof Zufriedenheit|h||17|Steinweg 26|06618||16n|1l8|o
+Hotel zum Rebstock Naumburg|h||11|Dr.-Johann-Friedrich-Röhr-Straße 8|06618||1b6|1d9|o
+Pension Onkel Ernst|mh||8|Marienstraße 19|06618||16q|1mz|o
+Pension typisch Naumburg|mh||6|Reußenplatz 10|06618||16c|1ln|o
+Alte Scheune Flemmingen|h|||Kirchplatz 2|06628||10t|1ao|o
+Alter Felsenkeller, Pension|h||||||16m|1v5|o
+Berghotel Wilhelmsburg|h|||Eckartsbergaer Straße 20|06628||10s|vb|o
+Braugasthaus Naumburg|h|||Markt 11|06618||16i|1mg|o
+Euroville Jugend- und Sporthotel|h|||Am Michaelisholz 115|06618||12h|1cm|o
+Ferienhaus Schlag|mh||||||1bb|1d4|o
+Flemminger Hof|mh||||||113|1ay|o
+Grochlitzer Pension|mh|||Badstraße 12|06618||16z|1qr|o
+Hallescher Anger|h||||||196|1rb|o
+Hotel Kaiserhof|h|3||Bahnhofstraße 35-37|06618||198|1j3|o
+Hotel Kurgarten|h||||||11q|vr|o
+Hotel Loreley|h||||||116|xu|o
+Hotel Toscana|h|||Topfmarkt 16|06618||164|1me|o
+Hotel garni St.Marien|h|||Marienstraße 12|06618||16k|1my|o
+Hotel und Restaurant "Zum Wehrdamm"|h|||Loreleypromenade 3|06628||11p|xs|o
+Jugendherberge Naumburg|ah|||Am Tennisplatz 9|06618||134|1mj|o
+Kuni's Wasserschlösschen|h||||||1c2|1iz|o
+Mutiger Ritter|h|||Rudolf-Breitscheid-Straße 2|06628||11y|xw|o
+Pension Hentschel|mh|||Lindenhof 17|06618||16n|1ke|o
+Pension Kreisel|mh||||||11l|y9|o
+Pension Schmidt|mh||||||11z|ws|o
+Schöne Aussicht|h|||Ilskeweg 1|06628||12r|v9|o
+Steinmeister|mh|||Weinberge 1|06618||18h|1a8|o
+Villa Ilske|h|3||Ilskeweg 2|06628||12d|vy|o
+Zum alten Krug|h|||Lindenring 44|06618||16j|1lc|o
+Zur Alten Schmiede|h|4||Lindenring 36|06618||16t|1lm|o
+Zur Henne|h|||Henne 1|06618||1bx|1rd|o
+Altes Saale Fährhaus|ap|||Sulzaer Str. 1|06628||v5|t5|mo
+Apartments am Dom|ap|||Steinweg 4|06618||16q|1la|mo
+Appartement am Felsen Göttersitz|ap|||Weinberge 38|06618||15n|14e|mo
+Burg|ap||||||ts|zb|mo
+Das Depot|ap|||Seilergasse 3|06618||16y|1lo|mo
+Ferienhaus “Brückenhaus Naumburg”|ap|||Hallesche Straße 77|06618||1bq|1r4|mo
+Ferienwohnung "Domizil-Naumburg"|ap|5||Salzstraße 17|06618||164|1lc|mo
+Ferienwohnung "Domspatz" & Apartment "Haus Sonnenschein"|ap|||Boblaser Straße 17|06618||tp|1nl|mo
+Ferienwohnung “Maria” Naumburg|ap|||Marienstraße 39|06618||16i|1mj|mo
+Gästehaus am Stadttor|ap|||Marienplatz 8|06618||16x|1n3|mo
+Hôtel (nom non renseigné)|h||||||10s|vb|mo
+Naumburg OT Boblas|ap|||Im Winkel 9|06618||um|1nk|mo
+Pension Wunderbar|ap|||Marienstraße 17|06618||16p|1my|mo
+Weinquartier Naumburg|ap|||Salzstraße 32|06618||162|1lg|mo
+Weinvilla 1901|ap|||Buchholzstraße 33|06618||14l|1l4|mo
+Zum alten Stadtgefängnis|ap|||Mühlgasse 18|06618||16p|1m4|mo

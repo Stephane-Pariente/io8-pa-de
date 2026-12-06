@@ -1,0 +1,5 @@
+@de_kleinwallstadt|49.7|9.0|de|Kleinwallstadt
+Zur Linde|mh||11|Talstraße 65|63839||187|1jy|o
+Kaiserpalast|h||8|Sulzbacher Straße 2|63839||1dd|1ac|o
+Landgasthof Zum Hasen|h||6|Marktstraße 3|63839||1bx|19r|o
+Ädemi's Pub 24*11|mh||3|Marktstraße 24|63839||1bj|19k|o

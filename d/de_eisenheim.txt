@@ -1,0 +1,3 @@
+@de_eisenheim|49.7|10.0|de|Eisenheim
+Gasthaus & Hotel Zur Rose|h|||Marktplatz 5|97247||1h5|1du|o
+Maison d'hôtes (nom non renseigné)|mh||3||||1g5|1ej|mo

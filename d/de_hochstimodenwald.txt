@@ -1,0 +1,13 @@
+@de_hochstimodenwald|49.6|8.8|de|Höchst im Odenwald
+Jugendherberge Kloster Höchst|ah||61|Kirchberg 3|64739||1jr|1hu|o
+Hotel Dornrös'chen|h||24|Annelsbacher Tal 43|64739||1e4|176|o
+Es Lämmche|h||12||||1oz|1oj|o
+Burg Breuberg|h|||Aschaffenburger Straße 4|64739||1jj|1i0|o
+Georg-Verst-Heim|ah|||65|64747||1m7|1nk|o
+Hotel Lust|h|||Bahnhofstraße 40|64739||1i4|1gl|o
+Jugendherberge Burg Breuberg|ah||||||1p7|1uo|o
+Krone|h||||||1mk|1ea|o
+Pension Talblick|mh||||||1ge|10i|o
+Pension Waldblick|mh|||Siegfriedstraße 20|64739||1h2|1l0|o
+Seminar-Gästehaus Odenwald|h|||Am Dachsrain 2|64739||1gf|109|o
+Waldpension Hartmann|mh||||||1jw|1x2|o

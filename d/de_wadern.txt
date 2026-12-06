@@ -1,0 +1,11 @@
+@de_wadern|49.3|6.7|de|Wadern
+Castello Bianco|h|||Steinkreuzweg 18|66687||1rd|1n5|o
+Gasthaus Biehl|h|||Wadriller Straße 3|66687||238|15c|o
+Grimburger Hof|h|||Grimburger Hof 1|||2dd|1br|o
+Hotel Schloss Münchweiler|h||||||1im|xa|o
+Locvillare|h|||Schloßstraße 2|66687||1r5|1k1|o
+Tebeck's|mh||||||26h|1fu|o
+Zum Schloßberg|h|||Nunkircher Straße 2|66687||1hq|19u|o
+Chalet (nom non renseigné)|ch||||||1ed|w5|mo
+Hôtel (nom non renseigné)|h|||Reidelbach 5|66687||250|1ar|mo
+Pension Haus Löstertal|ch|||Auf den Äckern 11|66687||23a|1py|mo

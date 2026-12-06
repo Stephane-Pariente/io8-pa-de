@@ -1,0 +1,4 @@
+@de_rosenthal|50.8|8.7|de|Rosenthal
+Alter Bahnhof|h||||||1dm|21s|o
+Alter Bahnhof - Schlafwagenhotel|mh||||||1dj|21q|o
+Hofraithe Park|mh|||Zehntstraße 7-12|35119||1cl|1a6|o

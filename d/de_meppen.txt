@@ -1,0 +1,16 @@
+@de_meppen|52.5|7.1|de|Meppen
+Hotel Tiek|h|3|30|Junkersstraße 2|49716||1ar|1hu|o
+Hotel Knotenpunkt|h||19|Hemsener Straße 21|49716||1u6|1d6|o
+Altstadt-Hotel|h|||Nicolaus-Augustin-Straße 3|49716||1hb|1gx|o
+Haus am Parc|h||||||18x|1fh|o
+Hotel Backhaus »Am Hasetal«|h|||Am Kirchberg 3|49716||1ij|1w7|o
+Hotel Meppen|h|||Dürenkämpe 1|49716||1l9|1oy|o
+Hotel Pöker|h|4||Herzog-Arenberg-Straße 15|49716||1io|1hz|o
+Hotel Schmidt am Markt|h|||Markt 17|49716||1ha|1h4|o
+Hotel von Euch|h|4||Kuhstraße 21-25|49716||1gf|1h7|o
+Hotel-restaurant Schmidt|h|||Markt 17|||1h8|1h6|o
+JGH Meppen|ah|||Helter Damm 1|49716||1fk|1l4|o
+VIA PLAZA Hotel|h|||An der Mündung 1|49716||1hz|1h1|o
+Ferienappartement Meyners|ch|3||Sanddornstraße 7|49716||1j9|19r|mo
+Ferienwohung Niemann|ch|4||Neelandstraße 88|49716||1kj|1a6|mo
+Waldgasthof Röckers|ap|||Helter Damm 25|49716||1d2|1wo|mo

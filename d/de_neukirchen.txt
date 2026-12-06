@@ -1,0 +1,39 @@
+@de_neukirchen|48.8|8.5|de|Neukirchen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Combecher|h||40|Kurhessenstraße 32|34626||fyr|6ii|o
+Knüll House|ah||38|Heimbachweg 20|34626||fxf|6ml|o
+Restaurant & Hotel „Zum Anger“|h||21|Pleissen-Anger 2|08459||fcz|twn|o
+Hergertsmühle|ah||6|Hergertsmühle 2|34626||g83|6m8|o
+Langasthof Jägerhof|mh||5|Hauptstraße 22|||gae|6nd|o
+Gasthaus Hiebl|h||||||1bz|wvk|o
+Gästehaus Fegetasch|h|||Osterdeich 63|25927||1aup|1ta|o
+Haus Meeresblick|mh||||||16mk|jto|o
+Hotel Bayerischer Wald|h|||Pürgl 30|94362||1j0|wtn||1
+Hotel Bayerwald-Residenz|h|4||Bayerwaldstraße 2 a|94362||1ch|wto||1
+Hotel Ferien vom Ich|h|||Pürgl 20|94362||1j2|wtw||1
+Hotel zur Stadt Cassel|h|||Kurhessenstraße 56|34626||fz3|6i0|o
+Hotel-Reiterhof Schober|h|||Auf der Au 12|94362||1bz|wu6|o
+Klanxbüller Stuben|h|||Klanxbüller Straße 85|25927||1aq1|1hk|o
+Knoch|mh|||Im Wiesengrund 7|34626||g5n|6zu|o
+Landgasthof Fegetasch|h|||Osterdeich 67|25927||1auv|1te|o
+Neukirchner Hof|h||||||5m4|o3u|o
+Pension Auerhof|h|||Auf der Au 10|||1c2|wua|o
+Pension Wagner|pe|||Lindenstr. 13|94362|||||1
+Schloss Schweinsburg|h|4||Hauptstraße 147-149|||fc0|txb|o
+Stadtmauer Diana Keil|mh||||||fyl|6ie|o
+Tagungsstätte "Hexenkessel"|ah||||||fxf|6kc|o
+Zum hungrigen Wolf|h||||||fy5|6gz|o
+Altes Zollhaus|ap|||Pürgl 14|94362||||m|1
+Appartement touristique (nom non renseigné)|ap|||Wildenhofstraße 4|92259||5m6|o4i|mo
+Appartement touristique (nom non renseigné)|ap||||||16fp|jbk|mo
+Appartement touristique (nom non renseigné)|ap|||2|92259||5hw|oag|mo
+Dekanatsjugendhaus Knappenberg|ch|||10|92259||5je|nv6|mo
+Ferienwohnung Eiffert|ap|||Asteroder Straße 21|34626||fur|6un|mo
+Ferienzimmer Haffner|x|||Dorfstr. 14|94362||||m|1
+Gästehaus Hiebl|x|||Haggn 8|94362||||m|1
+Haus Helga|ap|||Schmiedekamp 9|23779||16m5|jdr|mo
+Haus Renate|ap|||Schmiedekamp 1|23779||16mc|jdl|mo
+Hof Kienberg|ap|||Hof Kienberg 1|34626||g15|6h6|mo
+Ströhler|ch|||Hersfelder Straße 24a|34626||fxh|6jz|mo
+Wambolder Hof|ap||||||16lf|j63|mo
+Öko-Ferienwohnung im Landhaus Hübner|ap|||Ziegelfeld 15 a|94362||||m|1

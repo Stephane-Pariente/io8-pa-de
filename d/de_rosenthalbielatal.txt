@@ -1,0 +1,24 @@
+@de_rosenthalbielatal|50.7|13.9|de|Rosenthal-Bielatal
+Erbgericht Rosenthal|mh|||Kirchgasse 2|01824||14r|18h|o
+Ferienhaus "Sophia"|mh||||||17l|12y|o
+Herberge Anna|mh|||Ottomühle 13|01824||11m|15o|o
+Herberge Ottomühle|mh|||Ottomühle 9|01824||11t|15a|o
+Kletterverein|ah||||||1aj|144|o
+Landpension Bielatal-Raum|mh|||Markersbacher Straße 1|01824||179|zg|o
+Pension Felswelten|mh|||Ottomühle 6|01824||120|14z|o
+Villa Elsa|mh|||Ottomühle 14|01824||11n|15u|o
+Hammergut Neidberg|ap||5|Talstraße 32b|01824||1ad|142|mo
+Domizil|ap|||Schulstraße 1f|01824||1dk|148|mo
+Drei Brüder Hof|ap|||Mühlweg 5|01824||13l|19j|mo
+Ferienhaus Johne|ch|||Reichsteiner Straße 9b|01824||1cr|17e|mo
+Ferienwohnung Bernhardsteinblick|ap||||||1dj|159|mo
+Ferienwohnung Elsel|ap|||Am Poststeig 9|01824||17m|14g|mo
+Ferienwohnung Gierth|ap|||Alte Tetschener Straße 12|01824||16h|16s|mo
+Ferienwohnung Hofmann|ap|||Reichsteiner Straße 9a|01824||1cs|176|mo
+Ferienwohnung Thieme|ap|||Neuer Anbau 5|01824||13t|18s|mo
+Ferienwohnung Viehrig|ap|||Nikolsdorfer Weg 3b|01824||1dt|137|mo
+Ferienwohnungen Bauernhof|ap|||41|01824||1br|12c|mo
+Ferienwohnungen Schleifersberg|ap|||Am Schleifersberg 3|01824||17i|14v|mo
+Jugendstivilla Rosenthal|ap|||Königsteiner Straße 5|01824||17w|147|mo
+Rittergut Bielatal|ap|||Bergstraße 1|01824||1db|14n|mo
+Vogelhaus Rosenthal|ap|||Königsteiner Straße 33|01824||15o|17d|mo

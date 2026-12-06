@@ -1,0 +1,7 @@
+@de_schifferstadt|49.2|8.2|de|Schifferstadt
+Deutsches Haus|mh|||Bäckergasse 11|67105||1fp|1bx|o
+Palatia|h|||Am Sportzentrum 4|67105||1bd|1by|o
+Pension zur Kanne|mh|||Lillengasse 119|67105||1dr|1g1|o
+Zur Kanne|h|||Kirchenstraße 7|67105||1g0|1c2|o
+FeWo Schifferstadt|ch|||Kestenbergerweg 44|67105||1di|1aj|mo
+Ferienwohnung Familie Mattern ****|ch|||Kestenbergerweg 43|67105||1dc|1al|mo

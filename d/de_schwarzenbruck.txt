@@ -1,0 +1,10 @@
+@de_schwarzenbruck|49.2|11.1|de|Schwarzenbruck
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Anders|h|||Rummelsberg 61|90592||19d|1al|o
+Gästehaus Moorblick|mh|||Hammerwerkstraße 15|90592||16k|10a|o
+Hotel Harbauer|h|||Kanalstraße 2|90592||126|1he|o
+Hotel Hellmann|h|||Regensburger Straße 32|90592||17e|17x|o
+Landgasthof Weisses Kreuz|h|||Ochenbrucker Straße 30|90592||1ab|1ku|o
+Landgasthof Weißer Löwe|mh||||||yr|1rq|o
+Appartement Ludwigskanal|ap|||Kanalstraße 14|90592||11z|1hs|mo
+Neubauernhof|ap|||Lindenstraße 10|90592||||m|1

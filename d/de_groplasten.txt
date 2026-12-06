@@ -1,0 +1,5 @@
+@de_groplasten|53.4|12.7|de|Groß Plasten
+Büdnerei Lehsten|mh||||||19y|1nv|o
+Sabines Bauernhof|mh||||||15v|xg|o
+The Reset|h|||Parkallee 36|17192||13s|15c|o
+Herrenhaus Carolinenhof|ap|||Dorfstraße 6|17192||1eg|1h3|mo

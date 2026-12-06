@@ -1,0 +1,6 @@
+@de_neuotting|48.1|11.3|de|Neuötting
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel zur Krone|h|3|44|Ludwigstr. 69|84524||77q|1ch|o
+Ferienwohnung Lispet|ap|||Holzhauser Straße 2|84524||13u|ani|mo
+Neuöttinger Stadtblick|ch|||Pfarrer-Leeb-Straße 17|84524||12h|aqf|mo
+Wohnmobil-Stellplätze Neuötting|cp|||Ludwigstraße 12|84524||||m|1

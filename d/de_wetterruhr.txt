@@ -1,0 +1,40 @@
+@de_wetterruhr|51.2|7.2|de|Wetter (Ruhr)
+Burghotel Volmarstein|h|3|30||||1c7|1f2|o
+Elbschetal, Hotel / Restaurant|h||17|Kirchstraße 1|||1jr|13j|o
+Hotel Henriette Davidis|h||10||||1ju|134|o
+Westfälischer Hof|h||8||||1f7|1hj|o
+Lohstübchen Gästezimmer|mh|||Am Loh 9|58300||19f|1a4|o
+NaturFreunde Lernort Eggeklause|ah||||||1gm|xw|o
+Am Höltken|ch|||Deipenbecker Weg 2|58300||1kf|13f|mo
+Apartment Am Nielande|ch|3||Gutenbergstraße 7|58300||17h|1fh|mo
+Apartment Annette|ch|||Paracelsusstraße 3|58300||19y|1bs|mo
+Apartment Petersen|ch|3||Paracelsusstraße 7|58300||1a0|1br|mo
+Apartment Ruhrtalblick|ch||||||1dx|1bz|mo
+Apartment Schmandbruch|ch|||Oberberger Weg 5|58300||16n|1co|mo
+Apartment Stefan|ch|3||Wolfgang-Reuter-Straße 18|58300||1h1|1ih|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Im Bremmen 20|58300||1j9|13j|mo
+Drei-Giebel-Haus|ch||||||1f2|1h6|mo
+Ferienhaus am Kreuzweg|ch|||Voßhöfener Straße 4|58300||1cm|11a|mo
+Ferienwohnung Familie Janic|ch|||Von-der-Recke-Straße 57|58300||1am|1do|mo
+Ferienwohnung Fröschke|ap|||Im Bremmen 2|58300||1jm|13m|mo
+Ferienwohnung Oye|ap||||||1cd|1av|mo
+Ferienwohnung Villa Waldblick|ap|||Am Brömken 20|58300||1i4|13c|mo
+Ferienwohnungen am Harkortsee|ap||||||1fz|1n7|mo
+Haus A. Schulte-Holtey|ch|||Im Ostholz 18|58300||1di|1d2|mo
+Haus Askeblick|ch|||Vogelsanger Straße 117A|58300||15y|1dl|mo
+Haus Drebes|ap|||Am Brömken 60|58300||1hs|12f|mo
+Haus Kaiserstraße|ap||||||1ft|1iw|mo
+Haus Lamle|ch|||Königstraße 50|58300||1g7|1hk|mo
+Haus Lange|ch||||||1cj|1bb|mo
+Haus Lüling|ch||||||1ce|1ax|mo
+Haus Margarethenhöhe|ch||||||1al|1dn|mo
+Haus Michaelis|ch|3|||||19z|1br|mo
+Haus Roschin|ch|3|||||195|1ag|mo
+Haus Schatz|ch|||Paracelsusstraße 1|58300||19x|1bt|mo
+Haus Schleyer|ch|||Grundschötteler Straße 104|58300||1cv|1bs|mo
+Haus W. Schulte-Holtey|ch|||Im Ostholz 18|58300||1dj|1d3|mo
+Haus Wengern|ch|3||Deipenbecker Weg 2|58300||1kg|133|mo
+Haus Wollmer|ch|3|||||1cn|1c0|mo
+Haus Wölke|ch|3||Hermann-Henning-Straße 25|58300||1dt|1c2|mo
+Ruhrtalblick Wengern|ap|||Ruhrhöhenweg 7|58300||1j3|13y|mo
+Seeblick Wetter|ch|||Am Bollwerk 16|58300||1g3|1jn|mo

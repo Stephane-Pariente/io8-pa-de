@@ -1,0 +1,7 @@
+@de_lindernoldenburg|52.7|7.6|de|Lindern (Oldenburg)
+Altes Hotel Schute|mh|||Lastruper Straße 5|49699||14a|1eq|o
+Hotel Anno 1848 - Ratsklause|h|||Kirchstraße 6|49699||14e|1ef|o
+Monteurzimmer Lindern|ah|||Zur Radde 17|49699||13r|10x|o
+Ferienwohnung Theo Drees|ap|||Klöbberger Straße 7|49699||102|15n|mo
+Ferienwohnung beim Rosengarten|ch|||Holthaus 10a|49699||11s|xa|mo
+Scheune "Unter den Eichen"|ch|||Kriegerdamm 6|49699||149|1k7|mo

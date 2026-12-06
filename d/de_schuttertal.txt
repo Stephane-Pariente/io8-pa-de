@@ -1,0 +1,4 @@
+@de_schuttertal|48.1|7.8|de|Schuttertal
+Pension Krone|mh|||Bergstraße 29|77978||x9|19p|o
+Rad und Wanderherberge Schlossberg|mh||||||1ab|1h7|o
+Chalet (nom non renseigné)|ch|||Laulisgraben 8|77978||190|1fd|mo

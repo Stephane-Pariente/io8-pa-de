@@ -1,0 +1,10 @@
+@de_bischofsheiminderrhon|50.2|9.8|de|Bischofsheim in der Rhön
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof-Pension Mühlengrund|mh|||Mühlengrund 3-5|97653||1l9|17n|o
+Hotel Luisenhof - Pension|h|||Haselbachstraße 93|97653||1hp|1ho|o
+Pension Rhönlust|mh|||Geigensteinstraße 50|97653||1m3|15m|o
+Pension zum Lamm|h|||Geigensteinstraße 26|97653||1lp|163|o
+Ferienhaus An der Birke|ap|||Gerberzwinger 22|97653||||m|1
+Ferienhaus Hofmann|ch||||||1iy|1h9|mo
+Ferienwohnung „Grüne Oase“|ap|||Asternweg 2|97653||||m|1
+Zauberhaus|ap|||Färberzwinger 21|97653||||m|1

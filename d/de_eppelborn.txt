@@ -1,0 +1,4 @@
+@de_eppelborn|49.3|6.8|de|Eppelborn
+Botanico Finkenrech|h|||Tholeyer Straße 50|66571||10v|1ic|o
+Central Inn|h|||Auf der Hohl 16a|66571||sv|19y|o
+Eppelborner Hof|h|||Rathausstraße 1-3|66571||ti|1a0|o

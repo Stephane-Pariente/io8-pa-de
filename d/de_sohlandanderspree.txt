@@ -1,0 +1,6 @@
+@de_sohlandanderspree|50.9|14.2|de|Sohland an der Spree
+Gästezimmer Hentschel|mh||1|Bahnhofstraße 39|02689||160|1s5|o
+Gasthaus & Pension Lusatia|h|||Lessingstraße 11|02689||175|1eg|o
+Landhotel Waldschlösschen|h|||Hauptstraße 11|02689||13v|1qt|o
+Schullandheim "Sonnenblick"|ah|||Hainspacher Straße 55|02689||103|1jl|o
+Ferienwohnung Duschka|ap||3|An der Aue 2c|02689||16r|1uw|mo

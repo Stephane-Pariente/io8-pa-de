@@ -1,0 +1,4 @@
+@de_wachau|51.0|13.7|de|Wachau
+Erbgericht|mh|||Hauptstraße 55|01454||18l|1kl|o
+Herberge Kunaths Hof|mh|||Hauptstraße 54|01454||17b|1lh|o
+Obermühle|ch|||Am Mühlberg 3|01454||1ig|1j4|mo

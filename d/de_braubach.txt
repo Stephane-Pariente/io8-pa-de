@@ -1,0 +1,11 @@
+@de_braubach|50.1|7.5|de|Braubach
+Bella Vista|h|||Untere Gartenstraße 3|56338||1c6|13n|o
+Felsenkeller|mh|||Brunnenstraße 32|56338||1ck|163|o
+Gasthaus Zum Goldenen Schlüssel|mh|||Marktplatz 14|56338||1bq|14n|o
+Gästehaus Wieghardt|mh|||Marktplatz 10|56338||1bp|14p|o
+Hotel garni Maaß|h|||Oberalleestraße 1|56338||1cc|14j|o
+Ponyhof/Pension Forstmühle|mh|||Im Mühltal|56338||1ey|1ex|o
+Rabennest|mh|||Brunnenstraße 28|56338||1cj|15v|o
+Zum Weißen Schwanen|h|||Brunnenstraße 12|56338||1cg|15i|o
+Ferienwohnung Prass|ap|||Kerkertser Straße 6|56338||1co|147|mo
+Ferienwohnung Proff|ap|||Brunnenstraße 35|56338||1cl|16a|mo

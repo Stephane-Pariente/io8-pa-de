@@ -1,0 +1,39 @@
+@de_schwangauhorn|47.4|10.5|de|Schwangau-Horn
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Landhotel Guglhupf|h||18|Füssener Str. 107|87645||1ay|1po||1
+Hotel Steiger|h|3|15|Frauenbergstr. 52b|87645||1cv|1p7||1
+Hotel Kleiner König|h||10|Kienbergweg 10-12|87645|||||1
+Das Rübezahl|x|4|54|Am Ehberg 31|87645||1c3|1pr|m|1
+Beim Lenzer|x|5|15|Forchenweg 7|87645||1c3|1p6|m|1
+Jägerhof und Jägerstadl|x|4|13|Frauenbergstr. 26|87645||||m|1
+Haus Luna|x||8|Frauenbergstraße 18 b|87645||oop|17d|m|1
+Gellerhof|x||6|Frauenbergstr. 48|87645||||m|1
+Rexha Ferienwohnungen|x||6|Am Winkelacker 10|87645||1au|1p6|m|1
+Beim Spängler|x||5|Frauenbergstr. 36|87645||||m|1
+Ferienhaus Schrade|x||5|Frauenbergstr. 50|87645||1cq|1pb|m|1
+Gasthof Weirich|x||5|Füssener Str. 108|87645||||m|1
+LunaMia Boutique Apartments|x||5|Frauenbergstraße 18b|87645||||m|1
+Beim Landhannes|x||4|Am Lechrain 22|87645||1ai|1ob|m|1
+Ferienhaus Weller|x|3|4|Frauenbergstr. 34|87645||1bw|1pc|m|1
+Gästehaus Wild-Schütz|x||4|Am Lechrain 9|87645||||m|1
+Haus Beim Schlux|x||4|Frauenbergstr. 38|87645||||m|1
+Haus Hipp|x||4|Am Winkelacker 13|87645||||m|1
+Haus bei der Linden|x||4|Füssenerstraße 112|87645||||m|1
+Luna Blanca Apartements|x||4|Frauenbergstr. 5|87645||||m|1
+Beim Josef|x||3|Frauenbergstr. 7|87645||||m|1
+Casa Patrizia|x||3|Am Winkelacker 4|87645||||m|1
+Haus Birkeneck|x||3|Forggenseestr. 6|87645||||m|1
+Haus Sohmen|x||3|Am Winkelacker 3|87645||||m|1
+Ferienhaus Hipp|x||2|Feilitzschpark 27|87645||||m|1
+Ferienhaus Sissi|x||2|Füssener Str. 103|87645||||m|1
+Ferienwohnung Christine|x||2|Feilitzschpark 25|87645||||m|1
+Ferienwohnung Orthuber|x||2|Schelleweg 16|87645||1c8|1q8|m|1
+Ferienwohnung Osterried|x||2|Feilitzschpark 23|87645||||m|1
+Landhaus Carina|x||2|Am Lechrain 20|87645||||m|1
+Ferienhaus "Horner Viehweid"|x||1|Forchenweg 21|87645||||m|1
+Ferienwohnung Bergliebe|x||1|Füssener Str. 106|87645||||m|1
+Ferienwohnung May|x||1|Am Ehberg 23|87645||||m|1
+Ferienwohnung Selzer|x||1|Frauenbergstr. 15|87645||||m|1
+Bauernhof Beim Schlux|ap||||||1c0|1pg|mo
+Landhaus Gellerhof|ap||||||1ce|1pf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||oq3|17c|mo

@@ -1,0 +1,6 @@
+@de_mitwitz|50.1|11.1|de|Mitwitz
+Ferienhäuser "zur Schäferei"|mh||||||11h|11x|o
+Hotel-Gasthof Wasserschloß|h||||||15e|u9|o
+Jugendgästehaus Mitwitz|ah||||||152|tz|o
+Pension Birkenhof|mh||||||16z|104|o
+Waldhotel Bächlein|h|3||10|96268||19p|12u|o

@@ -1,0 +1,8 @@
+@de_hauenstein|49.0|7.7|de|Hauenstein
+Hotel Restaurant Felsentor|h||27|Bahnhofstraße 88|76846||1hx|142|o
+Wanderheim Dicke Eiche|ah||9||76846||19f|15o|o
+Gasthaus Waldesruh|h|||Alte Bundesstraße 5-7|76846||1jt|10f|o
+Hauensteiner Hof|h|3||Burgstraße 18|76846||1gv|16y|o
+Herberge Hauenstein|ah|||Landauer Straße 69|76846||1in|18e|o
+Landhotel Neding|h|||Speyerstraße 6|76846||1io|16w|o
+Zum Ochsen|h|||Marktplatz 15|76846||1h8|16m|o

@@ -1,0 +1,19 @@
+@de_rankwitz|53.8|13.8|de|Rankwitz
+Alte Molkerei|h|||Grüssower Straße 16|17406||1ag|132|o
+Der Schwalbenhof|mh||||||1de|18t|o
+Ferienhaus am Achterwasser|mh|||Am Achterwasser 2a|17406||1d7|18s|o
+Landhaus am Achterwasser|mh|||Am Achterwasser 2|17406||1d9|18s|o
+Rankwitzer Hof|mh||||||14q|zi|o
+Zum Leuchtturm|h||||||11i|114|o
+Chalet (nom non renseigné)|ch|||Am Achterwasser 1|17406||1df|18v|mo
+Ferienanlage "Am Wald"|ch|||Am Wald 1|17406||1d4|uj|mo
+Ferienhaus am Jungfernberg 1a|ch|||Am Jungfernberg 1a|17406||15e|zm|mo
+Ferienhaus am Jungfernberg 1b|ch|||Am Jungfernberg 1b|17406||15d|zm|mo
+Ferienhaus am Jungfernberg 2a|ch|||Am Jungfernberg 2a|17406||15f|zj|mo
+Ferienhaus am Jungfernberg 2b|ch|||Am Jungfernberg 2b|17406||15e|zk|mo
+Ferienwohnung|ap||||||1dv|sp|mo
+Haus Hering|ch||||||17m|vn|mo
+Hecht|ch|||Am Peenestrom 5|17406||17l|vb|mo
+Hering|ch|||Am Peenestrom 17|17406||17m|vn|mo
+Seeadler Wasserblick|ch||||||17o|v7|mo
+Zum alten Kahn|ap||||||1f7|ti|mo

@@ -1,0 +1,8 @@
+@de_utersum|54.6|8.2|de|Utersum
+Landhaus Nordstern|h||13|Jaardenhuug 6|25938||vi|1l8|o
+Hotel garni Zur Post|h|3||Boowen Taarep 7|25938||vo|1l3|o
+Waastwinj|h|||Jaardenhuug 2|25938||vk|1la|o
+Haus Somerinj|ch|||Klaf 17|25938||ut|1j5|mo
+Hüs Nuurdlaacht|ch|||Waaster Jügem 19|25938||u2|1jx|mo
+Hüs Sanruus|ch|||Strunwai 14|25938||w7|1k8|mo
+Strandhaus Chrisma|ap|||Klaf 10|25938||v2|1j0|mo

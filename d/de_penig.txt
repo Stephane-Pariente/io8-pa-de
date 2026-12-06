@@ -1,0 +1,9 @@
+@de_penig|50.7|12.5|de|Penig
+Hotel und Restaurant "Zur Lochmühle"|h||22|Zur Lochmühle 64|09322||1oe|1k3|o
+Amazing Amerika|mh||||||1sh|1sv|o
+Hotel "Zum Zuber"|h|||Schützenhausweg 2|09322||1sp|1kh|o
+Pension Olewicki|mh|||Bahnhofstraße 19|09322||1t8|1jh|o
+Pension Schiwek|mh|||Obergräfenhainer Straße 33|09322||297|1kt|o
+Waldgaststätte "Höllmühle"|mh|||Zur Höllmühle 6|09322||1qh|1vh|o
+Zur Lochmühle|h||||||1og|1k0|o
+Steffis Ferienwohnung|ap||||||1ia|1q3|mo

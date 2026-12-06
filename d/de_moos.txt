@@ -1,0 +1,8 @@
+@de_moos|47.6|8.7|de|Moos
+Gasthaus Hörner|mh|||Aufeldstraße 13|94554||8v6|wub|o
+Gasthaus Krone|h||||||12b|1ip|o
+Gasthaus Schiff|h|||Hafenstraße 1|78345||z5|1tu|o
+Gasthaus Seehof|h|||Seestraße 5|78345||w2|207|o
+Gästehaus Schiff|mh|||Dorfstraße 17|78345||z5|1tq|o
+Schlosswirtschaft Moos|h||||||8vd|wvb|o
+Bayern-Chalets|ch|||2|||1o0|wow|mo

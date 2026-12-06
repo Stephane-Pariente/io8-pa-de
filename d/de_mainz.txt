@@ -1,0 +1,63 @@
+@de_mainz|49.8|8.0|de|Mainz
+Hilton Mainz|h|4|431|Rheinstraße 68|55116||1ke|24k|o
+Hyatt Regency Mainz|h||268|Templerstraße 6|55116||1in|264|o
+Leonardo Hotel Mainz|h||217|Augustusstraße 6|55131||1il|20x|o
+Me and All Hotel Mainz|h|4|162|Binger Straße 23|55131||1j6|1zi|o
+Brunfels Hotel - The Unbound Collection by Hyatt|h|4|127|Münsterstraße 11|55116||1j2|21r|o
+Favorite Parkhotel|h||122|Karl-Weiser-Straße 1|55131||1gm|28b|o
+Mercure Hotel Mainz City Center|h|3|103|Kaiserstraße 7|55116||1ke|20m|o
+TRIP INN Hotel Bristol Mainz|h||74|Friedrich-Ebert-Straße 20|55130||1d2|29u|o
+Erbacher Hof|h||73|Grebenstraße 24-26|55116||1j1|24m|o
+AC Hotel Mainz|h||58|Bahnhofplatz 8|55116||1k7|201|o
+Hotel Stiftswingert|h|3|30|Am Stiftswingert 4|55131||1g7|25t|o
+Adler|h||||||1f0|1cf|o
+Atrium|h|||Flugplatzstraße 44|55126||1eu|1ad|o
+B&B HOTEL Mainz-Hechtsheim|h|2||Nikolaus-Kopernikus-Straße 23|55129||19m|1yk|o
+B&B HOTEL Mainz-Süd|h|||Johannes-Kepler-Straße 10|55129||19q|20v|o
+B&B Hotel Mainz-Hbf|h|||Mombacher Straße 2b|55122||1kp|1yq|o
+Best Western Hotel Mainz|h|||Wallstraße 56|55122||1l3|1x0|o
+DJH Jugendherberge Mainz|ah|||Otto-Brunfels-Schneise 4|55130||1fw|2a2|o
+Darmstädter Hof|h|||Römerstraße 5|55129||vl|1w0|o
+Draiser Hof|mh|||Ober-Olmer Straße 4|||1cl|1h3|o
+EJ9 Boardinghaus Mainz|h||||||1iw|21y|o
+Garner Hotel Mainz|h|||Haifa-Allee 8|55128||1b4|1s1|o
+Goldene Ente|h|||Oppenheimer Straße 2|55130||18v|2eg|o
+GuestHouse Mainz|h|||Kaiserstraße 20|55116||1kd|212|o
+Gutenberg Residenz Mainz|mh||||||1iy|1yt|o
+Gästehaus Ackermann|mh|||Alte Mainzer Straße 57|55129||19k|269|o
+H2 Hotel Mainz|h|3||Rheinallee 46|55118||1mz|20s|o
+Hof Ehrenfels|h|||Grebenstraße 5-7|55116||1iz|246|o
+Hotel Am Hechenberg|h|2||Am Schinnergraben 82|55129||1aq|24h|o
+Hotel Hammer|h|||Bahnhofplatz 6|55116||1k5|207|o
+Hotel Havana|h|||Rheinstraße 49|55116||1jo|24p|o
+Hotel Königshof|h|||Schottstraße 1|55116||1k5|209|o
+Hotel Mainzer Hof|h|3||Kaiserstraße|55116||1m1|22m|o
+Hotel Moguntia|h|||Nackstraße 48|55118||1lr|1ys|o
+Hotel Quartier 65|h|||Wormser Straße 65|55130||1fd|2bg|o
+Hotel Römerstein|h|||Draiser Straße 136f|55128||1g5|1we|o
+Hotel Schwan|h|||Liebfrauenstraße 7|55116||1jg|24m|o
+Hotel zum Schnackel|h||||||1n6|26d|o
+Hotel-Restaurant Zum Brünnchen|h|||Turnerstraße 1|55120||1pn|1qw|o
+INNdependence|h|3||Gleiwitzer Straße 4|55131||1fp|21d|o
+IntercityHotel Mainz|h|||Binger Straße 21|55131||1j9|1zp|o
+Jugendhaus Don Bosco - Gästehaus|ah|||Am Fort Gonsenheim|55122||1jt|1tz|o
+Kolpinghaus Mainz|ah|||Holzstraße 19|55116||1in|24x|o
+Pension Alt-Finthen|mh|||Flugplatzstraße 3a|55126||1ex|1c8|o
+Römerwallhotel|h|||Römerwall 51-55|55131||1im|1zr|o
+Schottenhof|h|||Schottstraße 6|55116||1k4|20h|o
+Sunny’s Hotel & Residence|h|||Am Kesseltal 6|55129||xz|21l|o
+Super 8 by Wyndham Mainz Zollhafen|h||||||1of|1yd|o
+Terminus|h||||||1jt|20c|o
+Weinhotel Wolf|h|4|||||su|215|o
+Wens Hotel|h|||Carl-Zeiss-Straße 24|55129||192|1zl|o
+Zur Birke|h|||Neue Mainzer Straße 87|55129||1aq|244|o
+Zur Ludwigsbahn|h|||Mainzer Straße 62|55124||1jn|1n7|o
+Zwei Raben Pension|mh||||||1aw|2ga|o
+easyboardinghouse|mh|||Heiligkreuzweg 108|55130||1dc|283|o
+ibis Hotel Mainz City|h|2||Holzhofstraße 2|55116||1i2|25t|o
+the niu Mood|h|||Mombacher Straße 6|55122||1l5|1xz|o
+Turm Fort Stahlberg|ap||2|Landwehrweg 31|55131||1gp|1zc|mo
+Appartement touristique (nom non renseigné)|ap||||||1iy|1yt|mo
+Campo Novo Business|ap|||Anni-Eisler-Lehmann-Straße 2a|55122||1lj|1xm|mo
+Ferienwohnung Eid|ap|||Catharina-Lothary-Straße 4|55130||1bc|295|mo
+bs apartments Mainz|ap||||||1ki|1nu|mo

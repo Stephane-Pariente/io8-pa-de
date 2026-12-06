@@ -1,0 +1,7 @@
+@de_birkenfeld|48.7|7.0|de|Birkenfeld
+Hochwald-Hotel Garni|h||20|Trierer Straße 15, 17|55765||7b0|18x|o
+Pension Allerhand|mh||3||||78w|1va|o
+Landgasthof Alt Birkenfeld|ah|||Wasserschiederstraße 16|55765||7bp|1bo|o
+Pension|ah|||Saarstraße 6-8|55765||7ao|19g|o
+Schönblick|h|||Schönblickweg 5|75217||1du|cjx|o
+Taormina|h|||Baumgartenstraße 6|75217||1b6|cmm|o

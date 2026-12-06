@@ -1,0 +1,15 @@
+@de_klotten|50.0|7.0|de|Klotten
+Zur Linde|h||26|Moselstraße 19|56818||19m|1k5|o
+Weinhotel - Restaurant »Hubertus«|h||23|Hauptstraße 35|56818||194|1il|o
+Hotel - Restaurant Kapellenhof|h||16|Am Kapellenberg 14|56818||193|1hf|o
+Hotel & Restaurant "Zur Post"|h|3|15|Bahnhofstraße 24|56818||19x|1kb|o
+Hotel »Dorfschänke«|h||15|Hauptstraße 82|56818||19l|1jh|o
+Weinhaus Thomas|h||9|Kirchstraße 2|56818||19d|1jr|o
+Gastätte-Pension »Mosella«|mh||8|Am Rosenberg 3|56818||1a7|1kz|o
+Gästehaus "Zum Achten Himmel"|mh||6||||19c|1j7|o
+Haus Cornely|mh||4|Fahrstraße 9|56818||19l|1jm|o
+Gästehaus Hilken-Loosen|mh||3||||19k|1je|o
+Gästezimmer Haus Nehren|mh||3|Kirchstraße 1|56818||19e|1jr|o
+Haus Ruth Heimes|mh||2||||18y|1i9|o
+Café-Restaurant Moselterrasse|mh|||Moselstraße 8|56818||199|1jl|o
+Weingut Theo Loosen|ap||||||18y|1ik|mo

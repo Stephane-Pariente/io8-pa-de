@@ -1,0 +1,7 @@
+@de_foritztal|50.2|11.1|de|Föritztal
+Hotel Kastanienhof|h|||Schießhausstraße 21|96524||xl|13j|o
+Pension Steiner|mh|||Ortsstraße 17|96524||137|10r|o
+Ferienhaus Grönland|ch|||Alte Handelsstraße 160|96524||1kt|zu|mo
+Ferienhaus am Mühlteich|ap|||Schierschnitzer Straße 42a|||uo|11u|mo
+Ferienwohnung Haus am Wald|ap|||Grönland 26|96524||1k7|102|mo
+Ferienwohnung Knittel|ap|||Friedhofstraße 7|96524||1hb|wj|mo

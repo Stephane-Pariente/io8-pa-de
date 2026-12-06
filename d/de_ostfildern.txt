@@ -1,0 +1,16 @@
+@de_ostfildern|48.6|9.1|de|Ostfildern
+3 Lions Boarding House|mh|||Kemnater Straße 6/1|73760||100|15a|o
+Centro Parkhotel Stuttgart|h|||Kreuzbrunnenstraße 103|73760||vl|1cz|o
+Filderhotel|h|||In den Anlagen 1|73760||w8|1hn|o
+Hirsch Hotel|h|3||Stuttgarter Straße 7|73760||zy|15m|o
+Hotel Adler Garni|h|||Wilhelmstraße 98|73760||uu|1hz|o
+Hotel Altes Rathaus|h|||Rathausplatz 4|73760||tx|19c|o
+Hotel Restaurant Lamm|h|||Plieninger Straße 3/1|73760||tr|18w|o
+Hotel am Stadtrand|h|||Rudolf-Diesel-Straße 1|73760||u3|1kt|o
+Hotel zur Germania|h|||Esslinger Straße 3|73760||v8|1ju|o
+Kemnater Hof|h||||||10f|z0|o
+Pension 21|h|||Hedelfinger Straße 14|73760||104|16h|o
+Pension Ebinger|mh|||Kaiserstraße 20|73760||ve|1j2|o
+Pension Erna|h|||Wilhelmstraße 26|73760||v0|1j5|o
+Pension Laas|mh|||Rinnenbachstraße 4|73760||uv|1hx|o
+Pension Streng-Reinhardt|mh|||Obere Wiesenstraße 22|73760||vz|1ha|o

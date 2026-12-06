@@ -1,0 +1,8 @@
+@de_ebersburg|50.3|9.6|de|Ebersburg
+Appartementhaus "Schlag"|mh||20|Kreuzbergstraße 7|36157||12t|1cl|o
+Ferienzimmer "Vier Jahreszeiten"|mh|||Altenmühle 4a|36157||1fo|1o9|o
+Hotel Alte Mühle|h|||Altenmühle 4|36157||1fm|1ob|o
+Pfadfinderhaus Röderhaid|ah|||Röderhaid 2-4|36157||1e1|1pk|o
+Privatpension "Izabela"|mh|||Sebastianstraße 2|36157||13c|1c3|o
+Appartement touristique (nom non renseigné)|ap||||||17q|1ac|mo
+Ferienhof Kleinhenz|ap|||Unterstellberg 5|36157||11a|1ey|mo

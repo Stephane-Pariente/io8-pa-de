@@ -1,0 +1,4 @@
+@de_groalmerode|51.1|9.6|de|Großalmerode
+Zum Goldenen Stern|h|3|11|An der Linde 1|37247||10r|1mo|o
+Jausenstation - Pension in Weißenbach|mh|||Weißenbachstraße 6|37247||17g|1ww|o
+Pempel|h|||In den Steinen 2|37247||17e|1f2|o

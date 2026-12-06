@@ -1,0 +1,15 @@
+@de_windelsbach|49.2|10.1|de|Windelsbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Wildkräuterhotel|h|3|18|Linden 11|91635||1jj|19w|o
+Hotel Landhaus Lebert|h|3|8|Schlossstraße 8|91635||1jh|1jf|o
+Gasthof zur Altmühlquelle|mh||3|Hornau 37|91635||1n1|1p8|o
+Biolandhof Korn Gasthaus Zur Krone|pe|||Burghausen 9|91635|||||1
+Gasthaus Zur Krone|mh|||9|91635||1k2|1xv|o
+Gasthof Linden & Wildkräuterhotel|h|||Linden 11|91635|||||1
+Landhotel Jagdschloß|h|||Schloßbergstraße 1|91635||1mk|1ai|o
+Pension Vorhof|mh|||Vorhofstraße 14|91635||1ma|188|o
+Camping- und Zeltplatz an der Naturbadestelle in Nordenberg|cp|||Am Waldschwimmbad 1|91635||||m|1
+Country-Resort Old West Ranch|x|||Am Waldschwimmbad 2|91635||||m|1
+Ferienwohnung Wiesinger|x|||Linden - Am Sandfeld 9|91635||||m|1
+Old-West-Ranch|ap|||Am Waldschwimmbad 2|91635||1m9|1eh|mo
+Öko-Ferienbauernhof Barthel|x|||Linden 13|91635||||m|1

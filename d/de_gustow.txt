@@ -1,0 +1,4 @@
+@de_gustow|54.1|13.1|de|Gustow
+Hotel Kajahn|h|||Prosnitz 1|||1fy|wo|o
+Chalet (nom non renseigné)|ch||||||1k2|wi|mo
+Haus Bernsteinchen|ch|||Dorfstrasse 5A|||1k8|vw|mo

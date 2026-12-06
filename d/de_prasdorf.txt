@@ -1,0 +1,5 @@
+@de_prasdorf|54.2|10.1|de|Prasdorf
+Ferienhof Plagmann|mh|||Dorfstraße 2|24253||1d5|1j7|o
+Chalet (nom non renseigné)|ch||||||1cs|1j5|mo
+Chalet (nom non renseigné)|ch||||||1ad|1i5|mo
+Ferienhof Harms|ch|||Hagener Weg 10a|24253||1ae|1ho|mo

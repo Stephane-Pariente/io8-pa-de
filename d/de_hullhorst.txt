@@ -1,0 +1,8 @@
+@de_hullhorst|52.1|8.4|de|Hüllhorst
+Heimstätte Dünne|mh||||||145|1h6|o
+Hotel-Restaurant Kahle Wart|h|||Oberbauerschafter Straße 220|32609||19u|1ja|o
+Wiehen-Therme Struckmeier|h|||Am Reineberg 18|32609||1gk|1vr|o
+Ferienwohnung Andreas Dahm|ch|||Ostermeiersfeld 10|32609||1ds|1ro|mo
+Ferienwohnung Harald Kühn|ch|||Hülsdornweg 8|||1b1|22d|mo
+Gäste- und Seminarhaus am Wiehengebirge|ch|||Wiehengebirgsweg 274|||1ag|1gq|mo
+Hôtel (nom non renseigné)|h|||Löhner Straße 51|32609||1a3|25m|mo

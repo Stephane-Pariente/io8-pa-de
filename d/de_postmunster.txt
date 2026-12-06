@@ -1,0 +1,8 @@
+@de_postmunster|48.3|12.7|de|Postmünster
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienhof Geier|pe|||Lang 1|84389|||||1
+Landgasthof Hasenberger|mh|||1|84389||tg|1ey|o
+Seehotel Moldan|h|||Seestr. 10|84389||w7|1h5||1
+Seehotel Moldan|h|||Seestr. 10|84389||w7|1h5||1
+Ferienhäuser Postmünster|ap|||Beckenrandstr. 1|84389||||m|1
+Ferienhäuser Postmünster|ap|||Beckenrandstr. 1|84389||||m|1

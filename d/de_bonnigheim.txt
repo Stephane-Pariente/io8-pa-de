@@ -1,0 +1,5 @@
+@de_bonnigheim|48.9|8.9|de|Bönnigheim
+Bebenhauser Hof|h||||||13m|1i3|o
+Hohensteiner Hof|h|||Kirchheimer Straße 159|74357||13b|1q1|o
+Hotel Adler am Schloss|h|3||Schloßstraße 34|74357||133|1hn|o
+Ferienwohnungen Krapf|ap|||Im Frauenberg 3|74357||109|1g5|mo

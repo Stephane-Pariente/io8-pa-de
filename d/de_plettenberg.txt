@@ -1,0 +1,6 @@
+@de_plettenberg|51.0|7.6|de|Plettenberg
+Haus Battenfeld|h|||Landemerter Weg 1|58840||1lw|28c|o
+Heidrichs|h||||||1e0|205|o
+Hotel Lotus|h|||Lennestraße 46|58840||1tc|1t0|o
+Hotel Weidenhof|h|3||Auf der Weide 31|58840||1pm|23e|o
+SGV-Wanderheim Wiehardt|ah|||1|58840||1mq|1hf|o

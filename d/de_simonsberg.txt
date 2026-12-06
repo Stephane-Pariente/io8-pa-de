@@ -1,0 +1,4 @@
+@de_simonsberg|54.3|8.8|de|Simonsberg
+Hotel Lundenbergsand|h|||Lundenbergweg 3|25813||16t|1ac|o
+Chalet (nom non renseigné)|ch||||||174|1bv|mo
+Das Finkhaus|ap|||Finkhausweg 4|25813||1b8|1o5|mo

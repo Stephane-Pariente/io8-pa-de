@@ -1,0 +1,10 @@
+@de_konigslutteramelm|52.1|10.6|de|Königslutter am Elm
+Kärntner Stub'n|h||23|Fallersleber Straße 23|38154||18p|1ok|o
+Alte Wassermühle|h|||Gartenweg 1|38154||174|1q8|o
+Altes Brauhaus|h|||Westernstraße 24|38154||16a|1nh|o
+Avalon Hotel Königshof|h||||||16z|1kb|o
+Lindenhof|h|3||Im Winkel 23|38154||18g|168|o
+Motel Königslutter|mo|||Helmstedter Straße 40|38154||15b|1p5|o
+Pension Bertram|mh||||||zn|2bq|o
+Zum weißen Roß|h|||Landstraße 8|38154||17p|16p|o
+zur Post|h|||Steimker Straße 19|38154||1lk|1np|o

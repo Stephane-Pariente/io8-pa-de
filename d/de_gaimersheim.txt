@@ -1,0 +1,5 @@
+@de_gaimersheim|48.6|11.2|de|Gaimersheim
+Gästehaus am Reisberg|h|||Kiefernweg 2|85080||1up|1b2|o
+Hotel New In|h|||Dieselstraße 9|85080||1g0|1dr|o
+Parkhotel Heidehof|h|||Ingolstädter Straße 121|85080||1e2|1dd|o
+Pension B&M|mh|||Dieselstraße 6a|85080||1fx|1dp|o

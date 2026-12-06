@@ -1,0 +1,5 @@
+@de_emskirchen|49.4|10.5|de|Emskirchen
+Restaurant - Hotel Rotes Herz|h||12|Hindenburgstraße 21|91448||15s|1o3|o
+Landgasthof Zum Erlengrund|h||10|Erlengründlein 6|91448||14e|1jj|o
+Alte Poststation Goldener Hirsch|h|||Marktplatz 6|91448||15n|1op|o
+Pension Emskirchen|mh||||||16b|1oq|o

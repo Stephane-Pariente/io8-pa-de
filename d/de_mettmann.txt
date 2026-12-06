@@ -1,0 +1,9 @@
+@de_mettmann|51.1|6.8|de|Mettmann
+Land Gut Höhne|h|4|135|Düsseldorfer Straße 253|40822||16o|10o|o
+Gavi|h|||Talstraße 310|40822||z6|15u|o
+Hotel Alte Fabrik|h|||Bergstraße 16|40822||15i|1gb|o
+Hotel Am Röttgen|h|||Elberfelder Straße 180|40822||15o|1lq|o
+Hotel Mettmann|h||||||19a|151|o
+Luisenhof|h||||||19r|18o|o
+Wyndham Garden Hotel Düsseldorf Mettmann|h|||Peckhauser Straße 5|40822||17g|164|o
+Chalet (nom non renseigné)|ch||||||vx|163|mo

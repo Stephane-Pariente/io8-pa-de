@@ -1,0 +1,5 @@
+@de_westensee|54.1|9.7|de|Westensee
+Gästehaus Falkenhof|mh|||Rosenberg 4|24259||1b8|1aq|o
+Jugendherberge Westensee|ah|||Am See 24|24259||1cj|1ly|o
+Haus auf dem Berg|ap|||Auf dem Berg 5|24259||19z|1ym|mo
+Mühle Westensee|ch|||Bossee 4|24259||1fi|1jp|mo

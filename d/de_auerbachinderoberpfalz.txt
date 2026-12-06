@@ -1,0 +1,4 @@
+@de_auerbachinderoberpfalz|49.5|11.4|de|Auerbach in der Oberpfalz
+Pension Drei Linden|mh||||||222|1kr|o
+Waldgaststätte Rußhütte|mh||||||1fh|1hu|o
+Zum Mittler|mh|||Steinamwasser 4|91275||1r6|1l5|o

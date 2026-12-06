@@ -1,0 +1,12 @@
+@de_rossbach|47.8|12.3|de|Rossbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Biergarten Freundorfer|pe|||Bergstr. 3|94439|||||1
+Bierstüberl Schork|pe|||Unterradlsbach 18|94439|||||1
+Cafe Schmalhofer|pe|||Müllerstr. 2|94439|||||1
+Gasthaus Hofbauer|pe|||Schulstr. 4|94439||16l|1dz||1
+Gasthaus Jahrstorfer|pe|||Hauptstr. 22|94439|||||1
+Gasthaus Maier|pe|||Untergrafendorf 13|94439|||||1
+Gasthaus Unertl|pe|||Höglsberg 4|94439|||||1
+Gasthaus zur Post|pe|||Münchsdorfer Str. 8|94439|||||1
+Pension 'Berghof'|pe|||Hansled 1|94439|||||1
+Pilspub Freundorfer|pe|||Rembacher Str. 10|94439|||||1

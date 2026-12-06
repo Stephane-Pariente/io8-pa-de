@@ -1,0 +1,36 @@
+@de_beilngries|48.9|11.3|de|Beilngries
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Die Gams|h|4|62|Hauptstraße 16|92339||11g|1ck|o
+Schattenhofer|h||49|Hauptstraße 44|92339||11t|1bw|o
+Der Millipp|h|4|34|Hauptstraße 9|||115|1ce|o
+Garni Wagner|h||9|Hauptstraße 45|||11r|1br|o
+Alter Bahnhof|mh|||Neumarkter Straße 12|92339||12w|1bx|o
+Alter Bahnhof Café|pe|||Neumarkter Str. 12|92339|||||1
+Altstadthotel Millipp|h||||||117|1cj|o
+Arzberghof|mh||||||ya|1ne|o
+Fuchsbräu|pe|4||Hauptstraße 23|92339||11f|1ce||1
+Hotel Altmühlberg|h|3||Dorfstraße 4a|||vo|1ks|o
+Hotel Fuchsbräu|h|||Hauptstraße 23|92339||11f|1ce||1
+Landgasthof Euringer|h|3|||||uq|1kc|o
+Tagungshaus Schloss Hirschberg|mh|||70|92339||123|17z|o
+Betz|ch|||Ottmaringer Straße 13|||12t|1ej|mo
+Betz|ch|||Arzbergstraße 8|||10u|1eg|mo
+Dintner|ap|||Im Waller 16|||12n|19z|mo
+Ferienhaus Altstadtgarten|ap|||Brunnenbäckergasse 15|92339||||m|1
+Ferienwohnung Am Bergl, Familie Eckerle|ap|||Am Bergl 4|92339||||m|1
+Ferienwohnung Flurerturm|ap|||Innerer Graben 23|92339||||m|1
+Ferienwohnung Haus Mader|ap|||Flurstraße 5|92339||||m|1
+Grad|ap|||Obere Weinbergstraße 33|||112|18t|mo
+Grad|ap|||Hans-Schöpf-Straße 10|||12c|1a9|mo
+Kundler|ap|||Schwabenstraße 10|||101|1bk|mo
+Kürzinger|ap|||Utzmühlstraße 6|||126|1b0|mo
+Leidl|ap|||Biberbacher Weg 22|||13g|19w|mo
+Mader|ap|||Flurstraße 5|||105|1cg|mo
+Meyer|ap|||Obere Weinbergstraße 31|||113|18w|mo
+Nachtmann|ap|||Hirschberger Straße 32|||12i|19w|mo
+Plank|ap|||Ottmaringer Straße 5|||12o|1e4|mo
+Rabl|ap|||Obere Weinbergstraße 20|||11a|191|mo
+Schestak|ap|||Kappenbauerweg 7|||12a|19l|mo
+Schmidbauer|ap|||Schulstraße 33|||vh|1j4|mo
+Zimmermann|ch|||Birkenweg 2|||10x|1ek|mo
+Öttl|ap|||Egerländer Straße 18|||zp|1cg|mo

@@ -1,0 +1,3 @@
+@de_kleinmaischeid|50.3|7.4|de|Kleinmaischeid
+Maischeider Hof|h|||Hauptstraße 45|56271||1n0|1la|o
+Thalhauser Mühle|h||||||1il|1fc|o

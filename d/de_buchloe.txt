@@ -1,0 +1,4 @@
+@de_buchloe|47.9|10.6|de|Buchloe
+Alpenflair Hotel|h||30|Münchener Straße 49|86807||10m|11v|o
+`s gänsebleamla|mh||3|Eschleweg 2|86807||ut|18p|o
+Gasthof Eichel|h|||Rathausplatz 4|86807||126|zj|o

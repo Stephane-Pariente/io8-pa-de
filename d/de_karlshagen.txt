@@ -1,0 +1,24 @@
+@de_karlshagen|54.0|13.7|de|Karlshagen
+Bike-Usedom|h|||Hugo-Elsner-Straße 5|17449||ya|12b|o
+Dünenschloss|h|||Strandstraße 11|17449||xl|130|o
+Feriendomizil „KuR Sommer“|mh|||Hafenstraße 24|17449||v5|zw|o
+Ferienhaus "Heike"|mh|||Hafenstraße 21E|17449||v1|z8|o
+Ferienpark Dünenkiefer|h||||||w5|151|o
+Jugend- und Familienhotel "Hotel am Meer"|h|||Zeltplatzstraße 2|17449||xl|138|o
+Nebengebäude Hotel Nordkap|h||||||wx|10m|o
+Nordkap|h|4||Strandstraße 8|17449||wt|10r|o
+Strandhotel Karlshagen|h|||Strandpromenade 1|17449||xl|13f|o
+"Direkt am Wasser"|ap||3|Am Hafen 4|||u3|vn|mo
+Appartement touristique (nom non renseigné)|ap|||Am Hafen 2|||u6|v1|mo
+Chalet (nom non renseigné)|ch|||Hauptstraße 39a|17449||vg|116|mo
+Chalet (nom non renseigné)|ch||||||vi|15z|mo
+Chalet (nom non renseigné)|ch||||||vv|15k|mo
+Ferienhaus Jornitz|ch||||||xe|11t|mo
+Ferienhaus Korthals|ch|||Hafenstraße 54|17449||uc|y3|mo
+Ferienhaus Vratny|ap||||||xa|11m|mo
+Ferienhausanlage Wiesengrund|ch|||Wiesengrund 6|17449||vz|zn|mo
+Ferienwohnung "Michel"|ap|||Am Maiglöckchenberg 17|17449||xg|11x|mo
+Ferienwohnungen Hafenidyll|ap|||Am Hafen 4|||u7|vf|mo
+Ferienwohnungen Hafenkiek|ap|||Am Hafen 4|17449||u3|vk|mo
+Frühstückspension Maiglöckchen|ap||||||x8|11h|mo
+Hafenidyll|ap|||Am Hafen 4|17449||u4|vl|mo

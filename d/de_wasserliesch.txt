@@ -1,0 +1,8 @@
+@de_wasserliesch|49.6|6.4|de|Wasserliesch
+Waldhotel Albachmühle|h|3|32|Albach 6|54332||tn|z4|o
+Gästehaus Giwer-Greif|mh|||Neudorfstraße 24|54332||uo|11v|o
+Gästehaus Rausch|mh|3||Hadelsgraben 9|54332||sf|13y|o
+Landhaus Lutz|mh|4||Römerstraße 62|54332||tg|12d|o
+Scheid's Hotel|h|||Reiniger Straße 48|54332||tg|14r|o
+Ferienwohnung Carola Klassen|ap||||||u4|12u|mo
+Ferienwohnung Marga Schu|ap||||||t9|12r|mo

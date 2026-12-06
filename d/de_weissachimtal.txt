@@ -1,0 +1,11 @@
+@de_weissachimtal|48.8|9.3|de|Weissach im Tal
+Chalet (nom non renseigné)|ch|||Herrenwiesen 12|71554||y4|1lg|mo
+Chalet (nom non renseigné)|ch|||Falkenstraße 5|71554||w5|1fr|mo
+Chalet (nom non renseigné)|ch|||Mühlhalde 3|71554||118|1c5|mo
+Chalet (nom non renseigné)|ch|||Trollingerweg 10|71554||zk|1fs|mo
+Chalet (nom non renseigné)|ch|||Silvanerweg 11|71554||z9|1ev|mo
+Chalet (nom non renseigné)|ch|||Bergklinge 5|71554||x8|1jz|mo
+Chalet (nom non renseigné)|ch|||Sandberg 3/2|71554||10o|1ca|mo
+Chalet (nom non renseigné)|ch|||Goethestraße 13|71554||zy|1c6|mo
+Ferienwohnung Breuer|ap|||Seeberg 14|71554||y5|1gi|mo
+Ferienwohnung Schülmann|ap|||In den Rohrwiesen 8|71554||vh|1jm|mo

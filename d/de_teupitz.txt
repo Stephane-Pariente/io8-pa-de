@@ -1,0 +1,5 @@
+@de_teupitz|52.0|13.4|de|Teupitz
+Schenk von Landsberg|h||14|Lindenstraße 5|15755||11f|1ni|o
+Gästehaus Kleine Mühle|mh||||||zp|1gz|o
+Chalet (nom non renseigné)|ch|||Seestraße 18|15755||vf|1o8|mo
+Erholung am Wald & See|ap|||Dorfplatz 1|15755||vm|1q0|mo

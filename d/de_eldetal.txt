@@ -1,0 +1,9 @@
+@de_eldetal|53.1|12.4|de|Eldetal
+Café Scheune|mh|||Dorfstraße 1|17209||1in|13p|o
+Zum Kleinen Urlaub|mh|||Dorfstraße 39|17209||1gw|x5|o
+"Klötzchen"|ch||||||1cm|uh|mo
+"Tiny 1"|ch||||||1ck|ug|mo
+"Tiny 2"|ch||||||1cl|ub|mo
+"Tiny 3"|ch||||||1ck|u9|mo
+"Tiny 4"|ch||||||1co|uj|mo
+"Tiny 5"|ch||||||1ck|u9|mo

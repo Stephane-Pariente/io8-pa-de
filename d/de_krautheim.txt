@@ -1,0 +1,5 @@
+@de_krautheim|49.2|9.5|de|Krautheim
+BSK-Gästehaus|mh||||||1eu|11z|o
+Donativo Pilgerherberge|mh||||||1bf|w8|o
+Ferienhof Hettinger|mh|||Sonnenhalde 6|74238||1f9|zg|o
+Landgasthof zur "KRONE"|mh|||König-Albrecht-Straße 3|74238||1g7|11l|o

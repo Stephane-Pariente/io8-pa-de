@@ -1,0 +1,4 @@
+@de_deuerling|48.9|11.8|de|Deuerling
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Brauereigasthof Goss|mh||2|Regensburger Straße 16|93180||11i|ty|o
+Ferienwohnung Brunhilde Wild|ap|||Elsterhain 7|93180||||m|1

@@ -1,0 +1,12 @@
+@de_fritzlar|51.0|9.1|de|Fritzlar
+Hotel-Restaurant "Zum Büraberg"|h||33|Bahnhofstraße 5|34560||yh|xb|o
+FZ Hotel|h||21|Im Wehrengrund 7|34560||13o|1d7|o
+Hotel & Restaurant Kaiserpfalz|h||18||||10k|1d6|o
+Hubertushof|mh||5|Pfarrstraße 1|34560||xv|x0|o
+Reit- und Ferienhof Emstal|mh||4|In der Lücke 4|34560||1b4|1ik|o
+Café Land und Leute|mh|||Birkenweg 56|34560||t1|10a|o
+Haus an der Eder|mh||||||za|1ek|o
+Hotel Restaurant Domgarten|h||||||10d|1cs|o
+Pension Herr Berge|mh|||Bonifatiusstraße 32|34560||12f|15k|o
+Chalet (nom non renseigné)|ch||||||180|1a5|mo
+Gildehaus Fritzlar / Ferienwohnung|ap|||Marktplatz|||10n|1cn|mo

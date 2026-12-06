@@ -1,0 +1,39 @@
+@de_lychen|53.0|13.1|de|Lychen
+Beenzhof|mh|||Beenzhof 1|17279||1yi|1vh|o
+Eichhof Ferienanlage|mh|||Eichhof 4|17279||208|1f7|o
+Ferienhaus-Park Brennickenswerder|mh|||Brennickenwerder 1|17279||1gk|1h6|o
+Ferienpark "Am Großen Dreisee"|mh|||Drei Seen 3|17279||1pj|1xw|o
+Ferienpark Seenland|mh|||Großer Lychensee 6|17279||1l6|1cc|o
+Forsthaus am Zenssee|mh|||Wuppgarten 1|17279||1fe|1yr|o
+Hof Georgenhöhe|mh|||Rutenberger Straße 6|17279||1qa|1my|o
+Lychen House|mh|||Kirchstraße 3|17279||1m5|1np|o
+Pension "Am Zenssee"|mh|||Wuppgarten 4|17279||1h0|1yu|o
+Pension zum Zenshaus|mh|||Martin-Bachhuber-Straße 4|17279||1kf|1qu|o
+Schlüßhof|h|||Schlüßhof 1|17279||1m8|1g1|o
+Seehotel Lindenhof|h|||Lindenhof 1|17279||1ox|1hh|o
+Sängerslust|h|||Haus am Zenssee 2|17279||1j7|1tt|o
+Waldesruh|mh|||Springstraße 9|17279||1pi|1lf|o
+Waldwerk Wurlgrund|mh|||Wurlweg 1|17279||1nt|1dw|o
+Remise am Mühlenbach|ch||5|Stabenstraße 21|17279||1mr|1nh|mo
+Bootschaft Studios Lychen|ap||4|Templiner Straße 3|17279||1m3|1ol|mo
+Appartement touristique (nom non renseigné)|ap||||||1na|1jb|mo
+Chalet (nom non renseigné)|ch|||Kolbatzer Mühle 1|17279||1vh|29d|mo
+Chalet (nom non renseigné)|ch|||Sandweg|17279||1pq|1dn|mo
+Chalet (nom non renseigné)|ch||||||1qe|1fc|mo
+Ferienhaus Lychen|ch|||Strelitzer Straße 10a|17279||1ri|1i0|mo
+Ferienwohnung Kietzmann|ap|||Springstraße 3|17279||1ox|1ly|mo
+Ferienwohnungen Gut Eichhof|ap|||Eichhof 3|17279||20e|1fz|mo
+Fischerhaus|ch|||Küstrinchen 9|17279||1qa|24y|mo
+Hôtel (nom non renseigné)|h||||||1p0|1hl|mo
+Kolbatzer Mühle|ap|||Kolbatzer Mühle 1|17279||1vi|294|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1k0|1nm|mo
+Re:hof|ap|||Dorfstraße 23|17279||1y3|1kv|mo
+Sommerfrische Lychen|ap|||Stargarder Straße 6|17279||1mu|1nv|mo
+Vierseitenhof Retzow|ap||||||1rk|1a8|mo
+Wiekhaus|ch|||Vogelgesangstraße 5|17279||1m9|1n9|mo
+Wiekhaus am See|ch||||||1m8|1n0|mo
+Zigappo Classique|ch|||Dorfstraße 1M|17279||1wd|1k1|mo
+Zigappo Directeur|ch||||||1wb|1k4|mo
+Zigappo Orientale|ch|||Dorfstraße 1M|17279||1wa|1k2|mo
+Zigappo Pullman|ch||||||1wb|1jz|mo
+krohmsee-idyll|ap||||||1w6|1kg|mo

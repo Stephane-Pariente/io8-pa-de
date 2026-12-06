@@ -1,0 +1,9 @@
+@de_eggenfelden|48.2|12.6|de|Eggenfelden
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Garni Leitl|h||||||1ki|16q|o
+Mariandl im Oberwirt Hotel|h|||Hofmark 34/36|84307|||||1
+Pension Alram-Hof|mh|||Tiefstadt 3|84307||1hp|1ag|o
+Zum Obernwirt|mh||||||15j|11j|o
+Mariandl im Oberwirt|ap|||Hofmark 34-40|84307||||m|1
+Wohnmobilstellplatz bei Gern|cp||||84307||||m|1
+Wohnmobilstellplatz in Eggenfelden|cp||||84307||||m|1

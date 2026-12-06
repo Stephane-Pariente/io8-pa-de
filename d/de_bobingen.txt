@@ -1,0 +1,5 @@
+@de_bobingen|48.1|10.7|de|Bobingen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gästehaus Krone|h|||Hochstraße 7|86399||1b8|10y|o
+Hotel Schempp|h|4||Bischof-Ulrich-Straße 2|86399||1d0|131|o
+Sieben Zimmer & Ein Tisch|x|||Hans-Sachs-Str. 19|86399||||m|1

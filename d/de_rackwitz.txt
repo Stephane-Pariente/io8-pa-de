@@ -1,0 +1,5 @@
+@de_rackwitz|51.3|12.2|de|Rackwitz
+Apartment-Hotel Rackwitz|h||||||13s|1bq|o
+HofGut Kreuma|mh|3||Kreumaer Dorfstraße 29|04519||1bp|1hy|o
+Pension Baier|mh|||Dorfplatz 3|04519||1e6|183|o
+Pension Gutshof Podelwitz|mh|||Wiederitzscher Straße 19|04519||zf|1ee|o

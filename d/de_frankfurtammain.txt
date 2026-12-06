@@ -1,0 +1,300 @@
+@de_frankfurtammain|49.9|8.4|de|Frankfurt am Main
+Sheraton Frankfurt Airport Hotel|h||1008|Hugo-Eckener-Ring 15|60549||16a|1c3|o
+Steigenberger Airport Hotel Frankfurt|h|5|544|Unterschweinstiege 16|60549||180|1gn|o
+Leonardo Royal Hotel Frankfurt|h||449||||1h7|28r|o
+Hotel Meliã Frankfurt|h||430|Senckenberganlage 13|60325||1o2|1xv|o
+Radisson Blu|h||428|Franklinstraße 65|60486||1oe|1r2|o
+NH Collection Frankfurt Spin Tower|h||414||||1lp|1yv|o
+nhow Frankfurt|h||375||||1me|1yh|o
+ATLANTIC Hotel Frankfurt|h||373|Europa-Allee 68|||1m2|1vb|o
+The Westin Grand Frankfurt|h|5|372|Konrad-Adenauer-Straße 7|60313||1ny|27t|o
+IntercityHotel Frankfurt Airport|h|3|360|Am Luftbrückendenkmal 1|60549||10x|1hg|o
+Hilton Frankfurt City Centre|h|4|342|Hochstraße 4|60313||1o9|250|o
+Hilton Garden Inn Frankfurt Airport|h|3|334|The Squaire 20|60549||16m|1bn|o
+Steigenberger Frankfurter Hof|h||303||||1md|24n|o
+Leonardo Hotels|h||295||||1cf|20s|o
+Scandic Frankfurt Museumsufer|h||293||||1kx|22h|o
+Lindner Hotel Frankfurt Hochst|h|4|285|Bolongarostraße 100|65929||1k3|16m|o
+A&O Galluswarte|ah||273|Mainzer Landstraße 226-230|60327||1kp|1w9|o
+NH Avani Frankfurt City Hotel|h||256||60313||1oc|27q|o
+Moxy Frankfurt City Center|h||255|Thurn-und-Taxis-Platz 8|60313||1o0|25v|o
+Hilton Frankfurt Airport|h||249|The Squaire|60549||16l|1bv|o
+b'mine Frankfurt Airport|h||241||||16x|1gx|o
+H4 Hotel Frankfurt Messe|h|4|236|Oeserstraße 180|65933||1mh|1i8|o
+Le Méridien Parkhotel Frankfurt|h|5|220|Wiesenhüttenplatz 38|60329||1l6|21z|o
+Fleming's Selection Hotel Frankfurt-City|h||202|Eschenheimer Tor 2|60318||1of|25v|o
+Hampton by Hilton Frankfurt Airport|h|3|196|Thea-Rasche-Straße 6|60549||179|1gj|o
+Hampton by Hilton Frankfurt City Centre East|h|3|182|Grusonstraße 4|60314||1my|2da|o
+Kennedy 89 - The Unbound Collection by Hyatt|h|5|181|Stresemannallee 28|60596||1im|232|o
+Holiday Inn Express Frankfurt-Messe|h||175|Gutleutstraße 296|60327||1iw|1wd|o
+Best Western Plus Welcome Hotel|h||173|Leonardo-da-Vinci-Allee 2|60486||1ne|1r7|o
+B&B Hotel Frankfurt City-Ost|h||170|Hanauer Landstraße 117|60314||1ms|2e1|o
+Lindner Hotel Frankfurt Sportpark|h|3|170|Otto-Fleck-Schneise 8|60528||1al|1vb|o
+Meininger Hotel Frankfurt/Main Flughafen|h||168|Bessie-Coleman-Straße 11|60549||17b|1h6|o
+Hilton Garden Inn Frankfurt City Centre|h|4|167|Weserstraße 43|60329||1md|22e|o
+B&B Hotel Frankfurt Hbf|h||164||||1m5|204|o
+Ibis Budget Frankfurt City Ost|h||159||||1mk|2ea|o
+Hampton by Hilton Frankfurt City Centre Messe|h|3|158|Europa-Allee 46|60327||1m1|1wn|o
+JW Marriott Hotel Frankfurt|h||155||||1nq|260|o
+Capri by Fraser|h|4|153|Europa-Allee 42|60327||1m2|1x2|o
+Motel One Frankfurt-Riverside|h||149||||1mb|297|o
+DORMERO Hotel|h|4|148|Lissabonner Straße 2|60327||1ls|1vt|o
+The Florentin|h||147|Paul-Ehrlich-Straße 9|60596||1iu|22m|o
+DoubleTree by Hilton Frankfurt Niederrad|h||146|Herriotstraße 2|60528||1e5|1rc|o
+Lindner Hotel Frankfurt Main Plaza|h|4|118|Walther-von-Cronberg-Platz 1|60594||1la|2a5|o
+Premier Inn Frankfurt City Centre|h|3|116|Elbestraße 5|60329||1lj|22s|o
+Ibis Frankfurt City West|h||114|Breitenbachstraße 7|60487||1r2|1s6|o
+Leonardo Hotel Frankfurt City Center|h||108|Münchener Straße 59|60329||1ld|21w|o
+Mercure Hotel Kaiserhof Frankfurt City Center|h||106||||1lu|227|o
+The Frankfurt Hotel|h||88|Am Hauptbahnhof 2|60329||1lb|21s|o
+Hyatt House Frankfurt Goetheplatz|h||86|Große Gallusstraße 10|60311||1mw|248|o
+Hotel am Zoo|h||79||||1nu|2an|o
+Grand Hotel Dream|h||71||||1nh|28p|o
+The Domicil Hotel|h||67||||1md|21d|o
+NH Frankfurt Messe|h||65|Friedrich-Ebert-Anlage 38|60325||1mz|1z6|o
+MY CLOUD Transit Hotel|h||59||60549||14e|1ac|o
+Rödelheimer Hof am Wasserturm|h||52||||1rs|1hw|o
+Arena am Zoo|h|3|50|Theobald-Christ-Straße 19|60316||1nl|2ap|o
+Schöne Aussicht|h|3|48|Im Sperber 24|60388||1yn|2qs|o
+Senator Hotel Frankfurt|h||47||||1ih|264|o
+Hotel Harheimer Hof|h||46|Alt-Harheim 11|60437||26f|29a|o
+Hotel Palmenhof|h||45|Bockenheimer Landstraße 89-91|60325||1ow|1zr|o
+Hotel an der Messe|h|4|45|Westendstraße 104|60325||1nx|1yd|o
+Attaché|h||41|Kölner Straße 10|||1lp|1xq|o
+Hotel Hübler|h||41||||1lb|28n|o
+Hotel Scala|h||40||||1oa|27b|o
+SAKS Urban Design Hotel Frankfurt|h||39||||1ok|1zx|o
+Garni Hotel Rödelheimer Hof|h|3|38|Friedrich-Kahl-Straße 22a|60489||1si|1hs|o
+Hotel Villa Orange|h||38||||1pc|28e|o
+Sophien Hotel|h||36||||1q0|1xl|o
+Hotel My Main|h||35||||1m9|287|o
+Hotel Zeil|h||35||||1nq|299|o
+Goethe Business Hotel|h||34|Schmidtstraße 55|60326||1ks|1o7|o
+Hotel Topas|h||33||||1lr|200|o
+Hotel Villa Florentina|h||32||||1mz|20s|o
+Hotel Cristall|h||30||||1lp|20e|o
+Hotel Markgraf|h||30|Deuil-La-Barre-Straße 103|60437||2bw|24o|o
+Villa Oriental|h||30|Baseler Straße 21|60329||1kv|21g|o
+Willy Hotel Frankfurt|h||30|Neue Mainzer Straße 24|60311||1ma|249|o
+Fair Hotel Villa Diana|h|3|26||||1nt|1zh|o
+Hotel Schmärrnche|h||22|Kleine Spillingsgasse 10|60385||1s6|2ep|o
+Hotel Bova|h||21||||1lq|20d|o
+Hotel Isabella|h||18||||1pi|1nw|o
+Hotel Liebig|h||18||||1ps|21j|o
+Brighella|h||14|Eschersheimer Landstraße 442|60433||1xr|215|o
+Hotel Frankenhof|h||14||||1kk|1r2|o
+Gute Stuben|h||13|Kölner Straße 42|60327||1lp|1x0|o
+Hotel West an der Bockenheimer Warte|h|3|13|Gräfstraße 81|60486||1p1|1xf|o
+Hotel Gölz|h||12||||1o7|1z8|o
+Hotel Gute Nacht|h||11|Homburger Landstraße 785|60437||28r|21z|o
+Kleine Villa Frankfurt|h||5|Schwarzwaldstraße 160|60528||1dv|1yj|o
+25h|h||||||1mv|2ex|o
+25hours|h|||Niddastraße 58|60329||1m6|213|o
+Adina Apartment Hotel Frankfurt Neue Oper|h|||Wilhelm-Leuschner-Straße 6|60329||1lk|23o|o
+Adina Apartment Hotel Frankfurt Westend|h|||Osloer Straße 3|60327||1m3|1yo|o
+Admiral Hotel|h||||||1nq|2ay|o
+Alexander am Zoo|h||||||1oj|2cd|o
+Apadana|h|||Stuttgarter Straße 9|60329||1kc|21b|o
+Aparthotel Adagio Frankfurt City Messe|h||||||1nm|1xh|o
+Appartements Johann Wolfgang|h||||||1h4|27d|o
+Art-Hotel Robert Mayer|h||||||1og|1w2|o
+Aurelia|h|||Arnoldshainer Straße 16a|60489||1r4|1lo|o
+B&B Hotel Frankfurt Messe|h|||Leonardo-da-Vinci-Allee 40|||1ng|1op|o
+B&B Hotel Frankfurt Nord|h|||Heinrich-Lanz-Allee 3|60437||28q|1xq|o
+B&B Hotel Frankfurt-Airport|h|||Colmarer Straße 10|60528||1e3|1p6|o
+B&B Hotel Frankfurt-Niederrad|h|||Colmarer Straße 3|60528||1em|1p0|o
+B&B Hotel Frankfurt-West|h|||Wilhelm-Fay-Straße 53|65936||1sd|1cr|o
+Backer|mh||||||1op|206|o
+Bergen Villa|h|||Fritz-Schubert-Ring 61|60388||1yp|2sa|o
+Best Western Hotel Airport Frankfurt|h|||De-Saint-Exupéry-Straße 6|60549||179|1ie|o
+Bliss Hotel|h||||||1m0|203|o
+Bold Hotel Frankfurt Messe|h|||Idsteiner Straße 15|60326||1l5|1uy|o
+Boutique Kaiser Hotel & Apartments|h||||||1ly|22n|o
+Brera Serviced Appartments|h|||Solmsstraße 56|60486||1or|1rw|o
+Bristol Hotel|h|||Ludwigstraße 15|60327||1lq|1zu|o
+Carlton|h|||Karlstraße 11|60329||1m3|217|o
+Citadines City Centre Frankfurt|h||||||1lv|1y0|o
+City Hotel Frankfurt|h|3|||||1nc|28t|o
+City Hotel Mercator|h||||||1pe|28j|o
+City Hotel West|h|3||Moselstraße 35|60329||1lw|21t|o
+Colour Hotel|h||||||1l4|21o|o
+Concorde|h|||Karlstraße 9|60329||1m2|217|o
+Crowne Plaza|h|||Lyoner Straße 44-48|60528||1d8|1rh|o
+DJH - Jugendherberge Frankfurt|ah||||||1li|28e|o
+Döpfner's im Maingau|h|||Schifferstraße 38|60594||1kt|27m|o
+Düsseldorfer hof|h|||Düsseldorfer Straße 19|||1m3|20e|o
+Expo|h||||||1ns|27n|o
+FAIR Hotel Frankfurt West|h|||Friedrich-Kahl-Straße 22|60489||1sk|1hs|o
+Fair Hotel Frankfurt|h||||||1lt|1z9|o
+Five Elements Hostel|ah|||Moselstraße 40|60329||1m3|21r|o
+Fleming's Hotel|h||||||1lx|20g|o
+Frankfurt Central Hostel|ah||||||1k4|1tl|o
+Frankfurt Hostel|ah|||Kaiserstraße 74|60329||1lq|21r|o
+Frankfurt Marriott Hotel|h||||||1nk|1xl|o
+Garner|h|||Sophienstraße 40|60487||1q2|1xi|o
+Garner IHG|h|||Baseler Straße 56|60329||1l8|21q|o
+Gekko House|h||||||1l8|1y9|o
+Grand Hotel Downtown|h||||||1m0|21o|o
+Grand Hotel Empire|h||||||1l1|217|o
+Hamburger Hof|h|3||Poststraße 10,12|60329||1lr|20h|o
+Haus Barz|h||||||1jf|132|o
+Hausener Dorfkrug|h||||||1sn|1qd|o
+Heddernheimer Hof|h|||Heddernheimer Landstraße 82|60439||20l|1vh|o
+Holiday Inn Frankfurt - Alte Oper|h|||Mainzer Landstraße 27-31|60329||1mm|21s|o
+Holiday Inn Frankfurt Airport|h||||||17b|1gx|o
+Home|ah||||||1ph|1t6|o
+Hotel Adler|h|||Niddastraße 65|60329||1m2|211|o
+Hotel Amadeus|h|4||Röntgenstraße 5|||1v5|2ol|o
+Hotel Angel|h|||Moselstraße 34|60329||1ly|21w|o
+Hotel Apollo|h||||||1lk|225|o
+Hotel Aria|h||||||1pj|27k|o
+Hotel Arosa|h|||Mainzer Landstraße 316|60326||1k8|1t9|o
+Hotel Beethoven|h|4|||||1o8|1z9|o
+Hotel City Star|h||||||1m2|228|o
+Hotel Columbus|h|||Ottostraße 13|60329||1lv|208|o
+Hotel Concordia|h||||||1wu|1pd|o
+Hotel Crown|h|||Moselstraße 30|60329||1lw|21z|o
+Hotel Cult|h|||Offenbacher Landstraße 56|60599||1k5|2as|o
+Hotel Darmstädter Hof|h|||An der Walkmühle 1|60437||2b8|23l|o
+Hotel Europa|h||||||1ks|21g|o
+Hotel Excelsior|h||||||1l4|21e|o
+Hotel Falk|h||||||1q0|1x0|o
+Hotel Franken|h||||||1kl|1t3|o
+Hotel Frankfurt Messe|h|||Kreuznacher Straße 47|60486||1oo|1un|o
+Hotel Frankfurt Messe Affiliated by Melia|h|||Braunfelsstraße 17|60486||1nq|1rn|o
+Hotel Garni Frankfurt|h||||||1o6|1wx|o
+Hotel Isha|h||||||1q6|1tb|o
+Hotel Ladage|h|||Geisenheimer Straße 61|60529||1fh|1b3|o
+Hotel Little Paris|h|||Karlsruher Straße 8|60329||1ku|21c|o
+Hotel Lloyed|h||||||1jq|1z5|o
+Hotel Lumière|h||||60329||1m2|20c|o
+Hotel Mercure|h|||Voltastraße 32|60486||1od|1u9|o
+Hotel Miramar|h|3||Berliner Straße 31|||1mt|26l|o
+Hotel Mondial|h||||||1py|24t|o
+Hotel Monopol|h|||Mannheimer Straße 11|60329||1l2|21a|o
+Hotel Neue Kraeme|h||||||1mw|265|o
+Hotel Niederrad|h||||||1fv|1vj|o
+Hotel Ocean Pearl|h|||Moselstraße 23|60329||1lm|229|o
+Hotel Plaza Frankfurt|h|3||Esslinger Straße 8|60329||1k9|216|o
+Hotel Primus|h|3|||||1l3|299|o
+Hotel Rossija|h|||Moselstraße 46-48|60329||1m6|21r|o
+Hotel Royal|h|||Wallstraße 17|||1ky|282|o
+Hotel Schopenhauer Hof|h|||Schöne Aussicht 14|||1ma|287|o
+Hotel Spenerhaus|h||||||1mt|27s|o
+Hotel Tabitha|h||||||1m3|22b|o
+Hotel Winkelhof 7|h|||Winkelgasse 7|60437||26p|29k|o
+Hotel Zum Goldenen Löwen|h|||Liederbacher Straße 62|65929||1mh|10w|o
+Hotel am Berg|h|||Grethenweg 23|60598||1iw|28d|o
+Hotel am Kurfürstenplatz|h||||||1pe|1v4|o
+Hotel am Schloss|h||||||1jd|14y|o
+Hotel garni ELBE|h||||||1m2|22c|o
+Hotel mosel|h||||||1m8|21k|o
+Hyatt Place Frankfurt Airport|h|4||De-Saint-Exupéry-Straße 4|60549||17e|1ig|o
+Höchster Hof|h|||Mainberg 3-11|65929||1jj|15s|o
+IB Hotel Friedberger Warte|h|||Homburger Landstraße 4|60389||1v3|2az|o
+INNSIDE Frankfurt Ostend|h|||Hanauer Landstraße 81|60314||1mz|2cn|o
+INNSIDE by melia|h|||Neue Mainzer Straße 66|60311||1n8|23j|o
+Ibis Styles Hotel|h|||Moselstraße 12|60329||1lj|22i|o
+IntercityHotel Frankfurt Hauptbahnhof Süd|h|4||Mannheimer Straße 21|60329||1ky|210|o
+Kimpton Main Frankfurt|h|5|||||1n3|249|o
+Klein|h||||||1vn|2q4|o
+Landhaus Alte Scheune|h||||||2cc|2dt|o
+Libertine Lindenberg|h|||Frankensteiner Straße 20|||1la|28s|o
+Living Hotel Frankfurt|h||||||1h6|283|o
+Lume Boutique Hotel|h|||Neckarstraße 11|60329||1m6|22y|o
+LyvInn|h|||Europa-Allee 64|60327||1m1|1vr|o
+MOXY Frankfurt East|h|||Hanauer Landstraße 162|60314||1n8|2ga|o
+Mainhaus Stadthotel|h|||Lange Straße 26|60311||1nb|29l|o
+Mainod|h||||||1jc|15y|o
+Manhattan Hotel|h||||||1m0|20x|o
+Maritim Hotel Frankfurt|h|||Theodor-Heuss-Allee 3|60486||1n5|1x8|o
+Memphis Hotel|h|||Münchener Straße 15|60329||1lr|239|o
+Mercure Hotel & Residenz Frankfurt Messe|h|||Voltastraße 29|60486||1o6|1ug|o
+Mercure Hotel Frankfurt City Messe|h|||Düsseldorfer Straße 20|60329||1m4|20o|o
+Mk hotel Frankfurt|h||||||1ls|22e|o
+Mooncity Hotels|h||||||1l8|1xt|o
+Motel Frankfurt|mo||||||1tj|23n|o
+Motel One|h|||Poststraße 8|||1lr|20k|o
+Motel One Frankfurt Airport|h|||Colmarer Straße 2|60528||1ei|1ov|o
+Motel One Frankfurt-East Side|h||||||1mt|2f5|o
+Motel One Frankfurt-Messe|h|||Europa-Allee 25|||1lx|1xr|o
+Motel One Frankfurt-Römer|h||||||1mf|257|o
+Moxy Frankfurt Airport|h||||||16z|1i1|o
+Münchener Hof|h|||Münchener Straße 46|60329||1lk|224|o
+Niederräder Hof|h||||||1f7|1wh|o
+Nizza|h|||Elbestraße 10|60329||1lk|22w|o
+Novotel|h|||Lise-Meitner-Straße 2|60486||1nz|1va|o
+Paragon Apartments|h||||||1eu|1xp|o
+Park Inn by Radisson Frankfurt Airport|h|||Amelia-Mary-Earhart-Straße 10|60549||175|1hs|o
+Pearl Hotel|h|||Gutleutstraße 173|60327||1ju|1zv|o
+Pensio A&M|mh||||||1lh|222|o
+Pension Alpha|h||||||1kr|21a|o
+Pension Wilsheimer|h|||Maßbornstraße 8|60437||26w|2a4|o
+Plaza Hotel & Living|h|||Launhardtstraße 2-4|60314||1n0|2ev|o
+Premier Inn|h|||Europa-Allee 44|60327||1m2|1wt|o
+Premier Inn Frankfurt City Europaviertel|h||||||1lu|1zp|o
+Premier Inn Frankfurt Westend|h|||Hamburger Allee 12|60486||1no|1xc|o
+President Hotel|h||||||1lz|1zk|o
+Ramada Frankfurt City Centre|h|||Weserstraße 17|60329||1lv|22x|o
+Residence Inn Frankfurt City Center|h||||||1o4|25u|o
+Restaurant Papageno|h||||||1v7|2oj|o
+Rioca Frankfurt Posto 7|h|||Adickesallee 36|60322||1sk|25f|o
+Roomers|h|||Gutleutstraße 85|60329||1ku|223|o
+Ruby Louise|h||||||1nb|249|o
+STAYERY Frankfurt|h|||Länderweg 15-17|60599||1ke|2bn|o
+Sandelmühle|h|||An der Sandelmühle 35|60439||213|1xp|o
+Sanmaru|h|||Ginnheimer Landstraße 183|60431||1va|1ws|o
+Savoy Hotel Frankfurt|h|4|||||1l9|21t|o
+Scandic Frankfurt Hafenpark|h|||Eytelweinstraße 1|60314||1m5|2d8|o
+Scope Hotel City Stay Frankfurt|h|3||Niddastraße 45|60329||1ma|21n|o
+Skyline Hotel|h||||||1ly|1z3|o
+Soaltee Westend Hotel|h|||Mainzer Landstraße 257|||1kh|1wa|o
+Sofitel Frankfurt Opera|h|5||Opernplatz 16|60313||1o1|23z|o
+Star-Apart-Hotel|h|||Gartenstraße 19|60594||1kh|25s|o
+Staycity Aparthotel Frankfurt Airport|h||||||171|1hp|o
+TAJ Hessischer Hof|h|||Friedrich-Ebert-Anlage 40|60325||1n0|1z3|o
+THE ROOMS – Hotel & House|h|||Morsestraße 26|60486||1oz|1qa|o
+The Atrium Hotel|h|||Kaiserstraße 51|60329||1lw|22w|o
+The Blasky Hotel|h|||Ziegelhüttenweg 43|60598||1h7|25p|o
+The Cloud One Frankfurt-Metropolitan|h|||Poststraße 6|60329||1lu|20p|o
+The Corner Hostel|ah||||||1m6|20l|o
+The Doorman - Die Welle Frankfurt|h|||Leerbachstraße 7|||1ol|23o|o
+The Flag Oskar M.|h|||Oskar-von-Miller-Straße 10|60314||1m2|29x|o
+The Flag West M.|h|||Bockenheimer Landstraße 38-40|60323||1og|21r|o
+The Place|h||||||1ki|1vr|o
+The Pure|h||||||1ls|202|o
+The Square Hotel|h||||||1lr|236|o
+The Suite Garden|h||||||1op|24s|o
+Townhouse|h||||||1ll|227|o
+Toyoko Inn Frankfurt Hauptbahnhof|h||||||1kq|20s|o
+Trip Inn Boutique Frankfurt|h|||Große Rittergasse 79|60594||1l8|28q|o
+Trip Inn Budget Hotel|h||||||1kl|1t5|o
+Trip Inn Frankfurt Nordwestzentrum|h|3||Walter-Möller-Platz 2|60439||1zp|1sg|o
+Trip Inn Hotel Minerva|h||||||1kn|20v|o
+Trip Inn Messe Westend|h||||||1nq|1z7|o
+Turm Hotel|h||||||1p3|255|o
+Victoria|h||||||1lt|22l|o
+Villa Hotel Frankfurt|h|||Emil-Sulzbach-Straße 14-16|60486||1nt|1x5|o
+Villa am Wasserpark|h|3||Friedberger Landstraße 285|60389||1tu|2ah|o
+Vision Apartments|h|||Gutleutstraße 45|60329||1l8|22r|o
+Zur Waldlust|h|||Oeserstraße 16|65934||1k5|1ap|o
+a&o Frankfurt Ostend|ah|||Hanauer Landstraße 207|60314||1nh|2gm|o
+ibis Frankfurt Centrum|h|||Speicherstraße 4|60327||1k5|21f|o
+lyf East Frankfurt|h|||Lindleystraße 17|60314||1n3|2ge|o
+nh hotel|h|4||Lyoner Straße 5|60528||1fd|1rt|o
+relexa Hotel|h|||Lurgiallee 2|60439||22x|1u1|o
+studiomuc Frankfurt|h|||Kleyerstraße 1|60326||1kb|1vp|o
+the niu Air|h|||Leonardo-da-Vinci-Allee 30|60486||1nl|1p0|o
+the niu Charly|h|||Niddastraße 60-62|||1m5|211|o
+the niu Coin|h|||Mayfarthstraße 29|60314||1mi|2eh|o
+zur Post|h|||Alt-Schwanheim 38|60529||1f5|1ec|o
+Appartement touristique (nom non renseigné)|ap|||Taunusstraße 35|60329||1m1|220|mo
+Brera Serviced Apartments Frankfurt-Oper|ap||||||1lw|23d|mo
+City4Living|ap|||Triftstraße 53|60528||1f0|1w0|mo
+Ipartment Frankfurt-Bahnhofsviertel|ap|||Taunusstraße 33|60329||1m2|222|mo
+Sara-e-Nusrat Jahan|ap|||Babenhäuser Landstraße 25|60599||1fn|2ad|mo
+Smartments Business Apartments|ap||||||17m|1h8|mo
+Studentenwohnheim Riedberg III|ap|||Graf-von-Stauffenberg-Allee 46|60438||25z|1ov|mo
+The Doorman - Goethe|ap|||Kleiner Hirschgraben 6|60311||1mz|25f|mo
+Trip Inn Residence Frankfurt|ap||||||1m1|2a4|mo
+ipartment Frankfurt Airport|ap|||Amelia-Mary-Earhart-Straße 7|||171|1hv|mo

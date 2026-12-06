@@ -1,0 +1,13 @@
+@de_tannesberg|49.4|12.2|de|Tännesberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Wurzer|h|3||Marktplatz 12|92723||10q|yx|o
+Hotel Wurzer GmbH & Co. KG|h|||Marktplatz 12|92723|||||1
+Pension Tannenhof|mh|||Marktplatz 14|92723||10s|z1|o
+Sporthotel zur Post|h|||Marktplatz 25|92723||10j|yt|o
+Ferienhaus Bauer|ap|||Woppenrieth 7|92723||||m|1
+Ferienhaus Heuberger|ap|||Woppenrieth 9|92723||||m|1
+Ferienwohnung Haberl|ap|||Hafnergasse 22|92723||||m|1
+Ferienwohnung Kappl|ap|||Raiffeisenstraße 8|92723||||m|1
+Ferienwohnung Völkl|ap|||Raiffeisenstraße 10|92723||||m|1
+Monis Ferienwohnung|ap|||Ramesdorfer Weg 4|92723||||m|1
+Pension Ferienwohnungen Frey|ap|||Oberviechtacher Straße 2|92723||10k|z9|m|1

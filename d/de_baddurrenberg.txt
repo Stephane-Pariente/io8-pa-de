@@ -1,0 +1,11 @@
+@de_baddurrenberg|51.1|11.9|de|Bad Dürrenberg
+Hotel und Restaurant Altes Badehaus|h||15|Fährstraße 6|06231||1iu|18c|o
+Alte Apotheke|h|||Apothekerberg 16|06231||1iu|18t|o
+Alte Schäferei|mh||||||1eo|1j2|o
+Altes Salzamt|ah|||Borlachplatz 1|06231||1ih|18s|o
+Gasthof Zum Saalestrand|mh||||||1ik|17j|o
+Gästehaus Heinrich Heine Schule|mh|||Oebleser Straße 53|||1cb|1an|o
+Gästehaus im Grünen|mh||||||1c8|1bb|o
+Landhotel Bad Dürrenberg|h|||Weinberg 6|06231||1gs|1dh|o
+Pension Bernstein|mh||||||1ik|1rh|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1ih|18p|mo

@@ -1,0 +1,15 @@
+@de_duren|50.6|6.2|de|Düren
+ibis budget Düren West|h|1|73|Am Langen Graben 9|52353||1s8|22d|o
+Hotel Mariaweiler Hof|h||27|An Gut Nazareth 45|52353||1ns|1wu|o
+Dorint|h|||Moltkestraße 35|52351||1lb|27t|o
+Dürens PostHotel|h|||Josef-Schregel-Straße 36|52349||1lg|26d|o
+Hotel & Restaurant Schützenhof|h||||||1nh|18u|o
+Hotel Hilgers|h|||Schillingsstraße 1a|52355||1j0|1xw|o
+Hotel Jägerhof|h|||Monschauer Straße 215-217|52355||1fy|21p|o
+Hotel Restaurant Echtzer Hof|h||||||1qn|1ob|o
+Hotel-Restaurant Zum Nachwächter|h||||||1l5|2a5|o
+Mein Domizil|h|||Dechant-Bohnekamp-Straße 107|52349||1gs|2b4|o
+Rotes Einhorn|h|3|||||1co|1zr|o
+Rotes Einhorn|h|4|||||1as|1wt|o
+Ferienhaus Casa Verde|ch|||Kallsgasse 18|52355||1gd|1tx|mo
+Ferienhaus Gast|ch||||||1ho|1v2|mo

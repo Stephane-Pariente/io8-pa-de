@@ -1,0 +1,24 @@
+@de_filderstadt|48.5|9.0|de|Filderstadt
+Schumacher|h||26|Volmarstraße 19|70794||1d6|1op|o
+ASD Hotel|h|3|23|Hofwiesenstraße 1|70794||17e|1kq|o
+Aristo Hotel & Speisetaverne|h|3|16||||1cy|1oc|o
+Airport-Messe-Hotel Stuttgart/Filderstadt|h||||||1e3|1w2|o
+BoardingROOM Stuttgart|mh|||Seestraße 50|70794||1c1|1r2|o
+Das Kaya|h|||Johannesstraße 21|70794||1ct|1p9|o
+Fairotel|h|||Heinrich-Hertz-Straße 12|70794||174|1k6|o
+Fritzi's Hotel|h||||||1ev|1oq|o
+Gästehaus Ochsengängle|mh||||||16f|1j8|o
+Hampton by Hilton Stuttgart Airport|h|||Rita-Maiburg-Straße 10|70794||1e6|1kz|o
+Hayta|h|||Aicher Straße 20|||1d6|1o3|o
+Hotel Alena|h|3||Bahnhofstraße 82|70794||1e9|1vc|o
+Hotel Krystall|h|||Uhlbergstraße 54|70794||16c|1j0|o
+Hotel Merlin|h|3|||||1cn|1oe|o
+Hotel NH Stuttgart Airport|h|4||Bonländer Hauptstraße 145|70794||18v|1q4|o
+Hotel Schwanen|h|||Obere Bachstraße 1-5|70794||1du|1ox|o
+Hotel Sielminger Hof|h||||||1bo|1u1|o
+Hotel Zimmermann|h||||||1bp|1tw|o
+Hotel am Hirschgarten|h||||||1df|1n9|o
+Sozialtherapeutische Jugendarbeit e.V. Gutenhalde|mh|||Gutenhalde 30|70794||130|1p6|o
+ibis Styles|h|||Rainäckerstraße 61|70794||17h|1pt|o
+Hôtel (nom non renseigné)|h||||||1e6|1kz|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ee|1sk|mo

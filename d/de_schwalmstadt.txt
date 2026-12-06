@@ -1,0 +1,11 @@
+@de_schwalmstadt|50.8|8.9|de|Schwalmstadt
+Die Landgräfinnen|h||16|Landgraf-Philipp-Straße 3|34613||up|2kx|o
+Rosengarten|h||16|Muhlystraße 3|34613||uj|2kz|o
+City Motel Ziegenhain|mo||10|Am Nordbahnhof 2a|34613||y4|2jv|o
+Altstadthotel Treysa|h||4|Burggasse 2|34613||va|28d|o
+Bethanien hostel|ah||||||vg|24n|o
+Hof Weidelbach|h|||Am Weidelbach 3|34613||10i|2jw|o
+Schwalm-Pension|mh||||||un|28i|o
+Zum Bergschlösschen|h||||||10s|1i2|o
+Ferienwohnung Bachmann|ap||3||||18q|211|mo
+Ferienwohnung Dirlam|ap|||Am Hofacker 8|34613||12q|2qz|mo

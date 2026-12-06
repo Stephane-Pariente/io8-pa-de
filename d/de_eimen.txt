@@ -1,0 +1,4 @@
+@de_eimen|51.7|9.6|de|Eimen
+Monteurzimmer Eschershausen|ap|||Elfaßtalstraße 35|37632||1fz|10k|mo
+Strubbelfuchs|ap|||Koljeweg 2A|37632||1fj|10a|mo
+Wihelm Ude|ap|||Hillebachstraße 5|37632||1de|1e7|mo

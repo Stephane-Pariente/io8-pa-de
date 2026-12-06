@@ -1,0 +1,7 @@
+@de_gelbensande|54.1|12.1|de|Gelbensande
+Seehund|ap||2|Igelring 81|18182||179|1dt|mo
+Seeschwalbe|ap||2|Igelring 79|18182||174|1dt|mo
+Wiesenpieper|ap||2|Igelring 18|18182||17c|1dq|mo
+Chalet (nom non renseigné)|ch||||||17i|1ea|mo
+Haus Küstenwald|ap|||Eikkaterweg 8|18182||17i|1eh|mo
+Ostsee-Igel|ap||||||173|1dy|mo

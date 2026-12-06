@@ -1,0 +1,4 @@
+@de_hellwege|52.9|9.0|de|Hellwege
+Gruppenunterkunft Birkenbusch|ah||13||||1fq|1fc|o
+Gasthof Prüser|h|||Dorfstraße 5|27367||1ce|1sw|o
+Pension Cohrs-Hof|mh|||Viehweg 1|27367||1cd|1u2|o

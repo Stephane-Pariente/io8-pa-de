@@ -1,0 +1,27 @@
+@de_neukieritzsch|51.0|12.2|de|Neukieritzsch
+Gut Kuhfs|mh||||||16c|1ye|o
+Pension Albrecht|mh|||Hauptstraße 18|04575||1c2|1c4|o
+Seeschlösschen|ch||4|Hainweg|04575||1d2|1x2|mo
+Kleine Seensucht|ch||3|Hainweg 4/44|04575||1d2|1x2|mo
+Appartement touristique (nom non renseigné)|ap||||||1ao|1ui|mo
+Chalet (nom non renseigné)|ch|||Hainweg 4/9|04575||1db|1wa|mo
+Ferienhaus sonnenWIND|ch|||Hainweg 4/16|04575||1dh|1vr|mo
+Ferienwohnung Dora|ap|||Altenburger Straße 8|04575||109|1xv|mo
+Ferienwohnung Familie Jokisch|ap|||Lobstädter Straße 1d|04575||16w|1ym|mo
+Glückskind|ch|||Hainweg 4/43|04575||1d3|1x0|mo
+Gästewohnung Albrecht|ap|||Hauptstraße 21|04575||1c3|1by|mo
+Gästewohnung Familie Czepanski|ap|||Hauptstraße 32|04575||1cm|1b8|mo
+Gästewohnung Höck|ap|||Hauptstraße 49|04575||1cb|1bs|mo
+Haus am Hainer See|ch|||Hainweg 4/20|04575||1dn|1vm|mo
+Haus im Schilf 1|ch|||Hainweg 4/60|04575||1d1|1xe|mo
+Haus im Schilf 2|ch|||Hainweg 4/55|04575||1d6|1x0|mo
+MrHandwerk Leuchtturm|ap||||||1by|1zy|mo
+Oettis Haus|ap|||An der Lagune 114|04575||198|1us|mo
+Oettis Hütte|ap|||An der Lagune 112|04575||199|1us|mo
+Petit-Chalet 14|ch|||Hainweg 4/14|04575||1dg|1vv|mo
+Petit-Chalet 15|ch|||Hainweg 4/15|04575||1dh|1vt|mo
+Sailor Lodge|ch|||An der Lagune 49|||1a5|1v0|mo
+Seedatsche Siebenhain|ch|||Hainweg 4/10|04575||1dc|1w7|mo
+Seedatsche Vierwasser|ch|||Hainweg 4/7|04575||1dc|1w2|mo
+Seedatsche Zweiufer|ch|||Hainweg 4/7|04575||1dc|1w2|mo
+Strandhaus Knuffeltje|ch|||Hainweg 4/3|04575||1dg|1vq|mo

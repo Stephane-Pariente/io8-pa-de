@@ -1,0 +1,13 @@
+@de_reichenbach|47.3|10.1|de|Reichenbach
+Alte Gärtnerei|h|||Zenkergasse 19|08468||pn1|gzm|o
+Anker|h||||||pmi|gzw|o
+CVJM Fabrik Reichenbach|ah|||Dr.-Külz-Straße|08468||pni|gwg|o
+Müllers alte Backstube|mh|||Zwickauer Straße 46|||pnm|h00|o
+Schwarze Katz|mh|||Oberneumarker Weg 32|08468||pq2|hcg|o
+Schöne Aussicht|h||||||pko|gz6|o
+Stadt Milin|h|||Markt 5|08499||pmb|gp5|o
+Greizer Straße 26|ap||2|Greizer Straße 26|08499||por|guw|mo
+Ferienwohnung Bauer|ap||||||rfn|dsu|mo
+Freudig & Jung Ferienwohnungen|ap|||16|87561||13w|1ht|mo
+Maison d'hôtes (nom non renseigné)|mh||||||pnq|h00|mo
+Ramonas Ferienwohnung|ap|||Rodaer Landstraße 1|07629||rh2|dox|mo

@@ -1,0 +1,8 @@
+@de_diemelstadt|51.3|8.8|de|Diemelstadt
+Hotel Montana|h||||||1g3|1lo|o
+Landgasthof Emden|h||||||168|14l|o
+Pension Bornemann|mh|||Landwehr 4|34474||1ev|1ll|o
+Pension Heine|mh|||Scheuermannsweg 1|34474||1mf|1k0|o
+Römer|mh|||Hauptstraße 26|34474||1mb|1it|o
+Sinemus|mh|||Landwehr 2|34474||1eu|1li|o
+Müllers Ferienwohnung|ap|||Ostpreußenring 9|||1l2|1fo|mo

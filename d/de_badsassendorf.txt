@@ -1,0 +1,16 @@
+@de_badsassendorf|51.4|8.0|de|Bad Sassendorf
+Haus Dellbrügger|mh|2|18|Wiesenstraße 6|59505||1gk|1bp|o
+Gästehaus Brink's|h||14||||1gd|1ai|o
+Kur-Café|h||14|Kaiserstraße 19|59505||1fx|1ar|o
+Parkhotel Bad Sassendorf|h||14|Kaiserstraße 19|59505||1fv|1as|o
+Hof Hueck|h||12|Gartenstraße 8|59505||1gn|1ax|o
+Forellenhof|h||||||1et|1ay|o
+Gästezimmer Cappuccino|mh|3||Salzstraße 6|59505||1g7|1b1|o
+Haus Hüsch|mh|||Wiesenstraße 16|59505||1h3|1bw|o
+Haus Leifert|mh|||Wiesenstraße 18|59505||1h7|1by|o
+Landgasthof Vogt|h|||Ostermannstraße 1|59505||1pr|1ih|o
+Maritim Hotel Schnitterhof|h|||Salzstraße 5|59505||1gk|1bg|o
+Park-Café Sprenger|h|3||Wiesenstraße 10|59505||1gn|1br|o
+Ferienwohnung Brunnenhaus|ch|||Wiesenstraße 13|59505||1gv|1bi|mo
+Hôtel (nom non renseigné)|h||||||1g4|1a3|mo
+Maison d'hôtes (nom non renseigné)|mh|||Auf dem Kampe 1|59505||1fb|1an|mo

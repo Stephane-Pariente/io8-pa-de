@@ -1,0 +1,4 @@
+@de_zschorlau|50.4|12.5|de|Zschorlau
+Landhotel "Am alten Zollhaus"|h|||Hauptstraße 19|08321||124|xu|o
+Ferienhaus Pechstein|ap||2|Bergstraße 19|08321||1cj|18l|mo
+Familienferienstätte|ap||||||12z|x3|mo

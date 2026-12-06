@@ -1,0 +1,8 @@
+@de_kirchberg|48.3|11.9|de|Kirchberg
+Zur Alten Schule|mh||7|Schulberg 2|08107||hu8|4ye|o
+Gästehaus Picker|mh|||Kirchberg 6|84434||sy|127|o
+Alte Geiersbergschänke|ap||||||hvo|4ty|mo
+Ferienwohnung am Blümchengarten|ap|||Lengenfelder Straße 42|08107||hws|4ra|mo
+Ferienwohnung mit Panoramablick|ap|||Forstweg 6|08107||htg|4zk|mo
+Gästewohnung Rüdiger|ap|||Burkersdorfer Straße 2|08107||hva|4x7|mo
+Pension Schubert|ch||||||ht9|4jf|mo

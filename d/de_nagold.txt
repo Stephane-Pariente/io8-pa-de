@@ -1,0 +1,11 @@
+@de_nagold|48.4|8.5|de|Nagold
+Adler|h|||Badgasse 1|72202||15z|1pr|o
+Arthotel|h|||Gerichtsplatz 5|72202||16c|1qi|o
+Freizeitheim Rötenbachtal des CVJM Nagold|ah|||Rötenbachweg 10|72202||1bb|1qk|o
+Hotel Schiff|h|||Unterm Wehr 19|72202||16p|1pn|o
+Ibis Styles|h|||Inselstraße 14|72202||15k|1q4|o
+Landgasthof Mohren|h|||Alemannenstraße 12|72202||w4|1m8|o
+Naturfreundehaus Wanderheim Am Killberg|ah|||In den Mulden 1|72202||134|1mf|o
+Pfrondorfer Mühle|h||||||1gc|1sf|o
+Waldeck|h|||Kirchhalde 27|72202||tj|1hj|o
+Hôtel (nom non renseigné)|h||||||1gd|1si|mo

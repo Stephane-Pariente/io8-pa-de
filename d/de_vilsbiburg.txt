@@ -1,0 +1,10 @@
+@de_vilsbiburg|48.3|12.2|de|Vilsbiburg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Best Motel|h|||Fraunhoferstr. 2|84137||167|12z||1
+Café Pension Konrad|pe|||Obere Stadt 25|84137|||||1
+Das Schandl|h|||Hauptstraße 2|84137|||||1
+Gasthaus Breitenacher|mh|||Klosterweg 1|84137||1em|12v|o
+Hotel Kongressissimo GmbH|h|||Hauptstraße 2|84137|||||1
+Landgasthof Maier|mh||||||15i|1iv|o
+Vils-Residenz – The History-Chalet*****|h|||Haubenberg 42|84137|||||1
+Vils-Residenz|ap|||Haubenberg 42|84137||||m|1

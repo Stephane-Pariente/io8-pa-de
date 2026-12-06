@@ -1,0 +1,171 @@
+@de_norden|53.4|7.0|de|Norden
+Pension Altes Zollhaus|mh||12|Am Alten Zollhaus 1|26506||15x|19b|o
+Pension Haus Norddeich-Mole|mh||4|Norddeicher Straße 236|26506||1no|19u|o
+Agli Hotel|h|||Am Markt 3|26506||1in|1l1|o
+Apart Hotel|h|||Norddeicher Straße 86|26506||1kl|1fm|o
+Deichperle|mh|||Norddeicher Straße|26506||1o4|190|o
+Ferienhaus Pension Sommerwind|mh|||Nordwindstraße 5|26506||1n3|1a9|o
+Ferienhof Osterwarf|mh|||Osterwarfer Weg 5|26506||1j8|114|o
+Fischer|mh|||Prielstraße 19|26506||1ne|18l|o
+Friederiken-Plaats|mh|||Buschhauser Drift 2|||19c|1du|o
+Friesenklause|mh|||Golfstraße 8|26506||1o9|16w|o
+Gasthaus Norddeich|h||||||1me|16l|o
+Greifenstein|h|||Golfstraße 4|26506||1oa|173|o
+Großer Krug|h|||Deichstraße 24|26506||1k6|11m|o
+Gästehaus Casjens|mh|||Am Warft 3|26506||1nu|191|o
+Gästehaus Meyerhoff|mh|||Norddeicher Straße 232|26506||1ns|19o|o
+Gästehaus Nordsee|mh|||Norddeicher Straße 250|26506||1mt|1az|o
+Haus Deichblick|mh|||Strandstraße 15|26506||1oa|17f|o
+Haus Kap Hoorn|mh|||Norddeicher Straße 255b|26506||1nf|19x|o
+Henschen's Hotel|h|||Norddeicher Straße 234|26506||1nq|19t|o
+Hotel Aquarius|h|||Alter Dörper Weg 20|26506||1m0|1az|o
+Hotel Atlantis|h|||Golfstraße 5|26506||1ob|16x|o
+Hotel Deichkrone|h|||Flüthörn 2a|26506||1mm|16l|o
+Hotel Fährhaus|h|4||Hafenstraße 1|26506||1pn|186|o
+Hotel Julia am Deich|h|||Golfstraße 2|26506||1oc|176|o
+Hotel Müller Garni|h||||||1i1|1lp|o
+Hotel Norden Norddeich|h|||Norddeicher Straße 269|26506||1m2|1bu|o
+Hotel Ocean|h|||Nordmeerstraße 4|26506||1ns|18p|o
+Hotel Ostfriesland|h|3|||||1kb|1kp|o
+Hotel Pension Nordseewelle|mh|||Nordwindstraße 7|26506||1n2|1ad|o
+Hotel Pension Nordzeit|mh|||Norddeicher Straße 226|26506||1ob|193|o
+Hotel Regina Maris|h|4||Badestraße 7c|26506||1op|172|o
+Hotel Restaurant Goode Wind|h|||Parkstraße 31|26506||1k6|1go|o
+Hotel Seewind|h|||Itzendorfplate 14|26506||1m0|16e|o
+Hotel Simone|h|||Norddeicher Straße 220|26506||1of|18w|o
+Hotel Sonne am Meer|h|||Norddeicher Straße 214|26506||1oi|18r|o
+Hotel Weinhaus|h|||Golfstraße 3|26506||1od|16z|o
+Hotel am Deich|h|||Norddeicher Straße 222-224|26506||1oe|18y|o
+Hotel am Kurpark|h|||Buhnenstraße 10|26506||1o3|174|o
+Hotelpension Am Hafen|h|||Norddeicher Straße 202|26506||1oy|185|o
+Jugendherberge Norddeich|ah|||Strandstraße 1|26506||1og|17a|o
+Landhaus Lohmann|mh||||||1kq|14t|o
+Mienhus Norddeich|mh|||Molenstraße 26a|26506||1oh|1ac|o
+Möwchen - Hotel & Restaurant|h|||Norddeicher Straße 56|26506||1kt|1ep|o
+Nordseegruß|h|2||Norddeicher Straße 254|26506||1ms|1b5|o
+Pension Am Meer|mh|||Nordmeerstraße 29|26506||1n4|19h|o
+Pension Dang|mh|||Norddeicher Straße 240|26506||1ni|1a3|o
+Pension Feeken|mh|3||Nordlandstraße 32|26506||1md|18q|o
+Pension Frisia|mh|||Norddeicher Straße 201|26506||1p0|17s|o
+Pension Julia|mh|||Norddeicher Straße 242|26506||1nh|1a5|o
+Pension Leuchtfeuer|mh|||Schützenstraße 28|26506||1kc|1ns|o
+Pension Mondlicht|mh||||||1n4|1a8|o
+Pension Norddeich|mh|||Golfstraße 1|26506||1oe|174|o
+Pension Nordlicht|mh|||Nordmeerstraße 27|26506||1n8|19d|o
+Reinders' Hotel|h|||Deichstraße 16|26506||1mo|157|o
+Smutje|h|||Neuer Weg 89|26506||1hp|1mi|o
+Strandhuus|h|||Golfstraße 6|26506||1o8|170|o
+Strandnest Norddeich|mh|||Norddeicher Straße 205|26506||1ow|17x|o
+Tides Boutique Hotel|h|||Neuer Weg 53|26506||1he|1n1|o
+Watt Lodge|ah|||Alleestraße 33|26506||1gl|1fk|o
+Ferienhaus Wildrose|ch|5|7|Roter Pfahl 21a|26506||1v6|1g6|mo
+Albatros 50|ch||4|Albatrosstraße 50|26506||1nr|189|mo
+Ferienwohnung Jantje|ap||4|Kolkstraße 30|26506||1oq|18i|mo
+"Bungalow"|ap||||||1np|18e|mo
+Appartement touristique (nom non renseigné)|ap|||Alter Dörper Weg 1|26506||1lt|19p|mo
+Appartement touristique (nom non renseigné)|ap|||Hattermannsweg 11|26506||1oc|1a2|mo
+Appartement touristique (nom non renseigné)|ap|||Ankerweg 9d|26506||1mx|18t|mo
+Appartement touristique (nom non renseigné)|ap|3||Wattweg 8|26506||1nc|189|mo
+Appartement touristique (nom non renseigné)|ap|||Nordmeerstraße 11|26506||1no|18k|mo
+Appartement touristique (nom non renseigné)|ap|||Am Warft 3b|26506||1nx|199|mo
+Appartement touristique (nom non renseigné)|ap|||Buhnenstraße 1b|26506||1o9|179|mo
+Bungalow Schott 1|ch|||Albatrosstraße 53|26506||1nr|183|mo
+Bungalow Schott 2|ch|||Pelikanstraße 68|26506||1n7|17j|mo
+C 1|ch||||||1js|12x|mo
+C 19|ch||||||1jv|131|mo
+C 22|ch||||||1jt|12z|mo
+C 28|ch||||||1jx|12t|mo
+Chalet (nom non renseigné)|ch||||||1kd|11x|mo
+Chalet (nom non renseigné)|ch||||||1ju|12r|mo
+Chalet (nom non renseigné)|ch||||||1jy|13l|mo
+Chalet (nom non renseigné)|ch||||||1k3|147|mo
+Chalet Park|ch|||Deichstraße 21|26506||1jx|12w|mo
+Chalet Park|ch|||Deichstraße 21|26506||1k2|13y|mo
+Dat Riffhus Acht|ap|3||Riffstraße 8|26506||1na|18m|mo
+FeWo Miamaris*****|ap|||Seehundstraße 1|26506||1o4|17g|mo
+FeWo Samuel|ap|||Hirtenpfad 2a|26506||1gd|1gy|mo
+Ferienhaus Brüling|ch|||Deichstraße 18|26506||1mj|150|mo
+Ferienhaus Claudius|ch|||Matthias-Claudius-Straße 10a|26506||1j9|1f6|mo
+Ferienhaus Finnja|ch|||Bantsbalje 1b|26506||1m8|15r|mo
+Ferienhaus Meeresblume|ap|||Prielstraße 21|26506||1ni|18n|mo
+Ferienhaus Nici|ch|4||Prielstraße 13|26506||1n5|18x|mo
+Ferienhaus Nordlandstraße 1|ch|||Nordlandstraße 1|26506||1n5|19y|mo
+Ferienhaus Odin|ch|||Am Koper Sand 8a|26506||1n7|168|mo
+Ferienhaus Pelikanstraße 52|ch|||Pelikanstraße 52|26506||1nb|17r|mo
+Ferienhaus Saathoff|ch|||Nordmeerstraße 10|26506||1nk|18y|mo
+Ferienhaus Schott|ch|||Riedeweg 17a|26506||1mm|19h|mo
+Ferienhaus Schulzek|ch|||Riffstraße 4|26506||1n8|18b|mo
+Ferienhaus am Sommerdeich|ap|||Schulweg 91|26506||11n|19k|mo
+Ferienhaus www.muschelweg.de|ch|||Muschelweg 13c|26506||1mb|16b|mo
+Ferienhof Achtern Diek|ch|||Tunnelstraße 44|26506||1sd|1d4|mo
+Ferienhof Oldewurtel|ap|||Neudeicher Weg 1|26506||1hz|x7|mo
+Ferienvohnungen Haus Thomas|ch|||Strandstraße 6|26506||1o3|17q|mo
+Ferienwohnung Diek|ap|||Memmertbalje 2b|26506||1mb|15k|mo
+Ferienwohnung Diek|ap|||Muschelweg 26|26506||1mp|16t|mo
+Ferienwohnung Grünhoff|ap|||Riffstraße 9|26506||1nc|18p|mo
+Ferienwohnung Helga Thiel|ap|4||Riffstraße 3|26506||1na|18d|mo
+Ferienwohnung Merlin|ap|||Alter Dörper Weg 2a|26506||1lx|1a2|mo
+Ferienwohnung Prielstraße 1|ap|||Prielstraße 1|26506||1mw|198|mo
+Ferienwohnung Renate Ahlrichs|ap|||Nordlandstraße 21|26506||1mn|193|mo
+Ferienwohnung Rotbuche|ap|||Norddeicher Straße 255|26506||1ni|19s|mo
+Ferienwohnung Sandfloh|ap|||Muschelweg 8a, 8b|26506||1mr|16h|mo
+Ferienwohnung Schott|ap|||Memmertbalje 5A|26506||1mg|15b|mo
+Ferienwohnung, Gästezimmer Nordsee|ap|||Norddeicher Straße 229|26506||1o6|18v|mo
+Ferienwohnungen Ankerweg 8|ap|||Ankerweg 8d|26506||1my|18r|mo
+Ferienwohnungen Familie Ahrens|ap|3||Wattweg 6|26506||1nd|182|mo
+Ferienwohnungen Saida|ap|||Am Warft 3a + 3b|26506||1nx|199|mo
+Ferienwohnungen an der Strandstraße|ap|||Buhnenstraße 2|26506||1o6|17e|mo
+Ferienwohung Monika Schröder|ap|||Backersweg 4|26506||1mi|1br|mo
+Fischer-Sawitzki|ap|||Wattweg 9|26506||1ne|18b|mo
+Flying Dutchmann|ch||||||1jc|za|mo
+Fährhauslodges|ap||||||15u|1cs|mo
+Gästehaus Merlan|ap|||Kakteenweg 7|26506||1n7|15v|mo
+Haus Andrea|ap|||Hattermannsweg 13|26506||1oe|1a5|mo
+Haus Buhne|ap|||Buhnenstraße 1a|26506||1o9|17a|mo
+Haus Elli|ch|||Frisiastraße 9b|26506||1pd|18l|mo
+Haus Foli|ch|||Frisiastraße 9a|26506||1pd|18k|mo
+Haus Frauke|ap|||Prielstraße 22|26506||1nk|18l|mo
+Haus Gorch Fock|ap|||Wattweg 7|26506||1nb|186|mo
+Haus Lapaloma|ch|||Molenstraße 11|26506||1os|19m|mo
+Haus Maria|ap|||Norddeicher Straße 260|26506||1mn|1b9|mo
+Haus Markus|ap|4||Riffstraße 2|26506||1nb|18g|mo
+Haus Meereswoge|ap|||Molenstraße 1|26506||1oz|199|mo
+Haus Muschelbank|ap|||Muschelweg 14|26506||1md|169|mo
+Haus Nordlicht|ap|||Tunnelstraße 6|26506||1p8|187|mo
+Haus Nordmark|ap|||Loggerstraße 17|26506||1ma|1ak|mo
+Haus Ostfriesland|ap|||Nordmeerstraße 17|26506||1ne|18z|mo
+Haus Seebrise|ap|||Prielstraße 14|26506||1n9|190|mo
+Haus Seehund|ap|||Norddeicher Straße 253b|26506||1nj|19q|mo
+Haus Seehund|ap||||||1n1|15l|mo
+Haus Seekrabbe - Nordsee|ap|||Schulweg 90|26506||11p|19h|mo
+Haus Seemöve|ap||||||1n3|15o|mo
+Haus Seepferdchen|ap|||Nordwindstraße 2|26506||1n6|19z|mo
+Haus Seeschwalbe|ap|||Molenstraße 18|26506||1op|19y|mo
+Haus Seeschwalbe|ch|||Albatrosstraße 27|26506||1nz|17l|mo
+Haus Seestern|ap||||||1n5|15q|mo
+Haus Silvia|ap|||Pelikanstraße 1|26506||1no|184|mo
+Haus Sonneneck|ap|||Alter Dörper Weg 10|26506||1m4|1ax|mo
+Haus Thomas|ap|||Strandstraße 13|26506||1oc|17d|mo
+Historischer Gulfhof Bargebur|ap|||Heerstraße 39|26506||1is|1s8|mo
+Huus Dwasloper IV|ap|||Prickenweg 10|26506||1n7|18v|mo
+Kap Hoorn|ap|||Norddeicher Straße 207|26506||1ot|180|mo
+Kolkblick|ch|||Molenstraße 9|26506||1ou|19j|mo
+Kolkhörn|ap|||Molenstraße 13|26506||1or|19o|mo
+Küsters Ferienwohnungen|ap||||||1mj|1bn|mo
+Leni|ap|||Muschelweg 26D|26506||1mq|16s|mo
+M 6|ch||||||1kf|121|mo
+M25|ch||||||1k6|12f|mo
+Maison d'hôtes (nom non renseigné)|mh|||Nordseestraße 50|26506||1mk|1em|mo
+Noormann's Huus|ap|||Norddeicher Straße 227|26506||1o6|18v|mo
+Pusteblume|ap||||||1lu|19m|mo
+R&R Kampe|ap|2||Prielstraße 20|26506||1nh|18p|mo
+Riekers|ch|||Deichstraße 28|26506||1ia|ws|mo
+Sternenhimmel|ap||||||1lu|19n|mo
+Steuerbord|ch|||Strandstraße 8|26506||1o3|17s|mo
+Strandflieder|ap||||||1lu|19n|mo
+Strandläufer Knutt|ap||||||1oi|196|mo
+Vermietungsservice Eden|ch|||Norddeicher Straße 226a|26506||1o9|192|mo
+Wattkieker|ap|||Deichstraße 1|26506||1nu|166|mo
+Wind und Meer|ap|||Nordlandstraße 5|26506||1mz|19l|mo
+Zum Vormann|ch|||Krabbenstraße 5|26506||1q1|19o|mo
+interhome|ap|||Dörper Weg 9|26506||1n5|16v|mo

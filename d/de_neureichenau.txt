@@ -1,0 +1,67 @@
+@de_neureichenau|48.6|13.6|de|Neureichenau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+1. Bier- & Wohlfühlhotel Gut Riedelsbach|h|||Riedelsbach 12|94089||15r|1g8|o
+1. Bier- und Wohlfühlhotel Gut Riedelsbach|h|||Riedelsbach 12|94089|||||1
+Beim Bergler|mh|||2|94089||12o|x2|o
+Ferienpark Altreichenau|h|||Dorfstraße 47|94089||1cn|118|o
+Gasthaus "Zur Einkehr"|pe|||Klafferstraß 4|94089|||||1
+Haus Bayerwald|h|||24|94089||1gu|102|o
+Haus Fernblick|pe|||Riedelsbach 97|94089|||||1
+Linkn Hof - Biobergbauernhof|pe|||Riedelsbach 101|94089|||||1
+"Haus Anna" Königsdorfer|ap|||Lackerau 3|94089||||m|1
+Appartement touristique (nom non renseigné)|ap||||||158|1en|mo
+Blockhütte Süß|ap|||Hinterfreundorf 11|94089||||m|1
+FW Schöne Zeit *** Haus Bergland|ap|||Altreichenau, Dorfstr. 34|94089||||m|1
+Fahrion, App. 10/11 Ferienpark|ap|||Dorfstraße 47 - 50|94089||||m|1
+Ferienhaus Pleckenstein|ap|||Riedelsbach 118|94089||||m|1
+Ferienhaus Sibylle|ap|||Dorfstraße 27|94089||||m|1
+Ferienwohnung Nigl|ap|||Dorfstraße 2|94089||||m|1
+Fh 1|ch||||||15o|1nw|mo
+Fh 10|ch||||||15m|1nq|mo
+Fh 11|ch||||||15k|1nr|mo
+Fh 12|ch||||||15l|1np|mo
+Fh 13|ch||||||15j|1nq|mo
+Fh 14|ch||||||15k|1no|mo
+Fh 15|ch||||||15j|1nn|mo
+Fh 16|ch||||||15i|1no|mo
+Fh 17|ch||||||15i|1nn|mo
+Fh 18|ch||||||15h|1nl|mo
+Fh 19|ch||||||15g|1nl|mo
+Fh 2|ch||||||15q|1nu|mo
+Fh 20|ch||||||15h|1nn|mo
+Fh 21|ch||||||15g|1nn|mo
+Fh 22|ch||||||15g|1np|mo
+Fh 23|ch||||||15g|1np|mo
+Fh 24|ch||||||15f|1nq|mo
+Fh 25|ch||||||15f|1ns|mo
+Fh 26|ch||||||15g|1ns|mo
+Fh 27|ch||||||15f|1nt|mo
+Fh 28|ch||||||15g|1nu|mo
+Fh 29|ch||||||15e|1nv|mo
+Fh 3|ch||||||15o|1nv|mo
+Fh 30|ch||||||15f|1nw|mo
+Fh 31|ch||||||15e|1nw|mo
+Fh 32|ch||||||15e|1ny|mo
+Fh 33|ch||||||15e|1o0|mo
+Fh 34|ch||||||15f|1nz|mo
+Fh 4|ch||||||15p|1nu|mo
+Fh 5|ch||||||15n|1nt|mo
+Fh 6|ch||||||15o|1nt|mo
+Fh 7|ch||||||15n|1ns|mo
+Fh 8|ch||||||15l|1ns|mo
+Fh 9|ch||||||15m|1nr|mo
+Forellen-Reiterhof|ap|||Riedelsbach 22|94089||||m|1
+Haus Bergland Altreichenau|ch|||Dorfstraße 34|94089||1c5|10i|mo
+Haus Bergland-Vermietung|ap|||Dorfstraße 34|94089||||m|1
+Haus Christine|ch|||Riedelsbach 13|94089||15i|1fp|mo
+Haus Dreisesselblick|ap|||Altreichenau, Dorfstr. 13|94089||||m|1
+Haus Ratberger|ap|||Aufeld 8|94089||||m|1
+Haus Schanzer Olga|x|||Riedelsbach 14|94089||||m|1
+Haus Spannbauer|ap|||Altreichenau, Klausgupfweg 9|94089||||m|1
+Haus Spannbauer-Pollmann|ap|||Klausgupfweg 9|94089||||m|1
+Hofatelier Menacher|ap|||Gassenweg 44|||19y|xz|mo
+KNAUS Campingpark Lackenhäuser****|cp|||Lackenhäuser 127|94089||15q|1oe|m|1
+Landhaus zum See|ap|||Riedelsbach 21|94089||155|1eq|mo
+Link'n Hof|ap|||Riedelsbach 101|94089||||m|1
+Naturlandhof Sitter|ap|||Riedelsbach 9|94089||||m|1
+Strickerhof Göttl|ap|||Hinterfreundorf 48|94089||||m|1

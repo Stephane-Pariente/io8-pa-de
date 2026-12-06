@@ -1,0 +1,4 @@
+@de_barmstedt|53.6|9.6|de|Barmstedt
+Altes Pastorat Bed & Sleep|h||||||1gi|1cr|o
+Hotel Restaurant Seegarten|h|||Seestraße 10|25355||1fn|19c|o
+Jugendbildungsstätte Barmstedt|ah|||Düsterlohe 5|25355||1gn|17c|o

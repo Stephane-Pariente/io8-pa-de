@@ -1,0 +1,3 @@
+@de_berngau|0|0|de|Berngau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienwohnung Berngau|ap|||Ringstr. 37|92361||||m|1

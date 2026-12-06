@@ -1,0 +1,4 @@
+@de_rotha|51.0|12.3|de|Rötha
+Alpha Appart Hotel|h|||Ernst-Thälmann-Straße 4|04571||1iw|xt|o
+Pension "Zur alten Mühle"|mh|||Böhlener Straße 17|04571||1j9|rw|o
+Chalet (nom non renseigné)|ch|||Hainweg 4/1|04575||1dj|13r|mo

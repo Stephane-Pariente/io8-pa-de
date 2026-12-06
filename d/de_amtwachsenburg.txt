@@ -1,0 +1,6 @@
+@de_amtwachsenburg|50.7|10.7|de|Amt Wachsenburg
+Hotel Wachsenburg|h|||Veste Wachsenburg 1|99334||17z|1d0|o
+Landgasthof & Hotel KRONE|h|||Erfurter Landstraße 22|99334||1gi|27d|o
+Landhotel Ruhepohl|h||||||16c|1f0|o
+Pension Alte Schule|mh||||||16k|1ff|o
+Holtzhaus|ap|||Kritzmannsgasse 2|99334||161|1ee|mo

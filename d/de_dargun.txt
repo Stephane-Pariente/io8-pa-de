@@ -1,0 +1,5 @@
+@de_dargun|53.7|12.7|de|Dargun
+Aalbude|mh|||2|17159||158|1g1|o
+Bahnhof Dargun|mh|||Bahnhofstraße 1|17159||1im|18e|o
+Deutsches Haus|h|||Schloßstraße 50|17159||1iz|16t|o
+Hotel am Klostersee|h|||Klosterdamm 3e|17159||1hi|17e|o

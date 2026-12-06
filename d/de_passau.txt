@@ -1,0 +1,71 @@
+@de_passau|48.0|11.4|de|Passau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Holiday Inn - the niu Flux by IHG|h||129|Regensburger Straße 21|94036||4f8|flc|o
+Dormero Express Hotel Passau|h|3|72|Neuburger Straße 128|94036||4b0|fkc|o
+Hotel Cultellus|h||5|Kleine Messergasse 12|94032||4fq|fy3|o
+3 Linden Hotel und Gasthaus|h|||Steinweg 6a|94032||4fr|fxn|o
+Altstadt - Hotel Passau|h|||Bräugasse 23-29|94032|||||1
+Altstadt-Hotel|h|||Bräugasse 23-29|94032||4fk|fzz|o
+B&B Hotel Passau|h|||Danziger Straße 20|94036||4dv|fm1|o
+B&B Hotel Passau - West|h|||Danziger Str. 20|94036|||||1
+B&B Hotel Passau Süd|h|||Neuburger Straße 79|94036||4d0|fpg|o
+Baronhaus - Aparthotel & Suites|ap|||Steiningergasse 3|94032|||||1
+Blauer Bock|h|||Höllgasse 20|94032||11c|1ca||1
+Boutique Hotel Morgentau|h|||Bräugasse 19|94032||4fk|fzu||1
+Das Hornsteiner|mh|||Steinweg 14|94032||4fv|fxd|o
+Ferienwohnung Am Sulzsteg|ah|||Sulzsteg 9|94034|||||1
+Gasthof Aschenberger|pe|||Donaustraße 23|94034|||||1
+Gasthof-Pension "Zur Triftsperre"|pe|||Triftsperrstraße 15|94034||4m3|fuq||1
+Haus der Jugend Passau|ah|||Oberhaus 5|94034|||||1
+Hendlhouse & Stadthotel Passau|h|||Große Klingergasse 17|94032|||||1
+Hofbauerngut|mh||||||4k0|fwd|o
+Hofbauerngut Sprödhuber|ah|||Hofbauerngut 1|94034|||||1
+Holiday Inn - the niu, Flux Passau|h|||Regensburger Straße 21|94036|||||1
+Hotel "Am Paulusbogen"|h|||Rindermarkt 2|94032||4fz|fww||1
+Hotel Atrium|h|||Neue Rieser Straße 6|94034||4gr|fu7|o
+Hotel Blauer Bock|h|||Höllgasse 20|94032||11c|1ca||1
+Hotel Deutscher Kaiser|h|||Bahnhofstraße 30|94032||4fk|ftj|o
+Hotel Dreiflüssehof|h|||Danziger Straße 42-44|94036||4cn|fm9||1
+Hotel Garni Herdegen|h|||Bahnhofstraße 5|94032||4ff|fv8||1
+Hotel Innsento Passau|h|||Kapuzinerstr. 32|94032|||||1
+Hotel König|h|4||Untere Donaulände 1|94032||4g0|fx3||1
+Hotel Kühbacher|h|||Ludwigstraße 6|94032||4fn|fw6||1
+Hotel Passauer Wolf|h|||Untere Donaulände 4|94032||4g0|fwt|o
+Hotel Residenz|h|||Fritz-Schäffer-Promenade 6|94032||4fx|fy1||1
+Hotel Schloss Ort|h|4||Ort 11|94032||4fc|g08||1
+Hotel Waldschloss|h|||Schärdinger Straße 66a|94032|||||1
+Hotel Wilder Mann|h|||Schrottgasse 2|94032||4fr|fyi||1
+Hotel-Restaurant Burgwald|h|3||Salzweger Straße 9|94034||4m5|g25|o
+Innsento Health Campus|h|||Kapuzinerstraße 32|94032||4ef|g0x|o
+Jugendherberge Passau|ah|||Oberhaus 125|94034||4go|fze|o
+Kultur/ Jugendherberge Passau|ah|||Oberhaus 125|94034|||||1
+MK Hotel Passau|h|3||Bahnhofstraße 24|94032||4fm|fu3||1
+Pension "Zur Freiheit"|pe|||Wiener Straße 86|94032||4gt|g88||1
+Pension Andrea Wüstinger|h|4||Maierhofstraße 22|94032||4di|fr2|o
+Pension Friedl|mh|||Tittlinger Straße 51|94034||4ok|fl3|o
+Pension Gabriele|pe|||Adalbert-Stifter-Straße 12|94032||4d6|fqc||1
+Pension Gambrinus|pe|||Bayerisch Haibach 20|94032||4ev|g5s||1
+Pension Goldenes Schiff|pe|||Unterer Sand 8|94032||4fd|fx1||1
+Pension Katzensprung|ah|||Ludwigstraße 18|94032|||||1
+Pension Krinninger|mh|||Englmeierstraße 18|94034||4ka|g24|o
+Pension Vilsmeier|mh|||Lindental 28a|94032||4cy|fxc|o
+Pension Zur Goldenen Sonne|pe|||Unterer Sand 18|94032||4f9|fwy||1
+Premier Inn Hotel Weisser Hase|h|||Heiliggeistgasse 1|94032|||||1
+Premier Inn Passau Weisser Hase|h|4||Heiliggeistgasse 1|94032||4ff|fvx|o
+Rivers Hotel & Living|ap|||Kapuzinerstraße 4|94032|||||1
+Rotel Inn|h|||Haissengasse 10|94032||4fs|fte||1
+Spitzberg|h||||||4en|ftk|o
+Stadthotel|h|||Große Klingergasse 17|94032||4fs|fvr|o
+art hotel & hostel|h|||Rindermarkt 9|94032||4fu|fwj||1
+mk / Hotel Passau|h|||Bahnhofstraße 24|94032||4fm|fu3||1
+spectrumKIRCHE|mh||||||4da|fyn|o
+24/7 Apartment Passau|ap|||Große Messergasse 6|94032||4fn|fxz|mo
+Familie Winghardt|ap|||Waldschmidstraße 101|94034||||m|1
+Ferienwohnung Donaublick|ap|||Am Högl 10|94034||||m|1
+Ferienwohnung Inn-Blick|ap|||Eduard Hamm Str. 18|94032||||m|1
+Ferienwohnung Passau|ap||||||4j0|fy7|mo
+Ferienwohnung im Grünen an der Ilz|ap|||Achatiusstraße 11|94034||||m|1
+Ferienwohnungen am Dreiflüsseeck|ap|||Ort 15|94032||||m|1
+Rivers|ap||||||4eh|fzf|mo
+The InnSight - Appartementhaus|ap|||Neuburger Straße 99|94036||4ci|fo4|mo
+Zeltplatz Ilzstadt|cp|||Halser Straße 34|94034||||m|1

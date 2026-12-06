@@ -1,0 +1,4 @@
+@de_stadthagen|52.2|9.0|de|Stadthagen
+Hotel und Restaurant zur Amtspforte|h|||Obernstraße 31|31655||xj|1kw|o
+Parkhotel Stadthagen|h|||Büschingstraße 10|31655||x3|1if|o
+Stadthotel Gerbergasse|h|||Echternstraße 14|31655||yv|1kt|o

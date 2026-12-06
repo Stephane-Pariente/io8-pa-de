@@ -1,0 +1,9 @@
+@de_germaringen|47.7|10.5|de|Germaringen
+Gasthaus Fischer|h|||Landstraße 4|87656||224|1jp|o
+Gasthaus zum Grünen Baum|h||||||1tk|1oh|o
+KF Hotel|h||||||1jj|14b|o
+Landgasthof Brem|h|||Landstraße 11|||22a|1ju|o
+Landsgasthof Wangerstuben|mh||||86869||1vf|1vq|o
+Zum Wendelwirt|h|||Kaufbeurer Straße 32|87656||1q5|1ap|o
+Maison d'hôtes (nom non renseigné)|mh||||||1yr|1o9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ys|1mv|mo

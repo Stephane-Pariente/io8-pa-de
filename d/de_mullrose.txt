@@ -1,0 +1,6 @@
+@de_mullrose|52.1|14.3|de|Müllrose
+Hotel & Restaurant "Haus Katharinensee"|h|||Bahnhofstraße 56|15299||128|zv|o
+Hotel Kaisermühle|h|||Forststraße 13|15299||14d|16e|o
+Pension und Gasthaus "Am Kanal"|mh||||||15y|xg|o
+FH am Katharinensee|ch|||Seeallee 31a|15299||12f|y2|mo
+Ferienhaus "Alte Töpferei"|ch|||Forststraße 13|15299||14h|16d|mo

@@ -1,0 +1,23 @@
+@de_urzig|49.8|6.8|de|Ürzig
+Weingut Walter Schmitz|mh||3|Hüwel 18|54539||1cx|1kj|o
+Gästehaus C.H. Berres|mh|||Würzgartenstraße 41|54539||1e8|1m2|o
+Gästehaus Petra|mh|3||Hubertushöhe 4|54539||1es|1ke|o
+Hotel Moselschild|h|3||Hüwel 12-14|54539||1cv|1kh|o
+Hotel Würzig|h||||||1e2|1kw|o
+Hotel-Pension-Weinstube "Alter Klosterhof"|mh|||Würzgartenstraße 1|54539||1do|1l4|o
+Hotel-Restaurant & Weingut "Zehnthof"|h|||Moselufer 38|54539||1e0|1lu|o
+Riesling-Weingut Walter Gerlach|mh|||Hüwel 5|54539||1cq|1kd|o
+Weingut Berthold Oster|mh|||Wittlicher Straße 1|54539||1eu|1k7|o
+Weingut Derkum|mh|||Rathausplatz 1|54539||1dk|1kz|o
+Weingut Dieter Oster|mh|||Brunnenstraße 15|54539||1dw|1la|o
+Weingut Erbes Henn|mh|||Moselufer 23|54539||1dl|1lb|o
+Weingut Hermann-Josef Schmitz|mh|||Moselufer 7|54539||1d7|1kn|o
+Weingut Rebenhof|mh|4||Hüwel 2|54539||1cp|1ka|o
+Weingut, Straußwirtschaft Wolfgang Mies|mh|||Würzgartenstraße 26/27|54539||1e1|1lk|o
+Zur Traube|h|||Hüwel 16|54539||1cw|1ki|o
+Ferienhaus Joh. Schmitz Berres Erben|ap|||Bergstraße 24|54539||1e9|1ku|mo
+Riesling-Weingut Karl Erbes|ap|||Würzgartenstraße 25|54539||1dz|1lk|mo
+Weingut Benedikt Pfeifer|ap|||Würzgartenstraße 34|54539||1e4|1lq|mo
+Weingut Urzecha Hof|ap||||||1fb|1jd|mo
+Weinstube Urzecha Hof|ap|||Moselufer 32|54539||1dt|1ll|mo
+Zum weissen Rössel|ap|||Rathausplatz 11|54539||1do|1l1|mo

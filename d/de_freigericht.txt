@@ -1,0 +1,7 @@
+@de_freigericht|50.0|9.0|de|Freigericht
+Gästehaus Silvia|mh|||Am Junkernberg 5|63579||12u|1a1|o
+Hof Birkelbach|h|||Hauptstraße 2|63579||16t|114|o
+Zur Linde|h|||Dorfstraße 1|63579||12m|18m|o
+Appartement touristique (nom non renseigné)|ap||||||135|yx|mo
+Ferienwohnung Tannäcker|ap|||Tannäcker 5|63579||15r|14j|mo
+Rose's Ferienwohnung|ap|||Horbacher Straße 12|63579||166|158|mo

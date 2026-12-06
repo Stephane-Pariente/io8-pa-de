@@ -1,0 +1,18 @@
+@de_bolsterlang|47.3|10.1|de|Bolsterlang
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Edita Bio Kräuterhaus|mh|||Bergweg 16|87538||1bx|104|o
+Ferienhotel Silberdistel garni|h|||Flurstraße 1|87538||18o|11e|o
+Gästehaus Klara|mh|||Sonderdorf 36|87538||16v|10f|o
+Haslach's Hof|mh|||4|87538||1cp|11v|o
+Landhaus Bolgental|h|||18|87538||16k|10z|o
+Landhotel Mucha|ap|||4|87538||174|10h|o
+Schönblick|mh|||Dietrichs 1|87538||1d3|14u|o
+Vintage Hotel|h|||Dorfstraße 15|87538||18g|11e|o
+aussichthochneun|h|||9|87538||16j|zk|o
+Der Bergbauernwirt|x||13|Sonderdorf 18|87538||||m|1
+Haus Hartmann|x||4|Flurstraße 6|87538||||m|1
+Chalet Rubihorn|x||1|Dietrichs 6|87538||||m|1
+Landhaus Bergidyll - Ferienwohnung Kapellenblick|x||1|Kapellenweg 2|87538||||m|1
+Alpenhaus Steiner|ap|||35|87538||17d|10i|mo
+Fohlenhof Wenz|ch|||Kapellenweg 13a|||19j|11l|mo
+Oertelplatz|ap|||3|||1cs|11h|mo

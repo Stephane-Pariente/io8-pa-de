@@ -1,0 +1,35 @@
+@de_badnauheim|50.2|8.5|de|Bad Nauheim
+Best Western Hotel Rosenau|h||54|Steinfurther Straße 1-5|61231||1cs|1ux|o
+Hotel Spöttel|h||38||||1a1|1wk|o
+Wetterau|h||20||||1ir|2f8|o
+Ducky´s|h||11|Ludwigstraße 17|61231||1aa|1w9|o
+Bayerischer Hof|h|||Mittelstraße 17|61231||191|1td|o
+Dolce|h||||||1b0|1u1|o
+H&P Hostel|ah|||Lutherstraße 22|61231||18u|1uh|o
+Hotel Arabella|h||||||1aw|1wo|o
+Hotel Cornelia|h|||Mittelstraße 39|61231||18l|1tt|o
+Hotel Herrenhaus von Löw|h|||Steinfurther Hauptstraße 36|61231||1j9|1wh|o
+Hotel Lindemann Garni|h|||Frankfurter Straße 95|61231||1c0|1vn|o
+Hotel Villa Grunewald|h|||Terrassenstraße 10|61231||1ad|1tq|o
+Johannisberg-Cafe|h|||Johannisberg 14|61231||19z|1re|o
+K7|h|||Kurstraße 7|61231||19t|1uu|o
+Rex|h||||||19w|1tv|o
+Sportpark-Hotel|h||||||16b|1vl|o
+Villa Monjé|h|||William-Kerckhoff-Straße 2|61231||1ay|1wj|o
+Villa am Südpark|h|||Lutherstraße 30|61231||18s|1v2|o
+Zimmervermietung Behrendt|mh|||An der Hohl 3|61231||16p|21n|o
+Ferienwohnung 1780 - Im Herzen Bad Nauheims|ap||2|Wilhelmstraße 34|61231||19c|1tk|mo
+Appartement touristique (nom non renseigné)|ap||||||18t|1sz|mo
+City4Living|ap|||Dieselstraße 8|61231||19e|1y6|mo
+Dil Living|ap||||||19c|1s3|mo
+Ferienwohnung Hofgut Wisselsheim|ap|||Weihergasse 4|61231||1co|20z|mo
+Goldsteinkoje|ap||||||1a0|1xs|mo
+Haus Mörler|ap|||Mittelstraße 23|61231||18v|1tj|mo
+Haus am Eleonorenring|ap||||||198|1wn|mo
+Luxstay Summerhouse|ap||||||19u|1ue|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1e8|1pg|mo
+Neumark Apartments|ap||||||1ay|1wg|mo
+Pension Schäfer|ap|||Hauptstraße 36|61231||19g|1tx|mo
+Protea Inn|ap||||||19a|1sp|mo
+Wolf|ap||||||1bi|1gd|mo
+Zuhause auf Zeit|ap||||||1ic|1wk|mo

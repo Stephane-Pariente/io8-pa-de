@@ -1,0 +1,21 @@
+@de_coburg|50.1|10.7|de|Coburg
+Ibis Styles|h||144|Sonntagsanger 17|96450||181|1zt|o
+Gästehaus Löhnert|h||35|Schustersdamm 28|96450||17t|1q3|o
+Best Western Blankenburg|h|||Rosenauer Straße 30|96450||1al|23l|o
+Boardinghaus zu Coburg|h|||Kleine Rosengasse 14|96450||17r|211|o
+Gasthof Pension Goldene Sonne|mh|||Creidlitzer Straße 93|96450||10f|25q|o
+Haarther Keller|mh||||||xw|21j|o
+Hahnmühle 1323|h||||||19a|222|o
+Haus Gemmer|h||||||1a4|237|o
+Hotel Gasthof Gerberhof|mh|||Gerbergasse 1|96450||195|21w|o
+Hotel Goldener Anker|h|||Rosengasse 14|96450||17q|217|o
+Hotel Residenz Victoria|h||||||175|21d|o
+Hotel The Square|h|||Ketschengasse 1|96450||17u|21k|o
+Hotel Victoria|h|3||Ketschendorfer Straße 2|96450||172|21e|o
+Landhaus Fink|h|||Lützelbucher Straße 22/25|96450||17l|2ec|o
+Romantik Hotel Goldene Traube|h|4||Am Viktoriabrunnen 2|96450||17z|20r|o
+Trip Inn Hotel Stadt Coburg|h|3||Lossaustraße 12|96450||19u|1zm|o
+Vienna House Easy Coburg|h||||||14k|232|o
+Ferienwohnung Müller - Ihr Zuhause in Coburg|ap||13|Marschberg 26|96450||15d|1ym|mo
+Naturfreundehaus An den Hofmannsteichen|ch||||||1b9|1ex|mo
+Wohnen im historischen Bürgerhaus|ap|||Salzmarkt 4|96450||189|223|mo

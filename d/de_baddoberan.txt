@@ -1,0 +1,21 @@
+@de_baddoberan|53.9|11.7|de|Bad Doberan
+Blockhaus|ah||2||||1gp|1qj|o
+Bellevue|h||||||1j3|1jm|o
+Gasthof Ostwind|h||||||1ky|y8|o
+Grand Hotel Heiligendamm|h|||Prof.-Dr.-Vogel-Straße 6|18209||1vp|13s|o
+Gästehaus Kleiner Wacholder|mh|||Hauptstraße 20|18209||1q4|15o|o
+Gästezimmer Klaus Haase|h|||Fritz-Reuter-Straße 18|18209||1in|1of|o
+Hotel Doberaner Hof|h|||Alexandrinenplatz 4|18209||1kr|1k5|o
+Hotel Villa Sommer|h|||Friedrich-Franz-Straße 23|18209||1jp|1kz|o
+JaNettes Gästehaus|mh||||||1io|1mu|o
+Kurhaus Bad Doberan|h|||August-Bebel-Straße 21|18209||1l2|1kj|o
+Lodge Seaside Boutique Hotel|h|||Seedeichstraße 18|18209||1un|16t|o
+Ostsee Hotel-Pension an der Lindenallee|h||||||1pi|1gn|o
+Pension "Am Fuchsberg"|h|||Am Fuchsberg 7a|18209||1i1|1os|o
+Pension Schwark|h|||Am Dorfteich 4|18209||1g4|1rx|o
+Prinzenpalais|h|||Alexandrinenplatz 8|18209||1kk|1kd|o
+Stadtpension|h|||Küstergang 2|18209||1l2|1jt|o
+Appartement touristique (nom non renseigné)|ap||||||1lt|w5|mo
+Ferienhaus Brunnenhof|ap|||Küstergang 5a, 5b|18209||1kx|1jt|mo
+Ferienhausverwaltung und -vermietung Steinke OHG|ch||||||1gf|1qu|mo
+Herrenhaus|ch|||Am Dorfteich 7|18209||1g4|1sc|mo

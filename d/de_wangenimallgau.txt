@@ -1,0 +1,24 @@
+@de_wangenimallgau|47.5|9.6|de|Wangen im Allgäu
+4K Hotel|h||76|Bahnhofstraße 14|88239||1g1|1sc|o
+Hotel Mohren-Post|h||30|Herrenstraße 27|88239||1g0|1st|o
+Alte Post|h|3|19|Postplatz 2|88239||1fo|1t8|o
+Allgäu Meadow Ranch GmbH|mh||||||19j|1y6|o
+Blaue Traube|h|||Zunfthausgasse 10|88239||1g6|1t6|o
+Gasthaus Adler|mh|||Vogter Straße 1|88239||1xi|1ku|o
+Gasthaus zum Hirsch|mh|||Am Dorfplatz 5|88239||1xg|1ps|o
+Hafners|h||||||22d|1x3|o
+Hotel Allgovia|h|||Scherrichmühlweg 15|88239||1gg|1tu|o
+Hotel Garni Engelberg|h|||Leutkircher Straße 47|88239||1hj|1ud|o
+Hotel Oberwirt|h|||Bahnhofplatz 1|88239||1gi|1sc|o
+Hotel Prassberger|h|||Kolpingstrasse 7|||1il|1sn|o
+JUFA Sporthotel Wangen ***S|h|||Max-Fischer-Straße 4|88239||1it|1ry|o
+LAZBW Jugendwohnheim|ah|||Im Urtel 12|88239||1fj|1r7|o
+Landgasthof Mohren|h|||Bodenseestraße 7|88239||13l|19e|o
+Reos Hotel|h|||Christian-Fopp-Straße 14|88239||1dl|1pd|o
+Ferienwohnung Klosterhof Eggenreute|ap||3||||1v8|1ew|mo
+FeWo Fam. Lauenroth|ap|||Peter-Dörfler-Straße 25|88239||1h1|1qv|mo
+Ferienhof Karg|ap||||||1bp|1te|mo
+Ferienhof Moosmann|ap||||||20b|1hs|mo
+Ferienwohnung Gerdi|ap||||||176|1sv|mo
+Ferienwohnung NEST Wangen im Allgäu|ap|4||Nelkenstraße 6|88239||1bo|1nl|mo
+Ferienwohnungen Luisa|ap||||||1am|1yd|mo

@@ -1,0 +1,8 @@
+@de_itzgrund|49.9|10.7|de|Itzgrund
+Die Schenkenau|mh|||Schenkenau 1|96274||1s5|1bk|o
+Ferienwohungen Rosenhof|mh||||||1i2|1k1|o
+Pension Ritzensteiger|mh|||Kloster-Banz-Straße 14|96274||1sw|1id|o
+Pension Walter|mh||||||1st|1ky|o
+Ferienwohnung Claudia|ap||||||1sz|1jf|mo
+Ferienwohnung Storchennest|ap|||Hutstraße 6|96274||1pr|1dg|mo
+Ferienwohnungen Müller|ap||||||1i1|1ke|mo

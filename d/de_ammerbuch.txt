@@ -1,0 +1,5 @@
+@de_ammerbuch|48.4|8.8|de|Ammerbuch
+Hotel-Restaurant Ochsen|h|||Bei der Linde 21|72119||1bc|186|o
+Hotel-Restaurant Schmoll|h|||Bahnhofstraße 25|72119||169|19h|o
+Lamm|h|||Dorfstraße 42|72119||z4|18d|o
+Talhof - Ferienhof Walker|ap|||Am Schönbronn 1|72119||13y|190|mo

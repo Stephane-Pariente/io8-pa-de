@@ -1,0 +1,4 @@
+@de_altenberge|51.9|7.3|de|Altenberge
+Hotel-Restaurant Stüer|h|3|32|Laerstraße 6|48341||14i|19k|o
+Akzent Hotel|h|||Eisenbahnstraße 2|||16d|1e7|o
+Ferienhof Rustemeier|mh|||Entrup 169|48341||18c|1qv|o

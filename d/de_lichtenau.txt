@@ -1,0 +1,18 @@
+@de_lichtenau|48.5|7.8|de|Lichtenau
+Hotel - Landgasthof zur Blume|h||29|Landstraße 18|77839||1mg|1hz|o
+Pension Haus Dewenter|mh||24|Zur Altenauquelle 30|33165||nfn|8ii|o
+Birkenhof|h|||Zum Sauertal 36|33165||nxq|7tp|o
+Ferienhaus Feder|mh|||Muckenschopfer Straße 10a|77839||1m0|1if|o
+Gasthaus im Hochspessart|h||||97840||b6i|cr3|o
+Gasthaus zum Rössel|h|3||Rösselstraße 6|77839||1m4|1io|o
+Haus Eggewald|h|||Schulkamp 3|33165||ng2|8jo|o
+Hotel Oberlichtenau|h|||Obere Hauptstraße 1|09244||ik0|13ye|o
+Hotel am Sonnenlandpark|h|||Zum Sonnenlandpark 3|09244||io2|1402|o
+Landhotel Lindenhof|h|||Martinstraße 27|09244||io1|148t|o
+Appartement touristique (nom non renseigné)|ap|||1|||1cn|18kv|mo
+Appartement touristique (nom non renseigné)|ap|||Am Hillkenberg 12|33165||nuy|7xq|mo
+Chalet (nom non renseigné)|ch||||||no5|811|mo
+Chalet (nom non renseigné)|ch||||||nx7|7m0|mo
+Chalet (nom non renseigné)|ch||||||o2r|8wo|mo
+Hôtel (nom non renseigné)|h|||Niedermühlenweg 7|33165||nrz|92d|mo
+Voss|ap|||Finkestraße 46|||nw2|7qc|mo

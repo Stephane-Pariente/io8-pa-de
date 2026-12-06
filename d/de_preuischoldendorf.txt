@@ -1,0 +1,10 @@
+@de_preuischoldendorf|52.1|8.3|de|Preußisch Oldendorf
+Berghütte Rödinghausen|ah|||In der Gehle 7|32361||19t|1an|o
+Forsthaus Limberg|h|||Burgstraße 3|32361||1e8|1lq|o
+Hotel Lindenhof|h|||Im Glanetal 66|32361||1d9|192|o
+Landhaus Blankenstein|h|||Dummerter Straße 40|32361||1g6|1xr|o
+Landhotel Annelie|h|||Dorfstraße 9|32361||1ft|1uk|o
+Mennonitisches Ferienheim|mh|||In der Gehle 3|32361||1ab|1ac|o
+Fewo Kranich|ap|||Paradiesweg 3|32361||1bs|1j5|mo
+Landhaus Röscher|ap|||Heddinghauser Straße 13|32361||1f7|1t2|mo
+Wie-hen-Traum|ch|||Grenzstraße 36|32361||1ha|1xk|mo

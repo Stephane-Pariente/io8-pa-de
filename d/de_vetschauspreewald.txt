@@ -1,0 +1,17 @@
+@de_vetschauspreewald|51.6|13.9|de|Vetschau/Spreewald
+Pension Storchennest|mh||7|Naundorfer Dorfstraße 10|03226||1os|1jk|o
+Kśišowka|mh||5|Wüstenhainer Hauptstraße 7a|03226||wm|1pm|o
+Gasthaus & Pension am Kurfürstendamm|mh||||||1qw|1jj|o
+Gasthof zum Slaven|mh||||||1o7|14o|o
+Gut Dubrau|mh|||Teichstraße 1|03226||1g9|td|o
+Hotel Garni Raddusch|h|||Radduscher Dorfstraße 24|03226||1of|14e|o
+Hotel Radduscher Hafen|h|||Radduscher Dorfstraße 10|03226||1or|139|o
+Pension Buchan|mh||||||1rz|14u|o
+Pension Spreewaldstube|mh||||||1jb|1h1|o
+Ratskeller Vetschau|h|||Markt 5|03226||1ez|1c4|o
+Ferienhaus Kuntabilla|ch|||Tornitzer Lindenstraße 25|03226||139|1io|mo
+Gutshof Lobendorf|ch|||An den Eichen 8|03226||1bb|1eb|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15a|109|mo
+Pension Quetk|ap||||||1mv|1jw|mo
+Scheunenhaus Kienspan|ap|||Tornitzer Lindenstraße 26|03226||13k|1ig|mo
+Spreewaldhof am Wasser|ch|||Radduscher Dorfstraße 4|03226||1ow|12q|mo

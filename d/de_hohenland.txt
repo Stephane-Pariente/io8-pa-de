@@ -1,0 +1,5 @@
+@de_hohenland|52.5|13.7|de|Höhenland
+Haus am Mittelsee|mh|||Schmiedeweg 2|16259||1e2|175|o
+Appartement touristique (nom non renseigné)|ap|||Berliner Straße 1a|16259||1kj|1ei|mo
+Bioland-Hof Behring|ap|||Berliner Straße 1a|16259||1kj|1em|mo
+Villa Kunterbunt|ap|||Dorfstraße 1a|16259||1sp|1xm|mo

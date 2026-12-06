@@ -1,0 +1,6 @@
+@de_hachenburg|50.5|7.7|de|Hachenburg
+Parkhotel Hachenburg|h|4|72|Burggarten 1|57627||19c|zn|o
+Landgasthaus Hormann|h|||Alte Frankfurter Str. 1|57627||188|10n|o
+Landgasthof Hormann|h||||||188|10m|o
+Zum weißen Ross|h|||Alter Markt 7|57627||18r|ym|o
+Haus Linn|ap|||Schulstraße 2|||18f|zw|mo

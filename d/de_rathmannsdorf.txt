@@ -1,0 +1,10 @@
+@de_rathmannsdorf|50.8|14.0|de|Rathmannsdorf
+Herberge Ochelbaude|ah|||Am Sebnitzbach 8|01814||13p|131|o
+Zaukeneck|mh|||Zaukenweg 7|01814||yx|16j|o
+guesthouse Elbsandstein|mh||||||zu|13e|o
+Appartement touristique (nom non renseigné)|ap||||||zf|144|mo
+Chalet (nom non renseigné)|ch||||||yw|14j|mo
+Ferienhaus Richter|ch|||Bergstraße 15|01814||103|12z|mo
+Ferienhaus Zur Schmiede|ch|||Am Sebnitzbach 10|01814||13k|12t|mo
+Pension Frank Viebig|ap||||||z0|16n|mo
+Sanderhof|ap|||Pestalozzistraße 17|01814||yw|15a|mo

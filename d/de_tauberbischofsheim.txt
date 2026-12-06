@@ -1,0 +1,11 @@
+@de_tauberbischofsheim|49.4|9.5|de|Tauberbischofsheim
+Hotel Badischer Hof|h|3|27||||1pi|182|o
+Adlerhof|h|3||Bahnhofstraße 18|97941||1q5|186|o
+Boardinghouse Main-Tauber|mh||||||1ox|1ct|o
+Das Bischof|h||||||1oo|16h|o
+Das kleine Amtshotel|h|||Amtstraße 2|97941||1j8|1hb|o
+Gasthaus Grüner Baum|h|||Rathausplatz 3-5|97941||1mb|1cq|o
+Hotel Am Brenner|h|||Goethestraße 10|97941||1qu|1c7|o
+NiKi|mh|||Rathausplatz 3|||1mb|1cs|o
+Pension Stein|mh||||||1pl|18m|o
+Pension Stern|mh|||Taubertalstraße 3|97941||1wp|18d|o

@@ -1,0 +1,14 @@
+@de_gronau|52.0|6.9|de|Gronau
+Ammertmann|h|||Nienborger Straße 23|48599||1d0|15c|o
+Aristo|h||||||1l4|17r|o
+Carpe Diem|h||||||1n6|ux|o
+City Apparte|mh|||Alter Postweg 3|48599||1nb|10r|o
+City Apparte|mh|||Dr.-Selbert-Straße 1|48599||1mc|xe|o
+Driland|h||||||1ug|1a7|o
+Fritz|h||||||1n6|v0|o
+Hotel und Restaurant Seeblick|h|||Brechter Weg 15|48599||1ub|1ee|o
+Kegelhof Bügener|h|||Gildehauser Damm 85|48599||1gp|13n|o
+Schepers|h||||||1dd|12l|o
+Chalet (nom non renseigné)|ch||||||1nn|17y|mo
+Ferienwohnungen Mantke|ap|||Brechter Weg 23|48599||1u7|1eu|mo
+Maison d'hôtes (nom non renseigné)|mh|||Sunderhook 1|48599||1hv|va|mo

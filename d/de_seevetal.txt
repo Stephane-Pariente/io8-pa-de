@@ -1,0 +1,13 @@
+@de_seevetal|53.2|9.8|de|Seevetal
+Der Sunderhof|mh|||Forstweg 35|21218||1hj|16f|o
+G&H Hotel Rosengarten|h|3|||||1lf|z6|o
+Hotel Krohwinkel|h|||Kirchstraße 15|21218||1fi|1ec|o
+Hotel Maack|h||||||1h5|1tb|o
+Hotel Zur Linde|h||||||1ex|1e9|o
+M & M Hotels Pension|h||||||1i4|1ms|o
+Meyers Hotel|h|||Hittfelder Twiete 1|21218||1fq|1ev|o
+Noel|h||||||1m9|1hb|o
+Rosengarten|mh||||||1ms|11n|o
+Zimmervermietung Wülfken|mh|||Helmstorfer Straße 78|21218||19k|1f2|o
+Chalet (nom non renseigné)|ch|||Winsener Landstraße 92|21271||1kw|1ju|mo
+Maison d'hôtes (nom non renseigné)|mh||||||14o|1fo|mo

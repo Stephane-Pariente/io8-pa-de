@@ -1,0 +1,13 @@
+@de_obermaiselstein|47.3|10.1|de|Obermaiselstein
+Benediktenhof|mh||||||12r|11a|o
+Berwanger Hof|h|4||11|87538||13t|15j|o
+Landhaus Köberle-Bietsch|mh||||||12s|11p|o
+Oberdorfer Stuben|h||||||151|15r|o
+Pension Forelle|h|||Am Goldbach 35|87538||13h|151|o
+Relaxhotel Obermaiselstein|h|||Am Herrenberg 10|87538||14i|11u|o
+Auszeit Ferienwohnungen Obermaiselstein|ap|||Am Herrenberg 6|87538||14i|11x|mo
+Die kleine Pension|ch|4||Am Goldbach 14|87538||145|14d|mo
+Gästehaus Dauser|ap|||Kirchgasse 8|87538||150|12a|mo
+Haus Susanne|ap|||Weidachstraße 4|87538||15f|12j|mo
+Landhaus Schmid|ap|||Ried 3|87538||12p|149|mo
+Sturmannshaus|ch|||Haubenegg 4|87538||123|11f|mo

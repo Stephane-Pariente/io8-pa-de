@@ -1,0 +1,4 @@
+@de_wentorfbeihamburg|53.3|10.1|de|Wentorf bei Hamburg
+Hotel Jungclaus|h|||Hamburger Landstraße 21|21465||1gl|13w|o
+Niels-Stensen-Haus|ah|||Billeweg 32|||1l9|13e|o
+fleederkamp|ap|||Fleederkampredder 13|||1e5|1fn|mo

@@ -1,0 +1,6 @@
+@de_asperg|48.7|9.0|de|Asperg
+Hotel Adler|h|4|70|Stuttgarter Straße 2|71679||1kq|11l|o
+Gästehaus Blank|mh||||||1gk|yz|o
+Hotel zur Traube|h||||||1fr|z6|o
+Pension Blank|mh||||||1gj|yz|o
+vico’s Hotel & Restaurant|h|||Gartenstraße 20|71679||1kx|yl|o

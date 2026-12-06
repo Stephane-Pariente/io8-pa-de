@@ -1,0 +1,9 @@
+@de_erfweiler|49.0|7.7|de|Erfweiler
+Dorfidyll Erfweiler|mh||4|Winterbergstraße 83|66996||18y|vw|o
+Hahnfels Pension|mh|||Bärenbrunner Straße 10|66996||17c|vf|o
+Hotel "Kleine Blume"|h|||Winterbergstraße 106|66996||197|we|o
+Chalet (nom non renseigné)|ch|||Wiesenstraße 38|66996||17e|we|mo
+Ferienwohnung Behres|ap||||||17h|wh|mo
+Ferienwohnung Doll|ap|3|||||17h|vz|mo
+Ferienwohnung Petermann|ap||||||17l|wb|mo
+Haus Jessl|ap||||||17g|wi|mo

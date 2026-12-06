@@ -1,0 +1,4 @@
+@de_hiltenfingen|48.0|10.5|de|Hiltenfingen
+Gasthof Krone Hiltenfingen|mh|||Türkheimer Straße 22|86856||18a|1oc|o
+Hiltenfinger Keller|h|||Augsburger Straße 89|86856||1b5|1t2|o
+Wirtshaus beim Füchsle|h||||||14y|19k|o

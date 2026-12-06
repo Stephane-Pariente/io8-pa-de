@@ -1,0 +1,29 @@
+@de_krakowamsee|53.4|12.0|de|Krakow am See
+Hotel an der Seepromenade|h||10|Goetheallee 10|18292||1yg|233|o
+Gästehaus Meyer|mh|||Güstrower Straße 4|18292||1yt|21i|o
+Herrenhaus Gut Marienhof|h|||Zum Patersoll 34|18292||296|1n3|o
+Jugendschloss|ah|||Neu Sammit 2|18292||1pz|1rs|o
+Kinder- und Jugendbegegnungsstätte|ah||||||1q3|1r9|o
+Nordischer Hof|h|||Markt 3|18292||1y4|22r|o
+Radlerherberge|ah|||Krakower Straße 10|18292||2e0|1h6|o
+Schlossblick|ah|||Neu Sammit 2|18292||1pt|1rv|o
+2|ch||||||237|245|mo
+2a|ch||||||237|249|mo
+2b|ch||||||237|24d|mo
+2c|ch||||||237|24h|mo
+2d|ch||||||237|24p|mo
+2e|ch||||||23a|24p|mo
+2f|ch||||||23c|24p|mo
+2g|ch||||||23e|24o|mo
+2i|ch||||||23b|24f|mo
+Appartement touristique (nom non renseigné)|ap|||26|||1zb|23a|mo
+Das reetgedeckte Haus|ap|||Jörnbergweg 21|18292||1zp|249|mo
+Ferienhaus am Krakower See mit Boot und Badesteg|ch|||Kuchelmißer Chaussee 4|18292||22k|22w|mo
+Ferienwohnung|ap||||||1wt|291|mo
+Ferienwohnungen Zillmer|ap||||||1cf|1i0|mo
+Gutshaus Alt Sammit|ch|||Am Schloß 19|18292||1we|1t6|mo
+Hôtel (nom non renseigné)|h||||||1zo|24c|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1xl|22m|mo
+Rabennest|ap|||Windfang 25|||237|26m|mo
+Residenz am Krakower See|ap|||Windfang 28|||237|26x|mo
+Slube am Krakower See|ap|||Windfang 1|||235|24t|mo

@@ -1,0 +1,13 @@
+@de_fehrbellin|52.6|12.6|de|Fehrbellin
+Alte Fischerhütte|h|||Zur Zugbrücke 7|16818||1ws|283|o
+An der Bleiche|mh||||||1wd|229|o
+Architektur Urlaub|h||||||16o|1m6|o
+Loc House|mh|||Bahnhofstraße 10|16833||1ln|1cw|o
+Pension Adebar|mh|||Nauener Straße 25|16833||184|24r|o
+Pension Dorfkrug|ah||||||x7|1yc|o
+Storchenklause|mh|||Nauener Straße 36|16833||189|24o|o
+Villa Italia|h|||Johann-Sebastian-Bach-Straße 10|16833||1nh|1a2|o
+Zabel|mh||||||1lk|1ew|o
+Teichland Linum|ap||5|Zu den Teichen 58|16833||1ab|24f|mo
+Appartement touristique (nom non renseigné)|ap||||||16n|1m8|mo
+Ferienwohnung Ruppiner Land|ap|||Zu den Teichen 48|16833||19a|23x|mo

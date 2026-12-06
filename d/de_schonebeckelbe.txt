@@ -1,0 +1,23 @@
+@de_schonebeckelbe|51.8|11.6|de|Schönebeck (Elbe)
+Pension Am Storchennest|mh||8|Am Park 25|39217||1w0|1qz|o
+Am Kurpark|h|4||Magdeburger Straße 1|39218||1jj|x0|o
+CVJM Parkhotel|ah||||||1ju|x0|o
+Ferienhof Elbaue|h|||Alt Elbenau 15|39218||1w9|1ag|o
+Hotel Domicil|h|||Friedrichstraße 98a|39218||1nf|115|o
+Jovana|mh||||||1ot|vn|o
+Kulturhaus Felgeleben|h|||Gnadauer Straße 17|39218||1j6|17n|o
+Parkhotel Pretzien|h|||Am Park 10|39217||1w3|1qh|o
+Pension "Badepark"|h||||||1j7|xb|o
+Pension An der Arche|mh||||||1ib|v5|o
+Pension Braun|mh|||Große Sorge 11|39217||1wk|1sv|o
+Pension Gisela|mh||||||1rs|14t|o
+Pension Heike|mh||||||1k7|x8|o
+Pension Jakobstraße|mh||||||1js|uh|o
+Pension Jägerstube|mh||||||1mh|vp|o
+Pension Lukas|mh||||||1j3|wn|o
+Pension Tannenhof|mh||||||1km|wb|o
+Schiffshotel Sonnenschein|h|||Buschweg 1|39218||1q8|19m|o
+Villa Agnes|mh||||||1j8|w8|o
+Weltrad|h||||||1pi|149|o
+sleep & go|mo|||Am Stremsgraben 10|39218||1rv|u4|o
+Gästehaus- Tauschsportenter Wassermann|ch||||||1z4|1va|mo

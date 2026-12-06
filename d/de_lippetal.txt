@@ -1,0 +1,6 @@
+@de_lippetal|51.5|7.9|de|Lippetal
+Haus Tourneur - Bed & Breakfast|h|||Lippborger Straße 15|59510||199|1va|o
+Kluppe|mh|||Heienkamp 5|59510||1ib|222|o
+Lippborger Hof|h|||Hauptstraße 18|59510||19n|12q|o
+Willenbrink|h|||Hauptstraße 10|59510||19s|12f|o
+Lippetaler Gästehaus|ap|||Am Roßbach 12|59510||19r|15h|mo

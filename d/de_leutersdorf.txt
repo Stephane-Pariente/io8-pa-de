@@ -1,0 +1,5 @@
+@de_leutersdorf|50.8|14.5|de|Leutersdorf
+Blaue Steine|mh|||Seifhennersdorfer Straße 12a|02794||16c|14c|o
+Gasthaus & Pension Oberkretscham|mh|||Friedrich-Ludwig-Jahn-Straße 16|02794||17z|155|o
+Ferienhaus Lauscheblick|ch|||Bergstraße 20A|02794||17f|z9|mo
+Oberlausitzer Hof|ch|||Am Hang 3|02794||12q|1dm|mo

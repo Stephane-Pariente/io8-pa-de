@@ -1,0 +1,68 @@
+@de_titiseeneustadt|47.7|8.0|de|Titisee-Neustadt
+Maritim TitiseeHotel|h||129|Seestraße 16|79822||1j3|171|o
+Brauereigasthof Bären|h||19|Hauptstraße 20|79822||1n6|1n2|o
+Cafe-Pension Feldbergblick|mh||8|Schwärzenbach 19|79822||1x6|1u9|o
+Action Forest Active Hotel|h||||||1km|16y|o
+Bläsihof|mh|||Oberaltenweg 8|79822||1m4|12c|o
+Coucou Hotel|h|||Parkstraße 11|79822||1kd|173|o
+Engel|h||||||24q|1i4|o
+Ferienhaus Rombach|mh|||Heiligbrunnenstraße 5|79822||1nd|vi|o
+Gasthaus Ahorn|mh||||||1wv|1sz|o
+Gasthaus Donishäusle|mh|||Schwärzenbach 5a|79822||1ur|1rl|o
+Gasthaus Löwen|h|||Langenordnach 4|79822||1v2|1jy|o
+Gasthaus Wald und See|h|||Alte Poststraße 14|79822||1k4|151|o
+Gasthaus und Hotel Sonnenmatte|h|||Spriegelsbachstraße 6|79822||1ox|1bv|o
+Gästehaus Birke|h|||Hochfirstweg 3|79822||1k7|17b|o
+Gästehaus Forsthaus im Täle|h||||||1y5|1s3|o
+Hasenmühle|mh||||||1v5|1al|o
+Haus am Tannenhain|mh|||Alte Poststraße 5|79822||1jv|158|o
+Hotel Bären|h|4||Neustädter Straße 35|79822||1ki|16j|o
+Hotel Lafette|h|||Heiligbrunnenstraße 10|79822||1mz|uh|o
+Hotel Restaurant Josen|h|4|||||20t|16c|o
+Hotel Restaurant Jägerhaus|h|||Am Postplatz 1-2|79822||1mk|1n1|o
+Hotel Rheingold|h|||Jägerstraße 25|79822||1k3|172|o
+Hotel Sonne-Post|h|||Landstraße 13|79822||26c|1ab|o
+Jostalstüble|h||||||1wl|1al|o
+Jugendherberge Rudenberg Titisee-Neustadt|ah|||Rudenberg 6|79822||1n6|1qr|o
+Landhaus Rombach|mh|||Heiligbrunnenstraße 6|79822||1nc|vp|o
+Neubierhäusle|h|||Neustädter Straße 79|79822||1p3|1ce|o
+Neustädter Hof|h|||Am Postplatz 5|79822||1mc|1mw|o
+Parkhotel Waldeck|h|||Parkstraße 6|79822||1k6|16r|o
+Pension Altvogtshof|mh||||||24p|1pl|o
+Pension Bergseeblick|mh|||Erlenweg 3|79822||1jz|14x|o
+Rathäusle|mh|||Dorfstraße 8|79822||26a|19v|o
+Rehwinkel|h||||||1kd|14x|o
+Salenhof|h|||Schwärzenbach 58|79822||20f|1pe|o
+Schweizerhof|h|||Jostalstraße 128|79822||260|13q|o
+Sonneneck|h||||||1k2|16b|o
+Stalterhof|mh|||Landstraße 18|79822||26v|17p|o
+Treschers Schwarzwald-Hotel|h|4||Seestraße 10|79822||1jm|161|o
+Waldesruh|mh|||Dorfstraße 3|79822||267|19z|o
+Zum Hirschen|h||||||1zc|1j1|o
+Zur Traube|h|3||Sommerbergweg 1|79822||269|19k|o
+stuub langenbach|h|||Am Saiger Hang 7|79822||1m7|1l5|o
+Ferienwohnung "Im Heustock"|ap||4|Schildwende 2|79822||1t6|1b3|mo
+Appartement touristique (nom non renseigné)|ap|||Jostalstraße 106|79822||22e|175|mo
+Chalet (nom non renseigné)|ch||||||1z2|1qr|mo
+Chalet (nom non renseigné)|ch||||||1v2|1m9|mo
+Ferienhaus "Das Häusle"|ch|||Schildwende 2|79822||1t8|1b8|mo
+Ferienhaus Drei Tannen|ap|||Spriegelsbachstraße 3|79822||1oy|1c2|mo
+Ferienwohnung Hasenhof|ap|||Schwärzenbach 4|79822||1ui|1sh|mo
+Ferienwohnung Schwarzwaldhof|ap|||Schwärzenbach 30|79822||20p|1uq|mo
+Haberjockels Hof|ap|||Schwärzenbach 24|79822||1z0|1qp|mo
+Hermeshof|ap|||Hermeshofweg 4|79822||1jo|16w|mo
+Hilpertenhof|ap|||Langenordnach 21|79822||21k|1g6|mo
+Hochschwarzwald Ferienwohnung|ap|||Fullbergrundweg 3|||1mi|1p9|mo
+Hôtel (nom non renseigné)|h||||||1k7|16u|mo
+Hôtel (nom non renseigné)|h||||||1jn|15i|mo
+Hôtel (nom non renseigné)|h||||||1jo|14x|mo
+Klausbubenhof|ap|||Jostalstraße 100|79822||21e|16o|mo
+Lorenzenhof|ap|||Jostalstraße 108|79822||22w|17a|mo
+Lorenzenhäusle|ap|||Jostalstraße 110|79822||23o|17n|mo
+Naturfreundehaus Vereinsheim Neustadt|ch|||Maiwiese 5|79822||1ld|1o7|mo
+Seewiese|ap|4|||||1iw|17p|mo
+Vermietungsservice Doris Van Noppen|ap||||||1j9|176|mo
+Waldvogel|ch||||||24t|1i2|mo
+Wilmershof|ch|||Schwärzenbach 11|79822||1v2|1m3|mo
+braviscasa|ch||||||1k9|179|mo
+stuub Titisee|ap|||Seestraße 43|79822||1j2|17f|mo

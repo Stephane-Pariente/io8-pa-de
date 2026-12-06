@@ -1,0 +1,4 @@
+@de_groaitingen|48.1|10.6|de|Großaitingen
+Gasthof Post|h|||Lindauer Straße 22|86845||z2|1e4|o
+Grüner Baum|mh|||Weihertalstraße 6|86845||11h|11c|o
+Theodor-Lembert-Haus|ah|||Stockmahdweg 2|86845||11o|11h|o

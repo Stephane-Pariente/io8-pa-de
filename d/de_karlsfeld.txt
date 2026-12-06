@@ -1,0 +1,7 @@
+@de_karlsfeld|48.1|11.3|de|Karlsfeld
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Europa|h||||||z3|1ag|o
+Hotel Garni Janette|h|||Seestraße 10|85757||104|1bc|o
+Hotel Schwertfirm|h|3||Adalbert-Stifter-Str. 5|85757||xz|1bi||1
+Appartement touristique (nom non renseigné)|ap|||Krenmoosstraße 47|||z8|1cm|mo
+Appartement touristique (nom non renseigné)|ap|||Fasanenstraße 82|85757||10c|1f6|mo

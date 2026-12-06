@@ -1,0 +1,26 @@
+@de_rastatt|48.7|8.0|de|Rastatt
+Castle Hotel|h||20|Niederwaldstraße 2/2|76437||18v|1nz|o
+Pension Anna|h||17|Herrenstraße 14|76437||17m|1l3|o
+Hotel Am Kulturplatz|h||10|Am Schlossplatz 7|76437||18n|1n8|o
+Kreuz beim Tom|mh||10|Dorfstraße 42|76437||14n|12b|o
+Restaurant - Cafe Rheinstrom|h||9||||1fx|12n|o
+Zum Grünen Baum|h||8|Dorfstraße 21|76437||14o|11a|o
+Hotel Schützen|h||5|Murgstraße 23|76437||184|1iy|o
+Anker|h|||Fährstraße 56|76437||1f5|15y|o
+Aparthotel März|h|||Dorfstraße 26|76437||14l|11r|o
+B&B Hotel|h|3||Karlsruher Straße 29|76437||19t|1ox|o
+Brückenhof|h|||Richard-Wagner-Ring 61|76437||1au|1jo|o
+Bürgerstube|h|||Friedrich-Ebert-Straße 11|||1bv|25q|o
+Da Franco|h|3||Josefstraße 7|76437||16k|1lz|o
+Engel|h|||Kaiserstraße 65|76437||18c|1jn|o
+Gasthof Adler|mh|||Fährstraße 38|76437||1ew|170|o
+Hotel Astra|h|||Dr.-Schleyer-Straße 16|76437||1an|1gz|o
+Hotel Krone|h|||Favoritestraße 28|76437||ys|1sp|o
+Hotel Phoenix garni|h|||Dr.-Schleyer-Straße 12|76437||1ak|1gv|o
+Hotel Schwert|h|4||Herrenstraße 3a|76437||17i|1l0|o
+Hotel am Schloss|h|3||Schlossstraße 15|76437||180|1kj|o
+Ibis Styles|h|3||Am Schloßplatz 1|76437||18g|1ma|o
+Murgtal Motel|mo|||Am Zubringer 2|76437||18d|1yn|o
+Trang Hotel|h|||Kaiserstraße 9|||17b|1kj|o
+Zum Goldenen Mann|h|||Herrenstraße 16b|76437||17u|1kv|o
+Zum Schiff|h||||||17l|1kr|o

@@ -1,0 +1,6 @@
+@de_sulzbachammain|49.8|9.0|de|Sulzbach am Main
+Landhotel Zur Krone|h||||||s7|1p2|o
+Pension Bergfried|mh|||Am Berg 8|63834||y4|1kr|o
+Ferienwohnung am Sonnenhügel|ap|||Egerländer Straße 6|63834||w3|1aa|mo
+Jörg´s Gästehaus|ap||||||v1|16c|mo
+Tailors Lodge|ap|||Spessartstraße 22|63834||ua|16n|mo

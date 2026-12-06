@@ -1,0 +1,4 @@
+@de_gauodernheim|49.6|8.0|de|Gau-Odernheim
+Gutshof Rebblüte|mh||||||1f9|1do|o
+Gästehaus Merker|mh|||Alzeyer Nebenstraße 33|55239||1er|1gz|o
+Gästehaus Merker|mh|||Grabenstraße 17|55239||1eq|1hs|o

@@ -1,0 +1,5 @@
+@de_solnhofen|48.7|10.8|de|Solnhofen
+Senefelder Hof|h||17|Senefelderstraße 15|91807||1hg|1gs|o
+Gästehaus Heiner Hertrich|mh||2|Sonnenstraße 7|91807||1hu|1iw|o
+Claudia Lutz|mh|||Bürgermeister-Müller-Straße 22|91807||1j1|1iy|o
+Eugenie Kraus|mh|||Weidleite 1|91807||1id|1h8|o

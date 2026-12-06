@@ -1,0 +1,6 @@
+@de_furstenau|52.3|7.4|de|Fürstenau
+Hotel am Markt|h||13|Große Straße 29|49584||1of|24y|o
+Alte Kornbrennerei|h|3||Poggenort 19|49584||1hh|1py|o
+Gasthof "Am Sellberg"|h|||Osnabrücker Straße 56|49584||1o9|2az|o
+Hotel Wilken|h|||Große Straße 7|49584||1oa|24g|o
+Heuerhaus Freren|ch|||Achteresch 5|||1hx|1a7|mo

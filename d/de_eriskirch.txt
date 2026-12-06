@@ -1,0 +1,9 @@
+@de_eriskirch|47.5|9.4|de|Eriskirch
+Gästehaus St. Theresia|mh|||Moos 2|88097||wk|11j|o
+Landhaus Vier Jahreszeiten|h|||Dillmannshof 1|88097||15r|11y|o
+Ferienwohnung "Hopfenblüte"|ap|||Wolfzennen 7|88097||13o|11e|mo
+Ferienwohnung Apfelblüte|ap|||Graf-Ernst-Weg 16|88097||11g|13t|mo
+Ferienwohnung Buchhorn|ap|||Mozartstraße 27|88097||z2|13s|mo
+Ferienwohnung Haidle|ap|||Irisstraße 26|88097||10i|zi|mo
+Ferienwohnung Müller|ap||||||zb|11m|mo
+Ferienwohnung Tea|ap|||Riedstraße 18|88097||ze|zo|mo

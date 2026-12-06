@@ -1,0 +1,15 @@
+@de_rodgau|49.8|8.7|de|Rodgau
+Gästehaus Strauss|mh||16|Marie-Curie-Straße 8|63110||1h3|18g|o
+7 Days Hotel|h||||||1pd|1jq|o
+Bischoff's|h|||Eisenbahnstraße 61|63110||1qr|1dy|o
+E&D Hotel Rodgau|h||||||1hd|1as|o
+Gästehaus Weber|mh|||Borsigstraße 45|63110||1h4|19o|o
+Hotel Garni Heller|h|||Im Lichtbühl 4|63110||1l8|1ia|o
+Hotel Haingraben|h|||Frühlingsaustraße 1|63110||1p9|1gb|o
+Hotel Noor|h|||Henschelstraße 13|63110||1gn|197|o
+Hotel Zur Eisenbahn|h|||Schulstraße 29|63110||1il|1bh|o
+Rollwaldhof (Monteurzimmer)|mh|||Isarstraße 23|63110||1hg|14k|o
+Schlafplatz Rodgau|h|||Siemensstraße 5|||1nb|1g8|o
+TRIP INN Kongresshotel Rodgau|h|||Kopernikusstraße 1|63110||1j3|1ez|o
+Zur Wolfschlucht|h|||Am Wasserturm 12|63110||1tg|1go|o
+olive inn|h|||Schillerstraße 7|63110||1xq|1fj|o

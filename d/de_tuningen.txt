@@ -1,0 +1,4 @@
+@de_tuningen|47.9|8.4|de|Tuningen
+TU Hotel|h||21|Im Neuneck 9|78609||107|1n1|o
+Gasthof Kreuz|mh|||Bachstraße 7|78609||z2|1j3|o
+Storz|mh|||Auf dem Platz 8|78609||z5|1k7|o

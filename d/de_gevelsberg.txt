@@ -1,0 +1,8 @@
+@de_gevelsberg|51.2|7.2|de|Gevelsberg
+CVJM Waldheim Stüting|ah||||||uc|vu|o
+Hotel Alte Redaktion|h||||||wv|123|o
+Hotel Haus Vogelsang|h|||Hagener Straße 425|58285||12f|1gx|o
+Hotel Restaurant Rosine (geschlossen)|h||||||ug|1fx|o
+Hotel-Restaurant "Am Vogelsang"|h|||Hagener Straße 425|58285||12d|1gu|o
+Zum Alten Postwagen|h|||Mittelstraße 80|58285||ws|117|o
+Hôtel (nom non renseigné)|h|||Mittelstraße 49|58285||wy|11z|mo

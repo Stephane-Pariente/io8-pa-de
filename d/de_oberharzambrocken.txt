@@ -1,0 +1,112 @@
+@de_oberharzambrocken|51.5|10.5|de|Oberharz am Brocken
+Hotel Harzhaus|h||35|Heringsbrunnen 1|38877||17y|1ny|o
+Zur Krone|h|3|35|Breite Straße 22|38899||1gw|2pv|o
+Mandelholz|h||23|Mandelholz 1|38875||1vp|1qc|o
+Hotel Waldmühle Harz|h||18|Braunlager Straße 15|38875||1vp|1ep|o
+Hotel-Restaurant Druidenstein|h||14|Hasselfelder Straße 2|38899||1fm|275|o
+waldhotel AUSZEIT|h||14|Lindenwarte 20|38875||1jd|1nh|o
+Hotel Pension Rebentisch|mh||13|Rotacker 4|38899||1d2|2l9|o
+Pension Königshof|mh||10|Friedensstraße 22|38875||1v4|21v|o
+Am Felsen|mh||9|Ackertklippe 1|38875||1vv|21w|o
+Born|mh|3|9|Bornberg 5|38875||22n|2bk|o
+Seminarhaus Villa Viriditas|mh||9|Unter den Birken 14|38875||24s|28p|o
+Hotel Tannenpark|h|4|8|Schierker Weg 16|38875||1jp|1nh|o
+Talmühle|mh||6|Altes Mühlental 10d|38875||22r|2eh|o
+Pension Kristall|mh||5|Karl-Marx-Straße 12|38875||22i|2b3|o
+Pension Raststüb'l|mh||5|Köhlerberg 2|38875||1ho|1il|o
+Alte Straßenmeisterei|h|||Stieger Straße 18|38899||1fq|2sv|o
+Altes Köhlerführerhaus|mh|||Blankenburger Straße 37|38889||1ys|2n7|o
+Cafe Tannenwald|mh|||Wernigeröder Straße 2|38877||1cu|1o3|o
+Dionysos|mh||||||22r|2bj|o
+Eiscafé Nr. 1|mh|||Blankenburger Straße 27|38889||1yy|2o6|o
+Eli Lenti|mh|||Hauptstraße 24|38875||1vs|1fp|o
+Ferienheim Sorgenfrei|mh|||Zur Bodemühle 13|38875||1i2|1iq|o
+Gasthaus Bodetal|h|||Blankenburger Straße 39|38889||1yt|2n3|o
+Gasthaus Burgstieg|mh|||Marktstraße 3|38899||1ah|2zi|o
+Gästehaus Tanne|mh|||Unter den Birken 1a|38875||23q|29d|o
+Gästehaus „Domäne Stiege“|mh|||Domäne 1|38899||1e5|2ww|o
+Harzbaude Susanne|mh|||Hasselfelder Straße 5|||1yo|2p9|o
+Hotel Appartmentanlage Herrmannshöhle|h|||Blankenburger Straße 20|38889||1zd|2og|o
+Pension Waldhof|mh|||Sägemühlenstraße 17|38899||1gm|27p|o
+Restaurant & Berggasthaus "Zum Sonnenhof"|h|3||Benneckensteiner Straße 10A|38875||1hd|1k1|o
+Schullandheim Dreiländereck|ah|||Waldschlößchen 6|38877||17b|1nb|o
+Waldschlößchen|mh||||||178|1np|o
+Zum Goldenen Adler;Zum Goldener Adler|h|||Rohrbachstraße 3|38875||236|2cl|o
+Zum Hirschbrunnen|mh|||Unter den Birken 15|38875||25e|28t|o
+Ferienwohnung Königshof|ap||10|Friedensstraße 22|38875||1v4|21v|mo
+Maison d'hôtes (nom non renseigné)|mh||4||||1fm|26x|mo
+2a/2b|ch|||Schierker Weg|||1jv|1ns|mo
+Appartement touristique (nom non renseigné)|ap|||Kirchstraße 31|38899||1ae|2zq|mo
+Appartement touristique (nom non renseigné)|ap|||Elendstal 3|38875||1w5|1eo|mo
+Appartement touristique (nom non renseigné)|ap|||Braunlager Straße 1a|38875||1vz|1ff|mo
+Auerhahn Ferienhäuser|ch|||Hagenstraße 6|38899||1hw|2o0|mo
+Beyer|ch||||||21g|2ce|mo
+Blechleppel|ch|||Bahnhofstraße|||1c2|1o4|mo
+Chalet (nom non renseigné)|ch|||Rotacker 30|38899||1ch|2kh|mo
+Chalet (nom non renseigné)|ch||||||22u|2c7|mo
+Chalet (nom non renseigné)|ch||||||1ap|1n2|mo
+Denecke|ch|||Mozartstraße 5|38875||23m|2aw|mo
+Eishexe|ap|||Bodetalstraße 38|38875||1is|1p8|mo
+Exklusive Blockhäuser im Harz|ch||||||24e|2d7|mo
+FW Kremer|ap|||Oberstadt 51|||1ar|1nq|mo
+Ferien|ch|||Am Rosentale 2|38899||1k1|2uu|mo
+Feriendorf Blauvogel|ch|||Hagenstraße 6|38899||1cs|2ku|mo
+Ferienhais Rieche|ch|||Am Küsterberg 4|38899||1fw|2r4|mo
+Ferienhaus An der Kirchwiese|ch|||Bodeweg 1a|38875||1vi|1fh|mo
+Ferienhaus Anders|ch|||Rotacker 14|38899||1ci|2ks|mo
+Ferienhaus Brocken|ch|||Bodeweg 2|38875||1vk|1f3|mo
+Ferienhaus Harztour|ch|||Teichstraße 8A|38899||19p|2zl|mo
+Ferienhaus Hexenstieg|ch|||Bodeweg 3a|38875||1vi|1f0|mo
+Ferienhaus Jogwer|ch|||Weinbrunn 1|38899||1he|2pm|mo
+Ferienhaus Kalte Bode|ch|||Bodeweg 2b|38875||1vk|1f6|mo
+Ferienhaus Warme Bode|ch|||Bodeweg 2a|38875||1vk|1f6|mo
+Ferienwohnung "Anna"|ap||||||1ap|1n3|mo
+Ferienwohnung "Dorle"|ap||||||1ap|1n2|mo
+Ferienwohnung "Köhlerliesel"|ap|||Borntalstraße 3|38899||1ah|2yz|mo
+Ferienwohnung Elendstal|ap|||Elendstal 2a|38875||1w5|1ew|mo
+Ferienwohnung Haus "Seeblick"|ch|||Lange Straße 3|38899||1a5|2yy|mo
+Ferienwohnung Heindorf|ap|||Albert-Schneider-Straße 3|38899||1fk|27l|mo
+Ferienwohnung Lippe|ap|||Bleichenkopf 1|38875||23d|2dh|mo
+Ferienwohnung Raststüb'l|ap|||Köhlerberg 2|38875||1ho|1il|mo
+Ferienwohnung Survivaltours|ap|||Oberbruch 22a|38877||19y|1mc|mo
+Ferienwohnung Thomas|ap|||Sägemühlenstraße 33|38899||1h1|27o|mo
+Ferienwohnung Walpurga|ap|||Feuersteinstraße 2|38875||1wk|1h2|mo
+Ferienwohnung Western Treff|ap|||Stieger Straße 3|38899||1g7|2ri|mo
+Ferienwohnung am Oberteich|ap|||Oberteichstraße 9|38899||193|2zb|mo
+Ferienwohnungen zur Brockenbahn|ap|||Bahnhofstraße 24a|38877||1bf|1o4|mo
+Finnhütte|ch|||Altenauer Straße 6|38875||24j|2cv|mo
+Finnhütte Deicke|ch|||Altenauer Straße 9|38875||24j|2co|mo
+Gentz|ch|||Bleichenkopf 8a|38875||23e|2e7|mo
+Guido Hohmann|ch|||Wernigeröder Straße 12|||24b|2dd|mo
+Hahne|ch|||Untere Schulstraße 4|38875||22z|2bu|mo
+Hans Puhl|ch|||Heinrich-Heine-Straße 11|38875||246|2av|mo
+Harzferienhaus Gunkel|ch|||Wasserstraße 22|||24p|2cn|mo
+Hasselhäuser|ch|||Kirschenberg 23|38899||1fs|2pj|mo
+Haus 1|ch|||Schierker Weg|||1ju|1nt|mo
+Haus 3|ch|||Schierker Weg|||1jw|1nr|mo
+Haus 4/5|ch|||Schierker Weg|||1jy|1np|mo
+Haus 6|ch|||Schierker Weg|||1jz|1no|mo
+Haus 7|ch|||Schierker Weg|||1k0|1nn|mo
+Haus 8|ch|||Schierker Weg|||1k1|1nm|mo
+Haus Jägerborn|ch|||Jägerborn 3|38875||1ig|1p8|mo
+Haus am See|ch|3||Lange Straße 2|38899||1a3|2z2|mo
+Haus am Waldesrand|ch||||||1jh|1nm|mo
+Heyder|ch||||||24c|2cm|mo
+Hillebrand|ch|||Unterer Ortberg 10|||247|2bn|mo
+Hoffmann|ch|||Obere Schulstraße 24|38875||23h|2bn|mo
+Hohmann|ch|||Bruchstraße 5|38875||23v|2bx|mo
+Kaiser|ch|||Susenburger Weg 3|38875||21t|2cd|mo
+Krüger|ch|||Goetheplatz 2|38875||23i|2be|mo
+Kämpfer|ch|||Unterer Ortberg|38875||243|2bf|mo
+Köhlerliesel|ap|||Klippe 1|38875||22u|2bh|mo
+Landhaus Eva-Maria|ch|||Bleichenkopf 21|38875||23h|2eh|mo
+Lehmann|ch||||||23h|2e3|mo
+Menger|ch|||Bruchstraße 13|38875||23u|2bi|mo
+Naturstammhaus - Chalet|ch|||Lindenwarte 20a|38875||1jk|1n4|mo
+Naturstammhaus - Chalet Panorama|ch|||Lindenwarte 20a|38875||1jh|1n1|mo
+Op vakantie in de Harz|ap||||||1y7|2vo|mo
+Pöhlmann|ch|||Susenburger Weg 4|||21j|2cf|mo
+Riemenschneider|ch|||Amt 6|38875||22p|2cv|mo
+Sauerbaum|ch|||Mozartstraße|38875||23n|2aq|mo
+Schloss Stiege|ap|||Kirchstieg 31|38899||1ae|2zq|mo
+Söchting|ch|||Bruchstraße 11|38875||23u|2bp|mo

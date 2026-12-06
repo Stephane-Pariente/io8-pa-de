@@ -1,0 +1,99 @@
+@de_freiburgimbreisgau|47.8|7.5|de|Freiburg im Breisgau
+Premier Inn Freiburg City Nord|h||205|Zita-Kaiser-Straße 34|79106||1no|2pj|o
+Hampton by Hilton Freiburg|h|3|175|Zita-Kaiser-Straße 32|79106||1nq|2pf|o
+Adagio Aparthotel Access|h||153|Eugen-Martin-Straße 1|79106||1n0|2pj|o
+Premier Inn|h||130|Heinrich-von-Stephan-Straße 19|79100||1gs|2lf|o
+Vienna House Easy|h||128|Elisabeth-Geissler-Ruckmich-Straße 10|79106||1nd|2ps|o
+DJH Jugendherberge Freiburg|ah|3|102|Kartäuserstraße 151|79104||1h2|31k|o
+B&B Hotel Freiburg-Nord|mh||80|Tullastraße 87c|79108||1si|2nn|o
+monteur.One|h||8|Abrichstraße 5|79108||1um|2ek|o
+Alleehaus|h|||Marienstraße 7|79098||1h8|2pw|o
+Altenvogtshof|mh||||||17t|332|o
+Apart Hotel|h|||Mathildenstraße 14|79106||1kb|2n8|o
+Arbio Freiburg Aparthotel|ap|||Basler Landstraße 20|79111||1ew|2d6|o
+B & B Hotel Freiburg West|h|1||Bötzinger Straße 76|79111||1fp|26j|o
+B&B Hotel Freiburg-Süd|h|||Munzinger Straße 1b|||1g2|2a4|o
+Bierhäusle|h|3||Breisgauer Straße 41|79110||1nq|2bz|o
+Black Forest Hostel|ah|||Kartäuserstraße 33|79102||1hd|2ri|o
+Blume|h|||Freiburger Straße 1|79112||1jp|1o8|o
+Boutique Aparthotel Friedrich|ap||||||1j5|2po|o
+Boutiquehotel am Stadtgarten|h||||||1j9|2qq|o
+Caritas Tagungszentrum|h|||Wintererstraße 17-19|79104||1jt|2t7|o
+Central-Hotel|h|4||Wasserstraße 6|||1ix|2pi|o
+City Hotel|h|||Weberstraße 3|79098||1iw|2po|o
+Colombi-Hotel|h|||Rotteckring 16|79098||1iq|2oo|o
+Courtyard|h||||||1iv|2nh|o
+Das Viertel|h|||Augustinerplatz 2A|||1hv|2pl|o
+Der Kaiser|h|||Günterstalstraße 38|79100||1fn|2og|o
+Dorint Resorts|h|||An den Heilquellen 8|79111||1f6|22s|o
+Gasthaus Löwen|h|||Herrenstraße 47|79098||1hy|2qb|o
+Gasthaus Schützen|h|||Schützenallee 12|79102||1g8|2tm|o
+Gasthaus zum Kreuz|h|||Großtalstraße 28|79117||19s|35e|o
+Gasthaus zum Löwen|mh|||Breisgauer Straße 62|79110||1o7|2bm|o
+Gasthaus zur Sonne|mh|||Hochdorfer Straße 1|79108||1xa|2c2|o
+Goldene Krone "Tannenbaum"|h||||||1go|2n7|o
+Green City Hotel Vauban|h|||Paula-Modersohn-Platz 5|79100||1ce|2j5|o
+Gästehaus Erzwäscherei|mh||||||1b2|38d|o
+Gästehaus Jacoby|ah||||||1is|29y|o
+HOKK Hotel|h|||Schwarzwaldstraße 181a|79117||1gv|2yt|o
+Hirschen|h|||Zur March 2|79108||1xe|2bu|o
+Hirschengarten-Hotel-Garni|h|||Breisgauer Straße 51|79110||1ny|2bs|o
+Hotel Barbara|h||||||1ix|2nv|o
+Hotel Bären Garni|h|||Hofackerstraße 96|79110||1n1|2dz|o
+Hotel Freiburg City Center by Leonardo Hotels|h|||Bismarckallee 3|79098||1is|2mw|o
+Hotel Gasthaus Rössle|h|||Basler Landstraße 106|79111||1e8|29d|o
+Hotel Hirschen|h|4||Breisgauer Straße 47|79110||1nu|2br|o
+Hotel Löwen|h|||Kappler Straße 120|79117||1d5|369|o
+Hotel Minerva|h|||Poststraße 8|79098||1j1|2nw|o
+Hotel Oberkirch|h|||Münsterplatz 22|||1i5|2ps|o
+Hotel Rappen|h||||||1ii|2q0|o
+Hotel Schemmer|h|||Eschholzstraße 63|79106||1ik|2l1|o
+Hotel Schloss Reinach|h|||St.-Erentrudis-Straße 12|79112||1at|1iz|o
+Hotel Schwarzwälder Hof|h|||Herrenstraße 43|79098||1i0|2qf|o
+Hotel Stadt Freiburg|h|||Breisacher Straße 84b|||1lq|2jx|o
+Hotel Victoria|h|||Eisenbahnstraße 54|79098||1im|2o0|o
+Hotel Waldheim|h|||Schauinslandstraße 20|||1aa|2px|o
+Hotel am Rathaus|h|||Rathausgasse 6|79098||1id|2p5|o
+Hotel am Stadtgarten - Designhotel|h|||Karlstraße 12|||1jb|2qn|o
+Hotel zum Schiff|h|4||Basler Landstraße 35-37|79111||1em|2ce|o
+KL Freiburg - internationales Jugendgästehaus|mh|||Kartäuserstraße 41|79102||1he|2rs|o
+Kühler Krug|h|||Torplatz 1|79100||1a6|2qm|o
+Lettisches Haus "Bērzaine"|ah|||Leinhaldenweg 28|79104||1qd|2x0|o
+Lumi|h|||Gewerbestraße 13|79112||1io|1oy|o
+Mercure am Münster|h||||||1iw|2qg|o
+Motel One|h|||Friedrichring 1|79098||1j5|2py|o
+Novotel|h|||Konrad-Adenauer-Platz 2|79098||1ia|2mw|o
+Park Hotel Post|h|4||Eisenbahnstraße 35-37|||1is|2nx|o
+Privatzimmer Hartmann|mh|||Bundschuhstraße 18a|79110||1ny|2cw|o
+Sichelschmiede|h|||Insel 1|79098||1hm|2q0|o
+Stadthotel Freiburg - Kolping|h|||Karlstraße 7|79104||1j5|2qr|o
+StayInn Freiburg|ah|||Stühlingerstraße 24a|79106||1i6|2l6|o
+The Alex Hotel|h|||Rheinstraße 29|79104||1jp|2o8|o
+Wohntel|mh|||Jacobistraße 12|79104||1kv|2r3|o
+Zum Roten Bären|h|||Oberlinden 12|79098||1hp|2q9|o
+bluHotel-Freiburg|h|||Bötzinger Straße 13;15|79111||1hh|289|o
+paradies|h|||Mathildenstraße 28|79106||1ke|2my|o
+stuub St. Georgen|h||||79111||1eu|2d6|o
+viavelo hotel|h|||Am Bischofskreuz 15|79114||1l4|2go|o
+Black F Tower|ap||54|Zollhallenstraße 1|79106||1mn|2oh|mo
+Ferien.cc|ap||11|Kaiser-Joseph-Straße 269|79098||1h2|2ot|mo
+Anna-Maria - Ferienwohnung-Freiburg-Martin.de|ap||1|Linnéstraße 22|79110||1o3|2fd|mo
+Appartement touristique (nom non renseigné)|ap||||||1im|2p4|mo
+Appartement touristique (nom non renseigné)|ap|5||Kleintalstraße 62|79117||168|30v|mo
+Baumhaus Freiburg|ch||||||1nc|2zz|mo
+Der Turm|ap|||Offenburger Straße 50|79108||1og|2qc|mo
+Ferienwohnung Deutsche Gesellschaft für Muskelkranke e.V.|ap|||Im Moos 4|79112||1qh|1r8|mo
+Ferienwohnung Laufer|ap|||Maximilian-Kolbe-Weg 12|79100||19j|2r7|mo
+Ferienwohnung Seepark|ap|||Zikadenweg 1|79110||1no|2g2|mo
+Ferienwohnungen Mengeler|ap|||Kartäuserstraße 160|79117||1ge|32m|mo
+Freiburg Apartments Friedrichring|ap|||Friedrichring 37|||1j8|2ow|mo
+Haus Im Grün FeWo|ch||||||1ht|2n0|mo
+Hercherhof|ap||||||17e|36s|mo
+Hôtel (nom non renseigné)|h|||Freiburger Landstraße 20|79112||1en|1oe|mo
+Hôtel (nom non renseigné)|h|||Wintererstraße 19a|79104||1js|2ta|mo
+Maison d'hôtes (nom non renseigné)|mh|||Hermann-Mitsch-Straße 57|79108||1r0|2ki|mo
+Penthouse-Appartements Freiburg|ap||||||1nw|2p7|mo
+StayInn Freiburg|ap||||||1hn|2pb|mo
+Stollenhütte|ch||||||142|33y|mo
+The Cloud Apartments|ap|||Ingeborg-Krummer-Schroth-Straße 22|79106||1ns|2oq|mo
+V7 Boutique Appartements|ap|||Merzhauser Straße 146|79100||1d1|2j8|mo

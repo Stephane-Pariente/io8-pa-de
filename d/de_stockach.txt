@@ -1,0 +1,8 @@
+@de_stockach|47.7|8.8|de|Stockach
+Badischer Hof|h|||Hauptstraße 41|78333||16r|1nl|o
+Gasthof zum Adler|h||||||w8|1ad|o
+Hotel Fortuna|h|||Bahnhofstraße 8|78333||15n|1lc|o
+Landgasthof Hindelwanger Adler|mh|||Tuttlinger Straße 45|78333||18k|1km|o
+Zum Goldenen Ochsen|h|||Zoznegger Straße 2|78333||16q|1no|o
+Ferienwohnung ReiseLust|ap||4|Leonhardstraße 3|78333||vz|19p|mo
+Ferienwohnungen Seeblickhof|ap|||Seeblickhof 1|78333||z7|1ay|mo

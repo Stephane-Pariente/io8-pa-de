@@ -1,0 +1,14 @@
+@de_hoppegarten|52.3|13.5|de|Hoppegarten
+Birkensteiner Hof|h|||Am Fließ 62a|15366||1ol|17v|o
+Hotel Amadeus Royal|h|||Mahlsdorfer Straße 61a|15366||1ts|111|o
+Hotel City Green Hoppegarten|h|||Köpenicker Straße 1|15366||1jp|157|o
+Hotel Landhaus Hönow|h|2||Dorfstraße 23|15366||1xl|11t|o
+Hotel Richter´s Hof|h||||||1wq|12b|o
+Hönow Hotel|h|||Dorfstraße 25|15366||1x7|11m|o
+Hönower Hof|h||||||1xl|11v|o
+Pension Breitenfeldt Berlin Greifswalder Straße|h||||||1rx|11o|o
+Pension Buwert|mh|||Alte Berliner Straße 10|15366||1ju|17n|o
+ibis budget Berlin Hoppegarten|h|||Handwerkerstraße 30|15366||1l6|10j|o
+Apartment Matti|ap|||Kirchblick 8|15366||1h0|1c7|mo
+Ferienwohnung Nitschke "Zum Nusshof"|ap|||Mehrower Dorfstraße 11|16356||230|wc|mo
+Ferienwohnungen Nitschke "Zum Nusshof"|ap|||Mehrower Dorfstraße 11|16356||230|wb|mo

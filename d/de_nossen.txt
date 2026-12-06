@@ -1,0 +1,5 @@
+@de_nossen|50.9|13.1|de|Nossen
+Hotel Stadt Dresden|h||12|Markt 1|01683||17x|1jh|o
+Gasthof Raußlitz|mh|||Hermann-Schaeffer-Straße 7|01683||1m0|1ns|o
+Herberge Schleinitz|h|||Schleinitz 3a|01683||21a|1c9|o
+Pension Riegler|mh|||Höhenweg 4|01683||15l|1jm|o

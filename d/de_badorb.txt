@@ -1,0 +1,23 @@
+@de_badorb|50.0|9.2|de|Bad Orb
+Hotel Weidenau|h||38|Austraße 23-25|63619||1s0|14e|o
+Die Burgschänke|mh||7||||1l4|25v|o
+Alea Resort|h|||Kurparkstraße 43-49|63619||1ox|16x|o
+Gästehaus Waldfriede|mh||||||1lv|1dm|o
+Haus Kerstin|mh||||||1rk|15u|o
+Haus Westfalen|mh|||Villbacher Straße 34|63619||1of|182|o
+Hotel Bellevue|h|||Sälzerstraße 19|63619||1p5|14y|o
+Hotel Bismarck|h|||Kurparkstraße 13|63619||1pw|162|o
+Hotel Helvetia|h|||Lindenallee 19|63619||1oh|162|o
+Hotel Lorösch|h||||||1ps|158|o
+Hotel Olympia|h|||Lindenallee 42|63619||1oe|15x|o
+Hotel Orbtal|h|||Haberstalstraße 1|63619||1nn|17h|o
+Hotel Rheinland|h|||Lindenallee 36|63619||1oh|15r|o
+Hotel Spessart|h|||Lindenallee 26|63619||1or|15c|o
+Hotel an der Therme Bad Orb|h|||Horststraße 1|63619||1p1|15u|o
+Landgasthof Spessart|mh||||||1ko|25j|o
+Lieber Augustin|mh|||Haselstraße 7|63619||1rk|15t|o
+Naturfreundehaus Günthersmühle|ah||||||1j4|t3|o
+Pizzeria Toskana|h|||Sälzerstraße 74|63619||1oh|14y|o
+Schullandheim Wegscheide|ah|||1|63619||1ma|1kp|o
+Schullandheim Wegscheide|ah||||||1mr|1jy|o
+Gästehaus Völsing|ap|||Lindenallee 12-14|63619||1p3|158|mo

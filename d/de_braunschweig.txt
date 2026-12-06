@@ -1,0 +1,56 @@
+@de_braunschweig|52.1|10.2|de|Braunschweig
+IntercityHotel Braunschweig|h|4|174|Willy-Brandt-Platz 3|38102||16s|2mx|o
+Premier Inn|h||174|Jöddenstraße 3|38100||1a3|2hh|o
+Deutsches Haus|h||83|Ruhfäutchenplatz 1|||19x|2i0|o
+Plaza Inn Braunschweig City Nord|h||47|Mittelweg 7|38106||1dk|2hz|o
+OK Das Businesshotel|h||28|Porschestraße 24a|38112||1k1|2fr|o
+CVJM Hotel am Wollmarkt|h|2|24|Wollmarkt 9|38100||1ay|2gj|o
+Gästehaus Köhler Hotel Garni|mh||10|Helmstedter Straße 131|38102||17v|2nu|o
+Achat Hotel|h|||Berliner Platz 3|38102||16m|2lo|o
+Adapt Apartments|h|||Spinnerstraße 27|38114||1cv|2eg|o
+Altstadthotel Wienecke|h|||Kuhstraße 14|38100||18g|2j3|o
+Aquarius|h|||Ebertallee 44g|38104||175|321|o
+B&B HOTEL Braunschweig-West|h||||||1d7|29r|o
+B&B Hotel Braunschweig-City|h|||Frankfurter Straße 289|38122||17p|2f9|o
+B&B Hotels|h|||Hansestraße 90a|38112||1m5|2e8|o
+Boardinghouse Mascherode|h|||Alte Kirchstraße 6a|||yl|2ti|o
+Braunschweig Seminarius Hotel by Belvilla|h|3||Hauptstraße 48b|38110||1si|2gu|o
+Braunschweiger Bier Box & Übernachtungspension|mh|||Helmstedter Straße 140|38102||18b|2na|o
+Cafe am Park|h|||Wolfenbütteler Straße 67|38102||16a|2ja|o
+Centro Hotel Celler Tor|h|||Ernst-Amme-Straße 24|38114||1c4|2cb|o
+City Hotel|h|||Friedrich-Wilhelm-Straße 26|38100||18s|2hk|o
+DJH Jugendherberge Braunschweig|ah|||Wendenstraße 30|38100||1bf|2hm|o
+Dornberg Hotel|h||||||18r|1bl|o
+Friedrichshöhe|h|||Friedrichshöhe 1|38124||s6|29d|o
+Frühlings Hotel|h|||Bankplatz 7|38100||18u|2gd|o
+Fürstenhof|h|||Campestraße 12|38102||17f|2k8|o
+Geldmacher|h||||||18w|1cm|o
+Gästehaus Behrens|mh||||||15r|30v|o
+Gästehaus Summo|mh||||||17k|1me|o
+Hotel Forsthaus|h||||||1fz|2gi|o
+Hotel Heyer|h||||||1bq|29y|o
+Hotel Lessinghof|h|3||Okerstraße 13|38100||1az|2g0|o
+Hotel Nord|h|||Robert-Bosch-Straße 7|38112||1n6|2ex|o
+Hotel Pfälzer Hof (15)|h|||Ernst-Böhme-Straße 15|38112||1ma|29a|o
+Hotel Wartburg|h|||Rennelbergstraße 12|38114||1ax|2ds|o
+Hotel am Hafen|h|||Hafenstraße 2|38112||1mn|28r|o
+Hotel an der Stadthalle|h|||Leonhardstraße 21|38102||18c|2m6|o
+Jägerhof|h|||Volkmarsweg 16|38104||1fg|2zx|o
+Knobloch|mh||||||1ac|1et|o
+Landhaus Seela|h||||||1co|2uw|o
+Magni Boutique Hotel|h|||Am Magnitor 1|38100||190|2ju|o
+Marketing Management Institut|h|||Klostergang 53|38104||1aj|2w1|o
+OX U.S. Steakhouse|h|||Güldenstraße 7|38100||18j|2fk|o
+PLAZA INN Braunschweig City Süd|h|||Dresdenstraße 10|38124||10u|2nu|o
+Pension Lamme|h|||Lammer Heide 196, 196a|38116||19f|1tj|o
+Pension Vera|h||||||17n|1pj|o
+Pentahotel Braunschweig|h|||Auguststraße 6-8|38100||18e|2iw|o
+Ritter St. Georg|h||||||18n|2fx|o
+Schlemmerdeel|h||||||190|1d2|o
+Stadtpalais|h|||Hinter Liebfrauen 1a|38100||18t|2hy|o
+Steigenberger Parkhotel|h|4|||||17k|2ha|o
+Waldhaus Ölper|h|||Am Ölper Holze 1|38116||1ex|25v|o
+Waldschlösschen|mh|||Heidbleekanger 16|38126||11n|2r8|o
+Zum Spinnrad|h|||Celler Heerstraße 321|38112||1ld|20z|o
+Zum Starenkasten|h|||Thiedestraße 25-31|38122||xr|2c8|o
+Ferienwohnung Kling|ap|||Frankenstraße 8a|38116||1bi|1vb|mo

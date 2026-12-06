@@ -1,0 +1,4 @@
+@de_grokelle|53.3|12.4|de|Groß Kelle
+Appartement touristique (nom non renseigné)|ap||||||ta|148|mo
+Ferienwohnungen|ap||||||t9|14b|mo
+Mueritz-Ferienhaus.de|ch|||Dorfstraße 13|17207||t8|14a|mo

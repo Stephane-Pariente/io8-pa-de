@@ -1,0 +1,7 @@
+@de_velten|52.5|13.0|de|Velten
+Hotel Gasthof Velten|h|||Bahnstraße 6|16727||1fo|1bq|o
+Landhotel Hohenschöpping|h|||Hohenschöpping 2|16727||1bh|1rj|o
+Motel Gasthof Trucker Treff|mo|||Kanalstraße 21;22|16727||1du|1io|o
+Parkhotel Victoria|h|||Parkallee 5|16727||1a2|1lx|o
+Zum weißen Schwan|h||||||1bg|1rv|o
+Ferienhaus zum Imker|ap|||Am Heidekrug 36;37|16727||1fn|1i7|mo

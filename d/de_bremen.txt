@@ -1,0 +1,156 @@
+@de_bremen|52.9|8.4|de|Bremen
+Maritim Hotel Bremen|h||259|Hollerallee 99|28215||1g5|37t|o
+Atlantic Grand Hotel|h|4|234||||1cq|34j|o
+Dorint City-Hotel Bremen|h||230|Hillmannplatz 20|28195||1e1|35u|o
+ibis budget Bremen City Center|h||194|Bahnhofsplatz 41b|28195||1ee|36v|o
+ibis Bremen City|h||162|Rembertiring 51|28203||1d7|386|o
+the niu Crusoe|h||153||||171|2xt|o
+Flemings Hotel Bremen-Hauptbahnhof|h|4|152|Bahnhofsplatz 17-18|28195||1en|374|o
+Steigenberger Hotel Bremen|h||137|Am Weser-Terminal 6|28217||1ei|300|o
+Moxy|h||128|An der Reeperbahn 14|28217||1fg|2y4|o
+Atlantic Hotel Galopprennbahn|h||121|Ludwig-Roselius-Allee 2|28329||1by|3s3|o
+B&B Hotel Bremen-Altstadt|h||120|Faulenstraße 45|28195||1e8|32e|o
+John & Will Silo-Hotel|h||116||||1ew|2xd|o
+DORMERO Hotel|h||59|1|||1ea|36h|o
+Jugendherberge Bremen|ah||56|Kalkstraße 6|28195||1dv|32a|o
+Hotel Havenhaus|h||20|Am Vegesacker Hafen 12|28757||22j|1q7|o
+Alexander von Humboldt – Das Schiff|h||14|Schlachte 1a|28195||1ck|341|o
+Hasenbürener Krug|h||6|Hasenbürener Landstraße 68|28197||1o6|2be|o
+7Things - my basic hotel|h||||||1l8|3gh|o
+A&O Bremen Hauptbahnhof|ah|||Friedrich-Rauers-Straße 20a|28195||1fj|34f|o
+Achat|h|||Birkenstraße 15|28195||1eb|35k|o
+Airportgästehaus Bremen|mh||||||183|319|o
+Alte Neustadt|h|||Große Johannisstraße 228-230|28199||1ce|30q|o
+Altstadt Hostel Bremen|ah||||28195||1el|32h|o
+Apartments Am Werdersee|mh|||Buntentorsteinweg 293|28201||18g|36d|o
+Arte P 73|mh||||||1as|2z7|o
+Arthotel Ana Liberty|h|||Rembertistraße 11|28203||1dg|37q|o
+Arthotel Ana Residence|h|||Hohenlohestraße 42|28209||1ep|38a|o
+Atlantic Hotel|h|||Sagerstraße 20|28757||238|1q1|o
+Atlantic Hotel Airport|h|||Flughafenallee 26|28199||16e|2zi|o
+Atlantic Hotel Universum|h|||Wiener Straße 4|28359||1ll|3fi|o
+Aventura|h||||||1dg|32p|o
+B & B Hotel Bremen-Überseestadt|h|||Hansator 15|28217||1fu|2ya|o
+B & L Hostel|ah||||||1b0|2ys|o
+B&B Hotel|h|||Borgwardstraße 10|28279||14v|3dr|o
+B&B Hotels|h|||Findorffstraße 28-32|28215||1ga|35d|o
+Backpacker Hostel Bremen|ah||||||1e4|37h|o
+Behrens-Hof|h|||Auf der Heide 54-56|28355||1fm|469|o
+Best Western Hotel zur Post|h|4||Bahnhofsplatz 11|28195||1eq|362|o
+Bremer Apartmenthotel|h|||Hastedter Osterdeich 205; 206|28207||198|3l3|o
+Bremer Privathotels|h||||||1ar|3fw|o
+Buthmann|h||||||1e4|37m|o
+Centauren Boutique Hostel|mh|||Dobbenweg 12|28203||1do|39z|o
+City-Hotel|h||||||1e9|37h|o
+Classico|h|||Hinter dem Schütting 1a|28195||1cn|351|o
+Courtyard by Marriott|h|||Theodor-Heuss-Allee 2|28215||1f3|37k|o
+Deluxe Apartments|h|||Nietzschestraße 27|28201||199|30w|o
+EuroStopas|mh|||Hohentorsheerstraße 112|28199||1b9|2yr|o
+Garner Hotel Bremen City|h|||Bürgermeister-Smidt-Straße 24-30|28195||1ep|35c|o
+Garner Hotel Bremen North|h||||||1me|2sk|o
+Gasthaus Hotel Bremen|mh||||||1e3|37m|o
+Grothenns|h|||Colshornstraße 61|28307||130|41c|o
+Gästehaus|mo||||||1jx|2vk|o
+Gästehaus Maribondo|mh||||||1bm|41z|o
+Gästezimmer Im Brüggefelde|mh|||Im Brüggefelde 7c|28279||yc|3jq|o
+H+ Hotel Bremen|h|||Wachtstraße 27-29|28195||1ck|34x|o
+H5 Hotel|h|||Hamburger Straße 211|28205||1aq|3g2|o
+HafenTraum|ah|||Cuxhavener Straße 7|||1ij|2vm|o
+Hansahof|h|||Brüggeweg 20,22|28309||16f|3te|o
+Hanseatic|h|2||Glockengang 4|28195||1cp|36f|o
+Hochzeitshaus|h|||Wüstestätte 5|28195||1bz|35v|o
+Holiday Inn Express Bremen Airport|h|||Hanna-Kunath-Straße 5|28199||177|2xp|o
+Hotel Boardinghouse|h|||Rohrstraße 4|28757||22p|1q2|o
+Hotel Bremer Haus|h||||||1e3|37p|o
+Hotel Domizil|h|||Graf-Moltke-Straße 42|28211||1du|3ch|o
+Hotel Edel Weiss|h|4||Bahnhofsplatz 8|28195||1eo|368|o
+Hotel Garni Zum Weserwehr|h|||Pfalzburger Straße 62,64|28207||19f|3n8|o
+Hotel Haus Bremen|h|||Verdener Straße 47|28205||1ba|3er|o
+Hotel Heldt|h|||Friedhofstraße 41|28213||1h5|3j2|o
+Hotel Heldt Dependance|h|||Friedhofstraße 22|28213||1h2|3iv|o
+Hotel Munte am Stadtwald|h|||Parkallee 299|28213||1kt|3el|o
+Hotel Restaurant Zur Heidquelle|h||||||2bn|1cm|o
+Hotel Riede|h|||Osterhop 40|28309||15o|3vc|o
+Hotel Robben|h|||Emslandstraße 30|||183|2r7|o
+Hotel Schönfeld|h|||Gröpelinger Heerstraße 87|28237||1mx|2u1|o
+Hotel Union|h|||Landrat-Christians-Straße 113|28779||265|1c2|o
+Hotel Weser Rose|h|||Hastedter Osterdeich 209b|28207||196|3lc|o
+Hotel Wolters|h|||Alter Postweg 192-193|28207||18z|3p1|o
+Hotel zum Kuhhirten|h|||Kuhhirtenweg 5|28201||199|38r|o
+Hotelschiff Perle|h|||Schlachte 103a|28195||1d5|33a|o
+Höpkens Ruh|mh||||||1i9|44t|o
+Innside Premium Hotel Bremen|h|||Sternentor 6|28237||1nc|2nr|o
+Jugendbildungsstätte LidiceHaus|ah||||||190|3au|o
+Jugendherbergsschiff "Die Weser"|ah|||Schlachte Anleger 8|28195||1ds|31x|o
+Kangarooms|h|||Schlachte 30a|28195||1dd|33a|o
+Klabauterbett|mh|||Auf dem Dreieck 5a|28197||1e4|2zi|o
+Landgasthof Heuer|mh|||Borgfelder Deich 22|28357||1si|3sc|o
+Landgut Horn|h||||||1jf|3rb|o
+Marion Weber House|h||||||1b3|2ze|o
+Meininger|h|||Rosa-Parks-Ring 1|28195||1f3|35o|o
+Monopol Boutique Hotel|h||||||1ex|38q|o
+Motel One|h|||Am Brill 8;10;12;14;16|28195||1dp|332|o
+Nena|h||||||1dm|32v|o
+Nicetostay Aparthotel|h|||Edisonstraße 3|28357||1mw|3sn|o
+NordRaum|h|||Europaallee 1-3|28309||11i|3se|o
+PLAZA Premium Columbus Bremen|h|3||Bahnhofsplatz 5;6;7|28195||1em|36c|o
+Parkhotel|h|5||Bürgerpark-Parkhotel 1|28209||1gh|394|o
+Pension Am Bürgerpark|mh||||||1f7|38p|o
+Pension Insulaner|h||||||19o|3l2|o
+Pension Isabel I|ah|||Süderstraße 12-16|||1by|32f|o
+Pension Weidmann|mh|||Am Schwarzen Meer 35|28205||1bm|3d3|o
+Penta Hotel|h|||August-Bebel-Allee 4|28329||1ft|3no|o
+Plenus Hotel|h||||||1e2|38b|o
+Privatzimmer am Werdersee|mh|||Buntentorsteinweg 260-262|28201||192|363|o
+Radisson Blu Hotel|h|||Böttcherstraße 2|28195||1ci|34p|o
+Ringhotel Fährhaus Farge|h|||Wilhelmshavener Straße 1|28777||2au|xb|o
+Sleep Point|h||||||1b3|3j5|o
+Spille Strom|h||||||1i1|222|o
+Stader69|mh|||Stader Straße 69|28205||1be|3h5|o
+Stayery|h||||||1e8|33g|o
+TRYP Bremen Airport|h|3||Neuenlander Straße 55|28199||198|2zn|o
+The Grand Hostel|ah|||Feuerkuhle 30|28207||1b4|3kb|o
+Townside|ah|||Am Dobben 61-62|28203||1cc|39f|o
+Turmhotel Weserblick|h||||||1az|39s|o
+Vienna House Easy|h|||Bürgermeister-Smidt-Straße 16|28195||1er|35i|o
+Villa Linnenschmidt|h|||Schwachhauser Heerstraße 157|28211||1f1|3fi|o
+Weser-Utkiek|h|||Hasenbürener Landstraße 83|||1oa|2aj|o
+Weserblick|mh|||Rohrstraße 5|28757||22n|1q2|o
+Westfalia|h|||Langemarckstraße 38; 40; 42|28199||1ci|31o|o
+Zimmervermietung Kutschka|mh|||Lesumbroker Landstraße 128|||1zp|20r|o
+Zum Klüverbaum|h|||Mühlenstraße 43|28779||279|1bv|o
+adagio apart hotel|h||||||1ec|36o|o
+artHotel Bremen|h||||||1ai|3kv|o
+prizeotel|h|||Theodor-Heuss-Allee 12|28215||1fn|36i|o
+unique Hotel|h|||Hermann-Ritter-Straße 110a|28197||1da|2v6|o
+visit|h|||Senator-Weßling-Straße 1a|28277||11v|390|o
+Bremerraumnatur|ap||2|Braunschweiger Straße 82|28205||1b1|3du|mo
+Ferienwohnungen "Wummensiede"|ap||2|Wummensiede 5d|28719||20h|2tv|mo
+7Things - my favorite apartment|ap|||Universitätsallee 2|28359||1l9|3gc|mo
+Appartement touristique (nom non renseigné)|ap|||Lüssumer Ring 73|||2b6|191|mo
+Appartement touristique (nom non renseigné)|ap|||Lüssumer Ring 88|||2ap|186|mo
+Arte/p|ch|||Langemarckstraße 229|28199||1b0|2z8|mo
+Auf dem Deich|ch||||||1yz|3dh|mo
+Das kleinste Haus Deutschlands|ch|||Hinter der Balge 11|||1c0|35z|mo
+Der Kunstsalon|ap|||Helgolander Straße 56|28217||1j7|2yv|mo
+Die Ferienwohnung in der City|ap||||||1gm|35i|mo
+Feldhouse|ap|||Fesenfeld 99|28203||1cs|3c9|mo
+Ferienappartment in der City|ap||||||1eq|342|mo
+Ferienwohnungen Wilkening|ap|||Eisenbahnstraße 3|28211||1dt|3c4|mo
+Ferienwohnungen Wilkening|ap|||Rutenstraße 27|28203||1cb|38a|mo
+Freie Sicht|ch||||||1ys|3dk|mo
+Haus Sonnenschein|ap|||Außer der Schleifmühle 10|28203||1e2|38v|mo
+Hausboot Emma|ch|||Wieltdamm|28844||ui|3wi|mo
+Hausboote am Lankenauer Höft|ch||||||1m2|2m2|mo
+Hôtel (nom non renseigné)|h||||||179|3tf|mo
+Idylle|ch|||Hinter der Balge 9|28195||1c0|360|mo
+Kropp am See|ch||||||1z8|3cv|mo
+Landurlaub|ch|||Niederblockland 6|28357||1yl|3dr|mo
+Monteurzimmer & Pension Burg Lesum|ap|||Burger Heerstraße 43|28719||1yy|2cn|mo
+Numa Saga Apartments|ap||||||1dp|348|mo
+Op 'e Deel|ch||||||1z5|3d3|mo
+Sonne, Mond & Sterne|ap|||Außer der Schleifmühle 12|||1e2|38w|mo
+Weyhausen-Brinkmann|ch||||||1zo|2w7|mo
+Wümmeblick|ch||||||20f|30k|mo
+Zur alten Eiche|ch||||||1vx|3fc|mo
+domicil31|ap||||||1e9|365|mo

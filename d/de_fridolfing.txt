@@ -1,0 +1,7 @@
+@de_fridolfing|0|0|de|Fridolfing
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Gruber|pe|||Hauptstraße 27|83413|||||1
+Hotel Gasthaus Unterwirt|pe|||Hadrianstraße 26|83413|||||1
+Casa Bianka|x|||Strohhof 3|83413||||m|1
+Mayerhof|x|||Hilzham 3|83413||||m|1
+Streiblhof|x|||Allerfing 12|83413||||m|1

@@ -1,0 +1,4 @@
+@de_wankendorf|53.9|10.0|de|Wankendorf
+Hof-Hotel Viehbrook|mh||3||||1eu|111|o
+Schlüters Gasthof|h|||Dorfstraße 14|24601||1nw|1kn|o
+Appartement touristique (nom non renseigné)|ap||||||1nc|z8|mo

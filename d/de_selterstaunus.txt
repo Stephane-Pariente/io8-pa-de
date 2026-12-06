@@ -1,0 +1,3 @@
+@de_selterstaunus|50.2|8.2|de|Selters (Taunus)
+Seminarhaus am Liebfrauenberg|mh|||Am Liebfrauenberg 28|65618||17v|xp|o
+FeWo - ORTSZEIT|ap|||Am Trieb 3|65618||184|vt|mo

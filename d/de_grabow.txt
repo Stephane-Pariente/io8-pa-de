@@ -1,0 +1,4 @@
+@de_grabow|53.1|11.3|de|Grabow
+Hotel Restaurant Stadt Hamburg|h|||Große Straße 28|19300||1dk|21k|o
+Hotel Zum Steineck|h|||Steindamm 13|19300||1e9|208|o
+Ferienoase Im Land Der 1000 Seen|ap||||||1dx|1hj|mo

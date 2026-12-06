@@ -1,0 +1,19 @@
+@de_lalling|48.7|13.0|de|Lalling
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Pension Oswald|pe|||Dorfstraße 13|94551|||||1
+Gasthof zur Post|pe|||Hauptstraße 8|94551|||||1
+Hotel-Gasthof Lallinger Hof|h|||Hauptstraße 23|94551||14h|12h||1
+Landhaus Jakob Bayerischer Wald|pe|||Gerholling 4|94551|||||1
+Thula|h|||Ranzingerberg 91 1/2|94551||17u|144|o
+Thula Wellness-Hotel Bayerischer Wald|h|3||Ranzingerberg 91 1/2|94551||17u|144|o
+Thula Wellnesshotel Bayerischer Wald|h|||Ranzingerberg 16|94551|||||1
+Thula Wellnesshotel Bayerischer Wald|h|4||Ranzingerberg 16|94551|||||1
+Ferienhaus Panorama, Lalling|ap|||Ranzingerberg 5|94551||||m|1
+Ferienwohnung Hirtreiter|ap|||Ranzingerberg 3|94551||||m|1
+Ferienwohnung Hofstatt|ap|||Ranzing, Hofstatt 6|94551||||m|1
+Ferienwohnung Hofstatt|ap|||Hofstatt 6|94551||||m|1
+Ferienwohnung Köck|ap|||Kapfing 39|94551||||m|1
+Ferienwohnung Landblick|ap|||Dorfstraße 37|94551||||m|1
+Ferienwohnung Zur schönen Aussicht|ap|||Ranzingerberg 12|94551||||m|1
+Ferienwohnung am Kurpark|ap|||Guntherstraße 7b|94551||||m|1
+Landchalet|ap|||Dösing 8|94551||||m|1

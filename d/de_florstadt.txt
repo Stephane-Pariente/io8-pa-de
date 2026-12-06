@@ -1,0 +1,7 @@
+@de_florstadt|50.2|8.7|de|Florstadt
+Hotel Restaurant Café Schloss Ysenburg|h||12|Parkstraße 20|61197||10p|1ml|o
+Florstädter Hof|mh||5||||z3|1dd|o
+Haus Silke|mh||4|Mockstädter Straße 7|61197||101|1nc|o
+Fremdenzimmer Reschke|mh||2|Am Zwirrleinsberg 1|61197||uw|1p8|o
+Ilses Stübchen|mh||2|Kellerstraße 17|61197||10z|1wm|o
+Deutsches Haus|mh||||||101|1n7|o

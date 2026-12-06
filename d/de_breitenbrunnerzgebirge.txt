@@ -1,0 +1,13 @@
+@de_breitenbrunnerzgebirge|50.3|12.6|de|Breitenbrunn/Erzgebirge
+"Grüner Baum"|h||||||1c4|15x|o
+Adners Gasthof & Hotel|h|||Hauptstraße 131|08359||1co|1ad|o
+Ferienwohnungen Börnert|mh|||Oberwiesenthaler Straße 7a|08359||125|27p|o
+Landgasthof und Pension Erzgebirgsstübel Tellerhäuser|mh|||Oberwiesenthaler Straße 20|08359||119|2ab|o
+Pension und Gaststätte Pfeiffer|mh|||Fritzschberg 4|08359||17c|1oa|o
+Ferienwohnung Rothen-Adler|ap||8|Rothen-Adler-Straße 19|08359||19g|1nv|mo
+Erzgebirgsferienwohnung|ch|||Oberwiesenthaler Straße 7|08359||127|27g|mo
+Ferienvermietung Riedel|ap|||Am Grenzhang 18|08359||113|29r|mo
+Ferienwohnung Sternknopf|ap|||Kaffenbergweg 1|08359||17m|1rr|mo
+Ferienwohnungen Rogowski|ap|||Kaffenbergweg 2|08359||17o|1s0|mo
+Gästehaus Bleyl|ap|||Karlsbader Straße 87|08359||191|1nh|mo
+Schneider pension|ap|||Oberwiesenthaler Straße 12|08359||11x|28j|mo

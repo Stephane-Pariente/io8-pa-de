@@ -1,0 +1,23 @@
+@de_petershagen|52.2|8.8|de|Petershagen
+Alte Molkerei|mh|||Mitteldorf 1|32469||12n|1hr|o
+Balkes Morhoff|h|||Forststraße 1|32469||19e|1a4|o
+Deutsches Haus|h|||Mindener Straße 6|32469||1df|1b8|o
+Ferienhof Meyer|h|3||Ringstraße 98|32469||1op|1av|o
+Gästehaus Kölling|mh|||Bückeburger Straße 3|32469||1ag|1kt|o
+Gästehaus und Restaurant Bad Hopfenberg|mh|||Bremer Straße 26|32469||1fw|19j|o
+Hotel Schloss Petershagen|h||||||1dv|1bn|o
+Jugendgästehaus Petershagen|ah|||Mindener Straße 51|32469||1cn|1c8|o
+Landhotel Gästehaus Lange|mh|||Döhrener Straße 41|||1se|1t5|o
+Pension Ketteniß|mh|||Hopfenbergstraße 3|32469||1fq|17s|o
+Pension Rad-Haus|mh|||Mindener Straße 23|32469||1d3|1bm|o
+Rast im Knast|ah||||||1d5|1ba|o
+Rasthaus Wietersheim|h|||Lange Straße 49|32469||10t|16o|o
+Reelingehof|mh|||Großenheerser Straße 24|32469||1wx|1ha|o
+Schifferhaus Petershagen|mh|||Fischerstraße 9|32469||1d4|1by|o
+Schmed's Gästehaus|mh|||Großenheerser Straße 16|32469||1wk|1gn|o
+Ferienhaus "Seeblick"|ch|||Häverner Ring 14|32469||1qk|1ig|mo
+Ferienwohnung am Gingko|ap||||||1ba|1h8|mo
+Ferienwohnungen|ap||||||25s|27l|mo
+Hof Holthöfer|ch|||Häverner Ring 15|32469||1qm|1il|mo
+Rittergut Schlüsselburg|ch|||Brückenweg 40|32469||25s|27l|mo
+Rothehof Ferienwohnungen|ap|||Rothehof 1A|32469||140|1pn|mo

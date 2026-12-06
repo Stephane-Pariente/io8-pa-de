@@ -1,0 +1,5 @@
+@de_neustadtbeicoburg|50.1|10.9|de|Neustadt bei Coburg
+Hotel Heidehof|h|||Wellmersdorfer Straße 50|96465||1gq|1ne|o
+Restaurant zum Gldenen Lowen|h||||||yg|1tk|o
+Wamperling|mh|||Edgar-Müller-Straße 35|96465||1zm|1jf|o
+Hof Sonnenheim|ap|||Höhner Straße 29|96465||1ub|16z|mo

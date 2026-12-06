@@ -1,0 +1,14 @@
+@de_calw|48.5|8.6|de|Calw
+Alte Post|h||||||1nb|13e|o
+Bärental|mh|||Wildbader Straße 13|75365||1u3|104|o
+Drei Tannen|mh|||Breite Heerstraße 29|75365||1n1|182|o
+Hotel Kloster Hirsau|h|4||Wildbader Straße 2|75365||1to|10y|o
+Rosengarten|mh|||Freiberger Weg 6|75365||1o4|18w|o
+Rössle|h|||Hermann-Hesse-Platz 2|75365||1nb|12x|o
+Unterschlupf|mh||||||1i0|18q|o
+Wirtshaus zum Löwen|h|||Wildbader Straße 20|75365||1ua|101|o
+Calwer Höfle Marktplatz|ap||6|Marktplatz 18|75365||1nn|12j|mo
+Calwer Höfle|ap||4|Biergasse 4|75365||1nq|12h|mo
+Calwer Höfle City|ap||4|Altburger Straße 11|75365||1nq|122|mo
+Appartement touristique (nom non renseigné)|ap|||Biergasse 6|75365||1nr|12j|mo
+Baumhaus Wimberg|ch||||||1l6|yg|mo

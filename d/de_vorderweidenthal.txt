@@ -1,0 +1,5 @@
+@de_vorderweidenthal|49.0|7.7|de|Vorderweidenthal
+Waldgaststätte Cramerhaus|mh||13|4|76889||13k|1jh|o
+Landgasthof Goldenes Lamm|h|||Hauptstraße 19|76889||zd|1di|o
+Lindelbrunn|ah||||||15e|1jc|o
+Naturfreundehaus Bethof|ah|||Am Bethof 1|76889||xa|1jr|o

@@ -1,0 +1,16 @@
+@de_lobau|50.9|14.5|de|Löbau
+Hotel Stadt Löbau|h||35|Elisenstraße 1|02708||1jw|1ap|o
+Anna|mh||7|Lessingstraße 5b|02708||1ik|18x|o
+Steffi|mh||7|Herwigsdorfer Straße 27|02708||1h9|1cb|o
+Berg-Gasthof Honigbrunnen|h|||Löbauer Berg 4|02708||1ib|1hs|o
+Berghäusl|mh|||Löbauer Berg 1|02708||1gq|1hj|o
+Pension "Zum Schweizerhaus"|mh|||Laubaner Landstraße 6|02708||1n9|1nl|o
+im Hof|mh|||Teichgasse 3|02708||1hs|19y|o
+FeWo 1 Löbau|ap|||An der Wiedemuth 6|02708||1jc|19y|mo
+Ferienwohnung Löbau|ap|||Skalablick 73|02708||1rp|1ez|mo
+Ferienwohnung Neumarkt|ap|||Neumarkt 4|02708||1i7|19m|mo
+Fewo I|ap|||Eichelgasse 1|02708||1i4|1ae|mo
+Fewo II|ap|||Eichelgasse 1|02708||1i5|1ae|mo
+Freizeitheim Guderhof|ap|||An der Hohle 17|02708||1cr|1ep|mo
+Littehof|ap|||Altlöbauer Viebig 2|02708||1ie|15w|mo
+Zur Tränke|ap||||||1kz|1lv|mo

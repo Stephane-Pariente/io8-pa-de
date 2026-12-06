@@ -1,0 +1,3 @@
+@de_sollstedt|51.3|10.4|de|Sollstedt
+Deutsches Haus|h|||Halle-Kasseler-Straße 37|||vl|11p|o
+Pension Jägerhof|mh||||||vd|zi|o

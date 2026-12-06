@@ -1,0 +1,130 @@
+@de_badbirnbach|47.3|7.0|de|Bad Birnbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Quellenhof|h|3|25|Brunnaderstraße 11|84364||ypc|qip|o
+Am Sonnenhügel|h|||Am Aunhamer Berg 1|84364||8tm|1axi|o
+Annenhof|pe|||Hans-Moser-Straße 10|84364|||||1
+ApartHotel am Sonnenhügel|ap|||Am Aunhamer Berg 1|84364|||||1
+App. Viktoria|mh||||||8t2|1awk|o
+Appart-Hotel Alter Weißbräu|ap|||Hofmark 9 und 11|84364|||||1
+Best Western Aparthotel Birnbachhöhe|ap|||Am Aunhamer Berg 3|84364|||||1
+Birnbachhöhe|h|||Am Aunhamer Berg 3|84364||8tl|1ay2|o
+Boutique-Hotel Hasenberger|h|||Aunham 18|84364|||||1
+Bruckhuberhof|pe|||Dorfplatz 1|84364|||||1
+Chalet an der Brunnader|h|||Brunnaderstraße 13|84364||8sy|1awp||1
+Churfürstenhof Wellnesshotel|h|||Brunnaderstraße 23|84364|||||1
+EC-Tagungsstätte|ah||||||ypm|qir|o
+Ferienhof Obermaier|pe|||Weinberg 1|84364|||||1
+Gasthof Rottaler Stuben|pe|||Hoftstr. 1|84364|||||1
+Giglerhof|pe|||Gigler 1|84364||8wc|1av4||1
+Gräfliches Hotel Alte Post|h|||Hofmark 23|84364|||||1
+Gästehaus Hofer|pe|||Bleichenbach 7 1/2|84364||1g2|vfq||1
+Haus Antonia|mh||||||8ta|1ayy|o
+Haus Therme|h|||Brunnaderstraße 25|84364|||||1
+Haus Tina|pe|||Kinostraße 8|84364|||||1
+Hotel "An der Brunnader" garni|h|||Brunnaderstraße 19|84364|||||1
+Hotel & Restaurant Sammareier Gutshof|h|||Pfarrkirchner Straße 20 - 22|84364|||||1
+Hotel Alter Weißbräu|h|||Hofmark 11|84364||8ti|1b0h|o
+Hotel Chrysantihof|h|4||Brunnaderstraße 7|84364||8su|1axb||1
+Hotel Churfürstenhof GmbH & Co.KG****|h|||Brunnaderstraße 23|84364||8td|1aw7|o
+Hotel Eckershof garni|h|||Brunnaderstraße 17|84364||8t7|1awi||1
+Hotel Gräfliche Alte Post|h|||Hofmark 23|84364||8tr|1b09|o
+Hotel Hofmark|h|||Kurallee 3|84364|||||1
+Hotel Lenauhof|h|||Brunnaderstraße 15|84364||8t3|1awq||1
+Hotel Rappensberg garni|h|||Brunnaderstraße 9|84364||8t1|1ax1||1
+Hotel Rottaler Hof Bad Birnbach|h|||Brunnaderstraße 4|84364|||||1
+Hotel Sonnengut|h|||Am Aunhamer Berg 2|84364||8ti|1axt||1
+Hotel Sonnenhof Bad Birnbach|h|||Brunnaderstraße 16|84364|||||1
+Hotel St. Leonhard garni|h|||Brunnaderstraße 21|84364||8pi|1bqw||1
+Hotel Therme Garni|h||||||8th|1awg|o
+Hotel und Apparthotel Birnbacher Hof garni|h|||Lindhuberstraße 3|84364|||||1
+Landhaus Bauer|pe|||Brunnaderstraße 2|84364|||||1
+Landhaus Brummer|pe|||Aunham 3 1/2|84364|||||1
+Landhaus Cornelia|pe|||Hoftstraße 10|84364||8tz|1azy||1
+MY MAYR MED Resort|h||||||8tc|1ax5|o
+Pension Hofmann|pe|||Brunnaderstraße 12|84364|||||1
+Pension Irene Nist|pe|||Brunnenhöhe 1|84364|||||1
+Pension Lintner-Hof|pe|||Steina 20|84364|||||1
+Pension an der Linde|pe|||Prof.-Drexel-Straße 12|84364|||||1
+Rottaler Hof|h|||Brunnaderstraße 4|84364||8t6|1axj|o
+Sammareier Gutshof|h||||||8tu|1ayp|o
+Sonnenhof|h|||Brunnaderstraße 16|||8t9|1awr|o
+Vitalhotel|h|||Brunnaderstraße 27|84364||8tm|1aw7|o
+Vitalhotel Bad Birnbach|h|||Brunnaderstraße 27|84364|||||1
+Appartement Kirchenblick|ap|||Graf-Arco-Str. 5|84364||||m|1
+Appartementhaus Rottal Panorama|ap|||Am Brand 3|84364||||m|1
+Appartements Bad Birnbach|ap|||Steingartenweg 6|84364||||m|1
+Appartements Hirsch|ap|||Von-Pichler-Straße 5|84364||||m|1
+Appartements und Ferienwohnung Huber|ap|||Grotthamerstraße 23 1/2|84364||||m|1
+Appartmenthaus Viktoria|ap|||Thomaspointweg 1|84364||||m|1
+Arterhof - "Der Kur-Gutshof"|ap|||Hauptstraße 3|84364||||m|1
+Arterhof - "Der Kur-Gutshof"|ap|||Hauptstraße 3|84364||||m|1
+Bavaria Ferienwohnungen|ap|||Ziegeleiweg 6 1/2|84364||||m|1
+Chalet am Bach|ap|||Schatzbach 19|84364||||m|1
+Chalet am Bach|ap|||Schatzbach 19|84364||||m|1
+Das Parkhaus|ap|||Thomaspointweg 3|84364||yqv|qlj|m|1
+Dr. Hofer´s Ferienwohnung|ap|||Gerlandweg 1|84364||||m|1
+Ferienhaus Lerche|ap|||Rothmayrstr. 1|84364||||m|1
+Ferienhaus Lerche|ap|||Rothmayrstr. 1|84364||||m|1
+Ferienhof am Mitterberg|ap|||Mitterbergstraße 4|84364||||m|1
+Ferienwohnung & App. Rosemarie|ap|||Seilstrasse 10|84364||||m|1
+Ferienwohnung Alte Hofmark Neumayer|ap|||Hofmark 13|84364||||m|1
+Ferienwohnung Ambrosia|ap|||Aunham 3|84364||||m|1
+Ferienwohnung Anna|ap|||Voglmeierstraße 12|84364||||m|1
+Ferienwohnung Anna|ap|||Voglmeierstraße 12|84364||||m|1
+Ferienwohnung Berger|ap|||Von-Pichler-Straße 7|84364||||m|1
+Ferienwohnung Berger|ap|||Von-Pichler-Straße 7|84364||||m|1
+Ferienwohnung Bergmaier|ap|||Bleichenbach 8|84364||||m|1
+Ferienwohnung Birnbachtraum|ap|||Aloisenweg 5|84364||||m|1
+Ferienwohnung Christian|ap|||Neuer Marktplatz 8|84364||||m|1
+Ferienwohnung Cornelia|ap|||Kohlstattweg 5|84364||||m|1
+Ferienwohnung Cornelia|ap|||Kohlstattweg 5|84364||||m|1
+Ferienwohnung Eder|ap|||Neuer Marktplatz 9|84364||||m|1
+Ferienwohnung Heitzinger|ap|||Von-Prachbeck-Straße 9|84364||||m|1
+Ferienwohnung Kaltenecker|ap|||Schulstr. 12|84364||||m|1
+Ferienwohnung Klee Mariele|ap|||Faißtstraße 21|84364||||m|1
+Ferienwohnung Kühn Irmgard|ap|||Bruder-Konrad-Straße 4|84364||||m|1
+Ferienwohnung Leni|ap|||Prof.-Drexel-Str. 9|84364||||m|1
+Ferienwohnung Liparis|ap|||Hofmark 13|84364||||m|1
+Ferienwohnung Majo|ap|||Aloisenweg 5|84364||||m|1
+Ferienwohnung Maria|ap|||Untere Brandstatt 3|84364||17bp|7cj|m|1
+Ferienwohnung Muche|ap|||Ziegeleiweg 2|84364||||m|1
+Ferienwohnung Mühlbachblick|ap|||Grotthamerstraße 36|84364||||m|1
+Ferienwohnung Staiger|ap|||Rottstraße 50|84364||||m|1
+Ferienwohnung Tomandl|ap|||Franz-Wimmer-Straße 1|84364||||m|1
+Ferienwohnung Walser|ap|||Schenkermaierweg 18|84364||||m|1
+Ferienwohnung Weber Sieglinde|ap|||Äbtissin-Ludwigis-Straße 1|84364||||m|1
+Ferienwohnung Zauberberg|ap|||Lindhuberstr. 4 App. 4|84364||||m|1
+Ferienwohnung am Wirtsgarten|ap|||Am Wirtsgarten 1|84364||||m|1
+Ferienwohnungen Attenberger|ap|||Michael-Maier-Straße 21|84364||||m|1
+Ferienwohnungen Bayer|ap|||Raiffeisenweg 3|84364||||m|1
+Ferienwohnungen Biermeier|ap|||Raiffeisenweg 2|84364||||m|1
+Ferienwohnungen Bloier|ap|||Grotthamerstraße 27|84364||||m|1
+Ferienwohnungen Eigner Elfriede|ap|||Rottstraße 13|84364||||m|1
+Ferienwohnungen Eleonore|ap|||Lindhuberstr. 8|84364||||m|1
+Ferienwohnungen Erika Huber|ap|||Brunnenhöhe 9|84364||||m|1
+Ferienwohnungen Erika Huber|ap|||Brunnenhöhe 9|84364||||m|1
+Ferienwohnungen Franziska Hackl|ap|||Magister-Chuno-Straße 6|84364||||m|1
+Ferienwohnungen Kirschner|ap|||Am Schulhaus 5|84364||||m|1
+Ferienwohnungen Tweraser|ap|||Rottstrasse 7|84364||||m|1
+Ferienwohnungen Weigl|ap|||Fuchsenäckerstraße 7|84364||||m|1
+Franzl's Ferienwohnungen|ap|||Aunhamer Höhenstraße 1|84364||||m|1
+Geisbergerhof|ap|||Kinostraße 11|84364||kwm|1hd|m|1
+Gästehaus Baumgartner|ap|||Michael-Maier-Straße 18|84364||||m|1
+Gästehaus Leithen|ap|||Rottstraße 4|84364||||m|1
+Gästehaus Steiger|ap|||Faißtstraße 12|84364||||m|1
+Haus Christl|ch||||||8ph|1bqw|mo
+Haus Lindl|ap|||Ledererstraße 7|84364||||m|1
+Haus Rottauenblick|ap|||Sportplatzstraße 3|84364||||m|1
+Haus Rottauenblick|ap|||Sportplatzstraße 3|84364||||m|1
+Haus am Kurpark|ap|||Prof.-Drexel-Straße 21|84364||||m|1
+Haus an der Rott|ap|||Rottstraße 2|84364||||m|1
+Haus im Mosergarten|ap|||Michael-Poppinger-Strasse 1|84364||||m|1
+Hofgut Hafnerleiten|ap|||Brunndobl 16|84364||95y|1b3k|m|1
+Häus'l im Park|ap|||Faißtstraße 11|84364||||m|1
+Landhaus Müller|ap|||Aunham 5|84364||||m|1
+Landhaus Müller|ap|||Aunham 5|84364||||m|1
+Landhaus Rottalblick|ap|||Kager 3|84364||||m|1
+Niedermaier-Hof|ap|||Labüchl 2|84364||||m|1
+Niedermaier-Hof|ap|||Labüchl 2|84364||||m|1
+Terrassencamping Theresienhof|cp|||Breindoblweg 6|84364||||m|1
+Weber Hofmark Apartments|ap|||Hofmark 15|84364||||m|1

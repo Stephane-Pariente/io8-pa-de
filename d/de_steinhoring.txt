@@ -1,0 +1,6 @@
+@de_steinhoring|47.9|11.9|de|Steinhöring
+Gasthof Ramsl|h||9|Bahnhofstraße 23a|85643||1f5|10m|o
+Gästehof Hieber|h|||4|85643||1jb|x0|o
+Hofna|mh|||10|85643||1nx|16v|o
+Appartement touristique (nom non renseigné)|ap||1|Frühlingstraße 7|85643||1g8|zq|mo
+Appartement touristique (nom non renseigné)|ap||1|Dr.-Chrastny-Straße 1|85643||1ga|117|mo

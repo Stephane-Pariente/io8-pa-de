@@ -1,0 +1,91 @@
+@de_krummhorn|53.2|6.9|de|Krummhörn
+Hotel Friesenhuus|h|3|10|Schollenweg 24|26736||2bg|1fp|o
+Der Romantik Hof|h|||Ankerstraße 4|26736||2bp|1go|o
+Die Krabbe von Greetsiel|h|||Inselstraße 3|26736||2cm|1gr|o
+Ferienhof Saathoff|mh||||||280|1qn|o
+Greetsieler Börse|h|||Mühlenstraße 29|26736||2bf|1i0|o
+Hohes Haus|h|||Sielstraße 27|26736||2bj|1hy|o
+Hotel Achterum|h|||Achterum 1|26736||2al|1hk|o
+Hotel Garni Greetsieler Grachtenhaus|h|||Justus-Hanssen-Weg 1|26736||2ax|1gk|o
+Hotel Leegerpark|h||||||2bb|1hk|o
+Hotel Witthus|h|||Katrepel 7-9|26736||2b7|1hz|o
+Landhaus Steinfeld|h||||||2ad|1gf|o
+Landhaus Uttum|mh|||Cirkwehrumer Straße 1|26736||1x0|1y8|o
+Schatthaus, Hotel Garni|h|||Schatthauser Weg 2|||2be|1ik|o
+Vitalis Greetsiel|h|4||Hafenstraße 2|26736||2c9|1ft|o
+Zum Goldenen Anker|h|||Ant Hellinghus 20|26736||2c5|1i9|o
+Zum Großen Krug|h||||||25p|2cz|o
+Zum alten Siel|h||||||2bg|1i1|o
+Herzmuschel|ap||5|Diekstreek 3|26736||2c3|1i6|mo
+FeWoGreetsiel.de|ap||3|Krabbenweg 14|26736||2bk|1g4|mo
+Hellinghus|ap||3|Ant Hellinghus 28a|26736||2c0|1i0|mo
+Schwalbennest|ap||3|Ant Hellinghus 22a|26736||2c2|1i3|mo
+Strandkrabbe|ap||3|Justus-Hanssen-Weg 4|26736||2az|1gi|mo
+Fischerliesel Greetsiel|ap||2|Ant Hellinghus 46a|26736||2by|1i8|mo
+Seemannsgarn|ap||2|Ant Hellinghus 48|26736||2c0|1i6|mo
+Skipper Asterix|ap||2|Ant Hellinghus 28|26736||2c0|1hz|mo
+Ahoi|ap|||Ant Hellinghus 36|26736||2by|1i4|mo
+Alte Schule|ap|||Sandpadd 1|26736||2bp|1hn|mo
+Appartement touristique (nom non renseigné)|ap|||Ant Hellinghus 40|26736||2bx|1i7|mo
+Chalet (nom non renseigné)|ch|||Mühlenstraße 7a|26736||2b4|1im|mo
+Dat Diekhus|ap|||Diekstreek 1|26736||2c4|1i5|mo
+Deich Sehnsucht 2|ch||||||2ak|1dl|mo
+Deichgraf|ap|||Ant Hellinghus 26a|26736||2c1|1i1|mo
+Deichkieker|ap|||Diekstreek 13|26736||2c0|1ib|mo
+FeWo Veras Kate|ap|||Am Leeger 12a|26736||2bf|1hp|mo
+Ferienhaus "Deichblick"|ch|||Borkumer Weg 12|26736||2cp|1gg|mo
+Ferienhaus Am Buttring|ch|||Buttring 5|26736||2c4|1fk|mo
+Ferienhaus Am Buttring 5a|ch|||Buttring 5a|26736||2c3|1fl|mo
+Ferienhaus Ankerkralle|ch|||Ankerstraße 8a|26736||2c4|1g5|mo
+Ferienhaus Deich Sehnsuch|ch|||Wangerooger Weg 4|26736||2d4|1hq|mo
+Ferienhaus Fischers Fritz|ap|||Gabrand-Doolmann-Weg 3|26736||2a3|1h6|mo
+Ferienhaus Gabi|ch|||Nordseestraße 37|26736||2cw|1hw|mo
+Ferienhaus Landhaus Annika|ch|||Aalring 21|26736||2bq|1fc|mo
+Ferienhaus Landhaus Granat Greetsiel|ch|||Granatweg 8|26736||2bu|1fg|mo
+Ferienhaus Landhaus Kirsten Greetsiel|ch|||Spirlingweg 8|26736||2bq|1fa|mo
+Ferienhaus Mare Frisicum|ch|||Buttring 14|26736||2c2|1fw|mo
+Ferienhaus Marie|ch|||Aalring 52|26736||2bn|1ey|mo
+Ferienhaus Skye|ch|||Buttring 11|26736||2c1|1fp|mo
+Ferienhaus Wattenhuus|ch|||Buttring 4|26736||2c6|1fn|mo
+Ferienwohnung Lüttje Plaats|ap|||Am Runden Graben 11|26736||1gy|14q|mo
+Ferienwohnungen Fam. Hanssen|ap||||26736||2bm|1ha|mo
+Fewo " Carmen"|ap||||||2an|1gr|mo
+Fischers Fritze|ap|||Diekstreek 9|26736||2c1|1i9|mo
+Grachtentraum|ap|||Justus-Hanssen-Weg 4|26736||2az|1gi|mo
+Gulfhof Hauen|ap|||Dwarsweg 4|26736||2aq|1a2|mo
+Hafenblick|ap||||||2bs|1i8|mo
+Hafendomizil|ap|||Ant Hellinghus 50a|26736||2c0|1i5|mo
+Hafendorf Greetsiel|ch||||||2c0|1i5|mo
+Hafenkajüte|ap|||Ant Hellinghus 44a|26736||2by|1i9|mo
+Hafennest|ap|||Ant Hellinghus 46|26736||2bz|1i9|mo
+Hafenoase|ap|||Diekstreek 1a|26736||2c3|1i5|mo
+Hafenparadies|ap|||Diekstreek 13a|26736||2c0|1ib|mo
+Hafenperle|ap|||Diekstreek 3a|26736||2c3|1i6|mo
+Hafenresidenz|ap|||Ant Hellinghus 42|26736||2bw|1i8|mo
+Haus Hardekopf|ch||||||2bu|1fp|mo
+Haus Hobbingshof|ap|||Hobbingsweg 2,4|26736||2bu|1i4|mo
+Haus Senne|ch|||Buttring 27|26736||2c3|1g3|mo
+Haus-Teeklipper|ch||||||2d8|1i9|mo
+Hischenhus|ch|||Mühlenlohne 10A|26736||1dr|11c|mo
+Hofcafé und Ferienhof Akkens|ap|||Akkenser Weg 1|26736||2cw|1b9|mo
+Jabjemööh's Huus|ap|||Brunnenweg 1|26736||243|1uq|mo
+Kajüte 19u|ap|||Ant Hellinghus 44|26736||2by|1ia|mo
+Kap Höörn|ap|||Diekstreek 7a|26736||2c1|1i8|mo
+Kapitänseck|ap|||Ant Hellinghus 30a|26736||2c0|1hz|mo
+Kapitänskoje|ap|||Diekstreek 11a|26736||2c0|1ia|mo
+Klabautermann|ap|||Diekstreek 11|26736||2c0|1ib|mo
+Kleine Brise|ap|||Ant Hellinghus 22|26736||2c2|1i3|mo
+Krabbenkorb|ap|||Ant Hellinghus 24a|26736||2c1|1i2|mo
+Maison d'hôtes (nom non renseigné)|mh|||Warft-Tein 10|26736||24l|21c|mo
+Mein Seesternchen|ap|||Diekstreek 9a|26736||2c1|1i9|mo
+Möwennest|ap|||Diekstreek 5|26736||2c2|1i7|mo
+NBC Touristik und Ferienimmobilien Service Greetsiel|ch|||Kapitänsring 19|26736||2bd|1ev|mo
+Nannis Huuske|ap|||Am Armtje 3|26736||1dn|11u|mo
+Pier22|ap|||Ant Hellinghus 50|26736||2c1|1i5|mo
+Robben Island|ap|||Ant Hellinghus 30|26736||2c0|1hz|mo
+Sandburg|ap|||Diekstreek 7|26736||2c2|1i9|mo
+Seestern|ap|||Ant Hellinghus 26|26736||2c1|1i1|mo
+Skipper|ap|||Ant Hellinghus 24|26736||2c2|1i1|mo
+Sonnendeck|ap|||Ant Hellinghus 48a|26736||2c0|1i5|mo
+Strandläufer|ap|||Ant Hellinghus 38|26736||2bx|1i5|mo
+Upstay Ferienwohnungen|ap|||Hamswester Straße 15|26736||1ro|16e|mo

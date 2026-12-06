@@ -1,0 +1,4 @@
+@de_marktschorgast|49.9|11.5|de|Marktschorgast
+Gasthof Regina|h|||Bahnhofstraße 20|95509||1h3|16e|o
+Landgasthof-Metzgerei Drei Kronen|h||||||1ia|175|o
+MSG Hotel Marktschorgast|h|||Am Christophsbühl 5|95509||1eh|198|o

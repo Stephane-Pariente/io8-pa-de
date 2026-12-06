@@ -1,0 +1,21 @@
+@de_plauamsee|53.3|12.1|de|Plau am See
+Heidekrug|h||8|Rostocker Chaussee 70|19395||1kf|1ac|o
+Aparthotel "Am See"|h|||Kantor-Ehrich-Straße 54a|19395||1bs|1ff|o
+Cafe Altstadt|mh||||||186|18q|o
+Dat Waldhus|mh|||Philosophenweg 2|19395||11e|1b9|o
+Fackelgarten|h||||||17h|1ab|o
+Ferienpark Heidenholz & Aparthotel „Am See“|h||||||1bu|1fg|o
+Hotel Reke|h||||||174|1aq|o
+Hotel Sajons|h||||||17o|1a9|o
+Marianne|h||||||1am|1cq|o
+Parkhotel Klüschenberg|h|||Klüschenberg 14|19395||16i|19d|o
+Pension Holstein|mh||||||17u|19w|o
+Seehotel|h|4||Hermann-Niemann-Straße 6|19395||10t|1dq|o
+Ferienwohnung Familie Schumacher|ap||4||||13k|1f6|mo
+Appartement touristique (nom non renseigné)|ap|||Heidenholzweg 120A|19395||1ac|1eg|mo
+Appartementpark Seeblick|ch|4|||||zj|1b8|mo
+Ferienhaus Altes Fischerhaus|ap|||An der Metow 3|19395||17l|1ac|mo
+Fewo Burzelmannhaus|ap|||Kutiner Straße 1A|19395||1hl|1av|mo
+Landhaus Seenplatte|ap|||Güstrower Chaussee 10|19395||1va|1bw|mo
+Maison d'hôtes (nom non renseigné)|mh|||An der Metow 12a|19395||17y|1az|mo
+Plauderkäseeck|ch||||||182|1a4|mo

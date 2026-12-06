@@ -1,0 +1,33 @@
+@de_dranske|54.5|13.1|de|Dranske
+Am Teich|h||||||15u|17r|o
+Feriendorf Rugana/Reetland am Meer|h|||Nonnevitz 25a|18556||197|1e9|o
+Heidehof|mh|||Nonnevitz 15|18556||19m|1ae|o
+NoHotel|ah|||Karl-Liebknecht-Straße 58|18556||zg|zn|o
+Strandhotel Dranske|h|4||Hafenstraße 4|18556||zq|10t|o
+Zur kleinen Meerjungfrau|h|||Seestraße 2a|18556||10r|y9|o
+Appartement touristique (nom non renseigné)|ap||||||1a5|1ci|mo
+Betriebsferienlager Gera|ch||||||1al|1cx|mo
+Bungalow am Strand|ap|||Nonnevitz 33|18556||19v|1bq|mo
+Chalet (nom non renseigné)|ch||||||197|1aw|mo
+Chalet (nom non renseigné)|ch||||||1b1|1yt|mo
+DDR Bungalow am Strand|ap|||Nonnevitz 17|18556||1aj|1dy|mo
+Feriendorf FYNNUS|ch||||||1ad|1c9|mo
+Feriendorf Min Herzing|ch||||||19y|1bt|mo
+Feriendorf Sanddorn|ch|||Nonnevitz 21a|||1ba|1fa|mo
+Ferienhaus Harmonie|ch||||||109|zu|mo
+Ferienhaus Wave|ch|||Zum Donnerkeil 13|18556||167|166|mo
+Ferienhaus Woody|ch|||Alte Gärtnerei 6|18556||zq|10g|mo
+Ferienwohnung Klaus Ströming|ap|||Schulstraße 16|18556||10g|100|mo
+Ferienwohnung Kranich|ap|||Windland 3|18556||10b|116|mo
+Ferienwohnungen Alter Schwede|ap||||||zf|102|mo
+Gutspark Schwarbe|ap||||||1b5|1yt|mo
+Haus Bela|ch|||Schwarbe-Siedlung 3|18556||1am|1sm|mo
+Haus Delfs|ch|||Schwarbe-Siedlung 4|18556||1af|1sq|mo
+Haus Sonneschein|ch||||||1as|1dc|mo
+Inseldomizil Brieger|ch|||An den Windflüchtern 13|18556||15x|173|mo
+Pferdehof Bela|ch|||Schwarbe-Siedlung 3|18556||1ao|1t0|mo
+Rügenkate|ch|||Rehbergort 1|18556||12e|yq|mo
+Strandidyll|ch||||||16g|167|mo
+Strandläufer|ap||||||172|162|mo
+Uns Hüsung|ch|||Nonnevitz 18|18556||1b1|1eh|mo
+Villa Schwarbylon|ap|||Dorfstraße 7a|||1b4|1ym|mo

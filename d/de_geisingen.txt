@@ -1,0 +1,6 @@
+@de_geisingen|47.8|8.5|de|Geisingen
+1280 Die Krone|h||29|Hauptstraße 33|78187||y5|14p|o
+Arena Gästehaus|mh|||Mühltorgasse 1|78187||y1|14r|o
+Gasthof Mond|h|||Aitrachtalstraße 17|78187||uu|1cg|o
+Hotel Gasthof Sternen|h|3||Ringstraße 2|78187||u3|1bw|o
+OHO Rooms Geisingen - Bodensee Region -|h|||Tuttlinger Straße 5|78187||yh|17g|o

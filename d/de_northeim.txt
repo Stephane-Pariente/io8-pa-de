@@ -1,0 +1,15 @@
+@de_northeim|51.6|9.8|de|Northeim
+Friesenhof|h||||||sh|17p|o
+Gasthaus zur Linde|mh|||Leinestraße 19|||15t|1cd|o
+Goldener Löwe|h|||Breite Straße 38|||th|1kc|o
+Hotel Deutsche Eiche|h|||Bahnhofstraße 16|37154||t4|1i3|o
+Hotel Deutsches Haus|h|||Am Münster 27|37154||t6|1j7|o
+Hotel Freigeist|h||||||sj|1q4|o
+Hotel Schere|h|||Breite Straße 24|37154||tf|1k6|o
+Hotel Sonne|h|||Breite Straße 59|37154||tb|1jg|o
+Jugendherberge Northeim|ah|||Brauereistraße 1|37154||ts|1l1|o
+Landhaus Leineturm|h|||Leineturm 1|37154||te|1a0|o
+NOH Hotel Northeim|h|||Albert-Schweitzer-Weg 11|37154||zq|1dc|o
+Chalet (nom non renseigné)|ch|||An der Schule 3|37154||si|190|mo
+Ferienwohnung Altstadt Northeim|ap|||Breite Straße 46|37154||tf|1k2|mo
+Hôtel (nom non renseigné)|h|||Rückingsallee 16|||va|1jo|mo

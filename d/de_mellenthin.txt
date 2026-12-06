@@ -1,0 +1,9 @@
+@de_mellenthin|53.8|13.8|de|Mellenthin
+Residenz am Gutshaus|mh|||Zum Baumberg 16|17429||15d|1bs|o
+Wasserschloss Mellenthin|h|||Schlossallee 5|17429||yg|1o0|o
+Schnepfenhues Usedom|ch||3|Chausseeberg 19|17429||x7|1nb|mo
+Appartement touristique (nom non renseigné)|ap||||||xh|1n9|mo
+Backhus|ap||||||xd|1n2|mo
+Brunnenhaus|ap||||||xe|1mu|mo
+Dreschkammer|ap||||||xd|1mx|mo
+Kornmühle|ap||||||xd|1n0|mo

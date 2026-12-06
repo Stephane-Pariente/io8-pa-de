@@ -1,0 +1,13 @@
+@de_much|50.7|7.2|de|Much
+Der Nusshof|mh||1|Reinshagen 40|53804||1af|1p9|o
+Herrenteich|mh||||||1f9|1g4|o
+Hof Tüschenbonnen|mh|||Tüschenbonnen 9|53804||16i|1rr|o
+Hotel FIT|h|||Berghausen 30|53804||1jy|1q2|o
+Hotel-Restaurant Lindenhof|h|||Lindenstraße 3|53804||1ky|1lk|o
+Landhaus Inselhof|h||||||1ep|210|o
+Pension Auszeit|mh||||||1e9|1h0|o
+Pension Schlafmütze|mh||||||12x|1np|o
+Trans World Hotel Kranichhöhe|h|||Bövingen 129|53804||1my|1g6|o
+Appartement touristique (nom non renseigné)|ap||2|Tüschenbonnen 8|53804||16e|1rw|mo
+Gut Eigen|ap|||Eigen 17|53804||1k4|14d|mo
+Hôtel (nom non renseigné)|h||||||1l1|24w|mo

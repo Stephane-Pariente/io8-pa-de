@@ -1,0 +1,12 @@
+@de_schluchtern|50.2|9.3|de|Schlüchtern
+AKZENT Hotel Stadt Schlüchtern|h||30|Breitenbacher Straße 5|36381||15t|1q5|o
+SLÜ Hotel|h||21||||182|1sz|o
+Landgasthof Druschel|mh||11|Hochstraße 14|36381||1hq|1ix|o
+Fremdenzimmer Kappes|mh||3|Am Schloßborn 13|36381||yl|1tf|o
+Gasthaus "Zur Krone"|mh||3||||14b|1zk|o
+Privatzimmer Obst|mh||3|Brückenstraße 48|36381||17v|1xn|o
+Gasthaus Hausmann|mh|||Obertorstraße 7|36381||150|1qc|o
+Pension Müller|mh||||||1im|21b|o
+Zur guten Quelle|mh|||Am Dreibrüderhof 22|36381||15g|2f5|o
+Ferienwohnung Lotz|ap|||Mühlengrund 3|36381||1b9|19l|mo
+Ferienwohnung Schilder|ap|||Schützenweg 7|36381||148|1sj|mo

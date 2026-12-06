@@ -1,0 +1,4 @@
+@de_lichtenwald|48.6|9.3|de|Lichtenwald
+Apartment Lichtenwald|mh|||Am freien Feld 20|73669||16z|1f6|o
+Naturfreunde-Ferienheim Schurwaldhaus|ah|||Im Trieb 1|73669||zj|1eb|o
+Pension Lichtenwald|ap|||Im Gänswasen 31|73669||172|1ds|mo

@@ -1,0 +1,4 @@
+@de_werlte|52.7|7.5|de|Werlte
+Stay Easy Hotel|h||12|Wehmer Straße 19|49757||14e|1cd|o
+African Sky Hotel|h|4||Harrenstätter Straße 64|49757||180|195|o
+Motel Am Bürgerpark|mo|||Wehmer Straße 35|49757||13k|1c4|o

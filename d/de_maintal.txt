@@ -1,0 +1,6 @@
+@de_maintal|50.0|8.6|de|Maintal
+Achat Hotel|h||125|Westendstraße 77|63477||11r|1r2|o
+Hotel Irmchen|h|||Berliner Straße|63477||135|1u0|o
+Hotel Sej Sandzak|h||||||14j|1j4|o
+Pension Zum Grünen Baum|mh||||||10u|1uj|o
+Zur Krone|h|||Hauptstraße 18|63477||16m|1t0|o

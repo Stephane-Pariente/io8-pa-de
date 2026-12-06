@@ -1,0 +1,5 @@
+@de_rheinzabern|49.0|8.1|de|Rheinzabern
+Gasthof Römerbad|h|||Jockgrimer Straße 1|76764||vr|1el|o
+Landgasthof Goldenes Lamm|h|||Hauptstraße 53|76764||wu|1dk|o
+Pension Fischer|mh|||Außerdorf 49|76764||w9|1ea|o
+Appartement touristique (nom non renseigné)|ap||||||v7|15z|mo

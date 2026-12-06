@@ -1,0 +1,21 @@
+@de_badurach|48.3|9.2|de|Bad Urach
+Flair-Hotel Restaurant Vier Jahreszeiten|h||42|Stuttgarter Straße 5|72574||1hs|1j0|o
+Twenty Four Living|h||27|Münsinger Straße 50|72574||1g9|1kq|o
+Gästehaus 26/2|h||4|Jakob-Reiser-Straße 26/2|72574||1en|217|o
+Bischoffs|h|4|||||1ht|1jm|o
+Deutsches Jugendherbergswerk|ah|||Seltbachstraße 9|72574||1hq|1g2|o
+Gäste Villa Martina|mh|||Olgastraße 16|72574||1i4|1kh|o
+Gästehaus Walter|mh|||Vogelwiesenstraße 6|72574||1hr|1ht|o
+Hotel Graf Eberhard|h|4||Bei den Thermen 2|72574||1k7|1cx|o
+Hotel Restaurant Cafe Buck|h|||Neue Straße 5-7|72574||1hl|1ju|o
+Naturfreundehaus Rohrauer-Hütte|ah||||||1es|16h|o
+Stift Urach|mh|||Bismarckstraße 12|72574||1ho|1ir|o
+Vier Jahreszeiten|h|||Stuttgarter Straße 5|72574||1hs|1j3|o
+Kiwi Retreat holiday apartment|ap||2|Münsinger Straße 120|72574||1dg|1la|mo
+7Schwaben|ap|4||Espachstraße 7|72574||1h1|1k7|mo
+Ferienhaus Villa Marina|ch|||Gartenstraße 2/1|72574||1h0|1kf|mo
+Ferienwohnung Haus Collmer|ap|||Kirchstraße 2|72574||1hn|1j7|mo
+Ferienwohnungen Eisele|ap|||Breitensteinstraße 65|72574||1ko|1e8|mo
+Haus Lotus|ap|||Adalbert-Stifter-Straße 105|72574||1k0|1e1|mo
+Holiday Apartments|ap||||||1l3|1cg|mo
+Naturfreundehaus Seltbachhaus|ch|||15|72574||1go|1f7|mo

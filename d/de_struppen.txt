@@ -1,0 +1,23 @@
+@de_struppen|50.8|13.9|de|Struppen
+Bei.Gretel|h||29|Weißig 7d|01796||14u|1cb|o
+Bergpension Laasen Perle|mh||20||||16x|1ce|o
+Pension Kleiner König|mh||10|Hohe Straße 57|01796||xa|x2|o
+Lindenhof Scheumann|mh||8|Weißig 18|01796||13z|1c2|o
+Pension Am Schloßpark|mh||5|Am Schlossberg 17|01796||119|13u|o
+Rahm-Mühle|mh||5|Pehnaberg 13|01796||zs|16i|o
+Pension Basteiblick|mh||2|Robert-Sterl-Straße 1|01796||160|10r|o
+Familienferienstätte St. Ursula|mh|||Sankt-Ursula-Weg 24|01796||15u|z1|o
+Haus Stephan|mh|||Am Schlossberg 1|01796||118|148|o
+Pension Schweizerhof|mh|||Hauptstraße 41|01796||11v|th|o
+Ökopension Villa Weißig|mh|||Weißig 26|01796||160|1cr|o
+Haus Wiesengrund|ap||2|Thürmsdorfer Straße 17|01796||115|10x|mo
+Appartement touristique (nom non renseigné)|ap||||||146|1cc|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Weißig 7b|01796||151|1bx|mo
+Bärensteinhof|ap|||Am Bärenstein 23|01796||14w|10d|mo
+Ferienhaus am Malerweg|ch|||Weißig 7i|01796||14y|1bg|mo
+Ferienhäusel Hering|ch||||||159|1bv|mo
+Ferienwohnung Billy|ap||||||14u|1bx|mo
+Ferienwohnung Festungsblick|ap|||Thürmsdorfer Straße 81|01796||10j|14x|mo
+Laasenhof|ch||||||16y|1bx|mo
+Maison d'hôtes (nom non renseigné)|mh|||Hauptstraße 27|01796||11q|sq|mo
+Maison d'hôtes (nom non renseigné)|mh|||Am Sonnenhang 3|||114|147|mo

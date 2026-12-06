@@ -1,0 +1,5 @@
+@de_elsdorf|50.8|6.4|de|Elsdorf
+Feierabend Elsdorf|mh||||||114|184|o
+Hotel Haus Hubertus|h|||Gladbacher Straße 124|50189||13g|179|o
+Monteurzimmer Stroh|mh||||||v9|1tr|o
+Zum Goldenen Schuss|h|||Im Winkel 4|50189||vm|1t5|o

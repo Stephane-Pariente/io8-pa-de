@@ -1,0 +1,10 @@
+@de_neuried|48.3|7.6|de|Neuried
+Alessandro|h|||Schwarzwaldstraße 2|77743||19n|1nc|o
+Friedrich-Dilger-Haus|h||||||1bx|1k8|o
+Gasthaus Ratsstüble|h|||Kirchstraße 38|77743||19i|1ll|o
+Gasthof Rheinschenke|h||||||12s|1jc|o
+Hotel Schwanen|h|||Kehler Straße 64|77743||19e|1n2|o
+Illonas Gästehaus|mh||||||uh|1dh|o
+Riedhof|h|||Mühlstraße 32|77974||vj|1ad|o
+Schwanen|h||||||10r|1mn|o
+Schwert|mh|||Dundenheimer Straße 1|77743||153|1nm|o

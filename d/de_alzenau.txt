@@ -1,0 +1,12 @@
+@de_alzenau|49.9|8.9|de|Alzenau
+Fränkischer Hof|h|||Wasserloser Straße 6|63755||1f8|1c6|o
+Gasthaus zum Grünen Baum|h||||||1h8|1i7|o
+Herrnmühle|h|||Herrnmühle 4|63755||1jk|1pb|o
+Krone am Park|h||||||1ab|1d2|o
+Landhotel Kahltalmühle|h||||||1gw|1gx|o
+Schloßberg|h||||||1ah|1fd|o
+Villa Dominikus|h||||||1d3|1yl|o
+Zum Freigericht|h|||Wasserloser Straße 29|||1eq|1b5|o
+Zur Brezel|h||||||1fe|1cc|o
+Hôtel (nom non renseigné)|h||||||1ki|1ky|mo
+Pension Streumühle|ap||||||1jq|1hm|mo

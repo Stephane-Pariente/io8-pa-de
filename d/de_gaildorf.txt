@@ -1,0 +1,6 @@
+@de_gaildorf|48.8|9.6|de|Gaildorf
+Gasthaus Waldhorn|mh|||Karlstraße 29|74405||1jc|1bd|o
+Haus am Berg|mh|||Kernerstraße 26|74405||1j4|18m|o
+Hotel Altes Bräuhaus|h||||||1jo|1bh|o
+Pension B19|mh|||Karlstraße 60|74405||1j5|1br|o
+Ferienwohnung Sauter|ap|||Am Wörthbach 8|74405||1rx|1bj|mo

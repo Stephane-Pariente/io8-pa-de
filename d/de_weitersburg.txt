@@ -1,0 +1,4 @@
+@de_weitersburg|50.2|7.4|de|Weitersburg
+Gaststätte Klein|mh|||Hauptstraße|56191||1mc|1js|o
+Rheintal|mh||||||1ip|1fz|o
+Humboldtruh|ap|||Humboldtstraße 21|56191||1lp|1jo|mo

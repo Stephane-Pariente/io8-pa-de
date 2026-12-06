@@ -1,0 +1,6 @@
+@de_kalletal|51.9|8.7|de|Kalletal
+Freizeitbauernhof Erder|ah|||Erdersche Straße 17|32689||26n|1so|o
+Haus Waldfrieden|mh|||Osterberg 1|32689||1r7|2ex|o
+Hotel Garni|mh|||Rintelner Straße 64|||22d|1e0|o
+Privatpension Eichenhof|mh||||||1p6|2cf|o
+Tannenhof|h|||Tannenhofstraße 1|32689||1d5|26i|o

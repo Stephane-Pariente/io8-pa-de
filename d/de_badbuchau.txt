@@ -1,0 +1,5 @@
+@de_badbuchau|47.9|9.5|de|Bad Buchau
+Hotel Moorbadstuben|mh||||||19g|v1|o
+Hotel Stern|h|3||Schussenrieder Straße 41|||197|vc|o
+Hotel-Gasthof Kreuz|h|||Hofgartenstraße 1|88422||19r|us|o
+Schullandheim|ah||||||1bw|14v|o

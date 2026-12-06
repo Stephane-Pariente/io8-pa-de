@@ -1,0 +1,69 @@
+@de_spiekeroog|53.6|7.5|de|Spiekeroog
+Hotel Spiekeroog|h|3|31|Pollerdiek 4|26474||1b1|1hp|o
+Haus Barmen|mh||29|Wüppspoor 1|26474||1b2|1i0|o
+Hotel Strandidyll|h|3|14|Wittdün 1|26474||1bz|1gl|o
+Appartmenthaus Westerloog|mh|||Westerloog 3|26474||1b6|1hg|o
+Arche Svea|mh|||Melksett 17|26474||1av|1ha|o
+CVJM Haus|ah|||Tranpad 18|26474||1bk|1pz|o
+CVJM Haus Quellerdünen|ah|||Tranpad 18|26474||1bn|1px|o
+Evangelischer Jugendhof Spiekeroog|ah|||Noorderpad 31|26474||1ct|1g7|o
+Freizeit- und Jugendbildungsstätte Haus Quellerdünen|ah|||Tranpad 18|26474||1bk|1pw|o
+Gästehaus Orion|mh|||Bi d'Utkiek 16|26474||1bn|1ij|o
+Haus Klasing|mh|||Westend 10|26474||1bh|1ed|o
+Haus Seelust|mh|||Süderloog 21|26474||1be|1j0|o
+Haus Wolfgang|ah|||Tranpad 14|26474||1cp|1mt|o
+Hotel Inselfriede|h|4|||||1b8|1id|o
+Inselsünn Hotel & Apartements|h||||||1bf|1i5|o
+Künstlerherberge|h|||Noorderloog 27|26474||1bk|1jc|o
+Spiekerooger Leidenschaft|h|||Noorderpad 6|26474||1bl|1hw|o
+Sturmeck|ah|||Westend 22|26474||1aj|1c5|o
+Süderhörn|mh|||Melksett 15|26474||1au|1hd|o
+Uns to Huus|mh|||Süderloog 25|26474||1bd|1ja|o
+Walter-Requardt-Heim|ah|||Westend 20|26474||1al|1cd|o
+Zur Alten Inselkirche|h|||Noorderloog 4|26474||1bc|1i6|o
+Haus am Park|ap||15|In d'Kamp 12|26474||1bj|1h7|mo
+Haus Pirola - Wohnung 2|ap||4|Up de Dünen 7|26474||1bp|1gd|mo
+Haus Pirola - Wohnung 1|ap||3|Up de Dünen 7|26474||1bp|1gc|mo
+"mutt gahn"|ap|||Westerloog 16a|26474||1b8|1h5|mo
+Astrid Lindgren|ch|||Gartenweg 8|26474||1bq|1gx|mo
+Bullerbü|ap|||Westerloog 18|26474||1b7|1h1|mo
+Daheim|ap|||Süderloog 22|26474||1ba|1iu|mo
+Deichblick Spiekeroog|ap|||Süderloog 40a|26474||1ba|1js|mo
+Die Inselvilla|ap|||Westerloog 27|26474||1ba|1g4|mo
+Dünenkieker|ap|||Wittdün 3c|26474||1c3|1gk|mo
+Dünenklause|ap|||Tranpad 11|||1bt|1jy|mo
+Dünenrose|ch|||Noorderloog 20b|26474||1bg|1iu|mo
+Entenhausen|ch|||Gartenweg 8|26474||1br|1gx|mo
+Familienferienstätte Haus Seerose|ap|||In d'Kamp 7|26474||1be|1hc|mo
+Fortuna|ap|||Westerloog 8|26474||1ba|1hm|mo
+Friesenheim Emil Nolde|ap|||Süderloog 18|26474||1b9|1io|mo
+Haus Admiral|ch|||Westerloog 21|26474||1b6|1g8|mo
+Haus Antares|ap|||Süderloog 54|26474||1b5|1kf|mo
+Haus Erholung|ap|||Gartenweg 1|26474||1bo|1hf|mo
+Haus Heidefeld|ch|||Noorderloog 24|26474||1bh|1j5|mo
+Haus Pirola|ch|||Up de Dünen 7|26474||1bo|1gc|mo
+Haus Seebär|ap|||Noorderloog 22|26474||1bh|1j0|mo
+Haus Seestern|ch|||Süderloog 32,34|26474||1b9|1jg|mo
+Haus Seewolf|ch|||Pollerdiek 1|26474||1ay|1hs|mo
+Haus am Meer|ch|||Westend 12|26474||1b3|1df|mo
+Huus Eiland|ch|||Gartenweg 4|26474||1bq|1h3|mo
+Huus Topplucht|ap|||Süderloog 41|26474||1ba|1k8|mo
+Huus Utkiek|ap|||Bi d'Utkiek 9|26474||1bq|1j4|mo
+Inselheimat Spiekeroog|ap|||Noorderloog 28|26474||1bg|1ji|mo
+Inselsünn|ap|||In d'Kamp 4|26474||1bk|1hj|mo
+Islandhof Spiekeroog|ap|||Up de Höcht 5|26474||1bp|1fz|mo
+Kamphörn|ap|||In d'Kamp 14|26474||1bh|1h6|mo
+Lieke Deeler|ap|||In d'Kamp 6|26474||1bk|1hf|mo
+Lütje Strandpirat|ch|||Noorderloog 20a|26474||1bh|1iu|mo
+Lütjes Glück|ch|||Noorderloog 20e|26474||1bh|1ix|mo
+Lütte Hütt|ch|||Gartenweg 6|26474||1br|1h1|mo
+Maison d'hôtes (nom non renseigné)|mh|||Richelweg 23|26474||1b4|1j4|mo
+Meerhuus|ch|||Noorderloog 20c|26474||1bg|1iv|mo
+Nordlicht|ch|||Noorderloog 21c|26474||1bl|1iz|mo
+Pick’s Logierhaus|ap|||Noorderloog 25|26474||1bl|1j7|mo
+Rikes Huus|ch|||Bi d'Utkiek 18a|26474||1bo|1io|mo
+Schniedershus|ap|||Noorderloog 23|26474||1bk|1j2|mo
+Seeschwalbe|ch|||Tranpad 9|26474||1bs|1ju|mo
+Spiekerhorst|ch|||Süderloog 5|26474||1b9|1i4|mo
+Strandhaus|ap|||Tranpad 4|26474||1bo|1jj|mo
+Strandleev|ch|||Noorderloog 20d|||1bh|1ix|mo

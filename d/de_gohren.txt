@@ -1,0 +1,62 @@
+@de_gohren|54.2|13.6|de|Göhren
+Akzent Waldhotel Göhren|h||||||13t|130|o
+Akzent Walhotel Göhren|h||||||13w|12w|o
+Albatros|h|||Ulmenallee 5|18586||140|11s|o
+Bundeswehr Sozialwerk Haus am Südstrand|h|||Thiessower Straße 18|18586||12c|13a|o
+Hotel Alexa|h|3||Poststraße 10|18586||13f|127|o
+Hotel Stranddistel|h|4||Katharinenstraße 9|18586||13t|139|o
+Hotel Waldperle|h|||Carlstraße 6|18586||13u|126|o
+Inselhotel Rügen|h|||Wilhelmstraße 6|18586||13v|14g|o
+Koopmanns Hotel und Lädchen|h|||Thiessower Straße 31|18586||133|13b|o
+Quisisana Haus|h|||Katharinenstraße 2|18586||13y|13d|o
+Residenz zum Südstrand|h|3||Thiessower Straße 27|18586||12q|13a|o
+Santé Royale|h|||Südstrand 8|18586||z4|zx|o
+Strandhaus 1|h|||Nordstrand 1|18586||142|14q|o
+Travel Charme Nordperd & Villen|h|4|||||13s|14i|o
+Villa Felicitas|h|||Nordperdstraße 1|18586||13i|13w|o
+Villa Rudenblick|mh|||Schlötel 5/6|18586||12j|12k|o
+Vju Hotel Rügen|h|||Nordperdstraße 2|18586||13h|147|o
+Zum Fischer Franz|mh|||Thiessower Straße 23|18586||12k|13a|o
+Bungalow|ap||||||15e|10x|mo
+Chalet (nom non renseigné)|ch||||||13j|13s|mo
+FeWo "Zum Alten Pfau"|ap||||||137|13z|mo
+Ferienanlage Mönchgut|ch|||Nordperdstraße 5|18586||13m|14v|mo
+Ferienhaus Haase|ch|||Wilhelmstraße 1b|18586||13t|147|mo
+Ferienhaus Hoth|ch|||Wilhelmstraße 1a|18586||13u|143|mo
+Ferienhaus der Villa Isenbruck|ch||||||139|11v|mo
+Ferienwohnung Meeresbrise|ap||||||13q|13n|mo
+Ferienwohnung Welle|ap|||Strandstraße 5h|18586||13m|13v|mo
+Ferienwohnung inselhaase|ap|||Wilhelmstraße 8a|18586||13y|14b|mo
+Fewos Rügen|ch|||Fritz-von-Pressenthin-Straße 6|18586||12w|13y|mo
+Haus Borgwardt|ch|3||Wilhelmstraße 8|18586||13x|149|mo
+Haus Heidelberg|ch|||Marienstraße 7|18586||13l|13a|mo
+Haus Knurrhahn|ch|||Hövtstraße 16|18586||12v|15r|mo
+Haus Käthe|ch|||Katharinenstraße 7|18586||13v|136|mo
+Haus Meeresrauschen|ch|||Nordperdstraße 4a|18586||13j|14p|mo
+Haus Nordstrand|ch|||Strandstraße 5a|18586||13o|141|mo
+Haus Sanssouci|ch|||Wilhelmstraße 4|18586||13v|147|mo
+Haus Seeschwalbe|ch|||Hövtstraße 10b|18586||12y|166|mo
+Haus Seewind|ch|||Hövtstraße 9a|18586||12u|16c|mo
+Haus Senta|ch|||Marienstraße 5|||13s|133|mo
+Haus Wiesengrund|ch|||Nordperdstraße 4b|18586||13i|14u|mo
+Haus am Hövt|ch|||Hövtstraße 8|18586||12u|16n|mo
+Huus an de Drift|ch|||Thiessower Straße 11a|18586||12f|133|mo
+Ostsee-Residenz|ch|||Nordstrand 2|18586||149|141|mo
+Sommerwind|ch|||Fritz-von-Pressenthin-Straße 5|18586||12t|13z|mo
+Strandresidenz Brandenburg|ch|||Strandstraße 7|18586||13w|13v|mo
+Villa Bergfrieden|ch|||Nordperdstraße 7|18586||13p|14m|mo
+Villa Buskam|ch|||Katharinenstraße 10|18586||13s|13d|mo
+Villa Eintracht|ch|||Thiessower Straße 3a|18586||135|130|mo
+Villa Granitz|ch|||Strandstraße 10|18586||13u|13q|mo
+Villa Heimkehr|ch|||Katharinenstraße 3|18586||13v|13e|mo
+Villa Isenbruck Ferienwohnungen|ap|||Alte Kirchstraße 8|18586||13a|11x|mo
+Villa Karola|ch|||Marienstraße 3|18586||13p|13b|mo
+Villa Maria|ch|||Marienstraße 2|18586||13n|13c|mo
+Villa Mona-Lisa|ch|||Strandstraße 15|18586||13h|139|mo
+Villa Rheinschlößchen|ch|||Katharinenstraße 5|18586||13x|13a|mo
+Villa Sonja|ch|||Nordperdstraße 8|18586||13n|14f|mo
+Villa Sonneck|ch|||Fritz-von-Pressenthin-Straße 1|18586||13c|13k|mo
+Villa mit Sonnenhof|ap|||Friedrichstraße 8|18586||12u|12o|mo
+Zimmer-Vermietung-Normann|ch|||Hövtstraße 4|18586||12r|14n|mo
+Zum Klabautermann|ap|||Friedrichstraße 12a|18586||12u|12z|mo
+Zum Strandkorb|ch|||Thiessower Straße 14|18586||125|12t|mo

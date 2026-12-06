@@ -1,0 +1,5 @@
+@de_oedheim|49.1|9.1|de|Oedheim
+Ayslbewerberunterkunft|ah|||Glückshalde 1|74229||11s|14s|o
+Ferienhof Laurentius|ah|||Falkenstein 6|74229||17c|18m|o
+Pension Pauserei|mh||||||12m|16p|o
+SONNE Fremdenzimmer und Pension|mh|||Hauptstraße 33-35|74229||12q|170|o

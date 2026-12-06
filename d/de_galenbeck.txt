@@ -1,0 +1,5 @@
+@de_galenbeck|53.5|13.5|de|Galenbeck
+Fischerhaus Galenbeck|mh|||Zum Fischerhaus 13|17099||xa|1l5|o
+Jagdschloss Kotelow|h|||Schlossallee 2|17099||15d|16w|o
+Maison d'hôtes (nom non renseigné)|mh||2|Gehrener Straße 1|17099||s5|1qb|mo
+Appartement touristique (nom non renseigné)|ap|||Dorfstraße 4|||1e6|10w|mo

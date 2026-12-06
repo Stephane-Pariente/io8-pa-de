@@ -1,0 +1,3 @@
+@de_heheim|49.4|8.2|de|Heßheim
+Landhotel Hopp|h||53|Großniedesheimer Straße 44|67258||15t|tx|o
+Ellenbergs Restaurant & Hotel|h||||||147|ue|o

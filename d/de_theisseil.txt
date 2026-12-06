@@ -1,0 +1,8 @@
+@de_theisseil|47.3|11.1|de|Theisseil
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Goldener Löwe|h||||||ip9|92n|o
+Gästehaus "Am Sonnenhang"|mh|||Am Sonnenhang 6|92637||ibk|8s0|o
+Hölltaler Hof|h||||||ia8|8qw|o
+Ferienwohnung Blaslhof|ap|||Wilchenreuth 3|92637||||m|1
+Ferienwohnung Sonja|ap|||Edeldorfer Ringstraße 19|92637||1i9|17k|m|1
+Scheidlerhof|ap|||Harlesberg 4|92637||ime|8c8|m|1

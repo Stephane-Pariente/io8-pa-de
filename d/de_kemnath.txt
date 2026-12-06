@@ -1,0 +1,11 @@
+@de_kemnath|49.7|11.8|de|Kemnath
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Goldener Engel|h||||||198|15x|o
+Gasthof zum Anzenstein|h|||21|95478||19s|10s|o
+Gästehaus Am Sonnenhang|mh||||||17d|1qq|o
+Hollerhöfe "Zu Gast im Dorf"|pe|||Unterer Markt 35 a|95478|||||1
+Landgasthof Zum Hirschen|pe|||Unterer Markt 35|95478||19o|165||1
+Appartement touristique (nom non renseigné)|ap|||Guttenberg 18|95478||14z|1fz|mo
+Ferienwohnung Pinzenhof - Kemnath|ap|||Pinzenhof 3|95478||||m|1
+Ferienwohnung Waldparadies|ap|||Albenreuth 3|95478||||m|1
+Hollerhöfe "Zu Gast im Dorf"|x|||Unterer Markt 35 a|95478||||m|1

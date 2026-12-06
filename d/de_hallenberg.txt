@@ -1,0 +1,10 @@
+@de_hallenberg|51.0|8.5|de|Hallenberg
+Hesborner Kuckuck|h|4|49|Ölfestraße 22|59969||15r|xo|o
+Haus Wiesengrund|mh||32|Höfestraße 3|59969||vq|1e6|o
+Haus zur Sonne|h|||Kaltenborn 8|59969||15a|yf|o
+Hof Hallenberg|h|||Ortstraße 4|59969||ug|xr|o
+Hotel Diedrich Wellnesshotel & SPA|h|||Nuhnestraße 2|59969||v7|xu|o
+Landhaus Liesetal|h||||||12y|ut|o
+Sauerländer Hof|h|4||Merklinghauser Straße 27-29|59969||un|yf|o
+Zum wilden Zimmermann|h||||||wt|wa|o
+House Velmont|ch|||Ahelle 11|59969||16h|yx|mo

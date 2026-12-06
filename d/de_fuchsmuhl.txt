@@ -1,0 +1,9 @@
+@de_fuchsmuhl|49.8|12.0|de|Fuchsmühl
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferien- und Tannenhof Höcht|mh|||Marienstraße 45|95689||z9|136|o
+Gasthof Weissenstein|h||||||y1|14g|o
+Hotel Schloss Fuchsmühl|h|||Schloßallee 15|95689||wa|16g|o
+Hotel Zum Hackelstein|h|||Steinwaldstraße 43|95689||yb|118|o
+Alte Wognerei|ap|||Waldstraße 17|95689||||m|1
+Ferienwohnung Greger|ap|||Herzogöd 2|95689||||m|1
+Ferienwohnungen im Grünen|ap|||Marienstraße 9a|95689||xw|144|mo

@@ -1,0 +1,7 @@
+@de_leipheim|48.3|10.1|de|Leipheim
+Hotel Waldvogel|h|3|34|Grüner Weg 1|89340||10e|z2|o
+Haus Leipheim|mh||||||15i|xh|o
+Hotel Garni|h||||||14w|vl|o
+LH Hotel|h||||||13q|134|o
+Ferienwohnungen Pariser Mühle|ap||||||16p|z8|mo
+Gästehaus Jasmin|ap||||||rv|yf|mo

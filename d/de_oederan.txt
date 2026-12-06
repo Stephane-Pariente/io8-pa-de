@@ -1,0 +1,14 @@
+@de_oederan|50.7|13.0|de|Oederan
+Ferienhaus Kirchbach|mh|||Dorfstraße 23|09569||1bm|1qj|o
+Gasthof "Goldener Stern"|h|||Zum Goldenen Stern 50|09569||1d3|1l6|o
+Pension Räuberschänke "Haus Gretel"|h|||Zur Räuberschänke 24|09569||1kx|1a9|o
+Pension Räuberschänke "Räuberpension"|h||||||1l7|1a2|o
+Pension Veit|mh||||||19r|1bt|o
+Pension Walkmühle|mh||||||179|19i|o
+Herberge Mantenere|ch||4|Dorfweg 10b|09569||1jc|1ml|mo
+Chalet (nom non renseigné)|ch||||||1kq|1g6|mo
+Ferienhaus Hennig|ch||||||1au|1cp|mo
+Ferienhof Kaltofen|ch|||Gahlenzer Straße 151|09569||154|1ss|mo
+Ferienwohnung Fröbel|ap|||Zum Erbgericht 17|09569||1gs|1hb|mo
+Ferienwohnung Zur alten Mühle|ap|||Gahlenzer Straße 6|09569||xi|1lw|mo
+Richterhäusl|ch|||Minna-Planer-Weg 3|09569||18t|1cb|mo

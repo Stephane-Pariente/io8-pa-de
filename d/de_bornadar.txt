@@ -1,0 +1,8 @@
+@de_bornadar|54.2|12.3|de|Born a. Darß
+Am Koppelstrom|mh|||Chausseestraße 11|18375||1gx|1wv|o
+Jugendherberge Born-Ibenhorst|ah|3||Ibenhorst 1|18375||1km|1h2|o
+Appartement touristique (nom non renseigné)|ap|||Nordstraße 25|18375||1e9|1pe|mo
+Chalet (nom non renseigné)|ch||||||1eu|1l1|mo
+Darßer Mühle|ap|||Mühlenberg 1d|18375||1dk|1op|mo
+Haus Apfelbaum|ch|||Grüne Hufe 2|18375||1f6|1os|mo
+Spatzenhus|ap|||An der Grabenwiese 7|18375||1gj|1vp|mo

@@ -1,0 +1,23 @@
+@de_friedrichstadt|54.2|8.9|de|Friedrichstadt
+Hotel Herzog Friedrich|h||14||||1dd|1gq|o
+Aquarium|h|||Am Mittelburgwall 4-8|25840||1d2|1gz|o
+DJH Friedrichstadt|ah|2||Ostdeutsche Straße 1|25840||1di|1hg|o
+Gästehaus Ziemann|mh|||Doesburger Straße 14|25840||1c5|1iw|o
+Herberge u. Gästehaus Mildterhof|mh||||||1e4|1tn|o
+Holsteinisches Haus|h|||Eiland 1|25840||1ci|1f9|o
+Klein Amsterdam|h||||||1d5|1gj|o
+Marktblick|mh||||||1d1|1g9|o
+Mooi|h||||||1cu|1gl|o
+Treenehof|mh||||||1em|1ge|o
+Apartments im Froschhaus|ap||||||1cz|1go|mo
+Das Fabrikantenhaus|ap|||Am Stadtfeld 30|25840||1dn|1gn|mo
+Das kleine graue Haus|ap|||Ostergrabenstraße 1|25840||1cf|1gl|mo
+Delfter Träume|ch||||||1cs|1fq|mo
+Fam. Jöns|ap|||Flachsblumenstraße 27|25840||1do|1fv|mo
+Ferienwohnung Nielsen|ap|||Brückenstraße 16|25840||1c1|1i9|mo
+Grachtenlodge|ap||||||1du|1gi|mo
+Gästehaus Ziemann|ap||||||1db|1gf|mo
+Loft vor Sylt|ap|||Flachsblumenstraße 12|25840||1dm|1gg|mo
+West Coast Speicher|ap||||||1cp|1g5|mo
+Westerhafen|ch||||||1cr|1fu|mo
+Zwischen Eider und Treene|ap|||Westermarktstraße 7|25840||1cx|1g0|mo

@@ -1,0 +1,14 @@
+@de_salzwedel|52.7|10.9|de|Salzwedel
+SAW Hotel|h||21|Magdeburger Straße 30|29410||12z|23k|o
+Am Wiesengrund|mh|||Chüttlitzer Rundling 8|29410||19b|1nu|o
+An der Warthe|h|||An der Warthe 4|29410||yz|1tk|o
+Bunte Vier|ah|||Pretzierer Straße 25|29410||16v|2le|o
+Hansehof|mh|||Hohe Brücke 8-10|29410||177|1yl|o
+Hotel Katharinenhöfchen|h|||An der Katharinenkirche 5|29410||172|1z4|o
+Hotel Königsbrücke|h|||Altperverstraße 10|29410||15h|1y0|o
+Hotel Union|h|||Goethestraße 11|29410||169|1zz|o
+Pension "Zum Bartelskamp"|mh|||Zum Bartelskamp 3|29410||165|1r4|o
+Pension Neumann|mh||||||184|1wk|o
+Zum fröhlichen Zecher|mh||||||vl|2kg|o
+Der Kleine Hof|ap|||Tylsener Straße 1|29410||vp|11s|mo
+Ferienwohnung Salzwedel|ap||||||11h|2an|mo

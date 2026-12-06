@@ -1,0 +1,4 @@
+@de_insul|50.3|6.8|de|Insul
+Dorfschänke|mh||||||180|142|o
+Hotel Ewerts|h||||||13c|ve|o
+Landgasthaus Keuler|h|||Hauptstraße 32|53520||12s|vs|o

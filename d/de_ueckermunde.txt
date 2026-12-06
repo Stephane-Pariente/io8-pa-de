@@ -1,0 +1,26 @@
+@de_ueckermunde|53.6|13.9|de|Ueckermünde
+Hotel Restaurant Café Haffhus|h||76|Dorfstraße 35|17373||122|1pf|o
+D. Bress|mh|||Dorfstraße 49a|17373||11q|1pu|o
+FeWo Mandelkow|mh||||||13a|1d4|o
+Hotel am Markt|h|||Markt 3/4|17373||123|14p|o
+Lagunenstadt Ueckermünde|mh||||||154|1a0|o
+Pension "Usedomer Blick"|h|||Dorfstraße 19|17373||124|1oa|o
+Pension Am Stettiner Haff|mh|||Dorfstraße 4a|17373||11s|1mf|o
+Pension am Rosengarten|mh||||||13n|10x|o
+Pommernyacht|h|||Altes Bollwerk 1b|17373||121|15r|o
+Zur Schiffslaterne|mh|||Oststraße 10|17373||10f|18s|o
+Logenhaus Ueckermünde|ap||22|An der Volksbühne 1|17373||12i|140|mo
+Alte Schule|ch||||||120|1p2|mo
+Appartement touristique (nom non renseigné)|ap|||Wallstraße 22|17373||11u|14f|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Kamigstraße 26|17373||160|19p|mo
+Birkhoffs Ferienchalet|ch|||Backofenweg 7|17373||13o|12l|mo
+Haus Albatros|ap||||||14r|1ap|mo
+Haus Regatta|ap||||||156|1ab|mo
+Haus Seestern|ap||||||14z|19o|mo
+Haus Silbermöve|ap|||Zum Strand 2|17373||14t|1au|mo
+Haus Störtebeker|ap||||||155|19x|mo
+Haus Wikinger|ap||||||14x|1a8|mo
+Holunderhof|ch||||||107|25g|mo
+Lotsenhaus|ap||||||10w|10u|mo
+Maison d'hôtes (nom non renseigné)|mh|||Dorfstraße 12|17373||11z|1nn|mo
+Residenz Haffkante|ap|||Kanalweg 2a|17373||13x|1es|mo

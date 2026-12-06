@@ -1,0 +1,13 @@
+@de_bodenwohr|49.1|12.2|de|Bodenwöhr
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof-Pension Zum Troidlwirt|pe|||Bodenwöhrer Straße 6 · Neuenschwand|92439|||||1
+Gästezimmer im Gasthof Bergerwirt|mh||||||154|tp|o
+Pension Lutter|pe|||Bahnhofstraße 5|92439||1d6|zp||1
+Seehotel Jacob|h||||||1bk|ta|o
+Seehotel-Brauereigasthof Jacob|h|||Ludwigsheide 2|92439|||||1
+Ferienhaus WALDNAH|ap|||Altenschwandner Str. 4|92439||||m|1
+Ferienwohnung "Wohnen auf der Brennerei"|ap|||Eichelberg 11|92439||||m|1
+Ferienwohnung Eiblmaier|ap|||Am Hammersee 19|92439||||m|1
+Ferienwohnung Schmied|ap|||Am Hammersee 11 · Weihersiedlung|92439||||m|1
+Hammersee Camping|cp|||Bahnhofstraße 5|92439||1cy|z6|m|1
+Privatvermietung Bauer|ch|||Ludwigsheide 32|92439||1cc|sr|mo

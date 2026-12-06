@@ -1,0 +1,11 @@
+@de_villmar|50.2|8.0|de|Villmar
+Naturfreundehaus Lahntal|ah||6||65606||1jb|1om|o
+Reiterhof Scheu|mh||2|Kohlstraße 4|65606||1ky|1yu|o
+Ferienhof Zanger|mh|||1|65606||1ru|1vv|o
+Ferienwohnung "Bahnwärterhaus"|ap|||Bahnwärterhaus 1|65606||1kb|1or|mo
+Gästezimmer in Villmar|ap|||Am Kuhgraben 5|65606||1gc|1j6|mo
+Haus "Am Laubustal"|ap|||Im Bangert 11|65606||1b4|1pf|mo
+Haus unterm Kirschbaum|ap|4||Weyandstraße 2|65606||1hx|1gm|mo
+Hôtel (nom non renseigné)|h||||||1go|25q|mo
+NaturaVita Villmar|ap|4||Lindenstraße 7|65606||1hz|1ih|mo
+Sportheim Seelbach|ch||||||1pk|1tb|mo

@@ -1,0 +1,7 @@
+@de_ronneburg|50.1|8.9|de|Ronneburg
+Hotel Gambrinus|h|||Markt 40|07580||5vw|pbf|o
+Jugendzentrum Ronneburg (JZR)|ah|||Auf dem weißen Berg|63549||101|1ad|o
+Zum Deutschen Hof|h|||Hanauer Straße 11|||105|183|o
+Ferienwohnung Mariechenhof|ap|||Am Eisick 1|63549||105|17w|mo
+Ferienwohnung Ronneburg|ap|||Bergstraße 22|63549||102|198|mo
+Hotsport Paragliding Ronneburg|ch||||||12b|18m|mo

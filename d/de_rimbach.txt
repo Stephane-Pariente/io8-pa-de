@@ -1,0 +1,25 @@
+@de_rimbach|49.1|8.6|de|Rimbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof-Metzgerei-Pension Schierlitz|pe|||Thenried, Kötztinger Straße 1|93485|||||1
+Hotel Cafe Berghof|h|3||Holzbergstraße 27|64668||427|19l|o
+Hotel Kollmerhof|h|||Hohenbogenstraße 1|93485|||||1
+In's Scholze Heuhotel|mh||||||423|10a|o
+Pension Hohenbogen|pe|||Dorfstraße 7|93485||1m5|wpn||1
+Pension Rosenhof|pe|||Am Anger 5|93485||xz|wr3||1
+Pension/Ferienwohnungen Ludwig|pe|||Bachstraße 42|93485|||||1
+ULRICHSHOF Nature · Family · Design|h|4||Zettisch 42|93485|||||1
+ULRICHSHOF Nature · Family · Design|h|||Zettisch 42|93485|||||1
+ULRICHSHOF Nature · Family · Design|h|4||Zettisch 42|93485|||||1
+Ulrichshof|h|4||Zettisch 42|93485||139|wqs|o
+Wald- & Bergschloss mit Spiel-KISTE|h||||||13b|wr1|o
+Wellness & Sporthotel Bayerischer Hof|h|||Dorfstraße 32|93485|||||1
+Wellness und Golfresort Bayerischer Hof|h|||Dorfstraße 32|93485||zj|x1j|o
+Bernhardt Anita|ap|||Hasengasse 3|93485||||m|1
+Ferienpark Hesselhof|ch|||Zum Hesselberg 30|64668||42z|xx|mo
+Ferienwohnung Gammer|ap|||Kollerbachstraße 40|93485||||m|1
+Ferienwohnung Teufelsbauer|ap|||Hinterlichteneck 3|93485||||m|1
+Ferienwohnungen Wagerer|ap|||Hasengasse 6|93485||||m|1
+Frisch Martin und Elke|ap|||Dr. Menzinger Straße 4|93485||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||xu|wrb|mo
+Urlaub am Schafhof|ap|||Schafhof 50|93485||||m|1
+Zum Kreiswald|ap||||||431|wf|mo

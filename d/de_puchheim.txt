@@ -1,0 +1,9 @@
+@de_puchheim|48.0|11.2|de|Puchheim
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Coffee Fellows Hotel|h|||Lochhauser Straße 61|82178||1d4|1ab|o
+FANA Pension|mh|||Alte Bergstraße 2|82178||14o|15g|o
+Gasthof & Pension Göbl|mh|||Lochhauser Straße 38|82178||1cf|17z|o
+Hotel Parsberg|h|||Augsburger Straße 1|82178||14q|156|o
+Pension Obermayer|h|||Fischerstraße 3|82178||14q|15q|o
+Testhotel my.IRS Frankenwald - NIE LÖSCHEN - TOMASPLUS|h|||Dornierstr- 4|82178|||||1
+Camping unter Beherbergung|cp|||Dornierstr. 4|82178||||m|1

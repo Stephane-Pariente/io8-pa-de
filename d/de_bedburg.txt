@@ -1,0 +1,6 @@
+@de_bedburg|50.8|6.4|de|Bedburg
+Gut Hohenholz|h|4|23|Hohenholz 1|50181||1nt|xf|o
+Hotel Bedburger Mühle|h||||||1ir|1do|o
+Hotel-Restaurant Danielshof|h|||Hauptstraße 3d|50181||1m5|17q|o
+InTakt|h|||Adolf-Silverberg-Straße 51|50181||1ev|1cc|o
+Rheinischer Hof|h||||||1ho|1be|o

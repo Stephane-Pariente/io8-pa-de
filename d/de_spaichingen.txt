@@ -1,0 +1,5 @@
+@de_spaichingen|47.9|8.6|de|Spaichingen
+Hofgut Hohenkarpfen|h||||||12m|x8|o
+Hotel Das Q|h|||Hauptstraße 93|78549||1c3|12j|o
+Hotel Engel|h|||Hauptstraße 104|78549||1c8|12k|o
+Pension Waldhorn|mh|||Hauptstraße 22|78549||1bk|14r|o

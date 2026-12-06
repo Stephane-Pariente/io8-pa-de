@@ -1,0 +1,12 @@
+@de_badheilbrunn|47.6|11.3|de|Bad Heilbrunn
+Hotel zum Zauberkabinett|h||17|Im Fuchswinkel 1|83670||15v|19p|o
+Pension Cafe Waldrast|mh||15|Lindenweg 25|83670||14d|151|o
+Landhaus Caesar|mh||6|9|83670||17d|12d|o
+Gasthaus Café RamsAu|h|||Ramsau 6|83670||17d|1a5|o
+Gasthof Kronschnabl|h|||Adelheidstraße 5|83670||14a|16f|o
+Hotel Kilian|h|||Sankt-Kilians-Platz 5|83670||14r|16n|o
+Landhaus Hutter|h|||Mürnsee 5|83670||176|11h|o
+Landhotel Reindlschmiede Bad Heilbrunn|h|3|||||17a|125|o
+Landhaus am Ostfeld|ch|3|3|Ostfeldstraße 25|83670||156|1c1|mo
+Ferienwohnung Asenhof|ap||||||131|16c|mo
+Ferienwohnungen Haus Möstl|ap|||Parkweg 4|83670||14i|16z|mo

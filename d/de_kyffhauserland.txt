@@ -1,0 +1,7 @@
+@de_kyffhauserland|51.2|10.8|de|Kyffhäuserland
+Am Klosterturm|ah|||Klosterstraße 3|99707||14a|1ni|o
+Hotel Burghof Kyffhäuser|h|||Kyffhäuser 4|99707||1n2|2d9|o
+Jugendwaldheim Rathsfeld|ah|||Rathsfeld 4|99707||1i6|23z|o
+Pension & Wirtshaus Preuße|mh||||||19s|1v7|o
+Ferienwohnung Hachelbich|ap|||Feldstraße 8|99707||13r|19b|mo
+Rathsfeld|ap|||Rathsfeld|99707||1hn|24s|mo

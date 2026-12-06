@@ -1,0 +1,8 @@
+@de_wuthafarnroda|50.8|10.2|de|Wutha-Farnroda
+Bamberger Hof|h|||Gothaer Straße 61|99848||17i|1ib|o
+Feriendorf Am Forsthaus|ah|||Am Grasrain 1|99848||128|12x|o
+Ferienhaus Zeng|mh|||Deubach 27f|99848||11i|1sl|o
+Gasthof Zapfengrund|mh|||Ortsstraße 24|99848||14r|1sf|o
+Heuhotel|h|||Ortsstraße 24|99848||14q|1sh|o
+Kaffeerickchen|mh||||||129|1rj|o
+Zum Himmelreich|ap|||Zum Himmelreich 8|||12g|15t|mo

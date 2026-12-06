@@ -1,0 +1,13 @@
+@de_badlausick|51.0|12.5|de|Bad Lausick
+RIFF Resort Bad Lausick|h||25|Am Riff 4|04651||14g|170|o
+Am Bahnhof|h||||||13w|153|o
+Hotel & Restaurant Kastanienhof|h|||Landstraße 19|04651||18m|18z|o
+Hotel Residenz - garni|h|||Straße der Einheit 23-25|04651||145|13a|o
+Jugendherberge Bad Lausick|ah|||Herbergsweg 2|04651||zx|19r|o
+Pension Ambiente|mh|||Badstraße 18|04651||14m|14b|o
+Pension Martha|mh||||||15x|14j|o
+Pension Stiller|mh|||Neue Landstraße 10|04651||s3|1i3|o
+Auberge de jeunesse (nom non renseigné)|ah||||||zw|19k|mo
+BaLa Suites "Aqua"|ap||||||147|128|mo
+Ferienhaus Remise am Forsthaus|ch|||Schönbacher Straße 34|04651||17j|1j3|mo
+Ferienwohnung Parkvilla|ap|||Parkstraße 21|04651||15a|14u|mo

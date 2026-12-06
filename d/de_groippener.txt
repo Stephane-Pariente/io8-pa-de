@@ -1,0 +1,6 @@
+@de_groippener|52.8|8.4|de|Groß Ippener
+Hotel Wülfers|h||9|Dorfstraße 5|27243||186|1oh|o
+Akzent Hotel Zur Wasserburg|h|3||Amtsfreiheit 4|27243||ul|1h0|o
+FeWo im Keramikhaus|mh||||||w8|1hi|o
+Schullandheim Große Höhe|mh||||||1cj|1a3|o
+Holzschuhers Gästehaus|ch||||||106|1xx|mo

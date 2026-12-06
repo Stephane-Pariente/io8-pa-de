@@ -1,0 +1,6 @@
+@de_ruhstorfadrott|48.3|13.2|de|Ruhstorf a.d.Rott
+Frühstückspension Graml|mh|||Römerstraße 48|94099||10x|zi|o
+Gasthaus Besenhart|h||||||11t|11n|o
+Gasthaus Hölzlwimmer und Gästehaus Huber|mh|||6|94099||14w|v8|o
+Hotel Antoniushof|h|||Ernst-Hatz-Straße 2|94099||11r|11a|o
+Hotel Mathäser|h|||Hauptstraße 19|94099||122|11y|o

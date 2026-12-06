@@ -1,0 +1,6 @@
+@de_uckerland|53.3|13.7|de|Uckerland
+Gutshof Wilsickow|mh||||||1ee|19e|o
+Herrenhaus Lübbenow|mh|||Dorfstraße 2|17337||15t|tp|o
+Hotel Alte Brennerei|mh||||||144|1ge|o
+Landhaus Mandelkow|mh|||Bandelow 57|17337||wm|16b|o
+Maison d'hôtes (nom non renseigné)|mh|||Werbelow 54|17337||17k|1bn|mo

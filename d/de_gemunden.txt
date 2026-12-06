@@ -1,0 +1,4 @@
+@de_gemunden|49.7|7.3|de|Gemünden
+Gemündener Hof|h|||Hauptstraße 56|55490||1id|1e5|o
+Chalet (nom non renseigné)|ch||||||1eh|1bx|mo
+Ferienhaus " Hunsrückblick"|ap||||||1av|1ia|mo

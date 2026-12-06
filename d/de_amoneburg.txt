@@ -1,0 +1,7 @@
+@de_amoneburg|50.6|8.8|de|Amöneburg
+Dombäcker|h|||Am Markt 18|35287||1iy|ya|o
+Gasthaus Zur Sonne|h||||||1pc|xt|o
+Greib Weber|h|||Am Markt 16|35287||1iz|y7|o
+Hessischer Hof|h||||||1pe|xt|o
+Kirchhainer Hof|h||||||1pf|xi|o
+Amanahof - Ferien im Denkmal|ap|||Untergasse 13|35287||1iu|yt|mo

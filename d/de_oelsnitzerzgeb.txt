@@ -1,0 +1,5 @@
+@de_oelsnitzerzgeb|50.6|12.5|de|Oelsnitz/Erzgeb.
+Pension & Gaststätte "Zur Zechenbahn"|mh||3|Bahnhofstraße 53|09376||106|1ik|o
+Gästehaus Illgen|ah||||||sm|1sm|o
+Haus Felix|ah|||Hartensteiner Straße 62|09376||t4|1t0|o
+Pension Frieda|mh|||Mittlerer Anger 34|09376||t5|1sw|o

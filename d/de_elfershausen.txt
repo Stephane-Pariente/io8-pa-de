@@ -1,0 +1,6 @@
+@de_elfershausen|50.0|9.8|de|Elfershausen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus zum Adler|mh|||Hauptstraße 17|97725||xy|14x|o
+Hotel Ullrich|h|4||August-Ullrich-Straße 42|97725||13y|19z|o
+Ferienwohnung Trimburgblick|ap|||Am Bahnhof 1|97725||132|1ay|mo
+Wohnmobilstellplatz Elfershausen|x|||August-Ullrich Straße 48|97725||||m|1

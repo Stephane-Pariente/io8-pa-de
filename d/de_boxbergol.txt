@@ -1,0 +1,12 @@
+@de_boxbergol|51.2|14.3|de|Boxberg/O.L.
+Ferienhaus Tauer|h|||Förstgener Straße 2|02943||xw|2ii|o
+Ferienhaus „Am Waldesrand“|h|||Im Erlengrund 6|02943||yk|2iv|o
+Heuhotel Ferienhof Erlengrund|mh|4||Im Erlengrund 3|02943||yn|2k7|o
+Hotel Jackisch|h|||Hauptstraße 34|02943||1a7|1ja|o
+Pension Irland|mh|||Merzdorfer Straße 9A|02943||1mi|1qv|o
+Pension Zimpel|mh|||Zimpeler Straße 14|02943||yp|2f9|o
+Schullandheim Reichwalde|ah|||Robert-Koch-Straße 21|02943||1f3|2sx|o
+Zum Heidekrug|mh||||||1q4|1tq|o
+Chalet (nom non renseigné)|ch|||Zur Wildtierfarm 1c|02943||1c2|1mf|mo
+Ferienhäuser Fam. Täubert|ch||||||1a6|1l6|mo
+Ferienwohnung im Alten Forsthaus|ap|||Bautzener Straße 21|02943||160|1lb|mo

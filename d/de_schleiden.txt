@@ -1,0 +1,31 @@
+@de_schleiden|50.4|6.2|de|Schleiden
+DJH Jugendherberge Gemünd Vogelsang im Nationalpark Eifel|ah||56|Im Wingertchen 9|53937||1dw|27s|o
+K13 Gästehaus|ah||16|Vogelsang 92|53937||1g5|1x8|o
+Alte Rentei|h||5|Am Markt 39|53937||zy|24t|o
+Toms Gästehaus|mh||3|Dehlenbach 14|53937||17t|2bf|o
+Auszeit Eifel|ah|||Auf der Batterie 9|53937||1ch|2co|o
+Bunter Hahn|mh||||||117|1n1|o
+Eifeler Haus Vogelsang|ah||||||1e4|1wq|o
+Etappenziel|h|||Aachener Straße 7|53937||1bl|2bo|o
+Hotel Haus Salzberg|h|||Am Lieberg 31|53937||1ce|28q|o
+Hotel Hermanns|h|||Schneifelstraße 29|53937||13c|27e|o
+Kurpark Hotel|h|||Parkallee 1|53937||1cn|2af|o
+Landhaus Hohenfried|ah|||1|53937||19t|290|o
+Pension Müller - Zum alten Rathaus|mh|||Marienplatz 17|53937||1cg|2ai|o
+Pfadfinderzentrum Ettelscheid e.V.|ah||||||113|1vb|o
+Vital-Wellnesspension Schleiden|mh|||Heinenpesch 8|53937||y0|2dn|o
+Ferienhaus Eifelfreunde|ap||6|Ettelscheid 20|53937||10y|1vr|mo
+Appartement touristique (nom non renseigné)|ap||3|Schöneseiffen 5|53937||x3|1i9|mo
+Romantik Ferienhaus Gemünd|ch||3||||1bt|2ar|mo
+Chalet (nom non renseigné)|ch||||||zo|1n5|mo
+Chalet (nom non renseigné)|ch||||||14j|1ke|mo
+Chalets am Nationalpark Eifel|ch||||||14i|1kc|mo
+Eifel-Chalet|ch||||||1d1|2av|mo
+Ferienhaus Im Grünen Eifel|ap|||Schöneseiffen 16|53937||ww|1i4|mo
+Ferienwohnungen Gigi|ap|||Am Rundenbaum|53937||uz|21c|mo
+GUT finden WOLFGARTEN|ch|||Kermeterstraße 4|53937||1hh|2a6|mo
+Haus Erika|ch|||Erzgarten 23|53937||uv|22f|mo
+Meerkamper Hütte|ap||||||ug|223|mo
+Morsbacher Hof|ap||||||19w|1wx|mo
+Neugrad Eifel (obere Ebene)|ap||||||1eo|1xj|mo
+Neugrad Eifel (untere Ebene)|ap||||||1el|1x7|mo

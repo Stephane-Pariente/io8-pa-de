@@ -1,0 +1,10 @@
+@de_mauerstetten|47.7|10.5|de|Mauerstetten
+Am Turm|h|||Josef-Landes-Straße 1|||1ei|y3|o
+Felix Hotel|h||||||1de|yj|o
+Flairhotel Am Kamin|h||||||1a8|107|o
+Hotel Hasen|h||||||1dh|yn|o
+Landgasthof zum Goldenen Schwanen|h|||Paul-Gaupp-Straße 1|87665||1bc|1ak|o
+Zum Stern|h||||||1in|1kf|o
+Ferienwohnung Huf|ap||||||1en|10r|mo
+Ferienwohnungen Ramminger|ap||||||1dn|xp|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1fg|yf|mo

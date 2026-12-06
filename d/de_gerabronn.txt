@@ -1,0 +1,5 @@
+@de_gerabronn|49.1|9.7|de|Gerabronn
+Pension Seiffer Horschhof|mh||45|1|74585||18d|27i|o
+Boutique Hotel Haus Marie|h|||Liebesdorfer Straße 9|74582||14e|1hc|o
+Ferienhof Wohnsiedler|mh||||||120|20p|o
+Ferienwohnungen|ch||||||16t|2b4|mo

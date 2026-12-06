@@ -1,0 +1,15 @@
+@de_vogtsburgimkaiserstuhl|47.9|7.5|de|Vogtsburg im Kaiserstuhl
+Köpfers Steinbuck|h||19|Steinbuckstraße 20|79235||1k2|xp|o
+Gästehaus Casa Luna|mh||4|Im Banhag 6|79235||1k8|yg|o
+Landgasthaus Steinbuck Stube|h||4|Talstraße 2|79235||1kx|zm|o
+Bayers Boutique Hotel|h||||||1gv|xt|o
+Gasthaus zum Bären|h|||Hauptstraße 4|79235||1gg|100|o
+Hotel Rebstock|h||||||1dj|14j|o
+Hotel Restaurant Winzerstube Zur Krone|h|||Schloßbergstraße 15|79235||1as|yu|o
+Kreuz-Post - Hotel Restaurant Spa|h|3||Landstraße 1|79235||1ji|td|o
+Neun Linden|h|||Hauptstraße 65|79235||1gl|12h|o
+Reblaus|mh|||Hauptstraße 57|79235||1gl|125|o
+Schwarzer Adler|h||||||1i9|17d|o
+Vulkanstüble|h|||Schloßbergstraße 10|79235||1af|yc|o
+Ensentalhütte|ch||||||1c3|16w|mo
+Müller's Ferienhäusle Am Kaiserstuhl|ch|||Im Riedgarten 2|79235||1dt|13q|mo

@@ -1,0 +1,13 @@
+@de_muncheberg|52.3|13.9|de|Müncheberg
+Ferienwohnung "Zum Birkenwäldchen"|mh||2|Zum Birkenwäldchen 4|15374||1u8|21x|o
+Ferienanlage "Schau ins Land"|ah||||||1z2|1st|o
+Friedenshaus|ah||||||17i|2fl|o
+Galgenberghof|mh|||Eberswalder Straße 158a|15374||1qn|1hy|o
+Hotel Rathauseck|h|||Ernst-Thälmann-Straße 81|15374||1kh|1um|o
+Hotel Schloss Neuhardenberg|h|5|||||29x|2mh|o
+Kunst- und Familienhaus Waldsieversdorf|mh||||||1vp|1dl|o
+Parkhotel Schloss Wulkow|h||||||239|2jd|o
+Gustav-Seitz-Gästehaus|ap||6|Platz der Jugend 4|15374||1sg|2gj|mo
+Gutshof Einklang|ap||5|Am Gutshof 8|15374||1mo|2ij|mo
+Neue Forsthütte|ch||||||1se|1yb|mo
+R1-Rast® Schau ins Land|ap|||Seepromenade 1a|15374||1z6|1sm|mo

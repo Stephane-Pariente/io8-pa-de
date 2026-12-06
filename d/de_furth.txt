@@ -1,0 +1,39 @@
+@de_furth|48.4|8.6|de|Fürth
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Holiday Inn Express Fürth|h||149|Rosenstraße 44|90762||8br|ie5|o
+Dormero Hotel Fürth|h|4|118|Königstraße 140|90762||8a1|igo|o
+Evermore|h||46|Nürnberger Straße 54|90762||899|iif|o
+Gasthof Kirchberger|h||22|Sacker Hauptstraße 9|90765||8hx|ily|o
+Ambient Hotel am Europakanal|h||||||8er|i4o|o
+B&B Hotel|h|||Breslauer Straße 2|90766||8cq|i85|o
+Belle Vue|mh|||Theresienstraße 25|90762||8a1|ie1|o
+Candlewood Suites Fürth by IHG|h|||Flugplatzstraße 120|90768||8j8|i8e|o
+Das SP Hotel Fürth|h|||Friedrich-Ebert-Straße 166|90766||8ew|ibq|o
+Europa Hotel garni|h|||Johann-Zumpe-Straße 18|90763||82f|ihc|o
+Excelsior Hotel Nürnberg Fürth|h|||Europaallee 1|90763||83d|iid|o
+Firstclass Event & Hotel|h||||||8fx|i3z|o
+Franken Motel|mo||||||87c|ij8|o
+FÜ Hotel|mo||||||8h4|i9v|o
+Gästehaus|mh|||Am Klosterberg 4a|||1hc|qgg|o
+Hotel Diamond|mh|||Rothenburger Straße 4|90522||802|ieu|o
+Hotel Five Seasons|h||||||86p|ief|o
+Hotel O'Haras Family Lodge|h||||||87r|iic|o
+Hotel Prima Vera Centro|h|||Mathildenstraße 26|90762||8am|iei|o
+Hotel PrimaVera parco|h|||Waldstraße 44|90763||875|ije||1
+Hotel am Stadtpark|h|||Nürnberger Straße 8|90762||89r|igz|o
+Impact Citypension|mh||||||89l|if4|o
+Kloster Furth|h|||Am Klosterberg 1|84095|||||1
+Landgasthof Linden|h|||Linden 8|84095||1dp|qp0||1
+Max Aparthotel|h|||Foerstermühle 2|90762||8c2|idb|o
+Mercure Hotel|h|||Laubenweg 6|90765||8cm|ijm|o
+Pension Central|h||||||8b8|iee|o
+Pension Weschnitzhof|mh|||Weschnitzhof 14|64658||9k3|1ah|o
+Schwarzes Kreuz|h||||||8bd|ifq|o
+Seminar- und Schulungszentrum Kloster Furth|h|||Am Klosterberg 1|84095||1hb|qg7|o
+Stayery|h||||||8al|ig7|o
+Steinacher Hof|h|||Steinacher Hauptstraße 33|90765||8l7|ij0|o
+Werners Hotel|h|||Friedrichstraße 22|90762||89t|ifn|o
+the niu Saddle|h|||Gebhardtstraße 8a|90762||890|ihd|o
+Hôtel (nom non renseigné)|h||8||||8e7|hy6|mo
+Ferienwohnung Rotter|ap||||||8kh|i5y|mo
+Lippacher Hof|ap|||Oberlippach 1|84095||||m|1

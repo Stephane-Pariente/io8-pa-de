@@ -1,0 +1,4 @@
+@de_hohenfurch|47.7|10.7|de|Hohenfurch
+Haus Götz|mh||2|Bräuweg 1|86978||157|1jc|o
+Hotel Negele|h|||Hauptplatz 2|86978||15f|1iq|o
+Ferienwohnung Ida|ap|||Dekan-Schmölz-Straße 3|||17a|1zi|mo

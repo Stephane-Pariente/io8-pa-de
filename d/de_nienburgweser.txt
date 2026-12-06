@@ -1,0 +1,14 @@
+@de_nienburgweser|52.5|9.1|de|Nienburg/Weser
+Altstadt Pension Weserkate|mh|||Lange Straße 1|31582||129|sx|o
+Dat Wählige Rott|h|||Poststraße 2|31582||12j|tr|o
+Familie Schlagowsky|mh|||An den Schrebergärten 6|31582||13l|106|o
+Hotel Ambiente|h|||Heilige-Geist-Straße 4|31582||12a|tl|o
+Hotel am Posthof|h|||Kleine Kirchstraße 1|31582||12i|ts|o
+Hotel zum Kanzler Catering|h||||||12x|tq|o
+Hotel zum Kanzler Gästehaus|h|||Lange Straße 82|31582||138|tq|o
+Hotel zur Sonne|h|||Parkstraße 3|31582||13t|vv|o
+Naturfreundehaus Luise Wyneken|ah|||Luise-Wyneken-Straße 4|31582||10w|ta|o
+Platon|h||||||167|ws|o
+Steinberg|mh|||Fischerstraße 2|31582||12q|so|o
+Waldhotel Krähe|h||||||137|1br|o
+Weserschlösschen|h|3||Mühlenstraße 20|31582||11w|t9|o

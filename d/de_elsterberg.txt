@@ -1,0 +1,5 @@
+@de_elsterberg|50.4|12.0|de|Elsterberg
+Elsternest|mh|||Greizer Straße 27|07985||1o8|1b5|o
+Grüner Baum|h|||Marktplatz 18|07985||1lu|1ap|o
+Im Vogtland|mh|||Cunsdorf 23|07985||1gw|127|o
+Maison d'hôtes (nom non renseigné)|mh|||Moschwitzer Straße 23|07985||1mk|19g|mo

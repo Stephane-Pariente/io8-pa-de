@@ -1,0 +1,18 @@
+@de_ummanz|54.3|13.0|de|Ummanz
+Erlebnis-Bauernhof Kliewe|mh||||||15l|1gu|o
+Haide-Hof|mh|||Haide 15|18569||1cr|15u|o
+Jugendtours-Feriendorf Ummanz|ah|||Haide 19|18569||1cy|1aa|o
+Rügen Ferienhof|mh|||Lieschow 26a|18569||z8|189|o
+Rügen Ferienhof|mh||||||zu|177|o
+Rügen Surfhostel|ah|||Suhrendorf 8|||1ch|14y|o
+Sunset Lounge|ap||2|Am Focker Strom 17|18569||17k|1dz|mo
+Am Focker Strom|ap|||Am Focker Strom 17|18569||17k|1dy|mo
+Chalet (nom non renseigné)|ch||||||16c|1dy|mo
+Ferienappartment AM LEUCHTTURM|ap|||Am Focker Strom 17|18569||17k|1dy|mo
+Ferienappartment MEERZEIT|ap|||Am Focker Strom 17|18569||17k|1dx|mo
+Ferienhaus Gut Rattelvitz|ap|4|||||15x|1o5|mo
+Ferienhäuser|ch||||||196|11f|mo
+Kate am Bodden|ch|||Suhrendorf 9|18569||191|11v|mo
+Reetdachhaus "Kranich"|ch|||Mursewieker Boddenblick 13|18569||16m|1ed|mo
+Reetdachhaus "Sonnenschein"|ch|||Mursewieker Boddenblick 5|18569||16d|1eq|mo
+„Alte Scheune am Focker Strom“|ap||||||17m|1dq|mo

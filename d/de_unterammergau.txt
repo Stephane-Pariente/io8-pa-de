@@ -1,0 +1,4 @@
+@de_unterammergau|47.5|10.9|de|Unterammergau
+Boutique-Hotel LARTOR|h||12|Weiherweg 34-36|||wz|11v|o
+Ferienwohnung Vetten|ap||||||w8|11p|mo
+Ferienwohnungen Wiedl|ap|||Mühlgasse 2|82497||ws|z8|mo

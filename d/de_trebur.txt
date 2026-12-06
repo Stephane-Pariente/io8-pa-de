@@ -1,0 +1,5 @@
+@de_trebur|49.8|8.2|de|Trebur
+Hotel Astheimer Schlösschen|h||10|Hans-Böckler-Straße 6|65468||123|1fk|o
+Feldblick Hotel Garni|h|||Hans-Böckler-Straße 18|65468||11r|1ft|o
+Pension Ewald|mh|||Feldbergstraße 40|65468||zn|1jp|o
+Naturfreundehaus Trebur in der Sandkaute|ch|||Kleine Grabengasse 9|65468||yy|1l0|mo

@@ -1,0 +1,3 @@
+@de_baierbrunn|47.9|11.3|de|Baierbrunn
+Hotel Strobl|h|||Wolfratshauser Straße 54|82065||x2|1ft|o
+Hotel Waldgasthof Buchenhain|h|||Am Klettergarten 7|82065||10a|1j3|o

@@ -1,0 +1,13 @@
+@de_dierazehren|51.0|13.3|de|Diera-Zehren
+Pension Keydel|mh||8||||1rd|11d|o
+Weinbau & Pension 8 Zeilen|h||5|Ringstraße 1a|01665||1q2|yf|o
+"Elbblick"|mh|||Niedermuschützer Straße 10|01665||1ki|sv|o
+Elbklause|h|||Fährgasse 6|01665||1uk|ub|o
+Gasthaus & Pension "Güldene Aue"|h|||Meißner Straße 47|01665||1fe|13s|o
+Jägerheim Löbsal|mh|||Dorfplatz 6|01665||1r6|11a|o
+Pension Lebensart|mh||||||1un|ta|o
+Privatzimmer Tittes|mh|||Winzerweg 3|01665||1qq|z8|o
+Rüstzeitheim|ah||||||1jh|t0|o
+Appartement touristique (nom non renseigné)|ap|||Fährgasse 5|01665||1ui|u9|mo
+Ferienwohnung Fromm|ap|||Zum Forsthaus 13|01665||1oj|yx|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1nr|uf|mo

@@ -1,0 +1,7 @@
+@de_weienberg|51.0|14.5|de|Weißenberg
+Gasthaus Hotel am Bahnhof|mh|||Bahnhofstraße 16|02627||1hw|16g|o
+Pilgerherberge "Santa Martha"|ah||||||1le|ys|o
+Bauernhof Wujanz|ap|||Riegelstraße 8|02627||1hz|rv|mo
+Chalet (nom non renseigné)|ch||||||1jo|11p|mo
+Ferienwohnung Zur Lindenallee|ap|||Särka 8|02627||1dh|11n|mo
+Weichaer Hof|ch|||Hauptstraße 24|02627||1jm|11x|mo

@@ -1,0 +1,6 @@
+@de_wiesenau|52.1|14.4|de|Wiesenau
+Hotel Garni "Bayernstub'n"|mh||||||10g|1h6|o
+Wiesenauer Stübchen|mh||||||106|1h4|o
+Appartement touristique (nom non renseigné)|ap|||Hauptstraße 85a|15295||104|1h6|mo
+Zimmervermietung Krüger|ap||||||10b|1hn|mo
+Zimmervermietung Schüler|ch|||Mühlenstraße 4|||zy|1fv|mo

@@ -1,0 +1,7 @@
+@de_kandel|48.9|8.0|de|Kandel
+Hotel zum Rössel|h|||Bahnhofstraße 9|76870||1ei|1jd|o
+Hotel-Restaurant „Zur Pfalz“|h|||Marktstraße 57|76870||1ez|1ja|o
+Naturfreundehaus Bienwald|ah|||Oberkandeler Teich|76870||19q|1ck|o
+Pfälzer Hof|h|||Saarstraße 149|76870||1co|1cc|o
+Zum Riesen|h||||||1f0|1kj|o
+Avahome|ch|||Hauptstraße 33|76870||1eb|1h5|mo

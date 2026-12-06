@@ -1,0 +1,7 @@
+@de_alfter|50.5|6.8|de|Alfter
+Alanus Gästehaus|h|||Johannishof 1|53347||1sj|1j9|o
+Gästehaus Alfter|mh|||Holzgasse 3|53347||1tv|1mz|o
+Hotel/Gasthaus Zur Krone|h|||Kronenstraße 17|53347||1u4|1mo|o
+Lambertushof|h|||Hauptstraße 238|53347||1hb|1pw|o
+Spargel Weber|h|||Knipsgasse 24|53347||1to|1lt|o
+Hôtel (nom non renseigné)|h|||Knipsgasse 26|53347||1tn|1lv|mo

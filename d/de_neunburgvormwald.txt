@@ -1,0 +1,33 @@
+@de_neunburgvormwald|48.0|11.6|de|Neunburg vorm Wald
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Berggasthof Warberg|h||||||an4|633|o
+Da`Sporrer Hotel & Wirtshaus|h|||Jobplatz 9|92431|||||1
+Der Birkenhof Spa & Genuss Resort|h|5||Hofenstetten 55|92431||abu|53x||1
+Dorrerkeller|mh||||||aey|6as|o
+Ferienhof Heimerlmühle|mh|||Lengfeld 31|92431||adq|5r3|o
+Gasthof Sporrer|h|||Jobplatz 9|92431||aet|616|o
+Heimerlmühle|pe|||Lengfeld 31|92431|||||1
+Katharinenthal|mh||||||apz|64a|o
+Kollerhof, Landgasthof|mh|||Poggersdorf 4|92431||a4x|62a|o
+Landhotel Neunburg|h|||Pfalzgrafenweg 1-3|92431||adb|5ts||1
+Panorama-Hotel am See|h|3||Gütenland 22|92431||aao|6hq||1
+Reitschule Fuchsenhof|pe|||Stettner Weg 1|92431|||||1
+Alte Glasschleife|ap|||Untermurnthal 1-3|92431||||m|1
+Bauernhof Nißl|ap|||Wilbersdorf 3|92431||||m|1
+Camping Haus Seeblick|cp|||Gütenland 16|92431||ab8|6i5|m|1
+Camping Haus Seeblick|cp|||Gütenland 16|92431||ab8|6i5|m|1
+Chalet Seebauer|ap|||Pettendorf 12a|92431||||m|1
+Feriendorf Seeblick|ap|||Gütenland 28|92431||||m|1
+Ferienhaus Mitterauerbach - Altes Mesnerhaus|ap|||Mitterauerbach 11|92431||||m|1
+Ferienhäuser Schneeberger|ap|||Poggersdorf 6|92431||||m|1
+Ferienwohnung Drexlerhof|ap|||Eixendorf 8|92431||||m|1
+Ferienwohnung Elsner|ap|||Spitalstraße 6|92431||||m|1
+Ferienwohnung Fleischmann|ap|||Wenigrötz 6|92431||||m|1
+Ferienwohnung Nothas|ap|||Schlesierstraße 4|92431||||m|1
+Ferienwohnung Scherr|ap|||Katzdorf 11|92431||||m|1
+Ferienwohnungen Mittermurnthal|ap|||Mittermurnthal 1|92431||||m|1
+Haus Hollerbusch|ap|||Thann 1|92431||||m|1
+Hofgut Schwarzachtal|ap|||Am Pfannenstiel 1 - Kröblitz|92431||||m|1
+Kollerhof|ap|||Poggersdorf 4|92431||1am|wt|m|1
+Sorgenfrei|ch||||||arg|5lo|mo
+Übernachten im Stodlwerk|ap|||Scherrstraße 2a|92431||||m|1

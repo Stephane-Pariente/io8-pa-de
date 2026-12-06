@@ -1,0 +1,7 @@
+@de_pilsting|48.5|12.5|de|Pilsting
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Landshuter Hof|mh|||Marktplatz 36|94431||1jz|15v|o
+Motel Isar|h|||Hietzinger Wiesen 1|94431||1ha|1bw||1
+Motel Isar|h|||Hietzinger Wiesen 1a|94431||1ha|1bw||1
+Pilstinger Hof|mh|||Marktplatz 7, 7a|94431||1jj|15t|o
+Motel Isar Bed & Breakfast|x|||Hietzingerwiesen 1a|94431||||m|1

@@ -1,0 +1,82 @@
+@de_augsburg|48.2|10.7|de|Augsburg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Leonardo Hotel Augsburg|h||235|Langenmantelstraße 31|||1de|1en|o
+Hotel Maximilian's|h|5|132|Maximilianstraße 40|86150||19z|1ja|o
+Hotel Augusta|h|3|110|Ludwigstraße 2|86152||1be|1ia|o
+B&B Hotel Augsburg|h||100|Haunstetter Straße 68|86161||14s|1kr|o
+B&B Hotel Augsburg-Nord|h||90|Diedorfer Straße 1|86154||1ju|1e1|o
+QU Hotel Augsburg|h|4|77|Kurt-Schumacher-Straße 6|86165||1d0|1rs|o
+einsmehr|h||73|Alfred-Nobel-Straße 5-7|86156||1f8|14f|o
+Das Hotel am alten Park|h||72|Frölichstraße 17|86150||1an|1fw|o
+Tagungshotel Haus Sankt Ulrich|h||71|Kappelberg 1|86150||18r|1ji|o
+DJH Jugendherberge Augsburg|ah|2|62|Unterer Graben 6|86152||1c1|1k0|o
+Dom Hotel Augsburg|h|3|49|Frauentorstraße 8|86152||1ca|1ir|o
+Hotel Adler Augsburg|h||47|Neuburger Straße 238f|86169||1ji|1ow|o
+Arthotel ANA Style Augsburg|h||40|Bürgermeister-Widmeier-Straße 54-56|86179||vx|1md|o
+Altstadthotel Augsburg|h||33|Kapuzinergasse 6|86150||19h|1jb|o
+Hotel am Rathaus|h|1|31|Am Hinteren Perlachberg 1|86150||1b0|1j9|o
+Maison Viktoria Augsburg|h||28|Viktoriastraße 4|86150||1a8|1g2|o
+Pension Märkl Augsburg|mh||28|Schillstraße 20|86167||1du|1mq|o
+Arthotel Ana Gold|h|3|25|Nanette-Streicher-Straße 4|86199||158|1cy|o
+Hotel Fischertor Augsburg|h||20|Pfärrle 16|86152||1d3|1im|o
+Hotel Villa Arborea|h||20|Gögginger Straße 124|86199||14z|1cw|o
+Pension Linderhof|mh||20|Riedingerstraße 22|86153||1f0|1gw|o
+Henry's Sleeping|ah||15|Friedberger Straße 93|86163||176|1td|o
+Il Gladiatore|h||12|Äußere Uferstraße 49|86154||1fr|1fg|o
+Slamba Hostel|mh||11|Ulmer Straße 34|86154||1ed|1cp|o
+Pension Herrenhäuser Augsburg|mh||4|Herrenhäuser 6|86152||1d1|1hy|o
+Alte Schmiede|mh|||Lützowstraße 30|86167||1ds|1mg|o
+Arthotel ANA Living|h||||||1ae|1jv|o
+Augsburg Apartments|mh|||Auf dem Rain 1|86150||1b4|1jo|o
+B&B Hotel Augsburg-West|h|||Werner-Heisenberg-Straße 11|86156||1fh|15w|o
+Bayerischer Löwe|mh|||Linke Brandstraße 2|86167||1g5|1ny|o
+Berghof|h|||Bergstraße 12|86199||15t|1ct|o
+Betana Group GmbH|h|||Viktoriastraße 4|86150|||||1
+Bio Hotel Bayerischer Wirt|h|3||Neuburger Straße 122|86167||1fw|1oc|o
+Brauerei Gasthof Fuchs|h||||||1cx|zo|o
+Candlewood Suites Augsburg|h|||Regensburger Straße 7|86156||1mc|16z|o
+City Hostel|ah|||Jakoberstraße 39|86152||1b8|1kr|o
+City Hotel - Ost am Kö|h|3||Fuggerstraße 4-6|86150||1ag|1hz|o
+Dede|h||||||1cy|1jj|o
+Elixirion|mh|||Ulmer Straße 218|86156||1e0|165|o
+Garner Hotel Augsburg Nord|h|||Regensburger Straße 7|86156||1m9|176|o
+HOTEL A8 Lukas|h|||Derchinger Straße 149|86165||1hu|1vt|o
+Henry's Sleeping|h|||Judenberg 2|||1aj|1j7|o
+Holiday Inn Express|h|||Nagahama-Allee 77|86153||19w|1mn|o
+Hostel SLEPS|mh|||Unterer Graben 6|86152||1c1|1k2|o
+Hotel Augsburg Goldener Falke|h|||Neuhäuserstraße 10|86154||1em|1cm|o
+Hotel Garni Langemarck|h|2||Familie-Einstein-Straße 36|86156||1d7|187|o
+Hotel Georgsrast|h|||Georgenstraße 31|86152||1cu|1hg|o
+Hotel Jakober Hof|h|||Jakoberstraße 41|86152||1b9|1ks|o
+Hotel Lochbrunner|h|||Karlstraße 15|86150||1b9|1ij|o
+Maxim Suites by Elias Holl|h|||Maximilianstraße 39|86150||1ab|1jc|o
+Nonstop Hostel|ah|||Karlstraße 4|86150||1bd|1iq|o
+Patchworkhotel Alpenhof|h|||Donauwörther Straße 233|86154||1jm|1e5|o
+Pension Alis|mh|||Eppaner Straße 6|86165||1e2|1vg|o
+Pension De Lux|mh||||||1f7|1pd|o
+Pension Lenzhalde|mh|||Thelottstraße 2|86150||18q|1ev|o
+Pension am Gögginger Park|mh|||Butzstraße 14a|||138|1a0|o
+Perani Boarding House|h|||Gögginger Straße 112|86199||15d|1d6|o
+Pilgerunterkunft|ah||||||1b9|1kz|o
+Prime Apartments & Rooms|mh||||||1ho|19u|o
+Rosenstüble|mh|||Humboldtstraße 26|86167||1el|1nd|o
+Rugs Hotel Augsburg|h|||Halderstraße 29|86150||19v|1gd|o
+Schlossgaststätte Wellenburg|mh|||Wellenburg 4|86199||11b|z3|o
+Stadthotel Augsburg|h|2||Gögginger Straße 39|86159||17n|1g5|o
+Sunday Hotel Kongresshalle|h|||Imhofstraße 12|86159||188|1fp|o
+Super 8 by Wyndham Augsburg|h|||Eichleitnerstraße 9|86199||150|1fk|o
+Vienna House Easy by Wyndham Augsburg|h|||Am Technologiezentrum 1|86159||zb|1iv|o
+Wanger-Hof|h|||Vogteistraße 3|86199||vn|191|o
+elaya hotel|ap|||Peter-Dörfler-Straße 34|86199||152|1ff|o
+ibis Augsburg Hauptbahnhof|h|||Halderstraße 25|86150||19u|1gr|o
+ibis Augsburg Königsplatz|h|||Hermanstraße 25|86150||194|1hg|o
+ibis budget Augsburg City|h|||Holzbachstraße 2a|86152||1bf|1dd|o
+rwa ug|ah|||Vogelmauer 19|86152||1ag|1l7|o
+Altstadt Appartements|ap||||||1bq|1k0|mo
+City Apartment|ap|||Im Anger 4|86157||19m|1ca|mo
+Haus|ap||||||1hn|1tp|mo
+Hôtel (nom non renseigné)|h|||Gögginger Straße 112|86199||15e|1d6|mo
+Hôtel (nom non renseigné)|h|||Derchinger Straße 147|86165||1hs|1vp|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1dw|1gy|mo
+Max & Moritz Apartments|ap||||||1d2|160|mo
+Zum Halben Ritter|ap|||Uhlandstraße 48|86157||17y|1ay|mo

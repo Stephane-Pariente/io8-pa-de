@@ -1,0 +1,6 @@
+@de_grobeeren|52.2|13.2|de|Großbeeren
+KomfortHotel Großbeeren|h|||Berliner Straße 121|14979||1ae|w7|o
+Motel Birkenhain|mo|||Ruhlsdorfer Weg 20-22|14979||1ey|vv|o
+Pension Zur Kornkammer|mh|||Parkallee 1 a|14979||1an|ve|o
+Ringhotel Großbeeren|h|3|||||16n|tx|o
+Hôtel (nom non renseigné)|h|||Birkenhainer Ring 25a|14979||1f5|vd|mo

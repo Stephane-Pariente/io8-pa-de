@@ -1,0 +1,19 @@
+@de_pocking|47.8|11.2|de|Pocking
+DJH Jugendherberge Possenhofen|ah|3|33|Kurt-Stieler-Straße 18|82343||18m|vg|o
+Beau Castel Schloß Schönburg|h|||Schönburg 1|94060||4ib|fyu|o
+Hilde Menzel|mh|||Haidzinger Straße 5|94060||4l5|gb8|o
+Hotel Villa Sisi|h||||||1a7|ss|o
+La Villa|h|||Ferdinand-von-Miller-Straße 41|82343||1c5|z8|o
+Pension Sedlmeier|mh|||Kurt-Stieler-Straße 3|82343||18b|uc|o
+Pflieger|h|||Simbacher Straße 21|94060||4mh|gah|o
+Pockinger Hof|h|||Klosterstraße 13|94060||4nh|ga6|o
+Sternenhof Ferienappartements|h|||Haid 6|94060||4hx|g82|o
+Appartementhaus Aloisius|ch|||Pfaffing 11|94060||4id|gin|mo
+Appartementhaus Resch|ch||||||4hx|gi3|mo
+Appartementhaus Schmid|ch|||Pfaffing 3|94060||4ho|ght|mo
+Gästehaus Krautwurm|ch||||||4kd|gh0|mo
+Haus Zwicklbauer|ch|||Wolfinger Straße 38|94060||4m1|gcu|mo
+LakeStarnberg Apartments|ap||||||19s|t4|mo
+Pension Lauberhof|ch||||||4kg|ggw|mo
+Pension Roßmeier|ch|||Wollham 3|94060||4j7|geo|mo
+Seeweg 15|ch|||Seeweg 15|82343||16v|ur|mo

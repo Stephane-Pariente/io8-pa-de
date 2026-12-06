@@ -1,0 +1,4 @@
+@de_fremdingen|48.8|10.3|de|Fremdingen
+Exerzitienhaus Sankt Ulrich|h|||St.-Ulrich-Straße 4|86742||19g|1k6|o
+Gästehaus Waldeck|mh||||||1ak|11m|o
+Landhotel Waldeck|h|||12|86742||1ai|11q|o

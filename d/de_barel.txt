@@ -1,0 +1,17 @@
+@de_barel|53.0|7.6|de|Barßel
+Hotel-Pension "Am Walde"|h||11|Am Walde 1|26676||17p|19k|o
+Gasthaus Block|h|||Dorfstraße 33|26676||x8|1p1|o
+Hotel & Restaurant Ummen|h|||Friesoyther Straße 2|26676||19x|151|o
+Hotel Ummen|h||||||19x|151|o
+Hotel Zum weißen Roß|h|||Lange Straße 3|26676||1b7|139|o
+Hotel-Landgasthof Herzog|h|||Carolinenhofstraße 10|26676||1bn|1gz|o
+Ferienhof Kleemann|ap||1|Schleusenstraße 125a|26676||uo|19j|mo
+Hôtel (nom non renseigné)|h||1||||x7|1p0|mo
+Chalet (nom non renseigné)|ch|||Am Fuhrenkamp|26676||zd|1km|mo
+Chalet (nom non renseigné)|ch|||Am Fuhrenkamp 61|26676||yw|1l0|mo
+Chalet (nom non renseigné)|ch|||Am Fuhrenkamp|26676||z8|1lb|mo
+Erlebnishof Reekenfeld|ap|||Schleusenstraße 134|26676||tr|1bl|mo
+Haus Libelle|ch|||Am Fuhrenkamp 57|26676||z4|1l6|mo
+Haus Seerose|ch|||Am Fuhrenkamp 53|26676||z5|1la|mo
+Lüttje Fehnhus|ch|||Graf-Luckner-Straße 1|26676||166|vu|mo
+Seeperle|ch|||Am Fuhrenkamp 47|26676||za|1l9|mo

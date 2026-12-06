@@ -1,0 +1,3 @@
+@de_wahnwegen|49.3|7.2|de|Wahnwegen
+Dockweiler|ch|||Im Weidling 4|66909||1fz|1bq|mo
+Rolandseck|ch|||Hauptstraße 42|66909||1fc|1cu|mo

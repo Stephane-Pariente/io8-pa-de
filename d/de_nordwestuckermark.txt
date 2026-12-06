@@ -1,0 +1,15 @@
+@de_nordwestuckermark|53.1|13.4|de|Nordwestuckermark
+Die kleine Acht|mh|||Wolterberger Weg 8|17291||15b|2tt|o
+Ferienwohnungen Dollshof|mh|||Dollshof 1|17291||17u|378|o
+Gutshof Kraatz|mh|||Schloßstraße 7|17291||28n|222|o
+Hof Kokurin|h|||Dorfstraße 32|17291||1mi|24s|o
+Pension Gärtnerinnenhaus|mh||||||248|126|o
+Schloss Kröchlendorff|h|||Oskar-von-Arnim-Straße 1|17291||1c9|28x|o
+Sternhagen Gut|mh|||Am Gut 6|17291||10p|31j|o
+Vierseitenhof Weggun|mh|||Müllergang 7|17291||1qy|1c9|o
+Zur alten Molkerei|mh|||Bahnhofsweg 9|17291||28w|1ht|o
+Das Schnitterhaus|ch|||Seestraße 36|||1cb|2qb|mo
+Fiebigershof|ch|||Am Wahrensee 5B|17291||240|174|mo
+Freizeitheim Sternhagen|ch|||Am Dorfplatz 6|17291||13j|33s|mo
+Sankt Unterholz|ch|||Alleestraße 4|17291||270|20u|mo
+Wassermühle|ch|||Mühlenberg 12|17291||1hx|2h6|mo

@@ -1,0 +1,32 @@
+@de_hamm|51.4|7.6|de|Hamm
+Mercure|h|4|142|Neue Bahnhofstraße 3|59065||25f|1nd|o
+Casino Hotel|h||34|Münsterstraße 40|59065||28v|1m9|o
+Kortenbrucks Gästehof|mo||3|Beiseystraße 9|59077||1zl|153|o
+22|h|||Caldenhofer Weg 21|59065||250|1qv|o
+Alte Mark|h|||Alte Soester Straße 28|59071||26o|1ya|o
+B&B Hotel Hamm|h|||Willy-Brandt-Platz 5|59065||255|1m8|o
+Bike & Bed|ah||||||2cb|282|o
+Bootshaus|h|||Fährstraße 7|59073||29n|1ui|o
+Gut Kump - Gastronomie und Hotel|h|||Kumper Landstraße 5|59069||1i0|1x2|o
+Hammer Brunnen|h||||||28m|1xm|o
+Haus Keitmann -Gästezimmer-|h||||||1qd|vr|o
+Hostel by Geronimo|h|||Caldenhofer Weg 27|||253|1qs|o
+Hotel Breuer|h|||Ostenallee 95|59071||28g|1wv|o
+Hotel Dietrich|h|2||Münsterstraße 16|59065||289|1md|o
+Hotel Grüner Baum|h||||||1ry|1za|o
+Hotel Lutz|h|||Werler Straße 249|59063||20o|1tb|o
+Hotel Ostermann|h||||||2do|2gs|o
+Hotel Pension Alt Gutenberg|h||||||26k|1q3|o
+Hotel Rhynern-Nord|mo|||Ostendorfstraße 62|59069||1sj|249|o
+Hotel Selbachpark|h|||Selbachpark 2-3|59077||1sq|10b|o
+Hotel Stadt Hamm|h|4||Südstraße 9|59065||25u|1oz|o
+Hotel zu Freunden|h|||Dortmunder Straße 301|59077||1zw|si|o
+Jugendgästehaus Sylverberg|ah|||Ostenallee 101|59071||294|1x3|o
+Park Hotel|h|||Hammer Straße 237|59075||28k|1cy|o
+Pier 9 Tiny House Hotel|ch||||||27m|1q7|o
+Westenschützenhof|h|||Wilhelmstraße 150|59067||22c|1hd|o
+Ferienwohnung am Maximilianpark Hamm|ap||4|Braamer Straße 105|59071||26r|296|mo
+Apartment Sparding|ap|||Am Bach 9|59069||1tx|1ww|mo
+Ferienwohnung Alte Mühle|ap||||||28y|2n5|mo
+Motorradhütte/Treff|ch||||||2ii|1fr|mo
+blerti hamm|ap||||||2f0|1rg|mo

@@ -1,0 +1,6 @@
+@de_kempten|0|0|de|Kempten
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Restaurant Waldhorn|h||70|Steufzgen 80|87435|||||1
+Boutique-Hotel Bayerischer Hof Kempten|x||50|Füssener Straße 96|87437|||||1
+Allgäuer Integrationsbetrieb - Hotel- gGmbH Allgäu ART Hotel|h|||Alpenstr. 9|87435|||||1
+Alpenwolke Kempten|x||9|Rathausstraße 4/6|87435||||m|1

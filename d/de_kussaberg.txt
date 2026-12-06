@@ -1,0 +1,7 @@
+@de_kussaberg|47.5|8.1|de|Küssaberg
+Gasthaus Rebstock|h||||||xd|28e|o
+Gasthof Hirschen|h|||Klettgaustraße 17|79790||t0|1wp|o
+Gasthof Küssaburg|h|||Schloßbergstraße 6|79790||s6|1zw|o
+Pension Krauß|mh||||||uq|1h8|o
+Ferienwohnung Fam. Tavares|ap||3|Soolweg 16|79790||va|1ho|mo
+Spitzenberger|ch|||Schloßbergstraße 8|79790||sf|1ze|mo

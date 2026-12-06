@@ -1,0 +1,14 @@
+@de_bietigheimbissingen|48.8|8.9|de|Bietigheim-Bissingen
+Reinhardts Hotel|h||21|Farbstraße 9|74321||185|1qk|o
+Soleïado|h||10|Hauptstraße 56|74321||18c|1qf|o
+Kyras Altstadt-Häusle|mh||1||||18i|1qm|o
+Dobler Green|ah|||Großingersheimer Straße 11|74321||18d|1sz|o
+Eberhards am Wasser|h|||Holzgartenstraße 31|74321||17l|1rr|o
+Enztal Garni|h|||Bahnhofstraße 143|74321||14r|1ru|o
+Funk|h||||||15s|1tn|o
+Hotel Krone|h|||Bahnhofstraße 2|74321||14t|1jf|o
+Hotel Litz / Flößerstube|h|||Bahnhofstraße 9/2|74321||14x|1jx|o
+Otterbach|h|||Bahnhofstraße 153|74321||14v|1s9|o
+Parkhotel|h|||Freiberger Straße 71|74321||14y|1xp|o
+Rose|h|1|||||18p|1rn|o
+Naturfreundehaus Hirschberg|ch|||Hirschbergweg 2|74321||1d1|1vf|mo

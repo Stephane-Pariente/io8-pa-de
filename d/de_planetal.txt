@@ -1,0 +1,4 @@
+@de_planetal|51.9|12.5|de|Planetal
+Haus Fläming (ehem. Landhotel Dahnsdorf)|mh|||Hauptstraße 9|14806||1k3|1al|o
+Ferienwohnungen im 4-Seiten-Hof|ap|||Hauptstraße 33|14806||1jt|1aw|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1j9|1fl|mo

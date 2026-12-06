@@ -1,0 +1,5 @@
+@de_diepholz|52.5|8.2|de|Diepholz
+Diepholzer Boardinghouse|mh||7|Grafenstraße 16|49356||ua|1dl|o
+Hotel + Restaurant Strangmeyer|h|||Römlingstraße 2|49356||uf|1d5|o
+Hotel - Restaurant Zum Jagdhorn|h|||Heeder Dorfstraße 10|49356||xt|1es|o
+Villa Prinzhorn|h|||Prinzhornstraße 11|49356||ti|1c6|o

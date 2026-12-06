@@ -1,0 +1,12 @@
+@de_kerken|51.3|6.2|de|Kerken
+Gast- und Weinhaus Zwiebelturm|mh|||Webermarkt 4|47647||17b|1ci|o
+Hotel Haus Thoeren|h|||Marktstraße 14-16|47647||12h|1o2|o
+Hotel Landgasthaus Wolters|h|||Sevelener Straße 15|47647||17m|1cw|o
+Hotel Restaurant Haus Thoeren|h|3||Marktstraße 14-16|47647||12h|1o2|o
+Jugendheim Quelle|ah|||Dennemarkstraße 7|47647||172|1c3|o
+Lebens- und Veranstaltungsort "Hilshof"|mh|||Winternam 132|47647||1be|136|o
+C & T Apartments|ap|||Bruchstraße 21|47647||120|1ny|mo
+Ferienwohnung "Kleinmanns"|ap|||Friedrichstraße 17|47647||13b|1pq|mo
+Ferienwohnungen "Angenvoort"|ap|||Hochstraße 36a|47647||12g|1p3|mo
+Ferienwohnungen „Hamanshof“|ap|||Winternam 44|47647||198|18a|mo
+Landarpartments Smitmans|ap|||Am Berkmansgraben 19|47647||1g7|13f|mo

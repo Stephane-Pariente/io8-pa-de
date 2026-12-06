@@ -1,0 +1,8 @@
+@de_teisnach|48.9|12.9|de|Teisnach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus Pension "Zum Regenhang"|pe|||Sohl 6|94244|||||1
+Hotel Oswald|h|4||Am Platzl 2|94244||vi|103|o
+Landromantik Wellnesshotel Oswald|h|||Kaikenried / Am Platzl 2|94244|||||1
+Ernstl Hof|ch||||||un|zv|mo
+Ernstlhof|ap|||Kaikenried/Regener Str. 13a|94244||us|zy|m|1
+Muskelkater Appartements|ap|||Regenerstraße 3|94244||||m|1

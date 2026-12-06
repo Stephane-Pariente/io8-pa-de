@@ -1,0 +1,10 @@
+@de_beelitz|52.0|12.7|de|Beelitz
+Hotel Stadt Beelitz|h||22|Berliner Straße 195|14547||1t1|257|o
+Landgasthof Rieben|mh||3|Riebener Dorfstraße 9|14547||1h1|2mh|o
+Jakobs-Landmotel|mo|||Schäpe|14547||1mi|1io|o
+Landhotel Gustav|h|||Paracelsusring 2|14547||227|1pj|o
+Pension Pauline|h|||Nürnbergstraße 36-37|14547||1t7|23o|o
+Pension Waldhaus|mh|||Elsholzer Dorfstraße 61|14547||1k4|20p|o
+Pension „Am Mühlenberg“|mh|||Kietz 30a|14547||1wg|2ho|o
+Zur alten Schule|h|||Trebbiner Straße 85|14547||1nx|2ud|o
+2B-Ranch|ap||1|Reesdorfer Dorfstraße 19|14547||1p0|1pu|mo

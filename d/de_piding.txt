@@ -1,0 +1,9 @@
+@de_piding|47.6|12.8|de|Piding
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hey Lou Hotel Piding|h|||Lattenbergstraße 9|83451||19s|t6|o
+Hotel Gasthof Neubichler Alm|h|||Neubichl 5 / Kleinhögl|83451|||||1
+Fagerer|ch||||||1hi|sn|mo
+Ferienwohnung Angerer|ap|||Mauthauser Straße 32|83451||17q|s9|mo
+Fuchsbauernhof|ch||||||1ha|su|mo
+Hôtel (nom non renseigné)|h|||Gaisbergstraße 9|83451||18q|sc|mo
+Kochhof|ch|||Högler Straße 60|83451||1he|sa|mo

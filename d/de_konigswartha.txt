@@ -1,0 +1,5 @@
+@de_konigswartha|51.2|14.2|de|Königswartha
+Teichidyll|mh||3|Milkeler Straße 47|02699||so|1o3|o
+Heidehof – Hotel garni|h|||Hermsdorfer Straße 32|02699||vi|118|o
+Pension-Gaststätte Müllerhof|mh|||Am Erlenbach 6|02699||tz|16l|o
+Ferienwohnung Bolz|ap|||Schwalbenweg 22|02699||zw|13n|mo

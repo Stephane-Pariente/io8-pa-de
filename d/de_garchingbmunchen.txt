@@ -1,0 +1,5 @@
+@de_garchingbmunchen|48.1|11.5|de|Garching b. München
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Jagerhof Hotel Restaurant Biergarten|h|||Schleißheimerstr. 83|85748|||||1
+Park Residence|h|||Blütenstraße 20|85748||13q|14n|o
+Soulmade|h|||Mühlfeldweg 46|85748||144|171|o

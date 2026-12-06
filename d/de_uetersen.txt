@@ -1,0 +1,6 @@
+@de_uetersen|53.5|9.5|de|Uetersen
+Hotel am Rathaus|h|||Am Markt 7|25436||1f2|1a1|o
+Mühlenpark|h|||Mühlenstraße 49|25436||1fy|16g|o
+Parkhotel Rosarium|h|||Berliner Straße 10|25436||1f8|1b7|o
+Restaurant Parkhotel Rosarium|h|||Berliner Straße 10|||1f6|1b8|o
+Tapas|h||||||1ed|1c2|o

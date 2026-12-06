@@ -1,0 +1,10 @@
+@de_gutachschwarzwaldbahn|48.1|8.0|de|Gutach (Schwarzwaldbahn)
+Gasthaus zum Hirsch|mh|||Hirschgasse 2|77793||1ev|1hw|o
+Gästehaus Nickel|mh|||Sulzbachweg 18|77793||15q|1lt|o
+Joklisbauernhof|mh||||||16d|1nn|o
+Pension Gutacher Rössle|mh||||||10u|1o0|o
+Ebersbauernhof|ap||||||10x|1oo|mo
+Jungbauernhof|ap||||||14h|1o2|mo
+Maison d'hôtes (nom non renseigné)|mh|||Vor dem Herrenbach 6|77793||19m|1k2|mo
+Nockenhof|ap||||||1bf|1b6|mo
+Scheune Anni|ch||||||17f|1nd|mo

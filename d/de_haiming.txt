@@ -1,0 +1,4 @@
+@de_haiming|48.1|12.7|de|Haiming
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Bonimeier|pe|3||Kirchplatz 3|84533||134|1d9||1
+Maison d'hôtes (nom non renseigné)|mh||||||134|1dc|mo

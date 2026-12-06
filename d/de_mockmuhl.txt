@@ -1,0 +1,8 @@
+@de_mockmuhl|49.1|9.2|de|Möckmühl
+Hotel Alte Post|h|||Bahnhofstraße 26|74219||1pl|17z|o
+Hotel Brandhölzle|h|||Brandhölzleshof 1/2|74219||1mv|1bo|o
+Kleine Radlerherberge|ah||||||1pw|18k|o
+Württemberger Hof|h|||Bahnhofstraße 11|74219||1pt|180|o
+Zum Bären|mh|||Hauptstraße 16|74219||1q0|18r|o
+Ferienhof Carle|ap|||Plankenhof 1|74219||1iu|xj|mo
+Hôtel (nom non renseigné)|h|||Untere Gasse 1|74219||1pz|18e|mo

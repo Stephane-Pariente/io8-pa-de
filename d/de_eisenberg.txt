@@ -1,0 +1,24 @@
+@de_eisenberg|47.5|10.4|de|Eisenberg
+Burghotel Bären|h|||Dorfstraße 4|87637||sq|1g9|o
+DJH Jugendherberge "Froschmühle" Eisenberg|ah|||Mühltal 5|07607||qm0|bg6|o
+Grillrestaurant und Pension Pfeffermühle|mh|||Pröbstenerstraße 5|87637||v7|1ke|o
+Gästehaus Nigg|mh||||||uk|1l4|o
+Gästehaus Stöger|mh||||||sy|1gq|o
+Hotel Christine|h|||Kirchplatz 4|87637||uo|1n9|o
+Hotel und Gästehaus Mohrenbrunnen|h|||Markt 8|07607||qrh|bm2|o
+Landhaus Wagner|mh||||||ta|1fe|o
+Landhotel Gockelwirt|h|||Pröbstenerstraße 23|87637||v7|1lf|o
+Pension Kösselhof|mh||||||t3|1fh|o
+Pfarrmühle|h|||Mühltal 4|07607||qme|bh8|o
+Trendtino|h|||Steinweg 8|07607||qre|blx|o
+Walkmühle|h|||Mühltal 3|07607||qmq|bj1|o
+Werk 6 Zimmervermietung|mh||||||qs1|bja|o
+le petit|mh|||Ludwig-Jahn-Straße 6a|07607||qql|bit|o
+my CITY HOTEL|h|||Wiesenstraße 4a|07607||qrz|bj2|o
+Auberge de jeunesse (nom non renseigné)|ah||||||qlz|bgb|mo
+Ferienhaus Dopfer|ap||||||vp|1me|mo
+Ferienhof Hitzelberger|ap||||||sy|1st|mo
+Ferienhof Kössel|ap||||||sw|1fx|mo
+Ferienhof Uhlemayr|ap||||||yn|1fn|mo
+Haus Stapf|ap||||||tn|1fc|mo
+Magnushof in Eisenberg|ap|||51|87637||rx|1rj|mo

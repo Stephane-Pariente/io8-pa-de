@@ -1,0 +1,4 @@
+@de_speichersdorf|49.7|11.6|de|Speichersdorf
+Jugendstätte Haidenaab|ah||||||1fi|1qi|o
+Landgasthof Imhof|mh|||Kemnather Straße 18|95469||1d7|1fq|o
+Valentin-Kuhbandner-Jugendheim|ch|||Goethestraße 16|95469||1bt|1ea|mo

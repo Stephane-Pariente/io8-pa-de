@@ -1,0 +1,4 @@
+@de_busdorf|54.3|9.4|de|Busdorf
+Roatel|mo||12|Thorshammer 1a|24866||1dl|13w|o
+Ferienwohnung Am Runenstein 7|ap|||Am Runenstein 7|24866||1fp|156|mo
+Hexenhäuschen|ap|||Plettenberg 9a|||1dz|1f8|mo

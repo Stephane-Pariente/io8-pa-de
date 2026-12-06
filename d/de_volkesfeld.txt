@@ -1,0 +1,3 @@
+@de_volkesfeld|50.2|7.0|de|Volkesfeld
+Hotel Forsthaus|h|||Nettestraße 12|56745||1f6|15b|o
+Ferien am Äppelsberg|ch|||Bergstraße 24|56745||1hh|16b|mo

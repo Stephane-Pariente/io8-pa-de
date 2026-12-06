@@ -1,0 +1,4 @@
+@de_neuenhagenbeiberlin|52.4|13.5|de|Neuenhagen bei Berlin
+Hotel Lindenstraße|h|||Lindenstraße 73;75|15366||10r|1ax|o
+IB-Gästehaus|h|||Wolterstraße 6|15366||xt|1jm|o
+Il Castello|h|||Rudolf-Breitscheid-Allee 109|15366||xv|1d0|o

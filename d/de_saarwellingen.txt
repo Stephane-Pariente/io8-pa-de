@@ -1,0 +1,4 @@
+@de_saarwellingen|49.2|6.6|de|Saarwellingen
+Hotel Maurer|h|3|30|Schloßstraße 58|66793||16f|1mn|o
+Kitz Alm|h|||Werner-von-Siemens-Straße 26|66793||17d|1ge|o
+Waldstube|h|||Neuer Kirchplatz 8|66793||1a1|1iy|o

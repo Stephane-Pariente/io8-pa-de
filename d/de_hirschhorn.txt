@@ -1,0 +1,7 @@
+@de_hirschhorn|49.3|8.7|de|Hirschhorn
+Restaurant Pension Poseidon|mh||6||||14y|1j8|o
+Baumhauscamp|mh||||||11g|1b7|o
+Haus Panorama|mh|||Schießbuckel 8|69434||14k|1i1|o
+Pension Burgblick|mh|||Zur Schönen Aussicht 3|69434||14v|1ka|o
+Zur Burg Hirschhorn|mh||||||14s|1ir|o
+Hirsch|ap||||||14r|1j1|mo

@@ -1,0 +1,4 @@
+@de_eppertshausen|49.8|8.7|de|Eppertshausen
+Boarding House Rhein Main|mh|||Babenhäuser Straße 39|64859||155|1a4|o
+Hotel Garni am Rotkäppenwald|h|||Jahnstraße 20|64859||13r|13o|o
+Hotel Restaurant Krone|h|||Dieburger Straße 1|64859||140|15e|o

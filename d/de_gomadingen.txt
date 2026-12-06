@@ -1,0 +1,12 @@
+@de_gomadingen|48.2|9.2|de|Gomadingen
+Restaurant & Landhotel Winter|h||22|Ziegelbergstraße 24|72532||1jz|19z|o
+Hotel Gasthof zum Lamm|h|3|10||||1jg|1h2|o
+Großes Haus|ah||||||17r|209|o
+Kleines Haus|ah||||||17r|206|o
+Landgasthof zum Hirsch|h||||||1bw|1ps|o
+Wanderheim Sternberg|ah||||||1hq|1dv|o
+Alb Lodge|ap||6||||1io|1h7|mo
+Ferien Haus Toni|ch||||||15y|1sc|mo
+Ferienhaus Harter|ch|||Oberdorfstraße 44|72532||1bw|1qy|mo
+Ferienhaus Schlemmenbühl|ch|||Schelmenbühl 20|72532||1dy|1q6|mo
+Haus Elke|ap|||Schelmenbühl 32|72532||1e2|1qp|mo

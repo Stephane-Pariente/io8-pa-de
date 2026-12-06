@@ -1,0 +1,9 @@
+@de_badwunnenberg|51.3|8.5|de|Bad Wünnenberg
+Gasthof Erftemeier|mh|||Fürstenberger Straße 13|33181||21g|1r0|o
+Haarener Hof|h|||Paderborner Straße 7|33181||22b|1r6|o
+Landgasthof Kaiser|h|||Hauptstraße 42|33181||1oz|16i|o
+Parkhotel "Essen + Trinken am Park"|h|||Hoppenberg 2|33181||1np|1ju|o
+Schloßhotel Sophia|h|||Roter Landweg 3|33181||1a2|1ni|o
+Tannenhof|h|||Tannenweg 14|33181||1ou|1ky|o
+Fewo App. Maria Backhaus|ap|||In den Erlen 8|33181||1ow|1k1|mo
+Villa Waldrand|ap|||Zur Glashütte 30|33181||1ai|1nu|mo

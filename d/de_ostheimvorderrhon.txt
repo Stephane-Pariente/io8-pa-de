@@ -1,0 +1,10 @@
+@de_ostheimvorderrhon|50.3|10.1|de|Ostheim vor der Rhön
+"Alte Schmiede"|mh||||||17q|10j|o
+Landhotel Rhönblick|h|||Kleiner Burgweg 10|97645||19p|10q|o
+Reiterhof am Waldrand|mh|||Willmarser Straße 30|||1de|18l|o
+Ferienhof Seibert|ap|||Sophienstraße 26|97645||188|z2|mo
+Ferienwohnung Schlott|ap||||||197|xp|mo
+Ferienwohnung Sophia|ap||||||16p|yn|mo
+Ferienwohnungen - Wirthwein|ap||||||174|z3|mo
+Haus Gabi|ap||||||19c|zw|mo
+Schmidts Ferienhof|ap|||Grundweg 4|97645||16k|xq|mo

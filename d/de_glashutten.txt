@@ -1,0 +1,5 @@
+@de_glashutten|50.1|8.3|de|Glashütten
+Collegium Glashütten|h||127|Wüstemser Straße 2|||13x|sn|o
+Panorama-Hotel Garni|h|3|28|Limburger Straße 17|61479||w7|sf|o
+Hotel-Restaurant Glashüttener Hof|h||9|Limburger Straße 86|61479||xn|ti|o
+Hotel-Restaurant Glashütten|h|||Limburger Straße 53|61479||x7|sx|o

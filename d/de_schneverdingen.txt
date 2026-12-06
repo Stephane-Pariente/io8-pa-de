@@ -1,0 +1,81 @@
+@de_schneverdingen|52.9|9.5|de|Schneverdingen
+Hotel Camp Reinsehlen|h|4|91|Camp Reinsehlen 1|29640||1x1|2fk|o
+Gasthaus Der Schnuckenhof|mh|||Wesseloher Straße 44a|29640||26q|1xw|o
+Gasthaus Rieke|mh|||Lauenbrücker Straße 3|29640||1um|1iq|o
+Gästehaus|mh||||||1wj|2gb|o
+Heberer Hof|mh|||Hamburger Straße 4|29640||1ea|2sw|o
+Hotel Haus Hubertus|h|||Hansahlener Dorfstraße 17a|29640||1rp|27a|o
+Hotel Heidetraum|mh|||Heinrich-Wahls-Straße 14|29640||1ov|25a|o
+Hotel Hof Barrl|h|||1|29640||1yk|2o3|o
+Hotel Hof Tütsberg|h|||Hof Tütsberg|29640||1n3|37i|o
+Hotel Schäferhus|h|||Heberer Straße 100|29640||1ks|2gw|o
+Landgasthaus Wesseloh Zum Müden|h|||Wesseloher Straße 29|29640||27c|1ww|o
+Landhaus Höpen|h|4||Höpener Weg 13|29640||1sw|29r|o
+Landhotel Ehlers|h|||Birkenhain 10|29640||1nb|1kt|o
+Landhotel Schnuck|h|4||Osterwaldweg 55|29640||1og|2da|o
+Lilie-Inn|mh|||Berkingstraße 6|29640||1oo|28m|o
+Meine kleine Pension|mh|||An der Schule 5|29640||1w4|20z|o
+Pension Blumen-Villa|mh|||Zahrenser Weg 23|29640||1nu|25b|o
+Pension Eichenhof|mh|||Gallhorner Weg 9|29640||1js|29o|o
+Pension Heidschnucke|mh|||Mittelweg 3|29640||1nk|29v|o
+Pension Holsten Ramakershof|mh|||Wintermoorer Straße 8|29640||24w|29p|o
+Pension Höpen Idyll|mh|||Höpen 3|29640||1t0|2a3|o
+Pension Ingrid|mh|||Fritz-Reuter-Straße 5|29640||1ob|2bj|o
+Pension Schröder|mh|||Freudenthalstraße 6|29640||1n0|2c3|o
+Pension Südpark|mh|||Südstraße 3|29640||1nn|27t|o
+Villa SVD|h|||Harburger Straße 10|29640||1ou|28j|o
+Waldpädagogikzentrum Lüneburger Heide|ah|||Behringer Straße 113|29640||25w|2uz|o
+Ferienwohung am Pietzmoor|ap||2|Brockmann-Meyerhof-Straße 46|29640||1li|2es|mo
+Appartement touristique (nom non renseigné)|ap|||Lünzener Straße 16|29640||1nj|1fj|mo
+Appartement touristique (nom non renseigné)|ap|||Höpener Weg 1|29640||1sf|28o|mo
+Davidshof Ferienwohnung|ap|||Lauenbrücker Straße 5|29640||1uo|1ii|mo
+Ennenhof Ferienwohnung|ap|||Langeloher Straße 45|29640||18y|27d|mo
+Feriendorf Schneverdingen|ch|||Heberer Straße 100|29640||1kl|2g8|mo
+Ferienhaus Claudia|ch|||Am Jordan 1|29640||1qw|274|mo
+Ferienhof Lührs|ch|||Wintermoorer Straße 32|29640||23g|2ev|mo
+Ferienhof Scholbe|ch|||Reinsehlener Weg 23|29640||1xc|24h|mo
+Ferienhof Tödter|ch|||Maatheide 5|29640||28k|1sc|mo
+Ferienwohnung|ap|||Hillern 5|29640||175|2rm|mo
+Ferienwohnung|ap|||Timmerloher Weg 17|29640||1c1|2zo|mo
+Ferienwohnung|ap|||Lindenstraße 15|29640||1bq|2q4|mo
+Ferienwohnung|ap|||Scharrler Straße 2|29640||1ef|2t0|mo
+Ferienwohnung|ap||||||1sh|1iv|mo
+Ferienwohnung|ap|||Seekamp 52|29640||1ru|24i|mo
+Ferienwohnung|ap|||Höpener Weg 7|29640||1so|29e|mo
+Ferienwohnung|ap|||Heberer Straße 35|29640||1md|2da|mo
+Ferienwohnung|ap|||Osterheide 46|29640||1mt|2ef|mo
+Ferienwohnung|ap|||Rudolf-Kinau-Straße 31|29640||1n1|2dl|mo
+Ferienwohnung|ap|||Bockheberer Weg 11|29640||1nr|2bv|mo
+Ferienwohnung|ap|||Freudenthalstraße 29a|29640||1nn|2cp|mo
+Ferienwohnung|ap|||Osterwaldweg 56|29640||1o9|2dc|mo
+Ferienwohnung|ap|||Agnes-Miegel-Weg 8|29640||1nn|2eh|mo
+Ferienwohnung|ap|||Auf dem Horn 18|29640||1kh|2cg|mo
+Ferienwohnung|ap|||Brockmann-Meyerhof-Straße 38|29640||1ll|2ef|mo
+Ferienwohnung|ap|||Schnuckenweide 8|29640||1kh|2d6|mo
+Ferienwohnung Am Jordan|ap|||Am Jordan 25b|29640||1qc|260|mo
+Ferienwohnung Bremer|ap|||Gallhorner Weg 16|29640||1jl|29v|mo
+Ferienwohnung Familie Winkelmann|ap|||Fuchspass 4|29640||1ta|252|mo
+Ferienwohnung Forsthaus Scharrl|ap||||||1g2|34w|mo
+Ferienwohnung Hagemann|ap|||Feldstraße 41|29640||1q7|278|mo
+Ferienwohnung Heidekate|ap|||Weststraße 11|29640||1of|26m|mo
+Ferienwohnung Heideweg|ap|||Heideweg 24|29640||1ku|2dr|mo
+Ferienwohnung Hof Brockmann|ap|||Laubstraße 11|29640||27m|1ws|mo
+Ferienwohnung Hof Gevers|ap|||Laubstraße 27|29640||27r|1wt|mo
+Ferienwohnung Runge|ap|||Föhrengrund 7|29640||1mp|2dj|mo
+Ferienwohnung Worthmanns Hof|ap|||Otterer Mühlenweg 13|29640||28f|1rm|mo
+Ferienwohnung Wulfshof|ap|||Hauptstraße 26|29640||1x0|1zo|mo
+Ferienwohnung von Fintel|ap|||Horst 11|29640||2bq|1lb|mo
+Hof Böhmetal Ferienwohnungen|ap|||Hillern 3|29640||171|2qj|mo
+Hof Hubertus Ferienwohnung|ap|||Feldstraße 58|29640||1ri|276|mo
+Hof Höpen Ferienwohnung|ap|||Höpen 1|29640||1tk|2ar|mo
+Hof Tinhus Ferienwohnung|ap|||Schulstraße 83|29640||1ru|287|mo
+Imkershof Ferienwohnung|ap||||||18j|2p2|mo
+Landhaus Gallhorn|ap|||Hemsener Weg 12|29640||1ka|282|mo
+Mariechens Hoff Ferienwohnungen|ap|||Voßbarg 15|29640||23g|2kp|mo
+Meyer Ferienwohnung|ap|||Horst 25|29640||2cf|1lh|mo
+Pension Eggersmühlen|ch|||Eggersmühlen 2|29640||24j|1tt|mo
+Pension Hof Tödter|ch|||4|29640||200|2i2|mo
+Reiterhof-Lünzen Ferienwohnung|ap|||Alte Landstraße 2|29640||1mp|1hb|mo
+Rossis Haus|ch|||15|29640||1zp|2kt|mo
+Schröders Ferienwohnung|ap|||Schülernbrockhof 4|29640||1fz|1xb|mo
+Schröders Hasselhof Ferienwohnungen|ap|||1a|29640||1jm|23v|mo

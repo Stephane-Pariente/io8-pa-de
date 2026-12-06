@@ -1,0 +1,5 @@
+@de_enkenbachalsenborn|49.3|7.7|de|Enkenbach-Alsenborn
+Haus Mühlberg|ah|||Am Mühlberg 17|67677||1hq|1kn|o
+Hotel Kölbl|h||||||1gd|1je|o
+Landhaus Grinnerhof|h||||||1hu|16v|o
+Randerckerhof|mh||||||1mv|1sy|o

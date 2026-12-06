@@ -1,0 +1,15 @@
+@de_regenstauf|49.0|6.1|de|Regenstauf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus Marienthal am Regen|pe|||Marienthal 3|93128|||||1
+Hotel-Pension Hofmark|h|||Hofmarkstraße 3|93128|||||1
+Jugendschulungshaus|ah|||Birkenzanter Straße 7|93128||15k|1avk|o
+Landgasthof Lautenschlager|pe|||Schlossparkstraße 3|93128|||||1
+Pension Bock|mh|||Hauptstraße 35|||z7|1aio|o
+Schloss Spindlhof|h|||Spindlhofstraße 23|93128|||||1
+Ferienwohnung Helma Prommersberger|ap|||Barbaraweg 1|93128||||m|1
+Ferienwohnung Rosengarten|ap|||Am Schreinerberg 3|93128||k2c|1e4|m|1
+Ferienwohnung Wiedenhofer|ap|||Fasanenweg 5|93128||||m|1
+Ferienwohnungen Schloss Ramspau|ap|||Dorfstraße 1|93128||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||164|1avo|mo
+Nadja's Ferienwohnung|ap|||Agnesweg 16|93128||||m|1
+Privatvermietung Hackl|x|||Kallmünzerstraße 28|93128||||m|1

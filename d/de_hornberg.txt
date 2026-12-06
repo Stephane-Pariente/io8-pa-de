@@ -1,0 +1,15 @@
+@de_hornberg|48.0|8.1|de|Hornberg
+Landhaus Lauble|h||24|Fohrenbühl 65|78132||1tr|1gy|o
+Schwanen|h||16|66|78132||1th|1hu|o
+Adler|h|3||Hauptstraße 66|78132||1mv|105|o
+Evangelisches Jugendheim Unterschembachhof|ah|||Unterschembach 131|78132||1l3|1cb|o
+Gasthaus Schützen|h|||Poststraße 3|78132||1ne|zq|o
+Gasthof Deutscher Jäger|h|||Windkapf 115|78132||1ef|1hb|o
+Hotel Schloss Hornberg|h|3||Auf dem Schloßberg 1|78132||1mq|ze|o
+Hotel my home|h||||||1mq|10c|o
+Blumbauernhof|ap||||||1r4|vp|mo
+Hasenhof|ap||||||1ij|ww|mo
+Haus Schwarzwaldblick Familie Kühnel|ap|||Am Rubersbach 84|78132||1j8|121|mo
+Krährbauernhof|ap||||||1j8|1e8|mo
+Läuferhof|ap||||||1g4|zs|mo
+Ursula|ap||||||1gm|103|mo

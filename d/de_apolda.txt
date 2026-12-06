@@ -1,0 +1,11 @@
+@de_apolda|50.8|11.3|de|Apolda
+Hotel am Schloß|h|4|112|Jenaer Straße 2|99510||1pl|1nq|o
+Hotel 2 Länder|h|3|34|Erfurter Straße 31|99510||1qb|1js|o
+Pension "Zum Schlachthof"|mh||5|Buttstädter Straße 28|99510||1tg|1nf|o
+Die Taverne|h|||Jenaer Straße 37|99510||1pa|1no|o
+Hotel Weimarer Berg|h|||Am Weimarer Berg 7|99510||1v8|1n8|o
+Pension Petermichl|mh|||Groß-Gerauer-Straße 3|99510||1mj|1o3|o
+Pension Wunderlich|mh|||Dornsgasse 10|99510||1qt|1oc|o
+Privatzimmer Sokoll|mh|||Dr.-Rudi-Moser-Straße 19|99510||1qy|1m2|o
+Röhrencamp|mh||||||1jh|1q3|o
+Zum alten Kuhstall|mh||||||1yn|1i3|o

@@ -1,0 +1,3 @@
+@de_bergatreute|47.7|9.6|de|Bergatreute
+"Gasthaus Krone"|mh|||Waldseer Straße 7|88368||15t|154|o
+Ferienwohnung Oberurbach|ap||||||1de|1ay|mo

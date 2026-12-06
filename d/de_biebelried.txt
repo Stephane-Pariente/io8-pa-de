@@ -1,0 +1,3 @@
+@de_biebelried|49.6|9.9|de|Biebelried
+Hotel Leicht|h|||Würzburger Straße 3|97318||19p|1en|o
+Pension Demant|mh|||Hauptstraße 24|97318||19e|1dq|o

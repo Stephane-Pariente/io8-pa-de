@@ -1,0 +1,7 @@
+@de_peenemunde|54.0|13.6|de|Peenemünde
+Halbinsel Apartmenthotel|h|||Fährstraße 9|17449||127|18o|o
+Residenz am Peeneplatz|mh|||Peeneplatz 4|17449||11m|1bx|o
+Schullandheim Camp Peenemünde|ah|||Feldstraße 20|17449||11e|1gj|o
+Zur Zwiebel|h|||Peeneplatz 3|17749||11j|1c4|o
+Chalet (nom non renseigné)|ch|||Am Yachthafen 23|17449||169|17o|mo
+Chalet (nom non renseigné)|ch|||Am Yachthafen 14|17449||160|16x|mo

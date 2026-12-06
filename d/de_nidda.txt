@@ -1,0 +1,23 @@
+@de_nidda|50.2|8.8|de|Nidda
+Haus am Landgrafenteich|h||59|Roland-Krug-Straße 15|63667||1nx|1ha|o
+Kurhaushotel Bad Salzhausen|h|3|49|Kurstraße 2|63667||1nx|1em|o
+Hotel Jungbrunnen|h||18|Kurstraße 9|63667||1nz|1f5|o
+Hotel zur Traube|h||16|Markt 21|63667||1n7|1lz|o
+Frankenstube|mh||12|Frankenstraße 50|63667||1yv|1wz|o
+Pension Wiesenau|mh||11|Kurstraße 27|63667||1o7|1fp|o
+Landgasthof Gottmann|h||8|Bergwerksring 9|63667||1m9|1c8|o
+Kinderhotel Im alten Hof|ah||6|Lerchenrain 3|63667||1hl|1nr|o
+Pension Lauckhardt|mh||4|Wingertstraße 1|63667||1ls|1bt|o
+Cafe und Pension Haus Ira|mh|||Kurallee 1|63667||1nr|1e9|o
+Evangelisches Freizeitzentrum mit Pferden e.V.|mh||||||1zt|1a7|o
+Haus Christianruh|mh|||Kurstraße|63667||1op|1gr|o
+Pension Sonneck|mh|||Kurstraße 17|63667||1o3|1fe|o
+Villa Rosenau|h|||Kurstraße 47|63667||1oi|1gc|o
+Zum weißen Roß|mh|||Hoherodskopfstraße 35|63667||1q2|1mj|o
+Ferienhaus Flora|ch|||Rebenstraße 7|63667||1lj|1b8|mo
+Ferienhaus Sonnenhof|ch|||Untergasse 19|63667||1hx|1nx|mo
+Ferienwohnung Lorenz|ap||||||209|1mc|mo
+Ferienwohnung Schmidt|ap|||Im Fürstengarten 9|63667||286|1up|mo
+Ferienwohnung Sunshine Holidays|ap|||Kurallee 15|63667||1nj|1ds|mo
+Ferienwohnung Weimann|ap|||Oberdorfstraße 3|63667||1s3|wp|mo
+Home-Zwo Apartments|ap|||Kurstraße 29|63667||1oa|1fv|mo

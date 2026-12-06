@@ -1,0 +1,23 @@
+@de_lenzkirch|47.7|8.0|de|Lenzkirch
+Köhlerei am See|h||13|Raitenbucher Straße 36|79853||16w|yt|o
+Löffelschmiede|mh||6|Löffelschmiede 1|79853||18c|1u3|o
+Altes Schwarzwaldhaus|ah|||Bühlstraße 10|79853||1ag|1jj|o
+Brauerei Rogg|h|||Bonndorfer Straße 61|79853||18v|1q6|o
+Freizeithaus Sonnenhöhe|ah|||Berger Straße 25|79853||1bq|18r|o
+Gasthaus Birkenhof|mh|||Mühlingen 13|79853||1eq|1ds|o
+Gästehaus-Pension Silberdistel|mh|||Schloß-Urach-Straße 34|79853||1cg|1kj|o
+Haus Waldhotel|ch|||Turmweg 13|79853||1ix|1df|o
+Hotel Adler-Post|h||||||1av|1ju|o
+Hotel Hochfirst|h|||Dorfplatz 5|79853||1hn|1di|o
+Hotel Ochsen|h|||Dorfplatz 1|79853||1hf|1dh|o
+Hotel Saigerhöh|h|||Saiger-Höhe 8-10|79853||1h8|1a1|o
+Hotel Schwörer|h|||Ludwig-Kegel-Straße 25|79853||1ac|1m8|o
+Hotel Straub|h|||Neustädter Straße 3|79853||1bv|1t8|o
+JUFA Hotel Schwarzwald|h|||Hochfirstweg 24|79853||1i4|1fm|o
+Margaretenhof|h|||Kolumban-Kayser-Straße 8|79853||1ab|1ke|o
+Sternen|h|||Neustädter Straße 2|79853||1c1|1tg|o
+Alpenblick Saig|ap||||||1i9|1bv|mo
+Chalet (nom non renseigné)|ch|||Schliechtstraße 29|79853||19g|1js|mo
+Gruppenhaus am Schönenberg|ch|||Am Schönenberg 6|79853||182|1rj|mo
+Hilpertenhof Schwarzwald|ap||||||1am|15o|mo
+Jagdhaus|ch|5|||||18p|1vd|mo

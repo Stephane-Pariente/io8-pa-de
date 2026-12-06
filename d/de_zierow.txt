@@ -1,0 +1,22 @@
+@de_zierow|53.8|11.2|de|Zierow
+Zierower Hof|h|||Strandstraße 3|23968||zy|1bs|o
+53° Nord|ch||||||109|1fa|mo
+Achtern|ch||||||101|1f0|mo
+Chalet (nom non renseigné)|ch|||De Poeler Drift 54|23968||10c|1el|mo
+Chalet (nom non renseigné)|ch|||De Poeler Drift 53a|23968||10m|1e1|mo
+Chalet (nom non renseigné)|ch|||De Poeler Drift 37a|23968||10c|1dk|mo
+Chalet (nom non renseigné)|ch||||||105|1f5|mo
+De Leevde|ch|||De Poeler Drift 45|23968||10l|1dp|mo
+De Strandkieker|ch|||De Poeler Drift 42|23968||10j|1dq|mo
+Ferienhaus "Rostiger Anker"|ch|||De Poeler Drift 17|23968||109|1ef|mo
+Ferienhaus Heller|ch||||||ze|1h4|mo
+Ferienhaus Käthe|ch|||De Poeler Drift 47|23968||10l|1ds|mo
+Ferienhaus MARYSOL|ch|||De Poeler Drift 39|23968||10g|1dl|mo
+Magaritha|ch|||De Poeler Drift 44|23968||10i|1dt|mo
+Magellan|ch|||De Poeler Drift 49|23968||10l|1dt|mo
+Mee(h)rhuus|ch||||||10c|1fa|mo
+Pier83|ch|||De Poeler Drift 83|23968||10a|1f8|mo
+Reethaus Meermuschel|ch|||De Poeler Drift 59|23968||10i|1e7|mo
+Reethaus Ostseemuschel|ch|||De Poeler Drift 18|23968||10e|1e4|mo
+Seepferdchen|ch|||De Poeler Drift 19|23968||109|1ed|mo
+Strandgut|ch|||De Poeler Drift 81a|23968||10d|1f6|mo

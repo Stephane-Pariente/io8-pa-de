@@ -1,0 +1,8 @@
+@de_trittau|53.4|10.2|de|Trittau
+Dörpskroog Köthel|mh||||||1mi|2ef|o
+Gut Basthorst|h||||||1ea|236|o
+Hotel & Restaurant Luna|h|||Heinrich-Hertz-Straße 2|22946||1oj|1hf|o
+Hotel Pirsch-Mühle|h||||||1ir|1x1|o
+Hotel Zur Vorburg|h|||Vorburgstraße 3|22946||1lf|1n7|o
+Lauenburger Hof|h|||Vorburgstraße 8|22946||1l7|1n9|o
+Hôtel (nom non renseigné)|h||||||1d0|23l|mo

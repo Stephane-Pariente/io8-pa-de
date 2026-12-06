@@ -1,0 +1,24 @@
+@de_kirchhundem|50.9|7.8|de|Kirchhundem
+Hotel Carpe Diem|h||43|46|57399||1ge|2rk|o
+Landhaus Lenneper-Führt|h||15|Selbecke 21|57399||1hf|2oa|o
+Gasthof und Pension zu den Linden|mh||14|Hauptstraße 15|57399||1fs|2vu|o
+Alpenhaus|mh||10|Alpenhaus 1|57399||1kg|302|o
+Bauernhof-Pension Haus Hermes|mh||7|Emlinghausen 9|57399||16s|26t|o
+Haus Höfer|h||5|Frankfurter Straße 1|57399||13h|1ku|o
+Gasthof Kaiser|mh|||Rinsecker Straße 48-50|57399||1bu|2s3|o
+Hotel Hubertus Kinner|h|||Albaumer Straße 4|57399||1fj|2gn|o
+Jugendherberge Oberhundem|ah|||Wilhelm-Münker-Weg 1|57399||1dw|2x3|o
+Landgasthof Schwermer|h|||Talstraße 60|57399||12f|2p5|o
+Landhotel-Ferienhof Gut Ahe|h|||Ahe 1|57399||13z|277|o
+Pano's Hotel|h|||Rinsecker Straße 100|57399||1b5|2vp|o
+Pension Tillmann|mh|||Hauptstraße 35|57399||1g4|2wj|o
+Rhein-Weser-Turm|h|||Rhein-Weser-Turm 2|57399||1bk|32g|o
+Rucksackherberge am Rothaarsteig|mh|||Talstraße 48|57399||12h|2p7|o
+Waldhotel Einstein|h|3||Böminghausen 8|57399||1c7|2ja|o
+Ferienwohnung Schloss Adolphsburg|ap||||||1fk|2uo|mo
+Ferienwohnung Tigges|ap|||Schartenbergweg 18|57399||10m|28h|mo
+Ferienwohnung Zu den Linden|ap|||Kreuzweg 2|57399||1fu|2vt|mo
+Ferienwohnung Zum Hasenbahnhof|ap|||Schartenbergweg 13|57399||zl|29t|mo
+Ferienwohnungen Betram|ap|||Mark 2|57399||16f|1zk|mo
+Hôtel (nom non renseigné)|h||||||135|1ek|mo
+Waldhaus|ch||||||1gb|30f|mo

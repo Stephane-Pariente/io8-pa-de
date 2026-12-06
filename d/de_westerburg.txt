@@ -1,0 +1,4 @@
+@de_westerburg|50.4|7.8|de|Westerburg
+Alte Landratsvilla Hotel Bender|h||||||1ac|1cq|o
+Hotel Deynique|h|||Hilserberg 20|56457||1a3|1au|o
+ZurUntermühle|h||||||135|1ez|o

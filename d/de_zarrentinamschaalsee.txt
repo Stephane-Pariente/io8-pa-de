@@ -1,0 +1,13 @@
+@de_zarrentinamschaalsee|53.4|10.8|de|Zarrentin am Schaalsee
+Gasthaus zum See|mh||7||||1ik|1hf|o
+Fischhaus Hotel am Schaalsee|h||||||16e|wq|o
+Gästehaus Steffen|mh||||||15e|we|o
+Landhaus am Schaalsee|h|||Wittenburger Chaussee 11|19246||14a|z9|o
+Pension Niehus|mh||||||160|wb|o
+Seehotel Zarrentin|h|||Amtsstraße 6|19246||16o|wg|o
+Appartementhäuser am Schaalsee|ap|||Dr.-Hans-Grabke-Straße 26|19246||14g|yn|mo
+Chalet (nom non renseigné)|ch||||||1ho|14u|mo
+Elfenkirchen|ap||||||1ic|1gd|mo
+Ferienwohnung Eulennest|ap||||||1j9|1gv|mo
+Kleine Auszeit Schaalsee|ap||||||1hw|1ha|mo
+Seecafe|ap|||Amtsstraße 2a|19246||16x|wh|mo

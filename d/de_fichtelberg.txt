@@ -1,0 +1,11 @@
+@de_fichtelberg|49.8|11.7|de|Fichtelberg
+Ferienwohnungen " ZUR ALTEN MÜHLE "|mh|||Mühlweg 1|95686||1m2|15t|o
+Gasthof Pension Markhof|mh||||||1np|16f|o
+Hotel Waldheil|h||||||1lp|17f|o
+Pension Roderer|mh||||||1nk|14j|o
+Wagners Hotel Schönblick|h||||||1kj|13u|o
+Waldhotel am Fichtelsee|h|||Am Fichtelsee 1|95686||1o2|18b|o
+Amaron|ap|||Eichenweg 35|95686||1jh|17z|mo
+Manthey|ap|||Eichenweg 49|95686||1jg|18d|mo
+Steingarten|ap|||Eichenweg 19|95686||1ja|17q|mo
+Steinkohl|ap|||Eichenweg 18|95686||1jc|180|mo

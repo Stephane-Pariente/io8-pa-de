@@ -1,0 +1,7 @@
+@de_horben|47.8|7.7|de|Horben
+Gasthaus zum Raben|h|||Dorfstraße 8|79289||117|182|o
+Luisenhöhe|h||||||14p|178|o
+Appartement touristique (nom non renseigné)|ap||||||127|13z|mo
+Chalet (nom non renseigné)|ch|||Katzentalweg 3|79289||10p|14k|mo
+Ferienwohnung Amann|ap|||Eckhofweg 3|||wv|170|mo
+Reeshof|ap|||Münzenriedweg 4a|79289||wb|181|mo

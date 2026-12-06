@@ -1,0 +1,19 @@
+@de_worpswede|53.0|8.7|de|Worpswede
+Buchenhof|h||||||1ns|1sh|o
+DJH Jugendherberge Worpswede|ah|||Hammeweg 2|27726||1pg|1mg|o
+Gallerie-Hotel Maribondo|h|||Hembergstraße 13|||1pp|1rr|o
+Hotel Am Kunstcentrum|h||||||1rf|1sc|o
+Land of Green Naturresort|h|||Waakhauser Straße 20|27726||1mb|1d6|o
+Pension Poppe|h|||Löhweg 8|27412||2d3|2xh|o
+Randlage Worpswede|mh|||Dorfstraße 34a|27726||1y1|2de|o
+Stiftung Leben und Arbeiten|mh|||Worphauser Landstraße 55|||1gv|1wj|o
+Village|h|||Bergstraße 22|27726||1ph|1qs|o
+Worpsweder Tor|h|||Findorffstraße 3|27726||1pi|1p8|o
+Übernachtung im kleinen philosophischen Salon|mh|||Heinrich-Vogeler-Weg 10|27726||1n0|1s2|o
+Chalet (nom non renseigné)|ch||4|In de Wischen 15C|27726||1s1|1ne|mo
+Benny's Worpsweder Glück|ap|||Alfred-Kollmar-Weg 1|27726||1rb|1rb|mo
+Ferienhaus Waldblick|ap|||Hinterm Berg 26|||1my|1nr|mo
+Ferienhäuser Worpswede|ch||||||1pr|1t5|mo
+Ferienwohnung Hoff Tweeuntwintig|ap||||||1w5|2av|mo
+Ferienwohnung Naturblick|ap||||||1og|1v2|mo
+Ferienwohnung Wendelken|ap||||||1x7|238|mo

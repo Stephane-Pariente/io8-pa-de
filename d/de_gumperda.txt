@@ -1,0 +1,4 @@
+@de_gumperda|50.7|11.4|de|Gumperda
+Landhotel & Ferienhof "Reinstädter Grund"|h||14|Röttelmisch 14|07768||vt|vl|o
+Hof 23 - Obstweinkellerei Röttelmisch & Wohnen im Denkmal|ap||3|Röttelmisch 23|07768||vp|vf|mo
+Ferienwohnung Gerth|ap|||Röttelmisch 5|07768||vu|vi|mo

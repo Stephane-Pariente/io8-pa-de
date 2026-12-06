@@ -1,0 +1,12 @@
+@de_leutenberg|50.4|11.3|de|Leutenberg
+Garküche|h|||Hauptstraße 29|07338||19d|17l|o
+Pension Schwarzburger Hof|mh|||8|07338||19i|17e|o
+Sormitzblick|mh|||Hirschweg 14|07338||18h|18i|o
+Appartement touristique (nom non renseigné)|ap||||||19l|16b|mo
+Appartement touristique (nom non renseigné)|ap||||||18x|18f|mo
+Appartement touristique (nom non renseigné)|ap||||||185|188|mo
+Chalet (nom non renseigné)|ch||||||1ao|16q|mo
+Chalet (nom non renseigné)|ch||||||17d|19x|mo
+Ferienhaus "Rudi" am Oberbecken|ch|||Steinsdorf 3|07338||1f2|1ho|mo
+Ferienhaus Melle|ch|||Steinsdorf 14|07338||1f9|1id|mo
+Ferienhaus Zechel|ch||||||19a|181|mo

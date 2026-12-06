@@ -1,0 +1,6 @@
+@de_langene|54.5|8.4|de|Langeneß
+Haus Nommensen|mh||2|6|25867||1ci|27t|o
+Anker's Hörn - Hotel im Meer|h|4||2|25863||11k|14e|o
+Gasthaus Hilligenley|h|||Hilligenley 4|25863||xj|15w|o
+Hus Nuke|ch|||3|25863||12j|1c5|mo
+Reethuus am Fething|ch||||||12j|1i2|mo

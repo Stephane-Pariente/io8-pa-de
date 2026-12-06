@@ -1,0 +1,5 @@
+@de_sonnenbuhl|48.2|9.0|de|Sonnenbühl
+CVJM Heim|ah||||||18k|1fu|o
+Hotel Hirsch|h|||Im Dorf 12|72820||15u|1i0|o
+Jugendherberge Sonnenbühl-Erpfingen|ah|||Auf der Reute 1|72820||15i|1d2|o
+Zur Sonnenalb|h|||Trochtelfinger Straße 2|72820||15m|1id|o

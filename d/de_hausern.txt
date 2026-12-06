@@ -1,0 +1,8 @@
+@de_hausern|47.6|8.0|de|Häusern
+Hotel Adler Häusern|h|||St.-Fridolin-Straße 15|79837||160|1at|o
+Hotel Restaurant Schöpperle|h|||Klemme 3|79837||173|1b3|o
+Hotel Restaurant Waldlust|h|||In der Würze 18|79837||15o|1bq|o
+Hotel-Restaurant Albtalblick|h|||St.-Blasier-Straße 9|79837||166|183|o
+Kamino|h|||St.-Fridolin-Straße 1|79837||16m|1aw|o
+Landgasthof Dorfkrug|h|||Schluchseer Straße 8|79837||16p|1bj|o
+Naturfreundehaus|ah|||Klemme 32|79837||17z|1e2|o

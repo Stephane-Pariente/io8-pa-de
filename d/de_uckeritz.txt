@@ -1,0 +1,17 @@
+@de_uckeritz|53.9|13.9|de|Ückeritz
+Achteridyll|h|||Fischerstraße 15 A|17459||um|144|o
+Cafe Am Achterwasser|mh|||Hauptstraße 35|17459||uw|13c|o
+Cafe Knatter|mh|||Hauptstraße 36|17459||ut|12n|o
+Heimathafen|mh|||Hauptstraße 27|17459||v1|13o|o
+Nußbaumhof|h|||Feldstraße 2|17459||vh|14j|o
+Pension Neptun|mh|||Am Mühlenberg 4|17459||vh|147|o
+Pension Richter|h|||Aufbauweg 5|17459||wa|15s|o
+Ratscafé|h|||Bäderstraße 4|17459||vb|15f|o
+Ferienhaus "Am Achterwasser"|ap|||Fischerstraße 33|17459||u9|14l|mo
+Ferienhaus "An der Waterkant"|ch|||Strandstraße|17459||wm|1ag|mo
+Feriensiedlung "Hinter der Düne"|ch||||||uj|1e3|mo
+Ferienwohnungen Ückeritz|ap|||Am Sportplatz 7|17459||wi|16b|mo
+Garske|ch|||Wockninstraße 2|||uj|17j|mo
+Haus Agnes|ap||||||vv|15s|mo
+Strandhäuser Blankenfohrt|ch||||||ub|1eg|mo
+Villa Wald-Eck|ap|||Wockninstraße 6|||uz|18f|mo

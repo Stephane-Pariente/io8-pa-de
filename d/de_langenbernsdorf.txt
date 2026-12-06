@@ -1,0 +1,6 @@
+@de_langenbernsdorf|50.6|12.1|de|Langenbernsdorf
+Landhauspension Seifert|mh|||Dorfstraße 66|08428||1cy|1od|o
+Pension Guthmann|mh|||Dorfstraße 1b|08428||1dw|1ui|o
+Reiterhof Stude|mh|||Hauptstraße 139|08428||159|1jj|o
+Ferienhof „Pegasus“|ap|||Waldhäuser 11|08428||181|14e|mo
+Spatzenvilla|ap|||Dorfstraße 114a|08428||1b9|1kw|mo

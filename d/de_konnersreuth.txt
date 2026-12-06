@@ -1,0 +1,4 @@
+@de_konnersreuth|0|0|de|Konnersreuth
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Weißes Ross GmbH "Schiml Wirt"|h|||Therese-Neumann-Platz 4-6|95692|||||1
+Ferienwohnung Haberkorn|ap|||Pfarrer-Naber-Platz 12|95692||||m|1

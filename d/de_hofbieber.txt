@@ -1,0 +1,21 @@
+@de_hofbieber|50.4|9.7|de|Hofbieber
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Seminarhotel Fohlenweide|h||27|Fohlenweide 1|36145||18f|176|o
+Rhön-Haus Mahlerts|ah||11|Mahlertser Straße 2|36145||1le|1tz|o
+Gasthaus "Zum schwarzen Adler"|h|||Weinstraße 4|36145||1m0|1ke|o
+Gasthof Kiesbergquelle|h|||Langenbieberer Straße 3|36145||1fl|12h|o
+Hotel Biebertal|h|||Bahnhofstraße 16|36145||1bg|zn|o
+Hotel Rhön Gasthof "Zur Linde"|h|4||Biebersteiner Straße 13|36145||1bw|11u|o
+Hotel-Gasthof Sondergeld|h|||Am Lindenplatz 4|36145||1fy|12c|o
+Ludwig-Wolker-Haus|ah|||1|36145||14g|1d4|o
+Mathias-Claudius Freizeitheim|mh|||Biebersteiner Straße 35|36145||1bi|18c|o
+Pension Birkenbach „Zur Linde"|mh|||Steenser Straße 16|||1du|1ed|o
+Rhön Stern Hotel|h|2||Tanner Straße 27|36145||1lw|1jo|o
+Appartement touristique (nom non renseigné)|ap||||||1i5|w0|mo
+Ferienhaus Bahnhof Langenbieber|ap|||Bahnhofstraße 11|36145||1bj|z7|mo
+Ferienwohnung "Alte Mühle"|ap|||Am Hirtsrain 13|36145||150|1dd|mo
+Ferienwohnung "An der Bieber"|ap|||Am Hirtsrain 5|36145||159|1d5|mo
+Ferienwohnung "An der Kunststation"|ap|||An der Milseburg 1|36145||16d|1cv|mo
+Ferienwohnung "Milseburgblick"|ap|||Am Krautgarten 1|36145||15o|1bz|mo
+Königsmühle|ap||||||1nk|1r1|mo
+Wohnmobil-Stellplatz am Freibad Bieberstein|x|||Schwimmbadweg 1|36145||||m|1

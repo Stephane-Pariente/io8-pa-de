@@ -1,0 +1,28 @@
+@de_aschauimchiemgau|47.5|12.1|de|Aschau im Chiemgau
+Aktiv Hotel Aschau|h||50|14|83229||206|1py|o
+Mountain Retreat Center|mh||19|2|83229||1fx|16j|o
+Prillerhof Ferienhotel garni|h|3|18|Höhenbergstraße 1|83229||26y|1r9|o
+Kleines Hotel Edeltraud|h||16|Narzissenweg 15|83229||26i|1ox|o
+Pension Müllner Peter|mh||7|Aschach 1a|83229||1ez|18e|o
+Gästehaus Hogger|mh||3||||23n|1od|o
+Agrad Chalets|h|||Innerkoy 1|83229||27m|1t1|o
+Burghotel Aschau|h|||Kampenwandstraße 94a|83229||21c|1q1|o
+Dreilindenhof|h|||Pölching 1|83229||25y|1my|o
+Gasthof Kampenwand|mh|||Bernauer Straße 1|83229||261|1qb|o
+Gasthof Zur Klause|mh|||Bach 7|83229||1z3|1nf|o
+Hamberger Hof|mh|||Mühlhörndlweg 5|83229||1nm|1el|o
+Marchlhof|mh|||Spöck 9|83229||2bw|1un|o
+Residenz Heinz Winkler|h|||Kirchplatz 1|83229||25j|1pl|o
+SonnenAlm|h|||27|83229||1yb|1yk|o
+Wirtshaus zum Baumbach|mh|||Kampenwandstraße 75|83229||22a|1qg|o
+Appartement touristique (nom non renseigné)|ap||||||229|1r4|mo
+Chalet Regina|ap|||Karspitzweg 16|83229||1e3|188|mo
+Das Lissi|ap|||Zellerhornstraße 66|83229||22k|1o2|mo
+Ertlhof Danner|ap|||Aschach 2|83229||1ex|18l|mo
+Ferienhaus am Waldrand|ch|||Hammerbach 8|83229||20z|1mp|mo
+Ferienwohnungen Kramer|ap|||Spöck 2|83229||2ai|1vd|mo
+Granizhuber Alm|ch|||Karspitzweg 13|83229||1e6|17w|mo
+Gästehaus berge|ap|||Kampenwandstraße 85|83229||21n|1q8|mo
+Haus Waldwinkel|ap|||8|83229||1up|1jh|mo
+Müllner-Peter-Hof|ap|||Aschach 1|83229||1f1|18l|mo
+Simmerl Bergbauernhof|ap||||||1hf|167|mo

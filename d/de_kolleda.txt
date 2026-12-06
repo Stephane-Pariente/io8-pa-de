@@ -1,0 +1,8 @@
+@de_kolleda|51.0|11.0|de|Kölleda
+Pension Reiterhof|mh||5|Platz der Freundschaft 41|99625||1qz|29x|o
+Alte Molkerei|h|||Battgendorfer Straße 1|99625||1gy|1xu|o
+Pension Huschet|mh|||Straße nach Kölleda 10|99625||1ki|1jh|o
+Pfefferminzbahn|h|||Weimarische Straße 1/11|99625||1dt|1zi|o
+Schloss Beichlingen|h|||1|||1t8|207|o
+Waidhof Pension|mh|||Am Hesselberg 169|99625||1od|2ed|o
+Ferienwohnung Leubingen|ap||||||1jw|15t|mo

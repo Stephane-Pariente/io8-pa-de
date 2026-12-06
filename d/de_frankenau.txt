@@ -1,0 +1,13 @@
+@de_frankenau|50.9|8.7|de|Frankenau
+Landhaus Bärenmühle|h||6|1|35110||1id|1ji|o
+Frankenauer Hof des LHW|mh||||||1ht|1rf|o
+Gasthof Hessischer Hof|mh||||||1hf|1sv|o
+Pension und Cafe Trotzek|mh|||Grundweg 1|35110||1in|1cf|o
+Stiehl's|mh|||Korbacher Straße 14|35110||1ry|1o1|o
+Chalet (nom non renseigné)|ch|||Am Sternberg 136|35110||1k8|1wh|mo
+Chalet (nom non renseigné)|ch||||||1jw|1vh|mo
+Die Huhnsmühle|ap|||Huhnsmühle 1|35110||1kb|1i6|mo
+Haus Gisela|ap|||Randweg 21|35110||1i5|1ud|mo
+Haus Hildegard|ch|||Lorfestraße 6|35110||1r5|1o5|mo
+Hof Nagel|ap|||Korbacher Straße 8|35110||1rt|1oa|mo
+Waldhaus Frankenau|ch||||||1k1|1wf|mo

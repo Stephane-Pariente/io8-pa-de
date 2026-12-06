@@ -1,0 +1,4 @@
+@de_lamspringe|51.8|9.8|de|Lamspringe
+Lindenhof|h|||Bergstraße 10|31195||18g|1n0|o
+Weisses Ross|h|||Hauptstraße 95|31195||19p|1ni|o
+Zum braunen Hirsch|mh|||An der Halbe 23|31195||1c2|17w|o

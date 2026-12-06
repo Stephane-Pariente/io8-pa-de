@@ -1,0 +1,17 @@
+@de_sanktoswald|47.9|8.1|de|Sankt Oswald
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Biohotel Pausnhof|h|||Goldener Steig 7|94568||7n1|154b||1
+Feriengut Waldblick|h|||Totenmanner Straße 57|94568|||||1
+Gästehaus Schreiner|pe|||Lusenstr. 50|94568|||||1
+Pension Fernblick|pe|||Poststr. 31|94568|||||1
+Ferienhaus am Hohen Stein|ap|||Hoher Stein 7|94568||||m|1
+Ferienhof Landhaus Guglhupf|ap|||Paulinerweg 4|94568||||m|1
+Ferienhof Meininger|ap|||Ebenweg 11|94568||||m|1
+Ferienwohnung Cornelia Frisch|ap|||Hoher Stein 8|94568||||m|1
+Grashöfle|ap|||Klosterfilzweg 24|94568||7pc|151q|m|1
+Haus Aufschläger|ap|||Höhenbrunner Str. 18|94568||||m|1
+Haus Besendorfer|ap|||Haslach 116|94568||||m|1
+Haus Blöchinger|ap|||Augustinergasse 9|94568||||m|1
+Haus Guglöd|ch|||14|94568||7xf|155d|mo
+Haus König|ap|||Haslach 79 a|94568||tb|1hf|m|1
+Holzhäusl am Nationalpark|ap|||Siebenellen 19|94568||||m|1

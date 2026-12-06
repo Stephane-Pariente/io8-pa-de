@@ -1,0 +1,12 @@
+@de_lindenfels|49.5|8.6|de|Lindenfels
+Albert-Schweitzer-Haus|ah|||Almenweg 37|64678||1gl|1bz|o
+Glattbacher Hof|mh|||Ortsstraße 23|64678||1hx|150|o
+Gästehaus Tannenhof|mh|||Waldstraße 30|64678||1e9|18w|o
+Hotel Wiesengrund|h|||Talstraße 3|64678||1gy|18m|o
+Landgasthof Waldschlößchen|h|||Nibelungenstraße 102|64678||1f0|1fc|o
+Pension Karina|mh|||Seewiesenweg 21|64678||1ep|1ec|o
+Seminarhotel Seidenbuch|h|||Buchenstraße 17|64678||1f2|13p|o
+Zum Erbacher Hof|h||||||1o8|134|o
+Zum römischen Kaiser|mh|||Kirchstraße 17|64678||1eq|19y|o
+Zur Ludwigshöhe|mh|||Nibelungenstraße 34|64678||1ft|1e4|o
+Maison d'hôtes (nom non renseigné)|mh|||Hauptstraße 125|64678||1m2|1ec|mo

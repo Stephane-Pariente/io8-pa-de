@@ -1,0 +1,4 @@
+@de_heroldsberg|49.4|11.0|de|Heroldsberg
+Foehrenhof|h||||||z1|198|o
+Hof 19|h|||Hauptstraße 19|90562||122|178|o
+Rotes Roß|h||||||12c|176|o

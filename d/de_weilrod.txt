@@ -1,0 +1,8 @@
+@de_weilrod|50.1|8.2|de|Weilrod
+Landgasthof Zur Linde|h||18|Obergasse 2|61276||1zr|1kt|o
+Gaststätte-Pension Herrmann|mh|||Merzhäuser Straße 8|||1o1|1pc|o
+Hotel Sonnenberg|h|||Camberger Weg 6|61276||1je|1gc|o
+Landgasthof Ziegelhütte|h|||Ziegelhütte 4|61276||1tm|1hn|o
+Zum kühlen Grund|mh|||Ringstraße 2|61276||1fa|1j1|o
+Zur frischen Quelle|mh||||||20q|1rd|o
+Ferienwohnung Bös|ap||3|Birkenweg 20|61276||1u4|1d6|mo

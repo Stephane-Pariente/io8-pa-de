@@ -1,0 +1,20 @@
+@de_badaibling|47.7|11.8|de|Bad Aibling
+Hotel St. Georg|h|4|220|Ghersburgstraße 18|83043||16l|1q1|o
+Schmelmer Hof|h|4|101|Schwimmbadstraße 15|83043||17p|1su|o
+B&O Parkhotel|h||95|Dietrich-Bonhoeffer-Straße 31|83043||1ff|1gd|o
+Das Lindner|h|4|56|Marienplatz 5|83043||19i|1mm|o
+Hotel Johannisbad|h|3|30|Rosenheimer Straße 45|83043||18f|1nj|o
+Falterhof|mh||2|3|83043||1ha|1pb|o
+Landhaus Schmid|mh||2|10|83043||1co|1pr|o
+Lehnerhof|mh||2|Kreuzäckerstraße 3|83043||174|1bz|o
+Gasthof Kriechbaumer|mh|||Ebersberger Straße 72|83043||1dw|1hx|o
+Gästehaus Morgensonne|mh|||Ghersburgstraße 5a|83043||16p|1or|o
+Lindenhof Apartments|mh|||Schwimmbadstraße 13b|83043||17z|1sc|o
+Lindl-Hof|h||||||1a9|1p5|o
+Pension Helga|mh|||Rosenheimer Straße 25|83043||18v|1n5|o
+Ferienwohnungen am Kurpark|ap|||Meggendorferstraße 1|83043||195|1ll|mo
+Gästehaus Astrid|ap|||Ignaz-Günther-Straße 3a|83043||18c|1pi|mo
+Gästehaus Wagner|ap|||Harthauser Straße 79|83043||19h|1rn|mo
+Hubertus Hof|ap|||Hubertusstraße 2a|83043||19m|1r8|mo
+Kleperthof|ap|||Harthauser Straße 73|83043||19p|1ri|mo
+Landhaus Dengler|ap|||Soinstraße 10a|83043||17b|1jv|mo

@@ -1,0 +1,8 @@
+@de_dorfen|48.1|11.9|de|Dorfen
+Hotel & Apart4you|h|3|31|Marienplatz 10|84405||1c0|1xb|o
+Daimer|mh||2|6|84405||1ff|1cm|o
+Hotel Garni|h|||Mühldorfer Straße 58|84419||1bo|2t6|o
+Landhaus Hinterberg|h|||Hinterberg 1|84405||12n|27q|o
+Wailtl|h|||Marienplatz 2|84405||1c0|1x3|o
+Wirt z'Loh|mh|||6|84405||19y|2g4|o
+Appartement4you - Wohnen auf Zeit|ap|||Zinniengasse 3|84405||1bi|1yz|mo

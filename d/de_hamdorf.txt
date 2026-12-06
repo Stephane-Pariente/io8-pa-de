@@ -1,0 +1,4 @@
+@de_hamdorf|54.1|9.4|de|Hamdorf
+Gasthof Lafrenz|mh||15|Osterende 18|24805||z3|y5|o
+Bootsmann Cafe Restaurant Lodge|mo|||Fährstraße 1|||vz|10p|o
+Wohnwagen Bootsmann|ch|||Dorfstraße 1|||w2|10k|mo

@@ -1,0 +1,5 @@
+@de_neunkirchenseelscheid|50.7|7.2|de|Neunkirchen-Seelscheid
+Ferienapartment Eischeid|h||||||131|17n|o
+Gasthof Röttgen|h|||Kirchweg 6|53819||1ch|wd|o
+Hotel Restaurant Zur Post|h||||||vv|1cu|o
+Hotel auszeit|h|||Hauptstraße 39|53819||13c|11i|o

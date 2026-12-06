@@ -1,0 +1,11 @@
+@de_hersbruck|49.4|11.3|de|Hersbruck
+DORMERO Hotel Hersbruck|h||80|Oberer Markt 5|91217||ua|zp|o
+Landhotel und Restaurant Grüner Baum|h|||3|91217||y7|yr|o
+Restaurant-Café Bauer|h|||Martin-Luther-Straße 16|91217||u0|10b|o
+Ferienwohnung Am Rosengarten|ap|||Am Rosengarten 6|91217||uq|126|mo
+Ferienwohnung Beretta|ap|||Wilhelm-Ulmer-Straße 4|91217||u3|yd|mo
+Ferienwohnung Hofmann|ap|||Untermühlweg 3a|91217||tr|10w|mo
+Ferienwohnung Pflaum|ap|||Turngasse 12|91217||u6|10s|mo
+Ferienwohnung Reinhardt|ap|||Amberger Straße 18a|91217||um|10w|mo
+Ferienwohnung Schwertner|ap|||Am Buch 3|91217||vs|14r|mo
+Ferienwohnung Wendl|ap|||Obere Hagenstraße 20|91217||us|wv|mo

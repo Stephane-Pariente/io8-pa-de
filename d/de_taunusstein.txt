@@ -1,0 +1,11 @@
+@de_taunusstein|50.0|8.0|de|Taunusstein
+Légère Hotel Wiesbaden-Taunusstein|h||91|Heinz-Hankammer-Straße 2|65232||19v|1nb|o
+Hotel Restaurant zur Burg|h||28|Limburger Straße 47|65232||1bg|1me|o
+Hotel & Restaurant Asia Linh|h|||Dresdener Straße 4|65232||14m|1c2|o
+Pension Aarmühle|mh||||||157|1bf|o
+Zur alten Post|mh|||Aarstraße 256|65232||17b|1fe|o
+Zur guten Quelle|mh|||Hauptstraße 20|65232||1lx|1bi|o
+Ferienwohnung Schoen|ap|||Seifer Weg 7|65232||1dz|1fc|mo
+Ferienwohnung Taunusstein|ap|||Roßbergstraße 10|65232||11p|11r|mo
+Ferienwohnung Taunusstein-Neuhof|ap|||Nassauer Straße 12|65232||1bv|1m7|mo
+Schmidt Ferienwohnung|ap|||Fleckenbornstraße 31|65232||15w|1e7|mo

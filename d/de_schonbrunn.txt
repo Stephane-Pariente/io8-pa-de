@@ -1,0 +1,8 @@
+@de_schonbrunn|49.2|8.8|de|Schönbrunn
+Zur Burg|ah||9|Eisfelder Straße 18|98667||a6t|g02|o
+Ferienbauernhof Göhrig|mh|||Hauptstraße 6|69436||1mn|zb|o
+Schwanheimer Hof|h|||Dorfwiesenstraße 11|69436||1jf|1cf|o
+Zur Hütte|h|||Eisfelder Straße 22|98667||a6o|fzz|o
+Chalet (nom non renseigné)|ch||||||a9e|g3z|mo
+Chalet (nom non renseigné)|ch||||||a9a|g4m|mo
+Jagdhütte Schnepfenloch|ch||||||aan|g3g|mo

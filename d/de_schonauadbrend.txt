@@ -1,0 +1,4 @@
+@de_schonauadbrend|50.2|9.9|de|Schönau a.d.Brend
+Dorfblick|mh|||Auerhahnstraße 26|97659||187|1k6|o
+Hotel im Krummbachtal|h|||Krummbacher Straße|||1cp|1hz|o
+Maison d'hôtes (nom non renseigné)|mh|||Kreuzbergstraße 15|97659||17h|1m4|mo

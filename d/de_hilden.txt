@@ -1,0 +1,15 @@
+@de_hilden|51.0|6.8|de|Hilden
+Sure Hotel by Best Western Hilden-Düsseldorf|h||93|Schwanenstraße 27|40721||1az|10a|o
+Monopol|h||22|Poststraße 42|40721||1an|y6|o
+Appartements Wiedenhof|mh|||Am Wiedenhof 13|40723||17x|13p|o
+B&B Hotel Düsseldorf Hilden|h|||Forststraße 97|40721||1bf|s5|o
+City-Hotel Hilden|h|||Düsseldorfer Straße 9|40721||1a0|y6|o
+Forum Hotel Hilden|h|||Liebigstraße 15-19|40721||196|wn|o
+Gartenhotel Fettehenne|h||||40699||1kz|1a0|o
+Haus Fabry|h|||Hülsenstraße 90|40721||1bq|sq|o
+Hotel Anna|h|||Giesenheide 2|40724||1gw|12g|o
+Hotel am Stadtpark|h|||Klotzstraße 22|40721||1a5|10n|o
+Hotelzimmer Kresken|mh|||Forststraße 27-29|40721||1al|sh|o
+Wahnenmuehle|mh||||||1kk|15c|o
+Business Apartment Hilden|ap|||Hochdahler Straße 124|40724||1cz|12n|mo
+KGV Lehmkuhler Weg|ch|||Lehmkuhler Weg Garten 105|40723||14u|15j|mo

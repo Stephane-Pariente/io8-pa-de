@@ -1,0 +1,34 @@
+@de_zellmosel|49.9|7.0|de|Zell (Mosel)
+Hotel Zum Grünen Kranz|h||29|Balduinstraße 13|56856||yi|1ek|o
+Hotel-Weinhaus "Mayer"|h|3|16|Balduinstraße 5-7|56856||yg|1ek|o
+Ratskeller|h||14|Balduinstraße 36|56856||yt|1ek|o
+Schloß Hotel Zell|h||12|Schloßstraße 8a|56856||zk|1ei|o
+Bremm-Keltenhof|mh||5||||xl|1dc|o
+Haus Till E.|mh||5|Schloßstraße 10|56856||zl|1ej|o
+Breuers Mühle|mh||4|Willi-Gräbner-Straße 5/7|56856||vz|1gl|o
+Gästehaus "Marientaler Au"|mh||4|Marientaler Au 30|56856||zz|1d4|o
+Gästehaus Eberhard|mh||4|Römerstraße 11|56856||z3|1en|o
+Pension "Am Römerbad"|mh||4|Am Römerbad 5-7|56856||ys|1eo|o
+Weingut Haas-Lenz|mh||4|Plänterstraße 9|56856||xz|1df|o
+Ferienweingut Werner Scheid|mh||3||||13o|17x|o
+Gästezimmer Mesenich|mh||3|Winzerstraße 20|56856||x9|1db|o
+Pension Christel Binninger|mh||2||||vt|1fb|o
+Cafe im Hamm|mh||||||120|1cy|o
+Das Wohlgemuth Heim|h||||||13h|182|o
+Gästehaus Adelheid|mh|||Balduinstraße 75|56856||z4|1ef|o
+Gästehaus Sabine|mh|||Karlsgasse 2|56856||z2|1ek|o
+Moselpension Reinisch|mh|||Balduinstraße 79|56856||z5|1ef|o
+Wein- & Sektgut Thielen|ap||4||||13t|177|mo
+Weingut Richard Scheid|ap||3||||13t|17d|mo
+Appart-Pension Schier|ap|||St.-Johannis-Graben 1|56856||11l|1bl|mo
+Appartement touristique (nom non renseigné)|ap|||In Spay 64|56856||13s|16n|mo
+Bremm-Keltenhof|ap|||Balduinstraße 93|56856||z8|1ee|mo
+Ferienhaus Annemarie|ch||||||y3|1dt|mo
+Gästehaus Christoph Münster|ap|||Schloßstraße 13|56856||zm|1ed|mo
+Haus Balduin|ap|||Balduinstraße 60|56856||z4|1ei|mo
+Haus Brandenburg|ap|||Brandenburg 27|56856||xl|1eq|mo
+Kleine Glocke|ap|||Schloßstraße 2|56856||zh|1eg|mo
+Maison d'hôtes (nom non renseigné)|mh|||In Spay 60|56856||13r|16r|mo
+Mosel Ausblick|ap||||||y4|1en|mo
+Villa Cella|ap|||Balduinstraße 105|56856||zc|1ee|mo
+Weingut Friedrich Josef Treis|ap|||Boos von Waldeckhof 1|56856||yk|1dq|mo

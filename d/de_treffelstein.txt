@@ -1,0 +1,10 @@
+@de_treffelstein|47.8|12.3|de|Treffelstein
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Metzgerei Emmer|pe|||Hauptstraße 18|93492|||||1
+Landgasthof Benjamin|pe|||Kirchstraße 15|93492|||||1
+Moierhof|pe|||Biberbach 56|93492||139|1hm||1
+Baretzerhof|ap|||Birkhof 28|93492||||m|1
+Ferienwohnung Sittig|ap|||Biberbach 64|93492||||m|1
+Ferienwohnungen Lechner|ap|||Biberbach 11|93492||||m|1
+Haus Müller|ap|||Edlmühl 11|93492||||m|1
+Kellerwohnung Benjamin|ap|||Kirchstr. 15|93492||||m|1

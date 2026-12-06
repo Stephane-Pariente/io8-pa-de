@@ -1,0 +1,5 @@
+@de_jade|53.2|8.1|de|Jade
+Ferienhaus Gerdes|mh||||||1do|1fl|o
+Pension To"n Diek|mh|||Bäderstraße|26349||1na|1et|o
+Chalet (nom non renseigné)|ch|||Bäderstraße 154|||1od|1fz|mo
+Landhaus Markus|ch||||||1ik|1rq|mo

@@ -1,0 +1,4 @@
+@de_balduinstein|50.2|7.8|de|Balduinstein
+Hotel Balduin|h|||Bahnhofstraße 28 -30|65558||14o|1ax|o
+Landhotel "Zum Bären"|h|||Bahnhofstraße 24|65558||14i|1b3|o
+Lenau's "Zum Sonnenhof"|ap|||Hausen 7|65558||154|1bz|mo

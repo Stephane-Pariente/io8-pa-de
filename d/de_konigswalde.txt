@@ -1,0 +1,9 @@
+@de_konigswalde|50.4|12.9|de|Königswalde
+Gasthof und Pension Brettmühle (Restaurant)|mh|||Brettmühle 5|09471||za|17k|o
+Appartement touristique (nom non renseigné)|ap|||Lindenstraße 65A|09471||190|14y|mo
+Ferienwohnung Dittrich|ap|||Mildenauer Straße 6|09471||151|156|mo
+Ferienwohnung Gerroldt|ap|||August-Bebel-Straße 38|09471||12u|15x|mo
+Ferienwohnung Haustein|ap|||Neue Gasse 2|09471||153|14h|mo
+Ferienwohnung Herr|ap|||Unterer Gutsweg 12|09471||16g|13m|mo
+Ferienwohnung Ullrich|ap|||Neue Gasse 1|09471||155|14k|mo
+Ferienwohnung Zinn|ap|||Jöhstädter Straße 7A|09471||14d|15u|mo

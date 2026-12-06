@@ -1,0 +1,5 @@
+@de_neualbenreuth|49.8|12.2|de|Neualbenreuth
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Schlosshotel Albenhof|h|||Rothmühle 15|95698||1b9|1un|o
+Ferienwohnung Rita Sporrer|x|||Am Bühl 4|95698||||m|1
+Heider Franz|ch|||Motzersreuth 12|95698||1ac|1fw|mo

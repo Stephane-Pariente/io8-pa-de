@@ -1,0 +1,22 @@
+@de_cham|49.1|12.5|de|Cham
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Am Ödenturm - Das Gasthaus|pe|||Am Ödenturm 11|93413|||||1
+Am Ödenturm - Das Gasthaus|pe|||Am Ödenturm 11|93413|||||1
+Exerzitienhaus Maria Hilf|mh||||||xw|18x|o
+Ferienwohnung und Appartement Eismann|h|||August-Holz-Straße 16|93413|||||1
+Gasthof Pension Käsbauer|pe|||Forstamtstraße 7|93413|||||1
+Hotel Sonnenhof|h|3||Am Fuchsbühl 14|93413||u0|1pf||1
+Hotel am Regenbogen|h|||Schützenstraße 14|93413||x7|18d||1
+Randsbergerhof|h|4||Randsbergerhofstraße 15-19|93413||xa|1a4|o
+Wellnesshotel Randsbergerhof e.K.|h|4||Randsbergerhofstr. 15-19|93413|||||1
+Wellnesshotel Randsbergerhof e.K.|h|||Randsbergerhofstr. 15-19|93413|||||1
+Buchberg Hütte|ch||||||14k|1kl|mo
+Ferienwohnung Bauer|ap|||Frauendorferweg 4|93413||||m|1
+Ferienwohnung Lamberg|ap|||Hof 33|93413||s8|1iq|m|1
+Ferienwohnung Spittler|ap|||Steinfeldweg 6|93413||||m|1
+Ferienwohnung Wagner|ap|||Selling 15|93413||||m|1
+Ferienwohnung Zißler|ap|||Lamberger Str. 26 Hof /Cham|93413||||m|1
+Gästehaus Stelzer|x|||Windischbergerdorf 42|93413||||m|1
+Hôtel (nom non renseigné)|h||||||ti|15u|mo
+Kanu Club "Graf Luckner" Cham|cp|||Badstr. 31|93413||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||12g|v1|mo

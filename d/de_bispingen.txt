@@ -1,0 +1,91 @@
+@de_bispingen|52.9|9.8|de|Bispingen
+Bispinger Hof|h||20|Hauptstraße 2|29646||1f3|1iu|o
+Akzent Hotel Zur Grünen Eiche|h|||Mühlenstraße 6|29646||1n2|18t|o
+Berg & Tal|h|4|||||1kx|1es|o
+Biohotel Spöktal|h|||Spöktal 2|29646||1j9|1x5|o
+Brunautal Ost|mo||||||1m1|1f2|o
+Brunautal West|mo||||||1mc|1ed|o
+DJH Jugendherberge Bispingen|ah|||Töpinger Straße 42|29646||1cu|1hp|o
+Das Kleine Hotel|h|||Am Park 2c|29646||1hs|1hv|o
+Das kleine Landhaus|mh|||Oberhaverbeck 8|29646||1vk|yx|o
+Dat lütte Heidehotel Funk|h|||Nöllestraße 38a|29646||1dd|1kh|o
+Gasthaus "Zum Heidemuseum"|mh|||9|29646||21f|18n|o
+Gasthof Menke|h|||Niederhaverbeck 12|29646||1wa|uw|o
+Haus Grunwald|mh|||Steinbecker Straße 42|29646||1j9|1ur|o
+Heidehof Oberhaverbeck|mh|||4a+b|29646||1wc|xn|o
+Heuhotel "Zur Eiche"|ch||||||1sr|1jy|o
+Hillmers Pension|mh|||Niederhaverbeck 15|29646||1yb|t5|o
+Hotel Amselhof|h|||Amselweg 5|29646||1fb|1g9|o
+Hotel Bockelmann|h|||Nöllestraße 18|29646||1e1|1k9|o
+Hotel Garni Niedersachsen Hof|h|||Widukindstraße 3|29646||1my|19c|o
+Hotel Harmshof|h|||Harmshof 2|29646||1ev|1j3|o
+Hotel König-Stuben|h|||Luheweg 25|29646||1ft|1j5|o
+Hotel Landhaus Eickhof|h|||Niederhaverbeck 8b|29646||1xi|v8|o
+Hotel Pension Haus Heidetal|mh|||Niederhaverbeck 11|29646||1yh|yg|o
+Hotel Rieckmann|h|||Kirchweg 1|29646||1el|1iy|o
+Hotel Stimbekhof|h|||Oberhaverbeck 2|29646||1w0|xp|o
+Landgasthaus zum Naturschutzpark|mh|||Lindenallee 9|29646||1ve|1t6|o
+Landhaus Haverbeckhof|h|||Niederhaverbeck 2|29646||1x5|u3|o
+Pension Wahlers|mh|||Oberhaverbeck 7|29646||1vd|xi|o
+Pension zum Hülsenbusch|mh|||Oberhaverbeck 11|29646||1vx|y2|o
+Schumanns Gasthaus|h|||Mühlenstraße 1|29646||1n3|189|o
+Snow World Resort Hotel Bispingen|h|||Horstfeldweg 9|29646||1kh|1f0|o
+Wilseder Hof|h|||2c|29646||22m|18k|o
+Albers Rosenhof|ch|||Rosenhof 3|29646||1k7|18d|mo
+Amsel|ch||||||1ii|1xr|mo
+Anmeldung Reiter- und Ferienhof Cohrs|ch||||||1ss|1k2|mo
+Appartement touristique (nom non renseigné)|ap|||Kreuzkamp 6|29646||1lp|21n|mo
+Buche|ch||||||1ij|1xq|mo
+Chalet (nom non renseigné)|ch||||||1sr|1jp|mo
+Eiche|ch||||||1io|1xk|mo
+Ferienwohnung|ap|||Hützeler Straße 50|29646||1g8|1n1|mo
+Ferienwohnung|ap|||Bispinger Straße 36|29646||1ho|1ok|mo
+Ferienwohnung|ap|||Hützeler Damm 15|29646||1ij|1ps|mo
+Ferienwohnung|ap|||Waldwinkel 1|29646||1iu|1oa|mo
+Ferienwohnung|ap|||Steinbecker Straße 15|29646||1jd|1sw|mo
+Ferienwohnung A. Martin|ap|||39|29646||1t2|1j0|mo
+Ferienwohnung Alte Dorfschule|ap|||Lindenallee 10|29646||1v8|1t4|mo
+Ferienwohnung Dierßen|ap|||15|29646||1s9|1j0|mo
+Ferienwohnung Hans Christa|ap|||Am Lütten Stimbeck 20a|29646||1l2|1y4|mo
+Ferienwohnung Heidetraum Arndt|ap|||34|29646||1rz|1i9|mo
+Ferienwohnung Hillmer|ap|||11|29646||1s3|1ik|mo
+Ferienwohnung Hof Junkernberg|ap|||Junkernberg 7|29646||1m8|1ce|mo
+Ferienwohnung Hof Renk|ap|||Heberer Straße 19|29646||1mh|16r|mo
+Ferienwohnung Jungemann|ap|||Oberhaverbeck 3a|29646||1vl|ya|mo
+Ferienwohnung Karl-Heinz Mehrtens|ap|||Heberer Straße 34|29646||1l2|15g|mo
+Ferienwohnung La Piazza|ap|||Soltauer Straße 2|29646||1eh|1i7|mo
+Ferienwohnung Liedtke|ap|||Volkwardinger Straße 3|29646||1nh|19i|mo
+Ferienwohnung Lüggeshof|ap|||Lindenallee 4|29646||1v4|1si|mo
+Ferienwohnung Meyer|ap|||Rudolfshöhe 6|29646||1fb|1ge|mo
+Ferienwohnung Rabe|ap|||Schwarze Höhe 4|29646||1ob|17l|mo
+Ferienwohnung Rademacher|ap|||Eugen-Bracht-Weg 8|29646||1h4|1jq|mo
+Ferienwohnung Wille|ap|||Brandenburger Straße 12|29646||1wd|1ss|mo
+Ferienwohnung-Dittmer|ap|||27|29646||1s7|1jh|mo
+Ferienwohnungen Garbers|ap|||Brockmannsheide 21|29646||1hg|1jp|mo
+Ferienwohnungen Hof Bockelmann|ap|||Oberhaverbeck 1|29646||1w6|y2|mo
+Finkenschlag|ch||||||1ik|1xp|mo
+Gästehaus Roßmeißl|ch|||Widukindstraße 6|29646||1mt|19q|mo
+Haus Wiesel Ferienwohnung|ap|||Grüner Kamp 8|29646||1em|1kz|mo
+Haus am Brunausee|ch|||Junkernberg 3|29646||1ln|1ax|mo
+Heide Domizil Ferienwohnungen|ap|||Soltauer Straße 67|29646||1d1|1fe|mo
+Heidhof Ferienwohnungen|ap|||Sellhorner Weg 37|29646||1oq|1a9|mo
+Hof Amtsfeld|ch|||6|29646||1o3|1tu|mo
+Hollerbusch|ch||||||1sm|1jx|mo
+Hôtel (nom non renseigné)|h||||||1cb|1ku|mo
+Landhaus Gartenstraße Ferienwohnungen|ap|||Gartenstraße 10a|29646||1fw|1io|mo
+Landhaus Walter Ferienwohnung|ap|||Schwarze Höhe 6|29646||1of|17j|mo
+Marias Ferienwohnungen|ap||||||1n5|18a|mo
+Marleenenhof Ferienwohnung|ap|||Am Scharrlberg 13|29646||1my|21f|mo
+Niedersachsenhaus|ch||||||1st|1jw|mo
+Pension Anke Kröger|ch|||14a|29646||1s4|1iq|mo
+Pension Heidehof|ch|||24|29646||1sv|1j3|mo
+Pension Sander|ch|||Mümmelmannsweg 6|29646||1m0|17l|mo
+Pension Schönfeld|ch|||Theodor-Storm-Straße 6|29646||1o7|199|mo
+Pension Willenbockel|ch|||Haverbecker Straße 12|29646||1nh|17y|mo
+Pension Zur Höhe|ch|||Schwarze Höhe 18|29646||1ol|17m|mo
+Rhododendron-Hof Bockelmann|ch|||Heberer Straße 10|29646||1mw|176|mo
+Rosenhaus|ch||||||1im|1xn|mo
+Röhrshof Ferienwohnungen|ap|||Heberer Straße 36|29646||1kx|15e|mo
+Siebenstern|ch||||||1ih|1xt|mo
+Villa Luhe Ferienwohnung|ap|||Am Lütten Stimbeck 9|29646||1kw|1yf|mo
+Wiesengrund Ferienwohnungen|ap|||Wiesenkamp 3|29646||1fp|1jb|mo

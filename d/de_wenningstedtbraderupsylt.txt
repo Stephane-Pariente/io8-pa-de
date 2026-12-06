@@ -1,0 +1,45 @@
+@de_wenningstedtbraderupsylt|54.8|8.2|de|Wenningstedt-Braderup (Sylt)
+PLAZA Premium Sylt|h||82|Strandstraße 19|25996||11z|wl|o
+Aparthotel Marcussen|h|||Am Dorfteich 13|25996||12w|ym|o
+Friesenhof|h|||Hauptstraße 26|25996||11u|ze|o
+Haus Algarve|mh|||Risgap 19a|25996||11p|wk|o
+Haus Hansa|h|||Dünenstraße 10|25996||11t|wi|o
+Haus Luuward|mh|3||Risgap 17|25996||11p|wr|o
+Haus Steinburg|mh|||Dünenstraße 6|25996||11m|wg|o
+Hotel Lindow|h|||Berthin-Bleeg-Straße 10|25996||12a|y1|o
+Hotel Strandhörn|h|||Dünenstraße 20|25996||12d|wz|o
+Hotel Weißes Kliff|h|||M.-T.-Buchholz-Stich 7|25996||10t|15v|o
+Kiose|h|||Berthin-Bleeg-Straße 15|25996||128|xr|o
+Klaarstrand|ah|||Strandstraße 9|25996||11u|xg|o
+Strandhotel Sylt|h|||Strandstraße 11|25996||11u|x8|o
+Sylter Domizil|h|||Berthin-Bleeg-Straße 2|25996||127|yg|o
+Villa Klasen|h|||Westerstraße 16|25996||11y|xh|o
+HeidAway|ap||1|M.-T.-Buchholz-Stich 10b|25996||106|162|mo
+Ad Fontes|ap|||Dünenstraße 45|25996||12n|x7|mo
+Alexandra Appartements|ch|||Berthin-Bleeg-Straße 24|25996||12g|x6|mo
+Appartement Bi Lütten|ap||||||10n|xr|mo
+Chalet (nom non renseigné)|ch|||Grenzweg 5|25996||zl|x7|mo
+Chalet (nom non renseigné)|ch|||Osterweg 15|25996||11d|zu|mo
+Chalet (nom non renseigné)|ch|||Osterweg 22a|25996||10m|z0|mo
+Cozy Cottage|ap||||||12w|z4|mo
+Dünenhof zum Kronprinzen|ap|||Seestraße 18|25996||10m|vk|mo
+Gabriela Vogt|ch|||Grenzweg 2|25996||zo|x1|mo
+Gröde|ap|||Osterweg 16c|25996||11b|zm|mo
+Haus Hoch|ap|||Norder Wung 22|25996||11f|z6|mo
+Haus Kampwai|ap|||Kampener Weg 2a|25996||11v|zy|mo
+Haus Wonneberger|ch||||||118|xb|mo
+Haus Wonningstair|ap|||Dünenstraße 19|25996||11w|w8|mo
+Haus am Dorfteich|ap|||Am Dorfteich 9|25996||12q|yr|mo
+Hooge|ap|||Osterweg 16a|25996||118|zj|mo
+Horsa Hüs|ap||||||119|xq|mo
+Lille Bamse|ch|||Im Grund 10 a|25996||10y|wl|mo
+Lille Björn|ch|||Im Grund 10 b|25996||10y|wj|mo
+Liverpool|ap||||||11g|yx|mo
+Lorena|ch||||||123|ws|mo
+Meerlust|ap||||||123|wp|mo
+Nordseeblick II|ap|||Dünenstraße 21|25996||11y|wb|mo
+Oland|ap|||Osterweg 16b|25996||11a|zk|mo
+Sol y mar|ap|||Mittelweg 15b|25996||123|xf|mo
+Sölring Hüs|ap|||Westerstraße 22|25996||129|xp|mo
+Wallhof|ch||||||119|x2|mo
+Wendinghüs|ap||||||11f|wg|mo

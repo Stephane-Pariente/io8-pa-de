@@ -1,0 +1,32 @@
+@de_poppenhausen|50.0|9.7|de|Poppenhausen
+Rhön-Hotel Sonnenhof|h||35|Fliegerstraße 24|36163||3ua|1h2|o
+DJO-Landesheim Rodholz|ah||25|Heckenhöfchen 2|36163||3rw|1mb|o
+Rhön-Hotel Grabenhöfchen|h||18|Grabenhöfchen 1|36163||40r|1ku|o
+Goldener Stern|mh||8|Hauptstraße 2|97490||s8|3f2|o
+Landhaus Ingeborg|mh||7|7|||3ms|18a|o
+Jugendhaus Maulkuppe|ah||6|Maulkuppe 1|36163||42m|1db|o
+Bio-Gästehaus Rhöndistel|mh|||Rodholz 15|36163||3rg|1j1|o
+FeWo Hammenhof|ah|||Obereichenwinden 1a|36163||406|1ek|o
+Ferienwohnungen Grösch|mh|||Lahmenhof 2|36163||3ps|1j3|o
+Gasthof Heckenhöfchen|mh|||Heckenhöfchen 4|36163||3s7|1mf|o
+Gästehaus Elisabeth|mh|||Am Forsthaus 5|36163||3s4|1b1|o
+Gästehaus Silberdistel|mh|||St.-Laurentius-Straße 5|36163||3wn|1mj|o
+Haus am Grasberg|mh|||Grasberg 6|36163||3t7|1b7|o
+Hotel Rhön Garden|h|4||Kohlstöcken 4|36163||3qu|1n6|o
+Landgasthof "Zum Stern"|mh|||Marktplatz 5|36163||3rs|1as|o
+Landgasthof zum Heckenhöfchen|mh|||Heckenhöfchen 4|||3s6|1me|o
+Landhaus "Zur Schmiede"|mh|||Brunngrabenstraße 2|36163||3xd|1qz|o
+Landhaushotel Hof Wasserkuppe|h|4||Pferdskopfstraße 3|36163||3re|1cn|o
+Pension Edith|mh|||Wachtküppelstraße 11|36163||3r2|1ck|o
+Privatpension Detig|mh|||Mühlgasse 7|36163||3ri|1a9|o
+Rhön Panorama|ah|||4|36163||3mu|185|o
+Sonne Wasserkuppe|mh|||Georgstraße 19|36163||3rm|1av|o
+Storchshof|mh|||5|36163||3qp|176|o
+BIO-HOF Gensler|ch|||Hohensteg 5|||3un|1cx|mo
+Chalet (nom non renseigné)|ch||||||3t5|1b7|mo
+Ferienhaus|ch||||||3qv|1b8|mo
+Ferienwohnung "Lust auf Land"|ap|||Schwarzerden 2|36163||3pp|1lj|mo
+Ferienwohnung Müller|ap|||Remerz 6|36163||3sa|10r|mo
+Gasthaus "Zur Steinwand"|ap|||Steinwand 5a|36163||41n|1a3|mo
+Haflinger-Ferienhof Mehler|ap|||Hugograben 2|36163||3tn|19h|mo
+Hof Weber|ap|||Schwarzerden 5|36163||3pu|1md|mo

@@ -1,0 +1,9 @@
+@de_samerberg|47.6|12.0|de|Samerberg
+Bauer|mh|||Nudlbichl 1|83122||1ah|1qi|o
+Duftbräu|h|||1|83122||138|1n6|o
+Gästehaus St. Bartholomä|mh|||Roßholzen 10|83122||17o|1eq|o
+Weberhof|mh|||Brunn 1|83122||187|1bg|o
+Baumhaus Samerberg|ch||||||1d7|1fu|mo
+Ferienwohnungen Schoberhof|ap|||Sattelberg 3|83122||15f|1bu|mo
+Moserhof|ap|||1|83122||19s|1m4|mo
+Rieplhof|ap|||Oberleiten 1|83122||1d4|1hm|mo

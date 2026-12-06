@@ -1,0 +1,4 @@
+@de_brieden|50.0|7.1|de|Brieden
+Gasthaus Mohrs|mh||||||1gm|192|o
+Haus Pommerbach|ch||3|Im Bungert 6|56829||1gs|19v|mo
+Haus Wegwarte|ch||3|Im Bungert 6|56829||1gr|19w|mo

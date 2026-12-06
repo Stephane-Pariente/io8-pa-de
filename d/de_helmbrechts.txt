@@ -1,0 +1,7 @@
+@de_helmbrechts|50.1|11.5|de|Helmbrechts
+Gasthof Alte Post|mh|||Postweg 3|95233||120|14d|o
+Gasthof Rossner|h|||Hofer Straße 35|95233||13h|1p1|o
+Hotel Aurora|h||||||125|1o2|o
+Villa Weiss|h|||Luitpoldstraße 10|95233||12k|1o8|o
+Ferienhaus Köhler|ch|||1|95233||12s|1yt|mo
+Maison d'hôtes (nom non renseigné)|mh|3|||||185|102|mo

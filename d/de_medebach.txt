@@ -1,0 +1,62 @@
+@de_medebach|51.0|8.5|de|Medebach
+Hellwig|mh||3|Auf der Polter 7|59964||1wc|1dy|o
+Astenblick|mh|||Winterberger Straße 11|59964||1pr|sq|o
+Bauernhofpension Lempart|mh|||Petrus-Cramer-Straße 7|59964||1wx|1nz|o
+CVJM Freizeitheim|ah||||||1rb|22i|o
+Figgen|mh|||Wissinghauser Straße 9|59964||1u0|17g|o
+Haus Rengesberg|mh|||Am Dauren 2|59964||1wo|1mb|o
+Hotel Medebach|h||||||1j8|1km|o
+Kaiserhof|h|||Orkestraße 42|59964||1b7|1aa|o
+Kemper|mh|||An der Egge 4|59964||20u|1hm|o
+Kuehler Grund|mh|||Am Wendeplatz 2|59964||1yl|16o|o
+Landhotel Müller|h|3||Orkestraße 26|59964||1b6|1b9|o
+Lauras Landhaus|mh|||Am Backhaus 15|59964||1u2|17z|o
+Oberreuter|mh|||Referinghauser Straße 10|59964||1uu|17p|o
+Parkhotel|h|4|||||1ld|1hi|o
+Pension Hellwig-Eches|mh|||Grafschafter Straße 10|59964||1ww|1ng|o
+Sonnenblick|mh|||Oberschledorner Straße 7|59964||208|1ip|o
+Tanja Völlmecke|mh|||Auf dem Graben 19|59964||1w3|1os|o
+Troll's Brauhaus Hotel|h|||Oberstraße 37|59964||1jl|1ju|o
+Zum Riepen|mh|||Im Riepen 16|59964||20y|1hp|o
+Zur Post|mh|||Am Wendeplatz 5|59964||1yh|16h|o
+Zur Post|mh|||Am Ehrenmal 1|59964||1wv|1dt|o
+Alte Schule|ch||11|An der Schläde 2|59964||1us|173|mo
+Winterberger Tor|ch||8|Im Siepen 1|59964||1q8|tq|mo
+Hs. am Wilde Aar|ch||5|Am Ehrenmal 5|59964||1wz|1dj|mo
+Zum Tannenwirt|ap||5|Zum Spitzen Land 12|59964||1si|12m|mo
+Anna Figgen|ap||3|Steinacker 7|59964||1ut|16l|mo
+Rusti|ap||3|Steinacker 4|59964||1uz|16i|mo
+Lange|ap||2|Wissinghauser Straße 22|59964||1tl|16k|mo
+Zu den Erlen|ap||2|Zu den Erlen 2|59964||1sr|136|mo
+Am Freigericht|ch|||Zum Sürendahl 20|59964||201|1hf|mo
+Appartement touristique (nom non renseigné)|ap|||Zum Spitzen Land 11|59964||1sf|12m|mo
+Asmuth|ap|||Zur Schützenhalle 15|59964||203|1hq|mo
+Bellevue|ap|||Zum Anspel 21|59964||20g|1g2|mo
+Butterwege|ap|||Zum Sürendahl 3|59964||20b|1id|mo
+Center Parcs Park Hochsauerland|ch||||||1lz|1h8|mo
+Decker|ap|||Rickenweg 12|59964||1vw|1el|mo
+Eickhoff|ap|||Am Südhang 14|59964||20j|1gm|mo
+Eickhoff|ap|||Zum Anspel 23|59964||20h|1fw|mo
+Ferienhof Zur Hasenkammer|ch||||||1n6|1i3|mo
+Ferienwohnung Waldhaus Padberg|ap|||Recke 2|59964||1wi|1pn|mo
+Geck|ch|||Zum Anspel 18|59964||20k|1g9|mo
+Gerbracht|ap|||Zum Grunewald 2|59964||216|1h9|mo
+Haus Hesseberg|ch|||Am Krämershagen 3|59964||1lq|1c6|mo
+Horizont|ap|||Zum Pön 23|59964||20l|1fu|mo
+Landhaus Schlossberg|ap|||Winterberger Straße 17|59964||1pp|sa|mo
+Maresi|ap|||Zur Grund 9|59964||1wj|1fi|mo
+Molen|ch|||Zu den Erlen 5a|59964||1sv|12v|mo
+Peters|ap|||Zum Anspel 7|59964||20k|1gg|mo
+Quick|ap|||Zum Grunewald 1|59964||212|1hi|mo
+Rothaar|ch|||Zum Kirchenpfad 7|59964||1v3|183|mo
+Schweizes Ferienhof|ap|||Rickenweg 8|59964||1w6|1el|mo
+Schönhense|ap|||Grimmestraße 31|59964||20g|1h1|mo
+Schönhense|ap|||Zum Sürendahl 24|59964||201|1h7|mo
+Silberstrich|ap|||Zum Anspel 29|59964||20g|1fl|mo
+Strujik|ap|||St.-Nepomuk-Straße 10|59964||20g|1hr|mo
+Tulp|ch||||||1sh|12q|mo
+Villis|ch|||Referinghauser Straße 16|59964||1uz|181|mo
+Weber|ap|||Zum Anspel 23A|59964||20h|1g0|mo
+Weitblick|ap|||Zum Sürendahl 21|59964||1zz|1hl|mo
+Winterberg|ap|||Oberschledorner Straße 4|59964||20a|1ix|mo
+Zum Anspel|ap|||Zum Anspel 25|59964||20h|1ft|mo

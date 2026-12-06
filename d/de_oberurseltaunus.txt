@@ -1,0 +1,16 @@
+@de_oberurseltaunus|50.0|8.4|de|Oberursel (Taunus)
+Elaya Hotel Frankfurt Oberursel|h|4|220|Zimmersmühlenweg 35|61440||1h6|1fz|o
+Dorint Hotel Frankfurt - Oberursel|h|4|140|Königsteiner Straße 29|61440||1k4|18w|o
+Parkhotel Am Taunus|h|4|100|Hohemarkstraße 168|61440||1np|145|o
+Gästehaus Anton|mh||3|Gartenstraße 25|61440||1el|1ed|o
+Triller|mh||3|An der Brennersmühle 7|61440||1ip|1et|o
+Aparthotel Magnolia|h|||Hans-Mess-Straße 5|61440||1q3|1e1|o
+Dorint Hotel Frankfurt - Oberursel, Villa Gans|h|||Königsteiner Straße 29|61440||1k0|191|o
+Haus Altkönig|h|||Altkönigstraße 30|||1mz|zl|o
+Heidekrug|h|||Königsteiner Straße 30|61440||1jk|192|o
+Home for Times|h|||Lange Straße 142|61440||1ip|1ky|o
+Hotel Beuss|h|||Landwehr 6a|61440||1r9|1ak|o
+Hotel Schick|h|||Weinbergstraße 94|61440||1r3|1f8|o
+Lokki|mh||||||1jb|1fu|o
+O&O Hotel|h||||||1kg|1e2|o
+Naturfreundehaus Schuckardtsmühle|ch|||Altkönigstraße 53|61440||1kw|1bi|mo

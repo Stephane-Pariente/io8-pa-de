@@ -1,0 +1,3 @@
+@de_fluornwinzeln|48.1|8.3|de|Fluorn-Winzeln
+Gasthaus Hirsch|mh|||Schmidgasse 18|78737||1j5|1fn|o
+Hotel Glas B&B|mh|||Hauptstraße 9|78737||1jj|1gf|o

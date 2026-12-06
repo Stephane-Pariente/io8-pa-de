@@ -1,0 +1,18 @@
+@de_lohrammain|49.8|9.4|de|Lohr am Main
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Bundschuh|h|3|38|Am Kaibach 7|97816||1hi|1bw|o
+Zur alten Post|h||12|Steinfelder Straße 1|97816||1h0|1fd|o
+7 Zwerge|mh||7|Ludwigstraße 15|97816||1i7|1b6|o
+Privat-Pension Wack|mh||3|Müller-Thurgau-Weg 4|97816||1gg|1gg|o
+ACHAT Hotel Lohr am Main|h|||Jahnstraße 2|97816||1ik|1dk|o
+Bike Lodge Spessart|h|||Hofstettener Straße 14|97816||1mg|1ml|o
+Buchenmühle|h|||Buchentalstraße 23|97816||1gj|1q9|o
+Frankenhof|h|||Sendelbacher Straße 38|97816||1gr|1f8|o
+Hotel & Gasthof Spessarttor|h|||Wombacher Straße 140|97816||1d5|1bx|o
+Hotel Franziskushöhe|h|||Ruppertshüttener Straße 72|97816||1mu|1db|o
+hello@weekly-lohr.de|h|||Alfred Stumpf Str. 6|97816|||||1
+Auszeit im Denkmal|ch|||Hofgartenstraße 3|97816||1lx|1l4|mo
+Ferienwohnung Mainblick Brigitte|ap|||Hofgartenstraße 3A|97816||1lv|1l2|mo
+Haus Driktis|ap|||Dorfstraße 34|97816||1mm|1zm|mo
+Haus Mehling|ap|||Mollbrunnstraße 7|97816||1n7|1zq|mo
+Haus Riedmann|ap|||Mollbrunnstraße 14|97816||1n7|1zy|mo

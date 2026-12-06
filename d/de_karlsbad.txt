@@ -1,0 +1,6 @@
+@de_karlsbad|48.7|8.3|de|Karlsbad
+Alte Apotheke|mh|||Ettlinger Straße 20|76307||1od|1kk|o
+Bibelheim Bethanien|h||||||1lv|1io|o
+Hotel Maxis|h|||Im Stöckmädle 15|76307||1et|1ma|o
+Landgasthof Pension Zum Hirsch|h||||||1ma|1r0|o
+Pension Landsitz|mh||||||1ln|1jp|o

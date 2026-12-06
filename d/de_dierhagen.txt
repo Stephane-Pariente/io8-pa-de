@@ -1,0 +1,20 @@
+@de_dierhagen|54.1|12.2|de|Dierhagen
+Ostseehotel Dierhagen|h|3|162|Wiesenweg 1|18347||1ji|15a|o
+Pension Stocker|mh||18|Neue Straße 6|18347||1gi|17s|o
+Aparthotel & Restaurant Haus Windhook|h|3||Amselweg 4|18347||1lm|15s|o
+Blinkfüer-Blinkfeuer|h|||Schwedenschanze 20|18347||1l1|16c|o
+Dat Schnitzelhus|mh|||Am Badesteig 8a|18347||1hd|115|o
+FeWo - Zimmer - Pension -Radler|mh||||||1hh|17k|o
+Haus am See|mh|||Zur Bockwiese 3|18347||1gr|19g|o
+Hotel Blinkfüer|h|||An der Schwedenschanze 20|18347||1l2|16f|o
+Pension & Cafe Schreiber|mh|||Deichweg 8|18347||1jr|13p|o
+Pension Schuldt|mh||||||1cb|1b4|o
+Pension amo marem|mh|||Seestraße 5b|18347||1h9|18w|o
+Ferienwohnung "Sünnsiet"|ap||2|Wiesenweg 2-7|18347||1jn|14p|mo
+Chalet (nom non renseigné)|ch||||||1ep|wg|mo
+Chalet (nom non renseigné)|ch||||||1dy|wl|mo
+Hôtel (nom non renseigné)|h|||Peter-Jahnke-Straße 1a|18347||1gp|112|mo
+Maison d'hôtes (nom non renseigné)|mh|||Strandstraße 8|18347||1hh|17k|mo
+Retzlaff|ap|||Neue Reihe 6|||1cv|1bn|mo
+Strandgut|ap|||Ernst-Moritz-Arndt-Straße 2|18347||1h7|12g|mo
+amo solem|ch|||Seestraße 5a|18347||1h9|18u|mo

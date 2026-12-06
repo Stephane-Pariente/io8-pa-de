@@ -1,0 +1,19 @@
+@de_erden|49.8|6.9|de|Erden
+Die Pension auf dem Weingut|mh||8||||1d7|10z|o
+"Alter Weinhof" Gästehaus Andrea Krämer|mh||4|Hauptstraße 69|54492||1dk|xi|o
+Ferienresidenz Anita Schwaab|mh||3|Brückenstraße 5|54492||1dc|10s|o
+Gasthaus Hanio "zum Moseltal"|mh|||Am Moselufer 18|54492||1dt|yt|o
+Gästehaus Georg Faber|mh||||||1dr|yh|o
+Gästehaus Schwaab "Am Ehrenmal"|mh|||Am Ehrenmal 11|54492||1dd|z1|o
+Gästehaus Schwaab "In den Weingärten"|mh|||In den Weingärten 30|54492||1d8|z3|o
+Privatzimmer Manfred Mentges|mh|||Zur Kapelle 3|54492||1dn|yl|o
+PrivatzimmerAnton Schwaab|mh|||Auf der Geig 5|54492||1dt|x3|o
+Wein- und Gästehaus Uwe Schwaab|mh|||Am Moselufer 5|54492||1dx|xz|o
+Weingut & Gästehaus Hermann-Josef Schwaab & Sohn|mh|||Im Unterdorf 10|54492||1dq|yw|o
+Weingut - Gästehaus Klaus Lotz|mh|||Hauptstraße 71|54492||1dk|xe|o
+Weingut Steilen-Coen|mh|||In den Weingärten 13|54492||1dg|yb|o
+Weingut und Gästehaus Gerd Faber|mh|||Hauptstraße 61a|54492||1dl|xt|o
+Weingut und Gästehaus Schwaab-Dietz|mh|||Im Unterdorf 7|54492||1dq|yz|o
+Weingut-Gästehaus Kaufmann-Schneider|mh|||Fährstraße 2-4|54492||1dv|yi|o
+Weinhof Sankt Anna|mh|3||Brückenstraße 2|54492||1dj|107|o
+Ferienhaus Schwaab-Scherr|ch|||Hauptstraße 44|54492||1dr|yd|mo

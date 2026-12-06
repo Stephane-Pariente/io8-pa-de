@@ -1,0 +1,27 @@
+@de_ahrenshoop|54.2|12.3|de|Ahrenshoop
+Künstlerquartier Seezeichen|h|4|53|Dorfstraße 22|18347||1eh|x8|o
+Der Fischländer|h|4|29|Dorfstraße 47e|18347||1fj|zt|o
+Aparthotel Saatmann|h|||Bernhard-Seitz-Weg 17|18347||1ct|wf|o
+Der Charlottenhof|h|||Grenzweg 3|18347||1dr|we|o
+Ferienappartements "Zwischen Meer und Bodden"|h|||Niehäger Straße 30|18347||17m|uk|o
+Haus Antje|h|||Hauptstraße 2|18347||1cm|wf|o
+Haus Nordlicht|mh|||Dorfstraße 34|18347||1ew|y7|o
+Hotel Fischerwiege|h|||Schifferberg 9a|18347||1f8|zw|o
+Hotel Namenlos|h|||Dorfstraße 44|18347||1ey|yr|o
+Hotel Zum Standläufer|h|||Dorfstraße 31|18347||1ed|xj|o
+Künstlerquartier SEEZEICHEN Ahrenshoop|h|||Strandweg|18347||1eg|x9|o
+Landhaus Morgensünn|h|||Bauernreihe 4d|18347||18a|uu|o
+Landhaus Susewind|h|||Bauernreihe 4a|18347||18f|v6|o
+Pension Brilke|mh|||Niehäger Straße 1|18347||19f|ub|o
+Strandhaus Ahrenshoop|h|||Schifferberg 16|18347||1fq|109|o
+The Grand Ahrenshoop|h|||Schifferberg 24|18347||1f4|yx|o
+Appartement touristique (nom non renseigné)|ap|||Dorfstraße 21|||1e5|xe|mo
+Appartement touristique (nom non renseigné)|ap||||||1gr|125|mo
+Buhne 12|ap||||||1dn|va|mo
+Carl-Rahtjen-Haus|ch|||Dorfstraße 18a|18347||1ec|x5|mo
+Doris-am-Ende-Haus|ch|||Dorfstraße 20b|18347||1ef|x5|mo
+Gästehaus Daddeldu|ap||||||1fz|114|mo
+Oskar-Frenzel-Haus|ch|||Dorfstraße 20a|18347||1ee|x7|mo
+Stranddiestel|ap|||Schifferberg 5|18347||1f5|za|mo
+Thuro-Balzer-Haus|ch|||Dorfstraße 18b|18347||1ed|x3|mo
+Villa Sonnenfrieden|ap|||Dorfstraße 52|18347||1g8|11i|mo

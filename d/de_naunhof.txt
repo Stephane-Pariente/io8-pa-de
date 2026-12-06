@@ -1,0 +1,8 @@
+@de_naunhof|51.1|12.4|de|Naunhof
+Freizeit und Bildungsstätte Grillensee|ah||||||1fw|1lk|o
+Hotel Rosengarten|h|||Nordstraße 22|04683||1dd|1i6|o
+Lindenhof|h|||Hauptstraße 36|04683||1en|11d|o
+Mühle Erdmannshain|mh|||Eichaer Straße 40b|04683||1gr|1cv|o
+Paulchen|h||||||1d8|1er|o
+Pension Paulchen|h|||Leipziger Straße 24|04683||1ev|yx|o
+Ferienwohnung MaXel|ap|||Brandiser Weg 8|04683||1ih|1sd|mo

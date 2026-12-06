@@ -1,0 +1,15 @@
+@de_annabergbuchholz|50.4|12.8|de|Annaberg-Buchholz
+Hotel Wilder Mann|h|4|71|Markt 13|09456||1e6|1k6|o
+Landhaus am Frohnauer Hammer|mh||5||||1el|1is|o
+Alt Annaberg|h|||Farbegasse 4|09456||1e2|1lg|o
+Berghotel Pöhlberg|h|||Ernst-Roch-Straße 20|09456||1cd|1rv|o
+Inklusionshotel Anna + Sascha|h|||Buchholzer Straße 36|09456||1d6|1k0|o
+Parkhotel Waldschlösschen|h|4||Waldschlößchenpark 1|09456||1by|1id|o
+Pension Clärchen|mh||||||1dg|1k5|o
+Pension Pöhlbergblick|mh|||Alte Schlettauer Straße 50|09456||1c0|1e0|o
+Auberge de jeunesse (nom non renseigné)|ah|||Hans-Witten-Straße 31|09456||1b2|1jf|mo
+Ferienwohnung Talblick|ap||||||1fw|1lj|mo
+Ferienwohnung am Stadtrand|ap|||Straße des Friedens 14|09456||16n|1jb|mo
+Ferienwohnungen Altstadtherz|ap|||Mühlweg 8|09456||1eg|1kg|mo
+Landhaussuite|ap||||||1dm|1lf|mo
+Storchennest|ap||||||1dl|1lg|mo

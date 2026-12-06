@@ -1,0 +1,62 @@
+@de_viechtach|48.9|12.7|de|Viechtach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Burghotel Sterr|h|4||35|94234||1f1|1vd|o
+Ferienhof Amberger|pe|||Kirchstraße 16, Ortsteil Wiesing|94234|||||1
+Ferienhof Reiserberg|pe|||Pirka, Reiserberg 1|94234|||||1
+Ferienwohnungen Penzkofer *****|pe|||Rannersdorf 7|94234|||||1
+Hotel & Chalets Sterr|h|||Neunußberg 35|94234|||||1
+Hotel Schmaus|h|||Stadtplatz 5|94234||1e3|1fw||1
+Restaurant Miethaner|h|3|||||1rk|1d0|o
+Rita Vogel|mh|||Linprunstraße 26|||1dq|1f2|o
+Sporthotel Am Pfahl|h|||Waldfrieden 1|94234||1dw|19m||1
+Stadthotel Viechtach|h|||2|||1dh|1fi|o
+Zum Iglhaut|ah|||Mönchshofstraße 24|94234||1db|1g4|o
+Adventure Camp Schnitzmühle|cp|||Schnitzmühle 1|94234||1b4|1mz|m|1
+Adventure Camp Schnitzmühle|cp|||Schnitzmühle 1|94234||1b4|1mz|m|1
+All inkl GästeCard Ferienwohnungen Heigl|ap|||Amesberg 5|94234||||m|1
+Bayerwaldapartment|ap|||Arberstr. 6|94234||||m|1
+Camping Höllensteinsee|cp|||Leitenweg 12|94234||1jv|1cy|m|1
+Casa de Luisa *****|ap|||Gartenstraße 30|94234||||m|1
+Chalet (nom non renseigné)|ch||||||1ay|1jc|mo
+Erdhaus|ap|||Altenstein 3c|94234||1eo|1k0|mo
+Feriendorf Schwarzholz * - *****|ap|||Schwarzholzstraße 15|94234||||m|1
+Feriendorf Schwarzholz, Rezeption|ch||||||1b0|1jh|mo
+Ferienhaus Altmann ****|ap|||Rattersberg 7|94234||||m|1
+Ferienhaus Artmann|ap|||Wiesing, Moosauerstraße 16|94234||||m|1
+Ferienhaus De Lux|ap|||Bärndorf 7 1/2|94234||||m|1
+Ferienhaus Gruber F****|ap|||Plöß 18|94234||||m|1
+Ferienhaus Piller|ap|||Gstadt 6|94234||||m|1
+Ferienhaus Wanninger *****|ap|||Hinkhof 3|94234||1ie|1r7|m|1
+Ferienhaus Wieser F****|ap|||Pfaffenzell 10|94234||||m|1
+Ferienhof Trum|ap||||||1id|1rg|mo
+Ferienhof Trum F****|ap|||Hinkhof 5|94234||||m|1
+Ferienhof Waldblume|ap|||Enzleinsgrub 3|94234||||m|1
+Ferienhof Wolf|ap|||Rannersdorf 1|94234||16t5|4bs|m|1
+Ferienwohnung Hauner|ap|||Schlatzendorf 38|94234||||m|1
+Ferienwohnung Höpfl F*****|ap|||Amesberg 19|94234||||m|1
+Ferienwohnung Kufner ****|ap|||Bärndorf 18|94234||||m|1
+Ferienwohnung Lieblingsplatz *****|ap|||Moosauer Straße 11|94234||||m|1
+Ferienwohnung Preiß|ap|||Neunußberg 5a|94234||||m|1
+Ferienwohnung SEELENPLATZL|ap|||Pointstr. 3|94234||||m|1
+Ferienwohnung zur Wacht|ap|||Zur Wacht 2|94234||||m|1
+Ferienwohnungen Heimerl ****|ap|||Rattersberg 3|94234||||m|1
+Ferienwohnungen Muhr|ap|||Rannersdorf 10|94234||||m|1
+Ferienwohnungen Weghofer ****|ap|||Rannersdorf 3|94234||||m|1
+Goldenes Haus 71|ch|||Schnitzmühle 1|94234||1b8|1nn|mo
+Goldenes Haus 72|ch|||Schnitzmühle 1|94234||1b9|1no|mo
+Goldenes Haus 73|ch|||Schnitzmühle 1|94234||1bb|1nq|mo
+Goldenes Haus 74|ch|||Schnitzmühle 1|94234||1bc|1ns|mo
+Goldenes Haus 75|ch|||Schnitzmühle 1|94234||1bd|1nt|mo
+Haus Samoa|ap|||Altenstein 3b|94234||1en|1k1|mo
+Haus Waldhorn|ap|||Waldfrieden 17|94234||||m|1
+Haus Wilderer|ap|||Waldfrieden 17|94234||||m|1
+Haus der Sinne|ap|||Altenstein 3a|94234||1em|1k1|mo
+KNAUS Campingpark Viechtach|cp|||Waldfrieden 22|94234||1f4|163|m|1
+KNAUS Campingpark Viechtach|cp|||Waldfrieden 22|94234||1f4|163|m|1
+Parkplatz an der Bierfeldstraße - P1 Zentrum (Öffentlicher Parkplatz)|cp|||Bierfeldstraße|94234||||m|1
+Schloßberghaus|ch||||||1eo|1uu|mo
+Schwarzes Haus 61|ch||||||1ba|1nm|mo
+Schwarzes Haus 62|ch||||||1bb|1nn|mo
+Schwarzes Haus 63|ch||||||1bc|1np|mo
+Schwarzes Haus 64|ch||||||1bd|1nq|mo
+Schwarzes Haus 65|ch||||||1be|1ns|mo

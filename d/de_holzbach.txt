@@ -1,0 +1,4 @@
+@de_holzbach|49.8|7.4|de|Holzbach
+Hunsrück Stern|mh|||Hauptstraße 5|55469||17a|10a|o
+Maison d'hôtes (nom non renseigné)|mh|||Höhenhof|55469||14s|11b|mo
+Maison d'hôtes (nom non renseigné)|mh||||||169|10y|mo

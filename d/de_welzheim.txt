@@ -1,0 +1,16 @@
+@de_welzheim|48.7|9.5|de|Welzheim
+Hotel Garni Waldhorn|h|||Rudersberger Straße 4|73642||1d6|11d|o
+Hotel Reich am Ebnisee|h|3||Ebnisee 2|73667||1p7|v0|o
+Naturfreundehaus Auf der Heide|ah|||3|73642||1c2|14s|o
+Appartement Finke|ap|||Oberer Wasen 37|73642||1eb|11t|mo
+Appartement touristique (nom non renseigné)|ap||||||1bs|12p|mo
+Chalet (nom non renseigné)|ch||||||1kh|164|mo
+Ferienwohnung Bea|ap|||Untermühlstraße 38|73642||1cz|12j|mo
+Ferienwohnung Borkowski|ap|||Krummäcker 9|73642||1e4|12m|mo
+Ferienwohnung Brekerbohm|ap|||Posener Weg 5|73642||1e0|z0|mo
+Ferienwohnung Brinkmann|ap|||Römerweg 45|73642||1b4|130|mo
+Ferienwohnung Hörsch|ap|||Bussardweg 15|73642||1d2|yl|mo
+Ferienwohnung Mayer|ap|||Holunderweg 9|73642||1bz|122|mo
+Ferienwohnung Schramm|ap|||Oberer Wasen 74|73642||1ea|12k|mo
+Ferienwohnung Wenzel-Zaier|ap|||Löbauer Weg 7|73642||1eo|za|mo
+Trinklehof|ap|||Am Waaghäusle 36|73642||1jr|15b|mo

@@ -1,0 +1,6 @@
+@de_feldkirchenwesterham|47.8|11.7|de|Feldkirchen-Westerham
+Aschbacher Hof|h|||Aschbach 3|83620||wp|x3|o
+Gasthof Hotel Zur schönen Aussicht|h|||Schöne Aussicht 9|83620||wt|1kv|o
+Gasthof Höhenrain|mh||||||zd|1jc|o
+Haus Schnürmann|mh||||||vd|1ni|o
+Weberhof Ferienwohnungen|ap|||Aschbach 17|83620||xc|vn|mo

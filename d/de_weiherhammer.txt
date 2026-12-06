@@ -1,0 +1,4 @@
+@de_weiherhammer|49.5|11.9|de|Weiherhammer
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Cafe Lohbachwinkel|h|||Bergstraße 2|92729||12j|18r|o
+Hotel Witt am See - Garni|h|||Hauptstraße 8-10|92729||10q|186||1

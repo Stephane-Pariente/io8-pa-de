@@ -1,0 +1,17 @@
+@de_erbendorf|49.7|7.7|de|Erbendorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+ARIBO Hotel Erbendorf|h|||Tirschenreuther Str. 28|92681|||||1
+Aribo Hotel|h|4||Tirschenreuther Straße 29|92681||11j|xmn|o
+Grandlhof Zoigl|mh|||Ackerstraße 9|92703||10k|xxh|o
+Hotel Schloss Wildenreuth|h||||||rv|xs9|o
+Ferienhaus Zur Preußenhexe|ap|||Straßenschacht 7|92681||||m|1
+Ferienhof Schinner|ap|||Wetzldorf 1|92681||||m|1
+Ferienhof Schraml|ap|||Napfberg 3|92681||1h0|xlt|m|1
+Ferienwohnung Grünauer|ap|||Hauxdorf 20|92681||||m|1
+Ferienwohnung Schmidt|ap|||Ringstraße 6|92681||||m|1
+Ferienwohnung Stapelfeldt|ap|||Pfaben 11|92681||||m|1
+Ferienwohnung Stock|ap|||Mühlgasse 3|92681||||m|1
+Ferienwohnung Tretter Natur Pur|ap|||Pfaben 17|92681||||m|1
+Ferienwohnung Trogschneider Hof|ap|||Wildenreuth F 5|92681||s4|xrj|m|1
+Ferienwohnung am Schloss|ap|||Wildenreuth K 3|92681||5p9|109|m|1
+Gästehaus Wellenhöfer|ap|||Frühmeßgasse 23|92681||||m|1

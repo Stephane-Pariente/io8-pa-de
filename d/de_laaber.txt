@@ -1,0 +1,7 @@
+@de_laaber|0|0|de|Laaber
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Café Zeitler|pe|||Regensburger Str. 22|93164|||||1
+FeWo "Die Schleif"|ap|||Augasse 4|93164||||m|1
+Ferienwohnung Lehner|ap|||Tannenstraße 16|93164||||m|1
+Haus am Burgweg|ap|||Burgweg 14|93164||||m|1
+Haus am Burgweg|ap|||Burgweg 14|93164||||m|1

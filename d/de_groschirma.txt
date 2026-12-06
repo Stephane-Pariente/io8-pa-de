@@ -1,0 +1,8 @@
+@de_groschirma|50.8|13.1|de|Großschirma
+Pilgerherberge|mh||1|Hauptstraße 50|09603||1a6|1jz|o
+Die fröhliche Einkehr|mh|||Breitenbacher Straße 1|||1rd|1n2|o
+Landhaus Zur grünen Linde|h|||Hauptstraße 121|09603||1a3|1cl|o
+Pension Hufengut|mh|||Breitenbacher Straße 39|09603||1r0|1ng|o
+Room-24|h|||Leipziger Straße 5a|09603||1gd|1cp|o
+Schwarzes Roß|h|||Freiberger Straße 9|09603||1ro|1lk|o
+Universitas im Bauernhaus|ah||||||1gc|u5|o

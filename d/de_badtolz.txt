@@ -1,0 +1,28 @@
+@de_badtolz|47.6|11.4|de|Bad Tölz
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Tölzer Hof|h|4|86|Rieschstraße 21|83646||18s|15f|o
+Hotel am Wald|h||34|Austraße 39|83646||1at|184|o
+Posthotel und Gasthof zum Kolberbräu|h|3|30|Marktstraße 29|83646||18s|185|o
+Ferienhotel Haus Maximilian|h||22|Höckhstraße 9a|83646||190|14a|o
+Altes Zollhaus Tölz|h|3|16|Benediktbeurer Straße 7|83646||174|12m|o
+Gasthof Zantl|h||6|Salzstraße 31|||18y|19o|o
+BSW Ferienhotel Isarwinkel|h|||Ludwigstraße 6-8|83646||18b|15o|o
+DJH Jugendherberge Bad Tölz|ah|||Am Sportpark 4|83646||17b|1dq|o
+Das Dietmanns|h|||Marktstraße 39|83646||18s|18d|o
+Die Villa|mh|||Anton-Höfter-Straße 10|||17o|1em|o
+E.ON Energie AG Gästehaus Bichlerhof|mh|||Am Bichlerhof 11|83646||18p|127|o
+Gästehaus Pension Rosl|mh|||Annastraße 2a|83646||185|14p|o
+Gästehaus Simon|mh|||Tannenbergstraße 5|83646||18i|149|o
+Hotel BERGEBLICK|h|||Wackersberger Straße 21|83646||16j|14u|o
+Hotel Kolbergarten|h|||Fröhlichgasse 5|83646||192|17s|o
+Hotel Leonhardihof|h|||Seppstraße 6|83646||18z|14i|o
+Hotel Ristorante - Milano|h|||Salzstraße 18|83646||18y|1a1|o
+Hotel am Wald Bad Tölz|h|3||Austr. 39|83646|||||1
+Landgasthof Einbachmühle|h|||Einbachstraße 119|||18z|130|o
+Pension Sybille|mh||||83646||185|13v|o
+Der Jägerhof - Ferienwohnungen|ap|||Schützenstraße 41|83646||17n|14x|mo
+Ferienunterkünfte Bergeblick|ch|||Wackersberger Straße 21|83646||16q|14k|mo
+Haus Fichteneck|ch|||Höckhstraße 24|83646||193|13k|mo
+Haus Sachs - Ferienwohnungen|ap|||Schießstattstraße 2|83646||19h|18p|mo
+Villa Flora|ch|||Ludwigstraße 5|83646||184|160|mo
+Weber Ferienwohnungen|ap|||Herderstraße 2|83646||184|14z|mo

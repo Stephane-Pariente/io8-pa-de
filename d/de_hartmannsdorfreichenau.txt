@@ -1,0 +1,3 @@
+@de_hartmannsdorfreichenau|50.6|13.4|de|Hartmannsdorf-Reichenau
+Weichelt-Mühle|mh|||42|01762||1d7|1ht|o
+Ferienwohnung Bretschneider|ap|||Untere Dorfstraße 112b|01762||1md|1az|mo

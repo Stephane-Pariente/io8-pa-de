@@ -1,0 +1,11 @@
+@de_geeste|52.4|7.1|de|Geeste
+Hotel Aepken|h||16|Wietmarscher Damm 10|49744||1gb|zo|o
+Hotel und Restaurant "Zur Krone"|h|3|13|Osterbrocker Straße 106|49744||1j5|1go|o
+Germer Möller|h|||Meppener Straße 117|49744||1qj|11j|o
+Chalet (nom non renseigné)|ch|||Am See 74|49744||1h5|1bv|mo
+Chalet (nom non renseigné)|ch|||Am See 9|49744||1hn|1c2|mo
+Chalet (nom non renseigné)|ch|||Am See 20|49744||1hg|1bg|mo
+Ferienhaus Annchen|ch|||Am See 72|49744||1h6|1bt|mo
+Ferienhaus Kilian|ch|||Am See 72a|49744||1h7|1bs|mo
+Ferienwohnung Grewe|ap|||Mühlenstraße 35|49744||1dw|107|mo
+Jugendgästehaus|ch|||Biener Straße 13|49744||1i2|1d4|mo

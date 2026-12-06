@@ -1,0 +1,5 @@
+@de_oevenum|54.6|8.4|de|Oevenum
+Danners Landhaus|h|||Buurnstrat 49|25938||v3|10h|o
+Kröger's Dörpskrog|h|||Dörpstrat 24|25938||un|10c|o
+Rackmers Hof|h|||Buurnstrat 1|25938||ud|10u|o
+Sophienhof|ap|||Buurnstrat 80|25938||vj|z8|mo

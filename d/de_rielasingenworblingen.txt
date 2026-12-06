@@ -1,0 +1,4 @@
+@de_rielasingenworblingen|47.6|8.7|de|Rielasingen-Worblingen
+Alte Mühle|h|||Singener Straße 3|78239||11l|12u|o
+Hotel Krone|h||||||10f|127|o
+Löwen|h|||Hauptstraße 18|78239||10w|124|o

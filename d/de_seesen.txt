@@ -1,0 +1,13 @@
+@de_seesen|51.7|10.0|de|Seesen
+Alter Kammerkrug|mh||||||1v5|zt|o
+Hotel Görtler|h|||Bulkstraße 1|38723||1ig|1ha|o
+Hotel Seesen|h|||Lautenthaler Straße 70|38723||1f6|1jz|o
+Hotel Zum Rathaus|h||||||1v3|ze|o
+Hotel hArz7|h|||Am Zainer Berg 3|38723||1wv|12c|o
+Pension Berger|mh|||Ostlandstraße 30|38723||1wr|zk|o
+Pension Brunhilde Pflug|mh||||||1fu|1jc|o
+Pension Rote Rosen|mh||||||1ei|18l|o
+Wilhelmsbad|h|||Frankfurter Straße 10|38723||1gc|1ac|o
+Zum Alten Fritz|h|||Frankfurter Straße 2|38723||1gm|1ai|o
+Christianes Ferienwohnung|ap||||||1g5|1g8|mo
+Ferienwohnung Altenhoff|ap||||||1gn|1h0|mo

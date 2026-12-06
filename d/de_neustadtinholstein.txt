@@ -1,0 +1,198 @@
+@de_neustadtinholstein|53.9|10.6|de|Neustadt in Holstein
+Appartementhaus Rosengarten|mh|||Högerrup 3|23730||1n0|1q7|o
+Arborea Marina Resort Neustadt|h|||An der Wiek 7-15|23730||1ha|1k4|o
+Ferienpark AM WALDRAND|h|||Wiesenstraße 23|23730||1gp|21m|o
+Gästehaus Windrose|mh|||Pelzerhakener Straße 21|23730||1gw|1zf|o
+Hamburger Hof|h|2||Lienaustraße 26|23730||1l7|1kz|o
+Hotel Baltic|h|||Galgenberg 1|23730||1l0|1kv|o
+Hotel Holländersruh|h|||Kremper Straße 13|23730||1m0|1nt|o
+Hotel Restaurant Stadt Kiel|h|||Lienaustraße 8|23730||1ld|1ls|o
+Hotel Strandkind|h|||Pelzerhakener Straße 43|23730||1h6|1xf|o
+OASE-Heilhaus e.V.|h|||Schaarweg 70a|23730||1is|26s|o
+Seehof Rettin|h||||||1iw|27g|o
+Umwelthaus Neustädter Bucht|mh|||Am Strande 9|23730||1he|1oc|o
+Albatross|ch||||||1fw|22b|mo
+Aloha|ch||||||1g4|235|mo
+Anny von Hamburg|ch||||||1fz|230|mo
+Apartmenthaus 1|ch||||||1ht|1je|mo
+Appartement touristique (nom non renseigné)|ap|||Schaarweg 8a|23730||1h5|216|mo
+Aschanti of Saba|ch||||||1fu|22b|mo
+Barkentine|ch||||||1fq|21u|mo
+Barking Sands|ch||||||1ga|22y|mo
+Black Pearl|ch||||||1g0|22l|mo
+Blinkfüer|ch||||||1fs|226|mo
+Chalet (nom non renseigné)|ch|||Zum Leuchtturm 6e|23730||1g0|20x|mo
+Claus Störtebecker|ch||||||1g3|22b|mo
+Cutty Sark|ch||||||1fw|22m|mo
+DasStrandhaus|ch||||||1k8|2aw|mo
+Diamond Head|ap||||||1gb|22x|mo
+Elbe 3|ch||||||1fv|22j|mo
+Endeavour|ch||||||1g0|22u|mo
+Eye of the Wind|ch||||||1fu|22e|mo
+Ferienhaus 1|ch||||||1gs|21o|mo
+Ferienhaus 10|ch||||||1gq|21w|mo
+Ferienhaus 11|ch||||||1gt|21w|mo
+Ferienhaus 12|ch||||||1gs|21x|mo
+Ferienhaus 13|ch||||||1gr|21y|mo
+Ferienhaus 14|ch||||||1gq|21z|mo
+Ferienhaus 15|ch||||||1gp|220|mo
+Ferienhaus 16|ch||||||1gn|21z|mo
+Ferienhaus 17|ch||||||1go|21y|mo
+Ferienhaus 18|ch||||||1gp|21w|mo
+Ferienhaus 19|ch||||||1go|220|mo
+Ferienhaus 2|ch||||||1gr|21q|mo
+Ferienhaus 3|ch||||||1gq|21s|mo
+Ferienhaus 4|ch||||||1gq|21u|mo
+Ferienhaus 5|ch||||||1gt|21q|mo
+Ferienhaus 6|ch||||||1gs|21s|mo
+Ferienhaus 7|ch||||||1gt|21s|mo
+Ferienhaus 8|ch||||||1gs|21u|mo
+Ferienhaus 9|ch||||||1gr|21v|mo
+Ferienwohnungen La Casa|ap|||Eschenweg 4|23730||1gy|1xp|mo
+Flying Cloud|ch||||||1fy|22l|mo
+Gorch Fock|ch||||||1fz|22s|mo
+Gud-win|ch||||||1fw|22o|mo
+Haiku|ch||||||1g3|23i|mo
+Hana|ch||||||1g5|232|mo
+Hanapepe Bay|ch||||||1ga|22x|mo
+Hans Albers|ch||||||1fs|21p|mo
+Haus 1|ch|||Auf der Pelzerwiese 33|23730||1gn|23a|mo
+Haus 11|ch|||Auf der Pelzerwiese 33|23730||1gq|23i|mo
+Haus 12|ch|||Auf der Pelzerwiese 33|23730||1gq|23f|mo
+Haus 13|ch|||Auf der Pelzerwiese 33|23730||1gr|23d|mo
+Haus 14|ch|||Auf der Pelzerwiese 33|23730||1gr|23c|mo
+Haus 15|ch|||Auf der Pelzerwiese 33|23730||1gq|23b|mo
+Haus 16|ch|||Auf der Pelzerwiese 33|23730||1gs|23a|mo
+Haus 17|ch|||Auf der Pelzerwiese 33|23730||1gt|238|mo
+Haus 18|ch|||Auf der Pelzerwiese 33|23730||1gt|236|mo
+Haus 19|ch|||Auf der Pelzerwiese 33|23730||1gs|235|mo
+Haus 2|ch|||Auf der Pelzerwiese 33|23730||1gp|23c|mo
+Haus 20|ch|||Auf der Pelzerwiese 33|23730||1gt|232|mo
+Haus 21|ch|||Auf der Pelzerwiese 33|23730||1gu|234|mo
+Haus 22|ch|||Auf der Pelzerwiese 33|23730||1gu|232|mo
+Haus 23|ch|||Auf der Pelzerwiese 33|23730||1gu|230|mo
+Haus 24|ch|||Auf der Pelzerwiese 33|23730||1gv|230|mo
+Haus 25|ch|||Auf der Pelzerwiese 33|23730||1gw|22x|mo
+Haus 29|ch|||Auf der Pelzerwiese 33|23730||1gx|22v|mo
+Haus 3|ch|||Auf der Pelzerwiese 33|23730||1go|23g|mo
+Haus 30|ch|||Auf der Pelzerwiese 33|23730||1gw|22u|mo
+Haus 31|ch|||Auf der Pelzerwiese 33|23730||1gu|22t|mo
+Haus 32|ch|||Auf der Pelzerwiese 33|23730||1gt|22s|mo
+Haus 33|ch|||Auf der Pelzerwiese 33|23730||1gs|22s|mo
+Haus 34|ch|||Auf der Pelzerwiese 33|23730||1gr|22r|mo
+Haus 35|ch|||Auf der Pelzerwiese 33|23730||1gp|22t|mo
+Haus 36|ch|||Auf der Pelzerwiese 33|23730||1gq|22q|mo
+Haus 37|ch|||Auf der Pelzerwiese 33|23730||1go|22p|mo
+Haus 38|ch|||Auf der Pelzerwiese 33|23730||1go|22s|mo
+Haus 39|ch|||Auf der Pelzerwiese 33|23730||1gn|22q|mo
+Haus 4|ch|||Auf der Pelzerwiese 33|23730||1gn|23e|mo
+Haus 40|ch|||Auf der Pelzerwiese 33|23730||1gp|22w|mo
+Haus 41|ch|||Auf der Pelzerwiese 33|23730||1gn|22v|mo
+Haus 42|ch|||Auf der Pelzerwiese 33|23730||1gn|22y|mo
+Haus 43|ch|||Auf der Pelzerwiese 33|23730||1go|22z|mo
+Haus 44|ch|||Auf der Pelzerwiese 33|23730||1gp|231|mo
+Haus 45|ch|||Auf der Pelzerwiese 33|23730||1gn|231|mo
+Haus 46|ch|||Auf der Pelzerwiese 33|23730||1gn|234|mo
+Haus 47|ch|||Auf der Pelzerwiese 33|23730||1gp|235|mo
+Haus 48|ch|||Auf der Pelzerwiese 33|23730||1gq|234|mo
+Haus 49|ch|||Auf der Pelzerwiese 33|23730||1gq|236|mo
+Haus 5|ch|||Auf der Pelzerwiese 33|23730||1gm|23d|mo
+Haus 50|ch|||Auf der Pelzerwiese 33|23730||1gp|238|mo
+Haus 51|ch|||Auf der Pelzerwiese 33|23730||1go|237|mo
+Haus 52|ch|||Auf der Pelzerwiese 33|23730||1gr|231|mo
+Haus 53|ch|||Auf der Pelzerwiese 33|23730||1gs|22z|mo
+Haus 54|ch|||Auf der Pelzerwiese 33|23730||1gt|22x|mo
+Haus 55|ch|||Auf der Pelzerwiese 33|23730||1gs|22v|mo
+Haus 56|ch|||Auf der Pelzerwiese 33|23730||1gr|22v|mo
+Haus 57|ch|||Auf der Pelzerwiese 33|23730||1gq|22y|mo
+Haus 6|ch|||Auf der Pelzerwiese 33|23730||1gl|23f|mo
+Haus 7|ch|||Auf der Pelzerwiese 33|23730||1gm|23h|mo
+Haus 8|ch|||Auf der Pelzerwiese 33|23730||1gn|23i|mo
+Haus 9|ch|||Auf der Pelzerwiese 33|23730||1gp|23k|mo
+Haus Seagate|ch|||Auf der Pelzerwiese 33|23730||1gm|239|mo
+Hof Hospitalmühle|ap|||Hospitalmühlenweg 98|23730||1pe|1t2|mo
+Holger Ehlers|ch||||||1g1|22e|mo
+Honolulu|ch||||||1g2|23f|mo
+Hookena Beach|ap||||||1gb|22u|mo
+Hookipa|ch||||||1g7|22w|mo
+Horatio Hornblower|ch||||||1fz|22a|mo
+James Cook|ch||||||1fz|22e|mo
+John Flint|ch||||||1g3|22f|mo
+John Silver|ch||||||1g4|22b|mo
+Kailua|ch||||||1g2|23a|mo
+Kalama 1|ch||||||1g8|22x|mo
+Kalama 2|ch||||||1g8|22x|mo
+Kalkgrund|ch||||||1ft|221|mo
+Kanaha Beach Park|ch||||||1g8|22v|mo
+Kee Beach|ch||||||1g9|22y|mo
+Kelii|ap||||||1g8|231|mo
+Ketch|ch||||||1fv|21r|mo
+Kihei|ch||||||1g4|23a|mo
+Klabautermann|ch||||||1fq|226|mo
+Klüverbaum|ch||||||1fv|222|mo
+Koko Head|ap||||||1ga|22v|mo
+Kona|ch||||||1g5|23b|mo
+Kula|ch||||||1g7|239|mo
+Lady Ellen|ch||||||1fw|22q|mo
+Lady Nelson|ch||||||1fv|22h|mo
+Lahaina|ch||||||1g1|23d|mo
+Lili Marleen|ch||||||1g0|22j|mo
+Lord Nelson|ch||||||1fz|22o|mo
+Mahalo|ch||||||1g5|237|mo
+Makani|ch||||||1g5|23e|mo
+Makena|ch||||||1g7|22w|mo
+Mana Point 1|ch||||||1g9|22w|mo
+Mana Point 2|ch||||||1g9|22w|mo
+Mayflower|ch||||||1g1|22n|mo
+Midsummer|ch||||||1g1|22r|mo
+Moby Dick|ch||||||1fx|223|mo
+Molokai|ch||||||1g4|23g|mo
+Morning Star|ch||||||1fw|227|mo
+Nalu|ap||||||1g8|232|mo
+Napali Coast|ch||||||1ga|22z|mo
+Nebelhorn|ch||||||1fr|221|mo
+Niobe|ch||||||1fx|22s|mo
+North Shore|ap||||||1g8|22t|mo
+Nr. 29|ch||||||1jw|29k|mo
+Nr. 30|ch||||||1jw|29l|mo
+Nr. 31|ch||||||1jx|29l|mo
+Nr. 32|ch||||||1jx|29m|mo
+Nr. 33|ch||||||1jx|29n|mo
+Nr. 34|ch||||||1jy|29o|mo
+Nr. 35|ch||||||1jy|29o|mo
+Nr. 37|ch||||||1jy|29p|mo
+Nr. 38|ch||||||1jy|29s|mo
+Nr. 39|ch||||||1jz|29t|mo
+Nr. 40|ch||||||1jz|29t|mo
+Nr. 41|ch||||||1jz|29u|mo
+Nr. 42|ch||||||1jz|29v|mo
+Nr. 43|ch||||||1jz|29v|mo
+Ocean View|ap||||||1ga|22u|mo
+Pacific Swift|ch||||||1ft|22c|mo
+Padua|ch||||||1fv|21x|mo
+Paia|ch||||||1g6|234|mo
+Pali|ch||||||1g3|23d|mo
+Pamir|ch||||||1g1|22j|mo
+Papa Bay|ap||||||1ga|22t|mo
+Passat|ch||||||1fy|21t|mo
+Peking|ch||||||1fu|21w|mo
+Pommern|ch||||||1fx|21r|mo
+Preußen|ch||||||1ft|21q|mo
+Pukalani|ch||||||1g3|237|mo
+Rumsrüttelkoog|ch||||||1fp|21n|mo
+Santa Maria|ch||||||1fy|22i|mo
+Schoner|ch||||||1fs|21u|mo
+Sea Cloud|ch||||||1fy|22w|mo
+Seemannsgarn|ch||||||1fp|21s|mo
+Seute Deern|ch||||||1fx|22u|mo
+Sir Francis Drake|ch||||||1g1|22a|mo
+Slup|ch||||||1fx|21y|mo
+Spreckelsville|ch||||||1g7|22v|mo
+Sturmvogel|ch||||||1fy|22y|mo
+Stüürmann|ch||||||1fu|229|mo
+Sunset Beach|ap||||||1gc|22w|mo
+Waikiki|ap||||||1g9|22s|mo
+Wailea|ch||||||1g8|237|mo
+Yankee Clipper|ch||||||1fv|22e|mo
+Yawl|ch||||||1fq|21o|mo
+strand.Frische|ap|||Am Vogelberg 14|23730||1h7|1pe|mo

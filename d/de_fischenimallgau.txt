@@ -1,0 +1,37 @@
+@de_fischenimallgau|47.3|10.1|de|Fischen im Allgäu
+Hotel-Cafe Frohsinn GmbH|h|3|43|Wiesenweg 4+6|87538||145|1ap|o
+Hotel AlpIn Bed&Breakfast|h||16|Beslerstraße 3|87538||18h|1a4|o
+bichl 761|h||16|Am Burgstall 10|87538||18s|1ey|o
+Explorer Hotel Oberstdorf|h|||An der Breitach 3|87538||yv|1a2|o
+Forellenbach|h|||Mühlenstraße 4 1/2|87538||176|1ar|o
+Gaisbock|h|||Hauptstraße 11|87538||189|1by|o
+Gasthof Krone|mh|||Auf der Insel 1|87538||17o|1bw|o
+Gästehaus Alpenruh|h|||24|87538||16k|19m|o
+Gästehaus Burger|mh||||||19o|19i|o
+Gästehaus Finkel|h|||4|87538||165|196|o
+Hotel Rosenstock|h||||||18x|1b6|o
+Hotel Tanneck|h|||20|87538||173|19z|o
+Landhaus Andrea|mh||||||19u|1c6|o
+Landhaus Füß|mh|||1|87538||16c|19i|o
+Maderhalm|h|||19|87538||16r|1a0|o
+Panorama Hotel & Café Kaserer|h||||||198|19i|o
+Parkhotel Burgmühle|h|||Auf der Insel 2-4|87538||17m|1c1|o
+Pension Bergheimat|mh|||Weilerstraße 9|87538||190|1bw|o
+Sonnenbichl|h|||Sägestraße 19|87538||13v|1a6|o
+Walther Pension|h|||Ornachstraße 10|87538||180|1aw|o
+Wiesenhof|mh|||Weilerstraße 42|87538||1ad|1b8|o
+Ferienwohnungen Haus Aigner|ap||3|Weiler 21|87538||1bo|1a8|mo
+Allgäuer Bergblick|ap|||14|87538||16e|19e|mo
+Alpentraum|ap||||||18e|1bx|mo
+Appartement touristique (nom non renseigné)|ap||||||zw|197|mo
+Berghof Mehlan|ap||||||10l|1a3|mo
+Der Jägersberg|ap||||||10u|19d|mo
+Eggensberger|ap||||||10k|19y|mo
+Ferienhaus Linder|ch||||||199|19q|mo
+Ferienwohnung Alexa|ap|||30|87538||1br|1a9|mo
+Ferienwohnungen Plangger|ap|||Maderhalmer Weg 6|87538||182|1a9|mo
+Haus Nebelhornblick|ap|||Bundesstraße 2|87538||12p|1cr|mo
+Haus Sylta|ap||||||199|19w|mo
+Jagdhof|ap|||Auf der Insel 5 a|87538||17h|1c4|mo
+Landhaus Bader - Ferienwohnungen|ap|||10|87538||164|190|mo
+VillaWilli|ap|||Sonnenkopfweg 2|87538||18v|1bf|mo

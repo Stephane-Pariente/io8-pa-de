@@ -1,0 +1,5 @@
+@de_kropp|54.3|9.4|de|Kropp
+Das Romantische Landhaus|h|||Theodor-Storm-Allee 14|24848||ue|u8|o
+Hotel Kropperbusch|h||||||td|119|o
+Hotel Wikingerhof|h|||Tetenhusener Chaussee 1|24848||u7|ui|o
+Ferienwohnung Familie Jöns|ap|||Buchenring 55|24848||te|sx|mo

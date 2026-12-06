@@ -1,0 +1,5 @@
+@de_oberwiesenthal|50.3|12.8|de|Oberwiesenthal
+Alpina Lodge|h|3||Annaberger Straße 83|09484||ym|1f2|o
+Appartementhotel Jens Weißflog|h|4||Emil-Riedel-Straße 50|09484||11z|1bh|o
+Basislager Fichtelberg|mh|||Emil-Riedel-Straße 52|09484||11v|1aj|o
+Fichtelberghütte|h|||Fichtelbergstraße 6|09484||z2|16i|o

@@ -1,0 +1,31 @@
+@de_leutkirchimallgau|47.6|9.8|de|Leutkirch im Allgäu
+Allgäuer Genusshotel|h|||Landstraße 8|88299||1e4|1v8|o
+Alte Post|mh|||Winterstetten 7|88299||19p|2aq|o
+Bayrischer Hof|mh|||Kemptener Straße 53|88299||1pz|1tt|o
+Eden|h|||Wangener Straße 101|88299||1pe|1kd|o
+Gästehaus Boneberg|mh|||Oberer Ölweg 19|88299||210|22d|o
+Haus Karola-Fellner|mh|||Am Bächle 1|88299||1ne|23s|o
+Landgasthof Goldenes Kreuz|h||||||18b|23c|o
+Linde|h|||Lindenstraße 1|88299||1qu|1po|o
+Post|h|||Obere Vorstadtstraße 1|88299||1qg|1qc|o
+Rad|h|||Obere Vorstadtstraße 5|88299||1qf|1qj|o
+Schulheim Hitzenlinde|ah|||1|||19b|27e|o
+Tobel 1853|mh|||Zum Brunnentobel 6|88299||20e|1gy|o
+Ferienwohnung Hochgratblick|ap||3|Kaiserhalde 14|88299||21a|1ju|mo
+Apartment am Schloßberg|ap|||Schloßbergweg 27|88299||214|1j2|mo
+Center Parcs Park Allgäu Zone 0|ch||||||1ej|20e|mo
+Center Parcs Park Allgäu Zone 1|ch||||||1dj|21t|mo
+Center Parcs Park Allgäu Zone 10|ch||||||1g6|22k|mo
+Center Parcs Park Allgäu Zone 11|ch||||||1f8|22z|mo
+Center Parcs Park Allgäu Zone 12|ch||||||1fm|21q|mo
+Center Parcs Park Allgäu Zone 12|ch||||||1fb|225|mo
+Center Parcs Park Allgäu Zone 2|ch||||||1e0|224|mo
+Center Parcs Park Allgäu Zone 3|ch||||||1e1|21r|mo
+Center Parcs Park Allgäu Zone 4|ch||||||1eb|226|mo
+Center Parcs Park Allgäu Zone 5|ch||||||1er|225|mo
+Center Parcs Park Allgäu Zone 6|ch||||||1g3|20t|mo
+Center Parcs Park Allgäu Zone 7|ch||||||1gh|207|mo
+Center Parcs Park Allgäu Zone 8|ch||||||1fy|21k|mo
+Center Parcs Park Allgäu Zone 8|ch||||||1gr|21u|mo
+Center Parcs Park Allgäu Zone 9|ch||||||1gq|21o|mo
+Löwenzahn|ch|||Weißenbauren 15|88299||20p|ug|mo

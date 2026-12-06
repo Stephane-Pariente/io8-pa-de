@@ -1,0 +1,4 @@
+@de_rheinbreitbach|50.5|7.1|de|Rheinbreitbach
+Haus Bergblick|h||12|Gebrüder-Grimm-Straße 11|53619||y1|10a|o
+Haus Hillebrand|mh|||Neuwieder Straße 1b|53619||w5|zd|o
+Villa von Sayn|h|||Schulstraße 2|53619||wb|zk|o

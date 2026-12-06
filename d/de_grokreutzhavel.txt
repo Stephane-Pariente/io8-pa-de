@@ -1,0 +1,7 @@
+@de_grokreutzhavel|52.3|12.6|de|Groß Kreutz (Havel)
+Rosenwaldhof|h||21|Bergstraße 2|14550||13p|117|o
+Haus Birnbaum|mh||12|Bergstraße 22|14550||13s|11b|o
+PRIMA Hotel Havelland|mo|3||Ringstraße 7|14550||un|105|o
+Pension Henkel|mh|||Am Mühlenberg 6|14550||tv|zl|o
+Uhlenhof|ap|||Alte Dorfstraße 10|14550||14t|1bi|mo
+Ute Werdin|ap|||Dorfaue 15|14550||td|1dy|mo

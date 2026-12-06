@@ -1,0 +1,19 @@
+@de_kampbornhofen|50.1|7.5|de|Kamp-Bornhofen
+Hotel Restaurant Café Wagner|h||58|Burgenstraße 6|56341||vy|zz|o
+Hotel Restaurant "Singender Wirt"|h|3|28|Burgenstraße 10|56341||vz|101|o
+Anker|h|||Rheinuferstraße 46|56341||z0|wp|o
+Burg Liebenstein|h||||||va|11k|o
+Gartenhotel H.W. Schreiner|h||||||vx|zz|o
+Hotel & Residenz Rheinpracht|h|4||Rheinuferstraße 105|56341||w0|yt|o
+Hotel Garni Rheinischer Hof|h|||Rheinuferstraße 47|56341||yz|wq|o
+Hotel Restaurant Rheinkönig|h|||Rheinuferstraße 64a|56341||yd|x3|o
+Hotel Röser|h|||Burgenstraße 3|56341||vy|102|o
+Hotel im Rheintal|h||||||xa|y3|o
+Hotel zu den Burgen|h|||Burgenstraße 5|56341||vy|104|o
+Jagdhaus in der Grube|h|||Jagdhaus in der Grube|56341||yx|14k|o
+Jägerhof|h|||Bahnhofstraße 6|56341||zh|wm|o
+Landhaus Sonnenhang|h|||Burgenstraße|56341||w1|108|o
+Landhotel Becker|h|4||Kirchplatz 4|56341||vv|zo|o
+Rheingraf|h|||Rheinuferstraße 33a|||zi|wh|o
+Ferienhaus Wanderhütte am Rheinsteig|ch|||Hof Marienberg|56341||110|ym|mo
+Ferienwohnung am Rheinsteig|ch|||Hof Marienberg|56341||10z|yr|mo

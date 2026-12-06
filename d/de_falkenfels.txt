@@ -1,0 +1,8 @@
+@de_falkenfels|48.9|12.5|de|Falkenfels
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Landgasthof Silbersterne|h||||||12m|z9|o
+Pension & Ferienwohnung Hilmer|mh|||Riederszell 7|94350||vd|tx|o
+Zur Schönen Aussicht|mh||||||116|v3|o
+Ferienwohnung Renner|ap|||Steinbergstraße 9|94350||e6o|9tx|m|1
+Gasthaus-Pension Hilmer|ap|||Riederszell 5|94350||||m|1
+Haus Schmid|ap|||Roth 8|94350||||m|1

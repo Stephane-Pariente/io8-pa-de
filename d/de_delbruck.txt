@@ -1,0 +1,6 @@
+@de_delbruck|51.6|8.3|de|Delbrück
+Appel-Krug|h|||Oststraße 11|33129||19j|21y|o
+Schnittker|h|||Schöninger Straße 97|33129||1fu|1hy|o
+Schulte's Landhaus|h||||||17o|1ae|o
+Waldkrug|h|||Graf-Sporck-Straße 34|33129||1b8|1zi|o
+Gästehaus Meiwes|ap|||Wiebeler Straße 24|33129||163|172|mo

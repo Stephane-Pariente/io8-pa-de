@@ -1,0 +1,15 @@
+@de_kirchheimunterteck|48.5|9.3|de|Kirchheim unter Teck
+ArtHotel Billie Strauss|h|||Weilheimer Straße 20|73230||vz|1gf|o
+Garni-Hotel "Teck"|h||||||17e|yl|o
+Haus des Jugendrotkreuzes|ah||||||18z|13g|o
+Hotel Fuchsen|h|4||Schlierbacher Straße 28|73230||15p|17n|o
+Hotel Gasthaus Rössle|h|||Stuttgarter Straße 202|73230||17r|xq|o
+Hotel zum Rad|h||||||14u|16g|o
+Ratstube Ötlingen|h|||Stuttgarter Straße 196|73230||17p|xv|o
+Teckkeller|h|||Jesinger Straße 82|73230||13u|196|o
+Waldhorn|h|3||Marktplatz 8|73230||155|15p|o
+Württembergischer Hof|h|||Plochinger Straße 99|73230||16l|15s|o
+ateckhotel|h|||Eichendorffstraße 99|73230||128|17b|o
+linksambach|mh||||||17t|yp|o
+Appartement Wehrstrasse 20|ap||||73230||160|14n|mo
+Teck-Apartment|ap||||||17l|15v|mo

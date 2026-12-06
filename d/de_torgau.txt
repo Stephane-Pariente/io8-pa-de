@@ -1,0 +1,32 @@
+@de_torgau|51.4|12.8|de|Torgau
+Torgauer Brauhof - Hotel & Restaurant|h|3|39|Warschauer Straße 9|04860||183|1gn|o
+TO Hotel|h||21|Gewerbering 22|04860||16r|18h|o
+All inclusive|mh||7|Entengasse 1|04860||17j|1ko|o
+Altstadt Pension|mh||4|Fischerstraße 4|04860||17u|1ks|o
+Pension Wehner|mh||4|Spitalstraße 21|04860||18a|1jg|o
+Zimmervermietung Haufe|mh||4|Gartenstraße 5|04860||18k|1ln|o
+Pension Wernitz|mh||2|Spitalstraße 26|04860||188|1jg|o
+Brauhaus Alter Elbehof|h|||Werdau 12|04860||16g|1sv|o
+Central-Hotel|h|||Friedrichplatz 8|04860||18m|1iu|o
+DJH Jugendherberge Torgau|ah|||Schloßstraße 28-29|04860||18c|1lo|o
+Die 1A Pension|mh|||Zinnaer Weg 10a|04860||1cd|1be|o
+Gastwirtschaft "Zur Schmiede"|mh|||Bennewitzer Dorfstraße 10/12|04861||ur|1rd|o
+Hotel Goldener Anker|h|||Markt 6|04860||183|1kv|o
+Hotel zum Markt|mh|||Bäckerstraße 12|04860||18d|1kl|o
+Lorenzberge|mh|||Lorenzstraße 12|04860||183|1jd|o
+Pension Gotthardt|mh|||Pestalozziweg 5|04860||18u|1lu|o
+Pension Schneidewind|mh|||Werdau 11|04860||16h|1ss|o
+Pension Wastl|mh|||Abfindungen Weg 1 49|04860||15z|1h8|o
+Pension am Glacis|mh|||Friedrich-Naumann-Straße 5|04860||16h|1im|o
+Pensionsgasthof "Deutsches Haus"|mh|||Spitalstraße 12|04860||18b|1jr|o
+Sachsenhotel|h|||Süptitzer Weg 250|04860||17m|1bq|o
+Zum Alten Salzhof|mh|||Fischerdörfchen 14|04860||17k|1lp|o
+Altstadt Ferienwohnungen|ap|||Wintergrüne 3a|04860||18e|1lh|mo
+Appartement touristique (nom non renseigné)|ap|||Markt 5|04860||185|1kv|mo
+Chalet (nom non renseigné)|ch||||||tg|21s|mo
+FeWo Fuchs|ap|||Ringstraße 15|04860||17u|1gd|mo
+Ferienwohnung Füchsel|ap|||Holzweißigstraße 31|04860||180|1jd|mo
+Ferienwohnung Haufe|ap|||Gartenstraße 5|04860||18k|1lo|mo
+Kleine Apartments|ap|||Große Webergasse 12|04860||18e|1je|mo
+Niejaki|ap|||Spitalstraße 38|||185|1j5|mo
+Pension Ringallee|ap|||Ringstraße 9|04860||17y|1ge|mo

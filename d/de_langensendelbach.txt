@@ -1,0 +1,4 @@
+@de_langensendelbach|49.5|10.9|de|Langensendelbach
+Zametzer|h||22|Hauptstraße 10|91094||130|1bo|o
+Hotel Bachwiesen|h|||Bachwiesen 2|91094||13b|19o|o
+Landhotel Eger|mh|||Dorfbrunnenstraße 5|91094||10r|12c|o

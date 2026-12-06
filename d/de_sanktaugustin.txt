@@ -1,0 +1,9 @@
+@de_sanktaugustin|50.6|7.0|de|Sankt Augustin
+Hotel Regina|h||100|Markt 81|53757||1d0|1ft|o
+Hotel Bürgerhof|mh||6|Kölnstraße 67|53757||18k|1bj|o
+Das Augustin|h|||Uhlandstraße 8|53757||1bm|1f9|o
+Golf Course Bonn ("Gut Grossenbusch - Hotel, Restaurant, Golf und Reitsport")|h|||Konrad-Adenauer-Straße 100|53757||16i|1h2|o
+Hotel Golf Course Bonn – Gut Großenbusch|h||||||16u|1gy|o
+Hotel Hangelar|h|||Lindenstraße 21a|53757||18g|1c4|o
+Schmerbroicher Hof|h|||Pleistalstraße 90|53757||197|1nv|o
+Zum Laternchen|mh|||Alte Heerstraße 63|53757||1ac|1hd|o

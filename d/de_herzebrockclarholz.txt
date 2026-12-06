@@ -1,0 +1,4 @@
+@de_herzebrockclarholz|51.7|8.0|de|Herzebrock-Clarholz
+Kevekordes|h||16|Clarholzer Straße 43|33442||1eb|1ti|o
+Landgasthaus Lönne|mh|||Grenzweg 8|33442||1bm|1f1|o
+Reckord|h||||||1ey|1vt|o

@@ -1,0 +1,7 @@
+@de_topen|50.2|11.7|de|Töpen
+Hotel Ambiente GbR|mo|||4|95183||1cr|1g8|o
+Appartement touristique (nom non renseigné)|ap|||Sonnenplatz 3|95183||1fz|1bv|mo
+Appartement touristique (nom non renseigné)|ap|||Tiefendorf 21|95183||1jr|1kg|mo
+Appartement touristique (nom non renseigné)|ap|||Brauhausstraße 14|95183||1gf|1ap|mo
+Bergrödelhof|ap||||||19c|1kf|mo
+Chalet (nom non renseigné)|ch||||||1gz|18q|mo

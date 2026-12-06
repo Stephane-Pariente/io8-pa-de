@@ -1,0 +1,5 @@
+@de_mertesdorf|49.6|6.6|de|Mertesdorf
+Hotel Weis|h|4|50|Eitelsbacherweg 4|54318||1ce|yd|o
+Hotel Karlsmühle|h||42|Im Mühlengrund 2|54318||1bd|ym|o
+Casa Maria|mh||||||1d4|xd|o
+van Elkan|ap||||||1c1|13j|mo

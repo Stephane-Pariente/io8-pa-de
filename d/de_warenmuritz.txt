@@ -1,0 +1,72 @@
+@de_warenmuritz|53.3|12.5|de|Waren (Müritz)
+Müritzpalais Aparthotel|h||85||||1nl|1d3|o
+Hotel Harmonie|h||12|Kietzstraße 16|17192||1nh|1f3|o
+"Radlon" Fahrrad-Komfort-Hotel|h|||Kietzstraße 13a|17192||1nm|1ei|o
+Alte Warener Zeitung|h|||Große Grüne Straße 11|17192||1n6|1g0|o
+Altstadthotel "Goldene Kugel"|h|||Große Grüne Straße 16|17192||1n7|1fy|o
+Am Yachthafen|h|||Strandstraße 2|17192||1n0|1gb|o
+Annett's Ferienhaus|mh||||||1qg|1a0|o
+DJH Jugendherberge Waren (Müritz)|ah|2||An der Feisneck 1a|17192||1kt|1h1|o
+DW Hotel|h|||Lange Straße|||1nj|1fj|o
+DW Hotel zur Sonne|h|||Mozartstraße 17|17192||1p2|1dv|o
+Europäische Akademie|mh||||||1nr|yz|o
+Ferienhaus Kleine Grüne Neun|ah||||||1ni|1g5|o
+Ferienzimmer Am Seeufer|mh|||Am Seeufer 54a|17192||1le|1h1|o
+Haus Diana|h|||Am Seeufer 3|17192||1me|1hb|o
+Haus Kim|h|||Am Seeufer 74a|17192||1mg|1h6|o
+Haus Kölpinsee|h|||Eldenholz 25b|17192||1ou|tq|o
+Hotel "Für Dich"|h|||Papenbergstraße 51|17192||1md|1i2|o
+Hotel "Stadt Waren"|h|||Große Burgstraße 26|17192||1nf|1gs|o
+Hotel Am Bahnhof|h|||Bahnhofstraße 19|17192||1p3|1en|o
+Hotel Am Weinbergschloss|h|||Weinbergstraße 2|17192||1p7|1f9|o
+Hotel Amsee|h|4||Amsee 6|17192||1v5|1gj|o
+Hotel Ingeborg|h|3|||||1n0|1hg|o
+Hotel Müritzhafen|h|||Große Gasse 1|17192||1mj|1he|o
+Hotel Müritzlicht|h|||Große Wasserstraße 4|17192||1nb|1gv|o
+Hotel am Müritz-Nationalpark|h|||Specker Straße 71|17192||1ib|1ho|o
+Hotel am Tiefwarensee|h||||||1os|1h7|o
+Hotel zwischen den Seen|h|||Am Mühlenberg 4|17192||1p3|1gc|o
+Kleines Meer|h|4||Alter Markt 7|17192||1n3|1fq|o
+Landhaus Mecklenburg|h|||Eulenstraße 8|17192||1s0|12a|o
+Müritzblick|mh|||Richterstraße 1|17192||1n5|1fj|o
+Müritzperle|h||||||1na|1ff|o
+Müritzspeicher Waren|mh|||Strandstraße 4|17192||1mq|1g1|o
+Paulshöhe|h|||Paulshöhe 2|17192||1sd|1fc|o
+Pension Christin|mh|||Rosenstraße 5|17192||1nd|1fx|o
+Pension “Zur Fledermaus”|mh|||Am Teufelsbruch 1|17192||1fa|1fu|o
+Seehotel Ecktannen|h|4||Fontanestraße 51|17192||1jm|1bc|o
+Villa Margarete|h|4||Fontanestraße 11|17192||1jr|1ff|o
+Weit Meer|h|||Am Seeufer 54|17192||1kt|1go|o
+teenotel|ah|||Karl-Liebknecht-Straße 10|17192||1oa|1cg|o
+u-nautic|h|||Lange Straße 15|17192||1nm|1g8|o
+Hafenresidenz Waren|ap||30||||1mi|1gw|mo
+Ferienwohnung Siegel|ap||6|Hafenstraße 2|17192||1n0|1fw|mo
+Appartement touristique (nom non renseigné)|ap|||Fontanestraße 42|17192||1jp|1c0|mo
+Appartement touristique (nom non renseigné)|ap|||Schulstraße 7|17192||1nh|1fn|mo
+Blockhaus 1|ch||||||1hz|18l|mo
+Blockhaus 2|ch||||||1hz|18k|mo
+Blockhaus 3|ch||||||1i0|18k|mo
+Blockhaus 4|ch||||||1i2|18j|mo
+Chalet (nom non renseigné)|ch|||Am Seeufer 7|17192||1m8|1h9|mo
+Chalet (nom non renseigné)|ch|||Müritzstraße 10|||1ms|1h7|mo
+Chalet (nom non renseigné)|ch|||Am Seeufer 56|17192||1lh|1h1|mo
+Ferienhaus Heimchen|ch||||||1jt|1e1|mo
+Ferienresidenz Am Seeufer|ch||||||1ll|1h0|mo
+Ferienwohnung|ap||||||1s6|1fa|mo
+Fewo mit Müritzblick|ch|||Am Seeufer 17|17192||1lu|1h7|mo
+Forsthaus Ecktannen|ch|||Am Wienpietschweg 1|17192||1iw|1fb|mo
+Haus Buchen|ap|||Amsee Haus Buchen 1|17192||1uc|1fq|mo
+Haus Eldenholz|ch|||Hirtenwiese 3|17192||1om|10b|mo
+Haus Sandra|ap||||||1ne|1ga|mo
+Haus am See|ap|||Am Seeufer 27a|17192||1ld|1h4|mo
+Hôtel (nom non renseigné)|h||||||1ll|1ik|mo
+Hôtel (nom non renseigné)|h||||||1nk|1d3|mo
+MAREMÜRITZ Yachthafen Resort|ap|||Am Seeufer 50|17192||1ke|1gc|mo
+Müritztraum|ap|4|||||1me|1gy|mo
+Quartier 11|ch|||Große Wasserstraße 11|17192||1nb|1h7|mo
+Tannen Suite|ch|||Fontanestraße 19|17192||1jr|1el|mo
+Villa Andrea|ch|||Fontanestraße 25b|17192||1js|1dy|mo
+Villa Zollernhöhe|ap|||Fontanestraße 35|17192||1jt|1d4|mo
+Waldesruh|ch|||Fontanestraße 20|17192||1k2|1dx|mo
+Wasserturm Waren|ap|||Auf dem Nesselberg 1|17192||1kz|1hp|mo
+hafendomicil.de|ap|||Müritzstraße 11|17192||1mq|1h7|mo

@@ -1,0 +1,103 @@
+@de_glowe|54.4|13.3|de|Glowe
+Appartments Sandstrand Ostseeperle|h|||Hauptstraße 42|18551||1b2|18i|o
+Bel Air Hotel|h|||Waldsiedlung 3|18551||1av|17r|o
+Haus Moritz|mh|||Fischerweg 12|18551||1bd|1ay|o
+Haus am Wall Nr 1|mh||||||18q|18q|o
+Hotel Meeresblick|h|3||Waldsiedlung 1|18551||1aw|17z|o
+Hotel Schloss Spyker|h|||Schlossallee 1|18551||17m|1na|o
+Pension Svantekahs|mh|3||Hauptstraße 19|18551||1bd|1ar|o
+Villa Rosa|mh|||Hauptstraße 86|18551||1b9|1ao|o
+Zur Schaabe|mh||||||1ax|18w|o
+Zur Schaabe|mh|||Hauptstraße 15|18551||1b8|1be|o
+4 Jahreszeiten|ch|||Am Dünenwald 40|18551||1a1|16b|mo
+Adlerhorst|ch|||Am Dünenwald 86|18551||1a2|15v|mo
+Alte Liebe|ch|||Am Dünenwald 33|18551||1a3|16b|mo
+Alte Schmiede|ap|||Heidbergstraße 19|18551||16o|1qa|mo
+Anette|ch|||Ostseepark 11|18551||1ah|16m|mo
+Appartement touristique (nom non renseigné)|ap||||||18l|1f8|mo
+Appartementhaus, Waldsiedlung 42|ch|||Waldsiedlung 42|18551||1af|17k|mo
+Chalet (nom non renseigné)|ch|||Fischerweg 7|18551||1bf|1b1|mo
+Chalet (nom non renseigné)|ch|||Waldsiedlung 24|18551||1a5|172|mo
+Chalet (nom non renseigné)|ch|||Am Dünenwald 80|18551||1a6|15l|mo
+Chalet (nom non renseigné)|ch|||Waldsiedlung 14|18551||1aa|17w|mo
+Chalet (nom non renseigné)|ch|||Waldsiedlung 4|18551||1aq|17f|mo
+Chalet (nom non renseigné)|ch|||Wittower Heide 36|18551||1am|160|mo
+Chalet (nom non renseigné)|ch|||Dünenresidenz 10|18551||1aq|16q|mo
+Chalet (nom non renseigné)|ch|||Am Kurpark 54|18551||1bf|1cv|mo
+Chalet (nom non renseigné)|ch|||Am Dünenwald 22|18551||1a6|16a|mo
+Chalet (nom non renseigné)|ch|||Hauptstraße 33|18551||1b3|19n|mo
+Chalet (nom non renseigné)|ch|||Am Dünenwald 105|18551||1a2|14t|mo
+Durch Sturm und Sterne|ch|||Am Dünenwald 42|18551||1a3|165|mo
+Dünenbraut|ch|||Am Dünenwald 88|18551||1a0|15p|mo
+Dünengras|ch|||Am Dünenwald 93|18551||19y|157|mo
+Dünenidyll|ch|||Am Dünenwald 7|18551||1ac|15y|mo
+Dünenoase|ch|||Am Dünenwald 109|18551||1a1|15a|mo
+Dünenwald|ch|||Am Dünenwald 90|18551||19z|15i|mo
+Dürrenmatts 25|ch|||Dünenresidenz 25|18551||1an|173|mo
+Ferien-im-Leuchtturm|ap|||Dünenresidenz 19|18551||1ar|177|mo
+Ferienhaus 1|ch|||Alt Glowe 29a|18551||18l|1fd|mo
+Ferienhaus 13|ch|||Dünenresidenz 13|18551||1aq|16w|mo
+Ferienhaus 15|ch|||Dünenresidenz 15|18551||1ap|170|mo
+Ferienhaus 16|ch|||Dünenresidenz 16|18551||1aq|172|mo
+Ferienhaus 18|ch|5|||||1ap|175|mo
+Ferienhaus 2|ch||||||18m|1f8|mo
+Ferienhaus 20|ch|||Dünenresidenz 20|18551||1ap|17b|mo
+Ferienhaus 21|ch|||Dünenresidenz 21|18551||1ao|17a|mo
+Ferienhaus 22|ch|||Dünenresidenz 22|18551||1am|179|mo
+Ferienhaus 23|ch|||Dünenresidenz 23|18551||1an|176|mo
+Ferienhaus 24|ch|||Dünenresidenz 24|18551||1ak|177|mo
+Ferienhaus 26|ch|||Dünenresidenz 26|18551||1am|170|mo
+Ferienhaus 30|ch|||Dünenresidenz 30|18551||1an|16v|mo
+Ferienhaus 31|ch|||Dünenresidenz 31|18551||1am|16t|mo
+Ferienhaus 32|ch||||||1am|16r|mo
+Ferienhaus 33|ch|||Dünenresidenz 33|18551||1an|16p|mo
+Ferienhaus 34|ch||||||1an|16m|mo
+Ferienhaus 35|ch|||Dünenresidenz 35|18551||1an|16j|mo
+Ferienhaus 5|ch|||Dünenresidenz 5|18551||1ar|16h|mo
+Ferienhaus 6|ch|||Dünenresidenz 6|18551||1aq|16g|mo
+Ferienhaus 7|ch|||Dünenresidenz 7|18551||1ap|16k|mo
+Ferienhaus 8|ch|||Dünenresidenz 8|18551||1aq|16m|mo
+Ferienhaus 9|ch|||Dünenresidenz 9|18551||1aq|16o|mo
+Ferienhaus Herzblut|ch|||Am Dünenwald 106|18551||1a2|14w|mo
+Ferienhaus Lejonet|ch|||Waldsiedlung 33|18551||1a9|178|mo
+Ferienhaus Leuchtfeuer|ch|||Am Dünenwald 107|18551||1a1|152|mo
+Ferienhaus Lönneberga|ch||||||19x|14v|mo
+Ferienhaus Meeresbraut|ch|||Am Dünenwald 119|18551||1a6|15y|mo
+Ferienhaus Ostseedüne Glowe - Rügen|ch|||Ostseepark 8|18551||1ae|16n|mo
+Ferienhaus Regenpfeiffer|ch|||Am Dünenwald 70|18551||1a5|14x|mo
+Ferienhaus Rügensonne Glowe - Rügen|ch|||Am Dünenwald 54|18551||19w|15c|mo
+Ferienhaus Rügentraum|ch|||Ostseepark 1|18551||1a9|16q|mo
+Ferienhaus Sonnenschimmer|ch|||Am Dünenwald 96|18551||19z|153|mo
+Ferienhaus Wellenbrecher|ch|||Ostseepark 12|18551||1ai|16m|mo
+Ferienhaus am Hundestrand|ch|||Wittower Heide 28|18551||1av|167|mo
+Ferienwohnung Csallner|ch|||Waldstraße 17|18551||1a2|17x|mo
+Ferienwohnungen Burghardt|ch|||Waldsiedlung 12|18551||1ab|183|mo
+Ferienwohnungen Polchow|ap||||||13p|1l4|mo
+Haubentaucher|ch|||Am Dünenwald 12|18551||1aa|15z|mo
+Haus Hannes|ch|||Wittower Heide|18551||1aw|15z|mo
+Haus Lisa|ch|||Wittower Heide|18551||1ax|15z|mo
+Haus Max|ch|||Fischerweg 11|18551||1bf|1aw|mo
+Haus Rügin|ap|||Waldsiedlung 64|18551||19x|16g|mo
+Haus Seekiefer|ch|||Ostseepark 13|18551||1ai|16l|mo
+Haus Seeschwalbe|ch|||Am Dünenwald 83|18551||1a5|162|mo
+Haus am Spyker See|ch|||Schlossallee 7|18551||176|1mo|mo
+Heimathafen|ch|||Am Dünenwald 91|18551||19y|15e|mo
+Himmelblau|ch|||Am Dünenwald 2|18551||1aa|16m|mo
+Horizont|ch|||Am Dünenwald 48|18551||1a0|15v|mo
+Hôtel (nom non renseigné)|h|||Hauptstraße 72|18551||1b2|1bs|mo
+Karola|ch|||Ostseepark 10|18551||1ag|16m|mo
+Küstenbrise|ch|||Am Dünenwald 92|18551||19y|15b|mo
+Landhauses "Wittower Heide"|ch|5||Waldstraße 4|18551||1a4|17t|mo
+Lehrer Lämpel|ap|||Hauptstraße 18|18551||1ba|1aw|mo
+Meerzeit|ch|||Am Dünenwald 39|18551||1a1|16e|mo
+Ostseedüne|ch|||Waldsiedlung 35|18551||1aa|17e|mo
+Seeschnecke|ch|||Am Dünenwald 87|18551||1a1|15s|mo
+Strandhaus Woge|ch|||Am Dünenwald 11|18551||1a8|15y|mo
+Strandkiesel|ch|||Am Dünenwald 21|18551||1a4|167|mo
+Strandläufer|ch|||Am Dünenwald 38|18551||1a2|16i|mo
+Strandreiter|ch|||Am Dünenwald 43|18551||1a2|161|mo
+Strohhut|ch|||Am Dünenwald 84|18551||1a3|15z|mo
+Svante|ch|||An den Boddenwiesen 19|18551||1b0|1ah|mo
+Treibholz|ch|||Am Dünenwald 36|18551||1a3|16p|mo
+Urlaubsreif-Rügen|ap|||Waldsiedlung 20|18551||1a7|17c|mo
+zur "Pirateneiche"|ch||||||19x|15l|mo

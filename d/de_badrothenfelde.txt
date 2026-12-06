@@ -1,0 +1,15 @@
+@de_badrothenfelde|51.9|8.0|de|Bad Rothenfelde
+Kurhotel Drei Birken|h|4|73|Birkenstraße 3|49214||1mg|1az|o
+Caritas Seniorenerholung Haus St. Elisabeth|mh|||Bahnhofstraße 19|49214||1m8|19z|o
+Ferienhof Temme|mh|||Am Forsthaus 20|49214||1j3|17p|o
+Gästehaus Bögemann|mh|||Welfenallee 4|49214||1ln|16y|o
+Gästehaus Heinrich Schüchtermann|mh|||Osnabrücker Straße 6|49214||1ms|191|o
+Haus Deutsch Krone|h|3||Sonnenhang 15|49214||1nx|16i|o
+Hotel Dreyer -garni-|h|3||Salinenstraße 7|49214||1mb|196|o
+Hotel Noltmann-Peters|h|3||Am Kurpark 18|49214||1mr|180|o
+Hotel Villa Luise|h|||Parkstraße 10|49214||1mz|18h|o
+Hotel-Garni Forstgarten|h|||Am Forsthaus 2|49214||1jq|17k|o
+Hotel-Pension Wernemann|h|||Ernst-August-Straße 6|49214||1lj|16q|o
+Karins Gästehaus|mh|||Eschstraße 8|49214||1kh|199|o
+Pension Moll|mh|||Eschstraße 18|49214||1km|18y|o
+Zum Jägerkrug|h|||Versmolder Straße 121|||1d8|173|o

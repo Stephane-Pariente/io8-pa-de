@@ -1,0 +1,8 @@
+@de_sulzburg|47.7|7.5|de|Sulzburg
+Dormitorium - Hotel am Klostergarten|mh|||Klosterplatz 2|79295||136|1mh|o
+Hirschen|h||||||133|1m2|o
+Landgasthof Rebstock|h|||Hauptstraße 77|79295||12y|1mb|o
+Waldhotel Bad Sulzburg|h|||Badstraße 67|79295||xq|1wg|o
+Ferienwohnung in den Bachteln|ap||||||133|1e8|mo
+Gutshof Güntert|ch|||Schlossgasse 4|79295||13p|1fc|mo
+Haus Sayer|ap|||Bad-Krozinger-Straße 2|79295||13p|1l7|mo

@@ -1,0 +1,4 @@
+@de_dornhan|48.2|8.4|de|Dornhan
+Hotel-Restaurant Danners Löwen|h||37|Hauptstraße 91|72175||10d|112|o
+Pflug Garni|h||||||15o|ut|o
+Schatten|mh||||||ym|1aa|o

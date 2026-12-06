@@ -1,0 +1,7 @@
+@de_grafenhainichen|51.5|12.2|de|Gräfenhainichen
+Ferienhaus Jüdenberg|mh|||Gremminer Weg 3|06773||1y6|1p0|o
+Hotel Restaurant „Zur Müllerin“|h|||Dornewitzer Straße 2|||1qr|1x8|o
+Appartement touristique (nom non renseigné)|ap||||||1xm|1nl|mo
+FH Zippel|ch|||21|06773||1hq|2hx|mo
+Ferienhaus Schwarzbrunn|ch|||22 a|06773||1ht|2hs|mo
+Seeidyll Möhlau|ap|||Brotweg 1|06772||1tz|18l|mo

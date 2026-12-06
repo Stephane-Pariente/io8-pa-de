@@ -1,0 +1,8 @@
+@de_stadtkyll|50.2|6.4|de|Stadtkyll
+Alt Stadtkyller Mühlenhotel|h|||Im Mühlenpesch 3|54589||162|zs|o
+Haus Petra|mh|||Waldstraße 3|54589||167|xv|o
+Landhotel Eifelblick|h|||Prümer Straße 42|54589||14d|zv|o
+Chalet (nom non renseigné)|ch|||Wirfttal 904|54589||12e|12b|mo
+Ferienhof Weites Land|ap|||Hardthof 1|54589||193|zy|mo
+Landal Ferienhaussiedlung Wirfttal|ch||||||128|141|mo
+Relax Cottage|ch|||Kerschenbacher Straße 23|54589||159|xn|mo

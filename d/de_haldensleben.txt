@@ -1,0 +1,10 @@
+@de_haldensleben|52.1|11.2|de|Haldensleben
+Hotel Behrens|h||19|Bahnhofstraße 28-30|39340||1fo|1lr|o
+Villa Lilo|h||8|Bornsche Straße 57|39340||1j9|1oj|o
+Pension Viering|mh||6|Kirchstraße 3|39340||1gs|1n8|o
+Jugendherberge Haldensleben|ah|||Bornsche Straße 94|39340||1kj|1q2|o
+Pension Zoulkowsi|mh|||Sandkuhle 2|39343||14n|1kl|o
+Waldhotel Alte Ziegelei|h|||1-3|39340||1c8|1er|o
+Ökohof Gut Glüsig|ah||||||14e|1xj|o
+Chalet (nom non renseigné)|ch|||Althaldensleber Straße 37|39340||1d9|1pt|mo
+Haus Braumann|ap|||Kolonie 19|39340||1gw|1kr|mo

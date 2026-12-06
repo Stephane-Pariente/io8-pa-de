@@ -1,0 +1,11 @@
+@de_hurtgenwald|50.5|6.2|de|Hürtgenwald
+Gasthof Prinz|h||||||1ff|15u|o
+Haus Sonneneck|mh|||Simonskall 21|52393||1ah|16m|o
+Hotel Talschenke|h|||Simonskall 1|52393||1a7|162|o
+Jugendwaldheim Raffelsbrand|ah|||Am Peterberg 8|52393||1c5|yg|o
+Landhotel Kallbach|h|4||Simonskall 24-26|52393||1ae|172|o
+Waldhotel Im Wiesengrund|h|||Simonskall 12|52393||1aa|16j|o
+Zum alten Forsthaus|h|||Germeter 49|52393||1fl|15q|o
+Herrenhaus Kallbach|ap|||Simonskall 11|52393||1aa|16b|mo
+Mestrenger Mühle Ferienwohnungen|ap||||52393||1bz|1fn|mo
+Rheydter Hütte (DAV)|ch|||Schillerbend 6|52393||1qd|1ik|mo

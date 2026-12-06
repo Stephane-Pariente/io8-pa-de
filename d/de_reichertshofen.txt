@@ -1,0 +1,12 @@
+@de_reichertshofen|48.5|11.3|de|Reichertshofen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Duda|h|||Am Auer Bach 4|85084||147|1pe|o
+Gaststätte "Zum Fuchsbau"|mh|||1|85077||1fe|1os|o
+Green Deer Bavarian|h|||Am Auer Bach 1|85084||14a|1p5|o
+Hotel Bogenrieder|h||||||we|17o|o
+Hotel Häußler|pe|||Pörnbacherstraße|85084|||||1
+KH Hotel|h|3|||||1f1|2du|o
+Pension Assmann|mh||||||122|1m8|o
+Pension Heidi|mh||||||130|1n5|o
+Pension Maier|mh||||85290||1em|2dy|o
+ST Hotel Restaurant|h|||Oberer Markt 1|85084||17x|1ae|o

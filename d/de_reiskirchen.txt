@@ -1,0 +1,4 @@
+@de_reiskirchen|50.4|8.7|de|Reiskirchen
+Gästehaus Keil|h|||Rathausstraße 33|35447||18a|1k8|o
+Hotel Gardenia|h|||Ferdinand-Porsche-Straße 7|35447||1j7|xd|o
+Merkel|mh||||||165|1pl|o

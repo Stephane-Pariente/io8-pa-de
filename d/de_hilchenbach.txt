@@ -1,0 +1,19 @@
+@de_hilchenbach|50.8|7.9|de|Hilchenbach
+Steubers Siebelnhof|h|4|28|Vormwalder Straße 56|57271||1fy|1sd|o
+HOF31 Hotel Garni|mh||21|Bruchstraße 31|57271||1hu|1lc|o
+Hotel Siebel|h||17|Stift-Keppel-Weg 11|57271||1dl|1hc|o
+Hotel Restaurant Dahlbrucher Hof|h||15|Wittgensteiner Straße 171|57271||1cq|17k|o
+Hotel-Restaurant Ginsberger Heide|h||15|Hof Ginsberg 2|57271||1d3|1yp|o
+Pension Kramer|mh||6|Siegener Straße 3|57271||1e7|1hn|o
+Pension Vogt|mh||4|Im Stillen Winkel 9|57271||1aq|230|o
+Pension Heide|mh||3|Vormwalder Straße 16|57271||1h6|1qe|o
+Der Stahlberg|h|||Hauptstraße 85|57271||1fz|138|o
+Hotel Haus am Sonnenhang|h|3||Wilhelm-Münker-Straße 21|57271||1l2|1ms|o
+Jugendherberge Hilchenbach|ah|||Wilhelm-Münker-Straße 9|57271||1jj|1mi|o
+Pension Haupt|mh|||Hilchenbacher Straße 36|57271||1im|1kg|o
+Pflegehotel Addeberg|h|||Siedlung 94|57271||1k1|1e2|o
+Tagungshaus Keppel|mh||||||1cx|1f1|o
+Alte Mühle Altenteich|ch|||Kronprinzenstraße 51|57271||1bk|2cb|mo
+Ferienwohnung Kiyak|ap|||Im Stillen Winkel 5|57271||1aq|238|mo
+Ferienwohnung Weiß|ap|||Ferndorfstraße 23|57271||1j2|1nd|mo
+Pension Bülow|ap|||Am Pfaffenhain 6|57271||1az|23c|mo

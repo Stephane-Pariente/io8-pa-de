@@ -1,0 +1,21 @@
+@de_landauinderpfalz|49.0|7.8|de|Landau in der Pfalz
+Amelie|h|||Otto-Kießling-Straße 2|||1gv|2gq|o
+Ferienwohnung Ehrstein|h|||An den Thoräckern 39|76829||1gv|2sk|o
+Kleine Kalmit|h|||Prinz-Eugen-Straße 14|76829||1hf|248|o
+Koza|h|||Ostbahnstraße 27|76829||1j0|2hk|o
+Lechner´s Happy-Family-Domizil|h|||Mörlheimer Hauptstraße 37|76829||1gs|2t8|o
+Parkhotel|h|4||Mahlastraße 1|76829||1il|2h5|o
+Privatzimmer Klein|mh|||Mörzheimer Hauptstraße 11|76829||1b7|23z|o
+Soho|h|||Marie-Curie-Straße 9|76829||1hg|2ln|o
+Soho - Ihr Hotel in Landau|h|||Marie-Curie-Straße 7|76829||1hf|2lg|o
+Weingut Andreashof|ah|||Queichheimer Hauptstraße 116|76829||1ig|2mm|o
+Alte Schmiede Arzheim|ap||||||1hw|23q|mo
+Am Fresswasen|ch||||||28g|11r|mo
+Ferienwohnung Burckgard|ap|||Kapellenstraße 48|76829||1he|21h|mo
+Ferienwohnung Herrenhof Landau|ap|||Herrenstraße 13a|76829||1b9|24l|mo
+Ferienwohnung Klundt|ap|||Pfaffenbergstraße 3|76829||1b4|23g|mo
+Geigers Ferienheisel|ap|||Zum Kirchweg 7|76829||1ax|241|mo
+Gästehaus Waltraud Sommer|ap||||||1aj|24q|mo
+Schweikart|ap|||Godramsteiner Hauptstraße 121|76829||1mn|25w|mo
+Wander- und Jugendheim Taubensuhl|ch|||5|76857||279|v8|mo
+Wein- und Obsthof Schwander|ap|||Mörzheimer Hauptstraße 14|76829||1b5|240|mo

@@ -1,0 +1,5 @@
+@de_zurow|53.7|11.5|de|Zurow
+HC Pension|mh||||||154|1fg|o
+Schullandheim Neukloster|ah||||||18v|1fw|o
+Seehotel am Neuklostersee|h|||Seestraße 1|23992||15l|1fm|o
+Fischerhaus am See|ap||||||18f|1fi|mo

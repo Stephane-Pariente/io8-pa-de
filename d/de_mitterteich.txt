@@ -1,0 +1,20 @@
+@de_mitterteich|49.8|7.8|de|Mitterteich
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Bayrischer Hof|h|||Dr.-Karl-Stingl-Straße 14|95666||15i|ybb|o
+Bergpension Lang|h|||Großbüchlberg 25|95666||1bu|y4v|o
+Fischhof Beer|pe|||Kleinsterz 3|95666|||||1
+Hotel Miratel Mitterteich|h|||Gottlieb-Daimler-Straße 6|95666|||||1
+Miratel|h||||||11x|y5i|o
+Pension Hösl|pe|||Bahnhofstraße 1|95666|||||1
+Pension zur Alm|mh|||Großbüchlberg 20|95666||1bu|y3a|o
+Weißes Ross|h||||||1mo|y59|o
+Ferienwohnung Beer|ap|||Bunzlauer Straße 2|95666||||m|1
+Ferienwohnung Braun|ap|||Dr.-Theobald-Schrems-Str. 21|95666||||m|1
+Ferienwohnung Grillmeier|ap|||Kleinbüchlberg 21|95666||||m|1
+Ferienwohnung Höfler|ap|||Neue Siedlung 1 a|95666||1uw|15e|m|1
+Ferienwohnung Villa Hygge|ap|||Brinkmannstraße 23|95666||gwm|qzq|m|1
+Ferienwohnung Waidhas|ap|||Kleinbüchlberg 11|95666||||m|1
+Manuelas Ferienwohnung|ap|||Josef-Siller-Straße 27|95666||||m|1
+Naturfreundehaus Mitterteich|ch|||Am Bad 2|95666||15x|y4t|mo
+Panorama & Wellness-Campingplatz Großbüchlberg|cp|||Großbüchlberg 32|95666||||m|1
+Panorama- & Wellness-Campingplatz Großbüchlberg|cp|||Großbüchlberg 32|95666||||m|1

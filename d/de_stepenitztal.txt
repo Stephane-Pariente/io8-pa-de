@@ -1,0 +1,5 @@
+@de_stepenitztal|53.7|10.9|de|Stepenitztal
+Jägerhof Ostsee|h||||||1j1|y7|o
+Wieschenhof|mh|||Hauptstraße 30|23936||1dn|1sp|o
+Maison d'hôtes (nom non renseigné)|mh||1||||1fw|176|mo
+Gut Rodenberg|ap|||Rodenberg 6|23936||1cj|yp|mo

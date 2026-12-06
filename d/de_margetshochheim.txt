@@ -1,0 +1,5 @@
+@de_margetshochheim|49.7|9.7|de|Margetshöchheim
+Freiraum 'pur natur'|ah||3|Bachwiese 56|97276||zf|17m|o
+Hotel Eckert|h|||Friedenstraße 41-45|97276||132|184|o
+Maroggo Schenke|mh|||Mainstraße 20|97276||12b|1aa|o
+Michlshof|mh||||||12a|1a7|o

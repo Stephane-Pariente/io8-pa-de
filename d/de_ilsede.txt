@@ -1,0 +1,5 @@
+@de_ilsede|52.1|10.0|de|Ilsede
+Creativ Centrum Apartments|h|||Schönebeck 16|31241||19s|1ik|o
+Groß Bültener Hof|h|||Triftweg 2|31241||19q|1gw|o
+Hotel Garni Graf von Oberg|h|||Oststraße 30|31246||16d|1y2|o
+Ilseder Landkrug|h|||Gerhard-Lukas-Straße 57|31241||197|1i4|o

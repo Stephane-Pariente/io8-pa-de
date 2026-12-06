@@ -1,0 +1,8 @@
+@de_neuendettelsau|49.1|10.6|de|Neuendettelsau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Landhotel Sonne|h|4|69|Hauptstraße 43|91564||1fh|1gm|o
+Pension Lindenallee|h||12|Heilsbronner Straße 27|91564||1gp|1gb|o
+DiaLog-Hotel|h||||||1gk|1et|o
+Haus Lutherrose|ah|||Friedrich-Bauer-Straße 5|91564||1fy|1gn|o
+Hotel Sonne Neuendettelsau|h|||Hauptstraße 43|91564|||||1
+Ferienhaus Franken|ch|||1|91564||1il|1o2|mo

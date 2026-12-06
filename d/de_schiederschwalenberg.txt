@@ -1,0 +1,15 @@
+@de_schiederschwalenberg|51.7|9.0|de|Schieder-Schwalenberg
+Drei Tannen|mh|||Blomberger Straße 2|32816||1u6|14p|o
+Elfenberg|h||||||1mx|z1|o
+Fischanger|h|||Fischanger 25|32816||1s9|1i8|o
+Haus Elisabeth|mh||||||1nd|15i|o
+Haus Else|mh||||||1n7|161|o
+Haus Im Niesetal|mh||||||1ml|14i|o
+Haus Renate|mh|||Obere Spitze 4|32816||1c8|1id|o
+Hotel Herlingsburg|h|||Bergstraße 29|32816||1u5|1d8|o
+Hotel Restaurant Berggarten|h|||Brauergildestraße 9|32816||1dh|1in|o
+Hotel-Pension Waldfrieden|h|||Bergstraße 40|32816||1um|1cs|o
+Römerschanze|h||||||1m6|17g|o
+Schloßblick|mh|||Wallstraße 11|32816||1nb|15t|o
+Schwalenberger Malkasten|h|||Neue Torstraße 1|32816||1dn|1j1|o
+Waldblick|mh|||Auf der Mühlenbreite 13|32816||1mw|15j|o

@@ -1,0 +1,6 @@
+@de_erpolzheim|49.3|8.1|de|Erpolzheim
+Landhaus-Hilberth Erpolzheim|mh|||Bahnhofstraße 12 A|67167||1gk|wu|o
+Obsthof und Gästehaus Brust|mh|||Bahnhofstraße 14|67167||1gj|wt|o
+Weingut Kohl|mh||||||1ge|xj|o
+Winzerhof-Mayer|mh|||Georg-Amend-Straße 5|67167||1gi|xk|o
+Zum Schwanen|mh|||Hauptstraße 11|67167||1gi|yo|o

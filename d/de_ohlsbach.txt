@@ -1,0 +1,3 @@
+@de_ohlsbach|48.3|7.8|de|Ohlsbach
+Gästehaus Eckenfels|h|||Dorfstraße 14|77797||10u|1ip|o
+Hotel Rebstock|h|||Hauptstraße 37|77797||10g|1hy|o

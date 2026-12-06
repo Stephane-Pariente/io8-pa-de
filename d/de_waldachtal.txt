@@ -1,0 +1,8 @@
+@de_waldachtal|48.3|8.4|de|Waldachtal
+Hotel Breitenbacher Hof|h|3|33|Breitenbachstraße 18|72178||1gt|18p|o
+Albblick|h|||Tumlinger Weg 30|72178||1eu|1kv|o
+Erholungsheim Waldesruhe|h||||||1is|1b7|o
+Hotel Panorama|h|||Kirchbergstraße 83|72178||1hd|18q|o
+Hotel am Waldsee|h||||||1gv|18a|o
+Hotel-Resort Waldachtal|h|||Willi-König-Straße 25|72178||1fr|1aj|o
+Appartement touristique (nom non renseigné)|ap||||||1fi|1ao|mo

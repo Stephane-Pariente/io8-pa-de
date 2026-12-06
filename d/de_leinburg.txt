@@ -1,0 +1,4 @@
+@de_leinburg|49.3|11.1|de|Leinburg
+Gasthof Grüner Baum|h||32|Diepersdorfer Hauptstraße 32|91227||18q|1he|o
+Distlerhof|h|||Bergstraße 46|91227||181|1kb|o
+Landgasthof Löhner|h|||Diepersdorfer Hauptstraße 13|91227||18t|1gh|o

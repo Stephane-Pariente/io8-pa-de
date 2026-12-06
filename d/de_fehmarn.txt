@@ -1,0 +1,113 @@
+@de_fehmarn|54.3|10.9|de|Fehmarn
+Pension Lange|mh||6|Mittelstraße 10|23769||1e5|1b9|o
+"Home by the Sea"|mh||3|Dünenweg 28|23769||uh|2a9|o
+Borgo Antico|h|||Ohrtstraße 1|23769||12i|2a8|o
+Der Schwedenhof|mh|||25|23769||yq|2ip|o
+Dänschendorfer Hof|h|||Schulstraße 5|23769||1ix|1el|o
+Ferienhof Haltermann|h||||||1dr|1b5|o
+Ferienhof Presener Deichkron|mh|||21|23769||1d2|2n6|o
+Ferienhof Utech|mh|||30|||1mq|1oo|o
+Freizeitheim Martini (Berliner Stadtmission)|mh||||||100|1mu|o
+Gasthof Meetz|h||||||1az|2g6|o
+Hafen Hotel Schützenhof|h|||Menzelweg 2|23769||ye|28k|o
+Haus Seeschwalbe|ah|||2a|23769||xb|1ot|o
+Heidi's Gästehaus|mh|||Staakensweg 2|23769||10p|2ai|o
+Hostel Fehmarn|ah|||Hafenstraße 2|23769||xy|28q|o
+Hotel Dania|h|||Bürgermeister-Landt-Straße 51|23769||1is|2gx|o
+Hotel Garni Lindenhof|h|||Gollendorfer Weg 3|23769||17t|14a|o
+Hotel Hasselbarth|h||||||11j|2ce|o
+Hotel Restaurant Burg-Klause|h|3||Blieschendorfer Weg 1|23769||11n|29r|o
+Hotel Sonneninsel Fehmarn|mh|||Sundstraat 22|23769||wk|1tw|o
+IFA Fehmarn Hotel & Ferien-Centrum|h|3||Zur Strandpromenade 1|23769||v4|2el|o
+Jugendherberge Fehmarn|ah|||Mathildenstraße 34|23769||10p|2bp|o
+Jugendlandheim Lemkenhafen|ah|||Königstraße 10|23769||14j|1gr|o
+Meerblick|h||||||14m|1g7|o
+Pension Seestern|mh||||||1pk|16b|o
+Strandhotel|h|||An der Möweninsel 1|23769||x2|2e3|o
+Strandhotel Bene|h|||Am Südstrand 17|23769||uk|2bx|o
+Surf and Chill|mh|||Poststraße 10|23769||14m|166|o
+Teichhof|mh||||||1r8|1mt|o
+Waldpavillon|mh|||28|23769||143|2xo|o
+Wisser's Hotel|h|3||Am Markt 21|23769||12v|2an|o
+Alte Schule 1-8|ap|||Dörpstraat 32|23769||w4|2vf|mo
+Appartement touristique (nom non renseigné)|ap|||Fehmarnsund 13|23769||sv|1pm|mo
+Appartement touristique (nom non renseigné)|ap|||An Hinrichsbarg 20|23769||wo|2vt|mo
+Appartement touristique (nom non renseigné)|ap||||||1j8|1gc|mo
+Appartement touristique (nom non renseigné)|ap|||Ferienhäuser im Dünenpark F185-F186|||te|24g|mo
+Bauernhof Rauert|ap|||Bürgermeister-Landt-Straße 24|23769||1if|2f1|mo
+Bauernhof Reese|ap|||19|23769||1i6|191|mo
+Biohof Fehmarn "Nature Homes"|ap|||Ostermarkelsdorf 2|23769||17i|22y|mo
+Büdl’Farm|ch|||12|23769||z4|2j5|mo
+Chalet (nom non renseigné)|ch||||||14q|2q7|mo
+Chalet (nom non renseigné)|ch||||||wo|2vy|mo
+Chalet (nom non renseigné)|ch||||||185|1a9|mo
+Chalet (nom non renseigné)|ch|||Fh170|||tb|24e|mo
+Chalet (nom non renseigné)|ch||||||16i|vp|mo
+Chalet (nom non renseigné)|ch||||||14p|2pj|mo
+Dein Ferienhaus Strandstraße|ch||||||10h|2be|mo
+Ein Bett im Norden|ap|||Osterstraße 7|23769||12y|2ay|mo
+F178-f179|ap||||||tg|24i|mo
+F180-f181|ap||||||tg|24g|mo
+F182-f183|ap||||||tg|24e|mo
+FeWo Romeo|ap|||35a|23769||sv|1s5|mo
+Ferienbauernhof Mau|ap|||Dorfstraße 1|23769||194|2mp|mo
+Ferienhaus "Achter de Höf"|ap|||Achter de Höf 2|23769||wc|2un|mo
+Ferienhaus "Am Hinrichsberg"|ap|||An Hinrichsbarg 16|23769||wp|2vm|mo
+Ferienhaus "An der Pferdewiese"|ap|||Achter de Höf 28|23769||vs|2v7|mo
+Ferienhaus "Backhaus 1-4"|ap||||||w6|2vg|mo
+Ferienhaus "Haus am Hof"|ap|||Dörpstraat|23769||w0|2vo|mo
+Ferienhaus "Inselhaus"|ap|||Achter de Höf 17|23769||vs|2vg|mo
+Ferienhaus "Omas Haus"|ch|||Achter de Höf 13|23769||vy|2vb|mo
+Ferienhaus "Reethaus 1a"|ap|||Achter de Höf 1a|||vp|2v8|mo
+Ferienhaus "Reethaus 1b"|ap|||Achter de Höf 1b|||vp|2v8|mo
+Ferienhaus "Reethaus 2a"|ap|||Achter de Höf 2a|||vn|2v8|mo
+Ferienhaus "Reethaus 2b"|ap|||Achter de Höf 2b|||vm|2v8|mo
+Ferienhaus "Reethaus 3a"|ap|||Achter de Höf 3a|||vl|2v9|mo
+Ferienhaus "Reethaus 3b"|ap|||Achter de Höf 3b|||vk|2v9|mo
+Ferienhaus "Reethaus 4a"|ap|||Achter de Höf 4a|||vi|2v9|mo
+Ferienhaus "Reethaus 4b"|ap|||Achter de Höf 4b|||vh|2va|mo
+Ferienhaus "Tante Schmidt"|ap||||||w7|2vf|mo
+Ferienhaus Fehmarnsund 30|ch|||30|23769||sv|1rt|mo
+Ferienhaus am Feld|ch||||||y2|1n8|mo
+Ferienhaus „Lütte Reetdachkate“|ch|||Alte Hauptstraße 39|23769||1dz|1bb|mo
+Ferienhausvermietung Lafrenz|ch|||Dorfstraße 30|||195|2n7|mo
+Ferienhof Kohlhoff|ch|||Dorfstraße 32|||19e|2n6|mo
+Ferienhof Ogriseck|ap|||Rosenstraße 14|||1ao|2gr|mo
+Ferienhof Ralf Becker|ap|||Norderweg 8|23769||1jj|1fn|mo
+Ferienhof Resthöft|ch|||8|||1ct|24j|mo
+Ferienhof Sporleder|ch|||37|23769||ya|2q6|mo
+Ferienhof Wendel|ap|||7|23769||yf|1wk|mo
+Ferienhof Wichtelweide|ap|||Siedendörp 24|23769||1is|1wd|mo
+Ferienhof Wolkentraum|ch||||||1g5|1u6|mo
+Ferienwohnung Beltblick|ap|||Rethen 1f|23769||1hz|2m0|mo
+Ferienwohnung Ostseeblick|ap||||||1hm|2mq|mo
+Fh169|ch||||||td|24c|mo
+Fh177|ch||||||te|24k|mo
+Fh184|ch||||||tf|24d|mo
+Gollendorf|ap|||Gollendorf 30|23769||180|1ad|mo
+Haus Am Rundsteg|ap|||Am Yachthafen 18-20|||v6|2ai|mo
+Haus Ostseeglück|ap|||14|||180|1ao|mo
+Haus am Deich|ap||||||1jy|2fx|mo
+Hirschfeld Hus|ap|||Alte Dorfstraße 5|23769||18a|143|mo
+Hof TheoDoor|ap|||1|23769||15w|1ss|mo
+Inselhof|ap|||4|23769||1pa|171|mo
+Landhaus Anders|ap||||||18l|1ad|mo
+Landhaus Störtenbecker|ap|||8|23769||187|1ag|mo
+Luv & Lee|ap|||An Flederbusch 6|||1iy|1vi|mo
+Maison d'hôtes (nom non renseigné)|mh|||Fehmarnsund 13|23769||sv|1pk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1em|1uc|mo
+Maison d'hôtes (nom non renseigné)|mh|||Königstraße 7|23769||14l|1gy|mo
+Maison d'hôtes (nom non renseigné)|mh|||Osterstraße 33|23769||12h|2b4|mo
+Maison d'hôtes (nom non renseigné)|mh|||Neustadtstraße 12|23769||1dw|1a4|mo
+Meeresblick Fehmarn|ap|||13|23769||ym|2ok|mo
+Meislahnhof Fehmarn|ap|||Dörpstraat 45|23769||w3|2wi|mo
+Mina|ap|||35a|23769||sv|1s7|mo
+Ohage|ch||||||zm|2bo|mo
+Osterhof|ch|||Gammendorfer Straße 21|23769||1ii|1h7|mo
+Strandhäuser Gut am Strand|ch|||Teichhof 1|23769||1r6|1na|mo
+Sundbrise|ap|||Mühlenweg 14|23769||14v|1hd|mo
+Susan's ole Schoolhus|ap|||Siedendörp 22|23769||1iq|1wh|mo
+Südstrand Glück|ap|||Stranddistelweg 8|23769||uq|2bh|mo
+Villa Kunterbunt|ch||||||1h9|2m1|mo
+Villa Mika|ch|||An der Kirche 2|23769||1e6|1as|mo
+Villa Nikolaj|ch|||An der Kirche 4a|23769||1e6|1aq|mo

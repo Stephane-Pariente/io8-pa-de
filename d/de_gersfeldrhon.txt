@@ -1,0 +1,17 @@
+@de_gersfeldrhon|50.3|9.7|de|Gersfeld (Rhön)
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Deluxe-Ferienhaus 310|h|||Wasserkuppe|36129||1jf|1wb|o
+Hotels und Feriendorf Wasserkuppe|x|||Wasserkuppe 46|36129|||||1
+Premium-Ferienhaus 7a/7b|h|||Wasserkuppe 46|36129||1jc|1we|o
+Deluxe-Ferienhaus 311|ch|||Wasserkuppe 46|36129||1jf|1we|mo
+Deluxe-Ferienhaus 312|ch|||Wasserkuppe 46|36129||1jg|1wg|mo
+Deluxe-Ferienhaus 313|ch|||Wasserkuppe 46|36129||1jg|1wh|mo
+Deluxe-Ferienhaus 314|ch|||Wasserkuppe 46|36129||1jh|1wj|mo
+Ferienhaus 301a/301b|ch|||Wasserkuppe 46|36129||1jh|1wn|mo
+Ferienhaus 305a/305b|ch|||Wasserkuppe 46|36129||1jd|1wh|mo
+Ferienhaus 306a/306b|ch|||Wasserkuppe 46|36129||1jb|1wg|mo
+Ferienhaus 4a/4b|ch|||Wasserkuppe 46|36129||1je|1wh|mo
+Ferienwohnung am Wachtküppel|ap|||Wachtküppel|36129||1as|1fx|mo
+Gruppenhaus 2a/2b|ch|||Wasserkuppe|36129||1jf|1wm|mo
+Premium-Ferienhaus 3a/3b|ch|||Wasserkuppe|36129||1jf|1wj|mo
+Sternenparkhaus 9a/9b|ch|||Wasserkuppe 46|36129||1je|1w9|mo

@@ -1,0 +1,5 @@
+@de_oderwitz|50.8|14.6|de|Oderwitz
+Ferienwohnung Mühlendorf|ap|||Straße der Republik 87|02791||17j|xw|mo
+Ferienwohnung Oderwitz|ap|||Dorfstraße 124|02791||1a6|vb|mo
+Ferienwohnung Spitzbergblick|ap|||Johannes-R.-Becher-Straße 12|02791||17t|135|mo
+Landferienwohnung Oberlausitz|ap|||Straße der Republik 10a|02791||12c|14o|mo

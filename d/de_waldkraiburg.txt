@@ -1,0 +1,8 @@
+@de_waldkraiburg|48.0|12.2|de|Waldkraiburg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Centrale|h||33|Stadtplatz 24|84478||1ld|1k4|o
+City Hotel|h||||||1l0|1l8|o
+Hotel Trasen|h|3|||84478||1hi|1lt|o
+Pension Hubertusstuben|h||||||1kz|1jh|o
+Ferienwohnungen Biohof Pürten|x|||Pürten 55|84478||||m|1
+Holzhauser Hof|x|||Holzhausen 48|84478||1i5|1j1|m|1

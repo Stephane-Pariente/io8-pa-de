@@ -1,0 +1,5 @@
+@de_holtsee|54.2|9.7|de|Holtsee
+Heuherberge Eiderhufe|mh|||Eiderhufe 1|24363||1dd|198|o
+Chalet (nom non renseigné)|ch||||||1n4|zd|mo
+Chalet (nom non renseigné)|ch||||||1ca|1no|mo
+Holtseer Gästehaus|ch|||Gettorfer Straße 1|24363||1iu|16e|mo

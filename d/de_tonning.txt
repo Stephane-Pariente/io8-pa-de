@@ -1,0 +1,22 @@
+@de_tonning|54.1|8.7|de|Tönning
+BE BIO Hotel be active|h|||Westerstraße 21|25832||1nm|1u7|o
+BE BIO Hotel be natural|h|||Strandweg 3|25832||1lx|1tp|o
+Ferienappartment Küste|h||||||1nw|164|o
+Ferienappartment Marsch|h||||||1nx|163|o
+Ferienappartment Tenne|h||||||1nx|167|o
+Gästehaus Gudrun|h|||Swinemünder Straße 3|25832||1n3|1se|o
+Jugendherberge Tönning|ah|||Badallee 28|25832||1lt|1s5|o
+Lexow Hotel an de Havenkant|h|||Am Hafen 36-38|25832||1o4|1wv|o
+New Hampshire|h||||||1nr|1u0|o
+Okapi Home Gästehaus|ah|||Neustadt 9|25832||1o9|1vm|o
+Sportpension "Seminarhaus an der Eider"|mh|||Ringstraße 15|25832||1ou|1ui|o
+Zum Goldenen Anker|h|||Am Hafen 32|||1o3|1wn|o
+Appartement touristique (nom non renseigné)|ap||||||1o4|1wd|mo
+Ferienwohnung Hafenperle|ap|||Am Hafen 23/24|25832||1nz|1wc|mo
+Ferienwohnungen Stips|ap|||Schimmelreiterweg 7|25832||1kw|1qu|mo
+Haus Kiebitz|ap|||Katingsiel 13|25832||1ho|zg|mo
+Liethshof|ap||||||1pd|1da|mo
+Poller 23|ap|||Am Eiderdeich 23|25832||1ng|1vx|mo
+Poller 25|ap|||Am Eiderdeich 25|25832||1ng|1vx|mo
+Reetfleet|ch|||Schäferweg 1|25832||1jv|1l9|mo
+Watt´n Blick|ap|||Am Eiderdeich 3|25832||1n4|1vd|mo

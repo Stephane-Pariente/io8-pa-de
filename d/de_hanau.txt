@@ -1,0 +1,23 @@
+@de_hanau|50.0|8.7|de|Hanau
+PLAZA Hotel Hanau|h||149|Kurt-Blaum-Platz 6|63450||101|1q5|o
+Best Western Premier Hotel Villa Stokkum|h||135|Steinheimer Vorstadt 70|63456||t4|1ny|o
+Grimm's Hotel Hanau|h|3|121|Maria-Montessori-Allee 4|63457||yy|1wo|o
+Hotel Zum Riesen|h|5|61|Heumarkt 8|63450||10y|1nd|o
+Hotel Birkenhof|h|4|46|Von-Eiff-Straße 37+41|63456||st|1mt|o
+Hotel Domino|h||41|Heumarkt 1|63450||10t|1n8|o
+Hotel Residence|h|3|40||||111|1mz|o
+Turm-Hotel|h||38|Donaustraße 40|63452||167|1tl|o
+Hotel Maingold|h||30||||111|1pb|o
+Riesen Junior|mh|2|24||||111|1nf|o
+ART-Hotel Sonnenhof|h||18||||1dd|1gk|o
+Gasthaus Schaffrath|h||18||||15m|1tr|o
+Restaurant Hotel Am Golfplatz|h||7|Franz-Ludwig-von-Cancrin-Weg 1|63454||16e|1gi|o
+Brunnenhof|h||||||vn|1lk|o
+City Hotel Hanau|h||||||zo|1so|o
+Haus vor'm Wald|mh||||||1bj|1qt|o
+Hotel Grüner Baum|h||||||sb|1sa|o
+Hotel Royal|h|||Salzstraße 14|63450||110|1pg|o
+Hotel Waldschlösschen|h|||Hochstädter Landstraße 131|63454||157|18r|o
+Hotel Zur Linde|h||||||te|1nh|o
+Ratskeller|h|1||Krotzenburger Straße 6|63457||si|1w1|o
+Ace & Kate Home's|ch|||Vor der Kinzigbrücke|63452||12w|1mp|mo

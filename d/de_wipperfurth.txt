@@ -1,0 +1,12 @@
+@de_wipperfurth|50.9|7.2|de|Wipperfürth
+DJH Jugendherberge Wipperfürth - Sport-Jugendherberge|ah||32|Ostlandstraße 34|51688||1ns|1mt|o
+Landgut Stüttem|h||16|Stüttem 1|51688||1ei|1ls|o
+Hotel Biesenbach|h||7|Untererlen 3|51688||1ir|1c6|o
+Gasthaus Wigger|h|||Egen 3|51688||22q|1ln|o
+Haus Koppelberg|h|||Wasserfuhr 7|51688||1t2|1wp|o
+Hotel am Markt|h|||Marktplatz 17|51688||1o7|1j1|o
+Landgasthof Tönnes|mh|||Niedergaul 4|51688||1le|1mi|o
+Landhotel Napoleon|h|||12|51688||1ic|xq|o
+Neye-Hotel|h|||Joseph-Mäurer-Straße 2|51688||1q8|1e4|o
+Wegener|mh||||||1qg|1du|o
+FeWo am Markt Wipperfürth|ap|||Hochstraße 1|51688||1o7|1iz|mo

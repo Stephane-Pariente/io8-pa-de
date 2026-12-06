@@ -1,0 +1,5 @@
+@de_braunsbach|49.0|9.6|de|Braunsbach
+Evangelisches Freizeitheim|ah||||||1j8|1hr|o
+Schloss Döttingen|h|||Buchsteige 2|74542||1pb|1bo|o
+Zum Löwen|mh|||Marktplatz 4|74542||1ja|1hd|o
+Auberge de jeunesse (nom non renseigné)|ah|||Kirchsteige 27|74542||1j6|1hr|mo

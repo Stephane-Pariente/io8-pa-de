@@ -1,0 +1,5 @@
+@de_maxhuttehaidhof|49.0|11.9|de|Maxhütte-Haidhof
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Haidhof Garni|h|||Amberger Straße 6|93142||1c6|1hm|o
+Stadthotel Maxhütte-Haidhof|h|||Regensburger Straße 40|93142||1if|1i0|o
+FeWoAngela|ap|||Lisztstraße 2 / Eingang Alois Gall Straß|93142||||m|1

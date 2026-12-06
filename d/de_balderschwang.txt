@@ -1,0 +1,27 @@
+@de_balderschwang|47.3|9.9|de|Balderschwang
+Hubertus|h||66|Dorf 5|||1a4|1kz|o
+Almfrieden|mh|||Gschwend 28|87538||19c|1gz|o
+Alte Schmiede|mh|||Gschwend 28 1/2|87538||19c|1gp|o
+Barbaras Landhaus|mh||||||1a0|1o3|o
+Berghotel Ifenblick|h|||Geschwend 49|87538||19t|1hl|o
+Berghotel Kienles Adlerkönig|h|||Dorf 3|87538||1a2|1km|o
+Bodenseehütte|h||||87538||166|1j0|o
+Gästehaus Hilde|mh||||||193|1ff|o
+Hirschgund|mh||||||sm|1fc|o
+Hotelerei Torghele´s|h|||31|87538||18u|1e2|o
+Kaltenberg|h||||||19c|1g0|o
+Köpflehütte|mh||||||16q|1mz|o
+Luisen|h||||||19k|1gv|o
+Pension Anita|h||||||19k|1hg|o
+Schwabenhof|h|||Schwabenhof 23|87538||17s|1ro|o
+Siplinger Suites|mh|||Oberberg 6|87538||19y|1o7|o
+St. Franziskus Schullandheim|ah||||||19v|1kz|o
+Gästehaus Oben am Berg|ap||6|Oberberg 13|87538||1a2|1o5|mo
+Alpenrösle|ap||||87538||19y|1nz|mo
+Chalet BergInsel|ap|||Oberberg 14|87538||1a4|1ob|mo
+Ferienhaus Ignaz|ap|||7|87538||19e|1op|mo
+Hôtel (nom non renseigné)|h||||||1a6|1l6|mo
+Landhaus Albinger|ap|||88|87538||195|1o6|mo
+Landhaus Bilgeri|ap|||31 1/2|87538||18w|1e9|mo
+Theresienhof|ap|||37|87538||18g|1cu|mo
+alp chalet Seminar- und Gästehaus|ap|||Alp Chalet 34a|87538||18g|1dg|mo

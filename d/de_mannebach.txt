@@ -1,0 +1,4 @@
+@de_mannebach|49.5|6.4|de|Mannebach
+Mannebacher Brauhaus|h|||Hauptstraße 1|||115|u2|o
+Mannebacher Landhotel|h|||Hauptstraße 1a|54441||112|tz|o
+Kunoweiherhof|ap||||||y4|z3|mo

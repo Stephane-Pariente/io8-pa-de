@@ -1,0 +1,13 @@
+@de_uelzen|52.8|10.4|de|Uelzen
+11 Eulen|mh||9|Festplatzweg 11|29525||1jj|wd|o
+Bürgerhotel|h|||Lüneburger Straße 15|29525||19z|18k|o
+CityHotel Stadt Hamburg Uelzen|h|||Lüneburger Straße 4|29525||19y|18p|o
+DJH Jugendherberge Uelzen|ah|||Fischerhof 1|29525||1g0|12f|o
+Deutsche Eiche|h|||Soltauer Straße 14|29525||17l|14s|o
+Hotel "Am Stern"|h|||Sternstraße 13|29525||1bh|14t|o
+Hotel Johnsburg|h|||Johnsburg 1|29525||1bw|18f|o
+Meyer's Gasthaus|h|||Hanstedter Straße 4|29525||17r|21c|o
+Stadthalle Uelzen|h|||Am Schützenplatz 1|29525||1ca|17h|o
+Appartement touristique (nom non renseigné)|ap||||||1jj|w6|mo
+Chalet (nom non renseigné)|ch||||||1jj|wu|mo
+Hundeplatz Training-Basis|ch||||||13f|125|mo

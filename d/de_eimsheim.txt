@@ -1,0 +1,4 @@
+@de_eimsheim|49.6|8.1|de|Eimsheim
+Zum Weintraum|mh||10|Hinterstraße 2|55278||1ie|1ha|o
+Gaststätte Zur Alten Post|mh|||Hauptstraße 17|55278||1ih|1h6|o
+Gästehaus Östreicher|mh||||||1hw|1gm|o

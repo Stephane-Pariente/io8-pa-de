@@ -1,0 +1,5 @@
+@de_zusmarshausen|48.2|10.4|de|Zusmarshausen
+Alte Posthalterei|h|||Augsburger Straße 2|86441||1j7|1in|o
+Gasthof Adler|h|||Ulmer Straße 19|86441||1jw|1hi|o
+Hotel und Gasthof Krone|h|||Augsburger Straße 9|86441||1j8|1j1|o
+Tourist Info|mh||||86441||1jy|1il|o

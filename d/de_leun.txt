@@ -1,0 +1,12 @@
+@de_leun|50.4|8.2|de|Leun
+Dorotheenhof|mh|||Am Apfelberg 24|35638||129|17d|o
+L'Ombra del Vesuvio|mh|||Wetzlarer Straße 35|35638||152|18a|o
+Landhotel Adler|h|||Am Hain 13|35638||121|tt|o
+Am Mühlbach|ap|||Blankenstraße 7|35638||10v|us|mo
+Appartement touristique (nom non renseigné)|ap|||Am Mühlenküppel 15|35638||14w|xn|mo
+Appartement touristique (nom non renseigné)|ap|||Wetzlarer Straße 3|35638||15i|17m|mo
+Einzelzimmer|ap|||Ostlandstraße 13|35638||11t|uv|mo
+Ferienwohnung "Haus Sandra"|ap|||Hüttenstraße 31|35638||11c|ud|mo
+Ferienwohnung "Haus am Hain"|ap|||Am Hain 4|35638||11q|u6|mo
+Ferienwohnung "LAHN-EULEN"|ap|||Wetzlarer Straße 61|35638||14k|18s|mo
+Ferienwohnung Am Ulmbach|ap|||Bornweg 6|35638||10i|uq|mo

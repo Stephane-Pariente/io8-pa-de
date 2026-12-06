@@ -1,0 +1,9 @@
+@de_blaustein|48.3|9.7|de|Blaustein
+Naturfreundehaus Spatzennest|ah||6||||135|1gc|o
+Weidacher Hütte|ah||6|Auf Dem Böhringer 2|89134||166|1dp|o
+Hotel Klingenstein|h||||||wz|1lz|o
+Landhotel Gasthof am Berg|h|||Bergstraße 18|||1hq|180|o
+Pension Engel|mh||||||zf|19b|o
+Pension Kreuz|ah|||Erminger Straße 2|89134||vz|1eb|o
+Blaustein Loft|ap||||||147|1gc|mo
+Chalet (nom non renseigné)|ch||||||s1|1b6|mo

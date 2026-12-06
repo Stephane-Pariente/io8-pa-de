@@ -1,0 +1,29 @@
+@de_badbreisig|50.3|7.1|de|Bad Breisig
+Rheinhotel Vier Jahreszeiten|h||170|Rheinstraße 11|53498||1n2|1j5|o
+Hotel-Restaurant Zur Mühle|h|3|31|Koblenzer Straße 15|53498||1md|1js|o
+Hotel Rheinischer Hof|h||7|Rheinufer 2|53498||1mk|1jq|o
+FPZ Eifeldorf|ah||||||1k5|1kn|o
+Gutshof Mönchsheide|h|||Mönchsheide|53498||1mi|19u|o
+Gästehaus Helga Densing|mh|||Eulengasse 22|53498||1mq|1jc|o
+Gästehaus Tanneck|mh|||Bergstraße 18|53498||1ky|1hf|o
+Haus Heyer|mh|||Miebachstraße 1|53498||1ld|1hx|o
+Haus am Zeiberberg|mh||||||1sp|zq|o
+Haus Ännchen|mh|||Rheinecker Straße 6A|53498||1jb|1mf|o
+Hotel Anker|h|||Rheinufer 12-13|53498||1ms|1jj|o
+Hotel Fontana|h|||Waldstraße 10|53498||1l6|1i0|o
+Hotel Niederée|h|||Zehnerstraße 2|53498||1mc|1j5|o
+Hotel Vater Rhein|h|||Rheinufer 8-10|53498||1mp|1jn|o
+Klein und Fein|h|||Schmittgasse 2|53498||1mh|1j4|o
+Künstlerklause|h|||Waldstraße 23|53498||1kw|1i6|o
+Pension herheinspaziert|mh|||Biergasse 15|53498||1me|1je|o
+Quellenhof|h|||Albert-Mertes-Straße 23|53498||1lk|1ir|o
+Rhein-Residenz|h|||Rheinufer 1|53498||1mj|1jt|o
+Wendelinusstube|h||||||1rz|13h|o
+Am Kapellchen|ap|||Rheinecker Straße 25|53498||1iq|1m4|mo
+Bergkönig|ap|||Königsberger Straße 33a|53498||1k1|1hl|mo
+Haus Anette|ap|||Waldstraße 46|53498||1kk|1i3|mo
+Kleines Haus|ap|||Rheinecker Straße 39|53498||1ih|1m3|mo
+La Madonnina|ap|||Rheinecker Straße 18|53498||1ix|1m5|mo
+Pardieseckchen|ap|||Mühlenstraße 26|53498||1i1|1md|mo
+RheinPanorama|ap|||Sebastian-Kneipp-Straße 9|53498||1iu|1i8|mo
+Schlossblick|ap|||Johann-Scheffler-Weg 1|53498||1ju|1hh|mo

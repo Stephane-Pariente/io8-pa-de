@@ -1,0 +1,4 @@
+@de_selm|51.5|7.3|de|Selm
+Bollerott|mh|||Bahnhofstraße 39|59379||1ae|17r|o
+an-Hotel|h|||Kreisstraße 63|59379||1gm|1a5|o
+SGV Wanderheim Netteberge|ch|||Hölterweg 47|59379||1bv|1qe|mo

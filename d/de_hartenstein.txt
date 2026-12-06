@@ -1,0 +1,7 @@
+@de_hartenstein|49.4|11.4|de|Hartenstein
+Romantik Hotel Jagdhaus Waldidyll|h||29|Talstraße 1|08118||9lu|9sy|o
+Goldenes Lamm|mh|||Hauptstraße 11|91235||1ij|yd|o
+Landhotel Gutshof|h|||Wilhelm-Zierold-Weg 21|08118||9sw|9n7|o
+Schloss Wolfsbrunn|h|||Stein 8|08118||9n3|9q7|o
+Straußenfarm Ochsenkopp|ap||3|Zwickauer Straße 46|08118||9sc|9oa|mo
+Sonnenblume|ap||2|4|91235||1lr|s0|mo

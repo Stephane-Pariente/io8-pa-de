@@ -1,0 +1,8 @@
+@de_dorverden|52.7|9.0|de|Dörverden
+Hof Sieling|mh|||Hoyaer Straße 3|27313||127|2d6|o
+Pfeffermühle|h|3||Große Straße 68|27313||14b|1q6|o
+Tipi-Dorf|h||||||zh|1mz|o
+tree-Inn|h||||||zk|1nc|o
+tree-Inn|h||||||z7|1mw|o
+Bio Ferienwohnung Salehi|ap||||||128|2bm|mo
+Chalet (nom non renseigné)|ch||||||17l|1jg|mo

@@ -1,0 +1,12 @@
+@de_schwarzach|48.8|8.8|de|Schwarzach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Menauer|h|3|14||||158|v9k|o
+Berggasthof Menauer|mh|||6|94374||157|v9h|o
+Berggasthof-Pension Seminar- und Tagungshaus Menauer|pe|||Grandsberg 6|94374|||||1
+Hotel Schwarzacher Hof|h|||Marktplatz 4|94374||vs|uye||1
+Landhaus-Remise|h|||Hauptstraße 62A|74869||4dz|1eg|o
+Chalet (nom non renseigné)|ch||||||14h|v8f|mo
+Degenberger Hof|ap|||Degenberg 6|94374||||m|1
+Ferienhaus Troidkasten|ap|||Grandsberg 3|94374||||m|1
+Ferienhof Irlmühl|ap|||Irlmühl 1|94374||||m|1
+Ferienwohnung Schwarzensteiner|ap|||Grandsberg 9|94374||||m|1

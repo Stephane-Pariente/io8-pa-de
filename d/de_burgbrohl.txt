@@ -1,0 +1,7 @@
+@de_burgbrohl|50.3|7.1|de|Burgbrohl
+Schloss Burgbrohl|h|4||Auf der Burg 1|56659||177|1ce|o
+Ferienhaus Wagner|ch||||||17i|1dk|mo
+Ferienwohnung "Himmel un Ääd"|ap|||Südstraße 7|56659||19q|1es|mo
+Ferienwohnung Brohltal-Aue|ap||||||18y|16a|mo
+Ferienwohnung Demand|ap|||Vulkanstraße 12|||16p|1cz|mo
+Ferienwohnung Schroeder|ap|||Lindenstraße 5|56659||17y|1e8|mo

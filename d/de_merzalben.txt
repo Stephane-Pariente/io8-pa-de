@@ -1,0 +1,5 @@
+@de_merzalben|49.1|7.6|de|Merzalben
+Feriendorf Merzalben|ah|||Zum Schäferkreuz|66978||15h|124|o
+Forsthaus Merzalben|ah|||Höhstraße 2|66978||13y|yg|o
+Am Wiesengrund|ch|||Hauptstraße 116a|66978||14g|127|mo
+Ferienwohnung Ziegler|ap|||Gräfensteinstraße 12|66978||142|12h|mo

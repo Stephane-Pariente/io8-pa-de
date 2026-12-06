@@ -1,0 +1,7 @@
+@de_badgronenbach|47.7|10.0|de|Bad Grönenbach
+Landhotel Grönenbach|h||||||1c4|1s7|o
+Naturfreundehaus Rechberghaus|ah|||Rechberg 2|87730||1b7|1i1|o
+Pension Tanne|mh|||Mozartstraße 2|87730||1ci|1rb|o
+Rothmooser Rechbergalp|ah|||17|87730||1bi|1it|o
+Thannhof|mh|||Schulerloch 4|87730||1g7|1r8|o
+allgäu resort|h||||||1bb|1q6|o

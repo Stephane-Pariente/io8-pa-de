@@ -1,0 +1,6 @@
+@de_kruckow|53.7|13.1|de|Kruckow
+Das Gutshaus Bikerhotel|h||||||14z|18g|o
+Gutshaus Wietzow|mh||||||xz|1d7|o
+Gärtnerhaus|mh||||||1d3|va|o
+Schloss Schmarsow|mh|||41|17129||1ct|vk|o
+Maison d'hôtes (nom non renseigné)|mh||||||y5|12j|mo

@@ -1,0 +1,4 @@
+@de_gromohrdorf|54.2|12.8|de|Groß Mohrdorf
+Küstenhostel|h||11|Prohner Straße 18a|||1ku|1nd|o
+Ferienhausanlage Hohendorf|ch||||||1j9|1ea|mo
+Schloss Hohendorf|ap|||Am Park 7|18445||1iv|1d1|mo

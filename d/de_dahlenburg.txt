@@ -1,0 +1,5 @@
+@de_dahlenburg|53.1|10.5|de|Dahlenburg
+Ellernhof - Akademie für Natur & Busines|h|||Am Hamberg 20|21368||z7|1gs|o
+Heuhotel|h||||||z0|1kp|o
+Gast- und Ferienhof Trapp|ap||||||yz|1kn|mo
+Kronshof Ferienwohnungen|ap|||Am Kronshof 1|21368||yi|1md|mo

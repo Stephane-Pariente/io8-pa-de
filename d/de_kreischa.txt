@@ -1,0 +1,8 @@
+@de_kreischa|50.8|13.6|de|Kreischa
+Gästehaus Wächtler|mh|||Gartenweg 2|01731||145|17v|o
+Hotel "Am Park"|h|||Dresdner Straße 13|01731||14u|19d|o
+Landhotel Rosenschänke|h|||Baumschulenstraße 17|01731||16m|1dc|o
+Pension Roswita Wolf|mh|||Alte Straße 5|01731||149|16v|o
+Maison d'hôtes (nom non renseigné)|mh||4|Am Eichberg 6|01731||13a|1b0|mo
+Appartement touristique (nom non renseigné)|ap|||Dippoldiswalder Straße 98|01731||111|1by|mo
+Hentschel-Hof|ch|||Baumschulenstraße 24|01731||16c|1dc|mo

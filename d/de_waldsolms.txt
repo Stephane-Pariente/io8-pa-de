@@ -1,0 +1,4 @@
+@de_waldsolms|50.3|8.3|de|Waldsolms
+Deutsches Haus|h||4|Kröffelbacher Straße 3|35647||11e|1id|o
+Gästehaus Köhler|mh||||||tn|1gs|o
+Anna|ch|||Pfingstbornweg 9|35647||11i|1k1|mo

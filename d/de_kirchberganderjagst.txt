@@ -1,0 +1,6 @@
+@de_kirchberganderjagst|49.0|9.8|de|Kirchberg an der Jagst
+Roatel|mo||4||||1cl|193|o
+Frey-Wagner|mh||||||1it|1e8|o
+Haus Jagstblick|mh||||||1mb|1h3|o
+Landhotel Kirchberg|h|||Eichenweg 2|74592||1hu|1cs|o
+Pension und Bauernhof Franz|mh|||Hauptstraße 12|74592||1k6|19z|o

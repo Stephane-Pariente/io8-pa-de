@@ -1,0 +1,12 @@
+@de_sudbrookmerland|53.3|7.1|de|Südbrookmerland
+Bootshaus - Hotel & Restaurant|h|||Marscher Weg 18|26624||13s|1d8|o
+Gasthof Thun|h|||Moorhuser Dorfstraße 2|26624||1nw|1y2|o
+Hotel Herbers|h|||Friesenweg 2,4|26624||1e0|29k|o
+Landhaus Großes Meer - Hotel Restaurant|h|||Am Meer 1|26624||14q|1l5|o
+Chalet (nom non renseigné)|ch|||Möwensteert 1|26624||15h|1ja|mo
+Chalet (nom non renseigné)|ch|||Möwensteert 14|26624||15j|1im|mo
+Haus Abelitz|ch|4||Emder Straße 64|26624||18h|1f0|mo
+Hôtel (nom non renseigné)|h|||Marscher Weg 18a|26624||13t|1d3|mo
+Maison d'hôtes (nom non renseigné)|mh|||Neue Straße 37|26624||1en|26n|mo
+Meerhaus Sonne|ch||||||155|1kv|mo
+Reetdach Ostfriesenhaus|ch|||Am Hoddelke Graben 7|26624||1pa|2bo|mo

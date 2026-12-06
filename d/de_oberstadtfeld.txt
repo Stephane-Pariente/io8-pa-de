@@ -1,0 +1,6 @@
+@de_oberstadtfeld|50.0|6.6|de|Oberstadtfeld
+Appartement touristique (nom non renseigné)|ap|||Winkelbach 3|54570||1d2|1b5|mo
+Ferienwohnung Kleines Kylltal|ap|||Üdersdorfer Straße 6|54570||1cj|1bm|mo
+Ferienwohnung Steinebach|ap|||Hauptstraße 1|54570||1cq|1b4|mo
+Ferienwohnung Thönnes|ap||||||1d8|1b7|mo
+Heilsberger Hof|ap||||||18j|1dv|mo

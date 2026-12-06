@@ -1,0 +1,4 @@
+@de_waldorf|50.3|7.1|de|Waldorf
+Landgasthof Waldorfer Hof|mh|||Hauptstraße 60|53498||1fq|10c|o
+Ferienhaus Vinxtbachperle|ch|||Hauptstraße 30|53498||1ft|10z|mo
+Ferienwohnung Cremer-Wagner|ap|||Hauptstraße 15|53498||1fh|120|mo

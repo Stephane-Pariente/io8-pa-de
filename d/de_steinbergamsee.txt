@@ -1,0 +1,14 @@
+@de_steinbergamsee|49.1|12.0|de|Steinberg am See
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel-Gasthof Fenzl|h|4||Nittenauer Straße 7|92449||1cs|1ec||1
+Appartement touristique (nom non renseigné)|ap||||||1hc|1hx|mo
+Chalet Resort Seenland|ap|||In der Oder 15|92449||||m|1
+Ferienwohnung Binner|ap|||Blumenstraße 22|92449||||m|1
+Ferienwohnung Haus Lydia|ap|||Seestraße 18|92449||||m|1
+Ferienwohnung Käsbauer|ap|||Kanalstraße 5|92449||||m|1
+Ferienwohnung Käsbauer Achim|ap|||Weilhammerstraße 6|92449||||m|1
+Ferienwohnung Käsbauer Achim|ap|||Kanalstraße 5|92449||||m|1
+Ferienwohnung am See|ap|||Blumenstraße 18|92449||||m|1
+Ferienwohnungen Käsbauer|ap|||Weilhammerstraße 6|92449||||m|1
+InMotion Chalet Resort|ch|||In der Oder 15|92449||1fh|17f|mo
+Seehäusl|ap|||Seestraße|92449||||m|1

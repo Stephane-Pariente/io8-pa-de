@@ -1,0 +1,15 @@
+@de_friedberg|48.2|10.8|de|Friedberg
+Hotel am Friedberger See|h||27|Pappelweg 14|86316||18n|1cn|o
+Gästehaus Kastl|mh||15|Bürgermeister-Schlickenrieder-Straße 20|86316||1m0|1bi|o
+Hotel Stadtblick|h||11||||171|1df|o
+Ana's Landhaus|mh||||||1eg|1fu|o
+Brauereigasthof St. Afra im Felde|h|||Afrastraße 144|86316||12w|1a6|o
+Eurohotel Friedberg|h|||Winterbruckenweg 51|86316||1lk|15v|o
+Gasthof Lindermayr|h||||||1hy|1is|o
+Gästehaus Frey|h|||Münchner Straße 11|86316||16x|1fe|o
+Hotel zum Brunnen|h|||Bauernbräustraße 4|86316||16x|1dd|o
+Jägerhaus|mh|||Pfarrer-Fiegl-Straße 26|86316||10k|1mc|o
+Naturfreundehaus Gründlmoos|ah|||Am Bahnholz 9|86316||16k|1og|o
+Park Ambiente|h|||Probststraße 14|86316||15h|1hq|o
+S. Hefele Fremdenzimmer|mh|||Meringer Straße 9|86316||16w|16j|o
+Ferienwohnung Mair|ap||||||19n|1wj|mo

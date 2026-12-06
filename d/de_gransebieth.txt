@@ -1,0 +1,4 @@
+@de_gransebieth|53.9|12.7|de|Gransebieth
+Landhotel Gut Zarrentin|h||11|Zarrentin 29|18513||1fh|1d9|o
+Zimmervermietung Weiss|mh||3|Kirch Baggendorf 33|18513||1e3|1ol|o
+Wasserburg Turow|mh||||||12z|1wi|o

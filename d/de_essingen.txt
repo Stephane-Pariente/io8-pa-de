@@ -1,0 +1,9 @@
+@de_essingen|48.6|8.0|de|Essingen
+Ferienwohnung Kranz|h|||Steinhauserstraße 7|76879||4wq|1ae|o
+Ferienwohnung Schumann|h|||Ossostraße 18|76879||4x4|1dt|o
+Gasthof zur Rose|h|||Hauptstraße 43|73457||1lm|flo|o
+Landhotel Wental|h|||Am Wental 1|73566||113|fjk|o
+Pension zur Weinlaube|mh||||||4td|1bo|o
+Winzerhof Doppler Ferienwohnungen|h|||Spanierstraße 10|76879||4wj|1b2|o
+Gut Dreihof|ap|||Dreihof 7|76879||4r4|1ex|mo
+Rems Lodges|ap||||||1jh|fkf|mo

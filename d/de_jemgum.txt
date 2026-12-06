@@ -1,0 +1,11 @@
+@de_jemgum|53.2|7.1|de|Jemgum
+Hotel am Fischerhafen|h||16|Am Tief 1|26844||vw|1ee|o
+Ferienwohnung Hofstraat|ap||6|Ditzumer Hofstraße 38|26844||vx|1dd|mo
+Ferienhaus Henny|ch|||Eschenstraße 13|26844||vh|1e1|mo
+Ferienhaus Mühlenwind|ch|||Pfefferstraße 11|26844||wd|1dw|mo
+Haus Muschelgiebel|ch|||Kirchstraße 14|26844||w5|1e1|mo
+Haus Oldendorp|ch|||Nendorper Straße 34|||v2|1i1|mo
+Hof Homfeld|ap|||Sielstraße 10|26844||w0|1f3|mo
+Huus Windroos|ap|||Pogumer Straße 19|26844||ws|18d|mo
+Luetje Wieke|ch|||Kirchstraße 12|26844||w6|1e2|mo
+Sielhof Ditzum|ap|||Sielstraße 17|26844||w4|1eg|mo

@@ -1,0 +1,83 @@
+@de_rerik|53.9|11.5|de|Rerik
+AWO SANO Familienferiendorf Rerik|h||||||1jf|x9|o
+Am Alt Gaarzer Eck|h|||Kröpeliner Straße 8|18230||1ld|wj|o
+Ferienhaus Herrmann - Holidayhouse|h||||||1l8|v0|o
+Haffidyll|h|||Haffstraße 13|18230||1kj|vu|o
+Jugendgästehaus Regenbogen|h||||||1l0|wu|o
+Pension "Kiek in"|mh|||Verbindungsstraße 3|18230||1k6|x2|o
+Rerik-Holidays|ah|||Lindenallee 30|18230||1hh|13n|o
+Zur Linde|h|||Leuchtturmstraße 7|18230||1lh|w6|o
+Schulz|ap||2|Schillerstraße 2|||1m6|y0|mo
+Appartement touristique (nom non renseigné)|ap|||Haffwinkel 17d|18230||1jg|wv|mo
+Appartement touristique (nom non renseigné)|ap||||||1mb|10z|mo
+Awo Sano|ap|||John-Brinckman-Straße 8|18230||1jm|xh|mo
+Bungalow-Rerik-Graf|ch||||||1mf|yh|mo
+Chalet (nom non renseigné)|ch||||||1te|17d|mo
+Chalet (nom non renseigné)|ch|||Feriensiedlung 4a|18230||1mp|11l|mo
+Chalet (nom non renseigné)|ch|||Am Gutsschloss 1|18230||1n4|11d|mo
+Drööm unter Reet 1|ch|||Am Gutsschloss 3|18230||1n3|11k|mo
+Drööm unter Reet 2|ch|||Am Gutsschloss 4|18230||1n1|11k|mo
+Ferienhaus Clara|ch||||||1my|12z|mo
+Ferienhof Arndt|ch||||||1j2|118|mo
+Ferienwohnanlage Schwabe|ch|||Kirchweg 19|18230||1mc|111|mo
+Fewo 12|ch||||||1mb|117|mo
+Haus 1|ch|||Leuchtturmstraße 31|18230||1m5|xk|mo
+Haus 10|ch|||Leuchtturmstraße 31|18230||1m7|xd|mo
+Haus 11|ch|||Leuchtturmstraße 31|18230||1m8|xd|mo
+Haus 12|ch|||Leuchtturmstraße 31|18230||1m9|xe|mo
+Haus 13|ch|||Leuchtturmstraße 31|18230||1m8|xb|mo
+Haus 14|ch|||Leuchtturmstraße 31|18230||1m8|xb|mo
+Haus 15|ch|||Leuchtturmstraße 31|18230||1m9|xb|mo
+Haus 16|ch|||Leuchtturmstraße 31|18230||1ma|xc|mo
+Haus 17|ch|||Leuchtturmstraße 31|18230||1m9|x6|mo
+Haus 18|ch|||Leuchtturmstraße 31|18230||1m9|x7|mo
+Haus 19|ch|||Leuchtturmstraße 31|18230||1m9|x9|mo
+Haus 2|ch|||Leuchtturmstraße 31|18230||1m5|xj|mo
+Haus 20|ch|||Leuchtturmstraße 31|18230||1ma|x9|mo
+Haus 21|ch|||Leuchtturmstraße 31|18230||1mb|x9|mo
+Haus 22|ch|||Leuchtturmstraße 31|18230||1mc|x8|mo
+Haus 23|ch|||Leuchtturmstraße 31|18230||1m7|x8|mo
+Haus 24|ch|||Leuchtturmstraße 31|18230||1m7|x9|mo
+Haus 25|ch|||Leuchtturmstraße 31|18230||1m6|xa|mo
+Haus 26|ch|||Leuchtturmstraße 31|18230||1m6|xb|mo
+Haus 27|ch|||Leuchtturmstraße 31|18230||1m5|xc|mo
+Haus 28|ch|||Leuchtturmstraße 31|18230||1m5|xd|mo
+Haus 29|ch|||Leuchtturmstraße 31|18230||1m4|xe|mo
+Haus 3|ch|||Leuchtturmstraße 31|18230||1m5|xi|mo
+Haus 30|ch|||Leuchtturmstraße 31|18230||1m4|xf|mo
+Haus 31|ch|||Leuchtturmstraße 31|18230||1m2|xf|mo
+Haus 32|ch|||Leuchtturmstraße 31|18230||1m2|xg|mo
+Haus 33|ch|||Leuchtturmstraße 31|18230||1m3|xh|mo
+Haus 34|ch|||Leuchtturmstraße 31|18230||1m3|xi|mo
+Haus 36|ch|||Leuchtturmstraße 31|18230||1m1|xi|mo
+Haus 38|ch|||Leuchtturmstraße 31|18230||1m2|xj|mo
+Haus 4|ch|||Leuchtturmstraße 31|18230||1m6|xh|mo
+Haus 5|ch|||Leuchtturmstraße 31|18230||1m5|xf|mo
+Haus 6|ch|||Leuchtturmstraße 31|18230||1m6|xf|mo
+Haus 7|ch|||Leuchtturmstraße 31|18230||1m7|xg|mo
+Haus 8|ch|||Leuchtturmstraße 31|18230||1m7|xg|mo
+Haus 9|ch|||Leuchtturmstraße 31|18230||1m7|xd|mo
+Haus Meeresrauschen|ap|||Seestraße 10|18230||1m5|wi|mo
+Haus Nemo|ap|||Ostseeallee 3|18230||1mi|xz|mo
+Haus am Meer|ch|||Riedenweg 1a|18230||1tm|188|mo
+Herrenhaus Blengow|ap||||||1h8|13d|mo
+Herrenhaus Roggow|ap|||Schloßstraße 21|18230||1cr|11e|mo
+Hôtel (nom non renseigné)|h|||Ernst-Schriever-Straße 6|18230||1l0|wv|mo
+Luv|ch||||||1nb|11w|mo
+Meerzeit|ch|||Am Gutsschloss 5|18230||1n1|11g|mo
+Möve "ABA"|ch|||Strandweg 2|18230||1th|17h|mo
+Ostseehaus Heinz-Homes|ch|||Am Gutsschloss 6|18230||1n2|11d|mo
+Reethaus Meyer|ch||||||1n6|13k|mo
+Reethaus Windland|ch||||||1n4|13l|mo
+Residenz Bernstein|ch|||Leuchtturmstraße 31|18230||1m2|xk|mo
+Residenz Meeresblick|ap||||||1jg|wq|mo
+Rosita|ch|||Leuchtturmstraße 9|18230||1li|wb|mo
+Seeadler|ch|||Riedenweg 1|18230||1tl|18h|mo
+Seehase|ch|||Straße am Zeltplatz 33|18230||1me|11j|mo
+Seerose|ch|||Straße am Zeltplatz 31|18230||1mf|11h|mo
+Seestern|ch|||Straße am Zeltplatz 29|18230||1mg|11e|mo
+Segelmacherei & Ferienwohnung Wolff|ch|||Dünenstraße 20|18230||1l6|uj|mo
+StrandNah|ch|||Strandweg 6|18230||1ti|174|mo
+Traumfänger|ch|||Am Gutsschloss 2|18230||1n3|11h|mo
+Villa Leuchtturm|ch|||Leuchtturmstraße 1|18230||1lc|vy|mo
+Villa Seebaer - Ferienwohnungen|ap|||Strandstraße 2b|18230||1lb|vv|mo

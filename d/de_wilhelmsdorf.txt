@@ -1,0 +1,3 @@
+@de_wilhelmsdorf|47.7|9.2|de|Wilhelmsdorf
+Landgasthof Zum Goldenen Kreuz|mh||5|Burgweiler Straße 2|88271||1c4|1iw|o
+Bräuhaus Zussdorf|mh|||Ravensburger Straße 4|88271||15f|1sp|o

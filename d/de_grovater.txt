@@ -1,0 +1,15 @@
+@de_grovater|52.9|13.4|de|Groß Väter
+Blaumeise|ch|||19|||t0|181|mo
+Blindschleiche|ch||||||t2|184|mo
+Chalet (nom non renseigné)|ch||||||t5|17x|mo
+Chalet (nom non renseigné)|ch||||||tc|18l|mo
+Eichhörnchen Marienkäfer|ch||||||t5|18b|mo
+Feldhase|ch||||||t1|183|mo
+Ferienwohnungen Jordan|ap|||Groß Väter 17|17268||tz|17l|mo
+Graureiher|ch||||||t5|17q|mo
+Haus Uckermark|ch||||||ta|182|mo
+Hecht|ch||||||t6|17s|mo
+Libelle|ch||||||t4|17o|mo
+Mäusebussard|ch||||||sx|17t|mo
+Rotfeder|ch||||||t7|17u|mo
+Zauneidechse|ch||||||sy|17w|mo

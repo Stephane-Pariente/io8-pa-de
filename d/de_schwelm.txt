@@ -1,0 +1,6 @@
+@de_schwelm|51.1|7.1|de|Schwelm
+Das Schulhaus|h||35|Westfalendamm 15|58332||1f1|1ik|o
+Berghauser Hof|h|||Hattinger Straße 121|58332||1jf|1cq|o
+Hotel am Mühlenteich|h|4||Obermauerstraße 11|58332||1eq|1h9|o
+Parkhotel|h|2|||||1gk|1gr|o
+Parkhotel Fritz am Brunnen|h|||Brunnenstraße 24 - 28|||1j2|1m0|o

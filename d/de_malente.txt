@@ -1,0 +1,26 @@
+@de_malente|54.0|10.4|de|Malente
+DJH Jugendherberge Bad Malente|ah||57|Kellerseestraße 48|23714||1cg|1cy|o
+Heuherberge Gut Friedrichshof|mh||||||103|10h|o
+Hotel Dieksee  Collection by Ligula|h|||Diekseepromenade 13-15|23714||19e|14q|o
+Hotel Diekseehöh|h|||Diekseepromenade 17|23714||199|14i|o
+Hotel Diekseequell|h|||Diekseepromenade 21|23714||196|14b|o
+Hotel Gut Immenhof|h|||Rothensande 1|23714||19d|1dk|o
+Hotel Holsteinische Schweiz|h|||Plöner Straße 1|23714||19h|14z|o
+Hotel Seerose|h|||Renversweg 1|23714||191|144|o
+Hotel Weißer Hof|h|||Voßstraße 45|23714||19r|19w|o
+Kurhotel Am Kurpark|h|||Lindenallee 1|23714||1b4|174|o
+Landhuus Dieksee|h|||Diekseepromenade 23|23714||194|146|o
+Neukirchener Hof|h|||Hauptstraße 10|23714||1n7|170|o
+Parkschlößchen|h|||Eutiner Straße 29|23714||19h|17z|o
+Pension Brüchmann|mh|||Diekseepromenade 19|23714||197|14h|o
+Villa im Steinbusch|h|||Sebastian-Kneipp-Straße 1|23714||1b2|163|o
+Zur Mühle|mh|||Rövkampallee 57|23714||1fa|1n9|o
+ehem. Intermar-Hotel|ap|||Diekseepromenade 2|23714||1a2|155|o
+Admiralsholm|ap|||Schweizer Straße 60|23714||1f1|1f0|mo
+Appartement touristique (nom non renseigné)|ap||||||1lz|1gs|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1ch|1cz|mo
+Dieksee-Holm Appartements|ch|||Diekseepromenade 25|23714||18x|140|mo
+Ferienhaus|ch||||||1m3|1gu|mo
+Ferienhaus Ingehus|ch||||||1a2|17y|mo
+Immenhagen Ferienwohungen|ap|4||Bruhnskoppeler Weg 22|23714||1hp|1mw|mo
+Peters Ost|ap||||||1dr|1cs|mo

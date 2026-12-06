@@ -1,0 +1,7 @@
+@de_suderende|54.6|8.3|de|Süderende
+Landhaus Altes Pastorat|h|||45|25938||yx|131|o
+Appartement touristique (nom non renseigné)|ap|||31|25938||wy|170|mo
+Ferienhof Carstensen|ap|||35|25938||zp|zy|mo
+Ferienwohnungen Bohn|ap|||33|25938||x1|150|mo
+Haus Dörpfeld|ap|||2|25938||wg|11x|mo
+Hof Heewerkuug|ap|||32|25938||wr|16r|mo

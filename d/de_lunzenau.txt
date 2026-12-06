@@ -1,0 +1,9 @@
+@de_lunzenau|50.8|12.6|de|Lunzenau
+Aura Pension "Villa Rochsburg" Blindenheim|ah||||||157|192|o
+Burgblick Rochsburg|mh|||Bergstraße 21|09328||147|165|o
+Herrschaftliches Waschhaus|mh|||Kellerberg 2|09328||14j|19g|o
+Muldenschlösschen|h||||||14o|18p|o
+Pension Staude|mh||||||1id|1aq|o
+Zum Prellbock|h||||||19b|17r|o
+Schluchtenhäusl|ch||2|Siedlung 6|09328||1bp|1gi|mo
+Ziegenhof|ap||||||142|174|mo

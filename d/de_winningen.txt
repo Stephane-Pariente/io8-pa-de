@@ -1,0 +1,13 @@
+@de_winningen|50.2|7.4|de|Winningen
+Hotel Emmerich|h||23|Raiffeisenstraße 15|56333||wr|vj|o
+Weinhaus Hotel Marktschenke|h||11|Marktstraße 5|56333||vj|wr|o
+Weingasthaus Zum Fährhof|mh||10|Fährstraße 16|56333||vb|wy|o
+Gästezimmer Sturm|mh||2|In der Aach 41|56333||wj|y1|o
+Weingut Hess-Hautt|mh||2|August-Horch-Straße 20|56333||vz|x5|o
+Boarding House Winningen|h|||Fronstraße 10|56333||vc|x6|o
+Gästezimmer Wendt|mh|||Raiffeisenstraße 12|56333||wl|vs|o
+Horch-Pension|mh|||Fährstraße 19|56333||vc|wu|o
+Hotel Moselblick|h|||An der B 416|56333||ud|vd|o
+Ferienwohnung Sabine Jacoby|ap||2|Marktstraße 44|56333||v9|w0|mo
+Appartement touristique (nom non renseigné)|ap|||August-Horch-Straße 9|56333||vq|xe|mo
+Fereienwohnung Feils|ap|||Bachstraße 114|56333||wa|we|mo

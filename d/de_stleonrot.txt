@@ -1,0 +1,7 @@
+@de_stleonrot|49.1|8.4|de|St. Leon-Rot
+Bonne Suite|h|||Hauptstraße 103|68789||19k|1rx|o
+Fairway|h|||Opelstraße 10|68789||14r|1ut|o
+Hotel Arador|h|||Marktstraße 38|68789||1aa|1jy|o
+Hotel Arts & Konoba|h|||Ludwigstraße 4|68789||1b5|1i4|o
+Pension zum Pfälzer Hof|mh|||Marktstraße 100|68789||1au|1ie|o
+Chalet (nom non renseigné)|ch||3||||1e9|1g7|mo

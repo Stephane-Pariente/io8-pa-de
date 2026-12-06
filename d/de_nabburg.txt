@@ -1,0 +1,13 @@
+@de_nabburg|49.3|12.0|de|Nabburg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Alter Pfarrhof|h|4||Schmiedgasse 23|92507||16x|1du|o
+Gasthaus "Zur Krone"|mh|||Perschener Straße 22|92507||16p|1ff|o
+Gasthaus Kräuterbeck|h|||Regensburger Straße 3|92507||162|1dy|o
+Gasthof Zum Stern|pe|||Oberer Markt 6|92507||16q|1eb||1
+Pension Ruhland|mh||||||172|1bv|o
+Schwarzer Adler|h|||Oberer Markt 5|92507||16s|1e6|o
+Wohnmobil-Stellplatz Freilandmuseum Oberpfalz|h|||Neusath 200|92507|||||1
+Appartement touristique (nom non renseigné)|ap||||||un|1rk|mo
+Campingpark Nabburg|ap|||Neusather Straße 26|92507||19r|1h5|m|1
+Ferienwohnung Westiner|ap|||Pfandelstraße 35|92507||||m|1
+Landhaus Tauchersdorf|ap|||Tauchersdorf 12|92507||||m|1

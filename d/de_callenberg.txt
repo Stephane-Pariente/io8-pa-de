@@ -1,0 +1,8 @@
+@de_callenberg|50.7|12.5|de|Callenberg
+Beierleins|h|4|33|Straße des Friedens 72|09337||128|190|o
+Esche´s Gasthof|mh|||Rathausstraße 62|09337||13c|1f8|o
+Gästehaus|mh||||||18q|1az|o
+Pension Mittelmühle|mh||||||1bb|1ha|o
+Pension zum Alpakahof|mh|||Straße des Friedens 90|09337||12i|19d|o
+Tannmühle|h|||Zur Tannmühle 5|09337||103|1ul|o
+Ferienhaus Hohentauern|ch|||Hohensteiner Straße 116|09337||10e|1lc|mo

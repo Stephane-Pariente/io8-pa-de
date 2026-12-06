@@ -1,0 +1,10 @@
+@de_siehdichum|52.0|14.3|de|Siehdichum
+Jugendherberge Bremsdorfer Mühle|ah||40||||11n|193|o
+Christophorusheim|mh|||Ragower Mühle|15890||1kl|102|o
+Forsthaus Siehdichum|h|||Siehdichum 2|15890||19b|13g|o
+Haus 1 "Vogelnest"|ah||||||11q|195|o
+Haus 2 "Seeschlösschen"|ah||||||11m|197|o
+Haus 3 "Baumhaus"|ah||||||11i|19a|o
+Haus 4 "Räuberhöhle"|ah||||||11j|19f|o
+Ferienhäuschen|ch|4|||||1fp|13r|mo
+Fischerei Weidner|ch||||||13l|uk|mo

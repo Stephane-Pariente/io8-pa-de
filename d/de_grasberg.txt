@@ -1,0 +1,6 @@
+@de_grasberg|53.0|8.8|de|Grasberg
+Landhaus Wörpedorf|h||24||||1fa|1fd|o
+Ferienwohnung Seehausen|mh|||Seehauser Straße 29|28879||1kf|1ii|o
+Grasberger Hof|h||||||1dg|1hg|o
+Hotel Buntes Moor|h|||Rautendorfer Landstraße 64|28879||ze|1s5|o
+Huxfeld-Hof|ap|||Huxfelder Straße 43|28879||18v|1tc|mo

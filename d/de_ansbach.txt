@@ -1,0 +1,26 @@
+@de_ansbach|49.1|10.3|de|Ansbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel zur Windmühle|h|3|60|Rummelsberger Straße 1|91522||1m0|2a8|o
+Bio BoutiqueHotel Schwarzer Bock|h|||Pfarrstraße 31|91522||1ki|240|o
+Boutique Hotel SchwarzerBock|h|4||Pfarrstrasse 31|91522|||||1
+Das Hürner|h|||Schlossstraße 7|91522||1kp|24w||1
+Garni|h|||26|91522||1av|26y|o
+Gasthof Schwarzes Roß|mh|||21|91522||1oe|1ut|o
+Hotel & Brauhaus DAS HÜRNER - Ansbach|h|||Schlossstraße 7|91522|||||1
+Hotel Birnbaum|h|||Nürnberger Straße 35|91522||1ko|25n|o
+Hotel Bürger-Palais|h|||Neustadt 48|91522||1k1|24e|o
+Hotel Fantasie|h||||||1jr|283|o
+Hotel Fantasie - Ansbach|h|||Eyber Straße 75|91522|||||1
+Hotel Gasthof Rangau|h|||Laurentiusstraße 5|91522||1dk|1o7|o
+Hotel Gasthof Rangau Elpersdorf|h|||Laurentiusstraße 5|91522|||||1
+Hotel Grünwald|h|||Am Bocksberg 80|91522|||||1
+Hotel/Restaurant Grünwald|h|||Am Bocksberg 80|91522||1ky|1ts|o
+Landgasthof Käßer|h|||102|91522||19a|2dq|o
+Pension-Lang|h|||Bernhardswinden 90|91522||19k|219|o
+Platengarten|h|||Promenade 30|91522||1k3|251|o
+Privatvermieter Popp-Hessenauer|mh|||Meinhardswinden 36|91522||1cn|217|o
+Ferienhaus Höllbachtal - Oberdombach|x|||Oberdombach 22|91522||||m|1
+Ferienwohnung Hofgarten - Ansbach|x|||Ritter-von-Eyb-Straße 2|91522||||m|1
+Ferienwohnungen Ansbach|x|||Benkendorffstraße 28|91522||||m|1
+Höllbachtal|ch|||22|91522||1ei|1ar|mo
+Wohnmobilstellplatz am Freizeitbad Aquella|x|||Am Stadion 2|91522||||m|1

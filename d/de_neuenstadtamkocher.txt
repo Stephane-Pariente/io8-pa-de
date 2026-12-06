@@ -1,0 +1,4 @@
+@de_neuenstadtamkocher|49.1|9.2|de|Neuenstadt am Kocher
+1907 Bahnlounge|h||||||12k|10h|o
+Gasthaus Lamm|mh|||Hauptstraße 76|74196||120|yr|o
+Linde|mh|||Öhringer Straße 34|74196||124|126|o

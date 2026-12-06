@@ -1,0 +1,14 @@
+@de_egestorf|53.0|9.9|de|Egestorf
+Lütte Pension|mh||8|Im Schätzendorfe 17|||1lx|10l|o
+Acht Linden|h|||Alte Dorfstraße 1|21272||1hx|19i|o
+Benecke|mh|||Garlstorfer Straße 8|||1ik|19p|o
+Egestorfer Hof|h||||||1i4|19g|o
+Holiday Inn Express|h|||Thaneberg 1|21272||18y|193|o
+Hotel Hof Sudermühlen|h|||Sudermühlen 1|21272||1hh|10d|o
+Pension Auetal|mh||||||19i|123|o
+Studtmann's Gasthaus|h|||Im Sahrendorf 19|21272||1k5|zh|o
+Ferienhaus Karl-Heinz Ehlers|ch||||||1p0|ts|mo
+Ferienhäuser Drewes|ch||||||1pa|tl|mo
+Ferienhäuser Rabeler|ch||||||1ht|189|mo
+Ferienwohnung Hof Heitmann|ap|||Zur Sudermühle 9|21272||1jn|zp|mo
+Pension Haus Drewes|ch|||Alte Dorfstraße 6|21272||1hf|195|mo

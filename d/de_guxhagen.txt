@@ -1,0 +1,11 @@
+@de_guxhagen|51.0|9.3|de|Guxhagen
+Montana Hotel Kassel-Süd|h||45|Ellenberger Straße 12|34302||1jl|1cb|o
+Haus Tri-Elfs bei der Linde|mh||12|Hauptstraße 27|34302||1ds|1dw|o
+Frühstückspension "Zur Linde"|mh||4|Bahnhofstraße 2|34302||1k8|1e3|o
+Fremdenzimmer Sadlo|mh|||Sandweg 3a|34302||1kq|1cq|o
+Gästehaus am Fuldaufer|mh|1||Zum Bruch 2|34302||1dw|1dm|o
+Hotel Bellini|h|||Kirchweg 2|34302||1k4|1cp|o
+Pension Friedrich|mh|||Pfeiffergasse 4|34302||1n8|1ni|o
+Pension Mohr|mh|||Am Buschgraben 1|34302||1eu|19i|o
+Wollröder Krug - Das Schnitzelhaus|mh|||Kohlenstraße 20|34302||1mk|1n0|o
+Zur Alten Fuldaschleife|mh|||Uferstraße 4|34302||1e4|1dq|o

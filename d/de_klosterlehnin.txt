@@ -1,0 +1,12 @@
+@de_klosterlehnin|52.1|12.5|de|Kloster Lehnin
+Ferienhaus Rietzer See|mh|||Prützker Straße 31|14797||22r|10j|o
+Gasthaus und Hotel "Zur Mühle"|h||||||20h|2d0|o
+Gästehaus Am Klostersee|mh||||||1rd|1wf|o
+Hotel Markgraf|h|||Friedensstraße 13|14797||1ol|1vo|o
+Hotel Restaurant Seehof|h||||||1xc|1kl|o
+Klause am See|mh||||||1w3|1qt|o
+Pension Wiese|mo||||14797||1gp|1xz|o
+Chalet (nom non renseigné)|ch||||||237|22r|mo
+Landferienhaus Havelland|ch|||Schmiedestraße 33|14797||21v|1py|mo
+Pension Dechow, "Alte Försterei"|ch|||Potsdamer Straße 3|14797||1pg|223|mo
+Refugium am Klostersee|ch|||Heidehof 2|14797||1sf|1u0|mo

@@ -1,0 +1,11 @@
+@de_buchenbach|47.8|7.9|de|Buchenbach
+Gasthof Adler - Gästehaus|h|||Hauptstraße 22|79256||18m|ue|o
+Löwen|h|||Talstraße 33|79256||1j1|19f|o
+Albrechtenhäusle|ch|||Diezendobel 12|79256||17b|yi|mo
+Appartement touristique (nom non renseigné)|ap||||||147|119|mo
+Appartement touristique (nom non renseigné)|ap||||||1jb|11b|mo
+Chalet (nom non renseigné)|ch||||||1i1|14q|mo
+Freienhof|ap||||||1l0|10y|mo
+Haus Mark|ch|||Schweigbrunnenstraße 4|79256||1i9|195|mo
+Mathislehof Berghäusle|ap|||Ibentalstraße 45|||1jx|y4|mo
+Rombachhäusle|ch||||||1dh|106|mo

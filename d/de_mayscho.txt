@@ -1,0 +1,4 @@
+@de_mayscho|50.4|6.9|de|Mayschoß
+Hotel Kläs & Sohn|h||10|Ahr-Rotweinstraße 50|53508||wo|wo|o
+May Hotel|h|||Ahr-Rotweinstraße 62-68|53508||w7|vx|o
+Ferienwohnungen am Bungert|ap|||Bungertstraße 22|53508||x5|x9|mo

@@ -1,0 +1,119 @@
+@de_erfurt|50.8|10.8|de|Erfurt
+Hotel Erfurt-City|h||213|Neuwerkstraße 23|99084||1c2|1rj|o
+LÉGÈRE HOTEL Erfurt|h|4|150|Gothaer Straße 33|99094||18l|1gr|o
+Mercure Hotel|h|4|141|Meienbergstraße 26/27|99084||1dk|1t4|o
+ibis Erfurt Altstadt|h|3|105|Barfüßerstraße 9|99084||1cp|1s3|o
+B&B Hotel Erfurt-Hbf|h||95|Juri-Gagarin-Ring 106|99084||1ci|1ty|o
+Hotel am Kaisersaal|h|3|90|Futterstraße 8|99084||1dm|1sq|o
+B&B Hotel Erfurt City-West|h||72|Bonifaciusstraße 13|99084||1bh|1oa|o
+Victor's Residenz-Hotel Erfurt|h|4|68|Häßlerstraße 17|99096||19w|1vc|o
+Hotel Linderhof - Landgasthof|h|4|51|Azmannsdorfer Straße 27|99098||1e3|2b9|o
+Nashi Rooms|h||11||||1dj|1sf|o
+Alter Fritz|mh||6|Am Blomberg 9a|99092||1cg|16d|o
+Pension Weber|mh||5|Eislebener Straße 2a|99086||1h5|1r3|o
+Alt-Erfurt|h|||Nordhäuser Straße 12|99089||1f8|1on|o
+Alte Schmiede|mh|||Zur Trolle 1|99098||19t|2ee|o
+Altstadtpension am Dom|mh|||Pergamentergasse 42|99084||1dm|1qi|o
+Altstadtperle|h|||Michaelisstraße 92|99084||1e5|1qv|o
+Arbeiterwohnheim Erfurt|h||||||1u6|1i0|o
+Best Western Plus Hotel Excelsior|h|4||Bahnhofstraße 35|99084||1c9|1tj|o
+Brühlerhöhe|h|||Rudolfstraße 48|99092||1ck|1n1|o
+Bärliner Hotel|h|||Andreasstraße 26|99084||1dt|1q3|o
+Carat|h|4||Hans-Grundig-Straße 40|99099||1ap|1x2|o
+Conny´s Treff|mh|||Kleinsiedlung 1c|99098||1k2|2oh|o
+DJH Jugendherberge Erfurt - Hochheimer Straße|ah|||Hochheimer Straße 12|99094||19f|1nz|o
+DJH Jugendherberge Erfurt Klingenstraße|ah|||Klingenstraße 4|99094||19t|1ou|o
+Das Kehrs|h|||Petersberg 18|99084||1dx|1oq|o
+Deutsches Haus|mh|||Erfurter Landstraße 89|99095||1yh|1vo|o
+Dorint Hotel am Dom Erfurt|h|5||Theaterplatz 2|99084||1cs|1os|o
+Erfurtblick|h|3||Nibelungenweg 20|99092||1cm|1ja|o
+Fürstenhof|h|||Dietendorfer Straße 50|99092||15q|tk|o
+Gasthaus zu Melchendorf|h|||Haarbergstraße 2|99097||16g|24a|o
+Gasthof & Pension "Zum Birkenhof"|mh|||Zittauer Straße 24|99091||1nr|1im|o
+Gasthof Schloss Hubertus|h|||Arnstädter Chaussee 9|99096||13i|1tr|o
+Georgenburse|ah||||||1e7|1r3|o
+Good Morning Erfurt|h|||Über dem Feldgarten 9|99098||1d8|28h|o
+Gästehaus Landlust|mh||||||1xs|158|o
+Gästehaus Nikolai|mh|||Augustinerstraße 30|99084||1e9|1rc|o
+H+ Hotel Erfurt|h|||Auf der Großen Mühle 4|99098||1db|2af|o
+Haus Maximilian|h|||Michaelisstraße 40|99084||1du|1rh|o
+Haus Moritz|mh|||Moritzstraße 9|99084||1ej|1qe|o
+Haus zur Pfauen|mh|||Marbacher Gasse 12/13|99084||1e4|1qe|o
+Herberge am Moritztor|mh|||Moritzstraße 12|99084||1em|1qa|o
+Hochheimer Schlösschen|mh|||Hochheimer Platz 11|99094||17e|1jl|o
+Hohe Warte|mh|||Herrenstraße 16|99090||1iy|157|o
+Hohenzollern|h|||Kersplebener Chaussee 35|99098||1lm|2bh|o
+Hotel & Restaurant Gartenstadt|h|||Binderslebener Landstraße 212|99092||1ct|1lc|o
+Hotel ALMA am Anger|h|||Anger 50-51|99084||1cn|1sf|o
+Hotel Am Waldkasino|h|||Am Waldkasino 3|99096||17h|1q6|o
+Hotel Domizil Erfurt|h||||||1dl|1qa|o
+Hotel Elxleben|h||||||1wh|15j|o
+Hotel Erfurt City Center by Leonardo Hotels|h|||Willy-Brandt-Platz 11|99084||1c5|1ud|o
+Hotel Garni|h|||Andreasstraße 29|99084||1dq|1q5|o
+Hotel Isa|h|||Sternberger Straße 6|99091||1oo|1go|o
+Hotel Krämerbrücke|h|4|||||1du|1sa|o
+Hotel Lindeneck|h|||Triftstraße 36|99086||1jt|1s7|o
+Hotel Weisser Schwan|h|||Zum Sulzenberg 1|99098||1ls|2by|o
+Ibis Budget|h|||Am Urbicher Kreuz 26|99099||15g|2ad|o
+Jugendhaus St. Sebastian Erfurt|ah|||Am Holzberg 7|99094||16p|1lh|o
+Junger Moritz|mh|||Moritzstraße 34|99084||1ef|1qn|o
+Kleinhampl|mh|||Dalbergsweg 26|99084||1az|1pg|o
+Kronenburghof|mh|||Kronenburgstraße 4|99090||1jm|14s|o
+Markthof am Dom|mh|||Marktstraße 34|99084||1de|1qm|o
+Maryland Ferienwohnung|mh|||Hochheimer Straße 21|99094||18z|1n1|o
+Müllers Restaurant und Hotel|h|||Zum Haun 10|99099||15j|2cj|o
+NYX Hotel Erfurt|h|||Juri-Gagarin-Ring 127|99084||1dp|1tm|o
+Opera Hostel|ah|||Walkmühlstraße 13|99084||1bk|1ps|o
+Pension Domblick|mh||||||1d5|1ql|o
+Pension Feldschlößchen|h|||Magdeburger Allee 214|99086||1kv|1se|o
+Pension Gerber|mh|||Dalbergsweg 24|99084||1b0|1ph|o
+Pension Kalunov|mh|||Stadtweg 22|99099||18y|1yt|o
+Pension Kastanienhof|mh|||Zur Lachmühle 3|99090||1ti|1be|o
+Pension Malluche|mh|||Kartäuserstraße 32|99084||1aj|1pk|o
+Pension Meiselbach|mh|||Möbisburger Weg 4|99094||z5|1fh|o
+Pension Neuerbe|mh|||Neuerbe 37|99084||1dc|1uh|o
+Pension Reuß|h|||Spittelgartenstraße 15|99089||1hn|1qg|o
+Pension Wegerich|mh|||Windthorststraße 29|99096||1a5|1ux|o
+Pension Wilhelm Busch|mh|||Wilhelm-Busch-Straße 68|99099||1bh|1w4|o
+Pension am Dom|h|||Lange Brücke 57|99084||1cs|1qt|o
+Pension am Wasserturm|mh|||Am Wasserturm 2a|99085||1da|21m|o
+Pilgerherberge Gesindehaus|ah|||Pfarrtor 2|99092||17b|v7|o
+Prize by Radisson Erfurt-City|h|||Kurt-Schumacher-Straße 2|99084||1c8|1un|o
+Pulverhütte|mh||||||1ab|1m4|o
+Rhodaer Grund|h||||||10g|1n7|o
+Schildchensmühle|mh||||||1e2|1rr|o
+Tagungs- & Begegnungsstätte Evangelisches Augustinerkloster zu Erfurt|h|||Augustinerstraße 10|99084||1ef|1rr|o
+Via Regia|mh|||Gewerbestraße 1a|99098||1kt|2o7|o
+Villa am Park|mh|4|||||1b1|1n6|o
+Waidhaus|mh||||||1e8|1ru|o
+Wilna|h|3||Vilniuser Straße 2|99089||1lg|1no|o
+Zimmervermietung Worbs|ah|||Am Knotenberg 7|99094||173|1a7|o
+Zur Guten Quelle|mh|||Kastanienstraße 27|99095||1u4|25d|o
+Zur Lache|mh||||||1yg|1v4|o
+Zur alten Fahrschule|mh|||Karlsplatz 17a|99095||1z2|1vz|o
+Altstadt Ferienwohnung|ap||2|Marbacher Gasse 19|99084||1e6|1qj|mo
+Altstadt Ferienwohnung Erfurt|ap||2|Am Johannestor 20a|99084||1ff|1rr|mo
+Altstadthaus Buddha|ch||||||1fd|1qm|mo
+Am Breitstrom|ap|||Kürschnergasse 4|99084||1dg|1s8|mo
+Apartment am Südpark|ap||||||19q|1v6|mo
+Apartments Am Roten Stein|ap|||Roter Stein 49|99097||161|203|mo
+Caro Grün - Ferienwohnungen und Stellplätze im Grünen|ap|||Am Tannenwäldchen 20|99096||15o|1tu|mo
+Casa Rehse|ap|||Rudolstädter Straße 125b|99099||19s|250|mo
+Chalet (nom non renseigné)|ch||||||yu|1gu|mo
+Chalet (nom non renseigné)|ch|||Heinrich-Queva-Straße 12|99098||1e3|2m8|mo
+Chalet (nom non renseigné)|ch||||||23f|1uu|mo
+City Apartment|ap|||Löberstraße 14|99084||1bo|1s4|mo
+Engelsherberge|ap|||Wagdstraße 14|99094||17r|1j6|mo
+Ferienwohnung Geratal|ap|||Geratalstraße 70|99094||12a|1fy|mo
+Ferienwohnung Liebetrau|ap|||Haarbergstraße 4|99097||16d|24g|mo
+Ferienwohnung Marbacher Höhe|ap|||Stendaler Straße 31|99092||1hd|1ep|mo
+Ferienwohnung Spatzenfreund|ap|||Albrechtstraße 11|||1fi|1oo|mo
+Ferienwohnung Veilchen|ap|||Wustrower Weg 8|99085||1gc|1va|mo
+Ferienwohnungen Rosenhof|ap|||Veilchenstraße 14|99092||1f6|1ng|mo
+Helsinki Apartments|ap|||Cyriakstraße 35|99094||1aa|1mg|mo
+Krämerhaus|ap|||Krämerbrücke 15|99084||1dp|1sa|mo
+Limehome Erfurt - Schmidtstedter Straße|ap|||Schmidtstedter Straße 27|99084||1ch|1uf|mo
+Magdalenengut|ap|||Brauhausgasse 3|99090||1ga|zv|mo
+Maison d'hôtes (nom non renseigné)|mh|||An der Sulze 38|99090||1oq|16b|mo
+NeuWerkApartments|ap||||||1by|1qx|mo
+Zur güldenen Schaar|ap|||Marktstraße 4|99084||1dc|1r8|mo

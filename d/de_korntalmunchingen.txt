@@ -1,0 +1,8 @@
+@de_korntalmunchingen|48.7|8.9|de|Korntal-Münchingen
+Strohgäu Hotel|h||49|Stuttgarter Straße 60|70825||16h|1i8|o
+Abacco|h|||Stuttgarter Straße 121|70825||15t|1n4|o
+Das Schlafwerk|h|||Heinrich-Lanz-Straße 2|70825||15s|1ld|o
+Garni Hotel Enjoy|h|||Zuffenhauser Straße 67|70825||10a|1sa|o
+LOGINN Hotel Stuttgart Zuffenhausen|h|||Lembergstraße 35|70825||zu|1st|o
+Landschloss Korntal|h|||Saalplatz 5|70825||10o|1q9|o
+Waldfriede|mh||||||15d|1s2|o

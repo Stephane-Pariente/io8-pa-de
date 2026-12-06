@@ -1,0 +1,12 @@
+@de_auerbach|50.3|12.2|de|Auerbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gaststätte Ritterhof|h|||Rathenaustraße 2|08209||1mp|1i7|o
+Hotel Hardys Eck|h||||08209||1m3|1is|o
+KiEZ Waldpark Grünheide|ah|||Rautenkranzer Straße 5|08209||1co|1zx|o
+Pension "Zum Windrad"|mh||||||1iq|208|o
+Waldhotel Zöbischhaus|h|||Waldhofstraße 23|08209||1fg|1y1|o
+Waldhof|ch||4|Waldhofstraße 27|08209||1ec|1xl|mo
+Ferienwohnung Evi|ap|||Ahornstraße 5|94530||||m|1
+Ferienwohnung Im Zipfel|ap||||||31x|5g0|mo
+Ferienwohnungen Quelle 14|ap|||Zur Quelle 14|08209||1gt|1zr|mo
+Rollstuhlferienhaus|ch|||Im Zipfel 47|09392||31z|5fz|mo

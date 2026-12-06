@@ -1,0 +1,8 @@
+@de_trossingen|47.9|8.5|de|Trossingen
+Landgasthof Bären Schura|h||8|Lange Straße 18|78647||16m|13u|o
+Bären|h|||Hohnerstraße 25|||1cr|11d|o
+Hotel Hirt|h|3|||||1m9|s5|o
+Kunstwerk B|h|||Cluser Straße 5|78647||1ce|122|o
+Naturfreundehaus Steppachhalde|ah|||Steppachhalde 55|78647||1ej|vk|o
+Pension beOne|mh|||Rudolf-Maschke-Platz 4|||1db|123|o
+Schoch|h|||Eberhardstraße 20|78647||1cb|11c|o

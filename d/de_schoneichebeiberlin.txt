@@ -1,0 +1,5 @@
+@de_schoneichebeiberlin|52.3|13.5|de|Schöneiche bei Berlin
+Grätzhof|mh||||||1f6|1l0|o
+Hotel Alte Mühle|h|||Brandenburgische Straße 122|15566||1bk|1io|o
+Pension Wendt|mh||||||17t|1pt|o
+Apartment "Villa am Berliner Stadtrand"|ap||||||17m|1pq|mo

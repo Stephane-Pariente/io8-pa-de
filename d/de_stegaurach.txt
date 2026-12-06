@@ -1,0 +1,5 @@
+@de_stegaurach|49.7|10.7|de|Stegaurach
+Brauerei-Gasthof Zur alten Mühle|h||||||1aw|vb|o
+Franken-Hotel Blaue Grotte|h||||||186|188|o
+Hotel am Windfelder See|h||||||192|13k|o
+Ferienwohnung Unser Schwalbennest|ap|||Mutzershof 8|96135||172|17s|mo

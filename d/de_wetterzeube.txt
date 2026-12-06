@@ -1,0 +1,4 @@
+@de_wetterzeube|50.9|11.9|de|Wetterzeube
+Zur Haynsburg|h||11|Burgstraße 10|06722||x0|1av|o
+An der Försterei|mh||||||v2|19p|o
+Ferienwohnung Ziegenhof|ap||2|Elsterweg 4|06722||ul|yf|mo

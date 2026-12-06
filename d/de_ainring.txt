@@ -1,0 +1,11 @@
+@de_ainring|47.6|12.8|de|Ainring
+Gasthaus Gumping|h|||Gumpinger Straße 31|83404||1lf|18q|o
+Hotel Schaider|h|3||Dorfstraße 35|83404||1o0|13n|o
+Ferienhaus Am Weitfeld|ch|||Am Weitfeld 25|83404||1mo|176|mo
+Ferienwohnung Schwaigerbauer|ap|||9|83404||1hb|12v|mo
+Ferienwohnungen Unterfürberg Hof|ap|||3|83404||1hi|12o|mo
+Herrnbauernhof|ap|||13|83404||1m9|yi|mo
+Maison d'hôtes (nom non renseigné)|mh|||Dorfstraße 30|83404||1o0|13u|mo
+Meisterbauer-Hof|ap|||4|83404||1ni|x0|mo
+Nechlhof|ap|||3|83404||1ne|wx|mo
+Wiesbach-Hof|ap|||1|83404||1km|12s|mo

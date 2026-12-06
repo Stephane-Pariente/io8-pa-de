@@ -1,0 +1,4 @@
+@de_dolgesheim|49.6|8.1|de|Dolgesheim
+Schlosshof|h||20|Gaustraße 8|55278||1id|18e|o
+Beerkemer Kuh|mh|||Hauptstraße 21|||1b9|1at|o
+Landhotel Knobloch|h||||||1am|18z|o

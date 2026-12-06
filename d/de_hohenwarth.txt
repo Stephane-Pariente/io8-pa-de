@@ -1,0 +1,25 @@
+@de_hohenwarth|47.7|8.0|de|Hohenwarth
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Apart-Ferienhotel Zum Gutshof|h|||Gutshofweg 2|93480||bld|127e|o
+Franz Horn|mh||||||g6x|dko|o
+Gasthaus Pension Klier|mh|||Hauptstraße 47|||blt|124u|o
+Pension Weiß|pe|||Thening 6|93480|||||1
+Wirtshof Mühlbauer|pe|||Thening 10|93480|||||1
+Achtlerhof|ap|||Hundzell 17|93480||||m|1
+Apartment Rehblick|ap|||Gutshofweg 2|93480||1fg|1fc|m|1
+Auszeit by Annette|ap|||Hackergasse 4|93480||||m|1
+Auszeit unterm Hohenbogen|x|||Thening 3|93480||||m|1
+Bavaria Mountain Lodge|ap|||Gutshofweg 2|93480||||m|1
+Campingplatz Hohenwarth|cp|||Ferienzentrum 3|93480||bme|11ys|m|1
+Ferien- und Reiterhof Seidl|ap|||Unterzettling 4|93480||||m|1
+Ferienappartement Gutshof|ap|||Gutshofweg 2|93480||||m|1
+Ferienappartements-Grolik|ap|||Gutshofweg 2|93480||||m|1
+Ferienwohnung Aschenbrenner|ap|||Hauptstraße 8|93480||||m|1
+Ferienwohnung Heitzer|ap|||Hudlacher Straße 25|93480||||m|1
+Ferienwohnung Wirtshof|ap|||Thening 10|93480||||m|1
+Ferienwohnung Woidtraum|ap|||Gutshofweg 2|93480||||m|1
+Ferienwohnungen Klier|ap|||Hauptstraße 46|93480||||m|1
+Gutscherhof|ap|||Lamer Straße 3|93480||||m|1
+Haus Fuchs|ap|||Gibachtstraße 4|93480||||m|1
+Haus Vroni|ap|||Gibachtstraße 5|93480||g6r|dd0|m|1
+Lindners Hideaways Stays|ap|||Gutshofweg 2|93480||||m|1

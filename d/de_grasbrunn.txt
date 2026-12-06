@@ -1,0 +1,4 @@
+@de_grasbrunn|47.9|11.6|de|Grasbrunn
+Pension Jagermo|mh|3||Gramanstraße 2|85630||1dx|141|o
+Pension Lindenhof|mh|||Hohenbrunner Weg 15|85630||1cj|12f|o
+Schilling|mh|||Hauptstraße 5|85630||185|1c0|o

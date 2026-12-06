@@ -1,0 +1,6 @@
+@de_adorfvogtland|50.2|12.1|de|Adorf/Vogtland
+Landhotel Weisses Rößl|h||2|Adorfer Straße 17|08626||uc|10b|o
+Landhaus Adorf|h|3||Elsterstraße 142|08626||ry|161|o
+Pension Nadia|mh||||||uj|166|o
+Pension Victoria|mh|||Bahnhofstraße 2|08626||xn|18z|o
+Zum Griechen|h||||||xe|16q|o

@@ -1,0 +1,94 @@
+@de_helgoland|54.0|7.7|de|Helgoland
+Rickmers Insulaner|h||45|Am Südstrand 2|27498||1dw|1gd|o
+Aparthotel Hanseatic|h|||Von-Aschen-Straße 585|27498||1ee|1fg|o
+Apartmenthaus Rungholt|h|||Am Südstrand 7|27498||1e2|1ge|o
+Bolzendahl|h|||Hamburger Straße 309|27498||1ek|1g0|o
+Felsen-Eck|mh|||Norderfalm 322|27498||1ex|1g0|o
+Hanseat|mh|||Am Südstrand 21|27498||1eb|1gq|o
+Haus Elisa|mh|||Lung Wai 193|27498||1em|1gb|o
+Haus Fernsicht|mh|||Am Falm 301|27498||1eb|1fu|o
+Haus Hohenfels|mh|||Am Falm 306-307|27498||1ei|1fz|o
+Haus Miramar|h|||Kurpromenade 34|27498||1em|1gt|o
+Haus Wendeltreppe|h|||Friesenstraße 92|27498||1e8|1gb|o
+Haus am Meer|h|||Am Südstrand 10|27498||1e5|1gh|o
+Haus der Jugend Helgoland|ah|||1460|27498||1g5|1f3|o
+Helgolandia|h||||||1eg|1gn|o
+Hotel Aqua Marina|h|||Professor-Heincke-Straße 183|27498||1en|1gl|o
+Hotel Helgoländer Klassik|h|3||Kurpromenade 36|27498||1eo|1gp|o
+Hotel Hochseeinsel|h|||Am Südstrand 6|27498||1e1|1ge|o
+Hotel Klippenklang|h||||||1e3|1gf|o
+Hotel Meeresblick|h|||Am Falm 305|27498||1ef|1fx|o
+Hotel Mocca Stuben|h|||Hingstgars 447|27498||1er|1fn|o
+Hotel Panorama Garni|h|||Am Falm 313|27498||1eo|1g1|o
+Hotel auf den Hummerklippen|h|||Am Falm 302|27498||1ec|1fx|o
+Hüs Weeterkant|h|||Am Südstrand 5|27498||1e0|1gd|o
+Quisisana|h|||Am Südstrand 22|27498||1ec|1gt|o
+Roland|mh||||||1e8|1gk|o
+Rooad Weeter|h|||Norderfalm 323|27498||1ey|1fy|o
+Rungholt|h|||Am Südstrand 9|27498||1e4|1gg|o
+Rüm Hart|mh|||Friesenstraße 60|27498||1ed|1gl|o
+Seehotel Helgoland|h|||Lung Wai 23|27498||1ed|1gv|o
+Strandhotel|h|||Am Südstrand 16-17|27498||1eb|1gm|o
+Zum Hamburger|h||||||1ef|1fz|o
+Appartmenthaus Bomm|ap|||Makrelengasse 37|27498||1em|1gm|mo
+Appartmenthaus Lange Anna|ap|||Leipziger Straße 596a|27498||1ek|1fg|mo
+Appartments Eiergrogstube|ap|||Rekwai 419|27498||1ej|1fq|mo
+Atoll|ap|||Lung Wai 27|27498||1eg|1gy|mo
+Bellevue|ap|||Am Südstrand 4|27498||1dz|1gd|mo
+Bli Hüs|ap|||1440;1441;1442|27498||1fj|1fl|mo
+Cap Hoorn|ap|||Norderfalm 326|27498||1ez|1fv|mo
+Glück im Winkel|ap|||Husumer Straße 213|27498||1ep|1gc|mo
+Gorch Fock|ap|||Kirchstraße 351|27498||1ew|1fx|mo
+Greenhouse Apartments|ap|||Husumer Straße 209|27498||1er|1ge|mo
+Halunder Strunhüs|ap|||Lister Weg 358|||1es|1fw|mo
+Haus Angelika|ap|||Mellinstraße 52|27498||1ef|1gk|mo
+Haus Austernfischer|ap|||Be de Spukkerbuud 51|27498||1ee|1gj|mo
+Haus Blankenese|ap|||Weserstraße 564|27498||1ej|1fo|mo
+Haus Bodanca|ap|||Mittelweg 332|27498||1ez|1ft|mo
+Haus Canada|ap|||Kirchstraße 543|27498||1er|1fe|mo
+Haus Carinthia|ap|||Berliner Straße 428|27498||1en|1fp|mo
+Haus Dünenblick|ap|||Professor-Heincke-Straße 30|27498||1ek|1gw|mo
+Haus Elveshörn|ap|||Be de Spukkerbuud 49|27498||1ef|1gh|mo
+Haus Frier|ap||||||1ef|1g6|mo
+Haus Füssen|ap|||Robbengasse 197|27498||1ep|1gg|mo
+Haus Glücksburg|ap|||Scharhörner Weg 540|27498||1eq|1fh|mo
+Haus Hörnum|ch|||Pinneberger Straße 384|27498||1el|1fx|mo
+Haus Köhn|ap|||Hamburger Straße 386|27498||1ek|1fx|mo
+Haus Marinas|ap|||Hafenstraße 1086|27498||1d3|1h7|mo
+Haus Maulbeerbaum|ap|||Otto-Bartning-Straße 449|27498||1ev|1fp|mo
+Haus Morgenröte|ap|||Dohlenweg 325|27498||1ey|1fw|mo
+Haus Neptun|ap|||Otto-Bartning-Straße 446|27498||1et|1fr|mo
+Haus Nickels|ap|||Kurpromenade 33|27498||1em|1gu|mo
+Haus Nordland|ap|||Wyker Weg 353|27498||1eu|1fx|mo
+Haus Nordlicht|ap|||Dohlenweg 336|27498||1ex|1fu|mo
+Haus Paulsen|ap|||J.-A.-Siemens-Terrasse 127|27498||1e3|1g5|mo
+Haus Pinguin|ap|||Amrumer Gang 348|27498||1eu|1fv|mo
+Haus Rasmus|ap|||Bremer Straße 233|27498||1el|1g7|mo
+Haus Rosi|ap|||Bremer Straße 217|27498||1el|1ga|mo
+Haus Sansibar|ap|||Scharhörner Weg 604|27498||1eq|1fc|mo
+Haus Schleswig|ap|||Husumer Straße 202|27498||1eq|1gg|mo
+Haus Seestern|ap|||Hamburger Straße 310|27498||1el|1fz|mo
+Haus Sietland|ap|||Mittelweg 334|27498||1ey|1ft|mo
+Haus Silbermöwe|ap|||J.-A.-Siemens-Terrasse 129|27498||1e5|1g6|mo
+Haus Sonnenblume|ap|||Jadestraße 562|27498||1ek|1fl|mo
+Haus Sonnenschein|ap|||Weserstraße 565|27498||1ei|1fm|mo
+Haus Vanadis|ap|||Professor-Heincke-Straße 35|27498||1em|1gq|mo
+Haus Windspiel|ap|||Bremer Straße 221|27498||1ei|1g8|mo
+Haus am Falm|ap|||Hamburger Straße 311|27498||1el|1g1|mo
+Haus am Fels|ap||||||1ee|1g5|mo
+Henrys Hüs|ap|||Fürrit Goat 491|27498||1f1|1fa|mo
+Hiligen Lunn|ap|||Professor-Heincke-Straße 32|27498||1el|1gs|mo
+Hobbje Appartements|ap|||Tümmlergasse 188|27498||1en|1gh|mo
+Huus Sünn inne Seils|ap|||Bremer Straße 157|27498||1ed|1g5|mo
+Hôtel (nom non renseigné)|h|||Friesenstraße 100|27498||1e5|1gc|mo
+Insulaner Apartments|ap|||Om Wass 120|27498||1dz|1g5|mo
+Jo's Hüs|ap|||Wyker Weg 354|27498||1et|1fy|mo
+Klassik-Appartments|ap|||Kurpromenade 29|27498||1ej|1gx|mo
+Kumm Weer|ap|||J.-A.-Siemens-Terrasse 128|27498||1e4|1g6|mo
+Kurmittelhaus|ap|||Kurpromenade 1425|27498||1fk|1ga|mo
+Roseneck|ap|||Neuwerker Weg 550|27498||1eo|1fj|mo
+Sabina|ap|||Steanaker 602|27498||1ep|1fc|mo
+Sperlingsnest|ap|||Am Südstrand 12b|27498||1e7|1gh|mo
+Tor zum Meer|ap||||||1f3|1el|mo
+Wappen von Helgoland|ap|||Steanaker 438|27498||1eq|1fq|mo
+Witte Kliff|ap|||Professor-Heincke-Straße 31|27498||1ek|1gu|mo

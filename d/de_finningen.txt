@@ -1,0 +1,6 @@
+@de_finningen|48.5|10.3|de|Finningen
+Hotel Berg|h||||||ug|21e|o
+Hotel-Restaurant "Zum Schlössle Finningen"|h|||Am Schlößle 1|89435||17p|1j9|o
+Zur Alten Donau|mh||||||y3|2ae|o
+Appartement touristique (nom non renseigné)|ap|||Bachweg 1|89435||yo|1nd|mo
+Behringer's Ferienwohnung|ap|||Bürgermeister-Grimminger-Str. 14|||wa|23n|mo

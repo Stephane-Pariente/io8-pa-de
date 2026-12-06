@@ -1,0 +1,7 @@
+@de_waghausel|49.1|8.4|de|Waghäusel
+Waghäuseler Hof|h|3|45|Habichtstraße 3|68753||133|ue|o
+Haus Benedikt|mh|||Bischof-von-Rammung-Straße 2a|68753||16x|tw|o
+Hotel Cristall|h|||Friedrich-Schott-Straße 5|68753||15i|148|o
+Naturfreundehaus Waldfrieden|ah|||Seppl-Herberger-Ring 12|68753||10k|yl|o
+Wagbachhof|h||||||vo|11y|o
+Zimmer in Waghäusel|mh||||||162|wg|o

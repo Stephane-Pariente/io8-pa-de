@@ -1,0 +1,5 @@
+@de_rhinow|52.6|12.2|de|Rhinow
+Ferienwohnung "Am Deich"|mh|||Am Deich 5|14728||164|122|o
+Ferienwohnungen Birkenhof|ap||||||1hb|154|mo
+Kreativerie|ap|||Bahnhofstraße 8|14728||16o|15s|mo
+Villa Marta|ap||||||1o0|11e|mo

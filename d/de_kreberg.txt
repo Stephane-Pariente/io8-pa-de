@@ -1,0 +1,8 @@
+@de_kreberg|49.0|9.9|de|Kreßberg
+Zum grünen Wald|mh||3|Schwabenäcker 16|74594||17e|1r0|o
+Gästehaus|mh|||3/2|74594||z5|2d3|o
+Gästehaus Krauß|mh|||Im Häusleinsbühl 9|||1bi|1fv|o
+Landgasthof Adler|mh|||Crailsheimer Straße 18|74594||18p|20w|o
+Landgasthof zum Hirsch|h|3||Marktstraße 38|74594||10b|2l9|o
+Lins B&B Resort|mh||||||zs|2mv|o
+Zum Adler|mh|||Im Sandfeld 8|||vj|2cs|o

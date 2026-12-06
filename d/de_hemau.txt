@@ -1,0 +1,9 @@
+@de_hemau|48.2|10.1|de|Hemau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Hotel & Pension Schloßbräu|pe|||Stadtplatz 7|93155||1a0|16h||1
+Gasthof-Pension Zur Post|pe|||Thonlohe 5|93155|||||1
+Zum Posthalter|pe|||Hochstraße 15|93155|||||1
+FeWo Landblick|ap|||Höhhof 1|93155||||m|1
+Ferienwohnung Brandstätter|ap||||||1c2|sg|mo
+Ferienwohnung St. Georg|ap|||St.-Georg-Str. 2|93155||||m|1
+Gästehaus Höß|ap|||Grafenstadl 8|93155||||m|1

@@ -1,0 +1,13 @@
+@de_bollendorf|49.7|6.2|de|Bollendorf
+Burg Bollendorf|h||||||15i|1an|o
+DJH Südeifel-Jugendherberge Bollendorf|ah|||Auf der Ritschlay 1|54669||16y|18f|o
+Ferienhaus Beitberg|mh|||Im Beitberg 18|54669||16p|16g|o
+Hotel Hauer|h|||Sauerstaden 20|54669||162|18f|o
+Landhaus Oesen|mh|||Auf den Oesen 13|54669||16r|19l|o
+Pension Reder|mh|||Kirchstraße 25|54669||16d|18n|o
+Ritschlay|h|||Auf der Ritschlay 3|54669||174|18f|o
+Unter der Burg|mh|||Burgstraße 10|54669||153|1ax|o
+Waldhotel Sonnenberg|h|3||Sonnenberg Allee 1|54669||174|15c|o
+Chalet (nom non renseigné)|ch||||||133|11y|mo
+Fabryshof|ap|||Neuerburger Straße 10|54669||166|17u|mo
+Haus Allar|ch||||||161|19i|mo

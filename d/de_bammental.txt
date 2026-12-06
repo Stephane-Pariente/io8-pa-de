@@ -1,0 +1,4 @@
+@de_bammental|49.2|8.6|de|Bammental
+Elsenztal|h|||Hauptstraße 66|69245||176|1cu|o
+Kleiner Odenwald|h|||Hauptstraße 57|69245||17g|1d7|o
+Max & Moritz|ap|||Oberdorfstraße 15|69245||186|1e9|mo

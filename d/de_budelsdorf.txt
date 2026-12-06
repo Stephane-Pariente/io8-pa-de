@@ -1,0 +1,5 @@
+@de_budelsdorf|54.2|9.5|de|Büdelsdorf
+Dorfschänke|h||13|Alte Dorfstraße 6|24782||v8|195|o
+Grüner Kranz|h||||||tu|163|o
+Hotel Heidehof|h|||Hollerstraße 130|24782||ym|1ic|o
+Bamf|ap|||Schleswiger Chaussee|||x1|11r|mo

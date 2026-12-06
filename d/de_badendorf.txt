@@ -1,0 +1,28 @@
+@de_badendorf|47.7|12.1|de|Bad Endorf
+Kurfer Hof|h|3|35||||1ju|1ha|o
+Appart-Hotel|h|||Breitensteinstraße 29|83093||1k7|1i7|o
+Blankhof B&B|mh|||2|83093||1jt|1hf|o
+Endorfer Hof|h|||Kirchplatz 5|83093||1m0|1iq|o
+Hotel Seeblick|h||||||1sx|1v8|o
+Hotel Ströbinger Hof|h|||Ströbinger Straße 19|83093||1jt|1jy|o
+Krug|mh||||||1m0|1j5|o
+Kurparkpension Stephan|mh|||Quellenweg 2|83093||1jz|1i4|o
+Ströbinger Hof Parkflügel|h||||||1jq|1k8|o
+Wimmer|mh|||Lohebergweg 10|83093||1hb|1m5|o
+Zum alten Ziehbrunnen|h|||Bergstraße 30|83093||1lz|1l4|o
+Appartement touristique (nom non renseigné)|ap||||||1hq|19r|mo
+Appartement touristique (nom non renseigné)|ap||||||1p2|1v3|mo
+Appartement touristique (nom non renseigné)|ap|||Hofhamer Weg 3a|83093||1l9|1lh|mo
+Appartement touristique (nom non renseigné)|ap|||Asbichl 17 1/2|83093||1co|1au|mo
+Chalet (nom non renseigné)|ch|||Gries 16|83093||1es|1f0|mo
+Chiemsee- Eck Ferienappartments|ap|||Am Mühlberg 10|83093||1kc|1mm|mo
+Das Zuhäusl|ch||||||1p3|1v4|mo
+Ferienhaus Beate|ch||||83093||1gt|1ks|mo
+Ferienhof Schauer|ap||||||1jp|1hd|mo
+Ferienwohnung Rosi Gmeiner|ap||||||1kx|1kr|mo
+Ferienwohnungen Lebensart am See|ap|||Pelham 8|83093||1t4|1vk|mo
+Fischerhof|ap|||Hirnsberg 3|83093||1e2|1ck|mo
+Grüne Haus|ch|||Bahnhofstraße 18|||1gh|13j|mo
+Gästehaus Birkenhof|ap|||Jahnstraße 16|83093||1k6|1ju|mo
+Haus Christine|ap|||Frühlingstraße 16|83093||1ms|1j5|mo
+Linde|ap|||Hofhamer Weg 3|83093||1l8|1lh|mo

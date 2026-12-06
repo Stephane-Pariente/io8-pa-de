@@ -1,0 +1,14 @@
+@de_marlow|53.9|12.3|de|Marlow
+Landhaus Schlosshotel Kölzow|h||||||1km|1v8|o
+Lindenstraße|mh||||||248|1ix|o
+Recknitztal Hotel|h|4||Carl-Kossow-Straße 35-37|18337||1xi|22u|o
+Schloss Semlow|h||||||25l|2qr|o
+Wildkräuterhotel|h||||||1e2|204|o
+Dodos Turmstübchen|ch||4|Kölzower Chaussee 1|18337||1vk|235|mo
+Masoalalodge|ch||3|Kölzower Chaussee 1|18337||1vt|22l|mo
+Storchennest|ch||2|Kölzower Chaussee 1|18337||1w6|227|mo
+Baumbett Deluxe|ch||1|Kölzower Chaussee 1|18337||1vv|22w|mo
+Keahöhle|ch||1|Kölzower Chaussee 1|18337||1vy|226|mo
+Angelverein und Ferienhäuser Marlow|ap||||||21n|294|mo
+Ferienwohnung Maxa|ap|||Sanitzer Straße 18|18337||1xc|xt|mo
+Gutshaus Alt Guthendorf|ap||||||20a|1sh|mo

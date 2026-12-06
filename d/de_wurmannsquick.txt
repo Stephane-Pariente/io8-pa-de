@@ -1,0 +1,8 @@
+@de_wurmannsquick|0|0|de|Wurmannsquick
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienwohnung Baumgartner|pe|||Handlöd 1|84329|||||1
+Landgasthof Freilinger Hirschhorn|pe|||Dorfplatz 7|84329|||||1
+Mühle Bachham|pe|||Bachham 2|84329|||||1
+Haus Eglsee|ap|||Öttinger Str. 41|84329||||m|1
+Haus Eglsee|ap|||Öttinger Str. 41|84329||||m|1
+Mühle Bachham|ap|||Bachham 2|84329||||m|1

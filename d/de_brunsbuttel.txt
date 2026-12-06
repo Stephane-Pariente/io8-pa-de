@@ -1,0 +1,8 @@
+@de_brunsbuttel|53.7|9.0|de|Brunsbüttel
+Kleiner Yachthafen|h||39|Hafenstraße 16|25541||1if|yx|o
+Hamburger Hof|h|||Festgestraße 7|25541||1hs|17w|o
+Hotel zur Traube|h|||Markt 9|25541||1if|sr|o
+River Loft|h|||Am Freizeitbad 2a|25541||1j2|10s|o
+Schleusen-Hotel|h|||Koogstraße 67 - 71|25541||1in|130|o
+Zimmervermietung Alberg|mh|||Karlstraße 1|25541||1hv|16y|o
+Appartement touristique (nom non renseigné)|ap||||||1hu|10n|mo

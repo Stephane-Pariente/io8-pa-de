@@ -1,0 +1,5 @@
+@de_schiltach|48.1|8.2|de|Schiltach
+Adler|h||||||1gv|13o|o
+Gasthof zum weyßen Rößle|h|3||Schenkenzeller Straße 42|77761||1gq|14s|o
+Privatpension Storz|mh|||Waldstraße 8|77761||1ff|13q|o
+Eulersbacher Hof|ch|||Eulersbach 93|77761||1eg|vl|mo

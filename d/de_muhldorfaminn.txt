@@ -1,0 +1,6 @@
+@de_muhldorfaminn|48.1|10.2|de|Mühldorf am Inn
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Altstadthotel|h|||Stadtplatz 36|84453||13f|hxb|o
+Altstadthotel Wetzel|h|||Stadtplatz 36|84453|||||1
+Hotel Bastei|h|||Münchener Straße 69|84453||t06|11f||1
+Hotel Mühldorf|h|||Stadtplatz 85|84453||12x|hyd||1

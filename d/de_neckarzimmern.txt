@@ -1,0 +1,7 @@
+@de_neckarzimmern|49.2|9.0|de|Neckarzimmern
+Haus 3|ah||12||||z2|146|o
+Haus 5|ah||12||||yx|13z|o
+Haus 6|ah||9||||yv|13w|o
+Haus 2|ah||6||||z4|14a|o
+Hotel Burg Hornberg|h|3|||74865||vj|14r|o
+Chalet (nom non renseigné)|ch|||Steige 50a|||z0|155|mo

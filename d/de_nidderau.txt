@@ -1,0 +1,7 @@
+@de_nidderau|50.1|8.7|de|Nidderau
+Zum Ritter|h||49|Konrad-Adenauer-Allee 3|61130||10y|19u|o
+Hotel-Restaurant Zum Adler|h||24|Windecker Straße 2|61130||124|19n|o
+Hotel Alte Bäckerei|h||15||||12d|19t|o
+Hotel Lauer|h||||||s2|16c|o
+Pfadihütte Stamm Wartbaum|ah||||||yg|1gx|o
+Mone's Ferienhostel|ap|||Leipziger Straße 12|61130||1c5|19d|mo

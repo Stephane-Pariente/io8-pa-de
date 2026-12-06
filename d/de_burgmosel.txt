@@ -1,0 +1,17 @@
+@de_burgmosel|49.9|7.0|de|Burg (Mosel)
+Kunst Hotel "zur Post"|mh||18|Moselstraße 18/21|56843||u6|xt|o
+Gästehaus zum Weinberg|h||10|Moselstraße 29|56843||u2|xv|o
+Weingut Bucher|mh||3|Enkircher Weg 7|56843||t9|y8|o
+Weingut Hugo Conrad|mh||3|In der Olk 4|56843||sq|x9|o
+Weingut Manfred Schneider|mh||3|Enkircher Weg 16|56843||t6|y4|o
+Gästehaus Fuhrmann|mh||1|Moselstraße 15|56843||ud|y1|o
+Bed & Breakfast Sandra Müller|mh|||Schulstraße 16|56843||tf|xv|o
+Gästehaus Falklay|mh|||Kirchstraße 8|56843||u7|yk|o
+Hotel Moselblick|h|||Moselstraße 7|56843||uj|y6|o
+Weingut Burggarten|mh|||Moselstraße 33|56843||u0|xu|o
+Appartement touristique (nom non renseigné)|ap||||||uu|y9|mo
+Appartement touristique (nom non renseigné)|ap|||Schulstraße 23A|56843||sy|xs|mo
+Ferienweingut Rainer Hirschen|ap|||Enkircher Weg 15|56843||sy|y8|mo
+Fewo Rainer Hirschen|ap|||Bergstraße 4|56843||tk|ya|mo
+Straußwirtschaft Daun|ap|||Moselstraße 64|56843||tc|x7|mo
+Weingut Meurer|ap|||Moselstraße 41-43a|56843||tq|xo|mo

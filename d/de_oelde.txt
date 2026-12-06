@@ -1,0 +1,8 @@
+@de_oelde|51.6|8.0|de|Oelde
+Hotel Engbert|h|4||Lange Straße 26|59302||1qa|13z|o
+Hotel zum Wasserturm|h|||Ennigerloher Straße 43|59302||1qg|11f|o
+Hotel zur Post|h|||Münsterstraße 16|59302||1kl|1k9|o
+Landhotel Gut Meier Gresshoff|h|||Gresshoffweg 6|59302||1gz|xk|o
+Lindenhof|h|||Hauptstraße 17|59302||269|18b|o
+Westermann|h|||Clarholzer Straße 26|59302||274|18z|o
+Zm Burggrafen|h|||Daudenstraße 5|59302||1k5|1l3|o

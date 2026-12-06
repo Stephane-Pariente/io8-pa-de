@@ -1,0 +1,18 @@
+@de_schonwaldimschwarzwald|47.9|8.0|de|Schönwald im Schwarzwald
+Apartment No.61 "Black Forest Magic"|mh||||||1ka|1lo|o
+Dorer|h|4||Franz-Schubert-Straße 20|78141||1jh|1j8|o
+Haus Schönwald|mh||||||1jd|1iy|o
+Hotel Adlerschanze|h|||Johann-Wolfgang-von-Goethe-Straße 8|78141||1ki|1j1|o
+Hotel Kaltenbach|h|||Oberort 3|78141||1iu|1om|o
+Hotel an der Sonne|h|||Kandelstraße 9|78141||1mf|1l7|o
+Kräuter Chalet|h||||||1dt|1ka|o
+Landgasthof Falken|h|||Hauptstraße 5|78141||1jy|1ju|o
+Löwen Patisserie|h|||Furtwanger Straße 8|78141||1gp|1iz|o
+Naturfreundehaus Küferhäusle|ah|||Schwarzenbach 14|78141||1oc|1h6|o
+Schwarzwaldhotel Schönwald|h||||||1mj|1l3|o
+Schwarzwaldtanne|h|||Ludwig-van-Beethoven-Straße 7|78141||1jg|1jm|o
+Waldschulzeltplatz und Schindelhaus Weißenbach|mh||||||1lx|1co|o
+Zum Ochsen|h|4||Ludwig-Uhland-Straße 18|78141||1k1|1lb|o
+Ferienhaus Schönwald, Haus 10|ap|||Richard-Dorer-Straße 10|78141||1lx|1kz|mo
+Ferienhaus Schönwald, Haus 8|ap|||Richard-Dorer-Straße 8|78141||1lv|1kw|mo
+Inselklause|ch||||||1oj|1mz|mo

@@ -1,0 +1,10 @@
+@de_forstanderweinstrae|49.3|8.0|de|Forst an der Weinstraße
+Gästehaus Oswald|mh|||Pfarracker 1|67147||yq|1gv|o
+Landhotel Lucashof|h|||Wiesenweg 1a|67147||z8|1hj|o
+Ferienhaus CASA PI|ch|||Weinstraße 31|67147||yb|1go|mo
+Ferienwohnung Bed n Riesling|ap|||Im Elster 12|67147||y1|1gi|mo
+Ferienwohnung Haus Köppler|ap|||Otto-Stang-Straße 19|67147||xj|1gl|mo
+Ferienwohnungen Im Kirchenstück|ap|||Weinstraße 59|67147||yy|1gd|mo
+Ferienwohnungen Watzke|ap|||Im Elster 13|67147||xx|1gh|mo
+Zu de Woibergschnegge|ap|||Weinstraße 71a|67147||z4|1gj|mo
+Zum Schockelgaul - Gästehaus|ap|||Weinstraße 93|67147||zk|1gg|mo

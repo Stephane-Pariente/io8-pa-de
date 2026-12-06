@@ -1,0 +1,10 @@
+@de_pappenheim|48.8|10.8|de|Pappenheim
+Landgasthof zum Grünen Baum|mh||5|Dr.-Dr.-Bertha-Kipfmüller-Straße 4|91788||128|1cn|o
+Dengler|mh|||Deisingerstraße 32|91788||10x|1c6|o
+Ferienhaus beim Schuster|mh|||Neudorf 81|91788||19z|1mx|o
+Hotel Garni "Zum Goldenen Hirschen"|h|||Marktplatz 4|91788||11f|1c8|o
+Hotel-Gasthof zur Sonne|h|||Deisingerstraße 20|91788||113|1c9|o
+Privatpension Siegmund Schneider|mh|||Niederpappenheimer Straße 2|91788||ys|19n|o
+Sandra Wittmann|mh|||An der Stöß 9|91788||13g|1dq|o
+Zum Hollerstein|h|||Zimmern 32|91788||yy|1fo|o
+das ROTE HAUS|ap|||Neudorf 10|91788||1aa|1mm|mo

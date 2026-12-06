@@ -1,0 +1,10 @@
+@de_enzklosterle|48.5|8.3|de|Enzklösterle
+Berghof|h|||Dietersbrunnenweg 14|75337||1eh|1em|o
+Gästehaus Hotel Hirsch|h|||Freudenstädter Straße 5|75337||1a5|1c3|o
+Haus Sissi|mh||||||1ab|1b3|o
+Hirsch|h|||Freudenstädter Straße 2-4|75337||1aa|1c4|o
+Hotel Schwarzwaldschäfer|h||||||1b9|1bm|o
+Hotel am Hirschpark|h||||||1aj|19z|o
+Landhaus Enztalperle|mh|||Kirchweg 27|75337||1av|1br|o
+Schwarzwaldhaus am Kurpark|mh||||||1ac|1bh|o
+Wirtshaus Poppeltal (ehem. Cafe Rosi)|h|||Eschentalweg 40|||z9|119|o

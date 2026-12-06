@@ -1,0 +1,33 @@
+@de_seiffenerzgeb|50.5|13.3|de|Seiffen/Erzgeb.
+Landhotel zu Heidelberg|h||34|Hauptstraße 196|09548||135|1dm|o
+Hotel Sonne Erzgebirge|h|3|11|Bergmannsweg 1|09548||14w|17a|o
+Engelwiese|mh|||Alte Dorfstraße 18b|09548||14j|1a8|o
+Gästehaus Heidelberghäusl|mh||||||13h|1cx|o
+Gästehaus Zenker|mh|||Katharinaberger Weg 11|09548||104|16k|o
+Hotel "Wettiner Höhe"|h|||Jahnstraße 23|09548||15z|134|o
+Hotel Berghof|h||||||14j|1ee|o
+Hotel Erbgericht - Buntes Haus|h|||Hauptstraße 94|09548||15b|16b|o
+Pension "Altes Bergmannshaus"|mh|||Hauptstraße 42|09548||153|147|o
+Pension Diana|mh|||Steinhübel 21|09548||179|18a|o
+Pension Felsenkeller|mh|||Hauptstraße 121|09548||14u|17r|o
+Pension Wettinhöhe|mh|||Wettinhöhe 22|09548||16i|11p|o
+Pension Wildsbacher Hof|mh|||Mühlbergweg 28|09548||zb|138|o
+Pension im Spielzeughof|mh|||Hauptstraße 107|09548||151|170|o
+Waldgasthof Bad Einsiedel|h|||Badstraße 1|09548||14p|1fj|o
+Chalet (nom non renseigné)|ch||5||||157|115|mo
+Ferienwohnung mit Heimatgefühl|ap||3|Hauptstraße 157|09548||142|1b0|mo
+Familie Brückner|ap|||Jahnstraße 5|09548||15o|15e|mo
+Ferienhaus Alte Bergschmiede|ch|||Bergmannsweg 7|09548||14i|16y|mo
+Ferienwohnung Am Kammweg|ap|||Alte Dorfstraße 3|09548||14v|18g|mo
+Ferienwohnung Bergkirche|ap||||||14y|15z|mo
+Ferienwohnung Einenkel|ap|||Hauptstraße 43|09548||156|14d|mo
+Ferienwohnung Fam. Reiner Lorenz|ap|||Feldweg 8|09548||15l|15a|mo
+Ferienwohnung Familie Reichel|ap|||Oberheidelberger Straße 19|09548||131|19l|mo
+Ferienwohnung Herklotz|ap|||Hauptstraße 89|09548||15a|162|mo
+Ferienwohnung Lippmann|ap|||Jahnstraße 4a|09548||15l|15j|mo
+Ferienwohnung Spielzeughof|ap|||Bergmannsweg 2|09548||14u|17a|mo
+Ferienwohnung Zur Zündholzschachtel|ap|||Hauptstraße 32|09548||154|13r|mo
+Haus Flora|ch|||Schwartenbergweg 10a|09548||14z|19i|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bergmannsweg 5|09548||14p|178|mo
+Pension am Wildbach|ap|||Wildbachweg 11|09548||zx|132|mo
+Verlegerhaus|ap|||Alte Dorfstraße 14|09548||14o|19d|mo

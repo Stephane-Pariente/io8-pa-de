@@ -1,0 +1,3 @@
+@de_eppstein|50.0|8.2|de|Eppstein
+Zum Taunus|h||8|Burgstraße 30a|65817||130|1hb|o
+Haus Sandstein|mh|||Am Sandstein 2|65817||13y|10k|o

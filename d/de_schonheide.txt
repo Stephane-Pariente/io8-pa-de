@@ -1,0 +1,4 @@
+@de_schonheide|50.4|12.3|de|Schönheide
+Carola|h|||Hauptstraße 183|08304||sr|1l8|o
+Hotel "Forstmeister"|h|||Auerbacher Straße 15|08304||su|1iz|o
+Hotel zur Post|h|||Hauptstraße 101|08304||sr|1r5|o

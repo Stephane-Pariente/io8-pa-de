@@ -1,0 +1,4 @@
+@de_weisenbach|48.6|8.2|de|Weisenbach
+Grüner Baum|h|||Hauptstraße 7|76599||zu|16z|o
+Hôtel (nom non renseigné)|h||||||zu|170|mo
+Naturfreundehaus Schönblick am Sennel|ch|||Gaisbachstraße 61|76599||yz|14b|mo

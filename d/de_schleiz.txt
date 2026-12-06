@@ -1,0 +1,11 @@
+@de_schleiz|50.4|11.6|de|Schleiz
+Luginsland|h|||Heinrichsruh 8|07907||165|1md|o
+Pension|mh|||Am Teich 7|||102|166|o
+Pension Glücksmühle|mh|||Glücksmühlenweg 4|07907||1cu|1g5|o
+Pension Ziegenmüller|h||||||1e6|1mz|o
+Pfeffermühle|h|||Görkwitzer Unterweg 2|07907||1dt|1js|o
+Piccolo|h|||Stauseestraße 6|07907||10h|17d|o
+Tier - Hotel|mo|||Waldhäuser 8|07907||19e|2ab|o
+Appartement touristique (nom non renseigné)|ap||||||1gf|1gd|mo
+Appartement touristique (nom non renseigné)|ap|||Glücksmühlenweg 4|07907||1cw|1g3|mo
+Forsthaus »Landleben«|ch|||Waldhäuser 20|07907||19x|292|mo

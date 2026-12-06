@@ -1,0 +1,30 @@
+@de_witten|51.2|7.1|de|Witten
+Ringhotel Parkhotel Witten|h|3|65|Bergerstraße 23|58452||1ss|1t8|o
+Ardey Hotel|h||56|Ardeystraße 11,13|58452||1vv|1u4|o
+Kessenbrock Appartments|h||27|Stockumer Straße 33|58453||1xo|24u|o
+Hotel Haus Hohenstein Gästehaus|h||26|Hohenstein 34|58453||1rj|1yr|o
+Hotel Reesenhof|h||19|Bodenborn 66b|58452||1oq|1ty|o
+Pfannkuchenhof|mh||4|Meesmannstraße 85|58456||1pc|1dk|o
+Am Stöter|mh|||Bommerholzer Straße 107|58456||1gb|1k5|o
+Georg Hotel|h|||Stockumer Straße 35|58453||1xr|24t|o
+Hotel Hoppe|h|||Stockumer Straße 6|58453||1x1|250|o
+Lukas-Zentrum / Mutterhaus / Martineum|h|||Pferdebachstraße 39a|58455||1wk|1w5|o
+Peter’s Burg|h|||Ardeystraße 306|58453||1t5|2c0|o
+Auberge de jeunesse (nom non renseigné)|ah|||Ardeystraße 309|58453||1t9|2ca|mo
+Chalet (nom non renseigné)|ch|||An der Kemnade 4|58456||1l7|15x|mo
+Chalet (nom non renseigné)|ch|||Bebelstraße 18|58453||1we|250|mo
+Chalet (nom non renseigné)|ch|||Fröbelstraße 67|58454||1w1|28m|mo
+Chalet (nom non renseigné)|ch|||Alte Straße 23|58452||1oe|1t5|mo
+Ferienwohnung Herbede|ap|3|||||1oo|1c3|mo
+Ferienwohnung Knäbel|ap|4||Hackertsbergweg 26|58454||1tg|2f4|mo
+Ferienwohnung M. Müller|ap|3||Ardeystraße 135|58452||1tp|1y3|mo
+Ferienwohnung Memories Lempicka|ap||||||1y8|21o|mo
+Ferienwohnung Oberndorf|ap|4||Am Steinberg 20|58455||1v7|1k4|mo
+Ferienwohnung „Altes Fachwerkhaus“|ap|||Alte Straße 21|58452||1og|1t6|mo
+Ferienwohnung „Am Kleff“|ap|2||Kleff 40|58455||1tk|1nb|mo
+Ferienwohnung „Barthel“|ap|3||Knappensiedlung 2|58456||1oa|1bu|mo
+Ferienwohnung „Braun“|ap|||Vöckenberg 43|58454||21c|24b|mo
+Ferienwohnung „Hans“|ap|||Brunsbergweg 12|58455||1rm|1j6|mo
+Ferienwohnung „Held“|ap|||Krünerstraße 65|58456||1ee|1ah|mo
+Ferienwohnung „Höpfner“|ap|||Georgstraße 2|58452||1qc|1tc|mo
+Ferienwohnung „Kemnade“|ap|4||Bruchstraße 51|58456||1hj|190|mo

@@ -1,0 +1,24 @@
+@de_grobreitenbach|50.4|10.8|de|Großbreitenbach
+Pension Sonne|mh||4|Rennsteigstraße 60|98701||1f7|10l|o
+Gaststätte und Pension Fuchsbau|mh|||Am Schwimmbad 6|98701||1fs|1gx|o
+Pension Landhaus Altenfelder Rennsteigleiter|mh||||||199|1ac|o
+Pension Rennsteigklause|mh|||Rennsteigstraße 9|98701||1dw|121|o
+Pension Schöne Aussicht|h|||Rennsteigstraße 45|98701||1ec|11a|o
+Pension und Gasthof Tannengrund|mh|||Tannengrundstraße 50|98701||1d2|10i|o
+Rennsteighotel Hubertus|h|||Rennsteigstraße 65|98701||1eu|10z|o
+Rennsteighotel Kammweg|h||||||1ev|11n|o
+Waldhotel Hohe Tanne|h|||Hohe Tanne 1|98701||1hw|1fg|o
+Zur Lärche|mh|||Ortsstraße 140|98701||1fs|1tm|o
+Bibelheim am Rennsteig|ap|||Rennsteigstraße 58|98701||1f3|10t|mo
+Ferienhaus Alte Försterei|ch|||Kirchgasse 15|98701||1e9|10p|mo
+Ferienhaus Brückner|ch|||Hüttenstraße 40|98701||1er|zl|mo
+Ferienhaus Böhlener Mühle|ch|||Ortsstraße 141|98701||1gs|1sd|mo
+Ferienhaus Holland|ch|||Rößtal 1|98701||1fz|1tt|mo
+Ferienhaus Thüringen Hideaway|ch|||Lange-Berg-Straße 19|98701||1ri|1wo|mo
+Ferienhaus Thüringer Wald Böhlen|ch|||Ortsstraße 64a|98701||1g1|1wu|mo
+Ferienhaus Traut|ch|||Tannengrundstraße 11|98701||1du|10n|mo
+Ferienwohnung Paula|ap|||Hüttenstraße 43|98701||1en|zj|mo
+Ferienwohnung Sommerfrische|ap|||Rennsteigstraße 59|98701||1ep|112|mo
+Ferienwohnung am Park|ap|||Rennsteigstraße 52|98701||1ez|10y|mo
+Idyllisches Ferienhaus am Wald|ch|||Bahnhofstraße 15|98701||1f5|11d|mo
+Waldgut Ölschröte|ch|||Ölschröte 1|98701||1my|1yi|mo

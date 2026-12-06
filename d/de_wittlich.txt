@@ -1,0 +1,8 @@
+@de_wittlich|49.8|6.7|de|Wittlich
+La Roseraie|mh||3|Trierer Landstraße 7|54516||1es|1fi|o
+Hotel Deutsches Haus|h|||Kurfürstenstraße 19|54516||1ff|1hk|o
+Hotel Landhaus Rotenberg|h|||Trierer Landstraße 115|54516||1c5|1dh|o
+Hotel Vulcano Lindenhof|h|4||Am Mundwald 5|54516||1bf|1gj|o
+Hotel Well garni|h||||||1fn|1ft|o
+Wittlicher Hof|h|||Trierer Straße 29|54516||1f6|1fz|o
+Ferienwohnung Eva & Volker|ap|||Zum Bürgerwehr 20|54516||1hn|1ev|mo

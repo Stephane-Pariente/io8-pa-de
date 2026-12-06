@@ -1,0 +1,15 @@
+@de_oschersleben|51.8|11.0|de|Oschersleben
+Hotel Motorsport Arena Oschersleben|h|4|95|Motopark-Allee 20-22|39387||1r6|23q|o
+Gasthof Schondelmaier|h||26|Schermcker Straße 20|39387||1sp|1u3|o
+Pension an der Rennstrecke|h||16|Am neuen Teich 11|39387||1sc|221|o
+bewos Gästehaus|h||10|Alte Post 2|39387||1s6|1r1|o
+Pension Heße|mh||4|Altbrandsleber Weg 4|39387||1z8|277|o
+Schloss Hornhausen|h||2|Am Park 2|39387||1xw|1cn|o
+City Pension|mh||||||2bi|2a8|o
+Hotel Jacobsberg|h|||Am Bülowschacht 6|||1z6|1ip|o
+Neindorfer Krug|mh|||Hauptstraße 3|39387||21e|1h3|o
+Pension Da Gigi|h||||||1rb|1qx|o
+Pension Elke|mh|||Kirchenwinkel 177|39387||1i0|1jb|o
+Pension Zur alten Post|h|||Straße der Einheit 6|39387||1vn|1bq|o
+Zimmervermietung Maindok|h|||Parkstraße 2|39387||1kh|2ss|o
+Ferienwohnung am Wiesenpark|ap|||Oesenweg 7|39387||1ql|1sp|mo

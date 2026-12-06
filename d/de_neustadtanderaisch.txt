@@ -1,0 +1,5 @@
+@de_neustadtanderaisch|49.4|10.4|de|Neustadt an der Aisch
+Allee Hotel|h||||||1ef|1ky|o
+Hotel Rizzelli|h|||Richard-Wagner-Straße 15|91413||1dg|1ox|o
+Nachtquartier|h|||Marktplatz 10|91413||1dy|1m1|o
+Appartement touristique (nom non renseigné)|ap|||Torweg 19a|91413||1cg|1b5|mo

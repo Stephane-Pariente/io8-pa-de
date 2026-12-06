@@ -1,0 +1,4 @@
+@de_ransbachbaumbach|50.3|7.6|de|Ransbach-Baumbach
+Eisbach|h|3|28||||1at|zi|o
+Cavo Doro|mh|||Freiherr-vom-Stein-Straße 11|56235||1ch|10m|o
+Sporthotel Kannenbäckerland|h|||Zur Fuchshohl|56235||1d5|10d|o

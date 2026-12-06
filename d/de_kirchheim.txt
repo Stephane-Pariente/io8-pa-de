@@ -1,0 +1,9 @@
+@de_kirchheim|48.0|9.4|de|Kirchheim
+Pension Eberbeck|mh||9|Hauptstraße 7|36275||lvu|1cl|o
+Gasthaus Fälber|mh||6|Hauptstraße 54|36275||lx6|1cf|o
+Pension Vollmann|mh||4|Kemmeröder Straße 15|36275||lra|up|o
+DorMero|h||||||19k|i6l|o
+Gasthaus Frank|h|||Hohlweg 1|36275||lu9|176|o
+Hotel Eydt|h|||Hauptstraße 19|||lwc|1cj|o
+Landhotel Eschenhof|h|||Hauptstraße 14|85551||18j|i5x|o
+Zum Roten Eichhörnchen|h||||||19k|i6q|o

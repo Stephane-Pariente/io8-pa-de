@@ -1,0 +1,7 @@
+@de_gronauleine|51.9|9.6|de|Gronau (Leine)
+Deutsches Haus|mh|||Brüggener Hauptstraße 5|31028||13p|1dn|o
+Eichsfelder Hof|h|||Breite Straße 8|31028||1ec|1e4|o
+Gästehaus Eichsfelder Hof|mh|||Steintor 1|31028||1f9|1dn|o
+Sieben-Berge-Haus|mh|||Feldstraße 1|31028||127|1fr|o
+Fachwerkhäuser Leinegarten|ap|||Leintor 4-6|31028||1fc|1bp|mo
+Sissi's Holiday Home|ap|||Blanke Straße 35|31028||1fd|1c5|mo

@@ -1,0 +1,6 @@
+@de_freilassing|47.7|12.8|de|Freilassing
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Stadthotel Freilassing|h||33|Hauptstraße 26|83395||12f|1ee|o
+Hotel Gasthof Moosleitner|h|||Wasserburger Straße 52|83395||13z|16s|o
+Hotel Oedhof|h|||Alpenstraße 24|83395||136|19f|o
+Hotel-Restaurant Oedhof|h|3||Alpenstr. 24|83395|||||1

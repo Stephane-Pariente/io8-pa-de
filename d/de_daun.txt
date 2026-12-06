@@ -1,0 +1,22 @@
+@de_daun|50.0|6.6|de|Daun
+Hotel Stadt Daun|h|3|28|Leopoldstraße 14|54550||1j5|1rk|o
+Auszeit am Eifelsteig|mh|||Mühlenweg 7|54550||1e1|1ri|o
+Brauers Landarthotel|h|||Steinborner Straße 5|54550||1lu|1h1|o
+DJH Eifelmaar-Jugendherberge Daun|ah|||Maria-Hilf-Straße 21|54550||1fo|1t7|o
+Eifel Hotel Daun|h|||Zum Eifelblick 1|54550||1ef|1r6|o
+Hotel Lava|h|||Rosenbergstraße 5|54550||1j1|1ra|o
+Hotel Panorama|h|||Rosenbergstraße 26|54550||1i4|1qw|o
+Jehnen am Eifelsteig|mh||||||1k2|1he|o
+Kurfürstliches Amtshaus|h||||||1is|1s7|o
+Landhotel Krolik|h|||Lieserstraße 17|54550||1dp|1ry|o
+Landhotel Lodge|h|||Lieserstraße 16|54550||1du|1rt|o
+Sporthotel & Resort Grafenwald|h|||Im Grafenwald 1|54550||1dj|1pd|o
+Ferienwohnung Kläs|ch|3|5|Birkenweg 11|54550||1s7|1jq|mo
+Ferienwohnung Josef Welling|ap|4|4|Zum Ernstberg 21|54550||1ri|1hm|mo
+Ferienwohnung|ap||3|Erlenweg 7|54550||1ry|1is|mo
+Ferienwohnung Brück|ap|4|3|Waldkönigener Straße 33|54550||1ru|1jy|mo
+Ferienwohnung Welling|ap|4|3|Waldschulweg 26|54550||1rd|1j0|mo
+Ferienwohnung Jungbluth|ap|||Tannenweg 7|54550||1r0|1ir|mo
+Ferienwohnung Lorse|ap|3||Waldweg 6|54550||1ra|1ih|mo
+Ferienwohnung Meinen|ap|||Birkenweg 10|54550||1s3|1jp|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bachstelzenweg 10|54550||1k2|1jo|mo

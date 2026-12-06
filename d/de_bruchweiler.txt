@@ -1,0 +1,6 @@
+@de_bruchweiler|49.6|7.1|de|Bruchweiler
+Zum Burgkeller|h||10|Idarwaldstraße 10|55758||1j7|zd|o
+Appartement touristique (nom non renseigné)|ap|||Hochwaldstraße 10|55758||1j1|yj|mo
+Appartment "Zur Scheune"|ap|||Hochwaldstraße 10|55758||1j3|yh|mo
+Ferienwohnung "Bei Schmidde"|ap|||Hochwaldstraße 15a|55758||1iu|y6|mo
+Ferienzimmer "Waldhof"|ap||||||1kh|y5|mo

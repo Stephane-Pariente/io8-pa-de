@@ -1,0 +1,34 @@
+@de_ilsenburg|51.7|10.5|de|Ilsenburg
+Vogelmühle|h||8|Vogelgesang 1|38871||18w|1co|o
+Berghotel Ilsenburg|h|||Suental 5|||1al|19b|o
+Ev. Zentrum Kloster Drübeck|h|||Klostergarten 6|38871||17c|1nr|o
+Gustav-Lücke-Stift|mh|||Am Birkholz 4|38871||13c|1so|o
+Landhaus Tonmühle|h|||Kutschweg 1a|38871||14r|1np|o
+Waldhotel|h|||Ilsetal 9|38871||15h|192|o
+Appartement touristique (nom non renseigné)|ap||||||1k3|19y|mo
+Appartement touristique (nom non renseigné)|ap|||Hengelbreite 20|38871||15z|1uu|mo
+Ates Hütte|ch|||Wienbergstraße 21|38871||1an|1be|mo
+Baumwipfel Resort Lug ins Land|ch|||Blaue-Stein-Straße 15a|38871||18r|1ba|mo
+Bergblick|ap|5|||||18a|1cw|mo
+Brocken-Chalet|ch|5||Mühlenstraße 19|38871||18o|1d9|mo
+C. Lambrecht - Chalet|ch|5||Mühlenstraße 19|38871||18m|1dd|mo
+Eggert-Alm|ap||||||195|1bu|mo
+Ferienhaus Kaps|ch|||Tänntalstraße 5|38871||14b|1ng|mo
+Ferienhaus Kaps|ch|||Drübecker Karrberg 12|38871||15m|1o9|mo
+Ferienhaus Nexö|ap|||Ilsetal 8|38871||15o|19o|mo
+Ferienhaus am Brocken|ap|||Ilsetal 17|38871||16u|1bu|mo
+Ferienhäuser Ilsestein|ch|||Ilsetal 8a|38871||15n|19l|mo
+Ferienhäuser am Brocken|ch||||||15x|1ap|mo
+Ferienhäuser am Brocken - Haus 1|ap|||Ilsetal 11a|38871||161|1ao|mo
+Ferienhäuser am Brocken - Haus 2|ap|||Ilsetal 11b|38871||160|1aq|mo
+Ferienhäuser am Brocken - Haus 3|ap|||Ilsetal 11c|38871||15z|1at|mo
+Ferienhäuser am Brocken - Haus 4|ap|||Ilsetal 11d|38871||15x|1au|mo
+Ferienhäuser am Brocken - Haus 5|ap|||Ilsetal 11e|38871||15v|1at|mo
+Ferienwohnung Buchbergstraße 52|ap||||||17p|1bf|mo
+Ferienwohnung Ruß|ap||||||160|1ut|mo
+Forsthaus am Brocken|ap|||Ilsetal 11|38871||15u|1am|mo
+Ilse- Chalet|ch|5||Mühlenstraße 19|38871||18m|1de|mo
+Jagd- Chalet|ch|5||Mühlenstraße 19|38871||18l|1dd|mo
+Schloss-Chalet|ch|5||Mühlenstraße 19|38871||18k|1dc|mo
+Schlossblick|ap|5|||||189|1cx|mo
+Sport-Chalet|ch|5||Mühlenstraße 19|38871||18n|1dd|mo

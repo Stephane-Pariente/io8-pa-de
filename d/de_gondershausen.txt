@@ -1,0 +1,5 @@
+@de_gondershausen|50.0|7.3|de|Gondershausen
+Schmausemühle|h||||56283||121|16w|o
+Schorfelder Hof|mh||||||14a|19k|o
+Ferienwohnungen bei Familie Mies|ap||||||10y|13b|mo
+Waldhaus am Baybachtal|ap||||||110|134|mo

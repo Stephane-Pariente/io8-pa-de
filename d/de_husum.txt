@@ -1,0 +1,35 @@
+@de_husum|52.4|8.9|de|Husum
+Hotel am Schloßpark|h|4|64|Hinter der Neustadt 74-86|25813||g2c|14a|o
+Altes Gymnasium|h|5|53|Süderstraße 2-10|25813||g0u|16r|o
+Osterkrug|h|3|53|Osterende 52-58|25813||g1f|18v|o
+Best Western Plus Theodor Storm Hotel|h|4|50|Neustadt 60-68|25813||g1j|14r|o
+Hotel Altes Zollamt|h||30|Kleikuhle 1-2|25813||g0g|147|o
+Hotel & Gasthaus Dreyer|h||8|Rehburger Straße 1|31632||19z|2pv|o
+Bett + Bike, Katrin Groeneveld|ah|||Richard-von-Hagn-Straße 29|25813||g4f|197|o
+DJH Jugendherberge Husum|ah|||Schobüller Straße 34|25813||g4f|12m|o
+Hotel Hinrichsen|h|||Süderstraße 35-43|25813||g10|17b|o
+Hotel Wohlert|h|||Rote Pforte|25813||g0v|16i|o
+Magisterhof|h||||||g8h|uv|o
+Nordsee-Jugendheim Delphin|ah|||Waldschulweg|25813||g9p|vu|o
+Thomas Hotel / SPA Lifestyle|h|||Zingel 7-9|25813||g0d|163|o
+myn utspann|h|||Schleswiger Chaussee 65|25813||g2v|1f1|o
+sleep tide|ah|||Neustadt 75|25813||g1r|14t|o
+Appartement touristique (nom non renseigné)|ap||2||||g2g|153|mo
+Anahita|ap|||Mönkeweg 3|25813||g12|19e|mo
+Appartement touristique (nom non renseigné)|ap||||||g3w|12w|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||g9p|vy|mo
+Bahr|ch||||||fzy|162|mo
+Chalet (nom non renseigné)|ch|||Fischergang 10|25813||g14|14p|mo
+Ferienhaus Ankerplatz No. 6|ch|||Osterende 65|25813||g1j|18p|mo
+Ferienhof Albrecht|ap||||||g5v|13o|mo
+Ferienwohnung Fam. Hinderkopf|ap||||||g40|12a|mo
+Ferienwohnung am Park|ap||||||g29|14o|mo
+Ferienwohnungen Hebbel|ap|||Hebbelstraße 19|25813||g26|18p|mo
+Hof Henningsen|ch||||||fqz|1sn|mo
+Landquartier|ap||||||g5v|1t7|mo
+Lodge am Oxenweg|ap|||Neustadt 107|25813||g23|14r|mo
+Meeresstrand|ap||||||g0j|151|mo
+Mönkevilla|ch|||Mönkeweg 10|25813||g19|196|mo
+Schipp-Landen|ch|||Nordseestraße 9|25813||g7z|up|mo
+Wasserturm|ap||||||g2e|14s|mo
+Waterkant|ap||||||g02|14v|mo

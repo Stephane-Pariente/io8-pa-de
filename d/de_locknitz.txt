@@ -1,0 +1,7 @@
+@de_locknitz|53.3|14.0|de|Löcknitz
+Gästezimmer Fam. Balleyer|mh||3|Abendstraße 17|17321||15y|1n0|o
+Dreblows Bettenhaus|mh||||||16x|1ku|o
+Gästezimmer am Burgturm|mh||||||16l|1kw|o
+Hotel „Haus am See“|h|||Am See 5a|17321||14z|1om|o
+Rout B104 - Pension Löcknitz|mh|||Chausseestraße 47|17321||16k|1po|o
+Schröders kleine Pension|mh||||||17z|1go|o

@@ -1,0 +1,3 @@
+@de_frontenhausen|0|0|de|Frontenhausen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Nebauer|h|||Vilsbiburger Str. 16|84160|||||1

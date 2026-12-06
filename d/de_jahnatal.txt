@@ -1,0 +1,4 @@
+@de_jahnatal|51.0|13.0|de|Jahnatal
+Zum Landstreicher|mh||10|Zur Feldscheune 2|||13s|1af|o
+Herberge Mattheshof|ah|||Auterwitz 13|04749||189|1ji|o
+Hotel zur Linde Ostrau|h|||Sachsenstraße 5|04749||1kn|162|o

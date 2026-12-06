@@ -1,0 +1,5 @@
+@de_sulzetal|51.9|11.4|de|Sülzetal
+Hotel-Pension Magdebuger Börde|mh|||Bahnhofstraße 39|39171||14w|1da|o
+Landhotel Schwarzer Adler|h|||Alte Dorfstraße 2|39171||136|1dd|o
+Pension Ilona|mh|||Halberstädter Straße 36|39171||149|10k|o
+Monteurwohnung Sülzetal|ap|||Kirchtor 27|39171||112|yn|mo

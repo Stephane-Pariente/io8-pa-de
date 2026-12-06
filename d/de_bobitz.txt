@@ -1,0 +1,6 @@
+@de_bobitz|53.6|11.1|de|Bobitz
+Gut Saunstorf|h|||Am Gutspark 1|23996||1oz|21w|o
+Gästehaus|h|||Am Gutspark 3|23996||1p0|224|o
+Ferien am Tressower See|ch|||Am Tressower See 1|23966||1w8|1os|mo
+Herrenhaus|ap||||||1j0|1gs|mo
+Schloss Tressow|ap||||||1tv|1qj|mo

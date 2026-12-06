@@ -1,0 +1,9 @@
+@de_geesthacht|53.3|10.2|de|Geesthacht
+Holsteiner Hof|h||30|Hechtholz 36|21502||118|1a0|o
+Achilleon III|h|||Elbuferstraße 72|21502||v6|1kh|o
+Dahlenburg|h||||||181|1p8|o
+Elbblick|h|||Elbuferstraße 102|21502||sh|1r1|o
+Fährhaus Ziehl|h|||Fährstieg 20|21502||zg|1cz|o
+Hausen|mh||||||118|1cy|o
+Hotel-Brasserie Lindenhof|h|||Johannes-Ritter-Straße 38|||zw|1dd|o
+Jugendherberge Geesthacht|ah|||Berliner Straße 117|21502||10s|1gd|o

@@ -1,0 +1,17 @@
+@de_hunfeld|50.5|9.5|de|Hünfeld
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Best Western Plus Konrad Zuse Hotel|h|4|100|Josefstraße 1|36088||1bw|22o|o
+Landgasthof Goldener Engel|mh||14|Raiffeisenstraße 9|36088||17a|289|o
+Landgasthof zum Wiesengrund|mh||14|Steinbacher Straße 7|36088||1ls|245|o
+Zum Hirsch|mh||5|Kallbachstraße 7|36088||192|18x|o
+Schützenhof|mh||4|Fuldaer Berg 3|36088||1bg|21h|o
+Gasthaus Möller|mh|||Auf dem Heilig 15|36088||1kd|2bk|o
+Hotel Rhönhof|h|||Forsthausstraße 20|36088||186|1eq|o
+Landgasthof Zum Stern|mh|||Biebergasse 2|36088||190|18m|o
+Landhotel Georgshof|h|||Forsthausstraße 9|36088||17y|1f8|o
+casa Daniela|mh|||Kreuzbergstraße 26|||19x|237|o
+Romantisch Übernachten|ch||2|Burghauner Straße 1|36088||1a8|1jy|mo
+Chalet (nom non renseigné)|ch||||||179|1pf|mo
+Ferienwohnung auf dem Land in Hünfeld/Molzbach|ap|||Kerbachstraße 14|36088||19y|2bc|mo
+Wiedelsbach Ferienwohnungen|ap||||||190|18j|mo
+Wohnmobilstellplatz Hessisches Kegelspiel|x|||Landerneau-Allee|36088||||m|1

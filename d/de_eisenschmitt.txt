@@ -1,0 +1,9 @@
+@de_eisenschmitt|49.9|6.5|de|Eisenschmitt
+Molitors Mühle|h|4|45|Eichelhütte 15|54533||121|1tx|o
+Eulenhof|h|3|18||||xx|1hr|o
+Ferienanlage Köhlerstuben|h|||Am Mönchforst 9|54533||13e|1om|o
+Gasthof-Pension Graf-Zils|h|||Himmerod 1|54534||zz|1z0|o
+Klosterherberge Himmerod|ah||||||zw|1z1|o
+Chalet (nom non renseigné)|ch||||||13b|1ol|mo
+Ferienwohnung Ykema-Reichert|ap|||Manderscheider Straße 16|54533||13w|1q1|mo
+Schloss Bergfeld|ap|||Haus Bergfeld 0|54533||16f|1nc|mo

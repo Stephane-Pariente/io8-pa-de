@@ -1,0 +1,6 @@
+@de_remptendorf|50.3|11.4|de|Remptendorf
+Ferienzimmer Heymer|mh||||||1rq|1yx|o
+Gaststätte und Pension Waldhaus|mh|||Karolinenfield 1|07368||1x0|24u|o
+Zur Goldenen Sonne|mh||||||1rm|1zy|o
+Karolinenhof|ap|||Karolinenfield 11|07368||1wy|23z|mo
+Landhaus Mühlenblick|ch|||84|07368||1ip|1ih|mo

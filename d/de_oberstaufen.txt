@@ -1,0 +1,77 @@
+@de_oberstaufen|47.3|9.8|de|Oberstaufen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Königshof Hotel Resort|h||104||||1wk|1p5|o
+Bayerischer Hof|h|4|75|Hochgratstraße 2|87534||1ye|1pp|o
+Haus Daheim|h||13|Kirchplatz|87534||1y7|1pe|o
+Am Rathaus|h|3|10|Schloßstraße 6|87534||1yg|1pe|o
+Gästehaus Anna Matt|mh||5|Am Gemsholz 10|87534||1r8|1pc|o
+Allgäuer Hof|h|||Kalzhofer Straße 19|87534||1zb|1qd|o
+Alpe Hüttenberg|mh||||||20v|229|o
+Alpenhof Garni|h||||||1yh|1r3|o
+Alpenrose|mh||||||1rq|1qc|o
+Berggasthof Falkenhütte|mh||||||1ge|1r2|o
+Berggasthof Oberstiegalpe|ah||||||1is|1ur|o
+Berghüs Schratt|h||||||1q7|1sz|o
+Concordia Vitalhotel & Spa|h|4|||||20f|1ox|o
+Dein Engel|h|||3|87534||22n|1pq|o
+Der Auszeithof|mh||||||20p|1v6|o
+Diana|h|4|||||1y4|1oi|o
+Ferienhof Hehle|mh||||||1va|1oy|o
+Gesundheitshotel Witzigmann|h|||Am Kühlen Grund 4|87534||1yo|1nz|o
+Gesundheitsresort & Spa Rosenalp.|h|||Am Lohacker 5|87534||1zq|1pk|o
+Gästehaus Christl Cranz|mh||||||1q6|1t7|o
+Gästehaus Staufen|mh|||Hochbühlstraße 4|87534||1zl|1qm|o
+Gästehaus Teufele|mh|||Am Schwedenkreuz 18|87534||1sj|1oh|o
+Haubers Gutshof|h|||Meerau 37|87534||22c|1t7|o
+Haubers Landhaus|h|||Meerau 34|87534||223|1ti|o
+Haus Bergmandl|mh||||||1sd|1q4|o
+Haus Brunelle|mh||||||1se|1py|o
+Haus Schneerose|mh||||||1sc|1q9|o
+Hotel Adler|h|4||Kirchplatz|87534|||||1
+Hotel Allgäu Sonne|h|5||Stießberg 1|87534||1xp|1n8||1
+Hotel Alpenkönig|h||||||1zn|1qq|o
+Hotel Bad Rain|h||||||1wu|1tp|o
+Hotel Hirsch|h|||Kalzhofer Straße 4|87534||1ys|1ps|o
+Hotel Hochbühl|h||||||1zu|1qc|o
+Hotel Johanneshof|h|4|||||233|1pg|o
+Hotel Landhaus Staufenblick|h||||||1zw|1p1|o
+Hotel Neudeck|h||||||1zq|1q3|o
+Hotel Schindelberg|h||||||1r9|1k9|o
+Hotel Tyrol|h|4||Am Kühlen Grund 1|87534||1yl|1o4|o
+Hotel zum Adler|h|4||Kirchplatz 6|87534||1yh|1pm|o
+Hubertushaus|ah||||||1gg|1kj|o
+Kronenhof|h||||||1zv|1py|o
+Kuhrhotel Bavaria|h||||||20h|1p8|o
+Kur- & Sporthotel Interest|h||||||1zl|1py|o
+Königshof Health & View Oberstaufen|h|||Weißachstraße 10|87534||1xg|1pm|o
+Mühlenhof Kur und Landhotel|h||||||1w6|1pe|o
+Parkhotel Oberstaufen|h||||||1zq|1oj|o
+Pension Sabine|mh|||46|87534||1zj|2de|o
+Pension Schihütte|mh|||Am Seelesgraben 2|87534||1yu|1pl|o
+Pension Zinth|mh||||||1qy|1kc|o
+Platzhirsch|h|||Kapfweg 7|87534||1yr|1o8|o
+Schrotkurheim und Gästehaus|h||||||24f|1q2|o
+Schrotkurhotel Alphorn|h|||Bürgermeister-Wucherer-Straße 16|87534||1za|1qw|o
+Schullandheim Adler|ah|||Salzstraße 37|87534||1zs|2ag|o
+Sonnenbühl|h||||||1zr|1pc|o
+Starennest|h||||||1qw|1k9|o
+Trail Hotel|h|||Bürgermeister-Hertlein-Str. 1|87534||205|1p4|o
+Wohlfühlparadies Wörner|mh||||||212|1oy|o
+evviva aktiv & tagungshotel|h|4|||||20a|1rw|o
+Fewo Löwenzahn|ap||3|Salzstraße 35|87534||1zu|2a9|mo
+FeWo Helga|x||1|Unterdorf 20|87534||||m|1
+Allgäuer Kräuteralm|x|||Bgm.-Wucherer-Str. 15|87534||1z8|1r2|m|1
+Chalet (nom non renseigné)|ch|||1|87534||20f|1xh|mo
+Dietenheimer Hütte|ch||||||1wf|1yg|mo
+Ferienhof Fink|ap||||||1xv|26z|mo
+Ferienhof Hagspiel|ap||||||1n6|1gl|mo
+Ferienhof Heinle|ap||||||1ya|289|mo
+Ferienhof Höß|ap||||||1xq|260|mo
+Ferienwohnung Fink|ap||||||215|1ue|mo
+Ferienwohnung Sabrina|ap||||||1zl|1qa|mo
+Ferienwohnung im Haus Alpensonne|ap||||||204|1pd|mo
+Grimmhof|ap|3|||||1xs|24p|mo
+Gästehaus Kennerknecht|ap||||||1y4|27t|mo
+Gästehaus Marie-Luise|ap|||Sennereiweg 2|87534||1vz|1p4|mo
+Naturfreundehaus Schönblick|ch||||||1x6|299|mo
+Söflinger Hütte|ch||||||1tu|26w|mo

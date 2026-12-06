@@ -1,0 +1,40 @@
+@de_feldberg|47.7|7.9|de|Feldberg
+Haus Feldberg-Falkau|h||48|Schuppenhörnlestraße 74|79868||1by|1q6|o
+Auerhahn|h|||Grafenmattweg 1|79868||170|zs|o
+BURG Hotel Feldberg/Schwarzwald|h|||Grafenmattweg 2|||178|zi|o
+Boutique Hotel Kokoschinski|h|||August-Euler-Platz 1|79868||17c|109|o
+Burg Hotel Feldberg|h|||Grafenmattweg 2|79868||178|zi|o
+Café Waldvogel|mh|||Köpfleweg 25|79868||180|12i|o
+Emmendinger Hütte|ah|||Grafenmattweg 3|79868||16i|zj|o
+Feldberger Hof|h|4||Dr.-Pilet-Spur 1|79868||18i|120|o
+Freizeit- und Bildungszentrum Altglashütten|mh|||Am Sommerberg 26|79868||16w|1l8|o
+Gasthof Pension Bierhäusle|mh|||Ortsstraße 22|79868||1a7|1pk|o
+Grüner Baum|h|||Bärhaldenweg 2|79868||17a|1g9|o
+Haus Köpflematte|mh|||Köpfleweg 23|79868||17y|12l|o
+Hebelhof|ah|||Passhöhe 14|79868||17m|zg|o
+Hotel Höhengasthof Grüner Baum|ch||||||17a|1g8|o
+Hotel Peterle|h|||Schuppenhörnlestraße 18|79868||197|1oe|o
+Hotel Restaurant Fuchshof|h|||Am Fuchshof 1|79868||1d2|1td|o
+Hotel Schlehdorn|h|||Am Sommerberg 1|79868||17f|1m5|o
+Hotel-Pension Kräutle|h|||Brünneleweg 1|79868||17h|1g4|o
+Landhotel Sonneck|h|||Schwarzenbachweg 5|79868||17a|1mp|o
+Leistungszentrum Herzogenhorn|ah|||Dr.-Fredy-Stober-Straße 7|79868||141|x3|o
+Naturfreundehaus Feldberg|ah|||Baldenweger Buck 28|79868||1eh|wa|o
+Opelhaus|ah|||Dr.-Pilet-Spur 19|||190|125|o
+Pension Gemsennest|h|||Haslachstraße 8|79868||1b7|1rm|o
+Pension Restaurant Waldblick|mh|||Haslachstraße 14|79868||1ca|1tt|o
+Pension Singler|mh|||Brünneleweg 4|79868||17h|1gb|o
+Residenz Grafenmatt|h|||Passhöhe 13|79868||17d|zn|o
+Schwarzenbach Apartmenthaus|h|||Edwin-Vogt-Weg 6|79868||16w|1lp|o
+Schwarzwälder Hof|h|||Windgfällstraße 4|79868||17a|1nc|o
+Waldeck|h|3||Windgfällstraße 19|79868||17g|1nz|o
+Ferienhaus Beckmann "Am Wäldle"|ch|||Apostelweg 2|79868||1by|1qj|mo
+Hôtel (nom non renseigné)|h|||Schuppenhörnlestraße 20|79868||198|1oc|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17h|1gd|mo
+Mühle|ch|||Raimartihofweg 6|79868||1bq|12q|mo
+Posthäusle Bildungs- und Freizeithaus|ch|||Köpfleweg 14|79868||17v|139|mo
+Raimartihof|ap|||Raimartihofweg 12|79868||1c1|135|mo
+Rufenhütte|ch||||||1ep|14w|mo
+Räuberhütte|ch|||Raimartihofweg 8|79868||1bq|12u|mo
+Schlehdorn's Berghaus|ch|4||Bergweg 6|79868||179|1lz|mo
+Sägerhäusle|ch|||Raimartihofweg 10|79868||1bs|12s|mo

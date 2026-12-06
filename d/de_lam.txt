@@ -1,0 +1,107 @@
+@de_lam|48.4|7.7|de|Lam
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel zur Post|h|3|15|Marktplatz 6|93462||mvp|12v0|o
+Appartements Pension Hammerschmied|pe|||Riederbergstraße 2|93462||63g|15ak||1
+Bayerische Gastwirtschaft Dimpfl-Stadl|pe|||Marktplatz 4|93462|||||1
+Der Glaserhof|h|||Bahnhofstraße 2|93462|||||1
+Ferienhaus Josef|pe|||Lambacher Straße 8|93462|||||1
+Ferienhof Kastlmühle|mh|||Kastlmühler Straße 9|||652|15bo|o
+Ferienhof Pfeffer|pe|||Hinterfrahels 11|93462|||||1
+Ferienhof Pritzl|pe|||Frahelser Straße 11|93462|||||1
+Gasthof Appartementhaus Söll`n|pe|||Neukirchener Straße 1+2|93462|||||1
+Gasthof Metzgerei Stöberl|pe|||Rosengasse 4|93462|||||1
+Gasthof Pension Kernmühle|mh||||||1gc|18yt|o
+Gasthof Stöberl|h|3||Rosengasse 4|93462||65j|15af|o
+Haus Bayerischer Wald|h|||1|93462||6av|15ei|o
+Hoidaberger|pe|||Arberstraße 5|93462|||||1
+Hostello Lam|ah|||Jugendherbergsweg 1|93462||67b|15ah|o
+Hotel "Das Bayerwald"|h|||Arberstraße 73|93462||64h|15be||1
+Hotel Pension Bräukeller|pe|||Marktplatz 16|93462||65i|15a0||1
+Hotel Sonnbichl|h|||Lambacher Straße 31|93462||67d|159y||1
+Hotel Sonnenhof|h|||Himmelreich 13|93462||675|15cv|o
+Hotel Sonnenhof ****S|h|||Himmelreich 13|93462|||||1
+Hotel Sonnenhof Lam|h|||Himmelreich 13|93462|||||1
+Huisl´s Wohlfühlhof|pe|||Postwirtweg 12|93462|||||1
+Kolping Haus Bayerischer Wald|h|||Lambach 1|93462|||||1
+Kuchler|mh|||Osserstraße 62|93462||66g|15fl|o
+LANDGASTHOF Postwirt|pe|||Postwirtweg 10|93462|||||1
+Mühlbauer Sissi|pe|||Arberstraße 56|93462|||||1
+Pension Frisch/ Miethaner|pe|||Kirchenbucklweg 1|93462|||||1
+Pension Hubertus|pe|||Siedlerweg 3|93462|||||1
+Pension Mühlbauer|mh|||Arberstraße 56|93462||64u|15b7|o
+Schrötter|mh|||Arberstraße 39|||659|15av|o
+Steilhof|pe|||Arberstraße 11|93462|||||1
+Urlaub auf dem Bauernhof|pe|||Himmelreich 4|93462|||||1
+Urlaub auf dem Bauernhof - Ginglmühle|pe|||Ginglmühle 1|93462|||||1
+Wander & Aktivhotel Rösslwirt – WALD. GENUSS. HEIMAT|h|||Engelshütter Str. 1|93462|||||1
+Zum Hirschen|h|||Bahnhofstraße 2|93462||63z|15as|o
+Zum Kirchenwirt|pe|||Marktplatz 14|93462||1hs|1954||1
+zeitlang by Rösslwirt|h|||Arberstraße 3|93462||65z|159u||1
+Haus Sonnenschein|ap||19|Kastlmühlerstraße 2|93462||39m|1avi|mo
+Altmann Herbert und Steffi|ap|||Siedlerweg 2|93462||||m|1
+Am Birkenwald|ap|||Alte Frahelser Straße 12|93462||||m|1
+Am Kolbichtenhang|ap|5||Am Kolbichtenhang 6|93462||66u|15au|m|1
+Am Postgarten|ap|||Am Postgarten 10|93462||||m|1
+Apartmenthaus Fürstenzeche|ap|||Zechenstraße 13|93462||||m|1
+Appartement Ultra Blick|ap|||Schulweg 11|93462||||m|1
+Appartement-Gästehaus Florian|ap|||Lambacher Straße 4-6|93462||||m|1
+Appartementhaus Moos|ap|||Im Moos 11|93462||65g|15b5|m|1
+Appartementhaus Moos-Bäu|ap|||Lohberger Straße 8|93462||||m|1
+Appartementhaus im Himmelreich|ap|||Himmelreich 13a|93462||||m|1
+Appartements im Himmelreich - Himmlische Ferien|ap|||Himmelreich 13a|93462||||m|1
+BayVista|ap|||Alte Frahelser Straße 2|93462||651|1546|mo
+Bergmann, Erika|ap|||Himmelreich 12|93462||||m|1
+Blaslhöhe, Kaffeehaus|ap|||Oberschmelz 1|93462||||m|1
+Brandl Rita|ap|||Zechenstraße 1a+c|93462||||m|1
+Dahoam am Osser|ap|||Am Hang 12|93462||||m|1
+Ferienhaus "Fanny"|ap|||Unterrain 11|93462||||m|1
+Ferienhaus Frahels|ap|||Untere Bergstraße 8|93462||||m|1
+Ferienhaus Heidi|ap|||Hochrain 21|93462||5eu|tw|m|1
+Ferienhaus Rösslwirt|ap|||Lambacher Straße 3|93462||669|15a1|mo
+Ferienwohnung Apollo|ap|||Riederbergstraße 3|93462||||m|1
+Ferienwohnung Arberblick|ap|||Am Kolbichtenhang 1|93462||||m|1
+Ferienwohnung Bauer|ap|||Daxenhöhe 10|93462||||m|1
+Ferienwohnung Bayerwaldblick / Gästehaus Klingseisen|ap|||Lambacher Straße 2|93462||||m|1
+Ferienwohnung Berger|ap|||Neukirchener Straße 21|93462||||m|1
+Ferienwohnung Eifler|ap|||Wiesenweg 3|93462||||m|1
+Ferienwohnung Familie Filges|ap||||||mw0|12vl|mo
+Ferienwohnung Frisch|ap|||Lohberger Straße 6|93462||||m|1
+Ferienwohnung Goldfasan|ap|||Untere Bergstr. 11|93462||||m|1
+Ferienwohnung Koller|ap|||Drahtweg 8|93462||||m|1
+Ferienwohnung Privatvermieter Irlmühle|x|||Irlmühle 20|93462||||m|1
+Ferienwohnung Sabolowitsch|ap|||Himmelreich 13a|93462||||m|1
+Ferienwohnung Traummichel|ap|||Ginglmühler Weg 5|93462||||m|1
+Ferienwohnung Zitzl Maria|ap|||Neukirchener Straße 9|93462||||m|1
+Ferienwohnungen Knaus|ap|||Bergkirchlweg 19|93462||||m|1
+Ferienwohnungen Meindl|ap|||Lambacher Straße 17|93462||||m|1
+Ferienwohnungen Riedel Marion|ap|||Gaberlsägstraße 38|93462||||m|1
+Ferienwohnungen Schmid Christa|ap|||Bergkirchlweg 15|93462||||m|1
+Ferienwohnungen im Himmelreich|ap|||Himmelreich 17|93462||||m|1
+Ferienwohnungen-Riedl|ap|||Rupert-Zach-Weg 11|93462||fd9|r58|m|1
+Franz, Waltraud|ap|||Schwarzeckstraße 11|93462||||m|1
+Ginglmühle|ap|||1|93462||64m|157v|mo
+Gästehaus Josefine|ap|||Osserstraße 34|93462||||m|1
+Gästehaus Klingseisen|ap|||Lambacher Straße 2|93462||666|15a4|mo
+Gästehaus Kuchler|x|||Osserstraße 60|93462||||m|1
+Gästehaus Schmalzreich|ap|||Sonnenweg 7|93462||||m|1
+Gästehaus u. Ferienwohnung Huber Anni|x|||Gaberlsägstraße 23|93462||||m|1
+Haus Sonnenblick|ap|||Im Moos 23|93462||||m|1
+Haus Sonnenhang|ap|||Rupert-Zach-Weg 17|93462||||m|1
+Himmelreich-Chalet Fichtenhaus|ch|||Himmelreich 1|93462||66s|15dp|mo
+Himmelreich-Chalet Tannenhaus|ch|||Himmelreich 1|93462||66r|15dr|mo
+Koller Josef und Erna|ap|||Neukirchener Straße 11|93462||||m|1
+Kopp Annemarie|ap|||Hochrain 19|93462||||m|1
+LANDGASTHOF Postwirt - FeWo|ap|||Postwirtweg 10|93462||||m|1
+Reindl Peter|ap|||Irlmühle 9|93462||||m|1
+Schlosser-Haus|ch||||93462||653|15ay|mo
+Schlosserhaus Lam|ap|||Arberstraße 44|93462||||m|1
+Schmalzreich Andrea|ap|||Bergkirchlweg 18|93462||||m|1
+Schmalzreich Silvia|ap|||Bergkirchlweg 26|93462||||m|1
+Schmid Josef|ap|||Oberschmelz 4a|93462||||m|1
+Schnecknhaisl|ap|||Waldweg 3|93462||||m|1
+Sixt Martina|ap|||Bahnhofstraße 1|93462||||m|1
+Winter Sonja|ap|||Birkenweg 4|93462||||m|1
+Wohnung Wiesengrün - Osserblick|ap|||Rupert-Zach-Weg 25|93462||||m|1
+Woidhaisl|ap|||Neukirchenerstrasse 16|93462||||m|1
+Zum Veitbauern|ap|||Hinteröd 1|93462||||m|1
+Zum Ödbauern|ap|||Vorderöd 1|93462||||m|1

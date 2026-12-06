@@ -1,0 +1,5 @@
+@de_auwbeiprum|50.1|6.1|de|Auw bei Prüm
+Gasthaus Backes|mh|||Bleialfer Straße 2|54597||1jt|1tx|o
+Zum Kühlen Grunde|mh|||Hauptstraße 6|54597||1f2|1zp|o
+Chalet (nom non renseigné)|ch||||||10k|1oi|mo
+Eifelhaus Rosie|ch||||||1a7|1hj|mo

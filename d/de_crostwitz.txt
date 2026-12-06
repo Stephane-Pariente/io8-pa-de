@@ -1,0 +1,3 @@
+@de_crostwitz|51.1|14.1|de|Crostwitz
+Pilgerherberge|mh||2|Hornigstraße 24|01920||12f|146|o
+Gaststätte und Pension "Erbgericht"|mh|||Hornigstraße 27|01920||12g|13j|o

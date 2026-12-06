@@ -1,0 +1,5 @@
+@de_sendenhorst|51.7|7.7|de|Sendenhorst
+Landhotel Bartmann|h||24||||z0|yq|o
+Hotel Zurmühlen|h||||||13v|11n|o
+Hotel-Gasthaus Waldmutter|h|||Hardt 6|48324||11l|17p|o
+Jugendgästehaus Himmelreich|mh||||||11h|x6|o

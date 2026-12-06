@@ -1,0 +1,12 @@
+@de_wemding|48.7|10.5|de|Wemding
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Akzenthotel Restaurant Kino Meerfräulein|h|3||Wallfahrtstraße|86650|||||1
+Cafe Fuchs|h||||||1c1|1ps|o
+Gasthof zur Krone|h||||||1ck|1qa|o
+Hotel Birkhahn|h||||||1c4|1po|o
+Hotel ZUR WALLFAHRT|h||||||1dt|1l5|o
+Landhotel Weißer Hahn|h||||||1cw|1q6|o
+Meerfräulein|h||||||1cp|1py|o
+Pilgerheim|h||||||1dw|1lc|o
+Seebauer-Hotel Gut Wildbad|h|2||Zum Wildbad 2|86650||19p|1ig|o
+Ferienwohnung Zum Dondl|ap|||Ringstraße 6|86650||||m|1

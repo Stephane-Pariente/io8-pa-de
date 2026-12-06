@@ -1,0 +1,4 @@
+@de_alkersum|54.5|8.3|de|Alkersum
+Hotel Landliebe|h|||Nieblumweg 26|25938||1jf|1j2|o
+Nickelsenhof|ap||||||1j2|1iz|mo
+Skriivers Hüüs|ch|||Schmalstieg 1b|25938||1m2|1md|mo

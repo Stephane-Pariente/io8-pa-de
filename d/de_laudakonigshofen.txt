@@ -1,0 +1,14 @@
+@de_laudakonigshofen|49.4|9.5|de|Lauda-Königshofen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ratskeller|h||11|Josef-Schmitt-Straße 17|97922||1ag|1l2|o
+Adler|h|||Weinstraße 24|97922||14t|1kh|o
+Engel Gästehaus|mh|||Amalienstraße 7|97922||14l|1s6|o
+Gasthaus zur Rose|mh|||Turmbergstraße 9|97922||14l|1sz|o
+Gasthof Goldener Stern|h|||Pfarrstraße 23|97922||1bp|1k8|o
+Gästehaus Bairle|mh|||Dekan-Schork-Straße 18|97922||155|1ul|o
+Landhaus Herdt|h|||Hauptstraße 68|97922||146|1sl|o
+Pension Georgsmühle|mh|||Balbachtalstraße 1|97922||12h|26v|o
+Sleep and Go Motel|mo|||Bürgermeister-Kolb-Straße 14|97922||ze|1wv|o
+Weinherberge Rebgut|h|||Rebgutstraße 80|97922||1at|1gn|o
+Zum Lamm|mh|||St.-Josef-Straße 32|97922||1a0|1ri|o
+Freundliches Gästehaus - Lichtblick|ap|||Bienenstraße 5|97922||||m|1

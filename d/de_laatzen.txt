@@ -1,0 +1,20 @@
+@de_laatzen|52.1|9.6|de|Laatzen
+H4 Hotel Hannover Messe|h||221|Würzburger Straße 21|30880||1mb|1m5|o
+Adriatic|h||||||1o6|1ic|o
+Alt Oesselse|h|||Dorfbrunnenstraße 5|30880||1ec|26o|o
+B&B Hotel|h|||Magdeburger Straße 4|30880||1iq|1q0|o
+Expotel Hannover|h||||||1p5|1hj|o
+Gästehaus Hahne|h|||Rethener Kirchweg 7|||1ix|1li|o
+Haus Apportin|h|||Hildesheimer Straße 144|30880||1m1|1iz|o
+Hotel Am Kamp|h|3||Am Kamp 12|30880||1jt|1l4|o
+Hotel Aparthaus-Select|mh||||||1oj|1km|o
+Hotel Bouzid Eventhouse|h||||||1hd|1qg|o
+Hotel Haase|h|3||Am Thie 4|30880||1jr|1k1|o
+Hotel-Restaurant Erbenholz|h|||Peiner Straße 100|30880||1hm|1tc|o
+Inos Taverne|h||||||1ko|1k5|o
+Near By|h|3||Würzburger Straße 17|30880||1m4|1lp|o
+Opal|h|||Kronsbergstraße 53|30880||1oj|1kj|o
+Ramada by Wyndham|h|||Karlsruher Straße 8a|30880||1p7|1ih|o
+Rethener Hof|h|||Hildesheimer Straße 347|30880||1fp|1pf|o
+[Bee]Village Messehotel|h|||Münchener Straße 1a|30880||1ol|1hl|o
+midoma|h||||||1ol|1im|o

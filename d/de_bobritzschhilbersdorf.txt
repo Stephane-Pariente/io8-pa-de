@@ -1,0 +1,11 @@
+@de_bobritzschhilbersdorf|50.7|13.2|de|Bobritzsch-Hilbersdorf
+Dreiseithof Sohra|mh||4|Ortsstraße 28|09627||1fo|25p|o
+Imbiss Boxenstopp|mh||||||1tp|1oo|o
+Kinder & Jugendcamp Naundorf|ah||||||1s9|1td|o
+Kutscherstube|mh|||Am Bahnhof 10|09627||1ju|1ur|o
+Pension Erbhof|h|||Alte Hauptstraße 54|09627||1mf|1k9|o
+Weidegut Colmnitz|mh|||Tännichtweg 12|01774||1p4|23r|o
+Zum Rosental|mh|||Dresdner Straße 2|09627||1u5|1o8|o
+bei Zwillings|h||||||1mi|1hj|o
+Ferienwohnung Familie Wischott|ap|4|||||1ii|1s6|mo
+Ferienwohnung Heilmann|ap||||||22s|1oo|mo

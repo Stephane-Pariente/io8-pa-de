@@ -1,0 +1,12 @@
+@de_boizenburgelbe|53.2|10.6|de|Boizenburg/Elbe
+Pension am Schäferbrink|mh||5|Schäferbrink 16|19258||1dt|y2|o
+Boizenburger Hof|h|||Bahnhofstraße 42|19258||1cw|15m|o
+Jagdschlösschen Schwartow|h||||||1ir|146|o
+Pension XL|mh|||Lauenburger Postweg 2a|19258||1di|vj|o
+Pension am Hafen|mh|||Hamburger Straße 13|19258||1d9|wa|o
+Stadt Boizenburg|h|||Vor dem Mühlentor 14|19258||1cz|wt|o
+Waldhotel Boizenburg|h||||||1hq|132|o
+Apartment "Sudewiesen"|ap|||An der Sude 2|19258||18t|124|mo
+Ferienhaus am Wall|ch|||Große Wallstraße 27|19258||1cw|y0|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1av|16l|mo
+Zum Biberbau|ap||||||1bp|yc|mo

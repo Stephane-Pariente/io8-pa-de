@@ -1,0 +1,8 @@
+@de_weiding|49.3|12.4|de|Weiding
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienhaus Maier|pe|||Birkenweg 23|92557||1fp|1cm||1
+Gasthof zur Post Weiding|pe|||Hauptstraße 24|92557|||||1
+Gästehaus Dirscherl|pe|||Preißhof 5|92557|||||1
+Zilks Landgasthof Zum Frauenstein|pe|||Hauptstraße 8|92557|||||1
+Ferienhaus Schlamminger|ap|||Reisacherbergweg 3|93495||||m|1
+Ferienwohnung Lex|ap|||Blumhofstraße 7|93495||||m|1

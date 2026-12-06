@@ -1,0 +1,15 @@
+@de_lichtenberg|50.2|11.5|de|Lichtenberg
+Gästehaus Förster|mh||3||||17d|1ez|o
+Burghotel|h|||Schloßberg 1|95192||1f8|1dl|o
+Gasthof und Pension Blechschmiedenhammer|mh|||2|95192||1hy|1gn|o
+Gästehaus "Bei Emmi"|mh||||||1f4|1cz|o
+Gästehaus Schmidt|mh|||Quellensteinweg 6|95192||1e1|1bt|o
+Haus Mathilde|mh|||Sportplatzweg 7|95192||1e0|1co|o
+Ferienbungalow|ch|||Ferienpark 84|95192||1by|1dl|mo
+Ferienhaus Seyer|ch|||Ferienpark 136|95192||1bo|1e4|mo
+Ferienhaus Spitzhaus|ch|||Ferienpark 93|95192||1bv|1ds|mo
+Ferienwohnung Burgblick|ap|||Gartenstraße 27|95192||1fp|1bo|mo
+Ferienwohnung Helga Bayreuther|ap|||Gartenstraße 18|95192||1fp|1bu|mo
+Ferienwohnungen & Gästehaus am Burgberg|ap|||Hohlweg 1|95192||1fm|1d3|mo
+Haus Lerchennest|ap||||||1eb|1av|mo
+Maison d'hôtes (nom non renseigné)|mh||||||179|1i2|mo

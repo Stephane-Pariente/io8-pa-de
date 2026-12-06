@@ -1,0 +1,32 @@
+@de_steinbachhallenberg|50.5|10.4|de|Steinbach-Hallenberg
+Gasthaus Zum Rennsteig|mh|||Rotteroder Hauptstraße 1|98587||1ms|16s|o
+Gasthof Café Kanzlersgrund|ah||||||1hf|1xw|o
+Grünes Herz|ah||||||1nd|1hs|o
+Landpension "Stilletal"|mh||||||1fv|102|o
+Lindenhof|mh|||Erbstal 14|98587||1j6|1bh|o
+Waldgasthof "Am Köpfchen"|mh|||Am Köpfchen 1|98587||1mi|19u|o
+Waldgasthof „Ski- und Wanderhütte“|mh|||Am Hermannsberg 1|98587||1m9|1na|o
+Chalet (nom non renseigné)|ch||||||1g9|1ui|mo
+Ferienhaus "Am Hellenberg"|ch||||||1of|1lj|mo
+Ferienhaus "Auf der Möst"|ch||||||1nm|1nm|mo
+Ferienhaus "Chalet-Rennsteig"|ch||||||1mm|1og|mo
+Ferienhaus "Finnhütte am Hermannsberg"|ch||||||1lk|1p2|mo
+Ferienhaus "Hütte am Hermannsberg"|ch||||||1me|1nu|mo
+Ferienhaus "Rennsteig"|ch||||||1ny|1nk|mo
+Ferienhaus "Saueracker"|ch||||||1nl|1n7|mo
+Ferienhaus Apostelblick|ch||||||1ls|1nr|mo
+Ferienhaus Bergwiese|ch|||Über den Gärten 21a|98587||1n8|16g|mo
+Ferienhaus Wagner|ch|3|||||1cw|1if|mo
+Ferienwohnung "Am Sattelberg"|ap||||||1cs|1j6|mo
+Ferienwohnung "An der Liede"|ap|4|||||1de|1i0|mo
+Ferienwohnung "Bauroth"|ap||||||1ob|1ln|mo
+Ferienwohnung "Frühwirth"|ap||||||1ll|1pj|mo
+Ferienwohnung "Gießler"|ap||||||1ng|1na|mo
+Ferienwohnung "Haus Hubertushof"|ap||||||1mr|1nw|mo
+Ferienwohnung "Haus Tilly"|ap||||||1nu|1mo|mo
+Ferienwohnung "Haus am Waldesrand"|ap||||||1o8|1oq|mo
+Ferienwohnung "Scheerschmidt"|ap||||||1nv|1mm|mo
+Ferienwohnung "Zum Rennsteig"|ap||||||1nj|1nb|mo
+Ferienwohnungen Apostelblick|ap||||||1li|1pn|mo
+Forsthaus Kanzlersgrund|ap|||Forsthaus Kanzlersgrund 2|98587||1jr|1qv|mo
+Haus Waldberg|ch|||Stahlhammer 6|98587||1ni|1ep|mo

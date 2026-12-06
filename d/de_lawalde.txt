@@ -1,0 +1,6 @@
+@de_lawalde|50.9|14.4|de|Lawalde
+Gasthof "Kretscham Lawalde"|mh||25|Löbauer Straße 5|02708||1dt|1kn|o
+Ferienwohnung Christian Proft|ap|||Dorfstraße 17|02708||1eb|1ci|mo
+Ferienwohnung Cornelia Proft|ap|||Rosenstraße 4|02708||1d8|1ky|mo
+Ferienwohnung Ehrhart Bär|ap|||Bergstraße 9b|02708||1lu|1fr|mo
+Ferienwohnung Helga Kern|ap|||Schönbacher Straße 47|02708||1bt|1he|mo

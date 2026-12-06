@@ -1,0 +1,8 @@
+@de_wegscheid|48.5|13.6|de|Wegscheid
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof zum Bayrischen Wald|h||||||s3|1g2|o
+Landhotel Rosenberger|h|||Mitterweg 11|94110||rt|1hk|o
+Rathberger Hof|h|||8a|94110||14u|13n|o
+Wellnesshotel Reischlhof|h|4||Sperlbrunn 7|94110||18l|15k|o
+Ferienhof Stemp|ap|||Meßnerschlägerweide 2a|94110||||m|1
+Gasthaus Kneidinger|ap|||Hochwinkl 10|94110||||m|1

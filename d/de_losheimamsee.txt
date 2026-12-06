@@ -1,0 +1,11 @@
+@de_losheimamsee|49.3|6.5|de|Losheim am See
+Forellenhof|h|||Waldhölzbacher Straße 20|66679||1xt|20l|o
+Gasthof Alter Markt|h|||Merziger Straße 6|66679||1ls|1vq|o
+Hochwälder Wohlfühlhotel|h|||Zum Stausee 192|66679||1p3|1ut|o
+Hotel Hubertushof|h|||Hochwaldstraße 56|66679||1ms|1wk|o
+Pension Jagdhaus Leineweber|h|||Hohe Tannen 20|66679||1x1|1rb|o
+Seehotel Losheim|h|||Zum Stausee 202|66679||1pk|1uc|o
+Bei der alten Hacienda|ap|||Provinzialstraße 1|66679||1d7|1j1|mo
+Chalet (nom non renseigné)|ch|||Kurstraße 5|66679||1y6|20z|mo
+Draußen am See|ap|||Zum Stausee 61|||1o6|1wc|mo
+Hôtel (nom non renseigné)|h||||||1w6|1sl|mo

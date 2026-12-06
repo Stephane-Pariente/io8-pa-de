@@ -1,0 +1,8 @@
+@de_rattelsdorf|49.9|10.7|de|Rattelsdorf
+Goldener Stern|mh|||Bromberg 15|96179||x0|1fs|o
+Mühlenboote|ah|||An der Itz 11a|96179||x6|1fm|o
+Pilgerherberge & Gästehaus Edeltraud|mh||||||vk|24w|o
+Ferienwohnung Nestmann|ap||3|Radolfstraße 2|96179||uy|1fk|mo
+Chalet (nom non renseigné)|ch|5||Kellerweg 17|96179||ug|1lw|mo
+Maintalhof Ferienwohnungen|ap|||Bamberger Straße 42|96179||tg|1g3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||w9|1fo|mo

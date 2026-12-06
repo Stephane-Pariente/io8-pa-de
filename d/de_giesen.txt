@@ -1,0 +1,10 @@
+@de_giesen|52.0|9.7|de|Giesen
+Bed and Breakfast Giesen|mh||3|Bernwardstraße 18|31180||1ip|1ku|o
+Hotel Ernst|h|||Godehardstraße 2|31180||1m9|1lw|o
+Mama Mia|h|||Hildesheimer Straße 1|31180||1q5|1gq|o
+Messeblick|h|||Siemensstraße 30|31180||1o5|1fp|o
+Messehotel Veronica|h|||Liebigstraße 33|31180||1nr|1fq|o
+Parkhotel Ahrbergen|h|||Liebigstraße 35|31180||1nu|1fe|o
+Pension 77neunzigtausend|mh|||Andreasstraße 12|31180||1jd|1oj|o
+Zum Dorfkrug|h|||Hannoversche Straße 38|31180||1hz|1pk|o
+Hôtel (nom non renseigné)|h|||Liebigstraße 36|31180||1o1|1fc|mo

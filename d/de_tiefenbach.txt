@@ -1,0 +1,6 @@
+@de_tiefenbach|48.4|7.4|de|Tiefenbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Toepperhof|h|||Kirchstraße 4|55471||bvk|142|o
+LA vie Hotel|h|||Hauptstraße 49|84184||s9|109t|o
+Tiefenbacher Hof|h|3||Hauptstraße 14|55471||bud|12q|o
+Ferienwohnung Ast|ap|||Im Mohrfeld 31|84184||||m|1

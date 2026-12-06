@@ -1,0 +1,4 @@
+@de_rattiszell|0|0|de|Rattiszell
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienhaus Bergschlösschen|ap|||Neundlinger Weg 3|94372||||m|1
+PIGA-Ferienwohnung|ap|||Kirchenberg 4|94372||||m|1

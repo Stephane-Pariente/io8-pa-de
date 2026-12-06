@@ -1,0 +1,152 @@
+@de_wernigerode|51.6|10.5|de|Wernigerode
+HKK Hotel Wernigerode|h|4|258|Pfarrstraße 41|38855||1to|27a|o
+Hotel & Restaurant "Weißer Hirsch"|h|4|61|Marktplatz 5|38855||1sx|270|o
+Altwernigeröder Apparthotel|h|3|55|Marktstraße 14|38855||1sf|279|o
+Regiohotel Am Brocken Schierke|h||30|Hermann-Löns-Weg 1|38879||1a2|182|o
+Hotel Harz|h||13||||1t8|279|o
+Schierker Waldperle|h||11|Barenberg 7|38879||18v|1a8|o
+Pension Asiahaus|mh||7|Brockenstraße 17|38879||19x|17e|o
+Ferienwohnungen Altstadtherz|mh|3|3|Oberengengasse 12|38855||1sk|27n|o
+Alt Wernigeroeder Hof|h|||Pfarrstraße 50b|38855||1tt|27f|o
+Alte Apotheke Wernigerode|mh|||Nöschenröder Straße 74|38855||1rz|28x|o
+Alte Waldmühle|h|||Mühlental 118|38855||1no|2f7|o
+Altora|h|3|||||1u2|27j|o
+Altstadt Pension Orchidee|mh|||Grüne Straße 48|||1tz|289|o
+Am Nicolaiplatz|mh|||Breite Straße 17|||1t5|27o|o
+Anno 1910 Boutique Hotel|h|||Marktstraße 20|38855||1se|27f|o
+Apart Hotel Wernigerode|h|||Breite Straße 48|||1t7|286|o
+Apartment Monopol|h|||Sägemühlengasse 1a|38855||1s5|25p|o
+Aura Pension Brockenblick Wernigerode|mh|||Amelungsweg 8|||1qv|25v|o
+Berghotel Steinerne Renne|h|||Steinerne Renne 67|||1ky|1jk|o
+Berghotel Wernigerode|h|3|||||1s5|225|o
+Brockenblick|h|3||Alte Wernigeröder Straße 1-2|38879||17y|1di|o
+CVJM - Familienferienstätte Huberhaus|h||||||1r3|29n|o
+CVJM Familienferienstätte "Gästehaus Schmales Tal"|mh|||Schmales Tal|38855||1qb|2at|o
+Das Wernigeröder Ferienhaus|mh||||||1sw|24h|o
+Ferienhaus "Forellengrund"|mh|||Kirchberg 5|38879||19a|19y|o
+Ferienwohnungen "Zum Büchsenmacher"|mh||||||1rx|2a0|o
+Freizeithaus Arche|ah||||||1os|1ub|o
+Fürstenhof|h||||||1rc|29h|o
+Gasthaus "Zur Klippe"|mh|||Barenberg 15b|38879||18w|191|o
+Gothisches Haus|h|||Marktplatz 2|38855||1sr|26u|o
+Harmonie|h|||Forckestraße 20|||1s2|26b|o
+Harzer Ferienlodge Frenzel|mh|||Amtsfeldstraße 20|38855||1ow|1wc|o
+Harzhostel|ah||||||1v6|29j|o
+Hasseröder Burghotel|h|||Langer Stieg 62|38855||1pg|1yr|o
+Hasseröder Hof|mh||||||1oz|1w6|o
+Haus Bodesprung|mh|||Brockenstraße 37a|38879||1af|16k|o
+Haus Riemenschneider|mh|||Brockenstraße 14a|38879||19u|17n|o
+Helmut-Kreutz-Haus|h|||Pulvergarten 2|38855||1qr|29w|o
+Hexenhäuschen|mh|||Brockenstraße 46a|38879||1b3|15s|o
+Historische Pension "Villa Uhlenhorst"|mh|||Am Eichberg 9|38855||1rd|1zx|o
+Hotel "Brockenscheideck"|h|||Brockenstraße 49|38879||1bd|15v|o
+Hotel "Garni" & Gaststätte "Zum Holzfäller"|mh|||Brockenstraße 24|38879||1a4|175|o
+Hotel "Villa Fichtenhof"|h|||Hagenstraße 3|38879||19f|1ax|o
+Hotel & Restaurant "Brockenstübchen"|h|||Brockenstraße 39|38879||1ak|16d|o
+Hotel Alte Brennerei|h|3||Breite Straße 97|38855||1to|291|o
+Hotel Am Anger|h||||||1tm|293|o
+Hotel Blocksberg|h|||Harzstraße 53|38855||1zz|2n7|o
+Hotel Erbprinzenpalais|h|||Lindenallee 27|||1sm|29v|o
+Hotel Median Garni|h|2||Benzingeröder Chaussee 8|||1uf|2eq|o
+Hotel Mühlental|h|||Mühlental 13|38855||1qz|2av|o
+Hotel Schanzenhaus|h|||Zwölfmorgental 30|||1q5|27j|o
+Hotel Schloßpalais|h|||Johann-Sebastian-Bach-Straße 11|38855||1s4|27j|o
+Hotel am Schlosspark|h|||Am Ziegelberg 1|38855||1sm|2ew|o
+Johannishof|h||||||1tm|27z|o
+Jugendherberge "Schierker Baude"|ah|||Barenberg 18|38879||197|17z|o
+Jugendherberge Schierke|ah|||Brockenstraße 48|38879||1ba|15m|o
+Jugendherberge Wernigerode (DJH e.V.)|ah|||Am Eichberg 5|38855||1qu|1ym|o
+Kutschenhauer|h|3|||||1tl|28g|o
+La Rustica|h|||Unterengengasse 14|38855||1sx|27o|o
+Landhaus-Pension|mh|||Unterengengasse 1|38855||1su|27e|o
+Parkhotel Fischer|h|3||Mauergasse 1|38855||1tv|292|o
+Pension Andrä|mh|||Brockenstraße 12|38879||19x|181|o
+Pension Barbara|h||||||19p|195|o
+Pension Christianental|mh||||||1rc|2ew|o
+Pension Monika|mh|||Grubestraße 11|38855||1ti|29k|o
+Pension Mühlhahn|mh|||Brockenstraße 27a|38879||1a7|16u|o
+Pension Schmidt|mh|3||Brockenstraße 13|38879||19y|17x|o
+Pension an der Stadtmauer|mh|||Burgstraße 55|38855||1s9|28l|o
+Pension zum Hexenstieg|mh|||Hermann-Löns-Weg 2|||1a5|17u|o
+Regiohotel Pfälzer Hof|h|||Lüttgenfeldstraße 23|38855||1ri|229|o
+Schlossberghotel|h||||||1se|299|o
+Schlossblick|mh|||Am Sonnenbrink 6|38855||1sq|23s|o
+Sporthotel Wernigerode|h|||Mühlental 76d|38855||1o7|2fc|o
+Steinstubenrestaturant / Pension / Hotel|h||||||1rd|29f|o
+Travel Charme Hotel Gothisches Haus|h|||Marktplatz 2|38855||1sq|26u|o
+Villa Bodeblick|h|||Barenberg 1|38879||192|1ac|o
+Villa HarzFokus|mh|||Amtsfeldstraße 36a|38855||1p2|1wj|o
+Zimmervermittling am Krummelschen Haus|mh|||Breite Straße 72|||1td|28l|o
+Zum Lukullus|mh|||Breite Straße 83|||1tl|28u|o
+Zum Wildbach|h|4||Barenberg 15f|38879||18x|19a|o
+Zur Post|h|||Marktstraße 17|38855||1sj|27e|o
+Zur Quelle|mh||||||1rh|22w|o
+Zur Tanne|h|||Breite Straße 57|||1te|28f|o
+Zur neuen Quelle|mh||||||1rh|22x|o
+"Freiraum" Ferienwohnung|ap||||||1q1|20b|mo
+Ab in die Goldschmiede|ap|||Breite Straße 66|||1td|28j|mo
+Abakus Ferienwohnungen im "Haus zur Stadtecke"|ap|||Rudolf-Breitscheid-Straße 1|38855||1tv|29b|mo
+Altstadtnest|ap|||Burgstraße 42|38855||1sf|28c|mo
+Am Schlossbühel|ch|||Nöschenröder Straße 64|||1rt|290|mo
+Am wenigeröder Stadttor|ap|||Breite Straße 112|||1tr|29f|mo
+Appartement touristique (nom non renseigné)|ap|||Unter den Zindeln 5|||1sy|25z|mo
+Appartement touristique (nom non renseigné)|ap|||Georgiistraße 5|||1ty|259|mo
+Auszeit im Harz|ap|||Alte Wernigeröder Straße 9|38879||18l|1c3|mo
+Basislager Brocken|ch|||Mühlenweg 1|38879||18p|1b7|mo
+BergwaldLodge Blickfang|ch|||Alte Dorfstraße 10B|38879||193|1b5|mo
+BergwaldLodge Einklang|ch|||Alte Dorfstraße 10C|38879||194|1b3|mo
+BergwaldLodges|ch|||Alte Dorfstraße 10|38879||193|1b2|mo
+BergwaldSuites|ap|||Alte Dorfstraße 10|38879||192|1b1|mo
+Blockhaus Walpurgis|ch|||Hermann-Löns-Weg 1a|38879||19y|189|mo
+Brockenapartments|ap|||Alte Wernigeröder Straße 14|38879||18u|1bk|mo
+Brockenteufel|ch|||Brockenstraße 24a|38879||1a4|170|mo
+Casa Emma|ap|||Ilsenburger Straße 20a|||1to|24k|mo
+Chalet (nom non renseigné)|ch|||Hermann-Löns-Weg 1b|38879||1a0|189|mo
+Chalet (nom non renseigné)|ch|||Alte Dorfstraße 6|38879||18x|1bc|mo
+Chalet (nom non renseigné)|ch||||||17j|1es|mo
+Deutsch|ap|||Rosa-Luxemburg-Straße 63|38855||1o4|1v4|mo
+Ferienanlage "Villa am Brocken"|ap|||Barenberg 11|38879||18v|19h|mo
+Ferienhaus "Am Brocken"|ch|||Hermann-Löns-Weg 1d|38879||1a1|18c|mo
+Ferienhaus "An der Bode"|ch||||||1a1|170|mo
+Ferienhaus "Bodeweg"|ch||||||1a1|16y|mo
+Ferienhaus "Wurmbergblick"|ch|||Hermann-Löns-Weg 1c|38879||1a1|18a|mo
+Ferienhaus Brockenbahnblick|ap|||Feldstraße 29|38855||1v3|28h|mo
+Ferienhaus Hagenquelle|ch|||Hagenstraße 1|38879||19g|1bb|mo
+Ferienhaus Henschke|ch|||Kirchberg 1|38879||19a|1ae|mo
+Ferienhaus Hirschgrund|ch|||Kirchberg 1|38879||199|1af|mo
+Ferienhaus Jägersruh|ch||||||19b|1b0|mo
+Ferienhaus Steingrube 13|ap|||Steingrube 13|||1sy|28g|mo
+Ferienhaus Wildwechsel|ch||||||191|19y|mo
+Ferienwohnung Anno 1546|ch|||Hinterstraße 48|38855||1t0|269|mo
+Ferienwohnung Familie Sandkaulen|ap|||Büchtingenstraße 9|38855||1su|27x|mo
+Ferienwohnung Sturm|ap|||Johannisstraße 10|||1tj|282|mo
+Ferienwohnung Wetzig|ap|||Breite Straße 104|38855||1tp|299|mo
+Ferienwohnungen Am grünen Quell|ap||||||1o7|1qf|mo
+Ferienwohnungen am Klint|ap|||Oberpfarrkirchhof 2|38855||1sk|26v|mo
+Ferienwohnungen am Markt|ap||||||1sr|279|mo
+Harz Chic|ap|||Alte Poststraße 10|||1tl|24y|mo
+Harzhaus Sonnenschein|ap|||Langer Stieg 74|||1ps|1zj|mo
+Harznest|ap||||||1tj|28b|mo
+Harzresort am Brocken - Das Schierke|ch|||Alte Dorfstraße 1|38879||18v|1c4|mo
+Haus Conradi|ap||||||18z|1a9|mo
+Haus Harzland|ap|||Mittelstraße 6|||1t4|26o|mo
+Haus Mellin|ch|||Brockenstraße 21|38879||1a2|17a|mo
+Haus am Fluss|ap||||||1sb|24v|mo
+Heidequartier|ap|||Gustav-Petri-Straße 1a|38855||1t4|26u|mo
+Im Garten am Wald|ap|||Die Winde 41|38855||1ql|24f|mo
+Karlshaus|ch||||||1i8|1mn|mo
+Luxus Ferienhaus "Am Bach"|ch|||Alte Dorfstraße 10F|||198|1b4|mo
+Luxus Ferienhaus "Waldblick"|ch|||Alte Dorfstraße 10G|||197|1b5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1qa|2bz|mo
+Pension Designappartments Traumschloss|ap||||||1s0|2a5|mo
+Pension Hexenkessel|ap|||Breite Straße 7|38855||1sz|27b|mo
+Ratsstübchen|ap||||||1sx|27b|mo
+Schöne Ecke 13|ap|||Schöne Ecke 13|||1s1|285|mo
+Steimecke|ap|||Ilsenburger Straße 20|||1to|24n|mo
+Villa Ratskopf|ap||||||1s4|22r|mo
+Villa Regina|ch|||Hagenstraße 1|38879||19h|1ba|mo
+Villa Sonnenblick|ch|||Hagenstraße 2|38879||19h|1b6|mo
+Zum Waldhaus|ch||||||193|19x|mo
+Zum Wildbach|ch|||Alte Dorfstraße|38879||194|19t|mo
+Zur Linde|ch|||Brockenstraße 25|38879||1a6|173|mo
+family & friends|ap|||Friedrichstraße 132|38855||1rl|23e|mo

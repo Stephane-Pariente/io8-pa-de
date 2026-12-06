@@ -1,0 +1,6 @@
+@de_lengerich|52.0|7.6|de|Lengerich
+Hinterding|h|||Bahnhofstraße 72|49525||1fi|206|o
+Hotel Max|h||||||1g7|1yu|o
+Landgasthof Strothmann|h|||Wechter Mark 15|49525||1l6|1dq|o
+Waldhotel Hilgemann|h|||Ringeler Straße 197|49525||11z|1uo|o
+Zur Mühle|h|||Tecklenburger Straße 29|49525||1he|1vx|o

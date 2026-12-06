@@ -1,0 +1,4 @@
+@de_stadtoldendorf|51.7|9.4|de|Stadtoldendorf
+Pension Mammut|mh|||Yorck-Straße 5|37627||1cv|1th|o
+Appartement touristique (nom non renseigné)|ap||||||1b1|1e3|mo
+Haus Peters|ap||||||1e5|1qm|mo

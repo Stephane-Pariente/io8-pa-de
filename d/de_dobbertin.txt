@@ -1,0 +1,8 @@
+@de_dobbertin|53.4|11.9|de|Dobbertin
+Insel Hotel|h||||||1p3|1b4|o
+Seminarhaus Finkenwerder Hof|h||||||1df|1mn|o
+Zur Sonne|mh||||||1gr|1gg|o
+Zwei Linden|h||||||1q1|1cb|o
+Alte Wassermühle Kläden|ch||||||1w2|11a|mo
+Bootshaus Goldberg|ch||||||1hy|1jo|mo
+Feriendorf Dobbiner Strand|ch|||Bungalowsiedlung Helmsrade 1a|19399||1n6|141|mo

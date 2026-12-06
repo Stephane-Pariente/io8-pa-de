@@ -1,0 +1,4 @@
+@de_march|47.9|7.6|de|March
+Hotel Zum Roten Kreuz e.K.|h|||Landstraße 1a|79232||15e|1f3|o
+Jauch's Löwen|h|||Eichstetter Straße 4|79232||1aw|1bl|o
+Ferienwohnung Butterfly|ap||2|Adolf-Rombach-Straße 3|79232||18j|1cg|mo

@@ -1,0 +1,10 @@
+@de_blankenfeldemahlow|52.2|13.2|de|Blankenfelde-Mahlow
+Pension Look In|h||3|Moselstraße 51a|15827||13l|1ns|o
+Airporthotel Bohne|mh||||||12k|1t6|o
+Best Western Premier Airporthotel Fontane Berlin|h|||Jonas-Lie-Straße 5|15831||192|1rg|o
+Gasthaus zur Bowlingbahn|mh||||||15x|1qx|o
+Pension "Gasthaus Ela"|h||||||y6|1uk|o
+Schloss-Hotel|h||||||12m|16j|o
+Townhouse|h|||Ludwig-Erhard-Ring 4|15827||ur|1uk|o
+Van der Valk Hotel Berlin Brandenburg|h|||Eschenweg 18|15827||ua|1wb|o
+Ferienwohnung26|ap|||Trebbiner Damm 26|15827||yk|1h7|mo

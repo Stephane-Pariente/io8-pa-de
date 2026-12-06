@@ -1,0 +1,25 @@
+@de_diemelsee|51.1|8.5|de|Diemelsee
+Klosterherberge|mh||3|Klosterstraße 13|34519||1qu|2i9|o
+Ferienhotel Ottonenhof|h|||Zum Upland 8|34519||1s7|1iy|o
+Gasthaus Sommerfrische Gasthaus & Pension Döbelt|mh|||Uplandstraße 1|34519||1mk|1wq|o
+Gästehaus Blanke|mh||||||20s|1s2|o
+Landhaus Bornemann|mh|||Arolser Straße 8|34519||20o|2df|o
+Linnehus|mh|||Am Rotbusch 5|34519||1qt|2k1|o
+Pension Fischer|mh||||||21e|1sm|o
+Pension Pohlmann|mh|||Kerbelweg 5|34519||1mn|1wu|o
+Seehotel Diemelsee|h|||Seestraße 17|34519||21u|1t1|o
+Zur Linde|h||||||213|2cl|o
+FeWo Albrecht direkt am Diemelsteig|ap||3|Pommernweg 5a|34519||1qy|2gs|mo
+Am Goddelsberg|ch||||||1hf|28j|mo
+Appartement touristique (nom non renseigné)|ap|||Am Wiesenberg 21|34519||1sm|1km|mo
+Appartement touristique (nom non renseigné)|ap||||||21w|1u3|mo
+Appartement touristique (nom non renseigné)|ap||||||1q2|1ak|mo
+Ferienwohnungen Dommelhof|ap|||Am Dommel 1|34519||1s2|1dw|mo
+Greitekenhof|ap||||||1v9|21r|mo
+Haus am Seeufer|ap||||||21f|1sg|mo
+Haus zum Diemelsee|ap||||||1x1|1j6|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kirchstraße 2|34519||217|1s5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||21g|1v0|mo
+Sauerland Tinyworld|ch|||Am Hohenrade 10|||1rm|2i9|mo
+Sonnenweg 29 am Diemelsee im Sauerland|ch|||Sonnenweg 29|34519||20c|1qk|mo
+Up der Frase|ch|3|||||1hi|28g|mo

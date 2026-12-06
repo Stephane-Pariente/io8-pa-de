@@ -1,0 +1,4 @@
+@de_dersau|54.0|10.2|de|Dersau
+Appel's Gasthof Seeblick|h|||Dorfstraße 65|24326||ws|11z|o
+Seeappelhof|h||||||ws|126|o
+Ferienwohnung Wilms|ap|||Sepeler Weg 12|||w9|142|mo

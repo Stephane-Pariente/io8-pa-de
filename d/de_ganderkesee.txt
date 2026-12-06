@@ -1,0 +1,13 @@
+@de_ganderkesee|52.9|8.3|de|Ganderkesee
+Backenköhler's Hotel und Akademie|h||50|Dorfring 40|27777||1dp|1zj|o
+Airfield Hotel|h|3|25|Otto-Lilienthal-Straße 23|27777||11k|1lm|o
+Naturfreundehaus Kimmerheide|ah||20|Am Jugendhof 34|27777||10a|10g|o
+Backenköhler|h||||||1dg|1zq|o
+Hotel Hoyerswege|h|||Wildeshauser Landstraße 66|27777||wi|22l|o
+Hotel Thiemann|h|||Neddenhüsen 18|27777||zu|1xn|o
+Naturfreundehaus Stenum|ah|||Steenhafer Berg 3|27777||1bp|20a|o
+Oldenburger Hof|h|||Wittekindstraße 16|27777||11o|1w4|o
+Schwarzes Ross|ah|||Übern Berg 2|27777||1gn|1sa|o
+Villa Hohenböken|mh|||Ammerweg 15|27777||1h6|1oc|o
+Chalet (nom non renseigné)|ch||||||14t|1ao|mo
+Chalet (nom non renseigné)|ch||||||14j|19p|mo

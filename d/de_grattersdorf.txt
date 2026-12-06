@@ -1,0 +1,7 @@
+@de_grattersdorf|48.7|13.0|de|Grattersdorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Büchelsteiner Hof|pe|||St.-Ägidius-Platz 2|94541||su|167||1
+Aktivstall Mühlbauer|cp|||Untere Hofmark 36|94541||||m|1
+Alm -Häusl|ch|||Büchelstein|94541||u5|19i|mo
+Landhaus am Büchelstein|ap|||Kerschbaum 2|94541||||m|1
+Reiterhof Mühlbauer|ap|||Untere Hofmark 36|94541||tu|14v|m|1

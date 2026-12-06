@@ -1,0 +1,11 @@
+@de_hagenimbremischen|53.2|8.4|de|Hagen im Bremischen
+Geschwister-Hirsch-Haus|ah|||Paschberg 9|27628||xa|21m|o
+Heuherberge Feldhof|ah|||Feldweg 1|27628||1e4|xt|o
+Land und Stil|h|||An der Bundesstraße 7|27628||136|26l|o
+Landhaus Ahrens|h|||Dorfstraße 31|27628||1a8|295|o
+Schullandheim Haus am Paschberg|ah||||||x2|21n|o
+Das kleine B&B am Leuchtturm 33|ap|||Am Leuchtturm 33|27628||19k|vm|mo
+Ferienhaus Sommerweg (Fam.Lorenz)|ap|||Sommerweg 1|27628||198|22g|mo
+Ferienwohnung Lorenz|ap||||||1ad|1vv|mo
+Ferienwohnung Scott-Douglas|ap|||Osterstader Straße 8b|27628||186|ww|mo
+Ursula Meyerhoff|ap||||||1lg|18j|mo

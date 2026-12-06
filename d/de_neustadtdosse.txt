@@ -1,0 +1,6 @@
+@de_neustadtdosse|52.7|12.3|de|Neustadt (Dosse)
+Pilgerherberge im Turm|ah||2||||15i|1u2|o
+Kastanienhof|ah|||Segeletzer Straße 9|16845||149|15m|o
+Parkhotel|h|||Prinz-von-Homburg-Straße 35|16845||193|10o|o
+Ritterhof|h|||Kampehl 25B|16845||1ad|17y|o
+Zu den zwei Linden|ah|||Schulstraße 1|16845||14i|156|o

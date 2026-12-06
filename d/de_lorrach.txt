@@ -1,0 +1,23 @@
+@de_lorrach|47.4|7.5|de|Lörrach
+Sporthotel IMPULSIV|h||21|Beim Haagensteg 5|79541||1s9|1dn|o
+Pensionsieben|h||13|Feldbergstraße 7|79539||1o1|19j|o
+2places|h||||||1is|17a|o
+2places Side|h|||Basler Straße 7e|79540||1iw|17b|o
+Asia|h||||||1jp|17w|o
+Burghotel Lörrach|h|||Markgrafenstraße 48|79541||1tm|1bo|o
+Gasthaus Engel|h|||Luckestraße 13|79539||1r6|16v|o
+Goldener Taler|h||||||1m8|18h|o
+Greenhome|h|||Dammstraße 12|79540||1j1|16w|o
+Heimat Hafen Hotel & Hostel|h||||||1m3|192|o
+Hellmut-Waßmer-Jugendherberge Lörrach|ah|||Steinenweg 40|79540||1jp|1di|o
+Hotel Garni Haus Martin|h|||Karlstraße 8|79541||1rx|1fn|o
+Hotel Meyerhof|h|3||Basler Straße 162|79539||1ml|18p|o
+Hotel Stadt Lörrach|h|||Bergstraße 37|79539||1n8|1a8|o
+Hotel Villa Elben|h|||Hünerbergweg 28|79539||1mv|1an|o
+Mariotto am Burghof|h|4||Herrenstraße 3|79539||1mm|18g|o
+Parkhotel David|h|3||Turmstraße 24|79539||1na|19l|o
+Stadt-Hotel|h|3||Weinbrennerstraße 2|79539||1mw|17z|o
+Zum Kranz|h|3||Basler Straße 90|79540||1lb|18e|o
+Appartement touristique (nom non renseigné)|ap|||Haagener Straße 51|79539||1pj|1a1|mo
+Appartement touristique (nom non renseigné)|ap|||Leinengasse 13|79541||1u6|1hm|mo
+Hôtel (nom non renseigné)|h||||||1mw|18o|mo

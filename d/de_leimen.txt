@@ -1,0 +1,15 @@
+@de_leimen|49.2|8.5|de|Leimen
+Gasthaus Krone|h||10|Rathausstraße 4|69181||15b|1ha|o
+Gasthaus zur Linde|h||||||xs|1hr|o
+Guesthouse Lichtenau|h||||||zm|1cj|o
+Hotel Bären|h|3||Rathausstraße 20|69181||15e|1gq|o
+Hotel Engelhorn|h|||Ernst-Naujoks-Straße 2|69181||14b|1dz|o
+Hotel Restaurant Felderbock|h||||||zf|1hy|o
+Hotel Seipel|h|3||Bürgermeister-Weidemaier-Straße 26|69181||146|1h8|o
+Lingentaler Hof|h|||Kastanienweg 2|69181||16w|1qd|o
+Park-Hotel Leimen|h|||Peter-Disegna-Weg 5a|69181||133|1gm|o
+Villa Toskana|h|||Hamburger Straße 4-10|69181||171|1fs|o
+Zum Schwanen|h|||Hauptstraße 38|69181||13b|1z3|o
+Ferienwohnung Leimen bei Heidelberg|ap||4|Kaiserstraße 39|69181||168|1g9|mo
+Maison d'hôtes (nom non renseigné)|mh|||Türkisweg 20|69181||143|1xx|mo
+Residenz am Berg|ap||||||15t|1h6|mo

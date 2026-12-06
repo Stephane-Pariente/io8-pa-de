@@ -1,0 +1,5 @@
+@de_oberscheidweiler|49.9|6.8|de|Oberscheidweiler
+Oberscheidweiler Mühle|h||||||1f5|15d|o
+Eifelurlaub Stolz|ap|||Auf dem Büschel 1|54533||1c4|113|mo
+Ferienwohnungen Alte Schmiede|ap|||Auf dem Büschel 4|54533||1ca|11b|mo
+Schutzhütte Greimerath|ch||||||13j|v5|mo

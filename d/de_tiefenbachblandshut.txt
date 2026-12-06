@@ -1,0 +1,3 @@
+@de_tiefenbachblandshut|0|0|de|Tiefenbach b. Landshut
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienwohnung Ast|ap|||Im Mohrfeld 31|84184||||m|1

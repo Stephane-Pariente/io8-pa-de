@@ -1,0 +1,12 @@
+@de_veitshochheim|49.7|9.7|de|Veitshöchheim
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Etna – Hotel & Ristorante|h|||Würzburger Straße 65|97209||yh|1dg|o
+Gästehaus Anna by Hotel Weisses Lamm|h||||97209||112|1c9|o
+Gästehaus am Rokokogarten|h||||||yq|1cj|o
+Hotel Café Müller|h|||Thüngersheimer Straße 8|97209||114|1bx|o
+Hotel Restaurant Weißes Lamm|h|3||Kirchstraße 24|97209||10y|1bz|o
+Hotel am Main|h|||Untere Maingasse 35|97209||10z|1b8|o
+St. Markushof Ausbildungshotel|h|||Gadheimer Straße 19|97209||14g|1l2|o
+Wiener Botschaft|h|||Herrnstraße 19|97209||114|1cl|o
+Naturfreundehaus "Am Kalten Brunnen"|ch|||Sendelbachstraße 146|97209||142|1hg|mo
+Studio Birkental|ap|||An der Steige 7|97209||||m|1

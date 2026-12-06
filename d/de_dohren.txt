@@ -1,0 +1,3 @@
+@de_dohren|52.5|7.4|de|Dohren
+Zur Alten Molkerei|mh|||Mittelstraße 12|49770||129|1dm|o
+Ferienwohnungen "Am Hahnenmoor"|ap|||Moorstraße 37|49770||160|1p3|mo

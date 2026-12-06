@@ -1,0 +1,18 @@
+@de_herbstein|50.4|9.2|de|Herbstein
+Hotel Ristorante Herbstein|h||25|Blücherstraße 4|36358||19s|14y|o
+Pension Haus Höhenblick|mh||5|Bergstraße 15|36358||13a|sz|o
+Landpension Hensler|mh|3|3||||186|13g|o
+Pension Staubach|mh||1|Lanzenhainer Straße 42|36358||18q|12j|o
+CVJM Feriendorf Herbstein e.V.|ah|||Ernst-Klotz-Weg 1|36358||14k|xf|o
+Kolping-Feriendorf Herbstein|ah|||Adolph-Kolping-Straße 22|36358||1be|120|o
+Landgasthof Bienenhaus|mh|||Talstraße 8|36358||11x|1gk|o
+Pension Andrea|mh|||Zum Gallberg 10a|36358||17j|14d|o
+Pension Heidi Ruhl|mh|||Erthalstraße 18|36358||19j|152|o
+Pension Leister|mh|||Am Michelsbach 2|36358||17z|141|o
+Phönixberg e.G.|ah|||Zum Kapellenwald 1|36358||1bb|14v|o
+Schmidts|mh|||Müser Straße 9|36358||18x|1wa|o
+Zur Allee|mh||||||181|11c|o
+Pension Nees|ap||2|Blücherstraße 3|36358||19w|14t|mo
+Ferienhaus an der alten Hasel|ch|||Herbsteiner Straße 2|36358||14d|uy|mo
+Ferienwohnung Rita Liese|ap||||||183|12t|mo
+Ferienwohnung und Pension Christa Heuser|ap||||||18a|15i|mo

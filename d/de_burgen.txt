@@ -1,0 +1,7 @@
+@de_burgen|49.7|6.8|de|Burgen
+Haus Schäfer|mh|||Frankenweg 53|56332||3wj|4i9|o
+Moselhotel Waldeck|h|||Baybachstraße 37|56332||3xq|4kl|o
+Mühlen Hotel Konschake|h|||Baybachstraße 50|56332||3xe|4kd|o
+Pension Haus Bischofstein|mh||||||3xq|4iw|o
+Appartement touristique (nom non renseigné)|ap|||Lindenstraße 1|54472||1e2|1jq|mo
+Ferienwohnung Müller-Gorges|ap|||Am Frohnbach 10|54472||1dv|1j8|mo

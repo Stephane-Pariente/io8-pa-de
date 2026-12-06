@@ -1,0 +1,16 @@
+@de_bayerischgmain|47.6|12.7|de|Bayerisch Gmain
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Bräulerhof|mh|||Berchtesgadener Straße 60|83457||wq|1lq|o
+Feuerwehrheim|h|||Feuerwehrheimstraße 12|83457||yu|1gv|o
+Gästehaus Amadeus|mh|||Wappachweg 5|83457||x0|1h7|o
+Gästehaus Bergklause|mh|||Gollingstraße 1|83457||xh|1g6|o
+Gästehaus Fagerer|mh|||Steilhofweg 19|83457||za|1gv|o
+Haus Seerose|mh|||Staufenstraße 13|83457||xv|1hk|o
+Hotel Bauerngirgl|h|||Lattenbergstraße 19|83457||x4|1hi|o
+Hotel Pension Amberger|h|||Schillerallee 5|83457||xn|1gx|o
+Hotel Rupertus|h|||Rupertistraße 3|83457||xi|1jk|o
+Klosterhof - Alpine Hideaway & Spa|h|||Steilhofweg 19|83457||103|1hq|o
+Villa Sonnenhof Boutique-Hotel|h|||Sonnenstr. 11|83457|||||1
+Ferienwohnung Auerbach|ap|||Berchtesgadener Straße 34|83457||x8|1jd|mo
+Gertrud|ch|||Großgmainer Straße 33|83457||yl|1kq|mo
+Landhaus Hochstaufenblick|ap|||Taufkirchenweg 15|83457||z2|1k7|mo

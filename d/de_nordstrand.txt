@@ -1,0 +1,20 @@
+@de_nordstrand|54.3|8.7|de|Nordstrand
+Pharisäerhof Ferienapartments|h||28||||1jj|1fa|o
+Gästehaus am Herrendeich|h|||Herrendeich 6|25845||1f6|17e|o
+Haus Rungholt|mh|||Mitteldeich 11|25845||1k5|w2|o
+Hotel & Pension Morsum|h|||Morsumkoogstraße 3|25845||1g6|1hy|o
+Hotel Garni Nordstrand|h|||Am Ehrenmal 10|25845||1fi|15v|o
+Hotel Restaurant England|h|||England 46|25845||1im|1dl|o
+Landhaus Trendermarsch|h|||Trendermarschweg 10|25845||1bc|129|o
+Norderhof Hansen|mh||||||1kh|11i|o
+Stallerhof|mh||||||1lh|13j|o
+Haus Oke|ch||9||||1eq|wr|mo
+Haus Telse|ch||9||||1eq|wo|mo
+Engelmühle Mühlenhof|ap||3||||1ba|1mg|mo
+Chalet (nom non renseigné)|ch|||Am Kurhaus 8|25845||1kr|yo|mo
+Ferienwohnung "Ole School"|ap|||Pohnshalligkoogstraße 19|25845||1iv|1rh|mo
+Ferienwohnungen Koopmann|ap|||Osterdeich 76|25845||1im|16y|mo
+Frisia|ap||||||1ep|10g|mo
+Gräfinhof|ap||||||1do|w5|mo
+Haus am Meer|ap|||Heverweg 24|25845||1by|1ni|mo
+Nordseehof Fuhlehörn|ap|||Hörnstraße 2|25845||1gj|x0|mo

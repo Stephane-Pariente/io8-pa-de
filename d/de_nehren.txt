@@ -1,0 +1,8 @@
+@de_nehren|49.9|7.0|de|Nehren
+Ferienweingut Liebfried|mh||6|Moselstraße 13|56820||1ek|1ii|o
+Hotel Quartier Andre|h||||||1ek|1h9|o
+Pension am Römerberg|mh|||Moselstraße 9|56820||1eg|1i1|o
+Weingut Arenz|mh|||Kirchstraße 1|56820||1eg|1hy|o
+Blue Lagoon|ap|||Kirchstraße 1|56820||1ej|1hh|mo
+Ferienweingut Holzknecht Römerhof|ap||||||1ep|1h8|mo
+Weingut Theisen|ap||||||1ek|1in|mo

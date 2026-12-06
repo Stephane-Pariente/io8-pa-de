@@ -1,0 +1,10 @@
+@de_havelaue|52.6|12.1|de|Havelaue
+Hof der Stille|mh||||||zg|xv|o
+Appartement touristique (nom non renseigné)|ap|||Am Havelweg 1|14715||z3|xw|mo
+Appartement touristique (nom non renseigné)|ap|||Gülper Hauptstraße 19|14715||109|ya|mo
+Cassiopeia|ap||||||w0|1b1|mo
+Ferienwohnung|ch|||Grossdorf 25|14715||18a|yz|mo
+Galerieferienhaus|ch|||Hauptstraße 23|14715||w6|1ab|mo
+Jugendhaus Strodehne|ch|||Backofenberg 16|14715||191|yk|mo
+Kreativoase|ch||||||z0|yu|mo
+Marille|ch|||Hauptstraße 23|14715||w5|1ae|mo

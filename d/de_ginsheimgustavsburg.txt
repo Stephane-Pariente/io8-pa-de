@@ -1,0 +1,9 @@
+@de_ginsheimgustavsburg|49.8|8.2|de|Ginsheim-Gustavsburg
+Hotel Alte Post Garni|h|||Dr.-Herrmann-Straße 28|65462||1i5|w1|o
+Hotel Schäfer Rheinischer Hof|h|||Hauptstraße 41|65462||19c|14e|o
+Hotel Weinhaus Wiedemann|h|3||Frankfurter Straße 31|65462||1ae|154|o
+Naturfreundehaus Ginsheim|ah|||Rheinstraße 76|65462||1b7|14m|o
+Rheinischer Hof|h|||Hauptstraße 51|65462||19c|14g|o
+Schäfers Landhaus|h||||||1cy|12o|o
+Zum Ratskeller|h|||Hauptstraße 27|65462||19g|148|o
+Zur guten Stube|h|||Darmstädter Landstraße 123|65462||1i9|zj|o

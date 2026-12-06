@@ -1,0 +1,59 @@
+@de_fulda|50.4|9.4|de|Fulda
+Hotel Esperanto Kongress- und Kulturzentrum Fulda|h||327|Esperantoplatz 1|36037||17k|27k|o
+Hotel Fulda Mitte|h|4|134|Lindenstraße 45|36037||15r|26t|o
+Maritim Hotel am Schlossgarten Fulda|h||112|Paulustor 2|36037||17c|24c|o
+Park-Hotel Kolpinghaus|h|3|82|Goethestraße 13|36043||15a|273|o
+Bonifatiushaus|ah||60|Neuenberger Straße 3-5|36041||163|20p|o
+INVITE Hotel Fulda City|h|3|54|Heinrichstraße 6|36037||16q|267|o
+Peterchens Mondfahrt|h|3|50|Rabanusstraße 7|36037||16p|259|o
+DJH Jugendherberge Fulda|ah|3|45|Schirrmannstraße 31|36041||12c|20f|o
+Hotel am Dom|h|3|45|Wiesenmühlenstraße 6|36037||16a|22x|o
+Gemeinschaft Geist und Sendung|mh||39||||17e|1x6|o
+Hotel am Schloss|h||35|Habsburgergasse 5-11|36037||16f|23y|o
+Landhotel Am Trätzhof|h||35|Trätzhofstraße 23|36041||1ew|1r5|o
+Zum Ritter|h||33|Kanalstraße 18-20|36037||16a|23w|o
+Tagungskloster Frauenberg|h||26|Am Frauenberg 1|36039||18o|234|o
+CityHotel Hessischer Hof|h||25|Nikolausstraße 22|36037||16h|278|o
+Hotel Waldschlösschen|h||25||||182|26t|o
+Hotel am Schlosstheater|h||23|Rabanusstraße 9|||16n|25c|o
+Hotel Gasthof Harth|h||20|Frankfurter Straße 137|36043||zx|257|o
+Hotel Nußknacker|h||20|Dr.-Weinzierl-Straße 2|36043||155|2dw|o
+Hotel am Rosenbad|h||20|Johannisstraße 5|36041||14l|23x|o
+Apart Hotel|h|3|18|Gemüsemarkt 1-3|36037||15w|24m|o
+Das Boardinghaus am Trätzhof|mh||16|Im Hinterfeld 8|36041||1f3|1qq|o
+Hotel Hirsch Fulda|h||13|Löherstraße 36|36037||152|248|o
+Leipziger Hof|h||12|Leipziger Straße 165|||1bl|2ay|o
+Boutique Hotel - Stadtvilla Hodes|h||7|Peterstor 14|36037||15s|25p|o
+Altstadthotel Arte|h|||Doll 2-6|36037||15m|25h|o
+B&B Hotel|h|||Kurfürstenstraße 1|36037||183|25f|o
+B&B Hotel Fulda-City|h|||Dalbergstraße 7|36037||15j|264|o
+Brauhaus Wiesenmühle|h||||||15z|22l|o
+Das Kneiper|mh|||Leipziger Straße 180|36039||1bh|2b1|o
+Das Monteurhaus Fulda|ah||||||139|24u|o
+Dom Apartments|h|||Langebrückenstraße 14|36037||178|22n|o
+Drei Linden|mh|||Neuenberger Straße 37|36041||158|20m|o
+Ferien-Bauernhof Schmerhof|mh|||Lütterz 13|36137||1kq|1j4|o
+Gästehaus Deuker|mh|||Rauschenbergstraße 6|36039||1b1|2b6|o
+Gästehaus Fulda|mh|||Am Ried 11|36041||19i|1s8|o
+Holiday Inn Express|h|||Bardostraße 4|36037||14s|23u|o
+Hotel & Restaurant Bachmühle|h|||Künzeller Straße 133|36043||139|2bu|o
+Hotel Central Fulda|h|||Heinrichstraße 38/40|36037||15z|277|o
+Hotel Gasthof Jägerhaus|h|||Bronnzeller Straße 8|36043||wr|25p|o
+Hotel Goldener Karpfen|h|||Simpliziusbrunnen 3|36037||15d|24a|o
+Hotel-Restaurant Lenz|h|3||Leipziger Straße 122|36037||19n|281|o
+Landgasthof Schubbkoarn's Ruh|mh|||Niederröder Höhe 27|36041||y5|1o2|o
+Landhaus Bettina|mh|||Von-Mengersen-Straße 5|36041||y0|1zs|o
+Live In Hostel|ah|||Ohmstraße 8|36037||15l|252|o
+Luma Hotel|h|||Marie-Curie-Straße|36039||1c5|295|o
+Melanies Haus|mh|||Wendelinusstraße 16|||1jz|2dq|o
+Montago|mh|||Flemingstraße 11|36041||164|1vi|o
+Platzhirsch|h||||||162|24n|o
+Scholtese|mh|||Am Rasen 24|36041||158|214|o
+SleepySleepy|h|||Frankfurter Straße 64|36041||125|24e|o
+Zieherser Hof|h|||Dr.-Dietz-Straße 2|36043||16a|2cx|o
+Zur Windmühle|mh|||Karlstraße 17|36037||15l|24t|o
+Auberge de jeunesse (nom non renseigné)|ah|||Dammersfeldstraße 29|||11m|2aj|mo
+Boardinghouse Fulda|ap|||Vor dem Peterstor 16|36037||15q|26g|mo
+Dakima|ap||||||1os|2cp|mo
+Ferienwohnung Gentner Fulda|ap|||Christian-Rohlfs-Straße 1|36041||13a|1v9|mo
+Modern One|ap||||||138|1v9|mo

@@ -1,0 +1,6 @@
+@de_rothenfels|49.7|9.4|de|Rothenfels
+Café Pension Weiss|mh|||Hauptstraße 18|97851||1ho|1h4|o
+DJH Burg Rothenfels|ah|||Bergrothenfelser Straße 71|97851||1hg|1gn|o
+Hotel-Pension Anker|h|||Hauptstraße 60|97851||1h6|1hh|o
+Pension Burgblick|mh|||Bergrothenfelser Straße 2|97851||1h6|1g0|o
+Zum Löwen|mh|||Bergrothenfelser Straße 69|97851||1hj|1g2|o

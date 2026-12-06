@@ -1,0 +1,9 @@
+@de_hohentengenamhochrhein|47.4|8.2|de|Hohentengen am Hochrhein
+Gästehaus Hotel Gaststube Wasserstelz|h||||||1dj|1k0|o
+Hartenstein|mh||||||1at|1so|o
+Landgasthof Hirschen|mh|||Rheintalstraße 13|79801||1c0|1co|o
+Chalet (nom non renseigné)|ch||||||1eh|1ck|mo
+Chalet (nom non renseigné)|ch||||||1cb|103|mo
+Fam. Burger|ap|||Auenweg 43|||1bo|1ux|mo
+Ferienwohnung Turmhof Wehrle|ap||||||1fn|1ix|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1b9|1sv|mo

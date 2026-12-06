@@ -1,0 +1,14 @@
+@de_heilbadheiligenstadt|51.2|10.0|de|Heilbad Heiligenstadt
+Hotel am Vitalpark|h||130|In der Leineaue 2|37308||1fi|15a|o
+Zum Dün|h||12|Dünstraße 40|37308||1c7|16i|o
+Am Jüdenhof|h|||Am Jüdenhof 5-7|37308||1di|131|o
+Heilotel|h|||Petristraße 47|37308||1cq|12n|o
+Hohes Rott|h|5||Nelkenweg 10|37308||1dl|y4|o
+Norddeutscher Bund|h|||Göttinger Straße 25|37308||1dr|115|o
+Privatvermieter Hänniger|mh||||||1bt|13n|o
+Schwarzer Adler|h|||Wilhelmstraße 2|37308||1d9|110|o
+Stadthotel|h|||Dingelstädter Straße 43|37308||1cf|15g|o
+Zimmervermietung Kreuzburg|mh|||Dingelstädter Straße 59|37308||1av|18e|o
+Am Landhof|ap||||||1cm|117|mo
+Ferienhaus "Sandra"|ch|||Philipp-Knieb-Straße 11|37308||1bx|10n|mo
+Ferienhaus Weitblick|ch|||Steingraben 31a|||1d5|xr|mo

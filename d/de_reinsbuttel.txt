@@ -1,0 +1,4 @@
+@de_reinsbuttel|54.0|8.8|de|Reinsbüttel
+Ferienhof Kahlcke|ap|||Dorfstraße 6|25764||1dw|uq|mo
+Ferienhof Kahlcke|ap|||Horstweg 11|25764||1df|xg|mo
+Ferienhof Severin|ap|||2|25764||1c6|va|mo

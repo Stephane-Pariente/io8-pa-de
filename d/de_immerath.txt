@@ -1,0 +1,4 @@
+@de_immerath|50.0|6.8|de|Immerath
+Landhaus Schend|h|3|23|Hauptstraße 9|54552||10i|177|o
+EifelNatur|ap|||Auf der Klopp 1|54552||10s|16x|mo
+eifelhausaufzeit|ch|||Römerstraße 10|54552||10g|19n|mo

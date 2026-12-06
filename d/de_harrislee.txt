@@ -1,0 +1,7 @@
+@de_harrislee|54.6|9.2|de|Harrislee
+Hotel am Nordkreuz|h||26|Süderstraße 12|24955||1je|1lo|o
+Hotel Wassersleben|h|3|25|Wassersleben 4|24955||1q4|1pi|o
+Alte Direktionsvilla|h|||Grenztal 2|24955||1tx|1nj|o
+Ellen Hotel|mh||||||1jv|1ar|o
+Hotel des Nordens|h|||Alte Zollstraße 44|24955||1tq|1lr|o
+Strandresidenz Wassersleben|ap||||||1qx|1or|mo

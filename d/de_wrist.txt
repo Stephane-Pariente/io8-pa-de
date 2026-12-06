@@ -1,0 +1,5 @@
+@de_wrist|53.8|9.6|de|Wrist
+Missionshaus Wrist|ah|||Bokeler Straße 4|25563||zt|15o|o
+Rosmarin & Kinkerlitz|mh|||Wurth 1|25563||109|y3|o
+Kuhblick|ap||||||16o|1fb|mo
+Maison d'hôtes (nom non renseigné)|mh||||||118|17b|mo

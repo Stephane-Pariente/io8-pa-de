@@ -1,0 +1,36 @@
+@de_freital|50.8|13.5|de|Freital
+Erblehngericht Somsdorf|h||8|Höckendorfer Straße 9|01705||1cs|t5|o
+Gästehaus Engemann|mh||3|Feldstraße 3|01705||1hw|1gr|o
+Pension im Poisental|mh||3|Poisentalstraße 64|01705||1h2|18v|o
+Bauernstüb'l|mh||1|Wiesenweg 1|01705||1rf|yp|o
+Alte Schmiede|h|||Dresdner Straße 246|01705||1hl|13w|o
+Am Bergmann|h|||Dresdner Straße 75|01705||1ml|190|o
+Gasthof Hopfenblüte|mh|||Kleinnaundorfer Straße 2|01705||1k8|1fi|o
+Gasthof Pesterwitz|mh|||Dorfplatz 11|01705||1r6|16u|o
+Gästehaus Am Backofenfelsen|mh|||Tharandter Straße 6|01705||1en|zr|o
+Gästezimmer|mh|||Burgwartstraße 58|01705||1ny|15w|o
+Haus am Hexenberg|mh|||Poisentalstraße 39|01705||1hn|177|o
+Haus am Raschelberg|mh|||Poisentalstraße 37|01705||1hp|176|o
+Hotel Stadt Freital|h|||Bahnhofstraße 10|01705||1ix|14p|o
+Niederhermsdorfer Hof|h|||Oberhermsdorfer Straße 1|01705||1pn|vm|o
+Pension Krüger|mh|||Oberstraße 13|01705||1px|wx|o
+Pension Wansner|mh|||Gemeindeweg 23|01705||1jr|1bn|o
+Pesterwitzer Siegel|h|3||Elbtalblick 23|01705||1se|19i|o
+Zimmervermietung|mh|||Burgwartstraße 1a|01705||1nw|18m|o
+Zur Linde|h|||Gitterseer Straße 30|01705||1mp|1dw|o
+Maison d'hôtes (nom non renseigné)|mh||3||||1ir|w2|mo
+An der Winzerei|ap|||An der Winzerei 7|01705||1r6|154|mo
+Appartement touristique (nom non renseigné)|ap||||||1k2|1em|mo
+Batereau|ch|||Kohlsdorfer Straße 2|01705||1p3|12v|mo
+Chalet (nom non renseigné)|ch|||Am Jochhöh 18a|01705||1p0|19z|mo
+Ferienhaus Ryssel|ch|2||Saalhausener Straße 4|01705||1oh|129|mo
+Ferienwohnung Donath|ap|||Uhlandstraße 8|01705||1oh|17m|mo
+Ferienwohnung Frenkel|ap|||Dresdner Landstraße 41|01705||1h9|1i0|mo
+Ferienwohnung Funke|ch|||Coschützer Straße 60|01705||1ng|1cc|mo
+Ferienwohnung Hantzsch|ap|||Dorfplatz 4|01705||1rc|16d|mo
+Ferienwohnung Müller|ap|||Wilsdruffer Straße 71|01705||1oh|12u|mo
+Ferienwohnung Risch|ap|||Uhlandstraße 10|01705||1oh|17i|mo
+Ferienwohnung Wittig|ap|||Auenstraße 6|01705||1mp|1ak|mo
+In der alten Weinstube|ch|||An der Winzerei 1a|01705||1r4|15q|mo
+Maison d'hôtes (nom non renseigné)|mh|||Elbtalblick 21|01705||1rx|18y|mo
+Privatquartier|ch|||Talstraße 36|01705||1lf|124|mo

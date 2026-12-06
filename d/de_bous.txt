@@ -1,0 +1,4 @@
+@de_bous|49.1|6.6|de|Bous
+Bouser Hof|h||||||1cl|1in|o
+Luxemburger Hof|h|||Saarbrücker Straße 99-101|66359||1d1|1hm|o
+Petri Hof|h||||||1cx|1j1|o

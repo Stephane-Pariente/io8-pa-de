@@ -1,0 +1,7 @@
+@de_niebull|54.6|8.7|de|Niebüll
+Landhafen|h||45|Deezbüller Straße 70|25899||1dc|vg|o
+DJH Jugendherberge Niebüll|ah|3||Mühlenstraße 65|25899||1fw|ut|o
+Ferienwohnung Alida|mh|||Gather Landstraße 72A|25899||1h9|13x|o
+Hotel Insel Pension|h|||Gotteskoogstraße 2-4|25899||1h6|10u|o
+Jugendherberge Niebüll|ah||||||1fx|uv|o
+Niebüller Hof|h|||Hauptstraße 15|25899||1gk|zk|o

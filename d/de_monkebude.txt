@@ -1,0 +1,4 @@
+@de_monkebude|53.6|13.8|de|Mönkebude
+Landhaus|mh|||Am Kamp 9|17375||1as|1ae|o
+Gasthof zum Goldenen Löwen|ap|||Alte Dorfstraße 51|17375||1bb|1aj|mo
+Haffquartier|ap|||Haffstraße 11|17375||1an|1c3|mo

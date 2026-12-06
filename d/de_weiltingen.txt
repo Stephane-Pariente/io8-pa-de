@@ -1,0 +1,4 @@
+@de_weiltingen|48.9|10.3|de|Weiltingen
+Kirchdörfer - Metzgerei-Gaststätte-Fremdenzimmer|mh||5|Obere Straße 12|91744||12j|165|o
+Privatzimmer Familie Pioch|mh||5|Marktplatz 9|91744||12m|15i|o
+Jugendhaus Veitsweiler|ch||||||y5|13c|mo

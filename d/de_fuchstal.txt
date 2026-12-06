@@ -1,0 +1,5 @@
+@de_fuchstal|47.8|10.6|de|Fuchstal
+Hotel Boarding House Hohenwart|h|||1|86925||166|21i|o
+Landhotel Römerkessel|h|||1|86925||17r|211|o
+Seerose|ah||||||ww|1im|o
+Zum Blätz Restauration|mh|||Am Bahnhof 1|86925||13v|1vj|o

@@ -1,0 +1,20 @@
+@de_badkarlshafen|51.5|9.3|de|Bad Karlshafen
+Haus Fuhrhop|h||15|Friedrichstraße 15|34385||13r|16t|o
+Aktiv Pension am Reinhardswald|mh|||Mündener Straße 46|34385||153|18h|o
+DJH Jugendherberge Helmarshausen|ah|2||Gottsbürener Straße 15|34385||zb|1by|o
+Hessischer Hof|h|3||Carlstraße 13;15|34385||137|15y|o
+Klostergarten u.a.|mh|||Steinstraße 1|34385||104|17d|o
+Landhotel Nolte|h|||Graseweg 37|34385||11j|18m|o
+Pension Fernblick|mh|||Vor den Klippen 22|34385||155|13z|o
+Pension Haus Weserblick|mh|||Unter den Eichen 4|34385||14k|167|o
+Pension Unter dem Königsberg|mh|||Unter dem Königsberg 9|34385||12t|17w|o
+Wasserschloss Wülmersen|ah||||||to|zy|o
+Zum Schwan|h|||Conradistraße 3|34385||138|16f|o
+Zum Weserdampfschiff|h|4||Weserstraße 25|34385||13q|15v|o
+Ferienhaus bei Jan Paul|ch|||An der Saline 4|34385||14f|15k|mo
+Ferienwohnung Mock|ap|4|||||14v|15x|mo
+Fuhrhop-Brill|ap|||Mündener Straße 38|34385||14w|187|mo
+Haus Milas|ap|||Am Hang 14|34385||157|14g|mo
+Haus Niemetz|ap|||Vor den Klippen 33|34385||154|13s|mo
+Ingeburg Busch|ap|||Vor den Klippen 30|34385||15b|13l|mo
+Zimmer-Ferienwohnung|ap|||An der Saline 10A|34385||14h|157|mo

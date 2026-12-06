@@ -1,0 +1,12 @@
+@de_badmuskau|51.4|14.5|de|Bad Muskau
+Kulturhotel Fürst Pückler|h|4|105|Schloßstraße 8|02953||14q|1pe|o
+Am Schlossbrunnen|h|||Köbelner Straße 68|02953||17e|1m6|o
+Am Wasserturm Pension & Gaststätte|mh|||Schützenstraße 1|02953||16j|1lx|o
+Glockenhof|ah||||||1dv|1pv|o
+Grüner Fürst|mh||||||13b|1qf|o
+Parkstadthotel|h|||Schulstraße 45|02953||1b2|1mw|o
+Parkstübel|mh|||Kirchstraße 53|02953||14j|1pa|o
+Pension Am Park|mh|||Görlitzer Straße 21|02953||137|1qo|o
+Pension Mühle|mh|||Jämlitzer Straße 86|02953||15l|1hj|o
+Zimmervermietung Hubatsch|mh|||Neustädter Berggasse 2|02953||13t|1pu|o
+Ferienwohnung Nuglan|ap|||Köbelner Straße 98|02953||19i|1m2|mo

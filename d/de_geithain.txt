@@ -1,0 +1,9 @@
+@de_geithain|50.9|12.5|de|Geithain
+Zum Heiteren Blick|mh||9|Dölitzsch 21|04643||v1|1p7|o
+Pension Golus|mh||2|Freigarten 12|04643||16o|1j7|o
+Hotel "Leipziger Land"|h|3||Bahnhofstraße 11a|04643||17l|1ie|o
+Jugendherberge Ossa|ah|||Ossa 69|04643||yl|1ab|o
+Landgasthof Fichtner|mh|||Wickershain 12|04643||13m|1mh|o
+Landhauspension Härtig|mh|||Dölitzsch 23d|04643||uj|1oe|o
+Pension Rex|mh|||Obere Dorfstraße 19b|04643||w9|1o1|o
+Waldpension Hegemühle|mh|||Hegemühle 68|04643||x5|1cm|o

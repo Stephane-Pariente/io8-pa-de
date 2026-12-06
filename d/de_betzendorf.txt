@@ -1,0 +1,4 @@
+@de_betzendorf|53.0|10.2|de|Betzendorf
+Landgasthof Heidetal|h|3||Im Dorfe 6|21386||126|vd|o
+Chalet (nom non renseigné)|ch||||||xf|yo|mo
+Chalet (nom non renseigné)|ch||||||xr|zi|mo

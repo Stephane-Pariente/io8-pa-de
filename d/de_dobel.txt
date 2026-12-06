@@ -1,0 +1,12 @@
+@de_dobel|48.6|8.3|de|Dobel
+EC Freizeit- und Schulungszentrum|ah|||Eschbachstraße 13|75335||1ii|1kh|o
+Gasthof zur Linde|h|||Hauptstraße 19|75335||1j2|1ie|o
+Gästehaus E. Kerber|mh|||Neuenbürger Straße 1|75335||1jc|1iw|o
+Haus Birkenwald|mh||||||1jc|1gg|o
+Hotel Talblick|h|||Wildbader Straße 63|75335||1i9|1jw|o
+Hotelpension Heidi|mh|||Neuenbürger Straße 27|||1jh|1jq|o
+Pension Beck|h|||Wildbader Straße 30|75335||1i5|1ii|o
+Rössle|h|||Johann-Peter-Hebel-Straße 7|75335||1iy|1hi|o
+Chalet am Westweg|ch||7|Eschbachstraße 11|75335||1ig|1kc|mo
+Ferienwohnung "Am Westweg"|ap||||||1i1|1jk|mo
+Waldhorn|ap|||Neusatzer Straße 27|75335||1jh|1h2|mo

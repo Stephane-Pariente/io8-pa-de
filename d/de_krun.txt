@@ -1,0 +1,51 @@
+@de_krun|47.3|11.0|de|Krün
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Alpenhof Klais|mh|||Bahnhofstraße 10|82493||1eo|1uf|o
+Alpenhof Krün|h|4||Edelweissstraße 11|82494||1l6|25x|o
+Bauernhaus Jocher|mh|||In Gerold 5|82493||1gv|1nf|o
+Cafe-Pension Pfeiffer|mh|||Grasbergweg 5|82494||1ko|22q|o
+Das Kranzbach|h|||Kranzbach 1|82493||1bx|1nm|o
+Ferienhotel Barmsee|h|||Am Barmsee 9|82494||1ik|1yc|o
+Gartenflügel West-Alle Zimmer mit Balkon|h||||82493||1br|1n8|o
+Gasthof Schöttlkarspitz|h|||Karwendelstraße 10|82494||1kn|25d|o
+Gasthof Sonnenhof|h|||Hauptstraße 28|82493||1fa|1sr|o
+Gästehaus Huber|mh|||Feldstraße 11|82494||1ke|24l|o
+Gästehaus Isartal|mh|||Feldstraße 2|82494||1kg|257|o
+Gästehaus Martina|h|||Herzogstandstraße 8|82494||1m4|26h|o
+Gästehaus Reindl|mh|||Karwendelstraße 28|||1k0|258|o
+Gästehaus Rusticana|mh|||An der Kirchleiten 11|82493||1eg|1uy|o
+Gästehaus im Gries|mh|||Griesweg 1|||1kp|26o|o
+Haus Alfred|mh|||Bahnhofstraße 8|82493||1en|1ui|o
+Haus Alpenruh|mh|||Fischbachalmstraße 7|82494||1kp|260|o
+Haus am Römerweg|mh|||Elmauer Weg 14|82493||1dv|1ua|o
+Hotel Alpengluehn|h|||Kranzbachstraße 10|||1lc|25n|o
+Hotel Bayerischer Hof Krün|h|||Walchenseestraße 36|82494||1m3|25l|o
+Hundehaus|h||||||1c2|1nj|o
+Krüner Stubn|h||||||1km|26n|o
+Mary Portman House-Rezeption|h||||82493||1bz|1nm|o
+Pension Simon|mh|||6|||1h3|1mz|o
+Pförtnerhaus-Suite|h||||82493||1bw|1mz|o
+Schloss Elmau|h|5||2|82493||191|1fs|o
+Schloss Elmau Retreat|h|||9|82493||18z|1f2|o
+Wirtshaus Elmau|mh||||||18k|1dn|o
+Alpenrose|ap|||Walchenseestraße 23|82494||1lv|25b|mo
+Altes Forsthaus|ap|||Elmauer Weg 18|82493||1dj|1ub|mo
+Antonies Vier Jahreszeiten|ap|||Walchenseestraße 21a|82494||1lt|258|mo
+Appartement touristique (nom non renseigné)|ap|||Soiernstraße 4c|82494||1ki|26m|mo
+Ferienhaus Bergglück|ap|||Krottenkopfstraße 38|82494||1li|23f|mo
+Ferienwohnung Ferienglück|ap|||Schöttlkarspitzstraße 5|||1kz|25s|mo
+Ferienwohnung Zugspitze|ap|||Simetsbergstraße 25|82494||1ma|25e|mo
+Ferienwohnungen "Am Bärnbichl"|ap|||Am Bärnbichl 1|82494||1kk|22w|mo
+Ferienwohnungen Annette|ap|||Soiernstraße 11|||1km|274|mo
+Ferienwohnungen Haus Monika|ap||||||1m1|25q|mo
+Ferienwohnungen Kaiser Franz|x|||Griesweg 11|82494||||m|1
+Ferlhof|ap|||Kranzbachstraße 30|||1m5|25v|mo
+Gästehaus Bavaria|ap|||Tiefkarstraße 8|||1kk|24y|mo
+Gästehaus Bayern|ap|||Esterbergstraße 2|82494||1ln|256|mo
+Gästehaus Bernard|ap|||Edelweißstraße 27|||1lr|26a|mo
+Haus Bergfrieden|ap|||Griesweg 3|||1kq|26r|mo
+Kir Royal|ap|||Enzianstraße 2|82494||1l2|25k|mo
+Landhaus Hornsteiner|ch|||Klaiser Straße 1|||1et|1uz|mo
+Landhaus Höck|ap||||||1ei|1um|mo
+Lianes Ferienwohnungen|ap|||Soiernstraße 6|||1kl|26r|mo
+Zum Baur|ap||||||1kz|23q|mo

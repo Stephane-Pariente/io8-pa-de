@@ -1,0 +1,6 @@
+@de_taufkirchen|47.9|11.5|de|Taufkirchen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Landhaus Sixtmühle - Hotel Garni|h|||Münchener Straße 19|82024||14f|wm|o
+Limmerhof|h|4||Münchener Straße 43|82024||15h|w8|o
+Ferienwohnungen Egger-Hof|x|||Franking 3|84574||||m|1
+Steffis Einfamilienhaus|ch|||Hans-Kalb-Weg 20|82024||11f|wr|mo

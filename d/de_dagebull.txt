@@ -1,0 +1,19 @@
+@de_dagebull|54.6|8.5|de|Dagebüll
+Strandhotel Dagebüll|h|3|26|Nordseestraße 2-4|25899||zx|1ho|o
+Alter Leuchtturm|h||||||yt|1jj|o
+Gegebüll|mh|||Dorfstraße 20|||10a|1r5|o
+Hotel Neuwarft|h|||Nordseestraße 20|25899||100|1jg|o
+Pension Peterswarft|mh||||||10q|1p8|o
+Pension Recklef|mh||||||w1|1wj|o
+To olen Slüüs|mh|||Osterdeich 4|25899||10d|1sh|o
+Appartement touristique (nom non renseigné)|ap||||||zf|1mc|mo
+Appartement touristique (nom non renseigné)|ap|||Holländerdeich 11|25899||ut|280|mo
+Chalet (nom non renseigné)|ch|||Möwennest 15|25899||zs|1ix|mo
+Chalet (nom non renseigné)|ch|||Tideweg 16|25899||zz|1k4|mo
+Chalet (nom non renseigné)|ch||||||106|1j2|mo
+Chalet (nom non renseigné)|ch||||||10a|1kh|mo
+Das Nordsee-Gesundheitshaus - Praxis für Naturheilkunde und Ferienwohnungen|ap|||Osewoldter-Koog 2|25899||zv|1rw|mo
+Ferienwohnungen Maienswarft|ap|||Holländerdeich 76|25899||tk|2cg|mo
+Friesenhof|ap|||Am Badedeich 13|25899||z4|1i0|mo
+Moordeichhof|ap|||Bottschlotter Weg 1|25899||y0|29o|mo
+The View|ap||||||zx|1i7|mo

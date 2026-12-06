@@ -1,0 +1,5 @@
+@de_ludwigswinkel|48.9|7.5|de|Ludwigswinkel
+Hotel Restaurant Blick zum Maimont|h|||Landgrafenstraße 32|66996||1di|1ak|o
+Ferienhaus Altes Bootshaus|ap||||66996||1cf|19c|mo
+Ferienhaus Merlin|ch|||Hügelstraße 39|66996||1dw|1ak|mo
+Haus Chlopek|ch||||||1c7|17v|mo

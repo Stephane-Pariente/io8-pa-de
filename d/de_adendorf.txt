@@ -1,0 +1,6 @@
+@de_adendorf|53.1|10.3|de|Adendorf
+Castanea Resort|h|4|164|Scharnebecker Weg 25|21365||1gx|17y|o
+Gute Nacht|h||9|Reiherweg 1|21365||1fh|zy|o
+Hotel Restaurant Teichaue|h|||Scharnebecker Weg 15|21365||1gm|16e|o
+Vital Zentrum Adendorf|h|||Scharnebecker Weg 17|21365||1gp|16y|o
+Haus Breslau|ap||||||1ep|11f|mo

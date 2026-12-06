@@ -1,0 +1,4 @@
+@de_waltrop|51.5|7.2|de|Waltrop
+Burbaum|h|||Kirchplatz 3|45731||yc|1i4|o
+Haus Kranefoer|h|||Hilberstraße 12|45731||y6|1hs|o
+Haus der Handweberei|h|||Bahnhofstraße 95,97|45731||zq|1lc|o

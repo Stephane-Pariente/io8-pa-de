@@ -1,0 +1,31 @@
+@de_sanktgoar|50.0|7.5|de|Sankt Goar
+Romantik Hotel Schloss Rheinfels|h||63|Schloßberg 47|56329||16p|1l7|o
+Hotel Montag|mh||28|Heerstraße 128|56329||168|1mv|o
+Loreleyblick|h|3|28|An der Loreley 37|56329||138|1pk|o
+Hotel Am Markt|h||25|Markt 1|56329||15y|1np|o
+Hotel Rheinfels|h||25|Heerstraße 69|56329||15u|1nz|o
+Hotel und Gasthof Landsknecht|h||21|Aussiedlung Landsknecht 4-6|56329||1av|1fl|o
+Rheinhotel|h||14|Heerstraße 71|56329||15v|1nx|o
+Landgasthof Rebstock|mh|3|13|An der Bach 3|56329||14u|1lp|o
+Winzerhaus Gärtner|h|3|13|An der Loreley 49|56329||13m|1pi|o
+Hotel Garni An der Fähre|mh||12|Heerstraße 47|56329||15o|1od|o
+Hotel Garni Zur Post|h||12|Bahnhofstraße 3|56329||15t|1nu|o
+Zur Loreley|h|3|12|Heerstraße 87|56329||160|1nj|o
+Hotel Keutmann|h||10|An der Loreley 24|56329||12x|1pu|o
+Gästehaus Knab's Mühlenschenke|mh||8||||15z|1jf|o
+Pension "Bei Alex"|h||6|Gründelbach 32|56329||175|1kb|o
+Gästehaus Napp|mh||3|Pfalzfelder Straße 12|56329||158|1lb|o
+Schöne Aussicht|mh||2|Urbarer Straße 31|56329||142|1kz|o
+Gästehaus Kurz|mh||1|Ulmenhof 11|56329||15t|1mz|o
+DJH Loreley-Jugendherberge|ah|||Bismarckweg 17|56329||16i|1lm|o
+G. Funda|mh|||Dreiburgenblick 11|56329||15h|1ml|o
+Bioferienhof Loreley|ch||||56329||13a|1lt|mo
+E. Müller-Gattermeier|ch|||Urbarer Straße 10|56329||14j|1kv|mo
+E. Stein|ch|||Linnengasse 41|56329||151|1ly|mo
+G. Heigert|ch|||Auf dem Hähnchen 22|56329||15q|1lx|mo
+Haus Jakob|ap|||Heerstraße 67|||15u|1o0|mo
+Haus Lönneberga|ch||||||13a|1lv|mo
+M. Krill|ch|||Auf dem Hähnchen 26|56329||15s|1lr|mo
+M. Müller|ch|||Im Stockgarten 15|56329||15c|1m7|mo
+Mittelrhein Appartements|ap|||Gründelbach 75|56329||160|1jd|mo
+T. Loos|ch|||Auf dem Hähnchen 8|56329||15k|1mf|mo

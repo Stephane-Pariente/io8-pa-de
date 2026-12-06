@@ -1,0 +1,4 @@
+@de_wilster|53.8|9.2|de|Wilster
+Adler|mh|||Landrecht 28|25554||y0|1a8|o
+Hotel Busch|h|||Kohlmarkt 37|25554||yc|1dc|o
+Stückers Hotel|h|||Am Markt 7|25554||y1|1cb|o

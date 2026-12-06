@@ -1,0 +1,26 @@
+@de_loddin|53.9|13.9|de|Loddin
+Hotel Karl's Burg|h||29|Strandstraße 4|17459||12t|yz|o
+H+ Hotel|h||||||14v|w2|o
+Haus Usedom|h|||Strandstraße 16|17459||126|yd|o
+Hotel Ostseestrand Usedom|h|4||Eichenweg 4-5|17459||12s|xy|o
+Hotel zur Ostsee|h|||Strandstraße 14|17459||12a|yh|o
+Pension Nixe|mh||||||12x|xu|o
+Seeschlösschen|h|||Strandstraße|17459||126|y3|o
+Strandhotel Seerose|h|||Strandstraße 1|17459||13b|103|o
+Villa Victoria|ah|||Strandstraße 11|17459||12e|yq|o
+Zimmer & Fewo Obermüller|ah|||Seestraße 4|17459||12a|z4|o
+Villa Daheim|ap||7|Jägerstraße 13|17459||12d|xg|mo
+Haus Anni|ap||5|Jägerstraße 2|17459||12x|ym|mo
+Beatus ille|ap|||Buchenweg 1|17459||12x|xy|mo
+Bernsteinurlaub|ap|||Jägerstraße 1a|17459||130|yq|mo
+Chalet (nom non renseigné)|ch|||Minna-Busch-Weg 24|17459||110|vi|mo
+Ferienhaus Karola|ch|||Strandstraße 4c|17459||12w|yq|mo
+Ferienhaus Matthies|ap|||Gerhart-Hauptmann-Straße|17459||12n|x6|mo
+Ferienwohnungen Alter Schulgarten Usedom|ap|||Strandstraße 54b|17459||zc|vr|mo
+Ferienwohnungen Frank Krämer|ap||||||11v|y1|mo
+Marlies Behn|ap|||Jägerstraße 5|17459||12s|yf|mo
+Schwedenrot|ch||||||10n|wv|mo
+Steinbock-Ferienwohnungen Usedom|ap|||Strandstraße 46|17459||zp|wc|mo
+Stern Usedom|ap|||Triftweg|17459||115|xd|mo
+Usedom Ferienwohnungen Tannengrund|ap|||Tannengrund 4|17459||102|wp|mo
+Waldesruh|ap|||Gerhart-Hauptmann-Straße 2|17459||12e|wx|mo

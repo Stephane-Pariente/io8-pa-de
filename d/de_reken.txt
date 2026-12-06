@@ -1,0 +1,9 @@
+@de_reken|51.6|6.9|de|Reken
+Hotel-Restaurant Luetkebohmert|h||12|Landsbergstraße 25|48734||1ug|1iv|o
+Altes Amtshaus|mh||5|Hauptstraße 23|48734||1sg|13r|o
+Berghotel Hohe Mark|h|||Werenzostraße 17|48734||1ty|16k|o
+Eichenhof|h|||Dorfstraße 4|48734||1fp|12d|o
+Fewo/Zimmer Lammersmann|mh||||||1sm|139|o
+Hotel Schmelting|h|||Velener Straße 3|48734||1sn|12r|o
+Jugendherberge Groß Reken|ah|||Coesfelder Straße 18|48734||1tp|17l|o
+Schlafgut|h|||Frankenstraße 37|48734||1kt|y3|o

@@ -1,0 +1,7 @@
+@de_antdorf|47.6|11.1|de|Antdorf
+Pension Maria|mh||12|Waldramstraße 1|82387||16b|1mi|o
+Antdorfer Gästehaus|mh||9|Schleierweg 8|82387||16n|1me|o
+Gästehaus Orterer|mh|||Hauptstraße 28|82387||15h|1l4|o
+Leonhardhof|mh|||2|82387||1c6|1fk|o
+Zum Broslhof|mh|4||Frauenrain 4|82387||12x|1mb|o
+Pöckhof|ap|||Kirchplatz 2|82387||15w|1l9|mo

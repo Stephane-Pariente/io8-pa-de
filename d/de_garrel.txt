@@ -1,0 +1,150 @@
+@de_garrel|52.8|7.8|de|Garrel
+Auehof|h|||Nikolausdorfer Straße 21|49681||19t|1ug|o
+Bahlmann's Pension|mh|||Kampweg 4|49681||wd|190|o
+Blockhaus Ahlhorn|ah||||||zq|2l8|o
+Bürgerklause Tapken|h|||Hauptstraße 8|49681||18b|1qr|o
+DJH Jugendherberge Thülsfelder Talsperre|ah|||Am Campingplatz 7|49681||xf|15q|o
+Gasthaus Witte-König|h|||Beverbrucher Damm 32|49681||15s|2bt|o
+Hotel Heidegrund|h|||Drei-Brücken-Weg 10|49681||ve|160|o
+Hotel geschlossen|h|||Drei-Brücken-Weg 4|49681||wl|14d|o
+Hotel zur Post|h|||Hauptstraße 34|49681||17m|1qb|o
+Ferienhaus Marlene|ch|4|7|Am Fischerheim 19|49681||ya|142|mo
+10|ch||||||xu|14c|mo
+101|ch||||||y1|14e|mo
+102|ch||||||y2|14d|mo
+103|ch||||||y3|14c|mo
+104|ch||||||y3|14b|mo
+105|ch||||||y4|14a|mo
+106|ch||||||y4|148|mo
+107|ch||||||y2|149|mo
+109|ch||||||y0|14c|mo
+11|ch||||||xu|14e|mo
+110|ch||||||xz|14d|mo
+111|ch||||||xx|14c|mo
+113|ch||||||xz|14b|mo
+114|ch||||||y0|149|mo
+115|ch||||||y1|148|mo
+116|ch||||||y2|147|mo
+117|ch||||||y3|146|mo
+118|ch||||||y2|144|mo
+119|ch||||||y1|146|mo
+12|ch||||||xw|14f|mo
+120|ch||||||xz|147|mo
+121|ch||||||xy|148|mo
+122|ch||||||xx|14a|mo
+123|ch||||||xw|149|mo
+124|ch||||||xx|147|mo
+125|ch||||||xy|146|mo
+126|ch||||||xz|145|mo
+127|ch||||||y0|144|mo
+128|ch||||||y1|143|mo
+13|ch||||||xy|14i|mo
+130|ch||||||xx|145|mo
+14|ch||||||xx|14i|mo
+15|ch||||||xw|14i|mo
+16|ch||||||xu|14i|mo
+17|ch||||||xu|14l|mo
+18|ch||||||xw|14l|mo
+19|ch||||||xx|14l|mo
+20|ch||||||xz|14l|mo
+21|ch||||||y0|14n|mo
+22|ch||||||xz|14n|mo
+23|ch||||||xx|14o|mo
+24|ch||||||xv|14o|mo
+25|ch||||||xv|14q|mo
+26|ch||||||xw|14q|mo
+27|ch||||||xy|14q|mo
+28|ch||||||y0|14p|mo
+29|ch||||||y4|14q|mo
+3|ch||||||xv|14t|mo
+30|ch||||||y5|14s|mo
+32|ch||||||y6|14w|mo
+33|ch||||||y4|14y|mo
+34|ch||||||y3|14w|mo
+35|ch||||||y3|14u|mo
+36|ch||||||y2|14s|mo
+37|ch||||||y0|14t|mo
+38|ch||||||y1|14v|mo
+39|ch||||||y2|14x|mo
+4|ch||||||xx|14t|mo
+40|ch||||||y2|14z|mo
+41|ch||||||y1|150|mo
+42|ch||||||y0|14y|mo
+44|ch||||||xy|14z|mo
+45|ch||||||xz|151|mo
+46|ch||||||xz|154|mo
+47|ch||||||y1|153|mo
+48|ch||||||y3|152|mo
+49|ch||||||y4|151|mo
+50|ch||||||y6|150|mo
+51|ch||||||y7|14z|mo
+52|ch||||||y9|14z|mo
+53|ch||||||yb|14x|mo
+54|ch||||||yc|14w|mo
+55|ch||||||yd|14u|mo
+56|ch||||||yc|14s|mo
+57|ch||||||yb|14t|mo
+58|ch||||||ya|14v|mo
+59|ch||||||y8|14w|mo
+6|ch||||||xy|14s|mo
+60|ch||||||y8|14u|mo
+61|ch||||||y9|14s|mo
+62|ch||||||ya|14r|mo
+63|ch||||||yb|14p|mo
+64|ch||||||ya|14o|mo
+65|ch||||||y9|14p|mo
+66|ch||||||y8|14q|mo
+67|ch||||||y7|14r|mo
+7|ch||||||xu|149|mo
+73|ch||||||y9|14j|mo
+74|ch||||||y7|14l|mo
+84|ch||||||y4|14i|mo
+86|ch||||||y2|14l|mo
+87|ch||||||y1|14k|mo
+88|ch||||||y2|14j|mo
+89|ch||||||y3|14h|mo
+9|ch||||||xv|14c|mo
+91|ch||||||y4|14g|mo
+92|ch||||||y5|14f|mo
+93|ch||||||y6|14e|mo
+94|ch||||||y5|14c|mo
+95|ch||||||y4|14d|mo
+97|ch||||||y2|14g|mo
+98|ch||||||y1|14i|mo
+99|ch||||||xz|14g|mo
+Alberding|ap|4||Petersfelder Straße 65|49681||yp|19w|mo
+Chalet (nom non renseigné)|ch||||||ya|14l|mo
+Chalet (nom non renseigné)|ch||||||xu|154|mo
+Chalet (nom non renseigné)|ch||||||xy|144|mo
+Chalet (nom non renseigné)|ch||||||xg|155|mo
+Chalet (nom non renseigné)|ch||||||yo|14r|mo
+Dat Ferienhus|ch|||Am Katzenstein 29|49681||ya|14h|mo
+Ferienhaus Am See|ch|||Am Katzenstein 31|49681||yb|14g|mo
+Ferienhaus Araucaria|ch|||Am Katzenstein 5|49681||yi|14r|mo
+Ferienhaus Auszeit|ch|||Am Fischerheim 24|49681||ya|13y|mo
+Ferienhaus Bramlage I|ch|||Im Katzenberg 32|49681||yf|148|mo
+Ferienhaus Bramlage II|ch|||Am Katzenstein 34|49681||ye|146|mo
+Ferienhaus Brinker|ch|||Lindenallee 80|49681||y7|14j|mo
+Ferienhaus Elisa|ch|||Am Fischerheim 13|49681||y7|140|mo
+Ferienhaus Endless Summer|ch|||Am Katzenstein 39|49681||y9|14c|mo
+Ferienhaus Haus am See|ch|||Am Fischerheim 4|49681||y6|147|mo
+Ferienhaus Heidegrund|ch|||Nelkenweg 43|49681||xz|14w|mo
+Ferienhaus Kornblume|ch|||Am Katzenstein 18|49681||yi|14f|mo
+Ferienhaus LandBrise|ch|||Am Fischerheim 7|49681||y7|144|mo
+Ferienhaus Läken|ch|||Am Fischerheim 17|49681||y9|141|mo
+Ferienhaus Löwenzahn 25|ch|||Am Katzenstein 25|49681||yd|14h|mo
+Ferienhaus Löwenzahn 27|ch|||Am Katzenstein 27|49681||yc|14j|mo
+Ferienhaus NaturNah|ch|||Am Fischerheim 2|49681||y7|148|mo
+Ferienhaus Pieper|ch|||Eichenallee 108|49681||y1|14b|mo
+Ferienhaus Seestern|ch|||Am Katzenstein 10|49681||yl|14k|mo
+Ferienhaus Sophie|ch|||Am Katzenstein 37|49681||ya|14e|mo
+Ferienhaus Strandgut|ch|||Am Katzenstein 15|49681||yh|14o|mo
+Ferienhaus Strandlust I|ch|||Am Fischerheim 3|49681||yb|145|mo
+Ferienhaus Strandlust II|ch|||Am Fischerheim 8|49681||y4|143|mo
+Ferienhaus Strandperle|ch|||Am Katzenstein 12|49681||yj|14l|mo
+Ferienhaus Thoben|ch|||Eichenallee 100|49681||y0|14f|mo
+Ferienhaus Vier Jahreszeiten|ch|||Am Katzenstein 30|49681||ye|14a|mo
+Ferienhaus Villa Angela|ch|||Tannenkampstraße 21|49681||14r|1tq|mo
+Ferienlandhaus Hygge to Huus|ch|||Weidenweg 2a|49681||109|1wz|mo
+Ferienmühle an der Lethe|ch|||Mühlenweg 7|49681||1eg|2gk|mo
+Ferienwohnung Wachtendorf|ap|||Zum Strand 3|49681||y2|15l|mo

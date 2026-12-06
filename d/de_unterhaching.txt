@@ -1,0 +1,10 @@
+@de_unterhaching|47.9|11.5|de|Unterhaching
+Hotel Schrenkhof|h|3|25|Leonhardsweg 6|82008||18a|y3|o
+Apartimo Unterhaching|h|||Grünwalder Weg 10|82008||17j|uh|o
+Beckenlehner|h|3||Korbinianstraße 8|82008||18q|xi|o
+Fresh Inn|h|||Grünwalder Weg 20d|82008||17l|td|o
+Holiday Inn|h|||Inselkammerstraße 7-9|82008||179|ug|o
+Hotel Demas|h|||Hauptstraße 32|82008||18w|w0|o
+Hotel Kölbl|h|||Münchner Straße 107|82008||1bq|te|o
+NH Hotel München Unterhaching|h|4||Leipziger Straße 1|82008||1a9|w1|o
+Otto 26|ah|||Ottobrunner Straße 26|||18c|yl|o

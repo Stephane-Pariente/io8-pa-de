@@ -1,0 +1,12 @@
+@de_merzig|49.3|6.4|de|Merzig
+Haus Aloysia am Saarlandweg|mh||1|Büdinger Straße 13|66663||yr|1aa|o
+Gasthaus Kerber|h|||Luxemburger Straße 19|66663||19p|1i6|o
+Gasthof Schmitt|mh|||Schillerstraße 1|66663||13t|1w9|o
+Holiday Inn Express Merzig|h||||||13m|1r7|o
+Hotel Laux|h|||Perler Straße 8|66663||17s|1bb|o
+Sonnenhof|h|||Zum Sonnenwald 42|66663||1cl|1oe|o
+Zum Römer|h|3||Schankstraße 2|66663||12p|1tc|o
+Alte Schmiede|ch|||Bachstraße 5|66663||1au|24m|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||13d|1ot|mo
+Fewo|ch|4|||||17a|20y|mo
+Heidwaldhof|ap|||Heidwaldhof 1|66663||10m|182|mo

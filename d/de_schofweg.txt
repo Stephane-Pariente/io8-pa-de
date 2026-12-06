@@ -1,0 +1,17 @@
+@de_schofweg|48.7|13.0|de|Schöfweg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof zum Sonnenwald|pe|||Sonnenwaldstr. 3|94572||12x|1rs||1
+Gasthof zum Sonnenwald|pe|4||Sonnenwaldstr. 3|94572||12x|1rs||1
+Langfurther Hof|h|||Brotjacklriegelweg 2|||xq|1jh|o
+Panorama-Landgasthof Ranzinger|pe|||Langfurth 30|94572||z0|1k7||1
+Pension u. Cafe Anneliese|pe|||Marienplatz 6|94572|||||1
+Sporthotel Sonnenwald|h||||||wv|1ha|o
+Chalet (nom non renseigné)|ch||||||xf|1kl|mo
+Ferienhaus Glessinger|ap|||Brotjacklriegelweg 16|94572||||m|1
+Ferienhaus Plattenstein|ch||||||1da|1rh|mo
+Ferienhaus bavarianSKYline|ap|||Feriendorf Sonnenwald 28|94572||||m|1
+Ferienland Sonnenwald|ch||||||zb|1k4|mo
+Ferienwohnung Fam. Geier|ap|||Rachelstraße 8|94572||||m|1
+Ferienwohnung Hüttinger|ap|||Hoffeldstr. 15|94572||||m|1
+Ferienwohnung Nirschl|ap|||Jägerriegel 30|94572||||m|1
+Wild Life Ranch|ap|||Mitterdorf 14|94572||||m|1

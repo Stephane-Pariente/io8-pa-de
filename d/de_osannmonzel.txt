@@ -1,0 +1,21 @@
+@de_osannmonzel|49.8|6.8|de|Osann-Monzel
+Landhotel Rosenberg|h|3|18|Steinrausch 9|54518||xi|16r|o
+Weingut und Gästehaus Zur Traube|mh|3|12|Moselstraße 58a|54518||v7|16u|o
+Rieslinghotel|mh||6|Moselstraße 16|54518||uc|17e|o
+Gästehaus Marietta|mh||4|Hüttenkopfstraße 3|54518||uy|16i|o
+Weingut Hubert Braun|mh||4|Wittlicher Straße 25|54518||z2|14q|o
+Pension Familie Rohr|mh||2||||ua|17j|o
+Zimmer am Weg|mh||1||||u5|16t|o
+Gaststätte und Pension Zur Traube|mh||||||v5|16u|o
+Ferienhaus Marlene|ch||8|Bernkasteler Straße 15|54518||y9|15l|mo
+Haus Rosenberg|ap||5||||yk|15j|mo
+Gästehaus Weingut Karl Veit|ap||||||u7|18h|mo
+Weingut Botzet-Reef|ap|||Hüttenkopfstraße 6|54518||uz|16e|mo
+Weingut Fritzen Gerd|ap|||Brunnenstraße 45A|54518||vc|15p|mo
+Weingut Landsmann Ernst|ap||||||uu|16a|mo
+Weingut Ludwig Harald|ap||||||vz|15w|mo
+Weingut Mathy-Schanz|ap||||||v0|16y|mo
+Weingut Pauly Arnold|ap||||||xo|17q|mo
+Weingut Sanders & Sanders|ap||||||v2|15z|mo
+Weingut Steffen-Herzog|ap|||Moselstraße 27|54518||un|175|mo
+Weinhaus Marmann|ap|4||Zum Rosenberg 32|54518||ym|15n|mo

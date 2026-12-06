@@ -1,0 +1,5 @@
+@de_wilkauhalau|50.5|12.4|de|Wilkau-Haßlau
+Ferienhaus Kreiner|mh||3|Cunersdorfer Straße 2|08112||15u|vg|o
+Landcafé|mh|||Schneeberger Straße 54|08112||190|15y|o
+Ferienwohnung Dennstedt|ap|||Bergweg 16|08112||1b6|14u|mo
+Haus mit Ausblick|ch|||Neue Straße 8|08112||1ar|15t|mo

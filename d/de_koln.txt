@@ -1,0 +1,366 @@
+@de_koln|50.7|6.7|de|Köln
+Marriott|h||365|Johannisstraße 76-80|||1w3|20p|o
+Hilton Cologne|h|4|296|Marzellenstraße 13-17|50668||1vk|1yz|o
+Moxy am Flughafen Köln-Bonn|h||250|Kennedystraße 14|51147||1dj|383|o
+Marriott Courtyard Cologne|h||236|Dagobertstraße 23-29|50668||1x5|1zu|o
+Moxy|h||222|Am Kabellager 15|51063||22r|2eb|o
+B&B Hotel Köln-City|h||221|Oskar-Jäger-Straße 115|50825||1vh|1ls|o
+Motel One Köln-Mediapark|h||218|Am Kümpchenshof 2|50670||1wm|1w8|o
+Meininger Hotel Köln West|h||209|Stolberger Straße 347|50933||1va|1gd|o
+25hours Hotel Köln The Circle|h||207|Im Klapperhof 22-24|50670||1v7|1vm|o
+Lindner Hotel Cologne City Plaza|h|4|180|Magnusstraße 20|50672||1ur|1v9|o
+Leonardo Hotel Airport Köln Bonn|h|4|177|Waldstraße 255|51147||1ea|35u|o
+DJH Jugendherberge Köln-Riehl - City-Hostel|ah||169|An der Schanz 14|50735||214|27d|o
+DJH Jugendherberge Köln-Deutz - City-Hostel|ah||157|Siegesstraße 5|50679||1ue|240|o
+Leonardo Royal Hotel Köln - Am Stadtwald|h||150|Dürener Straße 287|50935||1r5|1kl|o
+&REPEAT Köln Airport|h|4|145|Heidestraße 246|51147||186|34z|o
+Excelsior Hotel Ernst|h||138|Trankgasse 1-5|50667||1va|1z7|o
+Lindner Hotel Cologne Am Dom|h|4|130|An den Dominikanern 4a|50668||1vp|1yn|o
+V8 Hotel Köln at MOTORWORLD|h|4|110|Butzweilerstraße 35-37|50829||260|1j2|o
+CityClass Hotel am Dom|h|4|104|Am Hof 38 - 46|50667||1ul|1zw|o
+Hostel Köln|ah||72|Marsilstein 29|50676||1ta|1vl|o
+CityClass Hotel Alter Markt|h||63|Alter Markt 55|50667||1uf|204|o
+CityClass Hotel am Heumarkt|h||53|Auf dem Rothenberg 7-9|50667||1ty|20r|o
+Astor Aparthotel|h||50|Friesenwall 68|50672||1ud|1uy|o
+Nuno Hotel Köln City|h||50|Barbarossaplatz 4a|50674||1rn|1ve|o
+DJH Jugendherberge Pathpoint Cologne - Backpacker Hostel|ah||34|Allerheiligenstraße 15|50668||1we|1zo|o
+the Green|h||34|Freimersdorfer Weg 43|50859||21t|15j|o
+Hotel Ilbertz|h|3|26|Mindener Straße 6|50679||1u7|23l|o
+Hotel Heinzelmännchen|h||21|Hohe Pforte 5-7|50676||1sr|1z4|o
+Ihr Hotel Garni Köln|h||21|Bergisch Gladbacher Straße 1109|51069||269|2x6|o
+Blacksheep Hostel|ah||12|Barbarossaplatz 1|50674||1rf|1v9|o
+Hotel Zum Kostbaren Blut|h||9|Unter Käster 9|50667||1u3|208|o
+Boutique Hotel und Patisserie Alte Schreinerei|h||4|Auf der Ruhr 58a|50999||1c1|2jq|o
+Penny Pincher Inn|ah||4|Tempelstraße 26|50679||1t9|23u|o
+18arts Hotel|h|||Friesenstraße 33|50570||1ux|1vv|o
+1st floor hotel|h|||Neusser Straße 336|50733||229|1yf|o
+404-Hostel|ah|||Neusser Straße 404|50733||237|1y3|o
+A&O Köln Dom|h|||Komödienstraße 19-21|50667||1v3|1yt|o
+A&O Köln Hauptbahnhof|h|||Ursulaplatz 10-12|50668||1w6|1yy|o
+A&O Köln Neumarkt|ah|||Mauritiuswall 64-66|50676||1su|1v3|o
+AAA Budget|h|3||Eupener Straße 152|50933||1w8|1gs|o
+AMERON Hotel Regent|h|||Melatengürtel 15|50933||1ub|1m3|o
+Accent Severin Hotel|h|||Severinstraße 61|50678||1qc|1zt|o
+Adina Hotel Cologne|h|||Hans-Imhoff-Straße 1|50679||1vb|24s|o
+Adolph's Hotel|h|||Rüdellstraße 1|50737||29j|1t1|o
+Airport BusinessHotel|h|||Frankfurter Straße 643|51145||1io|2x2|o
+Altstadt- Hotel|h|||Salzgasse 7|50667||1u1|20o|o
+Aparthotel Adagio Köln City|h|||Blaubach 3|50676||1sg|1yu|o
+Apartment Hotel Citylight|h|||Appellhofplatz 9|50667||1uq|1xp|o
+Appartel am Dom|h|4||Allerheiligenstraße 2|50668||1w9|1zn|o
+Appartment Service Das Köln|h|||Hämergasse 4-14|50667||1u4|1xd|o
+Ariane|h|||Hohe Pforte 19|50676||1sx|1z4|o
+Ars Vivendi|h|3||Lahnstraße 30|51105||1su|29s|o
+Art Hotel|h|3||Heidestraße 225|51147||189|34c|o
+Art of Comfort Hotel Haus Ingeborg|h|||Grengeler Mauspfad 79|51147||1b8|350|o
+Artisthotel Monte Christo|h||||||1tq|1zf|o
+Artrock Downtown|h||||||1tg|1za|o
+Ayun Hotel|h|||Deutz-Mülheimer Straße 184|51063||1xz|28k|o
+B&B Hotel Köln Airport|h|||Lina-Bommer-Weg 3|51149||1of|2pa|o
+B&B Hotel Köln Porz|h|||Alter Deutzer Postweg 100|51149||1or|2ou|o
+B&B Hotel Köln-Ehrenfeld|h|||Mercedes-Allee 6|50825||1w3|1ib|o
+B&B Hotel Köln-Messe|h|||Gummersbacher Straße 6|50679||1ub|28z|o
+B&B Hotel Köln-West|h|||Max-Planck-Straße 46|50858||1q2|15r|o
+B-Chill|h|||Am Malzbüchel 1|50667||1t4|204|o
+Begarden Hof|h|||Adamstraße 27|50996||1hf|28n|o
+Best Western Plus Hotel Köln City|h|||Innere Kanalstraße 15|50823||1ui|1qb|o
+Black Hotels|h|||Vogelsanger Straße 282b|50825||1xy|1km|o
+Boarding-House|h|||Gummersbacher Straße 2|50679||1u3|28v|o
+Boardinghome Nippes|h||||||20p|1xp|o
+Boutique 003 Köln am Dom|h|||Andreaskloster 6/8|50667||1v9|1yy|o
+Boutique 026 Köln St. Michael|h|||Brüsseler Straße 26|50674||1t9|1t7|o
+Breslauer Hof am Dom|h|||Johannisstraße 56|50668||1vr|20f|o
+Buchholz|h|||Kunibertsgasse 5|50668||1wc|20x|o
+Cara Vita|h|||Norbertstraße 20|50670||1v6|1w4|o
+Casa Colonia|h|||Machabäerstraße 63|50668||1wd|20p|o
+Central - Hotel am Dom|h|||An den Dominikanern 3|50668||1vc|1yz|o
+Cerano City Hotel|h|||Elisenstraße 16|50667||1uw|1x8|o
+Chocolate Museum a-partments|h|||Holzgasse 16|50676||1sg|20s|o
+City Apartements|h|||Merowingerstraße 23|50677||1pb|1zs|o
+City Hotel Köln|h|||Clemensstraße 8|50676||1t2|1wc|o
+City Park Aparthotel|h|2||Venloer Straße 39|50672||1vb|1tb|o
+City Pension Storch II|h|||Im Stavenhof 22|||1x4|1z1|o
+City-Pension Storch I|h|||Steinfelder Gasse 26|50670||1v8|1wd|o
+Classic Hotel Harmonie|h||||||1w5|1yt|o
+Classik Hotel Antonius|h|||Dagobertstraße 32|50668||1wy|207|o
+Contihotel|h|||Brüsseler Straße 40-42|50674||1tk|1t7|o
+Die Wohngemeinschaft|ah|||Richard-Wagner-Straße 39|50674||1td|1t8|o
+Domblick Garni|h|3||Domstraße 28|50668||1we|1zz|o
+Domstern|h|3||Domstraße 26|50668||1wd|1zz|o
+Dorint An der Messe|h|||Deutz-Mülheimer Straße 22-24|50679||1ve|26d|o
+Dorint Hotel am Heumarkt Köln|h|||Pipinstraße 1|50667||1tg|1zj|o
+Drei Kronen|h|||Auf dem Brand 6|50667||1up|20p|o
+Drei Könige am Dom|h|||Marzellenstraße 58-60|50668||1vu|1z6|o
+Elite Hotel|h|||Meister-Gerhard-Straße 26|50674||1ro|1tn|o
+Elternhaus|h||||||1qz|1oc|o
+Enteresan|h|||Frankenwerft 13|50667||1tx|20y|o
+Essential by Dorint|h|||Aachener Straße 1059-1061|50858||1u1|168|o
+EuroNova arthotel|h|||Zollstockgürtel 65|50969||1ks|1t3|o
+Flandrischer Hof|h|3||Flandrische Straße 3-11|50674||1tw|1u7|o
+Fortune|h||||||2a9|1x5|o
+Gallery Loft Cologne|h||||||1x5|1n4|o
+Garner|h|||Hauptstraße 369|51143||1fa|2qr|o
+Garner Hotel Cologne Engelbertz|h|||Obenmarspforten 1;3|50667||1u3|1za|o
+Garten Hotel Ponick|h|||Königsberger Straße 5-9|||1tn|137|o
+Gasthaus "Laternchen"|h|||Pescher Straße 1|50765||2bx|16a|o
+Gasthaus Kranz|h|||Bergerstraße 117|51145||1h4|2tm|o
+Gasthaus Krone|h|||St.-Tönnis-Straße 12|50769||2th|1a9|o
+Gasthaus Wessel|h|||Eiler Straße 137|51107||1pc|2y2|o
+Goethe|h||||||1v5|11c|o
+Gut Keuchhof, Landhaus|h|||Braugasse 14|50859||1vs|zi|o
+Gästehaus Köln Kettengasse|mh|||Pfeilstraße 43|50672||1u2|1v4|o
+HOPPER Hotel St. Josef|h|||Dreikönigenstraße 1-3|50678||1qe|20d|o
+Hamacher GmbH Gesundheitsdienste|h|||Schubertstraße 56|51145||1gq|2y2|o
+Hansadom|h|||Hansaring 96|50670||1xd|1yt|o
+Haus Hotel Kürten|h|||Wahner Straße 28|51143||1a4|2or|o
+Haus Marienburg|h|||Robert-Heuser-Straße 3|50968||1jp|23q|o
+Haus Odendahl|h|||Sinnersdorfer Straße 80|50769||2p7|15c|o
+Haus Weiden-Eck|h|||Aachener Straße 1130|50858||1u8|13t|o
+Haus Wester|h||||||2gk|1fv|o
+Haus am Dom|h|||Jakordenstraße 12|||1w6|209|o
+Hazienda|h|||Rondorfer Hauptstraße 97|50997||1az|1z1|o
+Heideklause|h|||Heidestraße 182|51147||183|33l|o
+Holiday Inn Express|h|||Tiefentalstraße 72|51063||24p|2d7|o
+Hotel 1147|h|||Aachener Straße 1147|50858||1u4|13z|o
+Hotel Ahl Meerkatzen|h|||Mathiasstraße 21|50676||1ss|1zy|o
+Hotel Akazienhof|h||||||1ec|32d|o
+Hotel Allegro|h||||||1t4|20y|o
+Hotel Alt Deutz|h|||Graf-Geßler-Straße 13|50679||1tz|24u|o
+Hotel Altera Pars|h|||Thieboldsgasse 133|50676||1tb|1wr|o
+Hotel Altstadt Bräu|h||||||1uk|202|o
+Hotel Am Museum|h|||Unter Taschenmacher 18-20|50667||1ul|205|o
+Hotel Am Römerbrunnen|h|||Komödienstraße 54|50667||1v4|1xu|o
+Hotel Ambiente|h|3||Oberstraße 53|51149||1j3|2ho|o
+Hotel Anke|h|||Venloer Straße 680|50827||1zy|1iy|o
+Hotel Arena|h|||Vorsterstraße 55-59|51103||1uj|2bh|o
+Hotel Ariana|h|||Zülpicher Straße 339|50937||1pa|1ob|o
+Hotel Arkadia|h|2||Gaußstraße 29|51063||1xr|29d|o
+Hotel Bauernschänke|h|||Longericher Hauptstraße 2|50739||2b6|1mq|o
+Hotel Berg|h|||Brandenburger Straße 6|50668||1w1|203|o
+Hotel Boulevard|h|||Hansaring 14|50670||1w6|1vu|o
+Hotel Brandenburger Hof|h|||Brandenburger Straße 2-4|50668||1w1|202|o
+Hotel Böhmer|h|||Kalker Hauptstraße 216|51103||1ua|2dj|o
+Hotel Bürgerhof|h|||Bürgerstraße 16-18|50667||1ue|203|o
+Hotel Callas am Dom|h|3||Hohe Straße 137|50667||1un|1z6|o
+Hotel Capima|h|||Robert-Perthel-Straße 10|50739||25h|1pn|o
+Hotel Chelsea|h|||Jülicher Straße 1|50674||1sz|1te|o
+Hotel Christina|h|||Bischofsweg 52|50969||1o9|1xb|o
+Hotel City|h|||Ursulagartenstraße 26|50668||1wh|1yo|o
+Hotel Coellner Hof|h|||Hansaring 100|50670||1xf|1z1|o
+Hotel Colonia|h|2||Christophstraße 16|50670||1vr|1w8|o
+Hotel Der Löwenbräu|h|3||Frankenwerft 21|50667||1u1|20w|o
+Hotel Domspitzen|h|||Domstraße 25|50668||1w5|1zt|o
+Hotel Eden am Hof|h|||Am Hof 18|50667||1um|1zi|o
+Hotel Eigel|h|||Eigelstein 45|50668||1wi|1z7|o
+Hotel Elsass|h|||Elsaßstraße 20|50677||1p7|1zu|o
+Hotel Erker Hof|h|||Kölner Straße 53|51149||1ii|2n5|o
+Hotel Esplanade|h|||Hohenstaufenring 56|50674||1sp|1us|o
+Hotel Europäischer Hof|h|||Appellhofplatz 31|50667||1ux|1xh|o
+Hotel Falderhof|h||||||196|2d9|o
+Hotel Freiheit|h|||Siegburger Straße 33-37|50679||1tg|23c|o
+Hotel Garni Emir|h|||Hansaring 82|||1x9|1yj|o
+Hotel Garni Stamac|h|||Artilleriestraße 34|51147||1ae|34u|o
+Hotel Germania|h|||Aachener Straße 1230|50859||1ua|10v|o
+Hotel Gertrudenhof|h|||Hauptstraße 78|50996||1hv|29m|o
+Hotel Glockengasse|h|||Glockengasse 64-66|50667||1ua|1xe|o
+Hotel Godorfer Mühle|h|||Godorfer Hauptstraße 61|50997||155|24j|o
+Hotel Graf Adolph|h|||Adolphstraße 12|50679||1tb|245|o
+Hotel Haus Berger|h|||Uferstraße 73|50996||1h2|2hu|o
+Hotel Haus Godorf|h|||Am Godorfer Kirchweg 10|50997||161|23x|o
+Hotel Haus Rügen|h|||Eibenweg 5a|50767||2de|1kw|o
+Hotel Haus Schwan|h|||Dürener Straße 235|50931||1rm|1mr|o
+Hotel Hayk|h|3||Frankenwerft 9|50667||1tw|20y|o
+Hotel Ibis Köln Airport|h|||Alter Deutzer Postweg 95|51149||1op|2oi|o
+Hotel Ibis Köln Am Dom|h|||Bahnhofsvorplatz|50667||1ve|1zn|o
+Hotel Imperial|h|||Barthelstraße 93|50823||1vh|1pq|o
+Hotel Kaiser am Wienerplatz|h||||||20u|2cz|o
+Hotel Karsten|h|||Linder Weg 4|51147||180|33x|o
+Hotel Köln 2020|h|||Neusser Straße 494|50737||24k|1xk|o
+Hotel Königshof|h|||Richartzstraße 14-16|50667||1up|1z1|o
+Hotel La Isla|h|||Eintrachtstraße 4|50668||1wq|1z4|o
+Hotel Lale|h|||Jahnstraße 22|50676||1si|1vb|o
+Hotel Lindenhof|h|||Neusser Straße 654|50737||272|1wp|o
+Hotel Lorien|h||||||229|2l9|o
+Hotel Ludwig|h|||Brandenburger Straße 24|50668||1vz|20e|o
+Hotel Lyskirchen|h||||||1su|20u|o
+Hotel MEDO Köln|h|||Edmund-ter-Meer-Straße 2a|51061||2aw|2a3|o
+Hotel Mado|h|||Moselstraße 36|50674||1r1|1un|o
+Hotel Matheisen|h|||In der Lohn 47|50769||2t9|1a6|o
+Hotel Merian|h|||Allerheiligenstraße 17|50668||1wb|1zn|o
+Hotel Merkenich|h|||Merkenicher Hauptstraße 150|50769||2i9|205|o
+Hotel Moji|h|||Kalker Hauptstraße 233|51103||1ud|2di|o
+Hotel Mondial am Dom Cologne MGallery|h|||Kurt-Hackenberg-Platz 1|50667||1up|20g|o
+Hotel Müller|h|||Brandenburger Straße 20|50668||1w0|20b|o
+Hotel Osteria Centovini|h|||Bahnstraße 12|50858||1v4|120|o
+Hotel Radisson Blu|h|||Messe-Kreisel 3|50679||1vr|276|o
+Hotel Rahmani|h||||||1ul|2bm|o
+Hotel Regina|h|||Vogelsanger Straße 273|50825||1y0|1k1|o
+Hotel Rheinblick|h|||Uferstraße 20|50996||1hd|2c9|o
+Hotel Römerhafen|h|||Am Bollwerk 9-11|50667||1uk|20p|o
+Hotel Röttgen Haus|h|||Brühler Landstraße 409|50997||18t|1r6|o
+Hotel Servatius|h|3||Servatiusstraße 73|51109||1t8|2oe|o
+Hotel Sion|h|||Kleine Budengasse 15|50667||1ug|200|o
+Hotel Skada City Cölln|h|||Constantinstraße 78|50679||1ui|24l|o
+Hotel Skada Köln|h|||Solinger Straße 1|51103||1wg|2cs|o
+Hotel Spiegel|h|||Hermann-Löns-Straße 122|51147||1bw|32u|o
+Hotel Sportzentrum|h|||Wilhelm-Ruppert-Straße 38|51147||17o|30k|o
+Hotel Stadt Viersen|h|||Viersener Straße 32|50733||215|1xj|o
+Hotel Stadtpalais|h||||||1tt|26t|o
+Hotel Storch|h|||Gladbacher Straße 32|50672||1wd|1ui|o
+Hotel Tempelhof|h|||Tempelstraße 22|50679||1ta|23v|o
+Hotel Thomas|h|||Volkhovener Weg 176|50767||2ec|1ii|o
+Hotel Triton|h|||Aachener Straße 1128|50858||1u9|146|o
+Hotel Uhu|h|3||Dellbrücker Hauptstraße 201|51069||25v|2ud|o
+Hotel Viktoria|h|||Worringer Straße 23|50668||1yh|22p|o
+Hotel Warsteiner Hof|h|||Schleswigstraße 18|51065||1z1|2df|o
+Hotel Wilms|h|||Grevenbroicher Straße 16|50829||23f|1ah|o
+Hotel Windsor|h|3||Von-Werth-Straße 36-38|50670||1w6|1w1|o
+Hotel Wolffram|h|||Nachtigallenstraße 51|51147||19i|336|o
+Hotel Zagreb|h||||||22z|2o9|o
+Hotel Ziegenhagen|h|||Plankgasse 62|50668||1ww|1yo|o
+Hotel Zum Jägerhof|h|||Hauptstraße 188|51143||1b9|2oa|o
+Hotel Zur 1000|h|||Venloer Straße 1000|50829||220|1eo|o
+Hotel Zur Hummel|h|||Amsterdamer Straße 80|50735||21g|22q|o
+Hotel Zündorf|h|||Berliner Straße 2|51149||1k2|2ig|o
+Hotel am Augustinerplatz|h|4||Hohe Straße 30|50667||1tg|1z7|o
+Hotel am Chlodwigplatz|h|||Merowingerstraße 33|50677||1p9|1zi|o
+Hotel am Flughafen|h|||Heidestraße 244|51147||186|34w|o
+Hotel an der Philhamonie|h|||Große Neugasse 36|50667||1ul|20l|o
+Hotel im Kupferkessel|h|||Probsteigasse 4-6|50670||1vt|1w8|o
+Hotel im Leskan Park|h|||Waltherstraße 49-51|51069||26d|2v8|o
+Hotel zur Malzmühle|h||||||1t7|20f|o
+Hotel-Garni Geisler|h|3||Frankfurter Straße 172|51147||17c|2zm|o
+Hotel-Restaurant Bürgerhof|h||||||28k|20p|o
+Hotel-Restaurant Goebels|h|||Kirchgasse 1|50765||2fo|17v|o
+Humboldt 1|h|||Kupfergasse 4|50667||1up|1xq|o
+Humboldt1 Palais-Hotel|h|||Kupfergasse 10|50667||1up|1xp|o
+Hyatt Regency Cologne|h|5||Kennedy-Ufer 2a|50679||1us|22w|o
+IHR Hotel Garni|h||||||26a|2x6|o
+Ibis Budget Köln Messe|h|||Brügelmannstraße 7|50679||1vr|27p|o
+Ibis Hotel Köln Messe|h|||Brügelmannstraße 1|50679||1vo|27i|o
+Ibis Köln Centrum|h|||Neue Weyerstraße 4|50676||1rw|1vz|o
+Innception|h|||Hohenzollernring 86|50672||1v7|1uv|o
+Insel-Hotel|h|||Constantinstraße 96|50679||1ud|257|o
+Kolping Jugendwohnen Köln-Mitte|h|||Helenenstraße 13|||1ul|1wh|o
+Kommerz|h|||Johannisstraße 30-34|50668||1vl|20e|o
+Koncept Hotel International|h|||Blaubach 13|50676||1s2|1y4|o
+Koncept Hotel Josefine|h|||Niehler Straße 104|50733||21m|206|o
+Kunibert der Fiese|h|||Am Bollwerk 1-5|50667||1ui|20q|o
+Köln City Apartments|h|||Merowingerstraße 23|50677||1pb|1zs|o
+Köln City Hotel|h|||Frankfurter Straße 61|51065||1zy|2dy|o
+Kölner Pension|mh|||Weidengasse 54|50668||1x0|1yn|o
+Kölnotel|h||||||1xj|1ob|o
+La Maison|h|||Tempelstraße 6|50679||1tg|23x|o
+Lasthaus am Ring|h||||||1u2|1uk|o
+Latio|h|||Mengenicher Straße 12|50767||2ap|1cv|o
+Legend Hotel|h|||Bürgerstraße 2|50667||1ua|201|o
+Leonardo Hotel|h|||Waldecker Straße 11-15|51065||1wv|2cx|o
+Leonardo Royal Hotel Cologne Bonn Airport|h|||Josef-Broicher-Straße 11|51145||1f7|301|o
+Leonet|h|||Rubensstraße 33-35|50676||1sy|1v3|o
+Liberty Hotel Cologne|h|||Karlstraße 5-7|50679||1u3|23l|o
+Limehome Köln Friesenplatz|h|||Friesenplatz 15|||1us|1ua|o
+Lint Hotel Köln|h|||Lintgasse 7|50667||1u5|20h|o
+Loginn|h|||Am Bahnhof 91|51147||18q|2xa|o
+Maison Marsil Boutique Hotel|h|||Marsilstein 25-27|50676||1tb|1vn|o
+Maritim Hotel|h|||Heumarkt 20|50667||1tg|20s|o
+Maugeri Ital. Hotel|h|||Peter-Stühlen-Straße 118-120|||1ut|2b3|o
+Mauritius-Hotel|h|||An der Malzmühle 8|50676||1sz|207|o
+Mecure|h|||Belfortstraße 9|50668||1y2|211|o
+Mercure Hotel|h|||Belfortstraße 2|50668||1xz|21c|o
+Mercure Hotel Köln West|h|||Horbeller Straße 1|50858||1p1|17a|o
+Mercure Severinshof|h|||Kleine Spitzengasse 1|50676||1rs|1za|o
+Merlin|h|||Siegesstraße 40|50679||1uc|24c|o
+Messehotel Köln-Deutz|h|||Theodor-Hürth-Straße 2|50679||1t4|25k|o
+Miramar|ah|||Merkenicher Straße 173|||285|20z|o
+Moji 2|h|||Sieversstraße 14-16|51103||1tu|2c7|o
+Motel One|h|||Tel-Aviv-Straße 6|50676||1sa|1ys|o
+Motel One Köln-Messe|h|||Hans-Imhoff-Straße 3|50679||1v9|24v|o
+Motel One Köln-Neumarkt|h|||Cäcilienstraße 32|50667||1ti|1xr|o
+NH Köln - City|h|4||Holzmarkt 47|50676||1s3|20t|o
+Novotel Koeln City|h|4||Bayenstraße 51|50678||1r0|217|o
+Nüssenberger Hof|h|||Am Nüssenberger Hof 1|50829||27n|1cw|o
+Opera|h|3|||||1tw|1yn|o
+PLAZA Premium Köln|h|||Clevischer Ring 121|51063||23f|2d2|o
+Pension Europa|h|||Buchheimer Straße 36a|51063||213|2bv|o
+Pension Helenenwall|h||||||1sv|243|o
+Pension Jansen|mh||||||1tg|1tc|o
+Pension Otto|mh||||||1tg|1tb|o
+PhiLeRo Hotel Köln|h|4||Bennoplatz 2|51103||1uj|2g4|o
+Premier Inn - Cologne City Mediapark Hotel|h|||Hansaring 97|50670||1x6|1xq|o
+Premier Inn Köln City Centre|h|||Ursulaplatz 9-11|||1w4|1yx|o
+Premier Inn Köln City Süd|h|||Perlengraben 2|50676||1ry|1yh|o
+Prevôt|h||||||1uo|20p|o
+Pullman Cologne|h|5||Helenenstraße 14|50667||||o
+Rhein-Hotel Sankt Martin|h|3||Frankenwerft 31|50667||1u6|20w|o
+Rheinstation|h|||Karlstraße 9|50996||1i6|29x|o
+Ruby Ella|h|||Hohenzollernring 79-83|50672||1v4|1uj|o
+SMARTY Hotel|h|||Kaiserstraße 52|51145||1ec|2x1|o
+Sandmanns|h|||An den Dominikanern 7|50668||1vd|1yw|o
+Santo|h|||Dagobertstraße 20-26|50668||1wz|1zw|o
+Savoy Boardinghouse|h|||Eigelstein 22|50668||1wh|1zb|o
+Savoy Hotel|h|||Turiner Straße 9|50668||1wh|1zf|o
+Shiva´s CitySleep|ah|||Geldernstraße 22|50739||205|1un|o
+Smarty|ah|||Engelbertstraße 33-35|50674||1su|1u5|o
+Smarty Cologne Dom Hotel|h|||An den Dominikanern 1|50668||1vc|1z0|o
+Stadthotel am Römerturm|h||||||1ul|1wd|o
+Stadtwald-Hotel|h|||Aachener Straße 419|50933||1ts|1li|o
+Star am Dom|h|3||Ursulastraße 4-8|50668||1w3|1ys|o
+Station|h|||Marzellenstraße 44-56|50668||1vt|1z5|o
+Statthaus|h|||Steinfelder Gasse 33|50670||1vc|1wc|o
+Stayery Köln Ehrenfeld|h||||||1xf|1n0|o
+Steeps|h|||Hauptstraße 118|50996||1hc|2a8|o
+Steigenberger Hotel Köln|h|||Habsburgerring 9-13|50674||1ti|1u3|o
+Stern am Rathaus|h|1||Bürgerstraße 6|50667||1ub|202|o
+Sun|h|||Plankgasse 7|50668||1wk|1y1|o
+Tagungs- Und Gästehaus St. Georg|ah|||Rolandstraße 61|50677||1oq|1z9|o
+The Ascot Hotel|h|||Hohenzollernring 95|50672||1v9|1up|o
+The Deutz|h|||Adam-Stegerwald-Straße 9|51063||1xk|28j|o
+The Dom Hotel|h||||||1v4|1z4|o
+The Midtown Hotel|h|||Kaiser-Wilhelm-Ring 48|50672||1w2|1vl|o
+The New Yorker Hotel|h|||Deutz-Mülheimer Straße 204|51063||1yu|29i|o
+The Qvest|h|||Gereonskloster 12|50670||1vm|1vx|o
+Theis|h|||Venloer Straße 334|50823||1xe|1oi|o
+UHU-Gästehaus|h|||Dellbrücker Hauptstraße 205|51069||25y|2ud|o
+Upstairs|h|||Alsenstraße 25-27|50679||1u8|24l|o
+Urban Loft|h|||Eigelstein 41|50668||1wh|1z3|o
+Villa Sophia|h|||Riehler Straße 8|50668||1xx|20d|o
+Wasserturm Hotel Cologne, Curio Collection by Hilton|h|||Kaygasse 2|50676||1sc|1xx|o
+Weltempfänger|ah|||Venloer Straße 196|50823||1wf|1qp|o
+West End Hotel|h||||||1wg|1hh|o
+XII Apostel Albergo Hotel|h||||||1tz|20f|o
+Zollstocker Treff|h|||Höninger Weg 318|50969||1ku|1v9|o
+Zur Post|h|||Frankfurter Straße 206|51147||17z|2z5|o
+Zur Post am Dom|h|||Marzellenstraße 7|50667||1va|1z1|o
+Zur guten Quelle|h|||Deutzer Freiheit 59|50679||1tt|23q|o
+art'otel cologne|h|||Holzmarkt 4|50676||1s6|213|o
+day8hotel|h|||Sülzgürtel 31|50937||1nd|1pf|o
+ibis budget Köln Marsdorf|h|||Toyota-Allee 42|50858||1nu|17s|o
+nh Collection Köln Mediapark|h|4||Im Mediapark 8b|50670||1wv|1vd|o
+pilar|h|||Siegesstraße 34|50679||1ub|249|o
+rugs HOTEL Köln|h|||Karlstraße 2|50996||1i6|29s|o
+the niu Mill|h|||Genovevastraße 26|51065||210|2d2|o
+THE17 - Serviced Apartments|ap||9|Waldecker Straße 17|51065||1wy|2cz|mo
+Apartment Airport Köln|ap|||Waldstraße 66|51145||1ef|305|mo
+Appartement touristique (nom non renseigné)|ap||||||1jc|2am|mo
+Chalet (nom non renseigné)|ch||||||2bm|1g8|mo
+Cooper|ch||||||1ja|2ai|mo
+Country|ch||||||1jb|2at|mo
+Cube|ch||||||1j9|2as|mo
+DomTopView|ap|||Kennedy-Ufer 1|50679||1u0|22q|mo
+Hausen|ch||||||1j8|2am|mo
+Hôtel (nom non renseigné)|h|||Boisseréestraße 20|50674||1sf|1st|mo
+Hôtel (nom non renseigné)|h|||Moselstraße 4|50674||1qs|1v5|mo
+Hôtel (nom non renseigné)|h|||Friesenstraße 63-67|50670||1uu|1vb|mo
+Hôtel (nom non renseigné)|h|||Graseggerstraße 139|50737||29s|1qk|mo
+Hôtel (nom non renseigné)|h|||Eintrachtstraße 67|50668||1wg|1yg|mo
+Hôtel (nom non renseigné)|h|||Am Hof 46|50667||1ul|1zz|mo
+MyCologne|ap|||Belfortstraße 9|||1y2|214|mo
+Naturfreundehaus Köln-Kalk|ch|||Kapellenstraße 9a|51103||1u8|2ed|mo
+Numa Köln Ehrenfeld|ap|||Venloer Straße 241|50823||1wl|1q0|mo
+Nuva Apartments|ap|||Hohenzollernring 46|50672||1uh|1up|mo
+Park Avenue Apartments|ap|||Domstraße 21|50668||1w4|1zt|mo
+River|ch||||||1j7|2aq|mo
+Strunde-Haus|ap|||Thurner Kamp 105|51069||22i|2y5|mo
+Sunny|ch||||||1jb|2aj|mo
+Town|ch||||||1j7|2ap|mo
+Youniq|ap||||||1wj|1px|mo

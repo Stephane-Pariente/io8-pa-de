@@ -1,0 +1,6 @@
+@de_sittensen|53.1|9.4|de|Sittensen
+Hotel zur Mühle|h|||Bahnhofstraße 25|27419||1ep|ta|o
+Landart Hotel|h|||Kirchenweg 2|27419||1cr|t5|o
+Pension Kropp|mh|||Fritz-Reuter-Straße 6|27419||1fx|u1|o
+Ferienhaus Sittensen|ch|||Zum Fahnenholz 31|27419||19j|sq|mo
+Haasehof|ch|||Lindenstraße 5|27419||1dl|su|mo

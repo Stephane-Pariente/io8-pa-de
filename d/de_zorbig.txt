@@ -1,0 +1,5 @@
+@de_zorbig|51.5|12.0|de|Zörbig
+BI Hotel|h|||Rödgener Straße 16|06780||11x|1ev|o
+Pension Haus am See|mh|||Vor dem Leipziger Tor 2|06780||yj|y8|o
+Restaurant und Pension Heideloh|mh||||||yl|1k0|o
+Motel (nom non renseigné)|mo||||||120|1jj|mo

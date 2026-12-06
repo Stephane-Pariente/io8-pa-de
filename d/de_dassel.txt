@@ -1,0 +1,9 @@
+@de_dassel|51.6|9.5|de|Dassel
+Alte Wassermühle|mh|||Friedrichshausen 9|37586||19x|1c5|o
+Deutsche Eiche|h|||Obere Straße 14|37586||1k3|1gd|o
+Gästehaus Klenke|mh|||Obere Straße 1|37586||1k5|1g3|o
+Wilhelm-Busch-Landhotel|h|||Weiße Mühle 11|37586||1wu|1qh|o
+Ferienhaus am Solling|ch|||An der Stadtmauer 4|37586||1ju|1gu|mo
+Haus 4|ch|||Friedrichshausen 4|37586||19d|1am|mo
+Landhaus-Idylle|ap||||||1we|1ph|mo
+Villa Dassel|ch|||Brunnenstraße 2|37586||1ka|1gz|mo

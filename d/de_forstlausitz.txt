@@ -1,0 +1,11 @@
+@de_forstlausitz|51.6|14.4|de|Forst (Lausitz)
+Am Kegeldamm|mh||6|Kegeldamm 13|03149||13d|1yq|o
+Am Waldgürtel|mh|||Am Waldgürtel 31|||107|1tl|o
+Gasthaus Sacro|mh|||Forster Straße 75|03149||1b9|1w9|o
+Gästehaus der Evangelisch-Freikirchlichen Gemeinde|mh||||||13q|1vc|o
+Hotel "Zum Blauen Dach"|h||||||1f9|1j2|o
+Hotel Haufe|h|||Cottbuser Straße 123|03149||14p|1sn|o
+Hotel Rosenstadt Forst|h|||Domsdorfer Kirchweg 14|03149||xp|1q3|o
+Pension Koinzer|mh|||Spremberger Straße 178|03149||ym|1nj|o
+Wilke|mh||||||10c|1wq|o
+Bahnhof Mulknitz|ap|||Bahnhof 1|03149||1au|1kf|mo

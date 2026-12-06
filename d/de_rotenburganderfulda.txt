@@ -1,0 +1,14 @@
+@de_rotenburganderfulda|50.8|9.5|de|Rotenburg an der Fulda
+BKK Akademie|h||218|Am Alten Feld 30|36199||1jc|1vl|o
+Göbel's Hotel Rodenberg|h|4|186|Heinz-Meise-Straße 98|36199||1ky|1sz|o
+Posthotel Rotenburg|h|4|82|Poststraße 20|36199||1in|1t7|o
+Hotel Landhaus Silbertanne|h|3|24|Am Wäldchen 2|36199||1ig|1v5|o
+Jugendherberge Rotenburg|ah||22|Obertor 17|36199||1hr|1st|o
+Pension "Zum Haselgrund"|mh||10|Gieseweg 34a|36199||1j6|22p|o
+Gästezimmer zur alten Brücke|mh||||||1id|1r7|o
+Hof Guttels|h|||1|36199||1pe|1o7|o
+Pension Weidenberg|mh|||Weidenberggasse 19|36199||1h9|1ri|o
+Raabe|mh|||Gieseweg 36|36199||1j8|22q|o
+der Jugendhof Landkreis Hersfeld-Rotenburg|ah|||Am Emanuelsberg 15|36199||1hu|1o2|o
+Fuldablick|ch||||||1ik|1qz|mo
+Hof Hafermas|ap|||Rotenburger Straße 13|36199||1kl|1hj|mo

@@ -1,0 +1,5 @@
+@de_buchen|53.3|10.4|de|Büchen
+Landgasthof Lüchau|mh||||||1ht|19r|o
+Lucias Gästehaus - Pension Zur Mühle|mh|||Pötrauer Straße 3a|21514||1de|1lt|o
+Neue Mühle|mh||||||1ff|1fx|o
+Schönes vom Dorf|mh||||||1i8|1wp|o

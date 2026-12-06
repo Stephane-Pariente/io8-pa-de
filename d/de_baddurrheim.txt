@@ -1,0 +1,33 @@
+@de_baddurrheim|47.8|8.4|de|Bad Dürrheim
+Albert Schweitzer Haus|mh|||Grünallee 6|78073||1pi|11x|o
+Apartmenthotel SportCHALET|h|||Luisenstraße 51|78073||1n9|13e|o
+Bubble Tent Schwarzwald|h||||||1n9|13a|o
+Gasthof Rössle|h|||Scheffelstraße 2|78073||1ow|zv|o
+Gästehaus Gisela|mh||||||1q7|zn|o
+Gästehaus Mäder|mh||||||1o2|129|o
+Gästehaus Rieble|mh||||||1o5|10z|o
+H + P Touristik GmbH|h||||||1jh|1su|o
+Haus Baden - Hotel Garni|h|||Kapfstraße 6|78073||1oy|130|o
+Haus Jakob|h|||Kapfstraße 13|78073||1p0|13g|o
+Hotel Salinensee|h|||Am Salinensee 1|78073||1r3|10z|o
+Hotel am SoleGARTEN|mh|||Luisenstraße 14|78073||1oi|11y|o
+Landhaus Gertrud|h|||Grünallee 11|78073||1ok|12g|o
+Pension Blume garni|mh|||Friedrichstraße 64|78073||1qs|zy|o
+Pension Cathrin|mh||||||1pu|11r|o
+Pension Villa Sarah|mh|||Ludwigstraße 10|78073||1os|ze|o
+Pension zur Traube|mh|||Scheffelstraße 43|78073||1qa|yx|o
+Residenz Waldrain|h|||Am Waldrain 6|78073||1pi|144|o
+Sure Hotel by Best Western Bad Dürrheim|h|||Luisenstraße 8|78073||1oi|11a|o
+Waldeck Spa Hotel|h|||Waldstraße 18|78073||1oj|12v|o
+Echt Zeit|ap||||||1pd|166|mo
+FeWo Haus Gabi|ap|||Dorfstraße 24|78073||1cq|1jz|mo
+Ferien Oase|ch|||Sonnenstraße 13|78073||1os|13m|mo
+Ferienwohnung Christina|ap||||||1ow|13l|mo
+Ferienwohnung Haus Kneer|ap||||||1qf|12h|mo
+Haus Braunschweig|ap||||||1oo|12p|mo
+Haus Göller|ap||||||1ok|12d|mo
+Haus Lochar|ap||||||1sd|19e|mo
+Hôtel (nom non renseigné)|h||||||1oy|133|mo
+In Vita|ch||||||1oi|11o|mo
+Landhaus Benita|ap||||||1os|13h|mo
+ParkBlick|ap||||||1ne|114|mo

@@ -1,0 +1,7 @@
+@de_mahring|0|0|de|Mähring
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension Beer|pe|||Marienbader Str. 225|95695|||||1
+Erlebnisbauernhof Schedlhof|ap|||Griesbach 22|95695||||m|1
+Ferienhaus Mayer|ap|||Zollstraße 201|95695||||m|1
+Ferienwohnungen Hampl|ap|||Buchenweg 218|95695||||m|1
+Haus Resi|ap|||Buchenweg 219|95695||||m|1

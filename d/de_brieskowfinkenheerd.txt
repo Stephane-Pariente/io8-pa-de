@@ -1,0 +1,6 @@
+@de_brieskowfinkenheerd|52.1|14.4|de|Brieskow-Finkenheerd
+Ferienzimmer am Fischerhof|mh|||Seestraße 6|15295||18e|1ec|o
+Pension Schneider|mh|||Platz der Freiheit 6|15295||16v|1bk|o
+Pension Sommer|mh|||Lindenstraße 9|15295||191|1dr|o
+Sommer's Eiscafe|mh||||||191|1dr|o
+Zimmervermietung Glaß|mh|||Karl-Marx-Straße 21|15295||17k|1cl|o

@@ -1,0 +1,5 @@
+@de_dreifelden|50.4|7.7|de|Dreifelden
+Gasthaus zum Seeweiher|h|||Kirchstraße 2|57629||1hb|11d|o
+Pension Müller|mo||||||1h5|11l|o
+Barbara|ap||||||1mq|rt|mo
+Chalet (nom non renseigné)|ch||||||1kd|vv|mo

@@ -1,0 +1,17 @@
+@de_ruckholz|47.5|10.4|de|Rückholz
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Appartement Haus Martin|mh|3||Am Höhenberg 1|87494||18e|14p|o
+Ferienhof Kobel|mh|||47 1/2|87494||18o|1by|o
+Ferienhof Paulsteiner|mh||||||158|1bg|o
+Ferienhof Schmid|mh||||||150|1g4|o
+Land- & Wellnesshotel Panorama|h|||62|87494||14z|1gj|o
+Panorama Allgäu Spa Resort|h|||Seeleuten 62|87494|||||1
+Allgäuer Hof|ap||||||16k|1c8|mo
+Ferienhaus Eiterer|ap||||||16y|127|mo
+Ferienhof Waldvogel|ap||||||19n|13r|mo
+Ferienwohnung Haus Martin|ap|4||Frühlingsstraße 15|87494||18o|149|mo
+Hackenberg|ap||||||1bp|1h5|mo
+Hofkäserei Lipp|ap|||Stelle 1|87494||19f|10y|mo
+Martelerhof|ap||||||158|13m|mo
+Millerhof|ap|||Schwalten 61|||15m|1dk|mo
+Trollenhof|ap||||||18n|18v|mo

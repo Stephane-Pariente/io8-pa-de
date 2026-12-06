@@ -1,0 +1,6 @@
+@de_altenmedingen|53.0|10.5|de|Altenmedingen
+Adamidis Hotel|h|||Hauptstraße 5|||10f|s8|o
+Gästehaus Waldesruh|mh||||||14x|1ac|o
+Landgasthof Stössel|h|3||Im Dorfe 2|29575||1d3|10u|o
+Witthof|h|||Dorfplatz 2|29575||1b8|wl|o
+Zur Linde|h|||Dorfstraße 9|29575||tq|s4|o

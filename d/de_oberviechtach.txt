@@ -1,0 +1,18 @@
+@de_oberviechtach|49.3|9.9|de|Oberviechtach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Cafe-Bäckerei-Pension Weigl|pe|||Marktgasse 2|92526|||||1
+Gasthof Pösl|pe|||Marktplatz 4|92526|||||1
+Gasthof zur Post|h|||Marktplatz 1|92526||18j|jfn|o
+Gasthof-Pension Hammerschänke|pe|||Lukahammer 9|92526|||||1
+Hotel Weigl|h||||||18i|jfv|o
+Landgasthof Zur Taverne|pe|||Lind 12|92526|||||1
+Ferienhaus Sorgenfrei|ap|||Pirk 7|92526||||m|1
+Ferienwohnung Brenner|ap|||Oberlangau 3|92526||||m|1
+Ferienwohnung Hummer|ap|||Unterlangau 9|92526||34f|zm|m|1
+Ferienwohnung Leibl|ap|||Gartenried 13|92526||||m|1
+Ferienwohnung Ruckert|ap||||||34o|zi|mo
+Ferienwohnung Wiltrud|ap||||||34b|z3|mo
+Ferienwohnung zum Forsthaus mit Sauna 180m² + Garten|ap|||Mitterlangau 21|92526||||m|1
+Gartenglück.Ovi|ap|||Kapellenweg 64|92526||||m|1
+Kleinschroth|ap||||||33t|zh|mo
+Landhaus Oase im Herzen Oberviechtachs|ap|||Schönseer Straße 6|92526||||m|1

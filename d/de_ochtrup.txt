@@ -1,0 +1,9 @@
+@de_ochtrup|52.0|7.0|de|Ochtrup
+Haus "Zur Tanne"|mh|||Habichtsweg 2|48607||1jd|1cu|o
+Haus Weitkamp|h|||Gausebrink 93|48607||1kt|1bi|o
+Hotel & Restaurant Brinckwirth|h|||Bahnhofstraße 41|48607||1ks|1g5|o
+Hotel im Wigbold|h|||Kirchplatz 3|48607||1md|1gk|o
+Hotel zur Sonne|h||||||1m2|2fi|o
+Ferienapartment Fislage "Schulstraße"|ap|||Schulstraße 11|48607||1k2|1zp|mo
+Ferienapartment Fislage „Eschstraße“|ap|||Eschstraße 4|48607||1jn|1z8|mo
+Ferienwohnung "Am Radweg"|ap|||Von-Buchholtz-Straße 5|48607||1kh|20d|mo

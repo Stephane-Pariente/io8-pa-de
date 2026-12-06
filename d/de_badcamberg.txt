@@ -1,0 +1,5 @@
+@de_badcamberg|50.1|8.1|de|Bad Camberg
+Hotel Taunus-Residence|h||46|Caspar-Hofmann-Platz 2|65520||1il|17d|o
+Hotel Waldschloss|h||23|1|65520||1jf|1in|o
+Frankfurter Hof|mh|||Frankfurter Straße 66|65520||1i3|1b7|o
+Serways Gusticus|mo|||An der A3|65520||1jc|11j|o

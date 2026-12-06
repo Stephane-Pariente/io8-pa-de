@@ -1,0 +1,18 @@
+@de_grunheidemark|52.2|13.6|de|Grünheide (Mark)
+Biberbau|ah||||||1ec|1ym|o
+Christian-Schreiber-Haus|ah|||Feldweg 10|15537||1r5|1uk|o
+Dachsbau|ah||||||1e9|1yb|o
+Ferienlager Klein Wall|mh||||||1o5|22m|o
+Freizeit-, Bildungs- und Gästehaus Werlseehütte|ah|||Karl-Marx-Straße 35a|15537||1ps|1p3|o
+Fuchsbau|ah||||||1dw|1y3|o
+Gasthaus Kienbaum|mh|||Neue Dorfstraße 52|15537||1zm|2r3|o
+Gästehaus|ah||||||1e3|1xm|o
+Hasenbau|ah||||||1dn|1xy|o
+Hotel/Motel|h|||Eichenstraße 10|15537||1ej|1jh|o
+Landsitz Gut Burig|h||||||1f2|1bt|o
+Pension Jägerbude|mh||||||1fk|1e6|o
+Pension Schildkröte|mh|||An der Fangschleuse 5|15537||1pb|1j2|o
+Reihenbungalow|ah||||||1e7|1yj|o
+Störitzland|ah|||Am Störitzsee 1|15537||1e0|1xv|o
+Appartement touristique (nom non renseigné)|ap|||Am Spreeufer 40|15537||1gz|2lg|mo
+Haus Am Anger|ap|||Am Anger 12|15537||1h8|2m9|mo

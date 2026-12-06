@@ -1,0 +1,6 @@
+@de_weidenberg|49.8|11.6|de|Weidenberg
+Budget Hotels|ap||||||145|y7|o
+Gasthof|mh||||||141|y5|o
+Gasthof Kolb|mh|||Bahnhofstraße 22|95466||142|y6|o
+Gasthof zum Fichtelgebirge|mh|||Sophienthal 22|95466||14r|17p|o
+Jugendhaus Weidenberg|ch||7|In der Au 2|95466||126|z6|mo

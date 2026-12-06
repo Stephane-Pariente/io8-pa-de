@@ -1,0 +1,12 @@
+@de_munsing|47.7|11.2|de|Münsing
+Pension Kistler|mh||5|Dorfstraße 12|82541||1do|1dy|o
+Biohotel Schlossgut Oberambach|h|||1|82541||1bi|13u|o
+Hotel am See|h|||Südliche Seestraße 4|82541||1kf|117|o
+Landgasthof Schöntag|h|||Beuerberger Straße 7|82541||yr|12k|o
+Landhotel Huber am See|h|||Holzbergstraße 7|82541||1bj|114|o
+Schullandheim Seeheim|mh|||Seeleitn 57|82541||1do|11a|o
+Städtisches Schullandheim Ambach|ah|||Seeuferstraße 30|82541||18h|11v|o
+Ferienhof Hirn|ap|||Holzbergstraße 2|82541||1b9|11c|mo
+Ferienwohnung Strobl|ap|||Seeuferstraße 27|82541||1ab|11f|mo
+Ferienwohnung Waldhauser|ap|||Brunnenstraße 28|82541||1eg|179|mo
+Ferienwohnungen Müllerhof|ap|||Brunnenstraße 2|||1eb|15t|mo

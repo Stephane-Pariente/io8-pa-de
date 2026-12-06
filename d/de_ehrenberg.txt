@@ -1,0 +1,5 @@
+@de_ehrenberg|50.3|9.8|de|Ehrenberg
+Rhönschaf-Hotel|h||20|Eisenacher Straße 24|36115||1qf|1ny|o
+Gasthof & Pension "Goldener Stern"|mh|||Eisenacher Straße 48|36115||1r3|1nh|o
+Haus Rhönblick|mh|||Buchenweg 6|36115||1rb|1nx|o
+Heufelder Hof|ch|||1a|36115||1ge|1hi|mo

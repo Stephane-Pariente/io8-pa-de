@@ -1,0 +1,56 @@
+@de_templin|52.8|13.2|de|Templin
+Ahorn Seehotel Templin|h|3||Am Lübbesee 1|17268||2el|2ju|o
+Ahorn Seehotel Templin Tobe Paradies|h||||||2f7|2j9|o
+Alte Gärtnerei Annenwalde|h|||Vorwerk 3|17268||2i4|1kk|o
+Alter Hof am Weinberg|mh|||Weinbergstraße 1|17268||2i2|2aw|o
+Evangelisches Rüstzeitheim|ah|||Storkower Straße 2|17268||1xo|2jg|o
+Ferienhaus Thiedig|mh|||Dorfstraße 42|17268||29k|201|o
+Ferienhaus am Töpfertor|mh||||||2gt|2a5|o
+Fischerhütte|mh||||||1z1|2ya|o
+Forsthaus Krams|mh|||Forsthaus Krams 1|17268||2du|1cl|o
+Fährkrug|h|||Fährkrug 1|17268||2jy|2pc|o
+Gut Gollin|mh|||Gut Gollin 1|17268||1ym|2v2|o
+Gut Netzow|mh|||Gut Netzow 1|17268||2ql|2bc|o
+Gärtnerhof Staudenmüller|mh|||Askanische Straße 1|17268||1y8|2j8|o
+Herrenhaus Röddelin|h|||Röddeliner Dorfstraße 26|17268||2ag|1u3|o
+Hotel Pension Seeblick|h|||Rotdornweg 8a|17268||2bo|1wa|o
+Kleine Schorfheide|mh|||Annenwalde 13|17268||2kv|1dl|o
+Landhaus Askanien|mh|||Storkower Straße 34|17268||1xm|2ju|o
+Landsitz Hotel|h|||Dargersdorfer Straße 123|17268||2aw|2j9|o
+Pension Am Wiesengrund|mh|||Am Wiesengrund 1|17268||1hv|2lk|o
+Pension Bohm|mh|||Reihenstraße 21|17268||1i0|2kh|o
+Pension Reiterhof Steindamm|mh|||Steindamm 1|17268||1ud|1pn|o
+Pension Wiesenhof B&B|mh|||Märkische Straße 13|17268||2eq|269|o
+Stadtsee-Pension|mh|||Prenzlauer Allee 22|17268||2hg|2ez|o
+Villa Morgentau|mh|||Burgwaller Straße 2|17268||1xk|1pg|o
+Zum Eichwerder|h|||Werderstraße 38|17268||2h9|2bu|o
+Zur Walnuss|mh|||Klosterwalder Dorfstraße 28|17268||2un|2tp|o
+Appartement touristique (nom non renseigné)|ap|||Kreuzkruger Straße 11|17268||31u|34n|mo
+Blaues Haus|ch||||||2i8|2dl|mo
+Chalet (nom non renseigné)|ch||||||2i9|2dm|mo
+Elf Am See|ch||||||2fi|2kk|mo
+Ferienhaus Brzoska|ch|||Beuteler Straße 45|17268||2e7|1f7|mo
+Ferienhaus G. Hoffmann|ch||||||2du|1f8|mo
+Ferienhaus Gollin I|ch|||Golliner Dorfstraße 24a|17268||1x5|33e|mo
+Ferienhaus Gollin II|ch|||Golliner Dorfstraße 24a|17268||1x8|33c|mo
+Ferienhaus Hinz|ch|||Milmersdorfer Chaussee 38|17268||2g4|2xq|mo
+Ferienhaus Sun-Schein|ch|||Friederike-Krüger-Straße 7|17268||2gz|2g7|mo
+Ferienhaus am Bürgergarten|ch||||||2gd|28s|mo
+Ferienhäuser am See|ch||||||2ey|2sl|mo
+Ferienwohnung|ap|||Annenwalde 29b|17268||2kg|1da|mo
+Ferienwohnung Babbe|ap|||Milmersdorfer Chaussee 12|17268||2gj|2x4|mo
+Ferienwohnung Harndt|ap|||Röddeliner Dorfstraße 30|17268||2b9|1v0|mo
+Ferienwohnung Hoffmann|ap|||Bad Lippspringer Ring 10|17268||2em|2bv|mo
+Ferienwohnung Jasmin|ap|||Annenwalder Weg 1|17268||2hr|28k|mo
+Ferienwohnung Koch|ap|||Jahnstraße 4|17268||2go|2f5|mo
+Ferienwohnung Lootz|ap|||Schinkelstraße 7|17268||2gt|2ap|mo
+Ferienwohnung Löffler|ap|||Puschkinstraße 6-7|17268||2gb|2bf|mo
+Ferienwohnung Pfaff|ap|||Goethestraße 2|17268||2h3|2a8|mo
+Ferienwohnung Pächnatz|ap|||Petersdorfer Straße 30|17268||2f5|2wv|mo
+Ferienwohnung am Kanal|ap|||Knehdener Straße 2|17268||2i1|2ao|mo
+Ferienwohnung mit Seeblick|ap|||Mühlenberg 7|17268||2bj|1uw|mo
+Ferienwohnungen Alte Dorfschule|ap|||Golliner Dorfstraße 17|17268||1xb|345|mo
+Kagerers Ferienhaus|ch|||Weinbergstraße 78|17268||2j9|2dt|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1x3|2iw|mo
+Naturnah Ferien|ap||||||1x6|338|mo
+Zur Schranke|ap|||Robert-Koch-Straße 16|17268||2g5|2dx|mo

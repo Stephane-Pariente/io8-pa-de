@@ -1,0 +1,4 @@
+@de_alsleben|51.5|11.5|de|Alsleben
+Pension "Zur Alten Werft"|mh||6|Schaperallee 4|06425||1it|1fp|o
+Pension - Schernich|mh||4|Burgstraße 13|06425||1ke|1dr|o
+Goldener Ring|h||||||1ce|23r|o

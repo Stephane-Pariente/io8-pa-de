@@ -1,0 +1,25 @@
+@de_ramsaubberchtesgaden|47.4|12.7|de|Ramsau b. Berchtesgaden
+AlpenExperience CVJM Aktivzentrum|ah|||Am See 61|83486||1lk|162|o
+Altes Forsthaus|mh|||Berchtesgadener Straße 9|83486||1l0|1nk|o
+Best Western Rehlegg|h|||Holzengasse 16|83486||1m0|1jc|o
+D1|ah||||||1ng|1cm|o
+Gasthof Baltram|mh||||||1r4|1dd|o
+Gasthof Oberwirt|mh|||Im Tal 86|83486||1lm|1hm|o
+Geschosslehen|mh||||||1pk|1c7|o
+Grubenlehen|mh|4||Am Gseng 29|||1qj|1j0|o
+Lacklehen|mh|||Pletzerweg 7|83486||1n7|1fj|o
+Möslerlehen|mh|||Alpenstraße 51|||1n7|1hx|o
+Nutzkaser|h|||Am Gseng 10|||1pn|1j5|o
+Pension Seeklause|mh|||Am See 65|83486||1lp|166|o
+Pension Wimbachklamm|mh||||||1k9|1q4|o
+Schärtenalm|mh||||83486||1id|1by|o
+FeWo Steinberg|ap|||Riesenbichl 18|83486||1ln|1ja|mo
+Ferienwohnungen Fendtenlehen|ap||||||1l8|1hq|mo
+Ferienwohnungen am Wimbachlehen|ap||||||1jd|1pn|mo
+Fronwieshof|ap|||Am Gseng 45|83486||1r9|1jl|mo
+Fronwieshäusl|ap|||Am Gseng 43|83486||1r6|1jp|mo
+Gästehaus Anfanglehen|ap|||Wimbachweg 14|83486||1k5|1pf|mo
+Haus Marienhöhe|ap|||Graßlergasse 11|83486||1ny|1e2|mo
+Haus Mulgraben|ap||||||1nz|1dk|mo
+Haus Sonja|ap|||Riesenbichl 12|83486||1lm|1ji|mo
+Wirtshaus im Zauberwald|ap|||Im Zauberwald 5|83486||1m8|1ca|mo

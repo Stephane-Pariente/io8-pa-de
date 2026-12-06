@@ -1,0 +1,20 @@
+@de_tegernsee|47.5|11.6|de|Tegernsee
+Der Westerhof - Hotel Garni|h||45|Olaf-Gulbransson-Straße 19|83684||1oe|18v|o
+Der Lieberhof|mh||10|Neureuthstraße 52|83684||1o0|1a3|o
+Aparthotel Fackler|h|||Lärchenwaldstraße 9|83684||1m8|185|o
+Bayernwerk|mh||||||1ng|16w|o
+Caro & Selig|h|||Bahnhofstraße 29|83684||1mv|17o|o
+Das Tegernsee|h|4||Neureuthstraße 23a|83684||1oa|17o|o
+Der Lederer Hof|h||||||1hw|1c2|o
+Fischerstüberl am See|h|||Seestraße 51|83684||1kv|18f|o
+Hotel Villa am See|h|4||Schwaighofstraße 53|83684||1j5|1bf|o
+Leeberghof|h||||||1kf|1aa|o
+Seehotel Luitpold|h|||Hauptstraße 42|83684||1nb|16i|o
+Seehotel Zur Post|h|||Seestraße 3|83684||1m2|16q|o
+gästehaus max-josef|mh|||Max-Josef-Straße 24|83684||1n4|18n|o
+Berggasthaus Riederstein|ap|||1|83684||1kl|1gd|mo
+Clubhaus|ap||||||1n8|16c|mo
+Gästehaus "Ludwig Thoma"|ap|||Ludwig-Thoma-Weg 21|83684||1gz|1cx|mo
+Gästehaus Schiffmann|ap|||Ludwig-Thoma-Weg 9|83684||1hi|1cc|mo
+Haus Hollerauer|ap||||||1m9|17x|mo
+Haus Schußmann|ap||||||1m8|180|mo

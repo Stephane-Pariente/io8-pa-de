@@ -1,0 +1,5 @@
+@de_geslau|49.2|10.2|de|Geslau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienhof Hirschmann|mh|||13|91608||14t|zm|o
+Camping- und Zeltplatz auf dem Ferienhof Bauernstüble|cp|||Dornhausen 6|91608||||m|1
+Campingplatz Mohrenhof Franken|cp|||Lauterbach 2|91608||||m|1

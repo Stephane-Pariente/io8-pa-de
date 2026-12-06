@@ -1,0 +1,25 @@
+@de_feuchtwangen|49.0|10.1|de|Feuchtwangen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Der kleine Bauernhof|mh|||13|91555||1ln|1gn|o
+Ferienhof Gögelein|mh|||3|91555||1fi|2hz|o
+Gasthaus Schöllmann|h|||Ringstraße 54|91555||1ac|1t2|o
+Gasthaus Sindel-Buckel|h|||Spitalstraße 28|91555||1aa|1st|o
+Gasthaus Sindel-Buckel mit Karpfenhotel & Herrenhaus|pe|||Spitalstraße 28|91555|||||1
+Hotel Wilder Mann Ristorante Pizzeria Lo Scoglio|h|||Alter Ansbacher Berg 2|91555||1b9|1rv|o
+Hotel-Restaurant Platamon|h|||Ringstraße 57|91555||1ak|1t7|o
+Karpfen-Hotel|h||||||1a8|1st|o
+Land-Gast-Hof Walkmühle|h|||Walkmühle 1|91555|||||1
+Landgasthof AM FORST|h|||Wehlmäusel 7|91555||10p|28h|o
+Landgasthof Pension zur Tenne|pe|||Bernau 3|91555||13w|229||1
+Landgasthof Walkmühle|h|||1|91555||16y|1u6|o
+Pension Zur Linde|mh|||122|91555||1m0|1yg|o
+WAGNERS Greifen-Post|h|||Marktplatz 8|91555||1am|1sc|o
+Zum Grünen Wald|h||||||19h|2az|o
+Zum Ross|mh|||37|91555||1nw|1jy|o
+Ferienhof GutMichel|x|||Glashofen 8|91555||||m|1
+Ferienhof Gögelein - Feuchtwangen|x|||Aichau 3|91555||||m|1
+Ferienwohnungen Hirsch|x|||Rißmannschallbach 2|91555||||m|1
+Gaststätte-Pension Zum Grünen Wald|x|||Thürnhofen 28|91555||||m|1
+Kinderhof Larrieder Mühle|ch|||67|91555||11y|1fp|mo
+Landgasthof-Pension Zur Tenne - Feuchtwangen|x|||Bernau 3|91555||||m|1
+Larrieder Mühle|x|||Larrieden 67|91555||||m|1

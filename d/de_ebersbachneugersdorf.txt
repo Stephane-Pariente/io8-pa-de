@@ -1,0 +1,10 @@
+@de_ebersbachneugersdorf|50.8|14.4|de|Ebersbach-Neugersdorf
+Pension Anja|mh||||||1in|1ed|o
+Pension Spreequelle|mh|||Hauptstraße 16|02727||1f0|1n1|o
+Schützenhaus Ebersbach|mh|||Kottmarsdorfer Straße 5|02730||1mb|1iz|o
+Maison d'hôtes (nom non renseigné)|mh||2||||1m9|1i8|mo
+Arkadenhof|ap|||Karl-Marx-Platz 4|02727||1dh|1m0|mo
+Ferienapartment Kattein|ch|||Rudolf-Breitscheid-Straße 17a|02727||1eb|1lc|mo
+Ferienwohnung Annelies|ap|||Burggasse 4|02727||1e9|1k2|mo
+Ferienwohnung Förster|ap||||||1dx|1oz|mo
+Grünsteinhof|ap||||||1mg|1hs|mo

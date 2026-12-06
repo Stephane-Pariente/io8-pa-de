@@ -1,0 +1,4 @@
+@de_oberhambach|49.5|7.0|de|Oberhambach
+Big Block House|ah|||Sauerbrunnen 2|55765||1fy|13p|o
+Glockenstube|ah|||Schulstraße 4|55765||1fk|18x|o
+Haus Wurzelsepp|ah|||Hauptstraße 12|55765||1fj|19j|o

@@ -1,0 +1,25 @@
+@de_jonsdorf|50.7|14.5|de|Jonsdorf
+Alte Bäckerei|mh|||Auf der Heide 19|02796||16x|1jl|o
+Bergfreund|mh|||Lauscheweg 8|02796||170|1gf|o
+Christliche Ferienstätte Haus Gertrud|mh|||Großschönauer Straße 48|02796||16e|1hx|o
+DRK Kurheim/Familienhotel Haus am Jonsberg|h|||Hainstraße 15|02796||14g|1lx|o
+Dammschenke|h|||Großschönauer Straße 65|02796||16v|1ia|o
+Frische Quelle|mh|||Zittauer Straße 23|02796||18e|1nv|o
+Gaststätte & Pension Am Buchberg|mh|||Großschönauer Straße 3|02796||17q|1hv|o
+Haus Oberlausitz|mh|||An der Hutungswiese 13|02796||188|1pu|o
+Jonsdorfer Hütte|ah|||Kammweg 8|02796||163|1i7|o
+Pension Beier|mh|||Pochebachweg 12|02796||175|1hq|o
+Pension Immergrün|mh|||Großschönauer Straße 13|02796||16y|1hb|o
+Pension Zum Bahnel|mh|||Zittauer Straße 53|02796||16r|1lb|o
+Restaurant Weißer Stein|mh|||Zittauer Straße 4|02796||194|1pv|o
+Zittauer Hütte|h|||Zittauer Straße 9|02796||18z|1pp|o
+Ferienwohnung-in-Jonsdorf|ap||5|Kroatzbeerwinkel 6|02796||140|1k6|mo
+Ferienhaus-in-Jonsdorf|ap||4|Hänischmühe 32|02796||19p|1qg|mo
+Ferienwaggon|ap||1|Zittauer Straße 53|02796||16r|1lg|mo
+Ferienchalet Heidehof|ap|||Auf der Heide 29|02796||16u|1iz|mo
+Ferienwohnungen Familie Hübner|ap|||Großschönauer Straße 25|02796||16i|1h3|mo
+Haus Els|ap|||Kroatzbeerwinkel 1|02796||14c|1kn|mo
+Hexenhäusl Jonsdorf|ap|||Großschönauer Straße 22|02796||16g|1gv|mo
+Jonsberg-Hütten|ch||||||18i|1oc|mo
+Maison d'hôtes (nom non renseigné)|mh|||Am Kurhaus 1|02796||16w|1k5|mo
+Nicke|ap||||||174|1j1|mo

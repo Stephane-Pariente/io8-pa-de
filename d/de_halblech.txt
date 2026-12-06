@@ -1,0 +1,23 @@
+@de_halblech|47.5|10.6|de|Halblech
+Bannwaldsee|h|4|63|Sesselbahnstraße 10|87642||v8|1km|o
+Hotel Casa Maria|h||20|Füssener Straße 26|87642||vx|1ky|o
+Alpchalet Schwanstein|h||12|Romantische Straße 16|87642||x8|1m5|o
+Gästehaus Alpenland|mh||8|Falkenstraße 14|87642||10l|1ke|o
+Gästehaus Krainhöfner|mh||6|Bergstraße 2|87642||wp|1lu|o
+Cilli´s Caféstüberl|mh|||Füssener Straße 16|87642||wb|1lg|o
+Freizeitheim Forggensee|ah||||||18l|1bg|o
+Gasthof Hirsch|mh|||Kirchplatz 2|87642||13g|1s0|o
+Hotel Alpenblick|h|2||Moorbadstraße 21|87642||zr|1io|o
+Pension Sera|mh|||1|87642||179|1ut|o
+Pension Sonne|mh|||Leitenweg 1|87642||w0|1ld|o
+Sonnenbichl|h||||||140|1t4|o
+Ferienwohnung Haus Hoamatland|ap||1|Walter-Böttcher-Straße 11a|87642||10z|1oq|mo
+Appartement touristique (nom non renseigné)|ap|||4|87642||16k|1mm|mo
+Appartement touristique (nom non renseigné)|ap|||1|87642||180|1z3|mo
+Ferienhaus Ressle|ap|||Moorbadstraße 10|87642||zm|1j7|mo
+Ferienhof Moosreiten|ap||||||18c|1od|mo
+Ferienwohnung Leiterer|ap|||Falkenstraße 10 a|87642||10e|1kj|mo
+Ferienwohnung Schichtl|ap|||Moorbadstraße 2|87642||zi|1ji|mo
+Ferienwohnungen "Haus Rosenstein"|ap|||Westendstraße 16|87642||13n|1qh|mo
+Haus Schichtl Pension/Ferienwohnung|ap|||Forggenseestraße 7|87642||ww|1lf|mo
+Pfeiffer-Lang|ap|||Im Schlat 3|87642||zo|1jf|mo

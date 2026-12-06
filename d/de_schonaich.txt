@@ -1,0 +1,5 @@
+@de_schonaich|48.5|8.9|de|Schönaich
+Pfefferburg|h||25|In den Weinbergen 22|71101||1a4|13z|o
+Pension Rose|mh||||||17o|18w|o
+Pension Schönbuch|mh||||||18w|17t|o
+Waldhotel Sulzbach|h|||Im Sulzbachtal 2|71101||1aa|1hb|o

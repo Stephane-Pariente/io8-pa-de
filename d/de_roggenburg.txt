@@ -1,0 +1,6 @@
+@de_roggenburg|48.1|10.1|de|Roggenburg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Klostergasthof Roggenburg|h|3||Klosterstr. 2|89297||1cu|zs||1
+Vogtmühle|h||||||1ft|wn|o
+Wohnmobil-Stellplatz Brauerei Biberach|cp|||Weißenhorner Str. 24|89297||||m|1
+Wohnmobil-Stellplatz Schießen|cp|||Biberacherstraße 5|89297||||m|1

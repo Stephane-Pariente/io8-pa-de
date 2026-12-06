@@ -1,0 +1,16 @@
+@de_moselkern|50.0|7.2|de|Moselkern
+Landhotel Ringelsteiner Mühle|h||30|Elztal 94|56254||1k0|171|o
+Hotel Moselkern|h||25|Moselstraße 15|56254||1he|1b8|o
+Gästezimmer Hedwig Pauly|mh||5|Oberstraße 53|56254||1hb|1au|o
+Gästehaus Kalmes|mh||2|Oberstraße 56|56254||1h9|1av|o
+Im alten Halfenhaus|mh||2|Moselstraße 5|56254||1hx|1bl|o
+Gästehaus Henrich|mh|||Oberstraße 49|56254||1hd|1av|o
+Hotel Rebstock|h||||||1hl|1b4|o
+Restaurant-Pension Zur Burg Eltz|mh|||Oberstraße 54|56254||1ha|1aw|o
+Ferienwohnung Familie Schmitt|ap|||Elztal 20|56254||1hl|19r|mo
+Ferienwohnung Grolig|ap|||Oberstraße 65|56254||1h6|1am|mo
+Ferienwohnung Weckbecker|ap|||Moselstraße 8|56254||1hs|1bi|mo
+Ferienwohnung „An Burg Eltz“|ap||||||1py|155|mo
+Gaststätte Moselgruss|ap|||Moselstraße 7|56254||1ht|1bj|mo
+Gästehaus Grolig|ap|||Elztal 27|56254||1h9|19l|mo
+Witt´s Home From Home|ap|||Oberstraße 26|56254||1ho|1b8|mo

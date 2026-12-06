@@ -1,0 +1,9 @@
+@de_schwaigern|49.0|8.8|de|Schwaigern
+Altes Rathaus|mh||6|Hauptstraße 2|||101|1lf|o
+Gästehaus Lichdi|mh|||Stettener Straße 15|74193||12h|1yr|o
+Gästehaus Phönix|mh|||Marktstraße 7|74193||13a|1zk|o
+Winzerhof Schmid|mh||||||11l|1eb|o
+Zum Alten Rentamt|h|||Schloßstraße 6|74193||13d|1zu|o
+zum Ochsen|mh|||Hindenburgplatz 1|74193||138|1zx|o
+Ferienwohnung Römerhöfe|ap|||Römerhöfe 1|74193||17f|1pw|mo
+Ferienwohnungen Helmut Kümmerle|ap|||Sonnenberghöfe 2|74193||10g|1dr|mo

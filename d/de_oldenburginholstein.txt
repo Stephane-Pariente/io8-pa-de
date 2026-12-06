@@ -1,0 +1,4 @@
+@de_oldenburginholstein|54.1|10.7|de|Oldenburg in Holstein
+Hotel Garni Dunker|h|||Markt 27|23758||1h8|1g3|o
+Zur Eule|h|||Hopfenmarkt 1|23758||1hn|1g4|o
+Appartement touristique (nom non renseigné)|ap|||Tilsiter Straße 23|23758||1j6|1jy|mo

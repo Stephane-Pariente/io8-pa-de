@@ -1,0 +1,4 @@
+@de_aull|50.2|7.9|de|Aull
+Pension Richard|mh|||Oberdorfstraße 1|65582||1fs|sh|o
+Pension Schlossblick|mh|||Am Neuberg 19|65582||1fy|uo|o
+Ferienwohnung "Schöne Aussicht"|ap|4||Am Neuberg 17|65582||1fy|ul|mo

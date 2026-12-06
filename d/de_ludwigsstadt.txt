@@ -1,0 +1,11 @@
+@de_ludwigsstadt|50.3|11.2|de|Ludwigsstadt
+Gasthaus und Pension Am Trogenbach|mh|||Kehlbacher Straße 16|96337||1eq|1dq|o
+Gaststätte - Pension - Ferienwohnung Torpeter|mh|||Rosengasse 10|96337||1f5|1fu|o
+Goldner Löwe|mh|||Markgrafenweg 1|96337||1na|1al|o
+Appartement Conrad|ap|||Waldleite 11|96337||1f0|1eh|mo
+Ferienhaus Nicole|ap|||Markgrafenweg 2|96337||1n7|1am|mo
+Ferienhaus am Sommerberg|ap||||||1fa|1gv|mo
+Ferienhaus am Sommerberg, Familie Fröba|ch||||||1fs|1gi|mo
+Ferienhütte in Ludwigsstadt|ch|||Lindenstraße 17|96337||1f7|1ew|mo
+Ferienwohnung "Dorfblick"|ap|||1|96337||1hw|zy|mo
+Ferienwohnung am Sommerberg|ap||||||1fi|1gs|mo

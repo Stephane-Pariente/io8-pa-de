@@ -1,0 +1,8 @@
+@de_schneeberg|50.4|12.5|de|Schneeberg
+Pension Rio|mh||6|Markt 29|08289||1i9|131|o
+Berghotel Steiger|h|||Oberer Krankenhausweg 2a|08289||1ho|11j|o
+CVJM Schneeberg-Neustädtel|ah|||Fundgrube Gesellschaft 3|08289||1fr|xt|o
+Hotel Büttner|h|||Markt 3|08289||1id|139|o
+KiEZ "Am Filzteich"|ah|||Am Filzteich 4a|08289||1cc|t6|o
+Markteck|mh||||||1i8|13f|o
+Chalet (nom non renseigné)|ch|||Forststraße 18|08289||1g9|10s|mo

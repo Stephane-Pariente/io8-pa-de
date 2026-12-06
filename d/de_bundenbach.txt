@@ -1,0 +1,4 @@
+@de_bundenbach|49.7|7.2|de|Bundenbach
+Frühstückspension Klingels|mh|3|3|Burgweg 19|55626||13e|1do|o
+Hotel Forellenhof|h|||Reinhardtsmühle 1|55626||12k|1i0|o
+Maison d'hôtes (nom non renseigné)|mh||||||18j|14v|mo

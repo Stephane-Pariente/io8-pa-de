@@ -1,0 +1,36 @@
+@de_nebel|54.5|8.2|de|Nebel
+Ekke Nekkepenn|mh|||Waasterstigh 19|25946||16i|16p|o
+Friedrichs|h|||Uasterstigh 18|25946||161|17a|o
+Haus Tanja|mh||||||13r|17y|o
+Inselhotel Kapitän Tadsen|h|||Stianoodswai 17|25946||12g|1d8|o
+Schullandheim Honigparadies|ah|||Ualaanj 1|25946||158|18o|o
+Hüs Dünemsun|ap||6|Sanghughwai 36|25946||14d|13x|mo
+Haus Ehrich|ap||2|Uasterstigh 58|25946||12p|17q|mo
+2te Heimat|ap|||Sösarper Strunwai 2|25946||13b|174|mo
+Alte Schule|ap|||Uasterstigh 37A|25946||15f|17x|mo
+Chalet (nom non renseigné)|ch|||Uasterstigh 67|25946||13l|186|mo
+Chalet (nom non renseigné)|ch|||Ualaanj 3|25946||154|18p|mo
+Cottage|ap|||Uasterstigh 37|25946||15j|17w|mo
+Familie Thomas|ap|||Uasterstigh 60b|25946||12k|17q|mo
+Ferienhaus Almut Claußen|ch|||Smääljaat 3|25946||168|16t|mo
+Ferienhaus Dukdi|ch|||Waasterstigh 23|25946||16a|16o|mo
+Ferienhof Waidhas|ap||||||13b|17b|mo
+Friesenhaus Dünenrose|ch||||||14a|13x|mo
+Friesenhaus Gundel|ap|||Ualjaat 3|25946||164|16s|mo
+Gundt Amrum Ferienwhnungen|ap|||Uasterstigh 5|||16n|16w|mo
+Haus Kalt|ch||||||15f|178|mo
+Haus Kapitän Tadsen|ap|||Strunwai 15|25946||157|11v|mo
+Haus Lena|ap|||Tanenwai 15|25946||16a|13o|mo
+Haus Lucke|ap|||Stianoodswai 3|25946||136|18d|mo
+Haus Schöneck|ap|||Tanenwai 44|25946||10w|16o|mo
+Haus Wencke|ap|||Waasterstigh 37|25946||13l|17b|mo
+Heidelodge|ch||||||169|153|mo
+Hüs Port Hörn|ap|||Stianoodswai 12a|25946||12g|1cc|mo
+Hüs in Lee|ap|||Greenwai 1|25946||134|16l|mo
+Hüs uun a hias|ch|||Heeshughwai 5|25946||13m|15c|mo
+Kapitänshaus Klar Kimming|ap|||Strunwai 20|25946||15r|15f|mo
+Oomes Hüs|ap|||Uasterstigh 27|25946||15s|17k|mo
+Pole Poppenspäler|ch|||Ualaanj 3|25946||153|18o|mo
+Sandhuegel5|ap|||Sanghughwai 5|25946||15e|14g|mo
+Strandeule|ch|||Tanenwai 31|25946||15d|13i|mo
+Sütjers Hüs Kümmel|ch|||Hark-Olufs-Wai 1|25946||133|17y|mo

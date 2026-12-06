@@ -1,0 +1,10 @@
+@de_heigenbrucken|49.9|9.2|de|Heigenbrücken
+Zur frischen Quelle|h||7|Hauptstraße 1|63869||zh|1ct|o
+Haus Parkblick|mh||6|Sonnenstraße 24|63869||yn|1eo|o
+Haus Sonneck|mh|||Spessartstraße 12|63869||zl|1a1|o
+Pension Erika Fischer|mh|||Gartenstraße 17|63869||yr|1bq|o
+Villa Marburg|h|||Werner-Wenzel-Straße 1|63869||zc|18o|o
+Villa Walburga|mh|||Promenadenweg 32|63869||zi|1ay|o
+Zum Grünen Baum|h|||Am Bach 10|63869||zo|1cz|o
+Im Hainertal|ap||4|Im Hainertal 2|63869||10d|1dc|mo
+Pension Hasenstab|ap|||Bergstraße 3|63869||10g|1cp|mo

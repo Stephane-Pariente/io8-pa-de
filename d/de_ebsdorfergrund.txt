@@ -1,0 +1,6 @@
+@de_ebsdorfergrund|50.6|8.6|de|Ebsdorfergrund
+Eißner|mh|||Roßberger Straße 16|35085||wd|24p|o
+Hotel Seebode|h|||Burgweg 2|35085||17q|1g2|o
+Zum Stern|h|3||Zimmerplatz 4|35085||18c|26a|o
+Zur Burgruine Frauenberg|h|||Cappeler Straße 10|35085||187|1hf|o
+Appartement touristique (nom non renseigné)|ap||||||156|2mj|mo

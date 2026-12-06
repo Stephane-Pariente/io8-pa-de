@@ -1,0 +1,12 @@
+@de_markneukirchen|50.1|12.2|de|Markneukirchen
+Alpenhof|h||||||1s3|xq|o
+Berggasthof "Heiterer Blick"|h|||Oberer Berg 54|08258||1j7|zk|o
+Berghof|h||||||1ls|ym|o
+Hotel Schwarzbachtal|h|4||Klingenthaler Straße 70|08258||1rb|1lx|o
+Hotel Sächsischer Hof|h|||Adorfer Straße 17|08258||1mh|y7|o
+Restaurant Am Paulusschlöß'l|mh|||Bienengarten 11|08258||1m9|100|o
+Stellplatz Wohnwagen|ah||||||1o2|vv|o
+Wohlfühlherberge Weitblick|h|||Hetzschen 10|08258||1ln|17f|o
+Ferienhaus Rosemarie|ch|||Klingenthaler Straße 67a|08258||1r2|1l8|mo
+Ferienwohnung Alte Saitenfabrik|ap|||Breite Straße 35|08258||1mq|zu|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ne|1bm|mo

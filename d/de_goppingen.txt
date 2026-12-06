@@ -1,0 +1,15 @@
+@de_goppingen|48.5|9.5|de|Göppingen
+Holiday Inn Express Göppingen|h||136|Grabenstraße 12|73033||1k4|16t|o
+City-Hotel|h||||||1k5|18b|o
+DJH Jugendherberge Göppingen-Hohenstaufen|ah|||Schottengasse 41|73037||1wg|1pk|o
+Gasthof Wäscherschloß|h||||||225|1kg|o
+Goldener Ochsen|h|||Ailstraße 1|73037||1ui|1ov|o
+Hotel Drei Kaiserberge|h|||Schillerplatz 4|73033||1kp|15g|o
+Hotel Fausel|h|||Wasenstraße 15|73035||1gf|115|o
+Hotel Garni Elisabeth|h|||Vorderer Berg 9|73035||1g5|zr|o
+Hotel Hohenstaufen|h|||Freihofstraße 64|73033||1lf|171|o
+Melvi Hotel|h|4|||||1kd|1bu|o
+RiKu Hotel|h|||Geislinger Straße 24|73033||1ju|16r|o
+elaya hotel göppingen|h|||Pfarrstraße 2|73033||1kl|173|o
+elaya hotels|h||||||1kj|170|o
+Hôtel (nom non renseigné)|h|||Eislinger Straße 15|73037||1fs|1gg|mo

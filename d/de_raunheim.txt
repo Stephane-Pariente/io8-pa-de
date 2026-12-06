@@ -1,0 +1,7 @@
+@de_raunheim|49.9|8.3|de|Raunheim
+Airways Hotel Frankfurt Airport West|h||229|Anton-Flettner-Straße 8|65479||v8|13k|o
+Hotel Attaché|h|4|27|Frankfurter Straße 34|65479||wh|174|o
+Holiday Inn Express Frankfurt Airport|h|||21|65479||vx|18n|o
+NH Frankfurt Airport West|h|4||Kelsterbacher Straße 19-21|65479||vu|18f|o
+Naturfreundehaus Bischofsheimer Wald|ah|||An der Aschaffenburger Straße|65428||ui|1l2|o
+Pension Wiedemann|mh|||Bahnhofstraße 75b|65479||un|16x|o

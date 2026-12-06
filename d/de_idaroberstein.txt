@@ -1,0 +1,25 @@
+@de_idaroberstein|49.5|7.1|de|Idar-Oberstein
+Opal Hotel|h||80||||1ow|1k6|o
+Boutique-Hotel Villa Horbach|h||16|Hauptstraße 264|55743||1lp|1o8|o
+Amethyst|h|3||Hauptstraße 324|55743||1kd|1pi|o
+B&B Hotel|h|||Austraße 15|55743||1kc|1qv|o
+Berghotel Kristall|h|3||Wiesenstraße 50|55743||1rf|1ir|o
+Bernstein-Hotel garni Kohl|h|3|||||1pj|1u9|o
+Diamanthotel|h|||Tiefensteiner Straße 235|55743||1ua|1ec|o
+Edelstein-Hotel|h|||Hauptstraße 302|55743||1kv|1os|o
+Hotel Hosser|h|||Weierbacher Straße 70|55743||1ra|2a1|o
+Hotel zum Schwan|h|||Hauptstraße 25|55743||1pu|1iw|o
+Hotel-Café Rieth|h|||Weierbacher Straße 13|55743||1tw|2cb|o
+Jugendherberge Idar-Oberstein|ah|||Alte Treibe 23|55743||1j5|1qo|o
+Landgasthof Schuck|h|||Am Kirchberg 1|55743||1hf|2ea|o
+Naturfreundehaus Alte Treibe|ah|||Alte Treibe 25|55743||1ir|1qc|o
+Parkhotel|h|4||Hauptstraße 185|55743||1nc|1mf|o
+Pension Seibel|mh|||Andreasstraße 8|55743||1uo|1ed|o
+Schleiferstube|mh|||Tiefensteiner Straße 366|55743||1xo|1b5|o
+Schloßschenke|h|||Hauptstraße 442|55743||1ky|1rm|o
+Feriendomizil zum Steinkaulenberg|ap||5|Algenrodter Straße 8 A|55743||1nx|1ge|mo
+FeWo Algenrodt|ap||3|Algenrodter Straße 7|55743||1o0|1gd|mo
+A. Meindl|ap|||Auf'm Stempel 13|55743||1he|2bo|mo
+Appartementehaus Hasenklopp|ch|||Hasenklopp 17|55743||1oa|1kk|mo
+Ferienwohnung Hoffmann|ap|||Saarstraße 40|55743||1or|1gr|mo
+Ferienwohnung Oberstein|ap|||Hauptstraße 356|55743||1ka|1q9|mo

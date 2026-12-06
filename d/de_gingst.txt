@@ -1,0 +1,6 @@
+@de_gingst|54.3|13.1|de|Gingst
+Ferienhaus-Harbich|mh|||Karl-Marx-Straße 1|18569||17d|17z|o
+Hotel Rügenpark|h|3||Mühlenstraße 33|18569||17o|160|o
+Urlaub unterm Reetdach|mh||||||17m|133|o
+FH Eulenhaus|ch|2|||||16t|y2|mo
+Ferienwohnung Jalas|ap||||||183|13b|mo

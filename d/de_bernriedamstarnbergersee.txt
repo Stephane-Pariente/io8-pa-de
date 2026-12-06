@@ -1,0 +1,5 @@
+@de_bernriedamstarnbergersee|47.7|11.1|de|Bernried am Starnberger See
+Gasthof Drei Rosen|h|||Dorfstraße 11|82347||1a3|1hm|o
+Hotel Seeblick|h||||||1al|1hh|o
+Marina Bernried|h||||||1b9|1h3|o
+Ferienwohnungen Seeblick|ap||||||1a7|1hi|mo

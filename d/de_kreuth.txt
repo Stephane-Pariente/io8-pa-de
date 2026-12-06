@@ -1,0 +1,10 @@
+@de_kreuth|47.5|11.6|de|Kreuth
+DJH Jugendherberge Scharling|ah|2|29|Nördliche Hauptstraße 91|83708||19o|153|o
+Gasthof zum Hagn|mh||||||1c5|16j|o
+Gästehaus Stadler|mh|||Thomas-Baumgartner-Weg 16|83708||185|14c|o
+Haus Kandlinger|mh|||Brunnbichl 8|83708||16z|14v|o
+Zur Post|h|||Nördliche Hauptstraße 5-7|83708||14d|147|o
+Ferienwohnung Tegernsee|ap|4||Südliche Hauptstraße 35a|83708||127|14i|mo
+Königshütte|ch||||||t6|14v|mo
+Oberhofer Alm|ch||||||tn|14y|mo
+Weissach-Alm|ch||||||th|15i|mo

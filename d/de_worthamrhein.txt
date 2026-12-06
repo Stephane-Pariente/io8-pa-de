@@ -1,0 +1,10 @@
+@de_worthamrhein|48.9|7.9|de|Wörth am Rhein
+Courage|mh||||||11o|30y|o
+Gästezimmer|mh|||Bahnhofstraße 22|76744||15b|2up|o
+Gästezimmer Bagci|mh|||Bahnhofstraße 4|76744||15i|2uf|o
+Hotel Zum Hirsch|h|||Luitpoldstraße 9|76744||16f|2u1|o
+Pension Kayikci|mh|||Zügelstraße 35|76744||16r|2su|o
+Pension Sen-Sation|h|||Marktstraße 10|76744||169|2pp|o
+Vater Rhein|h|||Eisenbahnstraße 4|76744||12e|32h|o
+Ferienwohnung Wörth|ap|||Tannenstraße 26|76744||163|2qm|mo
+S. Olschewski|ap|||In den Boschgärten 2|76744||17c|1g0|mo

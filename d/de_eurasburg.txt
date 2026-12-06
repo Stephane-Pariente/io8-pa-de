@@ -1,0 +1,6 @@
+@de_eurasburg|47.7|11.2|de|Eurasburg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension Zur Mühle|pe|||Loisachweg 47a|82547||105|1my||1
+Sprengenöder Alm|h||||||14w|1j3|o
+Stücklhof|mh|||Hauptstraße 2|82547||179|1kf|o
+Bauernchalet / elbacher gütel|ch|||Birkenallee 1|82547||17d|1kk|mo

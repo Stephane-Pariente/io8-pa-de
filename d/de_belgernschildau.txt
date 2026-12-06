@@ -1,0 +1,13 @@
+@de_belgernschildau|51.3|12.9|de|Belgern-Schildau
+Cafe & Pension "Zur Zittelmühle"|mh||||||1gb|1kv|o
+Gasthaus & Pension Lindenhof|h|||Holzweißigstraße 4|04874||14a|23r|o
+Landhotel Bockwitz|h|||Bockwitz 23|04874||y2|1it|o
+Pension Elke Müller|h|||Ritterstraße 3|||1f4|1q6|o
+Pension Kirchstraße 7|mh|||Kirchstraße 7|04874||1f8|1qv|o
+Pension Sigwarth|mh|3||Feldstraße 5|04874||1ek|1pg|o
+Pension Weitblick Stehla|mh||||||1ia|25v|o
+Ferienwohnung Waldblick|ap||3|Puschwitz 1d|04874||19k|1kj|mo
+FeWo "Waldblick"|ap||||||19k|1kj|mo
+Ferienhaus "Weitblick"|ch|||An der Heide 5|04874||yn|1yy|mo
+Ferienwohnung Am Elsbach|ap|||Am Elsbach 21|04889||1bq|t6|mo
+Fuxbau|ch|||An der Heide 66|04874||yo|1y9|mo

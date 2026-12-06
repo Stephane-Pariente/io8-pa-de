@@ -1,0 +1,5 @@
+@de_lucka|50.9|12.2|de|Lucka
+Pension Lucka|mh||3|Bahnhofstraße 31|04613||1i2|100|o
+Hotel "Zum Hirsch"|h|||Altenburger Straße 39|04613||1it|11a|o
+Ferienwohnung Lotus|ap|||Bahnhofstraße 16|04613||1if|101|mo
+Ferienwohnung Lucka|ap|||Kirchplatz 3|04613||1j5|10p|mo

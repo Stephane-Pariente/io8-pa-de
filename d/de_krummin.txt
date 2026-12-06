@@ -1,0 +1,5 @@
+@de_krummin|53.9|13.7|de|Krummin
+Chalet (nom non renseigné)|ch||||||12p|y8|mo
+Ferienhaus 'Am Storchennest'|ch|||Dorfstraße 19|17440||14r|14b|mo
+Fischstübchen Neeberg|ap|||Neeberger Straße 26|17440||12s|xm|mo
+Landhaus Krummin|ap|||Dorfstraße 14a|17440||14u|13s|mo

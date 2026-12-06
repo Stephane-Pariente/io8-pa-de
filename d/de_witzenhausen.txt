@@ -1,0 +1,13 @@
+@de_witzenhausen|51.2|9.6|de|Witzenhausen
+DEULA Witzenhausen|h||44|Am Sande 20|37213||14s|22k|o
+Schinkels Brauhotel|h||20|Oberburgstraße 10|37213||138|1yr|o
+Baumhaushotel Robins Nest|h|||Berlepsch 1|37218||1i4|1t5|o
+Brunnenhaus|ah||||||xj|2d0|o
+Gästehaus Wolf|h|||Alte Brückenstraße 14|37218||1d5|1jv|o
+Hotel Stadt Witzenhausen|h|||Am Sande 8|37213||14c|21d|o
+Jugendburg Ludwigstein|ah|||Jugendburg Ludwigstein 1|37214||xu|2dy|o
+Radlerherberge Unterrieden|ah|||Ludwigsteinstraße 18|37214||13u|26g|o
+Apartment in Holz und Lehm|ap||1|An der Bohlenbrücke 11A|37213||151|1z6|mo
+Ferienwohnung Sander|ap|||Hinter der Kirche 2|37215||x9|26r|mo
+Ferienwohnungen Fischer|ap|||Kniegasse 14-18|37213||13t|1z5|mo
+Oase am Waldrand|ap|||Glashütte 2|37217||19i|13h|mo

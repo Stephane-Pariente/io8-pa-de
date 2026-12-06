@@ -1,0 +1,4 @@
+@de_muhlheimammain|50.0|8.7|de|Mühlheim am Main
+Hotel Gartenhof|h|||Bahnhofstraße 68|63165||xg|11q|o
+Hotel-Pension Weller|h|||Albertstraße 7|63165||yb|yx|o
+Appartement touristique (nom non renseigné)|ap|||Rumpenheimer Straße 8|63165||z8|z9|mo

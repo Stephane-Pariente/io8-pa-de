@@ -1,0 +1,5 @@
+@de_emstek|52.6|8.0|de|Emstek
+Ferienhof Repke|mh|||Zum Moorfeld 4|49685||1ik|1hd|o
+Hotel Schute|h|||Lange Straße 15|49685||1sy|18d|o
+Hotel Waldesruh|h|||Am Baumweg 2|49685||276|zn|o
+Ferienhof Zumbrägel|ap|||Herzog-Erich-Weg 7|49685||1pf|1k7|mo

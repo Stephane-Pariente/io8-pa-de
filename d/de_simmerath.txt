@@ -1,0 +1,49 @@
+@de_simmerath|50.4|6.1|de|Simmerath
+DJH Jugendherberge Simmerath-Rurberg für Natur- und Abenteuersport|ah||46|Jugendherberge 1|52152||1mz|233|o
+Pension Wölkchen|mh||5|Heilsteinstraße 1|52152||1eo|25x|o
+(ehem. Sonnenhof)|h|||Am Hostertberg 41|52152||1fz|271|o
+Alt-Einruhr|h|||Rurstraße 10|52152||1ep|25w|o
+Feriengaus Im Wiesengrund|mh|||Erkensruhr 58|52152||1ah|22f|o
+Ferienhaus Arno Braun|mh|||Waldstraße 7, 7a|52152||1ea|1yd|o
+Ferienhaus Blick Auf Dedenborn|mh|||Am Rott 4|52152||1e6|1xr|o
+Ferienhaus Eicherscheid|mh|||Fingert 4|52152||1bz|1n5|o
+Ferienhaus Eifel Nest|mh|||Rott 7|52152||1c7|1o1|o
+Ferienhaus Waldstube|mh|||Hirschrott 4|52152||172|206|o
+Ferienhaus Werner Eifel|mh|||Hirschrott 9|52152||16v|1zs|o
+Ferienhaus Zum Belgenbach|mh|||Zum Belgenbach 13|52152||1d3|1iy|o
+Ferienhaus im Nationalpark Eifel|mh||||||18m|1z2|o
+Ferienwohnung Eifel Retreat|mh|||Erkensruhr 254|52152||1ap|21z|o
+Ferienwohnungen Karen Richter|mh|||Erkensruhr 229|52152||1az|23a|o
+Genießer Wirtshaus|h|||Hövel 15|52152||1nx|25v|o
+Gästezimmer Hüpgen|mh|||Rurstraße 35|52152||1fc|25z|o
+Haus Helene|h|||Rurstraße 14|52152||1er|25x|o
+Haus Waldblick|h|||Dedenborner Straße 50|52152||1a5|1ss|o
+Hotel "Haus Gertrud"|h||||||1dr|1l7|o
+Hotel Am Obersee|h|||Am Obersee 4|52152||1ep|25j|o
+Hotel Garni Im Fachwerkhof|h|||Rurstraße 29|52152||1f2|25q|o
+Hotel Haus am See|h|||Pleushütte 1|52152||1e8|24z|o
+Hotel Kragemann|h|||Am Markt 2|52152||1lr|1kb|o
+Hotel Seemöwe|h|||Am Obersee 8|52152||1ex|25d|o
+Hotel Ziegler|h|||Dorfstraße 24|52152||1n2|26b|o
+Juuls|h|||Franz-Becker-Straße 3|52152||1f2|25w|o
+Jägerhof ferienhaus|mh|||Hövel 2|52152||1no|261|o
+Lammersdorfer Hof|h|||Kirchstraße 50|52152||1s9|1ed|o
+NabeDi Camp|ah|||Promenadenweg 5|52152||1r5|273|o
+NabeDi Gruppenhaus|ah|||Uferstraße 11|52152||1rf|28v|o
+Pension Talblick|mh|||Erkensruhr 280|52152||1a0|20m|o
+Schullandheim des Städtischen Gymnasiums Herzogenrath|ah|||Rolandstraße 10|52152||1rr|1m6|o
+Zum Kleinen Seehof|h|||Uferstraße 6|52152||1r0|28x|o
+Zum Sonnenschein|mh|||Erkensruhr 294|52152||19p|205|o
+Zur alten Frische|h|||Wendelinusstraße 5|52152||1qy|26i|o
+Ferienhof Jansen|ap||7|Schießgasse 11|52152||1t0|1f2|mo
+"Remise" Belgenbacher Mühle|ch||||||1c6|1f9|mo
+Altes Pfarrhaus|ch|||Kirchweg 10|52152||1ds|1k8|mo
+Eifel-Life|ap||||||1ds|1j0|mo
+Ferienapartment Christine|ap|||Rurberger Straße 45|52152||1lp|1x3|mo
+Ferienhaus BachHaus|ch||||||1a0|21w|mo
+Ferienwohnung "Om Demer"|ap|||Am Rott 1|52152||1e0|1xz|mo
+Ferienwohnungen BachBlick|ap|||Erkensruhr 19|52152||1a3|21q|mo
+Haus Pfotenglück|ap|||Erkensruhr 260|52152||1aj|21m|mo
+Haus Schönblick Ferienwohnungen|ap|||20|52152||1ff|213|mo
+Im kleinen Wäldchen|ch|||Rurstraße 16|52152||1eu|25w|mo
+KALLTALblick|ap||||||1s2|1mm|mo

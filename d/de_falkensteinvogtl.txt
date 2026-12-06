@@ -1,0 +1,5 @@
+@de_falkensteinvogtl|50.3|12.1|de|Falkenstein/Vogtl.
+Hotel Falkenstein|h|3|50|Amtsstraße 1|08223||1d3|23p|o
+Green Night Hotel|h|||Lauterbacher Straße 16|08223||1h8|1vd|o
+Natur- und Umweltzentrum Oberlauterbach|mh|||Treuener Straße 10a|08239||1js|1m0|o
+Ferienhaus Fuchs|ch|||Neue Siedlung 2|08239||1el|1gp|mo

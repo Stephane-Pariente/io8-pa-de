@@ -1,0 +1,5 @@
+@de_lubbecke|52.1|8.5|de|Lübbecke
+Deeke´s Quellenhof|h|||Obernfelder Allee 1|32312||1iz|t2|o
+Hotel-Restaurant Borchard|h|||Langekamp 26|32312||1s0|wb|o
+Markt 5|h|||Am Markt 5|32312||1kf|wt|o
+Oil Tankstelle|ah|||Ravensberger Straße 25|32312||1k2|1ig|o

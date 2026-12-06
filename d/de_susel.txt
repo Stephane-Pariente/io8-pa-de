@@ -1,0 +1,6 @@
+@de_susel|53.9|10.5|de|Süsel
+Hof Rüsch|mh|||Eutiner Straße 8|23701||1cb|zp|o
+Jugendferienheim Tannenhöhe|ah|||Am Tannenberg 13|23701||1dx|1p5|o
+Alte Schmiede|ch||||||1eb|1jr|mo
+Ferienhof Haas|ap|||An der Kirche 2|23701||1d3|1oc|mo
+Storchenhof|ap|||Karl-Hamann-Straße 13A , 13B|23701||1lc|u0|mo

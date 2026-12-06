@@ -1,0 +1,4 @@
+@de_berlingerode|51.3|10.1|de|Berlingerode
+Hotel Alte Dorfschule|h|4|24||||186|12v|o
+Klappen-Eck|h||5|Hauptstraße 54|37339||185|12o|o
+Landpension Dette|mh|||Anger 16|37339||17s|11j|o

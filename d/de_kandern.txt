@@ -1,0 +1,6 @@
+@de_kandern|47.5|7.5|de|Kandern
+Jugendherberge|ah|||Platzhof 1|79400||1jk|1n5|o
+Kreiterhof|h||||||1cw|1a3|o
+Pfaffen Keller|h|||Rathausstraße 9|79400||1ba|16g|o
+Zur Schnecke|h|||Ziegelstraße 8|79400||1nr|192|o
+Zur Weserei|h|||Hauptstraße 81|79400||1nw|1aq|o

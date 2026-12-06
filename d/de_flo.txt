@@ -1,0 +1,6 @@
+@de_flo|50.0|11.4|de|Floß
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof-Pension Weißes Rößl|pe|||Freiherr-von-Lichtenstern-Straße 42|92685||18p|t6||1
+Meister BÄR HOTEL Weiden|h|||Marktplatz 2|92685|||||1
+Fewo Floss|ap|||Oberer Berg 23|92685||||m|1
+Fewo Floss Oberer Berg|ap|||Oberer Berg 19|92685||||m|1

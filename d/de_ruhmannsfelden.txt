@@ -1,0 +1,10 @@
+@de_ruhmannsfelden|48.8|12.8|de|Ruhmannsfelden
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienwohnung|ap|||Osterbrünnlstraße 35|94239||1cz|1f0|mo
+Ferienwohnung Rudolf Hofbrucker|ap|||Gerberweg 2|94239||||m|1
+Fewo / Pension Fremuth|ap|||Ad.Stifter-Siedlung 10|94239||||m|1
+Gästehaus Obermeier|ap|||Lindenweg 2|94239||||m|1
+Gästehaus Sophia|ap|||Bruckhöhe 20|94239||||m|1
+Haus Liebl am Wald|ap|||Am Mühlholz 10|94239||||m|1
+Haus am Osterbrünnl|ap|||Osterbrünnlstraße 35|94239||||m|1
+Wohnmobilstellplatz Ruhmannsfelden|cp|||Jahnstraße 25|94239||||m|1

@@ -1,0 +1,8 @@
+@de_prum|50.0|6.3|de|Prüm
+B&B St. Wendel|mh||||||1l3|y1|o
+DJH Eifel-Jugendherberge Prüm|ah|4||Kalvarienbergstraße 5|54595||1l8|x7|o
+Das Landhaus|h|||Dausfeld 7|54595||1pe|14i|o
+Hotel Zum Goldenen Stern|h|3|||||1ll|yf|o
+Landhotel am Wenzelbach|h|||Kreuzerweg 30|54595||1jy|w0|o
+Chalet (nom non renseigné)|ch||||||1s4|10q|mo
+Monteurwohnung IM HAAG|ap||||||1he|137|mo

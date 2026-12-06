@@ -1,0 +1,11 @@
+@de_freiamt|48.0|7.7|de|Freiamt
+Pension Cafe Hipp|mh|3|14||||1fw|1j8|o
+Freiämter Hof|h||||||17t|1q7|o
+Gasthaus zur Krone|mh|||Mußbach 6|79348||1bg|1h5|o
+Hotel Ludinmühle|h|||Brettental 31|79348||1gv|1vj|o
+Luegemol|mh||||||1kc|248|o
+Pension Heidhof|mh|||Gschächtrig 1|79348||1ft|1ic|o
+Ferienwohnung Auszeit|ap||1|Untere Schillingerbergstraße 9/1|79348||17w|1qy|mo
+Appartement touristique (nom non renseigné)|ap||||||14z|1pe|mo
+Grub-Daniel-Hof|ap|||Raubühl 1|79348||1kz|1uo|mo
+Waldscheerhof|ap|||Hünersedelstraße 18|79348||1jm|222|mo

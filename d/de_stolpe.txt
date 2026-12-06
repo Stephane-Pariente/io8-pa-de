@@ -1,0 +1,4 @@
+@de_stolpe|53.7|13.8|de|Stolpe
+Landhof Usedom|h|||Zum Borken 3 - 4|17406||1a2|1fu|o
+Stolperhof|mh|||Landweg 1|17406||1ec|1f8|o
+Maison d'hôtes (nom non renseigné)|mh|||Alte Dorfstraße 11|17406||1ay|1hj|mo

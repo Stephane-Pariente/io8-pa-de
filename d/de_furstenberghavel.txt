@@ -1,0 +1,41 @@
+@de_furstenberghavel|52.9|12.9|de|Fürstenberg/Havel
+DJH Jugendherberge Ravensbrück - Int. Jugendbegegnungsstätte|ah|3|34|Straße der Nationen 3|16798||28z|207|o
+Seestern|h||9||||29g|1xg|o
+Villa Ingeborg|h||9|Steinförder Straße 20|16798||268|1u2|o
+Weihnachtshaus Himmelpfort|mh||4||||254|2jc|o
+Bootshaus|mh|||Dorfstraße 8|16798||1uf|2mh|o
+Chausseehaus|mh|||Lychener Chaussee 25A|16798||2af|20b|o
+Ev. Freizeitheim Pfarrhaus Himmelpfort|mh|||Eichberg 11|16798||24v|2kl|o
+Fürstenberger Freizeithotel|h|||Bornmühlenstraße 44|16798||253|1wn|o
+Gutshaus Boltenhof|h|||Lindenallee 14|16798||1nu|2qn|o
+Haus Kastanie|ah||||||292|20f|o
+Haus Linde|ah||||||293|20a|o
+Haus Weide|ah||||||28x|20f|o
+Haus an der Havel|h|||Schliemannstraße 6|16798||26u|1ui|o
+Hotelpension Haus am See|mh|||Steinförder Straße 41|16798||26g|1rf|o
+Kastanienhof|mh|||Am Ellbogensee 9|16798||2a2|13w|o
+Kornspeicher Himmelpfort|mh|||Stolpseestraße 1|16798||24m|2kb|o
+Kulturgasthof Alte Reederei|h|||Brandenburger Straße 38|16798||26k|1vx|o
+Mühle Tornow|mh|||Neue Straße 1|16798||192|2yy|o
+Pension "Sans Rival"|h||||||27q|1v9|o
+Pension Schneidemühle|mh||||||2nh|1rh|o
+Pension Tippelt|mh|||Hasselgrund 8|16798||24c|1wz|o
+Storchenhof Blumenow|mh||||||1jw|2pj|o
+Zur Alten Bornmühle|h|||Zehdenicker Straße 21|16798||25b|1x0|o
+Auberge de jeunesse (nom non renseigné)|ah|||Straße der Nationen 3|16798||28x|20f|mo
+Chalet (nom non renseigné)|ch||||||26f|2jw|mo
+Die Waldhäuser|ch|||Stolpseestraße 20|16798||241|2ln|mo
+FeWo|ch|||Klosterstraße 16|16798||24u|2k8|mo
+Ferien in Himmelpfort|ap|||Klosterstraße 12b|16798||24n|2jw|mo
+Ferienanlage Am Sidowsee|ch|||Fürstenberger Straße 38b|16798||261|2gf|mo
+Ferienhausanlage Himmlisch Himmelpfort|ch|||Am Piansee 4|16798||270|2os|mo
+Ferienhäuser Haveleck|ch|||Steinerne Furth 10|16798||27w|1g8|mo
+Ferienhäuser am Eichberg|ch|||Stolpseestraße 6|16798||246|2lc|mo
+Gut Boltenhof|ch|||Sonnenhof 1|16798||1o6|2q2|mo
+Gut Fürstenberg|ap||||||2bh|1we|mo
+Heideröslein|ch||||||26e|2jv|mo
+Pension Bock|ap||||||28w|1v8|mo
+Rollygästehäuser Seeblick|ch|||Hausseestraße 13|16798||25y|2ko|mo
+Röblinseeterrassen|ap||||||26d|1r4|mo
+See-h-Stueck|ap|||Klosterstraße 12c|16798||24j|2jy|mo
+Stolpseehaus|ch|||Stolpseestraße 20|16798||23s|2la|mo

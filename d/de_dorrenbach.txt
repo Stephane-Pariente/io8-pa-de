@@ -1,0 +1,5 @@
+@de_dorrenbach|48.9|7.8|de|Dörrenbach
+Keschtehäusel|h||9|Hauptstraße 4|||1gt|1a4|o
+Sonnenhof|mh|||Kastanienstraße 4|76889||1h6|1am|o
+Waldruhe|mh|||Wiesenstraße 6|||1gv|1a3|o
+Am Stäffelsberg|ap|||Heideweg 6b|||1g3|18a|mo

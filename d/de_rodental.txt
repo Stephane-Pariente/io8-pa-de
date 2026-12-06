@@ -1,0 +1,6 @@
+@de_rodental|50.1|10.9|de|Rödental
+Haus Rosenau|mh||8|Rosenauer Straße 2|96472||1kl|xu|o
+Alte Mühle|h|||Mühlgarten 5|96472||1n1|xz|o
+Hotel Grosch|h|3||Oeslauer Straße 115|96472||1gc|102|o
+Jugendfreizeitzentrum Am Weinberg|ah|||Hohe Wart 31|96472||1im|18o|o
+Pfadfinderheim Alte Schule|ch|||Schmitzleite 2|96472||1s8|10o|mo

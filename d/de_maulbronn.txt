@@ -1,0 +1,6 @@
+@de_maulbronn|48.8|8.7|de|Maulbronn
+Klosterhof 21 Apartments|h|||Klosterhof 21|75433||1jv|uz|o
+Klosterpost|h|||Frankfurter Straße 2|75433||1ji|ui|o
+Zum Scheffelhof|mh|||Frankfurter Straße 9|75433||1jc|ua|o
+lazerta|mh|||Mühlackerstraße 18|75433||1kj|17x|o
+Appartement touristique (nom non renseigné)|ap||||||1ot|zd|mo

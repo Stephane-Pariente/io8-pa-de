@@ -1,0 +1,9 @@
+@de_marktl|48.1|12.7|de|Marktl
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+AÖ Hotel Marktl am Inn|h|||Postmeisterstraße 1a|84533||154|112|o
+Hotel Alber|h|||Karl-Beck-Str. 9|84533|||||1
+Hotel Garni Albers|h||||84533||16g|13e|o
+Reit und Ferienhof Schwab|mh|||53|84533||1eb|xu|o
+Camping am Marktler Badesee|cp|||Queng 3|84533||||m|1
+Ferienwohnungen Reit- und Ferienhof Schwab|x|||Riedhof 53|84533||||m|1
+Ferienwohnungen Schusterbauer|x|||Queng 5|84533||||m|1

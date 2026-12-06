@@ -1,0 +1,6 @@
+@de_nordheimammain|49.7|10.0|de|Nordheim am Main
+Gästehaus Weininsel|mh|||Mainstraße 17|97334||18f|1em|o
+Hotel Markert|h||||||18k|1gp|o
+Weingut u.Fremdenzimmer Borst|mh|||Am Rain 15|97334||18k|1gf|o
+FeWo Rudolff|ap|||Mainstraße 19|97334||18h|1ep|mo
+Pension/FeWo Neubert|ap|||Raiffeisenstraße 25|97334||18a|1gf|mo

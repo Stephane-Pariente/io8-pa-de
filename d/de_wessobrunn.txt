@@ -1,0 +1,5 @@
+@de_wessobrunn|47.7|10.9|de|Wessobrunn
+Zum Eibenwald|h|||Peißenberger Straße 11|82405||16o|164|o
+Ferienwohnung Schuster|ap||2|Zöpfstraße 6|82405||1cz|yd|mo
+Ferienwohnung Paterzell|ap|||Langäckerweg 1|82405||16d|162|mo
+Walserherberge|ap|||Walserstraße 12|82405||1br|xl|mo

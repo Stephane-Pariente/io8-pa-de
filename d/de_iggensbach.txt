@@ -1,0 +1,6 @@
+@de_iggensbach|48.6|13.0|de|Iggensbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Stegmühle|h||5|2|94547||x2|1ag|o
+Gasthof Metzgerei Linsmeier|pe|||Hauptstraße 5|94547|||||1
+Hotel und Gasthof Linsmeier|h|||Hauptstraße 5|94547||zu|133|o
+Restaurant Pension Weihermühle|mh|||1|94547||xr|19l|o

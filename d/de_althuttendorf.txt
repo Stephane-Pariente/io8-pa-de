@@ -1,0 +1,32 @@
+@de_althuttendorf|52.8|13.6|de|Althüttendorf
+Bungalow 1|mh||||||19c|1hb|o
+Bungalow 10|mh||||||19c|1gx|o
+Bungalow 11|mh||||||19c|1gv|o
+Bungalow 12|mh||||||19c|1gu|o
+Bungalow 13|mh||||||19b|1gr|o
+Bungalow 14|mh||||||19a|1gp|o
+Bungalow 15|mh||||||199|1gq|o
+Bungalow 16|mh||||||199|1gu|o
+Bungalow 17|mh||||||198|1gv|o
+Bungalow 18|mh||||||197|1gx|o
+Bungalow 19|mh||||||197|1h1|o
+Bungalow 2|mh||||||19d|1h9|o
+Bungalow 20|mh||||||197|1h2|o
+Bungalow 21|mh||||||196|1h4|o
+Bungalow 22|mh||||||19b|1h3|o
+Bungalow 23|mh||||||19b|1h1|o
+Bungalow 24|mh||||||19b|1gy|o
+Bungalow 25|mh||||||19b|1hc|o
+Bungalow 26|mh||||||19a|1hc|o
+Bungalow 27|mh||||||199|1hf|o
+Bungalow 28|mh||||||19a|1hf|o
+Bungalow 29|mh||||||19b|1hg|o
+Bungalow 3|mh||||||19d|1h8|o
+Bungalow 4|mh||||||19e|1h8|o
+Bungalow 5|mh||||||19e|1h5|o
+Bungalow 7|mh||||||19d|1h2|o
+Bungalow 8|mh||||||19d|1h1|o
+Bungalow 9|mh||||||19d|1gz|o
+Rezeption|mh||||||196|1hd|o
+Wald & See Hotel Schorfheide|h|||Am Grimnitzsee 3|16247||19h|1ht|o
+Zum Schweizerberg|mh||||||1dn|1te|o

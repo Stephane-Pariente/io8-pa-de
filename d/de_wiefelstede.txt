@@ -1,0 +1,11 @@
+@de_wiefelstede|53.0|7.8|de|Wiefelstede
+Gästehaus Martens|mh||||||1sh|2lb|o
+Haus im Grünen|mh|||Amselstraße 2|26215||1ys|2e3|o
+Hof Mollberg|mh|4|||||25r|2ee|o
+Hotel Bremer's Bauerndiele|h|||Alter Postweg 61|26215||1kl|2fx|o
+Köhncke's Hotel Metjendorf|h|||Metjendorfer Landstraße 18|26215||1fd|2ve|o
+Spohler Krug|h|||Wiefelsteder Straße 26|26215||2co|208|o
+Trend Hotel|h|||Jürnweg 5|26215||1ft|2tu|o
+Appartement touristique (nom non renseigné)|ap||||||2co|1iq|mo
+Chalet (nom non renseigné)|ch||||||2i6|20d|mo
+Horstmann|ap||||||20v|2ht|mo

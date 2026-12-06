@@ -1,0 +1,4 @@
+@de_wenzendorf|53.2|9.6|de|Wenzendorf
+Ferienwohnung|ap|||Hollenstedter Straße 22a|21279||15q|15u|mo
+Ferienwohnung Hof Thiele|ap|||Am Schulberg 4|21279||155|17w|mo
+Lütenshof Ferienwohnung|ap|||Lindenstraße 7|21279||18k|1db|mo

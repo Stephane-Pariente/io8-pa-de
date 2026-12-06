@@ -1,0 +1,45 @@
+@de_rieste|52.3|7.8|de|Rieste
+Alfsee Piazza|h||||||1fn|1gz|o
+DJH Jugendherberge Alfsee|ah|||Westerfeldstraße 72|49597||1gy|1hf|o
+Gästehaus|h||||||1fl|1gt|o
+Adela|ch||||||1fr|1fd|mo
+Alfa|ch||||||1ft|1fd|mo
+Alfsee Ferienhof|ch|||Kleine Wittefelderort 8|49597||1bg|1ra|mo
+Alrun|ch||||||1fs|1fd|mo
+Alwin|ch||||||1fr|1fr|mo
+Ansbert|ch||||||1fv|1fm|mo
+Asmund|ch||||||1ft|1f9|mo
+Baldur|ch||||||1fs|1fq|mo
+Bernward|ch||||||1fv|1fd|mo
+Bertrun|ch||||||1ft|1fn|mo
+Bruna|ch||||||1fu|1f8|mo
+Dagni|ch||||||1fq|1fb|mo
+Elfleda|ch||||||1fs|1fo|mo
+Fauna|ch||||||1fo|1ga|mo
+Ferienhof Wübbold|ch|||Burlager Ort 64|49597||1c6|1ie|mo
+Flora|ch||||||1fm|1gc|mo
+German|ch||||||1fs|1fi|mo
+Haki|ch||||||1fq|1f7|mo
+Halvor|ch||||||1fr|1fl|mo
+Haus »Bahamas«|ch||||||1ft|1h2|mo
+Haus »Barbados«|ch||||||1ft|1h4|mo
+Haus »Cuba«|ch||||||1fr|1gz|mo
+Haus »Jamaica«|ch||||||1fu|1h0|mo
+Haus »Santa Cruz«|ch||||||1fr|1h1|mo
+Haus »Tobago«|ch||||||1fs|1h1|mo
+Haus »Trinidad«|ch||||||1fs|1gy|mo
+Irvin|ch||||||1fs|1f8|mo
+Isbert|ch||||||1fq|1fk|mo
+Iwo|ch||||||1ft|1fs|mo
+Lantwin|ch||||||1fq|1fi|mo
+Marbod|ch||||||1fv|1f9|mo
+Nordwin|ch||||||1fs|1fk|mo
+Osbert|ch||||||1ft|1fq|mo
+Sarolf|ch||||||1fw|1fd|mo
+Sindolf|ch||||||1fs|1fg|mo
+Swingard|ch||||||1fu|1fo|mo
+Thorleif|ch||||||1fr|1fg|mo
+Thorwald|ch||||||1fu|1fd|mo
+Ulfhednar|ch||||||1fw|1fa|mo
+Witold|ch||||||1ft|1fu|mo
+Wittiko|ch||||||1fr|1fu|mo

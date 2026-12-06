@@ -1,0 +1,4 @@
+@de_untermeitingen|48.0|10.7|de|Untermeitingen
+Lechpark Hotel|h|3|57|Lagerlechfelder Straße 28|86836||1bw|10b|o
+Pension Zur Alten Post|mh|||Welserstraße 7|86836||18e|to|o
+Tiroler Hof|h||||||1ec|13j|o

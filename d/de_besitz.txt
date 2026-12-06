@@ -1,0 +1,3 @@
+@de_besitz|53.2|10.7|de|Besitz
+Gasthaus Ahrens|h||||||1it|15g|o
+Gästehaus Altes Pfarrhaus Blücher|mh|||Bergstraße 21|19258||172|10a|o

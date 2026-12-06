@@ -1,0 +1,22 @@
+@de_malchow|53.3|12.2|de|Malchow
+Freie Jugendherberge Malchow|ah||27|Platz der Freiheit 3|17213||1cd|1kn|o
+Der Insulaner|h|||Lange Straße 7|17213||1ci|1re|o
+Deutsches Haus|h||||||1cg|1ql|o
+Gasthaus Harmonie|h|||Bahnhofstraße 2|17213||1dv|1qt|o
+Gaststätte Lenzer Hafen|h||||||1an|15t|o
+Hotel am Fleesensee|h|||Strandstraße 4a|17213||1ev|1tu|o
+Inselhof Malchow|h|||Lange Straße 61|17213||1cw|1sm|o
+Lenzer Krug|h|||Lenz 1|17213||1ay|15g|o
+Pension am See|mh|||Güstrower Straße 11|17213||1cn|1qp|o
+Ringelnatz Inselhotel Malchow|h|||Lange Straße 20|17213||1ci|1rm|o
+Rosendomizil|h|||Lange Straße 2-6|17213||1cf|1ra|o
+Sporthotel Malchow|h||||||1b5|1md|o
+Villa Passion|h|||August-Bebel-Straße 33|17213||1dy|1t1|o
+fewos-malchow.de|ap||5|Güstrower Straße 7|17213||1cm|1qp|mo
+Ferienwohnung Wald und See Malchow|ap||2|Trostfeld 55|17213||1g5|1s8|mo
+Ferienhaus Ahrens|ch|||Kurze Straße 21|17213||1ct|1rv|mo
+Ferienpark Lenz|ch||||||1bl|15z|mo
+Ferienwohnung Schwan|ap|||Mühlenstraße 93|17213||1b5|1q4|mo
+Ferienwohnungen Malchow|ap|||Güstrower Straße 7|17213||1cm|1qr|mo
+Maison d'hôtes (nom non renseigné)|mh|||Lenz 6|17213||1al|16b|mo
+Villa Blanck|ap|||Gartenstraße 19|17213||1dj|1rk|mo

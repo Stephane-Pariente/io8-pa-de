@@ -1,0 +1,6 @@
+@de_hausham|47.6|11.6|de|Hausham
+Berghof|ah|||112|83734||1av|1t8|o
+Rohrauerhaus|mh|||Eckart 23|83734||15i|1iz|o
+Ferienhaus Wurzer|ch||||||17t|1s9|mo
+Ferienwohnung Engelmann|ap||||||185|1s5|mo
+Moar am Hof|ap|||118|83734||199|1zm|mo

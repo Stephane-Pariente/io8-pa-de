@@ -1,0 +1,12 @@
+@de_thermalbadwiesenbad|50.5|12.9|de|Thermalbad Wiesenbad
+Landhotel Rosenhof|h|||Alte Annaberger Straße 12|09488||uw|wn|o
+Restaurant & Pension Wettin|mh|||Freiberger Straße 37|09488||xk|14p|o
+Rittergut|mh|||Rittergutsweg 3|09488||112|tc|o
+Rosenaue|h|3||Schulstraße 7|09488||wt|151|o
+Zum Steiger|mh|||Neundorfer Straße 7|09488||v4|xe|o
+Zur Knappenschänke|mh|||Mühlweg 8|09488||v2|ww|o
+Ferienwohnung & Ferienzimmer Seidel|ap|||Schulweg 1|09488||v6|xi|mo
+Ferienwohnung Erzgebirgsblick|ap|||Am Sportplatz 14|09488||10w|tv|mo
+Ferienwohnung Richter|ap|||Hauptstraße 68|09488||10v|w4|mo
+Ferienwohnung Starennest|ap|||Kirchsteig 4|09488||10j|wf|mo
+Privatvermietung Gründel|ap|||Alte Annaberger Straße 14|09488||ut|wl|mo

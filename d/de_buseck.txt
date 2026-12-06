@@ -1,0 +1,8 @@
+@de_buseck|50.5|8.6|de|Buseck
+Privatzimmervermietung Lombardi|mh||10|Landwehrweg 16|35418||so|1gi|o
+Bella Vista|mh|||Fünfhausen 33|35418||106|1qu|o
+Hotel Am Kirschberg|h|||Riegelweg 29|35418||yg|194|o
+Landhaus Tannenhof|mh|||Staufenberger Weg 16|35418||ym|15t|o
+Landhotel & Gasthof Alte Schmiede|h|||Weidenstraße 1-5|35418||u1|1gp|o
+Chalet (nom non renseigné)|ch||||||zr|17z|mo
+Wilhelmshütte|ch||||||zo|17z|mo

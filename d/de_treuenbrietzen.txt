@@ -1,0 +1,8 @@
+@de_treuenbrietzen|51.9|12.6|de|Treuenbrietzen
+Blanke Fetz Zimmervermietung|mh|||Albert-Schweitzer-Straße 5|14929||1gt|1yh|o
+Graßka Pension|mh||||||12g|225|o
+Hotel Waldschule|h|||Lindower Weg 20|14929||170|2b5|o
+Hotel Waldschule "Ferienhaus"|ch|||Lindower Weg 3|14929||15d|2aq|o
+Pension Britta|mh|||Goethestraße 9|14929||1lz|28b|o
+Hôtel (nom non renseigné)|h|||Lüdendorfer Straße 20|14929||170|2b4|mo
+Maison d'hôtes (nom non renseigné)|mh|||Berliner Straße 7|14929||s9|1d8|mo

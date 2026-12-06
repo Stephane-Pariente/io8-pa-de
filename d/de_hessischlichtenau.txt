@@ -1,0 +1,14 @@
+@de_hessischlichtenau|51.0|9.5|de|Hessisch Lichtenau
+Landhotel Hubertus|h||23|Hausener Straße 12|37235||1nc|2ap|o
+Gaia Retreat House|mh|||Am Jägerhof 7|||1el|2fk|o
+Gruppenhaus Hirschhagen|mh|||Dietrich-Bonhoeffer-Straße 11|37235||1pk|1mf|o
+Haus der Jugend|ah|||Große-Steine-Weg 10|37235||15w|298|o
+Naturfreundehaus Meißnerhaus|ah|||Regina-Fahrenbach-Straße 4|37235||1lx|2my|o
+Zur Friedrichsbrücker Höhe|mh|||Lindenallee 3|37235||1pt|1vm|o
+Ferienhaus Möbus|ch|||Meißnerbergstraße 12|37235||1l2|2jj|mo
+Ferienhaus am Wald|ap|||Lärchenweg 11a|37235||1nr|1pw|mo
+Ferienwohnungen "Zur Kitzkammer"|ap|||Meißnerbergstraße 26|37235||1lc|2kc|mo
+Ferienwohnungen Petra Beljung|ap|||Quellentalstraße 25|37235||1jl|13z|mo
+Heinemann|ap|||Am Weizenländchen 27|37235||1md|1fu|mo
+Naturfreundehaus Hessisch Lichtenau|ch||||||1ju|1q3|mo
+Vermietung Marx|ap|||Blücherstraße 2–8|37235||1hy|1uu|mo

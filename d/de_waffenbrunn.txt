@@ -1,0 +1,6 @@
+@de_waffenbrunn|48.3|10.8|de|Waffenbrunn
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Zur Waldesruh|pe|||Obernried 19|93494||u2|19n||1
+Apartment Bayerischer Wald|ap|||Balbersdorf 41|93494||7nm|eiq|mo
+Bayerwaldhaus|ch|||Balbersdorf 40|93494||7nn|ein|mo
+Ferienwohnung Seidl|ap|||Stockerlgasse 15|93494||||m|1

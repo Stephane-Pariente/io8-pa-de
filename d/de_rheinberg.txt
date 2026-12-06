@@ -1,0 +1,10 @@
+@de_rheinberg|51.4|6.4|de|Rheinberg
+Hotel am Fischmarkt|h||37||||14g|1k3|o
+Hotel Landhaus Steinhoff|h|||Bischof-Roß-Straße 70|47495||120|1sw|o
+Landgasthaus Schänzer|h||||||1i9|1m8|o
+Muth|h||||||110|2dr|o
+Orsoyer Hof|h|||Hafendamm 2|47495||yt|27c|o
+Rheinberger Hotel|h||||47495||1b3|1e3|o
+Ferienwohnung Orsoyerberg|ap|||Siedlerweg 26|47495||wh|24j|mo
+Ferienwohnung am Orsoyerberg|ap|||Schlesierweg 7|47495||vq|22y|mo
+Hôtel (nom non renseigné)|h|||Am Steg 7|47495||153|1z3|mo

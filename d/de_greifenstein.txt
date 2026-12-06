@@ -1,0 +1,4 @@
+@de_greifenstein|50.5|8.1|de|Greifenstein
+Gästehaus Simon|h|||Talstraße 1|35753||y1|1i6|o
+Landhaus "Hui Wäller"|mh|||Schloßstraße 7|35753||tr|139|o
+Wetzlarer Haus|ch||||||x3|13z|mo

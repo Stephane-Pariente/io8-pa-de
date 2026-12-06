@@ -1,0 +1,4 @@
+@de_oberreichenbach|48.6|8.5|de|Oberreichenbach
+Brauereigasthof Geyer|mh|||Hauptstraße 18|91097||7n1|hif|o
+Gasthaus zum Hirsch|h|||Calwer Straße 34|75394||y5|zz|o
+Apartment Aurachtal|ap||||||7mb|hg0|mo

@@ -1,0 +1,11 @@
+@de_ubersee|47.7|12.3|de|Übersee
+Haus Waldesruh|mh||17|Waldweg 20|83236||113|1i8|o
+Chiemgauhof|h|||Julius-Exter-Promenade 21|83236||14r|1d3|o
+Chiemseeklause|mo|||Baumgarten 1|83236||12u|1gh|o
+Gasthof Alpenhof|h||||||uh|19n|o
+FeWo FühlDichWohl|ap||3|Feldwieser Straße 163|83236||11e|1g9|mo
+Alte Gendarmerie|ap|||Max-Brunner-Weg 1|83236||ww|1f8|mo
+Donebauer|ap|||Ringstraße 44|83236||wq|1e2|mo
+FeWo B 33|ap||||||13z|1h8|mo
+Pension Steiner|ap|||5|83236||wp|1jv|mo
+Sonnenhof|ap|||Seethal 43|83236||13y|1fx|mo

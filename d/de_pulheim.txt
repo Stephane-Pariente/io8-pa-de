@@ -1,0 +1,14 @@
+@de_pulheim|50.8|6.6|de|Pulheim
+Abtei Hotel|h||||||191|1ef|o
+Abtei Restaurant|h||||50259||192|1ef|o
+Donatus-Hotel|h|||Donatusstraße 107|50259||18q|1jw|o
+Hotel Auerhahn|h|||Roggendorfer Straße 46|50259||1r7|1pm|o
+Hotel Faßbender|h|||Stommelner Straße 92|50259||1qd|1ob|o
+Hotel Passage|h||||||1pv|1ow|o
+My Sky Hotel|h|||Ottostraße 10|50259||1h7|1pz|o
+PLAZA INN Köln Pulheim|h|||Johannisstraße 13-17|50259||1ik|1k2|o
+Silo|h|||Bergheimer Straße 2|50259||1jd|1ik|o
+UR Raum|mo|||Daimlerstraße 19|50259||19s|1nw|o
+ZeitZeichen|h||||||1ji|1jc|o
+Appartement touristique (nom non renseigné)|ap|||Jordeweg 19|||1qp|1pm|mo
+Appartement touristique (nom non renseigné)|ap|||Auf der Höhe 58|||1qt|17z|mo

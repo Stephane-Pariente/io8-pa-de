@@ -1,0 +1,6 @@
+@de_truchtlaching|47.8|12.4|de|Truchtlaching
+Haus Axthammer|mh|||Angerweg 3|83376||181|sc|o
+Heuhotel Viehhauser|mh||||||19d|t1|o
+Hotel Gut Ising|h|||Kirchberg 3|||yg|tl|o
+Huberhof|ap|||5|83376||1ck|ux|mo
+Luginger Hof|ap|||1|83376||12i|ry|mo

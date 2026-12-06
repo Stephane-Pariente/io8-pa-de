@@ -1,0 +1,34 @@
+@de_badkohlgrub|47.5|10.9|de|Bad Kohlgrub
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ammergauer Zeitgeist Medical & Spa Hotel|h|4||Saulgruber Straße 6|82433||1aq|154|o
+Ferienwohnungen Jagersitz|mh||||||18n|161|o
+Gästehaus Michaela|mh|||Sonnenstraße 5|82433||18i|142|o
+Gästehaus Schöttl|mh||||||1aw|13o|o
+Gästehaus Sonneneck|mh|||Sonnenstraße 1|82433||18n|13w|o
+Haus Ferienglueck|h|||Samstraße 8|82433||1af|16i|o
+Hotel Schillingshof|h|4||Fallerstraße 11|82433||190|15h|o
+Hotel Waldruh|h|3||Sonnen 93|82433||17z|13z|o
+Kohlerhof|h||||||1az|179|o
+Kurbad und Landhaus Siass|h|||Samstraße 1|||1ad|16d|o
+Kurhotel Sonnen|h|3||Sonnen 92a|82433||182|13n|o
+Landhaus Sonja|mh||||||18t|14x|o
+Landhotel Sebaldus|ap||||||1aa|17v|o
+Seinz|h||||||19n|141|o
+Sonnbichlhof|h|3||Sonnen 93b|82433||180|13u|o
+Sticklhof|mh||||||18p|15y|o
+Vital-Kurhotel Föhrenhof|h||||||19g|177|o
+Wiesenhang|h||||||19t|175|o
+moor&mehr Bio Kurhotel Panorama|h||||||1a9|14m|o
+moor&mehr Bio-Kurhotel|h|||Spengelstraße 6|82433|||||1
+Haus Schuster|ap||3|Sonnenstraße 11|82433||18a|13y|mo
+Sonnenhof|ap||1|Sonnen 93a|82433||180|145|mo
+Alpenlick Hörnle|ap||||||1ag|140|mo
+Biolandhof zum Gleserer|ap||||||17v|13r|mo
+Gästehaus Alpenblick|ap|||Murnauer Straße 16|82433||1af|186|mo
+Gästehaus Freihofer|ap||||||1b6|153|mo
+Haus Alpenquelle|ap|||Sonnenstraße 21|82433||184|145|mo
+Haus Inge|ap|||Lindelestraße 11|82433||1a5|17a|mo
+HoFer am Zeitberg|ap|||Fallerstraße 4|82433||198|14q|mo
+Hoamatblick|ap||||||1ac|149|mo
+Kurbad St. Martin|ap||||||1a2|16s|mo
+Schlickerhof|ap|||Sonnenstraße 94|82433||188|13r|mo

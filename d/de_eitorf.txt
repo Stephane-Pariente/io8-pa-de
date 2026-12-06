@@ -1,0 +1,11 @@
+@de_eitorf|50.6|7.3|de|Eitorf
+Bier-Häusel|mh||||||ub|17s|o
+Ferienhof|mh||||||y0|157|o
+Gut Heckenhof - Hotel & Golfresort an der Sieg|h||||||18u|10v|o
+Heidehof|mh||||||yj|11m|o
+Kircheiber Hof|h||||||uh|17h|o
+Landhotel Haus Steffens|mh||||||1gp|1f6|o
+Pension Schiefen|mh|||Schellberg 3|||xx|154|o
+Appartement touristique (nom non renseigné)|ap|||Hauptstraße 49|53783||166|109|mo
+Ferienhaus Dörksen|ch|||Im Grasgarten 2|53783||1f9|19l|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1a5|17s|mo

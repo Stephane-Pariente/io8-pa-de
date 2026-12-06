@@ -1,0 +1,9 @@
+@de_kleinblittersdorf|49.0|6.9|de|Kleinblittersdorf
+Hotel am Markt|h||14|Auf dem Hassel 1|66271||zv|1a8|o
+Hotel Zum Dom|h||7|Elsässer Straße 51|66271||175|11n|o
+Landgasthaus Wintringer Hof Hotel|h||4||||1c9|1ba|o
+Hotel zur Linde|h|||Bliesbolchener Straße 71|66271||181|1gy|o
+Hotel-Bistro Alter Zoll|h|||Elsässer Straße 103|66271||15k|13a|o
+Le Marrakech Boutique Hotel|h||||||zr|16b|o
+Chalet (nom non renseigné)|ch||||||14f|159|mo
+Glamping Resorts|ch||||||103|169|mo

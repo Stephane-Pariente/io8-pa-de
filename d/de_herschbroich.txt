@@ -1,0 +1,5 @@
+@de_herschbroich|50.2|6.8|de|Herschbroich
+Hotel an der Nordschleife|h||||||1d4|165|o
+NringRooms|h||||||1d6|162|o
+Pension Mühlenhardt|mh|||Mühlenhardtstraße 44|53518||1b4|1aa|o
+Cockpit Apartments|ap||||||1d2|15t|mo

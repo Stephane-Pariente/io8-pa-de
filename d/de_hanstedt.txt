@@ -1,0 +1,5 @@
+@de_hanstedt|53.1|9.8|de|Hanstedt
+Freizeitheim Nazareth|ah|||Am Höllenberg 1|21271||193|1gh|o
+Ringhotel Sellhorn|h|4||Winsener Straße 23|21271||180|1oy|o
+Cheerhorn Ferienwohnung|ap|||Schierhorner Allee 51e|21271||1az|uk|mo
+Harms Hoff Ferienwohnung|ap|||Schierhorner Allee 49|21271||1b3|uu|mo

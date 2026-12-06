@@ -1,0 +1,34 @@
+@de_heidesee|52.1|13.6|de|Heidesee
+Hotel Waldhaus Prieros|h|3|23|Am Waldhaus 1|15754||uo|1dl|o
+Ferien- und Freizeitzentrum Blossin|ah|||Kolberger Straße 13|15754||15x|1gp|o
+Gästehaus|h||||||18j|1kp|o
+Gästehaus Gussow|mh||||||17k|10v|o
+Hotel Cellino|h|||Storkower Allee 4|15754||yo|1av|o
+Jugendbildungszentrum Blossin|ah|||Waldweg 10|15754||18l|1l2|o
+Kinder- und Jugenderholungszentrum KiEZ Frauensee|ah|||Weg zum Frauensee 1|15754||yd|10i|o
+Kinder- und Jugenderholungszentrum KiEZ Hölzerner See|ah|||Weg zum Hölzernen See 1|15754||s9|ub|o
+Landhotel Guebre|h|||Lindenstraße 19|15754||1ii|1gu|o
+Villa auf dem Kolberg|h|||Ring 4|15754||125|1nt|o
+martas Gästehäuser Dolgensee|mh|||Prieroser Straße 6|15754||15u|10d|o
+360°|ap||||||14g|1m8|mo
+Am Weißen Berg Einzelzimmer Haus 1|ch||||||191|1l0|mo
+Am Weißen Berg Einzelzimmer Haus 2|ch||||||191|1l4|mo
+Am Weißen Berg Einzelzimmer Haus 3|ch||||||191|1l8|mo
+Am Weißen Berg Einzelzimmer Haus 4|ch||||||190|1lc|mo
+Am Weißen Berg Einzelzimmer Haus 5|ch||||||18z|1lg|mo
+Appartement touristique (nom non renseigné)|ap|||Hauptstraße 38|15754||1j4|1gc|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||ye|10h|mo
+Chalet (nom non renseigné)|ch||||||19c|11a|mo
+Ferienhaus Karpfenteich|ch|||Am Karpfenteich 8|15754||13b|1mo|mo
+Jugenddorf Hausholz 10|ch||||||18t|1kp|mo
+Jugenddorf Hausholz 12|ch||||||18u|1kq|mo
+Jugenddorf Hausholz 9|ch||||||18t|1kq|mo
+Jugenddorf Holzhaus 11|ch||||||18u|1kr|mo
+Jugenddorf Holzhaus 7|ch||||||18r|1kq|mo
+Jugendhaus 1|ch||||||18p|1kp|mo
+Jugendhaus 2|ch||||||18p|1ks|mo
+Jugendhaus 3|ch||||||18p|1kp|mo
+Jugendhaus 4|ch||||||18q|1ks|mo
+Jugendhaus 5|ch||||||18q|1kq|mo
+Jugendhaus 6|ch||||||18r|1kt|mo
+Jugendhaus 8|ch||||||18r|1ku|mo

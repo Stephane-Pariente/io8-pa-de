@@ -1,0 +1,12 @@
+@de_dernau|50.4|6.9|de|Dernau
+Winzerhof Gilles|mh||5|Rotweinstraße 5|53507||11n|17i|o
+Ahr Apart Winzerhof|h||||||119|14a|o
+Hofgarten|mh|||Bachstraße 26|53507||11m|13g|o
+Im Burggarten|mh|||Burgstraße 12|53507||10r|13a|o
+Panorama Pension Ahrklause|mh|||Auf der Wacht 1|53507||113|14t|o
+Pension Krämer|mh|||Im Pfarrgarten 12a|53507||11c|13d|o
+Steinbergsmühle|mh|||Steinbergsmühle|||zb|13o|o
+Winzer Lounge|h|||Schmittmannstraße 1b|53507||zq|135|o
+Gästehaus Fuchs|ap||3|Gartenstraße 12|53507||11e|148|mo
+Ferienwohnung Ahrtal Näkel|ap|||Bachstraße 32|53507||11p|13g|mo
+Ferienwohnungen Kriechel|ap|||Römerstraße 6|53507||11k|14y|mo

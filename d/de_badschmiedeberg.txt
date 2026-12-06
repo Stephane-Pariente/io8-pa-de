@@ -1,0 +1,18 @@
+@de_badschmiedeberg|51.5|12.5|de|Bad Schmiedeberg
+Sackwitzer Mühle|h||28|Sackwitzer Mühle 1|06905||1mx|15s|o
+Christl Von Chamier Gliszczinski Pension|mh|||Lindenstraße 53b|06905||1fs|1pm|o
+Ferienanlage am Grenzbach|ah|||Falkenberger Straße 4|06905||17k|1ut|o
+Hotel-Restaurant Golmer Weinberg|h|||Am Golmer Weinberg 1|06905||1oi|1zc|o
+Kurhotel|h|||Korgauer Straße 29|06905||1ee|1tw|o
+Parkhotel Pretzsch|h|3||Goetheallee 3|06905||1o5|2d4|o
+Pension "Am Storchennest"|h||||||1kc|2ht|o
+Pension Schütze|mh||||||1nc|2cy|o
+Pension Unter den Linden|mh|||Sackwitz 6|06905||1pp|1cr|o
+Pferdehof Wiesengrund|mh|||Patzschwig 5|06905||1fq|1z9|o
+Smedeberg|mh||||||1fm|1tl|o
+Storchennest|mh|||Dorfstraße 10|06905||1jr|2i6|o
+Zur Müllerin|mh|||Sachau 17|06905||1fq|2iv|o
+Ferienwohnungen & Privatzimmer Haus Littau|ap|||Lindenstraße 45c|06905||1fr|1pw|mo
+Haus Fledermaus|ch|||Reinharz 81|06905||1jk|1bq|mo
+Heidecamp Koose|ch|||30|06905||1lp|1ka|mo
+Kräutergarten/Landhaus Ogkeln|ch|||15 a|06905||1ok|1mm|mo

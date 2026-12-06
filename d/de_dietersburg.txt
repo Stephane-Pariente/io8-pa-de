@@ -1,0 +1,4 @@
+@de_dietersburg|0|0|de|Dietersburg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Weber Hof - Ferienwohnungen|pe|||Schneeharding|84378|||||1
+Weber-Hof|pe|||Schneeharding 7|84378|||||1

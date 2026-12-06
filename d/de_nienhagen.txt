@@ -1,0 +1,18 @@
+@de_nienhagen|54.0|11.8|de|Nienhagen
+Haus am Meer|h||||||19g|14s|o
+Landhaus Nienhagen|mh|||Kliffstraße 1|18211||18f|187|o
+Nienhäger Strand|h|||Am Meer 1|||19m|14q|o
+Pension Richter|mh|||Doberaner Straße 42|18211||16u|14l|o
+Strand26|h|||Strandstraße 26|18211||194|15i|o
+Villa Aranka|h|||Strandstraße 7|18211||18g|16p|o
+Villa Ostseebad|mh|||Süd-Straße 5|18211||1a7|1f4|o
+Ambiente Ferienhaus|ch|||Jagdweg 1j|18211||16x|14u|mo
+Chalet (nom non renseigné)|ch||||||177|14k|mo
+Chalet (nom non renseigné)|ch||||||180|1ip|mo
+Chalet (nom non renseigné)|ch|||Am Meer 2|18211||19j|14x|mo
+Ferienhaus Ostsee|ch|||Neurethwischer Weg 5d|18211||173|1ae|mo
+Ferienwohnung Forsthaus|ap|||Neurethwischer Weg 6|18211||14z|19v|mo
+Ferienwohnung Hannah Villa Sonnenschein|ch|||Strandstraße 28|18211||198|15f|mo
+Ingeborg|ch|||Strandstraße 38|18211||19j|155|mo
+Villa Käte|ch|||Strandstraße 6|18211||189|16m|mo
+villa herta|ch|||Strandstraße 6b|18211||18a|16k|mo

@@ -1,0 +1,6 @@
+@de_hecklingen|51.7|11.3|de|Hecklingen
+Stadtschloß Hecklingen|h||19|Hugo-Gast-Siedlung 4|39444||14n|1t4|o
+Bördequell|h||||||1fg|1ag|o
+Hotel Eichengrund|h|||Böklinger Straße 14|39444||1ez|ue|o
+Hotel Stadt Bernburg|h||||||14x|1sr|o
+Pension Renate Korth Karlstraße 19 39446 Staßfurt (Löderburg)|mh||||||1cn|1tj|o

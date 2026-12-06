@@ -1,0 +1,8 @@
+@de_kirchdorf|48.0|8.7|de|Kirchdorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Landhotel Baumanns Hof|h||50|Kuppendorfer Straße 2|27245||zfh|16b|o
+Gasthaus Martin Spagl|mh||||||16g|qlw|o
+Inntalhof|h|||Hauptstr. 43|84375||1x4|x2c||1
+Inntalhof|h|||Hauptstr. 43|84375||1x4|x2c||1
+Jägerhof|mh||||||zix|1sk|o
+Wirth z' Moosham|h|||Isener Straße 4|83527||1fs|ql2|o

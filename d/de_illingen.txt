@@ -1,0 +1,5 @@
+@de_illingen|48.8|6.9|de|Illingen
+Bäckerei Kull Cafe Adler|mh||||||16r|fkp|o
+Hotel Restaurant Burg Kerpen|h|||Burgweg 5|66557||4gj|173|o
+Hotel Restaurant Metzgerei Lamm|h|||Vaihinger Straße 19|75428||16r|fl3|o
+Suleder|h|3|||||4j2|13k|o

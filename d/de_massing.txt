@@ -1,0 +1,9 @@
+@de_massing|48.2|12.4|de|Massing
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Bei Christian|mh||6|Berta-Hummel-Straße 18|84323||1gx|1m3|o
+Hotel am Marktplatz|h||||||1tm|19e|o
+Zur Waldschänke|mh|||Hinterwimm 72|84323||1j0|1fc|o
+Beim Heberdinger|ap|||Birkenweg 7|84323||||m|1
+Beim Heberdinger|ap|||Birkenweg 7|84323||||m|1
+Kostenloser Wohnmobilstellplatz am Freilichtmuseum in Massing|cp|||Steinbüchl 1|84323||||m|1
+Wohnmobilstellplatz bei Massing|cp||||84323||||m|1

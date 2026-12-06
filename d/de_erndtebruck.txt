@@ -1,0 +1,22 @@
+@de_erndtebruck|50.8|8.1|de|Erndtebrück
+Edermühle|h||14|Mühlenweg 6|57339||1gu|17b|o
+Landhaus "Zum Rothaarsteig"|mh||4|Im Zaun 2|57339||1ny|sp|o
+Pension Birkelbach|mh||4|Winterstraße 2|57339||1nh|1ax|o
+Pension Hambloch|mh||1|Am Hohlbusch 1|57339||1lc|vc|o
+Gasthof und Restaurant "Zum Nachtwächter"|mh|||Hauptstraße 8|57339||1iy|1i8|o
+Pension Hofius|mh|||Hilchenbacher Weg 2|57339||1l7|v4|o
+Berretz|ap|||Zum Wellerstal 32|57339||1fy|1an|mo
+Bärenbach-Hütte|ap|||In der Bärenbach 4|57339||1ci|176|mo
+Ferienhaus Auerhahnbalz|ch|||Auerhahnbalz 5|57339||1ll|uc|mo
+Ferienhaus Duchhardt|ch|||Hilchenbacher Weg 21|57339||1lc|ty|mo
+Ferienhaus Hedrich|ap|||Balder Straße 27|57339||1gx|1vj|mo
+Ferienwohnung "Edertal"|ap|||Goddelsbach 1|57339||1p8|166|mo
+Ferienwohnung Blöcher|ap|||Brüder-Busch-Weg 9|57339||1g9|12g|mo
+Ferienwohnung Bruckner|ap|||Backofenstraße 35|57339||1f3|17m|mo
+Ferienwohnung Erika Saßmannshausen|ap|||Waldstraße 29|57339||1sz|16s|mo
+Ferienwohnung Sabine|ap|||Sommerstraße 35|57339||1nw|1c0|mo
+Ferienwohnung Sonneborn|ap|||Zum Dastloch 3|57339||1g8|134|mo
+Ferienwohnung Tolle|ap|||Birkenweg 32|57339||1gx|197|mo
+Knusperhaus|ch|||Dorfstraße 41|57339||122|13x|mo
+Lebensart im alten Pferdestall|ch|||Zur Dörnbach 2|57339||15a|152|mo
+Pension Brinker|ap|||Waldstraße 5|57339||1ta|14r|mo

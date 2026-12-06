@@ -1,0 +1,27 @@
+@de_flohseligenthal|50.6|10.3|de|Floh-Seligenthal
+Pension Höhnberg|mh||7|Tambacher Straße 41|98593||170|1fd|o
+Pension Am Floher Berg|mh||4|Siebengärten 8|98593||16t|1cs|o
+Helmerser Wirtshaus|mh|||Hauptstraße 94|98593||13e|1m4|o
+Jugendbildungsstätte|ah||||||1ll|1kn|o
+Pension "Am Rennsteig"|mh|||30|98593||1cm|1wz|o
+Pension & Restaurant Leffler|mh|||Haderholzstraße 13|98593||19w|1co|o
+Pension Böhm|mh|2||Schulstraße 33|98593||18q|1eh|o
+Pension Eberhardt|mh|||Nesselbergstraße 65|98593||179|1jq|o
+Pension Frank|mh|||Hauptstraße 53|98593||14j|1lm|o
+Pension Rennsteigblick|mh|||Helmerser Feld 78|98593||13u|1lk|o
+Thüringer Hof|h|3||Kronsteinstraße 3|98593||14u|1lj|o
+Zum Fuchsbau|h||||||1k9|15b|o
+Appartement touristique (nom non renseigné)|ap|||Obere Gasse 8|98593||14f|1l2|mo
+Chalet (nom non renseigné)|ch||||98593||1sf|1qv|mo
+Chalet (nom non renseigné)|ch||||||1e1|1r6|mo
+Fereienwohnung Oschmann|ap|||Brotteroder Straße 25|98593||1jc|1bd|mo
+Ferienhaus An der Eiche|ch|||Nesselbergstraße 59a|98593||17a|1jm|mo
+Ferienhaus Ebertswiese|ch||||||1ed|1ri|mo
+Ferienhaus Groß|ch|||Gartenstraße 32|98593||16j|1hh|mo
+Ferienhaus Laudenbach|ch|||Untere Gasse 4|98593||14w|1l4|mo
+Ferienhaus Panoramablick|ch|||Kronsteinstraße 16|98593||14x|1m4|mo
+Ferienwohnung & -haus Bergblick|ch|||Friedensstraße 20|98593||1ad|1ds|mo
+Ferienwohnung Beitsch|ap|||Haderholzstraße 8|98593||19u|1cq|mo
+Ferienwohnung Loos|ap|||Friedrichrodaer Straße 80|98593||1jt|1es|mo
+Ferienwohnung Schmalz|ap|||Gothaer Straße 141a|98593||1bi|1b1|mo
+Lärchenstube|ch|||Nesselbergstraße 65|98593||17c|1js|mo

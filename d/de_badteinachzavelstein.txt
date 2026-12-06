@@ -1,0 +1,11 @@
+@de_badteinachzavelstein|48.5|8.5|de|Bad Teinach-Zavelstein
+Eleon|h|||Badstraße 17|75385||1gh|1gq|o
+Gourmetrestaurant Berlins Krone|h|4||Marktplatz 2|||1hw|1gn|o
+Haus Schwarzwald|mh|||Krokusstraße 8|75385||1ic|1gi|o
+Hof Lindach|mh||||||1eb|20v|o
+Hotel Kronelamm|h|||Marktplatz 1|75385||1hv|1gi|o
+Hotel Kronelamm im Schwarzwald|h|4||Marktplatz 3|75385||1hu|1gg|o
+Hotel garni Mühle|h||||||1gi|1g2|o
+Pension Kugele|mh||||||1my|1iy|o
+Teinachtal|h|||Neubulacher Straße 1|75385||1d9|1qc|o
+Therme Bad Teinach|h|4|||||1ge|1fo|o

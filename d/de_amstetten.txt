@@ -1,0 +1,4 @@
+@de_amstetten|48.4|9.7|de|Amstetten
+Stubersheimer Hof|h||35|Bräunisheimer Straße 1|73340||1i7|1oh|o
+Gasthof Alte Post|mh|||Hauptstraße 96|73340||1dq|1ck|o
+Gesunde Luft|h||||||177|1a0|o

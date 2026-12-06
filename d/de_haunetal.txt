@@ -1,0 +1,5 @@
+@de_haunetal|50.6|9.5|de|Haunetal
+Land-Café Gänsehöfchen|mh|||Hardtstraße 4|36166||17f|1nc|o
+Schullandheim Villa Phantasia|ah|||Burgstraße 28|36166||16o|1ls|o
+Ferienwohnungen Schott|ch|||Hauptstraße 32|36166||1ba|1i0|mo
+Gästehaus Haunehof|ch|||Kirchberg 8|36166||1br|1i4|mo

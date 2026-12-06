@@ -1,0 +1,4 @@
+@de_grafschaft|50.4|6.9|de|Grafschaft
+Landhaus Holzweiler|mh|||Vettelhovener Straße 124|53501||18m|15q|o
+Hof Bölingen|ap|||Rheinbacher Straße 136|53501||1al|1eu|mo
+Maison d'hôtes (nom non renseigné)|mh||||||18m|15q|mo

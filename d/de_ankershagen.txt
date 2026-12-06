@@ -1,0 +1,7 @@
+@de_ankershagen|53.3|12.8|de|Ankershagen
+Schlosshotel Marihn|h||7||||1r9|1ir|o
+Blockhütte Zahren|mh||||||1ed|1h0|o
+Gasthof Linde|mh|||Lindenallee 8|17219||1ex|18k|o
+Gutshaus Friedrichsfelde|mh|||Am Nationalpark 10|17219||1fh|15t|o
+Zum Eichenhof|h||||||1px|108|o
+ZahrenQuartier|ch||||||1e2|1g1|mo

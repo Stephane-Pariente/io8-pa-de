@@ -1,0 +1,10 @@
+@de_ostritz|50.8|14.8|de|Ostritz
+Bergmann|mh|||Hauptstraße 82|02899||1vu|15j|o
+Gästehaus „Haus der Familie“ (ehemalige Wagenremise)|mh|||St. Marienthal 12|02899||1iy|yi|o
+Gästehaus „St. Clemens“|mh|||St. Marienthal 14|02899||1j4|z0|o
+Gästehaus „St. Hedwig“|mh||||||1j2|z1|o
+Hotel Neisseblick|h||||||1o3|12c|o
+Internationales Begegnungszentrum St. Marienthal|h|3||St. Marienthal 10|02899||1j1|ys|o
+Ritter|mh|||Hauptstraße 71|02899||1vi|14p|o
+Ferienwohnung Raimann|ap|||Klosterstraße 15|02899||1mt|10y|mo
+Zimmervermietung Hoffmann|ap|||Julius-Rolle-Straße 11|02899||1n7|10t|mo

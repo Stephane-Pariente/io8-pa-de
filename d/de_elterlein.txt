@@ -1,0 +1,7 @@
+@de_elterlein|50.4|12.7|de|Elterlein
+Hotel am Schatzenstein|h|||Grünhainer Straße 35|09481||1eb|187|o
+Ferienwohnung Klever|ap|||Bahnstraße 26|09481||1cr|18o|mo
+Hôtel (nom non renseigné)|h|||Zwönitzer Straße 32|09481||1ee|19o|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1a0|1ak|mo
+Maison d'hôtes (nom non renseigné)|mh||||||183|19o|mo
+Rekewitz Ferienwohnung|ap||||||183|19o|mo

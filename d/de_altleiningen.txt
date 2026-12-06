@@ -1,0 +1,4 @@
+@de_altleiningen|49.4|7.9|de|Altleiningen
+DJH Jugendherberge Altleiningen|ah|||Burgstraße|67317||uy|1eu|o
+Gasthaus zum Weiherhof|mh|||Talstraße 3A|67317||x7|1jc|o
+Nackterhof 12|ap||||||zc|1ik|mo

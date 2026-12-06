@@ -1,0 +1,13 @@
+@de_zeitz|50.9|12.0|de|Zeitz
+Drei Schwäne|h|3||Altmarkt 6|06712||15f|11t|o
+Gasthaus Hotel am Neumarkt|h|||Neumarkt 15|06712||166|11x|o
+Hotel "Weiße Elster"|h|||Albrechtstraße 37|06712||15x|wv|o
+Hotel Maximilian|h|||Braustraße 5a|06712||15r|117|o
+Hotel Tiergarten|h|||Tiergartenstraße 2|06712||17c|12e|o
+Landpension Kleeblatt|mh|||Zum Wagner 40|06712||w2|1rc|o
+Pension & Partyservice Maibachstüb´l|mh|||Poststraße 1|06711||1gh|u0|o
+Pension Christoph|mh|||Geußnitzer Straße 22|06712||13t|14p|o
+Pension Schröder|mh|||Naumburger Straße 7|06712||18i|105|o
+Torino|h||||||163|zp|o
+Villa Prestige|mh|||Baenschstraße 1|06712||178|11w|o
+ZZ Hotel|h|||Schädestraße 4|06712||17x|yz|o

@@ -1,0 +1,7 @@
+@de_alheim|50.9|9.4|de|Alheim
+Pension Kambach|mh||4|Zur Kirche 1|36211||yr|1tl|o
+Kirchhof|mh|||An der Kirche 6|36211||yz|1td|o
+Landhaus Licherode|mh|||Häuserweg 2|36211||w5|1gs|o
+Landhaus Obergude|mh|||Kirchrainstraße 2|36211||1ak|2eu|o
+Pension Hofmann|mh|||Eisfeldstraße 12|36211||15o|21u|o
+Umweltbildungszentrum Licherode e.V.|ah|||Lindenstraße 14|36211||wq|1h5|o

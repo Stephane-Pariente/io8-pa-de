@@ -1,0 +1,8 @@
+@de_badlobenstein|50.3|11.5|de|Bad Lobenstein
+Hotel Silbertau|h||15|Oberlemnitzer Weg 4 a|07356||1ca|y1|o
+Antik, Nr. 1|mh||||||151|12h|o
+Brauereihotel|h||||||150|12r|o
+Ferienpark Saaldorf|mh|||Saaldorf 79|07356||17h|1hn|o
+Schwarzer Adler|h|||Wurzbacher Straße 1|07356||15t|12z|o
+Ferienwohnung Am Forsthaus|ap|||Gallenberg 5c|07356||17v|15l|mo
+Ferienwohnung Oesterlein|ap|||Engelsburg 8a|07356||15b|13r|mo

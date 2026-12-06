@@ -1,0 +1,26 @@
+@de_arnsberg|51.2|7.8|de|Arnsberg
+Fletcher Hotel-Restaurant Arnsberg-Sauerland|h||163|Zu den Drei Bänken 2|59757||1vn|153|o
+SGV Jugendhof|ah||32|Hasenwinkel 4|59821||1f1|25h|o
+Hotel Goldener Stern|h||22||||1ig|21g|o
+Landsberger Hof|h|3|14||||1im|21i|o
+JU 52 Restaurant Hotel Lounge|h||10|Flugplatz 1|59757||26p|rw|o
+Pension Becker|mh||8|Glösinger Straße 25|59823||1jd|2me|o
+Gambrinus|h||7||||1in|243|o
+Ratskeller|h||5|Alter Markt 36|59821||1iv|21g|o
+Altstadthaus|mh||4||||1it|215|o
+Altes Backhaus|h|3||Alter Markt 27|59821||1iw|219|o
+B&B HOTEL Arnsberg|h|||Graf-Gottfried-Straße 1|59755||1wp|1av|o
+Design Hotel Companía Café|h|||Steinweg 5|59821||1i5|21b|o
+Gasthof Hotel Bühner|h|||Zum Fürstenberg 24|59755||20i|18l|o
+Grillg(l)ut|h||||||1hc|2l6|o
+Heidies ART|mh||||||1ib|2la|o
+Hotel Menge|h|||Ruhrstraße 60|59821||1ju|21k|o
+Hotel am Markt|h|||Marktstraße 27|59759||1ry|1ha|o
+Landgasthof Hoffmann|h|||Mescheder Straße 80|59823||1ft|2di|o
+Luckai|h||||||1f7|2r1|o
+Privat-Pension Wiesehoff|mh||||||1im|22x|o
+Rodelhaus|h|||Zu den Drei Bänken 1|59757||1vi|15e|o
+Weila|h|||Ruhrstraße 60|59821||1ju|21k|o
+Zur Linde|h||||||1jh|21k|o
+ibis Styles Arnsberg Sauerland|h|||Möhnestraße 53|59755||1yr|1am|o
+zur Post|h|||Bruchhausener Straße 29|59759||1qi|1qd|o

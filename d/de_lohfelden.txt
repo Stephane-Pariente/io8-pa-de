@@ -1,0 +1,9 @@
+@de_lohfelden|51.1|9.4|de|Lohfelden
+AXXE Motel Kassel Ost|mo||72|Bergshäuser Straße 50|34253||1af|ws|o
+Ibis Budget|h||61|Max-Planck-Straße 12|34253||1et|yq|o
+Hotel Zur Post|h||50|Hauptstraße 29|||1ct|133|o
+Hotel am Rüssel|h||35|Alexander-von-Humboldt-Straße 1|34253||1bv|z0|o
+Gasthof Rode|mh||6|Ochshäuser Dorfstraße 12|34253||1eg|157|o
+Hotel Restaurant Kulturhalle|h||5||||1cf|147|o
+Café Freudenstein|mh||4|Poststraße 4|34253||1d2|13f|o
+Naturfreundehaus Unter den Eichen|ah|||Alte Welleröder Straße 3|34253||15j|18r|o

@@ -1,0 +1,8 @@
+@de_hemmingen|52.2|9.6|de|Hemmingen
+Apex|h|||Göttinger Landstraße 100|||ww|zw|o
+Hotel CAO|h|||Göttinger Straße 85|30966||s5|13a|o
+Hotel Westerfeld|h|||Berliner Straße 4|30966||y3|z8|o
+Hotel zur Post|h|||Dorfstraße 63|30966||x7|166|o
+Mutter Buermann|h|||Stadtweg 1|30966||vz|vj|o
+Hôtel (nom non renseigné)|h|||Dorfstraße 30|30966||xu|14s|mo
+Wilkenburger Pfarrscheune - Ferienwohnung|ap|||Am Damm 9|30966||vc|18i|mo

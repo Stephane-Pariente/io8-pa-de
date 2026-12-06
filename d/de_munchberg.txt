@@ -1,0 +1,7 @@
+@de_munchberg|50.0|11.5|de|Münchberg
+Braunschweiger Hof|h||||||1gt|28g|o
+Gasthof - Pension Walther|mh||||||1gu|2jr|o
+Gaststätte Pension Fuchsbau|h|||Ahornis 4|95213||1ib|1ie|o
+Hotel Restaurant Rossner|h|||Kulmbacher Straße 14|||1h4|27s|o
+Pension Café Dora|mh|||Kulmbacher Straße 171|95213||1hn|23d|o
+Seehotel Hintere Höhe|h|||Hintere Höhe 7|95213||1e1|24j|o

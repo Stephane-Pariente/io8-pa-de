@@ -1,0 +1,3 @@
+@de_kretzschau|50.9|11.9|de|Kretzschau
+Gasthof zur Weintraube|mh|||Borngasse 9|06712||12t|1br|o
+Jugendherberge Kretzschau|ah|||Straße der Jugend 2|06712||1ag|1cf|o

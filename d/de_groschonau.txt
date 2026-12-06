@@ -1,0 +1,17 @@
+@de_groschonau|50.7|14.5|de|Großschönau
+Auf der Heide|mh|||Hauptstraße 120|02799||17y|16v|o
+Clemens|mh|||Am Butterberg 13|02799||19v|15q|o
+Grenzbaude|mh|||Hauptstraße 161|02799||15w|17h|o
+Hubertusbaude|h|||An der Lausche 4|02799||15r|16g|o
+Kaiserliches Postamt|h|||Hauptstraße 45|02799||1ab|15o|o
+Lausitzer Hütte|mh|||An der Lausche 2|02799||164|15v|o
+Pension Grussschinner Eck|mh|||Gartenstraße 1|02779||1jo|16o|o
+Pension Quelle|mh||||||1hy|18p|o
+Quirle-Häusl|h|||Hauptstraße 52|02799||1a5|15l|o
+Rübezahlbaude|h|3||Hauptstraße 165|02799||15k|17k|o
+Sonnebergbaude|h|||Hauptstraße 154|02799||16i|17d|o
+Zur Deutschen Eiche|mh|||Waltersdorfer Straße 67|02779||1gf|18f|o
+Landhaus Böhmer|ap|||Im Angstkorb 2|02799||18c|17n|mo
+Richter-Häusl|ch|||Hauptstraße 156|02799||16d|17c|mo
+Schwarzer Kater|ch|||Kirchstraße 6|02779||1iw|196|mo
+Wache|ch|||Hauptstraße 166|02799||15j|17q|mo

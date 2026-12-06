@@ -1,0 +1,4 @@
+@de_wildeck|50.8|9.9|de|Wildeck
+Bike & Hike|h|||Eisenacher Straße 61|36208||15t|120|o
+Hotel Sonnenhof|h|||Eisenacher Straße 39|36208||164|130|o
+Thüringer Hof|h|||Kupferstraße 14|||1d5|tz|o

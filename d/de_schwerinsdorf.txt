@@ -1,0 +1,3 @@
+@de_schwerinsdorf|53.2|7.5|de|Schwerinsdorf
+Ferienwohnung "Birken-Allee"|ap|||Oldendorfer Straße 83|26835||w2|1c5|mo
+Ferienwohnung Up Steern|ap||||||rw|1av|mo

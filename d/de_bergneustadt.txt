@@ -1,0 +1,7 @@
+@de_bergneustadt|50.9|7.5|de|Bergneustadt
+Feste Neustadt|h|||Hauptstraße 19|51702||xw|15f|o
+Hotel Phoenix|h|||Am Räschen 2|51702||zg|14n|o
+Huland|h||||||tn|y1|o
+Rengser Mühle|mh|||4|51702||168|1ek|o
+Schullandheim Bergneustadt|ah|||Zum Dreiort 101|51702||wj|193|o
+Haus Lindenbaum|ch|||Peter-Butz-Straße 7|51702||yu|1re|mo

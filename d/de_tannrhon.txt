@@ -1,0 +1,5 @@
+@de_tannrhon|50.4|9.8|de|Tann (Rhön)
+Bauernhof Kirchner|mh|||4|36142||1ec|1ei|o
+Das Lämmchen|h|||Rossbergstraße 2|36142||21a|1lf|o
+Herzog's Ulsterbrücke|h|||Brückenstraße 1|36142||200|1i0|o
+Ferienwohnung Marion Grob|ap|||Rhönblickweg 2|36142||217|1li|mo

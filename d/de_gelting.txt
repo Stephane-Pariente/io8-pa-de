@@ -1,0 +1,18 @@
+@de_gelting|54.6|9.7|de|Gelting
+Ferienhof Birkblick|mh||||24395||18q|1kq|o
+Hellas|h|||Norderholm 28|24395||15e|1jg|o
+Janbeck*s Pension|mh|||Lehbek 10|24395||138|1ds|o
+Ankerplatz|ap||2||||181|1ex|mo
+Heimathafen|ap||2|Strandweg 5|24395||180|1ex|mo
+Altes Komödienhaus|ch||||||164|1mj|mo
+Altes Schusterhus|ch|||Goosend 3|24395||10f|1tq|mo
+Ars Vivendi|ch|||Strandweg 11|24395||17w|1el|mo
+Bella Vista|ch|||Strandweg 9|24395||17y|1ep|mo
+Casa Baltica|ch|||Strandweg 10|24395||17w|1ep|mo
+Chalet (nom non renseigné)|ch|||Strandblick 2|24395||17q|1dq|mo
+Ferienhaus "Auszeit"|ch|||Wackerballig 40b|24395||171|1ds|mo
+Ferienhaus "Insel"|ch|||Wackerballig 40c|24395||172|1dp|mo
+Ferienhaus "Landlust"|ch|||Wackerballig 40a|24395||171|1dv|mo
+Miramar|ch|||Strandweg 7|24395||17w|1et|mo
+WackerMagic|ch|||Strandblick 1|24395||17r|1dq|mo
+Wackerama|ch|||Strandblick 3|24395||17p|1dp|mo

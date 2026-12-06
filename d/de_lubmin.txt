@@ -1,0 +1,12 @@
+@de_lubmin|54.0|13.4|de|Lubmin
+Bildungshaus am Meer|ah|||Gartenweg 5|17509||11m|1km|o
+Düne Acht|mh|||Goetheweg 8a|17509||12n|1qb|o
+Hotel Sandbank|h|||Villenstraße 15|17509||116|1n4|o
+Hotel zur Seebrücke|h|||Waldstraße 5a|17509||122|1n4|o
+Residence Black Eagle|h|||Philosophenweg 10|17509||12b|1p6|o
+Villa Erika|mh|||Waldstraße 4|17509||11p|1nb|o
+Chalet (nom non renseigné)|ch||||||126|1pk|mo
+Chalet (nom non renseigné)|ch||||||10k|1q3|mo
+Ferienhof Vierow|ch||||||wz|1bw|mo
+Ferienwohnung Ladwig|ap|||Waldstraße 6|17509||11u|1ne|mo
+Haus Albatros|ch||||||10r|1o4|mo

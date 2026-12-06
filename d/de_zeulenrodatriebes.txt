@@ -1,0 +1,22 @@
+@de_zeulenrodatriebes|50.4|11.8|de|Zeulenroda-Triebes
+BioSeehotel Zeulenroda|h|||Bauerfeindallee 1|07937||223|1dm|o
+Ferienhof und Pension "Zum Kammergut"|mh||||||1t3|16z|o
+Gasthaus Müller|mh|||Arnsgrün 100|07937||1e2|23a|o
+Hotel "Goldener Löwe"|h|2||Hauptstraße 18|07950||26y|1p8|o
+Kastanienhof|mh|||Obere Haardt 6|07937||1w2|1lq|o
+Landgasthof "Zum kühlen Morgen"|mh|||Zum Kühlen Morgen 4C|08548||1ao|28o|o
+Landgasthof & Hotel "Zum Forsthaus"|h|||Leitlitz 43|07937||1oj|193|o
+Pension Hanni|mh|||Friedensstraße 20|07937||1qa|1uu|o
+Pension Seeblick|mh|||Quingenberg 9|07937||221|1al|o
+Pension Ute|mh|||Friedensstraße 5|07937||1q4|1tz|o
+Pension Zwo 16|ah||||||1xj|1er|o
+Schullandheim Zeulenroda|ah|||Pfefferleite 4|07937||1v8|1mp|o
+Selbstgemacht|h|||Arnsgrün 112|07937||1e6|238|o
+Appartement touristique (nom non renseigné)|ap||||||1ut|1a6|mo
+Birkenhof|ap|||Leitlitz 13|07937||1o2|18q|mo
+Bungalow 102|ch||||||1z5|10e|mo
+Bungalowdorf Zadelsdorf|ch||||||1z7|11d|mo
+Chalet (nom non renseigné)|ch||||||1vy|1mv|mo
+Familienbauernhof Prediger|ap|||Leitlitz 8|07937||1ns|18n|mo
+Manoah|ch|||Bleichenweg 30c|07937||202|1ap|mo
+Turmschule Appartements & Ferienwohnungen|ap|||Niederböhmersdorf 34|07937||21k|1qc|mo

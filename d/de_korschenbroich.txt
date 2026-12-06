@@ -1,0 +1,7 @@
+@de_korschenbroich|51.0|6.4|de|Korschenbroich
+Gasthaus Stappen|h|||Steinhausen 39|41352||1a2|112|o
+Hotel Bienefeld|h|||Im Kamp 5|41352||1gm|18a|o
+Hotel Krummen|h|||Hohe Brücke 11|41352||1gr|17x|o
+Hotel Schloss Dyck|h||||||13p|17u|o
+Hotel St. Andreas|h|||Gustav-Heinemann-Straße 1|41352||1fr|u6|o
+Hotel Zur Alten Post|h|||Hindenburgstraße 13|41352||1hc|vh|o

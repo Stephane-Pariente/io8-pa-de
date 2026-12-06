@@ -1,0 +1,23 @@
+@de_neuzelle|51.9|14.3|de|Neuzelle
+Landhaushotel Prinz Albrecht|h|3|34|Frankfurter Straße 34|15898||1gt|2p1|o
+BUND Naturschutz-Zentrum Schlaubemühle|ah||29|1|15898||1ev|1fb|o
+Bierstübel & Pension Liem|mh|||Schulstraße 11|15898||zk|2w2|o
+Klosterhotel Neuzelle|h||||||1hb|2ow|o
+Kummerower Hof|h|||Kummroer Straße 41|15898||1dw|2j0|o
+Landpension "Noack"|mh||||||1dx|2je|o
+Pension|mh||||||1bc|3gi|o
+Pension Gasthof Köhler|mh||||||1di|1w9|o
+Pension Goetz|mh|||Schwerzkoer Straße 20|15898||1a4|2gr|o
+Pension Waldhof Birkenhain|mh||||||1m1|1ks|o
+Pension zum Schützen|mh|||Lieberoser Straße 26|15898||1f7|2o7|o
+Residenz "Prinz Albrecht"|h|||Frankfurter Straße 1a|15898||1gv|2ou|o
+Waldsee Hotel am Wirchensee|h|||Am Wirchensee 1|15898||1dy|1fq|o
+Zimmervermietung|mh||||||11k|2jz|o
+Chalet (nom non renseigné)|ch||||||1dx|1fe|mo
+Chalet (nom non renseigné)|ch||||||1dt|2iz|mo
+Chalet (nom non renseigné)|ch||||||1fh|2os|mo
+Ferienhaus Christel Schroth|ch||||||1h2|2mt|mo
+Ferienhaus Fuhrmann|ch||||||1f8|2p9|mo
+Ferienhaus R. Schiemann|ch|||Kummroer Straße 2|15898||1e6|2js|mo
+Ferienhaus Retzer|ch||||||1hl|2oc|mo
+Ferienwohnung Budach|ap||||||1ew|2mu|mo

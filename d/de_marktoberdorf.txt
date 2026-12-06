@@ -1,0 +1,15 @@
+@de_marktoberdorf|47.6|10.5|de|Marktoberdorf
+Pilgerquartier Marktoberdorf|ah||2|Reichshofstraße 4|87616||1eq|y5|o
+Arthotel ANA Panorama|h||||||1dq|vz|o
+Das Weitblick Allgäu|h|||Schongauer Straße 48|87616||1bh|11s|o
+Dubrovnik|h|||Füssener Straße 6|87616||1d9|y8|o
+Ella's Landoase|ah||||||1ci|ru|o
+Gasthof Hirsch|h||||||1di|xk|o
+Greinwald|h|||Georg-Fischer-Straße 22|87616||1dj|we|o
+Landgasthof Sonne|mh||||||12a|1gq|o
+St. Martin|h|3|||||1fe|xv|o
+Trendic Hotel|h||||||1fp|xw|o
+Ferienhaus Weißen|ch||||||13h|14x|mo
+Ferienhof Scharpf|ap||||||vs|1er|mo
+Ferienwohnung Erna|ap|||Meichelbeckstraße 9|87616||1d8|wt|mo
+Ferienwohnung Evi Fink|ap||||||11r|1hj|mo

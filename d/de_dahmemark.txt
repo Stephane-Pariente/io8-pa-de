@@ -1,0 +1,6 @@
+@de_dahmemark|51.7|13.2|de|Dahme/Mark
+Pension Pede|mh||9|Liepe 11|15936||1xp|1ai|o
+Hotel & Restaurant Am Schlosspark|h|||Am Schloß 3|15936||1bl|1sa|o
+Pension Häke|mh|||Schöna 64|15936||vn|1wl|o
+Maison d'hôtes (nom non renseigné)|mh||||||1b1|1ry|mo
+Wahlsdorf Apartment|ch|||Wahlsdorf 124|15936||201|z4|mo

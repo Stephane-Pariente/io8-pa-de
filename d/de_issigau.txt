@@ -1,0 +1,5 @@
+@de_issigau|50.2|11.6|de|Issigau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel & Campingplatz Schloss Issigau|h|||Altes Schloß 3|95188|||||1
+Jugend- und Freizeitheim der landeskirchlichen Gemeinsschaft Naila|ah|||59|95188||1ch|111|o
+Schloss Issigau|h||||||1cb|xp|o

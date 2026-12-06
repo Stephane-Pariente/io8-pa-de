@@ -1,0 +1,6 @@
+@de_edelsfeld|49.4|10.5|de|Edelsfeld
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Goldener Greif|h|||Sulzbacher Straße 5|92265||1d3|982|o
+Jugendfreizeitstätte Weißenberg|ah|||44|92265||1dq|9fo|o
+Appartement touristique (nom non renseigné)|ap||||||1e0|9c8|mo
+Ferienwohnung Herbst|ap|||Sigras 15|92265||hw4|vt|m|1

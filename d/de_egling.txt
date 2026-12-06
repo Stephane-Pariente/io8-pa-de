@@ -1,0 +1,6 @@
+@de_egling|47.8|11.3|de|Egling
+Hotel Post|h||38|Wolfratshauser Straße 4|82544||y9|1lr|o
+Hotel Jägerwirt|h||20|Hofmarkstraße 5|82544||129|1r1|o
+Zur Linde|mh||11|Münchner Straße 22|82544||17k|1jd|o
+Hotel Café Hanfstingl|h|||Kirchstraße 7|82544||wa|1eh|o
+Villa Riedhof|ap|||Riedhof 2|82544||xo|1bo|mo

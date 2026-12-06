@@ -1,0 +1,10 @@
+@de_backnang|48.8|9.3|de|Backnang
+Taste Smart Hotel|h||55||||15j|108|o
+Hotel Gerberhof|h|3|42|Wilhelmstraße 16|71522||14h|yr|o
+B & B Villa Dahlia|mh||6||||16h|x0|o
+A&C Hotel|h||||||15n|11i|o
+Gasthof Zur Eintracht|h||||||15c|140|o
+Hotel Bitzer|h|3||Eugen-Adolff-Straße 29|71522||148|11j|o
+Hotel am Südtor|h||||||122|12f|o
+Lamm Garni Hotel|h||||||wg|11b|o
+Mersa Hotel|h|||Winnender Straße 30|71522||11c|143|o

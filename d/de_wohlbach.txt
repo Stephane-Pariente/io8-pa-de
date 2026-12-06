@@ -1,0 +1,4 @@
+@de_wohlbach|50.2|12.1|de|Wohlbach
+Gästehaus „Zum guten Hirten“|mh||||||171|1m6|o
+Pension Rudert|mh||||||14v|1gi|o
+Ferienwohnung Heydeck|ap||4|Obere Dorfstraße 33a|08626||16j|1jn|mo

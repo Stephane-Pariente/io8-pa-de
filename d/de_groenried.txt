@@ -1,0 +1,4 @@
+@de_groenried|49.0|10.4|de|Großenried
+Zum Roten Ochsen|mh||15|Goethestraße|91572||1g3|1dz|o
+Burgstallmühle|mh||||||18g|1gr|o
+Gasthof zum Goldenen Engel|mh|||Goethestraße 13|91572||1g5|1e4|o

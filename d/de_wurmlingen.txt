@@ -1,0 +1,3 @@
+@de_wurmlingen|47.9|8.6|de|Wurmlingen
+Gasthof zum Löwen|h|3|13|Karlstraße 4|78573||sd|1di|o
+Hotel Traube|h|||Untere Hauptstraße 43|78573||s6|1e6|o

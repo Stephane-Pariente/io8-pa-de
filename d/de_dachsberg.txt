@@ -1,0 +1,13 @@
+@de_dachsberg|47.5|7.9|de|Dachsberg
+Gasthof Hirschen|mh||||||1jo|1lj|o
+Gästezimmer Wolfgang Götte|mh|||Schmiedebachstraße 6|79875||1ro|1jq|o
+Landgasthof Klosterweiherhof|mh|||Am Klosterweiher 3|79875||1sy|1kn|o
+Pension Bergfrieden|mh|||Felsenweg 7|79875||1jt|1d8|o
+Schullandheim Urberg|ah|||Schwand 12|||1tg|1t8|o
+Appartement touristique (nom non renseigné)|ap||||||1jj|1l4|mo
+FeWo Dietsche|ap|||Dorfstraße 14|||1jc|1kx|mo
+Haus Dietsche|ap|||Dorfstraße 10|79875||1j8|1km|mo
+Haus Hildegard Ebner|ap|||Rüttewies 2|79875||1uq|1nu|mo
+Haus Schlageter|ap||||||1jn|1le|mo
+Haus am Kreuzbühl|ap|4||Schmiedebachstraße 21|79875||1q2|1kd|mo
+Schlesierhaus|ch|||Weiherhalde 32|79875||1i1|1a1|mo

@@ -1,0 +1,17 @@
+@de_schweinfurt|49.9|10.1|de|Schweinfurt
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+B&B Hotel Schweinfurt|h||86|Hadergasse 35|97421||14a|zo|o
+Alte Reichsbank|h|||Neutorstraße 4 1/2|97421||14l|zh|o
+Aparthotel Stadtvilla Premium|h|||Cramerstraße 7|97421||134|ya|o
+B&B Hotel|h|||Straßburgstraße 2|97424||xu|w1|o
+Boardinghouse - Stadtvilla Budget|h|||Luitpoldstraße 45|97421||12m|xo|o
+CiTTy Hotel Schweinfurt|h|3||Friedrich-Rätzer-Str. 11|97424||10b|11r||1
+Hotel Am Bergl|h|||Berliner Platz 1|97424||11y|s7|o
+Hotel Stadtvilla Central|h|||Zehntstraße 20|97421||14f|10h|o
+Jugendherberge Schweinfurt|ah||||||14b|133|o
+Kolping Hotel|h||||||14r|wr|o
+Mercure Hotel Schweinfurt Maininsel|h|||Maininsel 10-12|97424||134|11q|o
+Panorama|h|||Am Oberen Marienbach 1|97421||14q|11z|o
+Park Hotel|h|3||Jägersbrunnen 6a|97421||13v|zi|o
+Pension Scherer|ah|||Friedrich-Stein-Straße 6|97421||147|yf|o
+Ross|h|4||Hohe Brückengasse 4|97421||13y|10i|o

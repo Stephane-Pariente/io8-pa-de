@@ -1,0 +1,7 @@
+@de_weidenidopf|49.5|12.0|de|Weiden i.d.OPf.
+Altstadt Hotel|h|||Türlgasse 10-14|92637||1cy|19d|o
+Amedia|h|||Brenner-Schäffer-Straße 27|92637||1bc|18z|o
+Boutique-Hotel Frieden|h|||Unterer Markt 26|92637||1d0|19z|o
+Hotel Post|h|||Bahnhofstraße 23|92637||1bj|17a|o
+WEN Hotel|h|||Am Parksteiner Brückel 4|92637||1i4|10s|o
+Naturfreunde Wanderheim Trauschendorf|ch|||Trauschendorf 17|92637||12o|1x0|mo

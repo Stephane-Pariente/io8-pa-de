@@ -1,0 +1,7 @@
+@de_burgdorf|52.3|9.8|de|Burgdorf
+Confour Hotel|h||53|Tuchmacherweg 20|31303||15c|1vz|o
+Hotel Bähre|h|3|19|Ramlinger Straße 1|31303||1q7|1rj|o
+Gästehaus Voges|mh||||||1j1|13v|o
+Hotel Haase|h|||Lehrter Straße 12|31303||13g|1is|o
+Hotel-Restaurant-Ayhan|h|||Otto-Hahn-Straße 15a|31303||188|1j1|o
+Landgasthaus Voltmer|h|||Grüne Allee 12|31303||1me|1hq|o

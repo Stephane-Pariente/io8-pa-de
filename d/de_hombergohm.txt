@@ -1,0 +1,5 @@
+@de_hombergohm|50.5|8.8|de|Homberg (Ohm)
+Fleischhauer|h|||Gießener Straße 3|35315||1ig|1iw|o
+Gäst*innenhaus Jakob|mh|||Buchhainer Straße 8|35315||209|1r1|o
+Landgasthof Fleischhauer|h|||Gießener Straße 3|35315||1if|1iy|o
+Zur Dorfschänke|h|||Wäldershäuser Straße 1|35315||1ra|1za|o

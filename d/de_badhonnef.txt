@@ -1,0 +1,13 @@
+@de_badhonnef|50.5|7.1|de|Bad Honnef
+DJH Jugendherberge Bad Honnef|ah||44|Selhofer Straße 106|53604||12j|13k|o
+Domblick|h|||Rottbitzer Straße 81|53604||15t|1rj|o
+Haus Drachenloch|h||||||18r|ud|o
+Hotel Markt3|h|||Markt 3|53604||14d|z7|o
+Hotel Restaurant Am Markt|h|||Aegidiusplatz 1|53604||198|1k2|o
+Profittlich|mh|||Drachenfelsstraße 19-21|53604||188|vd|o
+Seminaris Bad Honnef|h|4||Alexander-von-Humboldt-Straße 20|53604||14r|xi|o
+Weinhaus Hoff|h|||Löwenburgstraße 18|53604||18b|vi|o
+Wirthaus Himberg|mh|||Bungerstraße 2|||15w|1km|o
+Zum Rebengarten Hotel Restaurant|h|||Löwenburgstraße 20|53604||18b|vk|o
+the YARD Bad Honnef|h|||Hauptstraße 22|53604||14y|y7|o
+Mucherwiese e.V.|ch|||Mucherwiesenweg 45|||13r|17n|mo

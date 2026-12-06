@@ -1,0 +1,7 @@
+@de_herbolzheim|48.1|7.6|de|Herbolzheim
+Beas Gästezimmer|mh||||||yp|1e1|o
+Highway Hotel|h|||Breisgauallee 6|79336||z6|165|o
+Kuri|mh||||||vw|1d8|o
+Motel Westend|mo|||Holzmattenstraße 6|79336||y2|19e|o
+Parkside Boutique Appartments|h|||Hauptstraße 41|79336||y4|1dd|o
+Pension Posthorn|mh||||||yn|1as|o

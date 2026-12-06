@@ -1,0 +1,7 @@
+@de_steinberg|50.4|9.6|de|Steinberg
+Hof Norderlück|h|||Steinberghaff 16|24972||xp9|1oc|o
+Lindenhof Habernis|mh|||Habernis 3|24972||xw4|1da|o
+Pension Wernesgrün|mh|||Bergstraße 11a|08237||10o|m5l|o
+Dudek's Ferienwohnungen|ap|||Steinberghaff 22|24972||xpy|1ow|mo
+Ferienhaus Wernesgrün|ch|||Brauereistraße 5a|08237||xt|m25|mo
+Unterm Ginko|ch|||Norderstraße 29|24972||xlk|1co|mo

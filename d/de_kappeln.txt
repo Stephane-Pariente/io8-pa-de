@@ -1,0 +1,38 @@
+@de_kappeln|54.5|9.8|de|Kappeln
+Fischermanns Freund - Die Ferienhaus Agentur|mh||3|Kapitänsstraße 12|24376||186|1r5|o
+Aurora|h|||Rathausmarkt 6|24376||18y|10y|o
+DJH Jugendherberge Kappeln|ah|||Eckernförder Straße 2|24376||17n|13h|o
+Ferienhof-Wick|mh|||Weidefelder Weg 6|24376||15d|1og|o
+Hotel Schleimünde|h|||Olpenitzer Dorfstraße 29|24376||19c|1le|o
+Hotel Stadt Kappeln|h||||||193|zq|o
+Hotel Südspeicher|h|||Bahnhofsweg 7|24376||182|118|o
+Hotel zur Mühle|h|||Mühlenstraße 60|24376||18l|zt|o
+Kappelner Hof|h|||Wassermühlenstraße 1|24376||19a|10j|o
+Landhaus Stella-Kathrin|mh|||Olpenitzer Dorfstraße 27|24376||19c|1l9|o
+Nordlicht|h|||Uferweg 1a|24376||12i|153|o
+Pierspeicher|h|||Am Hafen 19c|24376||197|11i|o
+SchleiFee|h|||Eckernförder Straße 16|24376||12m|15b|o
+Schleihotel|h|||Theodor-Storm-Straße 2|24376||182|100|o
+Meerestochter|ap||15|Dehnthof 36|24376||195|11h|mo
+Biscaja|ch|5|5|Schleidamm 18a|24376||19e|1p2|mo
+Sea Lounge|ch|4|5|Schleidamm 18b|24376||19e|1p5|mo
+The Nordic House|ch|4|5|Schleidamm 17b|24376||19f|1p5|mo
+Ankerplatz|ch|4|4|Schleidamm 19b|24376||19c|1p5|mo
+Appartement touristique (nom non renseigné)|ap||3|Auf der Ostsee 59/60|24376||18o|1un|mo
+Hausboot Aloha|ch||3|Schleidamm 15b|24376||197|1ot|mo
+Maltes-Ostseekoje|ap||3|Matrosen-Ring 50a|24376||17m|1q1|mo
+Dalbenblick|ch||||||18f|1rp|mo
+Ferienhaus Det gule Hus|ch|||Uferweg 32|24376||13b|14u|mo
+Ferienhaus Meerliebe|ch|||Schleiufer 55|24376||18y|1nn|mo
+Ferienhaus Trolljenta|ch|||Skipper-Ring 94|24376||17c|1rm|mo
+Ferienwohnung SeaPearl|ap|||Am Yachthafen 14a, 14b|24376||199|1rb|mo
+Hausboot Yellow Submarine|ch|||Schleidamm 30b|24376||198|1pf|mo
+Kugelbake|ch||||||19d|1r4|mo
+Leuchtfeuer - Meerzeit für Ferien|ap|||Am Yachthafen 4|24376||19f|1r3|mo
+Penthouse|ch|||Auf der Ostsee 32|24376||18x|1uf|mo
+Pierhaus 14|ap||||||189|1r9|mo
+Schleikieker|ch||||||19f|1pr|mo
+Sea 65|ch|||Auf der Ostsee 65|24376||18u|1uf|mo
+Strandvilla Ahoi Sandburg|ch|||Am Yachthafen 56d|24376||192|1sr|mo
+Strandvilla auf der Ostsee - Meerzeit|ch|||Auf der Ostsee 9|24376||19c|1t2|mo
+Waterfront|ch|||Schleidamm 32|24376||196|1pc|mo

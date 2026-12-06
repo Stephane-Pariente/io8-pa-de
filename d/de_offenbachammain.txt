@@ -1,0 +1,47 @@
+@de_offenbachammain|49.9|8.6|de|Offenbach am Main
+Leonardo Hotel Offenbach Frankfurt|h||238|Kaiserleistraße 39|63067||1lx|112|o
+Delta Hotels by Marriott Frankfurt Offenbach|h|4|222|Kaiserleistraße 45|63067||1lu|10h|o
+Sheraton Offenbach Hotel|h||221|Berliner Straße 111|63065||1lk|18o|o
+Rioca Hafeninsel Posto 8|h||204|Hafeninsel 29|63067||1nn|15n|o
+East Five Hotel|h||180||||1lt|107|o
+Loginn|h||160||||1ky|19v|o
+Holiday Inn Express|h||157|Berliner Straße 174|63067||1l9|173|o
+Four Points by Sheraton Offenbach Plaza|h|4|155|Ernst-Griesheimer-Platz 7|63071||1hn|1c7|o
+Mercure Frankfurt-Offenbach Ost|h||139|Lämmerspieler Weg 85|63071||1k6|1g0|o
+B&B Hotel Kaiserlei|h||131|Kaiserleistraße 4|63067||1m9|138|o
+Best Western Macrander Hotel|h||127|Strahlenbergerstraße 12|63067||1lg|139|o
+Bed & Breakfest Hotel Offenbach|h||74|Sprendlinger Landstraße 177a|63069||1fd|143|o
+Hotel Garni Djaran|h||21|Bismarckstraße 147|63067||1ji|18j|o
+Hotel Hansa|h|3|21|Bernardstraße 101|63067||1ll|14u|o
+Frankfurt Inn|mh||18|Kaiserleistraße 48|63067||1lo|113|o
+B&B HOTEL Offenbach-Süd|h|||Sprendlinger Landstraße 175|63069||1fg|149|o
+B99 Hotel|h|||Bismarckstraße 99|63065||1jr|19u|o
+Campanile Frankfurt Offenbach|h|||Kaiserleistraße 55|63067||1lr|10w|o
+Fly'In Hotel|h|||Mittelseestraße 28|||1jz|190|o
+Gerbermühle|h||||||1l8|xs|o
+Gästehaus Offenbach|mh|||Ludwigstraße 79|63067||1kn|16p|o
+Hotel Aariana|h|||Bernardstraße 79|63067||1ln|15e|o
+Hotel Alfa|h||||||1si|19w|o
+Hotel Atlas|h||||||1k2|172|o
+Hotel Axa|h||||||1gv|1b2|o
+Hotel Central|h||||||1k2|18z|o
+Hotel Europa|h|||Speyerstraße 2|63065||1lx|17u|o
+Hotel Graf|h|||Ziegelstraße 6|63065||1l9|19s|o
+Hotel Löwen|h||||||1kx|16l|o
+Hotel Mainstation|h||||||1sz|1a8|o
+Hotel Ravel|h|||Ludwigstraße 91|63067||1kv|16l|o
+Hotel Stern|h|||Schumannstraße 59|63069||1g1|15u|o
+Kaiserhof|h|||Kaiserstraße 8a|63065||1jn|18i|o
+Luna|h||||||1l0|19l|o
+Main Hotel|h|||Rhönstraße 62|63071||1hz|1ei|o
+Mainbogenhotel|h|||Altkönigstraße 6|63075||1nc|1f1|o
+Nello|h||||||1gm|1l4|o
+Parkhotel Lindenhof|h|||Mecklenburger Straße 10|63075||1pw|1gd|o
+Pension Relax|mh|||Karlstraße 60|63065||1l5|1az|o
+The Residences Boardinghouse|h|||Mühlheimer Straße 392|63075||1nt|1m2|o
+Winter's Hotel Offenbacher Hof|h|||Ludwigstraße 33-37|63067||1ju|178|o
+check-inn hotel|h|||Dieselstraße 36|63071||1k1|1h8|o
+eurotel & boarding house|h|||Friedhofstraße 8|63065||1ka|1d6|o
+eurotel Haus 2|h||||63065||1kd|1d0|o
+eurotel Haus 3|h|2|||63065||1kc|1cv|o
+Hôtel (nom non renseigné)|h|||Sprendlinger Landstraße 177a|63069||1fd|144|mo

@@ -1,0 +1,3 @@
+@de_schwandorfklardorf|0|0|de|Schwandorf - Klardorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienwohnung Sigl|ap|||Narzissenstraße 4|92421||||m|1

@@ -1,0 +1,5 @@
+@de_feilbingert|49.6|7.6|de|Feilbingert
+Hotel Gasthaus Krone|h|||Marktplatz 4|67824||1cr|1li|o
+Landhotel & Waldgasthof Lembergblick|h|3||Waldhaus 1|67824||1fr|1jl|o
+Ferienwohnung Lüssishausen|ap|||Lüssert-Schlehenbusch 1|67824||1ca|1f4|mo
+Maison d'hôtes (nom non renseigné)|mh|||Lembergstraße 42|67824||1en|1i2|mo

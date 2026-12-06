@@ -1,0 +1,11 @@
+@de_herrenberg|48.4|8.7|de|Herrenberg
+Pension Kirchgasse|h||8|Kirchgasse 1|71083||1ik|1bg|o
+Apartment-Hotel Fischer|h|||Nagolder Straße 14|71083||1ih|19r|o
+Bistro Löwen|mh|||Lindenstraße 1|71083||1d0|1pv|o
+Hotel Hasen|h|4||Hasenplatz 8|71083||1hy|1bx|o
+Hotel am Schlossberg|h|||Hildrizhauser Straße 29|71083||1ig|1dt|o
+Krone|mh|||Kelterplatz 4|71083||1d7|1px|o
+Krone Kuppingen|mh||||||1mt|127|o
+Naturfreundehaus Am Schönbuch|ah|||Hildrizhauser Straße 103|71083||1ke|1kd|o
+Römerhof|h|||Rigipsstraße 1|71083||1cu|1fu|o
+Sunday Hotel Stuttgart-Herrenberg|h|4||Daimlerstraße 1|71083||1k2|1aw|o

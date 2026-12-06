@@ -1,0 +1,5 @@
+@de_burghaun|50.6|9.6|de|Burghaun
+Gasthof Zum Mühlengrund|mh||7|Rinnweg 11|36151||zw|12w|o
+Gästehaus Zur Linde|mh|||Königstraße 57|36151||10h|12u|o
+Pension Untere Mühle|mh|||Untere Mühle 1|36151||yu|11k|o
+Ferienhaus Ritz|ch|||Eckengasse 3|36151||105|137|mo

@@ -1,0 +1,11 @@
+@de_steinsfeld|49.3|10.0|de|Steinsfeld
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Brauereigasthof Landwehr-Bräu|h|||31|91628||12v|1n2|o
+Gasthof Alte Schreinerei|mh|||52|91628||wh|15y|o
+Gasthof zum Schwan|h|||39|91628||wz|1tk|o
+LANDWEHR-BRÄU GmbH & Co KG Brauerei mit Brauereigasthof und Hotel|h|||Reichelshofen 31|91628|||||1
+LANDWEHR-BRÄU GmbH & Co KG, Brauerei mit Brauereigasthof und Hotel|h|||Reichelshofen 31|91628|||||1
+Landhotel Schwarzes Ross|h|||Am Dorfplatz 1|91628|||||1
+Landhotel Schwarzes Ross - Steinsfeld|h|||Am Dorfplatz 1|91628|||||1
+Schwarzes Roß, Zehntscheune|h|||Am Dorfplatz 1|91628||xg|1na|o
+Gasthof Zur Neuen Welt|x|||Rothenburger Straße 17|91628||||m|1

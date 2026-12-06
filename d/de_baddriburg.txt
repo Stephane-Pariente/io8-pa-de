@@ -1,0 +1,25 @@
+@de_baddriburg|51.5|8.8|de|Bad Driburg
+Hotel Bad Driburg|h|3|37|Auf dem Engern 28|33014||1vg|1o9|o
+Haus am Kurpark|h||17|Brunnenstraße 18|33014||1sz|1t7|o
+Haus Nethegau|h|3|5|Alleestraße 7|33014||1tz|1p6|o
+Brand|h||||||1tl|1og|o
+Böhler´s Landgasthaus|h|||Hinter dem Rosenberge 2|||1tf|1vg|o
+Gräflicher Park Hotel & Spa|h|||Brunnenallee 1|33014||1tl|1s2|o
+Gästehaus Steker|mh|||Steinbergstieg 46|||1su|1wb|o
+Haus Farbenfroh|mh||||||1ul|1og|o
+Haus am Steinberg|h|||Waldstraße 22|33014||1s1|1td|o
+Hotel am Park|h|||Brunnenstraße 4|33014||1su|1ry|o
+Hotel am Rosenberg|h||||||1uc|1vm|o
+Hotel, Cafe Haus Kanne|h|||Elbringhausener Straße 36|33014||1m0|1tu|o
+Hotel-Pension Waldcafe Jäger|h|||Waldstraße 1|33014||1qz|1u7|o
+Jugendhaus St. Kaspar|ah||||||1ch|1iz|o
+Jugendherberge Bad Driburg|ah|||Schirrmannweg 1|33014||1tc|1nf|o
+Pension Ethner|h|||Detmolder Straße 4|33014||1zq|1qg|o
+Pension Falkenhöhe|mh|||Steinbergstieg 16|33014||1sz|1uq|o
+Schwallenhof|h|||Brunnenstraße 34|33014||1tb|1vs|o
+Vogt|h||||||1so|1sr|o
+Zum braunen Hirschen|h|||Lange Straße 70|33014||1th|1og|o
+Chalet (nom non renseigné)|ch||||||1td|1qg|mo
+Mannis Scheune (Home of BIDS)|ch||||||1ds|1ia|mo
+Reiterhof Redder|ap|||Weberring 28|33014||1x8|1xy|mo
+Schwarzwaldhaus Klaus|ap|||Steinbergstieg 29|33014||1sz|1w5|mo

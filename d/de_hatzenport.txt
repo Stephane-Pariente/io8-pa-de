@@ -1,0 +1,8 @@
+@de_hatzenport|50.1|7.3|de|Hatzenport
+Zur Traube|mh||12|Moselstraße 10|||zj|y1|o
+Altes Weingut Bröhl|mh||6|Moselstraße 62|56332||z8|vn|o
+Weingut 1869 Brunnenhof|mh||3|Moselstraße 58|56332||z9|vv|o
+Hatzenporter Paradies|h|||Moselstraße 65|||z6|v7|o
+Hotel Rosenhof Walter|h|||Oberstraße 97|56332||zh|w4|o
+Ibis|h|||Moselstraße 27|56332||zh|xc|o
+Winzerhof Gietzen|mh|||Moselstraße 70|56332||z4|us|o

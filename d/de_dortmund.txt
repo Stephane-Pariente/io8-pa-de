@@ -1,0 +1,76 @@
+@de_dortmund|51.3|7.2|de|Dortmund
+NH Dortmund|h|4|190|Königswall 1|44137||1oh|211|o
+PLAZA INN stays design Dortmund|h||138|Paderborner Straße 79|44143||1nn|2co|o
+Ringhotel Drees|h|4|136|Hohe Straße 107|44139||1k0|1zs|o
+Hampton by Hilton Dortmund Phoenix See|h|3|130|Faßstraße 3|44263||1gx|2cb|o
+Moods Hotel|h||99|Westfalendamm 290|44141||1kt|2fk|o
+Hotel Handelshof|h|2|26|Mengeder Straße 664-668|44359||23r|1fn|o
+A&O Hostel|ah|||Königswall 2|44137||1of|21h|o
+Annis|h||||||1p8|21b|o
+B&B Hotel|h|||Provinzialstraße 92|44388||1iq|yo|o
+B&B Hotel Dortmund Messe|h|||Wittekindstraße 106|44139||1i3|1vv|o
+B&B Hotel Dortmund-City|h|||Burgwall 5|44135||1oh|22i|o
+Boutique 102 Dortmund City|h|||Kampstraße 102|44137||1nk|1zl|o
+Burg Husen|ah|||Syburger Dorfstraße 135|44265||x2|2ct|o
+City Pension|mh||||||1nw|22t|o
+Cityhotel Dortmund|h|||Grafenhof 6|44137||1na|1zl|o
+Coffee Fellows Hotel|h||||||1ne|216|o
+Courtyard by Marriott|h|||Emil-Figge-Straße 41|44227||1ia|1ql|o
+Dorint Hotel Dortmund An den Westfalenhallen|h|||Lindemannstraße 88|44137||1j6|1y4|o
+Drei Kronen|h|||Münsterstraße 70|44145||1q1|214|o
+Esplanade|h|||Burgwall 3|44135||1og|22p|o
+Express by Holiday Inn|h|||Moskauer Straße 1|44269||1l2|2kk|o
+Gildenhof|h|||Hohe Straße 139|44139||1jg|1zv|o
+Haus Hunke|h|||Syburger Straße 84|44265||10s|2dj|o
+Home Hotel|h|||Mallinckrodtstraße 212|44147||1q6|1ym|o
+Hotel Carlton|h||||||1o8|21g|o
+Hotel Frieling|h|||Breierspfad 42-44|44143||1os|2g0|o
+Hotel Fürst Garden|h|||Beurhausstraße 57|44137||1m3|1yl|o
+Hotel In der Meile|h|||In der Meile 16|44379||1lw|1er|o
+Hotel Lennhof|h|||Menglinghauser Straße 20|44227||1d1|1r4|o
+Hotel Neuhaus|h|3||Agnes-Neuhaus-Straße 5|44135||1n1|23v|o
+Hotel Postkutsche|h|||Postkutschenstraße 20|44287||1ha|2q7|o
+Hotel Restaurant Biedermeier|h|||Hohensyburgstraße 186|44265||yh|281|o
+Hotel Senator|h|||Münsterstraße 187|44145||1ry|1zz|o
+Hotel Unique Novum|h|4||Hoher Wall 38|44137||1nb|1yw|o
+Hotel Unique Pearl|h|||Enscheder Straße 15|44145||1pn|25m|o
+Hotel Überacker|h||||||16v|2fv|o
+Hotel-Restaurant Bel-Veder|h|||Wittbräucker Straße 465|44267||17w|2h2|o
+Hotel-Restaurant Kroatia|h|||Marsbruchstraße 48|44287||1il|2qi|o
+Ibis Dortmund City|h|||Märkische Straße 73|44141||1ko|24w|o
+IntercityHotel Dortmund|h|||Katharinenstraße 9|44137||1nz|20a|o
+Jugendgästehaus Adolph Kolping|ah|||Silberstraße 24-26|44137||1n3|20x|o
+Körner Hof|h|||Hallesche Straße 102|44143||1o9|2bs|o
+La Villa am Kaiserbrunnen|h||||||1n4|25w|o
+Leonardo Hotel Dortmund|h|||Burgwall 11-13|44135||1ok|224|o
+Lindenhof|h|||Wickeder Hellweg 22|44319||1s1|33s|o
+Livinn|h|||Königswall 24|44137||1o1|1zu|o
+Martener Hof|h||||||1me|1dl|o
+Mercure Hotel Dortmund Centrum|h|||Olpe 2|44135||1my|22e|o
+Mercure Hotel Dortmund City|h|||Kampstraße 35-37|44137||1nv|212|o
+Mercure Hotel Dortmund Messe & Kongress|h|||Strobelallee 41|44139||1ib|1z1|o
+Moxy|h|||Annelise-Kretschmer-Straße 1|44137||1nf|1yb|o
+NP Hotel Königshof|h|||Königswall 4-6|44137||1of|21e|o
+Overkamp|h||||||15o|2d1|o
+Parkhotel Wittekindshof|h|||Westfalendamm 270|44141||1kr|2dv|o
+Pension L&N|mh|||Sölder Straße 153|44289||1hc|2zi|o
+Pension Stern|mh|||Provinzialstraße 90|44388||1io|yz|o
+Radisson Blu Hotel Dortmund|h|||An der Buschmühle 1|44139||1hx|22q|o
+Rennbahn|h||||||1n4|2iu|o
+Road Stop|h|||Hohensyburgstraße 169|44265||yt|26y|o
+Specht|h|||Limbecker Straße 29|44388||1jm|11e|o
+Steigenberger Hotel Dortmund|h|4||Berswordtstraße 2|44139||1jc|1xv|o
+The Green Phoenix|h|||Alfred-Trappen-Straße 8|44263||1gt|2bw|o
+The Grey Hotel|h|3||Schmiedingstraße 11-13|44137||1nx|1zr|o
+Union|h||||||1n4|265|o
+Villa Froschloch|ah|||Froschloch 14|44225||1ak|1ul|o
+hotel ambiente|h||||||1n2|2kj|o
+ibis Style Hotel|h|||Am Apelstück 2|44388||1ii|zo|o
+l’Arrivée HOTEL & SPA|h|||Schirrmannweg 10|44267||16q|2eb|o
+prizeotel Dortmund-City|h|||Hövelstraße 8|44137||1mz|20f|o
+Hôtel (nom non renseigné)|h|||Steinhammerstraße 135|44379||1jd|1a9|mo
+Hôtel (nom non renseigné)|h|||Hohensyburgstraße 128a|44265||yr|25b|mo
+Hôtel (nom non renseigné)|h|||Am Gottesacker 71|44143||1n3|2kp|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1b1|20x|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1s8|34t|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1nn|2b4|mo

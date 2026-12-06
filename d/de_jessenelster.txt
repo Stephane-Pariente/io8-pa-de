@@ -1,0 +1,10 @@
+@de_jessenelster|51.6|12.7|de|Jessen (Elster)
+Auf der Tenne|mh|||Elbstraße 4|06917||18g|zn|o
+Döbelt's Hotel Schützenhaus Jessen|h|||Annaburger Straße 6|06917||1e6|1z8|o
+Hotel & Gaststätte "Zur Weintraube"|h|||Weinberge 5|06917||1ii|2fu|o
+Hotel Schützenhaus|h||||||1e6|1zb|o
+Hotel Stadt Berlin|h|||Markt 16|06917||1fm|1zl|o
+Hotel Stadt Jessen|h|||Rosa-Luxemburg-Straße 36|06917||1hg|215|o
+Hotel am Wald - Jessen|h|||Hirschweg 2|06917||1ks|2a9|o
+Pension Ulrich|mh||||||113|2nx|o
+Zur alten Brauerei|h||||||1gx|1ym|o

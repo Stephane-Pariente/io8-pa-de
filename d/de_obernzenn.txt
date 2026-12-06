@@ -1,0 +1,5 @@
+@de_obernzenn|49.3|10.4|de|Obernzenn
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Pension Grüne Au|h|||1|91619||1a9|11p|o
+KINDERHOF Stilles Eck|x|||Urphertshofen 29|91619||||m|1
+SEE CAMPING Obernzenn|cp|||Urphertshofer Straße 17|91619||||m|1

@@ -1,0 +1,13 @@
+@de_wagingamsee|47.8|12.5|de|Waging am See
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gästehaus Schmid|mh|||Wiesenweg 6|83329||101|1q4|o
+Hotel Eichenhof****|h|4||Angerpoint 1|83329|||||1
+Hotel Wellnessgarten|h|4||Am See 7|83329||132|1wq|o
+Pension Café Haslberger|mh|||Seestraße 12|83329||11h|1t6|o
+Unterwirt|h|||Seestraße 23, 25|83329||11h|1t2|o
+Beim Hofbauer|ap||||83329||15b|1de|mo
+Ferienhof Mühlbacher|ap|||1|83329||yk|1v8|mo
+Haberlhof|ap|||6|83329||14e|1ev|mo
+Hirlhof|ap|||Dorfstraße 25|83329||ut|20w|mo
+Kammeringer Hof|ap|||Bergstraße 11|83329||12q|1sw|mo
+Lapperhof|ap|||3|83329||14a|1f0|mo

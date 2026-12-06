@@ -1,0 +1,7 @@
+@de_parsteinsee|52.8|13.9|de|Parsteinsee
+Begegnungszentrum Lunow e.V.|mh||||||y1|1mj|o
+M&N, einfache Unterkunft|ah|||Dorfstraße 1|16248||xr|1be|o
+Zimmervermietung|mh||||||zt|122|o
+Zimmervermietung|mh||||||10j|123|o
+Chalet (nom non renseigné)|ch||||||z9|1h8|mo
+Farmer|ap||||||10j|1ci|mo

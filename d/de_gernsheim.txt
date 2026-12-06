@@ -1,0 +1,4 @@
+@de_gernsheim|49.6|8.3|de|Gernsheim
+Hotel Hubertus|h||||||16u|1my|o
+Legend Hotel|h||||||1cd|1bn|o
+Rheingold|h|||Schifferstraße 2|64579||16t|1cy|o

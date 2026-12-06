@@ -1,0 +1,55 @@
+@de_pellworm|54.3|8.4|de|Pellworm
+Freizeitheim Pellworm|ah||30|Westermühle 8|25849||1ow|1ny|o
+Hotel Landhaus Leuchtfeuer|h||8|Süderkoogweg 10|25849||1ih|227|o
+Dat Both´s Hus|h||3|Süderkoogweg 13|25849||1ib|20y|o
+Edenswarf|mh|||Ostersiel 35|||1o4|25e|o
+Friesenhof|h|||Alte Kirche 7|25849||1nd|1hv|o
+Kiek ut|h|4||Hooger Fähre 6|25849||1sr|1j9|o
+MeerLand|h|||Kaydeich 17|25849||1id|20c|o
+Nordsee Lodge|h|||Alte Kirche 1|25849||1ny|1hs|o
+01|ch|||Kaydeich 15e|25849||1j0|1zr|mo
+02|ch|||Kaydeich 15e|25849||1j0|1zn|mo
+03|ch|||Kaydeich 15e|25849||1j0|1zj|mo
+04|ch|||Kaydeich 15e|25849||1iz|1zg|mo
+05|ch|||Kaydeich 15e|25849||1iy|1zc|mo
+06|ch|||Kaydeich 15e|25849||1ix|1z9|mo
+07|ch|||Kaydeich 15e|25849||1iw|1z6|mo
+08|ch|||Kaydeich 15e|25849||1iv|1z2|mo
+09|ch|||Kaydeich 15e|25849||1is|1z4|mo
+10|ch|||Kaydeich 15e|25849||1it|1z8|mo
+11|ch|||Kaydeich 15e|25849||1iu|1zc|mo
+12|ch|||Kaydeich 15e|25849||1iu|1zf|mo
+13|ch|||Kaydeich 15e|25849||1iv|1zj|mo
+14|ch|||Kaydeich 15e|25849||1iw|1zm|mo
+15|ch|||Kaydeich 15e|25849||1ix|1zq|mo
+16|ch|||Kaydeich 15e|25849||1iy|1zt|mo
+17|ch|||Kaydeich 15e|25849||1iv|1zu|mo
+18|ch|||Kaydeich 15e|25849||1it|1zw|mo
+19|ch|||Kaydeich 15e|25849||1ir|1zw|mo
+20|ch|||Kaydeich 15e|25849||1ip|1zp|mo
+21|ch|||Kaydeich 15e|25849||1ir|1zr|mo
+22|ch|||Kaydeich 15e|25849||1is|1zo|mo
+23|ch|||Kaydeich 15e|25849||1iu|1zp|mo
+24|ch|||Kaydeich 15e|25849||1is|1zj|mo
+25|ch|||Kaydeich 15e|25849||1iq|1zi|mo
+26|ch|||Kaydeich 15e|25849||1io|1zl|mo
+27|ch|||Kaydeich 15e|25849||1in|1zf|mo
+28|ch|||Kaydeich 15e|25849||1ip|1zd|mo
+29|ch|||Kaydeich 15e|25849||1ir|1zc|mo
+30|ch|||Kaydeich 15e|25849||1iq|1z5|mo
+31|ch|||Kaydeich 15e|25849||1ip|1z7|mo
+32|ch|||Kaydeich 15e|25849||1in|1z6|mo
+33|ch|||Kaydeich 15e|25849||1im|1z9|mo
+34|ch|||Kaydeich 15e|25849||1il|1z2|mo
+35|ch|||Kaydeich 15e|25849||1im|1z0|mo
+36|ch|||Kaydeich 15e|25849||1io|1z0|mo
+37|ch|||Kaydeich 15e|25849||1iq|1yz|mo
+38|ch|||Kaydeich 15e|25849||1it|1yz|mo
+Appelhof|ap|||Schulstraße 9|||1pw|1xu|mo
+Chalet (nom non renseigné)|ch||||||1ls|1n7|mo
+Ferienhof Nommsen|ch|||Tammwarftweg 2|25849||1lq|1n4|mo
+Mama Sluuth|ap||||||1sn|1jk|mo
+Nis Randers|ch||||||1oi|1h8|mo
+Pellworm-Kate|ch|||9|25849||1n7|23q|mo
+Schäferwagen|ap||||||1na|1i6|mo
+Wattenmeerhaus Pellworm|ap|||Klostermitteldeich 14|25849||1ob|1i5|mo

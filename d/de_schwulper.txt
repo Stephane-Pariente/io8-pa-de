@@ -1,0 +1,4 @@
+@de_schwulper|52.2|10.3|de|Schwülper
+Altes Zollhaus|h||26|Celler Straße 2|38179||yf|13r|o
+Apartmenthaus in Walle|mh||15|Hafenstraße 51|38179||11e|17y|o
+Zum Schuntertal|h||7|Im Dorfe 1|38179||12k|15f|o

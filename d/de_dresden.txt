@@ -1,0 +1,357 @@
+@de_dresden|50.8|13.5|de|Dresden
+Bilderberg Bellevue Hotel Dresden|h||340|Große Meißner Straße 15|01097||1zt|1ue|o
+Hilton Dresden|h|4|333|An der Frauenkirche 5|01067||1y7|1uu|o
+Moxy Dresden Neustadt|h||185|Dr.-Friedrich-Wolf-Straße 8|01097||21v|1vm|o
+Meininger Hotel|h||173|Wiener Platz 5|01069||1vc|1rt|o
+Star G Hotel Premium|h|3|123|Altmarkt 4|01067||1xe|1ug|o
+The Cloud One|h||95|Neumarkt 1|01067||1y0|1us|o
+Ibis Styles|h||81|Fritz-Reuter-Straße 21|01097||23u|1v5|o
+Pension Hellerau|h||12|Heideweg 18|01109||2e5|1yv|o
+La Campagnola Boutique Hotel|h||11|Friedrich-Wieck-Straße 45|||1yc|2ev|o
+Altes Waschhaus Dresden|h||7|Dammweg 24|01097||24d|1xy|o
+Luxuriöse Sandstein Villa|h||5|Grundstraße 115|01326||1zt|2j0|o
+Pension Rose|mh||5|Saalhausener Straße 62|01159||1tt|1dq|o
+Schloss Eckberg|h||4|Bautzner Straße 134|||218|2b6|o
+Ferienhaus Cossebause|mh||3|Bergstraße 5|01156||26w|zz|o
+Waldbadhaus/Feiermanufaktur|mh||3|Großteichdamm 1|||2n9|2du|o
+A bed Privatzimmer|h|||Hedwigstraße 5|01097||21a|1tb|o
+A&O Hotel and Hostel Dresden|h|2||Strehlener Straße 10|01069||1tp|1uk|o
+ARCOTEL HafenCity Dresden|h||||||22h|1rz|o
+Achat Premium Dresden|h|||Brünner Straße 11|01279||1r2|2jp|o
+Afghanisches Restaurant sadaf|mh|||Bischofsweg 17|01097||23a|1y2|o
+Airpark Apartments|mh|||Grenzstraße 30|01109||2if|285|o
+Akademiehotel Dresden|h|||Königsbrücker Landstraße 2a|01109||2d2|25a|o
+Alcor City Dresden|h|||Großenhainer Straße 118|01129||27b|1r5|o
+Alte Remise|mh|||Eschenstraße 2|01097||232|1x4|o
+Altes Gewölbe|mh|||Altleutewitz 6|01157||1zu|1av|o
+Altstadtperle|h|||Gohliser Straße 17|01159||1wd|1ie|o
+Amedia Hotel Dresden Elbpromenade|h|||Hamburger Straße 64-68|01157||20y|1fm|o
+Amedia Plaza Dresden|h||||||1xw|1ue|o
+An der Pillnitzer Schlossfähre|mh|||Hosterwitzer Straße 22|01259||1lv|2qd|o
+Andante Hotel|h|||Hülßestraße 1|01237||1n5|28y|o
+Aparthotel "Altes Dresden"|h||||||1xu|1v5|o
+Aparthotel "Neumarkt"|h||||||1xr|1v5|o
+Aparthotel Mitte|h|||Schweriner Straße 52|01067||1yk|1pz|o
+Aparthotel Münzgasse|h||||||1y9|1v3|o
+Aparthotel am Zwinger|h||||||1zb|1r9|o
+Aparthotel „Am Schloss”|h|||Schössergasse 16|01067||1xz|1ua|o
+Art Apartments|h|||Unkersdorfer Straße 12|01157||1xi|1hg|o
+Artis|h|||Berliner Straße 25|01067||1yw|1nq|o
+Artushof|h|4||Fetscherstraße 30|01307||1wl|23p|o
+B&B HOTEL Dresden City-Süd|h|||Bamberger Straße 14|01187||1sx|1n2|o
+B&B HOTEL Dresden-Altstadt|h|||Budapester Straße 34|||1um|1op|o
+B&B Hotel Dresden|h|2||Weißeritzstraße 10|01067||1zo|1qe|o
+Backstage|h||||||21l|207|o
+Barceló Dresden Newa|h|||Prager Straße 2c|01069||1va|1tc|o
+Beherbergungsschiff D. Pöppelmann|h|||Uferstraße 14|01097||21n|1sd|o
+Bergwirtschaft Wilder Mann|h|||Großenhainer Straße 243|01129||2as|1o2|o
+Best Western Macrander Hotel|h|||Buchenstraße 10|01097||252|1xo|o
+Best Western Plus|h|||Melanchthonstraße 2|01099||209|1y0|o
+Bio-Bauernhof Ines Franz|mh|||Dorfstraße 12|01156||29u|13n|o
+Blobelhaus|h||||||1xr|1un|o
+Boutique Hotel Rothenburger Hof Dresden|h|||Rothenburger Straße 15-17|01099||21g|1y5|o
+CC-Pension|mh|||Radeburger Straße 14|01129||293|1u2|o
+CVJM-Jugendschiff|ah|||Uferstraße|01097||21i|1s8|o
+Courtyard Dresden|h|||Stauffenbergallee 25a|01099||256|1xr|o
+DJH Jugendgästehaus Dresden|ah|4||Maternistraße 22|01067||1x5|1qe|o
+DJH Jugendherberge Dresden „Rudi Arndt“|ah|3||Hübnerstraße 11|01069||1t1|1qr|o
+Dammschlößchen Dresden|mh|||Dammweg 22|01097||244|1xs|o
+Dorint|h|||Grunaer Straße 14|01069||1wq|1xe|o
+Dormero|h|4||Karl-Marx-Straße 25|01109||2f0|23t|o
+Dormero Hotel Königshof|h|||Kreischaer Straße 2|01219||1r9|20a|o
+Dreiseithof|mh|||Hauptstraße 9|01156||27n|100|o
+Dresdener Panorama|mh|||Kesselsdorfer Straße 177|||1un|19i|o
+Ehlers|mh|||Peter-Schmoll-Straße 7|01259||1m6|2qx|o
+Elbflorenz|h|4||Rosenstraße 36|01067||1wv|1pr|o
+Elbhotel Dresden by AURUM|h|||Werftstraße 1|01139||22t|1it|o
+Elbterrasse Wachwitz|h|||Altwachwitz 14|01326||1tt|2kb|o
+Evangelische Tagungs- und Freizeitstätte|h|||Heideflügel 2|01324||20t|2kh|o
+Felix Suiten|h|||Kleine Brüdergasse 1-5|01067||1xv|1tb|o
+Feriendomizil Dresden|mh|||Cossebauder Straße 13|||28m|11d|o
+Ferienwohnung Bonsai|mh|||Anemonenweg 4|01328||224|2um|o
+Ferienwohnung Dresden-Reick|mh||||||1o2|27o|o
+Fuchsbergklause|mh|||Am Seifzerbach 59|01108||2kn|28f|o
+Garden Cottage Dresden|h|||Hellerstraße 61|01109||2ei|1tm|o
+Gasthof Coschütz|h|||Kleinnaundorfer Straße 1|01189||1og|1ig|o
+Gewandhaus Hotel|h|||Ringstraße 1|01067||1x2|1v6|o
+Gutshof Hauber|h|3||Wehlener Straße 62|01279||1sw|2hs|o
+Gästehaus Am Heiligenborn|mh|||Heiligenbornstraße 2|01219||1mv|21f|o
+Gästehaus Loschwitz|mh|||Grundstraße 40|01326||1z5|2g3|o
+Gästehaus Matthias|mh||||||1wz|2du|o
+Gästehaus Stadt Metz|mh|||Robert-Blum-Straße 9|01097||20z|1tu|o
+Gästehaus „Am Weberplatz“|h|||Weberplatz 3|01217||1s6|1xb|o
+Gästezimmer im Hofgärtnerhaus|mh|||Brühlscher Garten 4|||1y1|1w6|o
+Hampton by Hilton Dresden City Centre|h|||Ringstraße 4|01067||1x0|1ve|o
+Hapimag Resort Dresden|h|||Landhausstraße 6|01067||1xm|1v7|o
+Haus Kolombo|mh|||Meusegaster Straße 23|01259||1ia|2jk|o
+Hofzwanzig|mh|||Fährstraße 20|01279||1qb|2mf|o
+Hoheneichen|mh|||Dresdner Straße 73|01326||1po|2rr|o
+Holiday Home Martina|mh||||||1ni|1kc|o
+Holiday Inn Dresden – Am Zwinger|h|||Ostra-Allee 25|01067||1z4|1rg|o
+Holiday Inn Express Dresden Zentrum|h|||Prager Straße 13|01069||1w1|1tb|o
+Hostel Lollis Homestay|ah|||Görlitzer Straße 34|01099||22o|1z1|o
+Hotel Alttolkewitzer Hof|h|3||Alttolkewitz 7|01279||1sf|2js|o
+Hotel Am Birkenhain|h|||Barbarastraße 76|01129||276|1pi|o
+Hotel Am Terrassenufer|h|||Terrassenufer 12|01069||1ya|1xa|o
+Hotel Am Waldschlösschen|h||||||22f|256|o
+Hotel Andreas|h|||Prellerstraße 18|01309||1yc|2b0|o
+Hotel Appartement-Villa Ulenburg|h|3||Oskar-Pletsch-Straße 9|01324||20b|2he|o
+Hotel Aviv|h||||||20i|1gq|o
+Hotel Bayrischer Hof|h||||||21c|1uf|o
+Hotel Burgk|h|||Burgkstraße 15|01159||1wc|1iv|o
+Hotel Bülow Palais|h||||||20h|1v6|o
+Hotel Bülow Residenz|h||||||209|1ux|o
+Hotel Fliegerhorst|h|||Moritzburger Weg 24|01109||2f0|1x7|o
+Hotel Heidenschanze|h|||Heidenschanze 8|01189||1ot|1fo|o
+Hotel Hofgarten 1824|h||||||211|1u8|o
+Hotel Indigo Dresden - Wettiner Platz|h|||Wettiner Platz 1|01067||1ya|1qd|o
+Hotel Kaden|h|||Königsbrücker Landstraße 31|01109||2eh|24z|o
+Hotel Martha|h||||||20w|1ux|o
+Hotel New Town|ah|||Leipziger Straße 1|01097||219|1tm|o
+Hotel Pension zu Dresden Altpieschen|mh|||Altpieschen 5b|01127||25g|1oc|o
+Hotel Suitess|h|5||Rampische Straße 1|01067||1xw|1vf|o
+Hotel Taschenbergpalais Kempinski|h|5||Taschenberg 3|01067||1xz|1ti|o
+Hotel Villa Loschwitz|h|||Bautzner Straße 179|01099||227|27l|o
+Hotel am Blauen Wunder|h|4||Loschwitzer Straße 48|01309||1y2|2c0|o
+Hotel am Schwanenhaus|h|||Holzhofgasse 10|01099||20v|20i|o
+Hotel und Restaurant Cafe Friedrichstadt|h|||Friedrichstraße 42|01067||1zz|1pg|o
+Hotel „Alter Weinberg“|h|||Leeraue 59|01109||2eh|1pk|o
+Hotel-Pension "Zu den Linden"|h|||Plattleite 62|01324||212|2h0|o
+Hotel-Pension Residenz Am Schloss|h||||||1g1|2d3|o
+Hotel-Pension „Mezzaluna“|h|||Fichtenstraße 8 HH|01097||24i|1ws|o
+Hyperion Hotel Dresden am Schloss|h||||||1y1|1u2|o
+Innside Dresden|h|||Salzgasse 4|||1xx|1vk|o
+IntercityHotel Dresden|h|4||Wiener Platz 8|01069||1v6|1s9|o
+KIM Hotel im Park|h|3||Otto-Harzer-Straße 2|01156||1t6|153|o
+Kangaroo Stop Hostel|ah|||Erna-Berger-Straße 8|01097||21n|1vt|o
+Kavaliershaus|h|||Bautzner Straße 134|||21l|2bm|o
+Kim Hotel Dresden|h|4||Gompitzer Höhe 2|01156||1um|10z|o
+Klosterhof|h|||Altleubnitz 12|01219||1nk|21u|o
+Kurhaus Klotzsche|h|||Königsbrücker Landstraße 73|01109||2fh|273|o
+La Le Lu Hostel|ah|||Königsbrücker Straße 70|01099||238|1xp|o
+Landhaus Hempel|h|||Altmobschatz 17|01156||24k|141|o
+Landhaus Lockwitzgrund|h|||Lockwitzgrund 100|01257||1dh|29k|o
+Landhotel Merbitzer Hof|h|||Merbitzer Ring 11|01156||228|12z|o
+Leonardo Hotel|h|3||Magdeburger Straße 1a|01067||1zl|1qm|o
+Leubnitz Pension|mh|||Dohnaer Straße 84|01219||1o4|237|o
+Leubnitzer Höhe|h|||Altleubnitz 32|01219||1mv|220|o
+Lindenschänke|h|||Rockauer Ring 19|01328||1qy|2tg|o
+Louise 20|ah|||Louisenstraße 20|01099||226|1xf|o
+Maritim Hotel Dresden|h|||Devrientstraße 10-12|01067||1zi|1sf|o
+Maritta|mh|||Alte Moritzburger Straße 61a|01108||2pt|287|o
+Mehrzwecksaal|mh|||Altleuben 10|||1mb|2is|o
+Mezcalero|h||||||234|1xl|o
+Mondpalast|ah|||Louisenstraße 77|01099||21t|1zb|o
+Motel One Dresden am Zwinger|h|||Postplatz 5|01067||1xr|1sa|o
+Motel One Dresden-Palaisplatz|h||||||20u|1u6|o
+Motel Pension Brunnen|h|||Brunnenweg 20|01109||2f0|1vs|o
+Mustang Inn|h|||Winterbergstraße 96|01237||1qc|2a7|o
+My-Bed-Dresden|mh|||Rehefelder Straße 19|01127||25d|1oz|o
+Märchenbrunnen|ah||||||1gc|2e4|o
+NH Collection Dresden Altmarkt|h|||An der Kreuzkirche 2|01067||1x4|1u6|o
+NH Dresden Neustadt|h|||Hansastraße 43|01097||24a|1u8|o
+Naundorf|mh|||Meußlitzer Straße 20|01259||1nd|2oo|o
+NoLift|h|||Kesselsdorfer Straße 37|01159||1ve|1he|o
+Novalis Hotel|h|3||Bärnsdorfer Straße 185|01127||27f|1u8|o
+Pamp "Am großen Garten"|mh|||Tetschener Straße 15|01277||1sy|25f|o
+Penck Hotel|h|||Ostra-Allee 33|01067||1zg|1ra|o
+Pension|mo|||Am Plan 10|01257||1g3|2dc|o
+Pension "Am Renner"|mh||||||1xk|1h7|o
+Pension Abendrot|mh|||Dohnaer Straße 73b|||1oo|22y|o
+Pension Altcotta|mh|||Ockerwitzer Straße 21|01157||1zx|1e3|o
+Pension Andreas|h||||||1yb|2ad|o
+Pension Angelika|mh|||Angelikastraße 2|01099||229|26l|o
+Pension Annelie|mh||||||1v6|39o|o
+Pension Arcarde|mh|||Bautzner Landstraße 58|01324||20r|2jj|o
+Pension Augenweide|ah|||Wachwitzer Bergstraße 30|01326||1tm|2m4|o
+Pension Blüher|h|||Alemannenstraße 24|01309||1xe|28a|o
+Pension Diana|mh|||Liebstädter Straße 17|01277||1rs|27r|o
+Pension Dresden Cotta|mh|||Gottfried-Keller-Straße 43|01157||1zg|1dk|o
+Pension Dresden-Omsewitz|mh|||Gompitzer Straße 24|||1ym|1ab|o
+Pension Dresden-Trachau|mh|||Schützenhofstraße 104|01129||29j|1k3|o
+Pension Eiselt|mh|||Teutoburgstraße 6|01309||1y4|279|o
+Pension Elbthürmchen|h||||||1v1|2ih|o
+Pension Füg|mh|||Weinböhlaer Straße 18|01127||25z|1ss|o
+Pension Großmann|mh|||Uthmannstraße 79|||1uf|18k|o
+Pension Haase|mh|||Altreick 19|01237||1n8|2a7|o
+Pension Hansa|mh|||Maxim-Gorki-Straße 1|01127||27t|1tu|o
+Pension Helth|mh|||Wiener Straße 107|01219||1ru|22k|o
+Pension Jarosch|mh|||Wilhelm-Müller-Straße 3|01157||20a|1ay|o
+Pension Kellei 71|mh||||||1v9|1fi|o
+Pension Leutewitz|mh|||Wilhelm-Müller-Straße 1|01157||208|1b0|o
+Pension Lindenhof|mh|||Theodorstraße 2|||1s6|2gl|o
+Pension Luft|mh|||Kesselsdorfer Straße 312|01156||1up|145|o
+Pension Marie|mh|||Cottaer Straße 27|01159||1xt|1lt|o
+Pension Pamp|mh|||Stangestraße 8|01324||20o|2h6|o
+Pension Pappermann|mh||||||2f7|26b|o
+Pension Pieschen Dresden|mh|||Torgauer Straße 36|01127||257|1q7|o
+Pension Reinicke|mh|||Orangeriestraße 3|||1my|2vf|o
+Pension Rähnitz|mh|||Bauernweg 34|01109||2gr|1tm|o
+Pension Sonntag|mh||||||2fa|267|o
+Pension Villa Reiche|mh|||Meißner Landstraße 77|01157||231|1bm|o
+Pension Wieczorek|mh|||Reichenberger Straße 8|01129||29g|1or|o
+Pension Zur Königlichen Ausspanne|mh|||Eugen-Dieterich-Straße 5|01326||1rh|2p1|o
+Pension am Berg|mh|||Berggasse 9|01109||2f3|1n0|o
+Pension am Großen Garten|mh|||Beilstraße 30|01277||1t7|26f|o
+Pension am Vogelnest|mh|||Ludwig-Hartmann-Straße 41|01277||1u7|2dx|o
+Pension am Weinberg|mh|||Orangeriestraße 6|||1mz|2vc|o
+Pension an den Schlössern|mh|||Bautzner Straße 191|01099||229|285|o
+Pension an der Weißeritz|mh|||Hofmühlenstraße 14-18|01187||1ta|1l0|o
+Pension zur Krone|mh|||Heinrich-Schütz-Straße 11|01277||1w8|2ef|o
+Pension „Dreiseitenhof“|mh|||Altroßthal 4|||1sv|1d9|o
+Pension25|mh|||Oskar-Mai-Straße 25|01159||1tt|1en|o
+Point Hotel|h|||Königsbrücker Landstraße 71|||2fg|26x|o
+Premier Inn Dresden City Prager Straße|h|||Ferdinandstraße 14|01069||1w6|1tt|o
+Premier Inn Dresden City Zentrum|h|3||Dr.-Külz-Ring 15a|01067||1wt|1u5|o
+Prizeotel|h|3||Weißeritzstraße 54|01067||1yz|1pe|o
+Ramada by Wyndham Dresden|h|4||Wilhelm-Franke-Straße 90|01219||1lx|22b|o
+Restaurant & Pension „Trobischhof“|mh|||Alttrachau 41|01139||27k|1na|o
+Restaurant Hotel Kipping|h|||Winckelmannstraße 6|01069||1u8|1s1|o
+Schlafwerk19|mh|||Rothenburger Straße 19|||21i|1y6|o
+Schlosshotel Pillnitz|h|||August-Böckstiegel-Straße 10|01326||1lu|2vi|o
+Schmiedeschänke Gaststätte & Pension|mh|||Boltenhagener Straße 110|01109||2g9|204|o
+Seidel Apartments|mh|||Königsbrücker Straße 63|01099||23o|1xs|o
+Sonnenhof|mh|||Am Weinberg 45|01109||2ei|1ou|o
+Sportpension Dresden|ah|||Marienallee 14b|01099||250|23e|o
+Steigenberger Hotel de Saxe|h||||||1xn|1v2|o
+Super 8|h|||Antonstraße 43|||20x|1tn|o
+Taste Hotel Dresden|h|||Mobschatzer Straße 29|01157||202|1ds|o
+Therese Malten Villa|mh|||Wilhelm-Weitling-Straße 3|01259||1ls|2sg|o
+Turmhaus mit Gästehaus Diakonie und MVZ|h|||Bautzner Straße 68|01099||216|20j|o
+Villa Emma|h|||Stechgrundstraße 2|||21g|2hd|o
+Villa Freisleben|h||||||1yl|29l|o
+Villa Herzog|h|3||Kurparkstraße 6a|01324||20z|2j0|o
+Villa Seraphinum|h|||Dohnaer Straße 31|01219||1qb|21u|o
+Villa Weißer Hirsch|h|||Hermann-Prell-Straße 6|01324||20q|2f3|o
+Villa Weltemühle|h|4|||||22p|18c|o
+Villa de Baron|h|||Wiener Straße 44|01069||1tk|1ws|o
+W.I.P. Welt im Park|mh|||Altwölfnitz 5a|01169||1uu|1d6|o
+Weber Apartments|mh||||||1r9|2l7|o
+Windsor|h|||Roßmäßlerstraße 13|01139||26w|1lz|o
+Zur Henkerin|mh|||Altweixdorf 26|01108||2oj|2ae|o
+Zur Post|h|||Meißner Landstraße 125|01157||25d|18q|o
+Zur alten Säge|mh|||Dresdner Straße 107|01326||1oo|2sr|o
+ibis budget Dresden City|h|1||Wilsdruffer Straße 25|01067||1xl|1t8|o
+ibis-Hotel - Haus Bastei|h|||Prager Straße 5|01069||1vl|1t3|o
+ibis-Hotel - Haus Königstein|h|||Prager Straße 9|01069||1vt|1t7|o
+limehome Dresden Tannenstraße|mh|||Tannenstraße 5|01097||244|1xy|o
+mightyTwice Hotel Dresden|h|||Königsbrücker Straße 121a|01099||25g|1zi|o
+stayINN Dresden|ah|||Emerich-Ambros-Ufer 2|01159||1wi|1la|o
+Hochbehälter Ockerwitz|ch||4|Ockerwitzer Allee 14d|01156||1y9|12g|mo
+NUUMIS Apartment in Dresden|ap||4|Wetroer Straße 2|01324||20y|2mq|mo
+Ferienwohnung August|ap||2|Hauptstraße 7|01097||204|1vb|mo
+Ferienwohnung Canaletto|ap||2|Obergraben 15|01097||207|1v3|mo
+Ferienwohnung Clara im Barockviertel|ap||2|Heinrichstraße 3|01097||203|1v0|mo
+Ferienwohnung Friedrich|ap||2|Heinrichstraße 3|01097||203|1v1|mo
+Ferienwohnung Illgen|ap||2|Kirschauer Straße 6|01324||20f|2pc|mo
+Ferienwohnung Waldidyll|ap||2|Ullersdorfer Straße 31|01324||21q|2s2|mo
+b33 Gäste|ap||2|Böhmische Straße 33|01099||21j|1yn|mo
+pineapple apartments|ap||2|Weißenberger Straße 8|01324||211|2od|mo
+Gästewohnungen im Stadtzentrum Dresden|ap||1|Rähnitzgasse 7|01097||201|1uu|mo
+130|ch|||Tharandter Straße 130|||1py|1hl|mo
+4 Raum Wohnung mit Balkon|ap||||||230|1xd|mo
+Am Loschwitzhang|ch|||Veilchenweg 13|01326||1yf|2gk|mo
+Apartment Dresden Neustadt|ch|||Ahornstraße 11|01097||24d|1y1|mo
+Apartments Dresden|ap||||||1xp|2dq|mo
+Appartement touristique (nom non renseigné)|ap||||||1ux|1kb|mo
+Appartement touristique (nom non renseigné)|ap||||||1sd|1jn|mo
+Appartement touristique (nom non renseigné)|ap||||||20r|2n6|mo
+Appartement touristique (nom non renseigné)|ap||||||1wj|1j3|mo
+Appartement touristique (nom non renseigné)|ap||||||1q3|225|mo
+Appartement touristique (nom non renseigné)|ap|||Birkigter Hang 51|01189||1md|1fe|mo
+Ballet-Boutique Radicke|ap||||||1oc|230|mo
+Carolinga|ap|||Weißenberger Straße 21|01324||21m|2n6|mo
+Casacentral|ap|||Bergstraße 29|01069||1tb|1ru|mo
+Chalet (nom non renseigné)|ch|||Windbergstraße 13|01189||1of|1jq|mo
+Chalet (nom non renseigné)|ch|||Uhdestraße 7|01219||1ot|21z|mo
+Chalet (nom non renseigné)|ch|||Gebauerstraße 24|01189||1nn|1io|mo
+Chalet (nom non renseigné)|ch|||Hüttenweg 6|||1ne|1gk|mo
+Chalet (nom non renseigné)|ch|||Ölsaer Weg 11|01189||1nv|1ke|mo
+Chalet (nom non renseigné)|ch|||Pillnitzer Straße 50|01328||1xt|33i|mo
+City Cottage Dresden|ch|||Louisenstraße 11 HH|01099||22f|1x9|mo
+City-Ferienwohnungen-Dresden|ap|||Louisenstraße 11|01099||22d|1x7|mo
+DD Apartments|ap||||||2a6|1i2|mo
+DD-Rent / Dresden Apartment|ap||||||1wr|1hk|mo
+Der Gute Ton|ap|||Prießnitzstraße 61|01099||22t|20l|mo
+Dresden Tolkewitz|ch|||Rittershausstraße 8|01279||1sw|2gy|mo
+Dresden365|ap|||Johann-Meyer-Straße 13|01097||24a|1w3|mo
+Dresden365|ap|||Trachenberger Straße 26|01129||279|1rh|mo
+Dresdner Schatzkästchen|ap|||Behringstraße 32|||1xr|1my|mo
+Einkehr am Palmenhaus|ap||||||1mw|2vc|mo
+Elbinsel|ch||||||1ik|2uz|mo
+Elbinsel Apartments|ap|||Hedwigstraße 5|01097||21a|1tb|mo
+Elbinsel Apartments|ap|||Forststraße 15|01099||224|21b|mo
+Elbinsel Apartments|ap|||Bramschstraße 2|01159||1x4|1i1|mo
+Elbinsel Apartments|ap|||Reisewitzer Straße 29|01159||1v6|1k0|mo
+Elbinsel Apartments|ap|||Konkordienstraße 59|01127||24p|1pf|mo
+Elbinsel Apartments|ap|||Schrammsteinstraße 12|01309||1ts|27z|mo
+Elbinsel Apartments|ap|||Großenhainer Straße 159|01129||27s|1qh|mo
+Elbinsel Apartments|ap|||Maxim-Gorki-Straße 37|01127||284|1sr|mo
+Elbinsel Apartments|ap|||Unkersdorfer Straße 9|01157||1xd|1hi|mo
+FeWo Barth|ap|||Omsewitzer Höhe 60|01157||1zs|16k|mo
+FeWo Weißer Hirsch|ap|||Rißweg 48|01324||20i|2h8|mo
+FeWo Zur Eisdiele|ap|||Potschappler Straße 2|01189||1n5|1hw|mo
+Ferienhaus Dresden|ap|||Gompitzer Straße 21|01157||1xl|16s|mo
+Ferienhaus Landeskrone Wohnung 2|ap||||||1uq|18i|mo
+Ferienquartier Goethe 33|ch|||Goethestraße 33|01109||2hc|27i|mo
+Ferienwohnung|ap|||Warthaer Straße 82a|||200|199|mo
+Ferienwohnung "Zum Nixenteich"|ap||||||1tx|2z3|mo
+Ferienwohnung Altmarkt|ap|||Altmarkt 24|||1xe|1tr|mo
+Ferienwohnung Am Alaunplatz|ap|||Bischofsweg 40|||22y|1yv|mo
+Ferienwohnung Cunnersdorf|ap|||Gönnsdorfer Straße 12|01328||1vt|2wr|mo
+Ferienwohnung Doris Müller|ap||||||1s6|1un|mo
+Ferienwohnung Dresden|ap|||Kurt-Böhme-Straße 5|01257||1gf|2az|mo
+Ferienwohnung Dresden-Laubegast|ap|||Laubegaster Ufer 25|01279||1q3|2mn|mo
+Ferienwohnung DresdenBlick|ap|||Alpenstraße 2|01326||1z7|2ik|mo
+Ferienwohnung Dresdenblick|ap|||Alfred-Thiele-Straße 58|01159||1rv|1fs|mo
+Ferienwohnung Familie Backmann|ap|||Wilthener Straße 10|01324||1zw|2oa|mo
+Ferienwohnung Familie Dirk Voß|ap||||||1nn|1gb|mo
+Ferienwohnung Jagota|ap||||||29g|1n0|mo
+Ferienwohnung Klein-Elbien|ap|||Peter-Schmoll-Straße 11|01259||1mb|2r5|mo
+Ferienwohnung Marek|ap|||Rugestraße 2|01069||1t7|1ri|mo
+Ferienwohnung Meißner|ap|||Pastor-Roller-Straße 20|01108||2po|2cm|mo
+Ferienwohnung Pfund|ap||||||22g|221|mo
+Ferienwohnung Pillnitz|ap|||Meixstraße 15|01326||1na|2vt|mo
+Ferienwohnung Pollack|ap|||Zieglerstraße 10|01217||1op|1ul|mo
+Ferienwohnung Rudat|ap|||Tauernstraße 59|01279||1p3|2jb|mo
+Ferienwohnung Villa Reger|ap||||||1yf|2by|mo
+Ferienwohnung Zuschke|ap|||Bernard-Shaw-Straße 25|01259||1j4|2rd|mo
+Ferienwohnung am Ziegelmeisterhaus|ap|||August-Böckstiegel-Straße 7|01326||1le|2vm|mo
+Ferienwohnung am Zwinger|ap|||Wallstraße 9|01067||1xa|1t2|mo
+Ferienwohnungen Dresden Neustadt|ap|||Rothenburger Straße 18|01099||21e|1y7|mo
+Ferienwohnungen Pokoj|ap|||Kottmarstraße 7|01326||1z1|2jq|mo
+Ferienwohnungen Vogt|ap||||||1wf|2cw|mo
+Ferienzimmer|ap||||||1x8|297|mo
+Fewo Meixgrund|ap||||||1nb|2vp|mo
+Gaartz|ap|||Am Kirchberg 4|01157||22n|1c1|mo
+Gästezimmer|ap|||Arno-Lade-Straße 9|01127||25i|1op|mo
+Gästezimmer Charlotte|ap||||||1zz|2oe|mo
+Haus Freiheit|ap||||||1y6|17s|mo
+Historisches Bürgerhaus Dresden|ap|||Salzgasse 8|01067||1xw|1vq|mo
+Holger's Ferienwohnung|ap|||Nordstraße 32|01099||232|20q|mo
+Kaitzbach-Idylle|ch||||||1no|1qz|mo
+Kleine Stadtoase|ap|||Chemnitzer Straße 89|01187||1sd|1mg|mo
+Kunsthof Koehler|ch|||Pillnitzer Landstraße 93|01326||1v3|2ik|mo
+Landhaus|ch||||||1mj|2u6|mo
+Limehome|ap|||Antonstraße 5|||21d|1vv|mo
+Linie 8|ap||||||2g5|1ut|mo
+Little Suite Apartments|ap||||||21z|2mh|mo
+Maison d'hôtes (nom non renseigné)|mh|||Leipziger Straße 207|01139||27j|1kr|mo
+Monteursunterkunft Central|ap|||Roquettestraße 42|01157||20o|1dh|mo
+Pension Nordlicht|ap|||Großenhainer Straße 181|01129||28m|1pq|mo
+Pillnitzer Elbhang|ap||||||1nh|2u0|mo
+Schmidt|ch|||Heinrich-Mann-Straße 14|01156||27m|118|mo
+Schweizerhaus Dresden|ap||||||203|2kk|mo
+Stadtflitzerbude|ch|||Konkordienstraße 2|01127||24i|1rq|mo
+Trompeterhaus|ch||||||1mb|2tv|mo
+Villa Haniel|ch|||Leubnitzer Straße 7|01069||1ul|1pg|mo
+Villa Lindemann|ap||||||21n|229|mo
+Villa Pauline|ap||||||1wc|2cu|mo
+Villa Runckelstein|ch|||Uhlandstraße 48|01069||1se|1tr|mo
+Villa am Schillerplatz|ap||||||1xn|2c1|mo
+Wasserwerk Trachau|ch|||Aachener Straße 31|01129||2a2|1mp|mo
+Weinbergsfreunde - Stiegenstübchen|ap|||Weinbergsweg 22|01326||1kc|31z|mo
+Weinbergsfreunde Ferienwohnung am Weinberg|ap|||Weinbergsweg 22|01326||1kb|320|mo
+Weinbergshaus|ch|||Josef-Hegenbarth-Weg 18|01326||1wt|2i6|mo
+Wächterhaus|ch||||||1me|2tz|mo
+Zimmer & Ferienwohnung Familie Griesch|ap|||Bautzner Landstraße 84|01324||20t|2lh|mo

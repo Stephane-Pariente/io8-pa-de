@@ -1,0 +1,5 @@
+@de_zimmernobrottweil|48.0|8.4|de|Zimmern ob Rottweil
+Arche Noah|mh|||Am Dorfplatz 5|78658||1al|1hf|o
+Linde-Post|h||||||14n|16h|o
+Motel Q|mo||||||1b6|1cx|o
+Seminarhaus Eulenspiegel|ch|||Bergstraße 41-43|78658||19u|z2|mo

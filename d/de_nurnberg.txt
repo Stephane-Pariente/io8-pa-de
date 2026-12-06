@@ -1,0 +1,203 @@
+@de_nurnberg|49.2|10.9|de|Nürnberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Scandic Nürnberg Central|h||311|Frauentorgraben 11|90443||1wg|1di|o
+DERAG Living Hotel Nürnberg|h|4|284|Obere Kanalstraße 11|90429||1x2|183|o
+NH Collection Nürnberg City|h||244|Bahnhofstraße 19|90402||1wq|1g1|o
+Premier Inn Nürnberg City Opernhaus|h||241|Frauentorgraben 53|90443||1wj|1ba|o
+Leonardo Royal|h||238|Bahnhofsplatz 3|90402||1wn|1f4|o
+the niu Leo|h||209|Am Leonhardspark 6|90439||1vf|17e|o
+Motel One Nürnberg-Plärrer|h||201|Steinbühler Straße 13|90443||1w5|1az|o
+Carlton|h|5|168|Eilgutstraße 15|90443||1w8|1dh|o
+Seminaris Nuremberg Hotel|h|4|152|Valznerweiherstraße 200|90480||1td|1sg|o
+NOVINA HOTEL Wöhrdersee|h|4|148|Dürrenhofstraße 8|90402||1x8|1ip|o
+B&B Hotel Nürnberg-West|h||141|Am Leonhardspark 3|90439||1vm|17k|o
+B&B Hotel Nürnberg-Hbf|h||135|Marienstraße 10|90402||1x3|1fm|o
+Premier Inn|h||124|Bahnhofstraße 14|90402||1wm|1fv|o
+Karl August|h|4|120|Augustinerhof 1|90403||1yh|1ct|o
+A&O Hostel|h||116|Bahnhofstraße 13-15|90402||1wq|1fp|o
+Dürer-Hotel|h|4|102|Neutormauer 32|90403||1ze|1c6|o
+Hampton by Hilton Nuremberg City Centre|h|3|80|Bahnhofstraße 16|90402||1wm|1fz|o
+Hotel am Jakobsmarkt|h||66|Schottengasse 5|90402||1wz|1bb|o
+Silberhorn|h||65|Fischbacher Hauptstraße 108-112|90475||1op|277|o
+Melter|h||53|Königstraße 41|90402||1xd|1dt|o
+Hotel Advantage|h|3|49|Dallingerstraße 5|90459||1v6|1gc|o
+art & business Hotel|h||49|Gleißbühlstraße 15|90402||1wz|1f6|o
+N9 Hotels|h||32|Färberstraße 45|90402||1wt|1bt|o
+Pension Nova|mh||24|Sielstraße 4|90429||1yc|15o|o
+Schlötzer|h||23|Loher Hauptstraße 118|90427||281|1bv|o
+Hotel Hauser|h|3|21|Unschlittplatz 7|90403||1y8|1bw|o
+San Remo|h|3|20|Eibacher Hauptstraße 85|90451||1jr|120|o
+Avenue Altenfurt|h||9|Habsburgerstraße 12|90475||1lu|22o|o
+24Seven Hotel|mo|||Am Birnbaum 36|90449||1q9|v2|o
+A1 Hostel|ah||||||1ni|1o3|o
+ARVENA MESSE GmbH & Co. KG Hotel an der NürnbergMesse|h|3||Bertolt-Brecht-Straße 2|90471|||||1
+ARVENA PARK Das Hotel am Franken-Center, Schlag GmbH|h|4||Görlitzer Str. 51|90473|||||1
+Adina Apartment Hotel Nuremberg|h|||Dr.-Kurt-Schumacher-Straße 1|90402||1x8|1c6|o
+Agneshof|h|3||Agnesgasse 10|90403||1z6|1cj|o
+Akropolis Restaurant und Hotel|h|||Herriedener Straße 38|90449||1p4|ye|o
+Albergo Business Residence|h|4||Ottostraße 7|90402||1x1|1ax|o
+Alpha Hotel|h|||Ziegelsteinstraße 197|90411||284|1l1|o
+Aparthotel by dasPaul|h|||Adlerstraße 28|90403||1y0|1cp|o
+Apartments House|mh||||||1ts|1o8|o
+Apartments Thommen|mh||||||1vk|1fp|o
+Arotel|h|||Eibacher Hauptstraße 135|90451||1ho|133|o
+Art-Hotel City|h|||Bauerngasse 32|90443||1w1|18i|o
+Arvena Messe|h|||Bertolt-Brecht-Straße 2|90471||1nz|1pm|o
+Arvena Park|h|4||Görlitzer Straße 51|90473||1jo|1ty|o
+B&B Hotel Nürnberg-City|h|||Frauentorgraben 37|90443||1wk|1c7|o
+B&B Hotel Nürnberg-Plärrer|h|||Steinbühler Straße 30|90443||1w4|1at|o
+Bardolino|h|||Humboldtstraße 5|90443||1tu|1as|o
+Behringers City Hotel|h|3||Äußere Sulzbacher Straße 1|90489||208|1kl|o
+Best Western Hotel Nürnberg|h|||Allersberger Straße 34|90461||1vp|1fs|o
+Best Western Nürnberg City West|h|3||Regerstraße 6|90429||1zw|11n|o
+Burgbräustübl|h|||Jagdstraße 1|90419||20g|1bu|o
+Burghotel|h|||Lammsgasse 3|90403||1z2|1cb|o
+Burghotel Stammhaus|h|||Schildgasse 14|90403||1zh|1dt|o
+Caritas-Pirckheimer-Haus|h|||Königstraße 64|90402|||||1
+Central|h|||Augustinerstraße 2|90403||1yq|1cs|o
+Central Hotel|h|||Comeniusstraße 1|90459||1vl|1en|o
+Centro Hotel Nürnberg|h|||Bucher Straße 125|90419||22d|1ar|o
+City Hostel|ah|||Klaragasse 12|90402||1x4|1dk|o
+City Hostel Nürnberg Fürth Erlangen|h||||||22j|vv|o
+City Rooms|mh|||Galgenhofstraße 58|90459||1vi|1g2|o
+Continental|h|||Luitpoldstraße 14|90402||1wy|1dn|o
+Creativ Park Hotel|h|||Regensburger Straße 334|90480||1sf|1rz|o
+Cristal|h|||Willibaldstraße 5 - 7|90491||22b|1jf|o
+Das Falk Apartmenthaus|mh|||Wilhelminenstraße 6|90461||1ug|1h2|o
+Design Hotel Vosteen|h|||Lindenaststraße 12|90409||207|1g5|o
+Deutscher Kaiser|h|||Königstraße 55|90402||1x8|1dy|o
+Drei Raben|h|4||Königstraße 63|90402||1x4|1e2|o
+Easy Entry Hotel|h|||Bierweg 71|90411||28h|1nk|o
+Eibacher Hof|h||||||1m1|11e|o
+Eythstraße 13|mh|||Eythstraße 13|90441||1r9|134|o
+Five Reasons|ah|||Frauentormauer 42|90402||1wr|1ce|o
+Franconia City Hotel|h|||Zirkelschmiedsgasse 12|90402||1x3|1be|o
+Frankenhof|h|||Luitpoldstraße 8|90402||1wz|1dv|o
+Garden Hotel|h|3||Vordere Ledergasse 12|90403||1xt|1bl|o
+Gasthof Pillhofer|h|||Königstraße 78|90402||1wv|1e9|o
+Gerhard|h|||Pillenreuther Straße 144|90459||1s9|1fr|o
+Gideon|h|||Königstraße 45|90402||1xc|1dw|o
+Grüner Baum|h|||Venatoriusstraße 7|90455||171|1jw|o
+Grüner Baum|mh|||Brunner Hauptstraße 10|90475||1th|2pn|o
+Gästehaus Palmengarten|mh||||||1m2|19w|o
+H+ Hotel Nürnberg|h|||Oelser Straße 2|90475||1lq|20y|o
+Holiday Inn|h|4||Engelhardsgasse 12|90402||1wz|1b0|o
+Hotel Am Hafen|h|||Ilzstraße 91|90451||1lq|18e|o
+Hotel Astoria|h|||Weidenkellerstraße 4|90443||1wf|1c6|o
+Hotel Avenue|h|||Josephsplatz 10|90403||1xx|1c6|o
+Hotel Burgschmiet|h|||Burgschmietstraße 8|90419||1zn|1bp|o
+Hotel Central Hbf|h|||Comeniusstraße 1|90459||1vl|1eo|o
+Hotel Daucher|h|||Habsburgerstraße 9|90475||1lw|22s|o
+Hotel Elch|h|||Irrerstraße 9|90403||1yz|1c5|o
+Hotel Elisei|h|||Mathildenstraße 13|90489||20d|1jo|o
+Hotel Erlenstegen|h|||Äußere Sulzbacher Straße 157|90491||221|1q3|o
+Hotel Fackelmann|h|||Essenweinstraße 10|90443||1wd|1bw|o
+Hotel Five|h|||Obstmarkt 5|90403||1ys|1dj|o
+Hotel Grasser|h|||Kemptener Straße 74|90455||19s|1cu|o
+Hotel Keiml|h|||Luitpoldstraße 7|90402||1ww|1dv|o
+Hotel Kennedy|h|||Leyher Straße 52|90431||1xn|zv|o
+Hotel Klughardt|h|||Tauroggenstraße 40|90491||20u|1lu|o
+Hotel Kreuzeck|h|||Schnepfenreuther Weg 1|90425||24w|18y|o
+Hotel Käferstein|h|||Reutleser Straße 67|90427||2kr|ye|o
+Hotel Langwasser|h|||Thomas-Mann-Straße 71|90471||1nr|1u5|o
+Hotel Nürnberg City Center by Leonardo Hotels|h|3||Eilgutstraße 8|90443||1w6|1dt|o
+Hotel Prinzregent|h|3||Prinzregentenufer 11|90489||1y4|1gf||1
+Hotel Restaurant Petzengarten|h|||Wilhelm-Spaeth-Straße 47|90461||1uw|1j5|o
+Hotel Rottner|h|||Winterstraße 17|90431||1th|xk|o
+Hotel Schindlerhof|h|||Steinacher Straße 6-10|90427||2fx|yc|o
+Hotel Westend|h|||Karl-Martell-Straße 42-44|90431||1za|vu|o
+Höfler|mh|||Reutleser Straße 61|90427||2km|y3|o
+INVITE Hotel an der Kaiserburg|h|||Kaulbachstraße 1|90408||20i|1d8|o
+IWM Immobilien Pension|mh|||Sprottauer Straße 31|90475||1nq|21y|o
+Ibis Budget|h|||Ulmenstraße 52b|90443||1ro|1c8|o
+Ibis Nürnberg City am Plärrer|h|||Steinbühler Straße 2|90443||1wk|1al|o
+Invite|h|||Landgrabenstraße 25|90443||1un|1a6|o
+Jugend-Hotel Nürnberg|h|||Rathsbergstraße 300|90411||2bm|1k6|o
+Jugendherberge Nürnberg|ah|||Burg 2|90403||1zq|1df|o
+Jura Hotel|h|||Am Nordwestbahnhof 8|90425||226|132|o
+Jägerheim|h|||Valznerweiherstraße 75|90480||1ul|1r9|o
+Kolpinghaus|ah|||Kolpinggasse 23 - 27|90402||1wu|1c9|o
+La Pergola|h|||Reichelsdorfer Hauptstraße 175|90453||1dn|zy|o
+Lacin Hotel|h|3||Eisenstraße 30|90441||1t2|14e|o
+Landgasthof Hotel Gentner|h|4||Bregenzer Straße 31|90475||1im|246||1
+Landgasthof Hotel Grüner Baum GbR|h|||Obere Dorfstraße 21|90427||2gr|15t|o
+Le Méridien Grand Hotel Nürnberg|h|||Bahnhofstraße 1-3|90402||1wu|1es|o
+Leonardo|h|||Zufuhrstraße 22|90443||1w2|1ah|o
+Lichtenhof|h|||Pillenreuther Straße 150|90459||1s5|1fq|o
+Lindengarten|mh|||Hans-Fellner-Straße 1|90427||2iv|vm|o
+Lorenz Apartments|mh|||Pfannenschmiedsgasse 4 - 6|90402||1xk|1dc|o
+Luga|h|||Gabelsbergerstraße 49|90459||1tg|1ea|o
+Mercure Congress Hotel|h|||Münchener Straße 283|90471||1q8|1lh|o
+Mitwohnzentrale Franken|mh|||Königstraße 25|90402||1xk|1dn|o
+Motel One Nürnberg-City|h|||Bahnhofstraße 18|90402||1wm|1g8|o
+Mövenpick Hotel Nürnberg Airport|h|4||Flughafenstraße 100|90411||29g|1dz|o
+No Shoes|h|||Nonnengasse 8 - 10|90402||1xu|1e4|o
+Novina Hotel Tillypark|h|||Wallensteinstraße 71|90431||1u0|10w|o
+Novina-Hotel Südwestpark|h|||Südwestpark 5|90449||1rk|x7|o
+Novotel|h|4||Münchener Straße 340|90471||1mt|1mz|o
+Novotel Nürnberg Centre Ville|h|||Bahnhofstraße 12|90402||1wl|1fm|o
+Number One|h|||Münchener Straße 342|90471||1mn|1n3|o
+Nürnberger Trichter|h|||Löwenberger Straße 147|90475||1mx|23o|o
+Otto-Felix-Kanitz-Haus|ah|||Adolf-Braun-Straße 42|90429||21h|ys|o
+Paradies|h|||Hans-Bunte-Straße 11|90431||1xa|12j|o
+Park Inn by Radisson Nürnberg|h|||Sandstraße 2-8|90443||1wg|1ax|o
+Park Plaza Hotels|h|||Bahnhofstraße 5|90402||1wt|1ex|o
+Park-Hotel Laufamholz|h|3||Brandstraße 64|90482||219|210|o
+Pension Bauer Nürnberg|mh|||Friesenstraße 3|90441||1ro|147|o
+Pension Bukarest|mh||||||1zk|ub|o
+Pension Döppert|mh||||||2fb|10o|o
+Pension Globus|mh||||||1yy|wk|o
+Pension Lacin|mh||||||1z8|ui|o
+Pension Marga|mh||||||1vu|18p|o
+Pension Muggenhof|mh|||Sigmundstraße 41|90431||1zl|x1|o
+Pension Peter Henlein|mh||||||1uz|1br|o
+Pension Sofia|mh|||Holzschuherstraße 27|90439||1w4|15p|o
+Pension im Bett|h|||Höfener Straße 87|90431||1zm|up|o
+Pfälzer Hof|h|||Am Gräslein 10|90402||1x0|1cc|o
+Postkutsche|h|||Fischbacher Hauptstraße 109|90475||1os|26x|o
+Premier Inn Nürnberg City Nordost|h|||Leipziger Platz 22|90491||23v|1kn|o
+Probst|h|||Luitpoldstraße 9|90402||1ww|1dt|o
+Ramada Nürnberg Parkhotel|h|||Münchener Straße 25|90478||1tq|1ki|o
+Reichenhaller Hof|mh|||Ottostraße 31|90402||1wy|1am|o
+Restaurant & Hotel Zirbelstube|h|||Friedrich-Overbeck-Straße 1|90455||1c3|1ja|o
+Ringhotel Loew's Merkur|h|||Pillenreuther Straße 1|90459||1vn|1ec|o
+Rinno|mh||||||1wd|15c|o
+SORAT Hotel Saxx|h|||Hauptmarkt 17|90403||1yn|1d1|o
+Sandkorn|h||||||1xv|1bu|o
+Sebo|mh||||||1zc|ub|o
+Smile Hotel|h|||Zufuhrstraße 4|90443||1wh|1af|o
+St. Peter|h|||Harsdörfferstraße 30|90478||1vf|1ie|o
+Steichele|h|||Knorrstraße 2-8|90402||1xa|1bh|o
+Stern|h||||||20p|ww|o
+The Cloud One Nürnberg|h|||Bahnhofsplatz 1|90402||1wl|1ew|o
+Tokus|h||||||1wm|1jt|o
+Vater Jahn|h|||Jahnstraße 13|90443||1vg|1cm|o
+Victoria|h|4||Königstraße 80|90402||1wt|1e9|o
+White Pearl Hostel|ah|||Bergstraße 17|||1zd|1cn|o
+Zur Friedenslinde|h|||Mögeldorfer Hauptstraße 63|90482||20j|1sb|o
+Zur Hammerschmiede|mh|||Laufamholzstraße 300|90482||22o|22f|o
+Zur alten Tenne|mh|||Untere Dorfstraße 40|90427||2hf|14z|o
+apart N|mh|||Winklerstraße 15|90403||1yl|1cu|o
+bfw Hotel Nürnberg|h|||Schleswiger Straße 101|90427||24a|15g|o
+das PAUL|h|||Kaiserstraße 22|90403||1y4|1cr|o
+eco smart apartments|mh|||Breitscheidstraße 60|90459||1v9|1g8|o
+espressotel|h|||Schumannstraße 16|90429||1zs|123|o
+ibis Hotel Nürnberg Hauptbahnhof|h|2||Königstorgraben 9|90402||1x2|1eu|o
+ibis-Hotel Altstadt|h|2||Königstraße 74|90402||1wx|1e6|o
+marienbad|h|||Eilgutstraße 5|90443||1wa|1dv|o
+myHOME by Lehrieder|h||||||1zg|vd|o
+stattotel|mh|||Neue Gasse 4|90403||1yj|1ea|o
+stay stay|ah|||Laufamholzstraße 216c|90482||227|200|o
+Eco Smart Apartments Nürnberg Süd|ap||33|Hinterhofstraße 9|90451||1jz|12b|mo
+Brunnen Apartments|ap||4|Brunnengasse 42|90402||1xl|1cd|mo
+Appartement touristique (nom non renseigné)|ap||2|Salzbrunner Straße 11|90473||1la|1ty|mo
+quartier26|ap||1|Knogstraße|90475||1ue|2q6|mo
+Apartment Altenfurt II|ap|||Wichernstraße 23|90475||1ma|223|mo
+Appartement touristique (nom non renseigné)|ap|||Hochstraße 24|90429||1yg|18y|mo
+City Apartment am Hauptbahnhof|ap|||Aufseßplatz 4|90459||1v6|1dq|mo
+Ferienwohnung Gumann|ap|||Gerngrosstraße 38|90409||23d|1i4|mo
+Hôtel (nom non renseigné)|h||||||1wd|1c5|mo
+Limehome|ap|||Celtisplatz 6|90459||1vn|1e3|mo
+Nürnberg-Apart|ap|3||Otto-Lilienthal-Straße 53|90411||27h|1j8|mo
+Stadthaus am See|ap||||||1yt|1mc|mo
+ZEST Pension|ap|||Lenkersheimer Straße 16a|90431||1ww|w8|mo

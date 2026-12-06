@@ -1,0 +1,281 @@
+@de_braunlage|51.5|10.4|de|Braunlage
+DJH Jugendherberge Braunlage|ah||28|von-Langen-Straße 28|38700||1pu|1it|o
+Haus Dümling|h||24|Obere Bergstraße 9|38700||1s3|1o1|o
+Braunlage Lodge|h||13|Kleine Bergstraße 6|38700||1rp|1o4|o
+Hotel-Pension Elisabeth-Ilse|mh||11|Ramsenweg 5|38700||1r5|1oe|o
+Berghotel Hohegeiß|h||10|Hubertusstraße 2|38700||18y|22u|o
+Pension "Haus Ingrid"|mh||9|Kirchstraße 36|38700||1ac|22g|o
+Pension Haus am Wald|mh||5|Dr.-Vogeler-Straße 30|38700||1r1|1kc|o
+Ahorn Harz Hotel Braunlage|h|||Am Pfaffenstieg 1|38700||1t4|1mx|o
+Am Paulsberg|mh|||Schützenstraße 7|38700||1ov|1mp|o
+Andreashütte|ah|||Matthias-Schmidt-Berg 7|37444||1kq|y8|o
+Bahnis Hütte|ah|||Braunlager Straße 8|37444||1o1|z6|o
+Berghotel Glockenberg|h|||Am Glockenberg 18|37444||1lm|w5|o
+Bremer Schlüssel|h|||Robert-Roloff-Straße 11|38700||1qc|1ma|o
+Brunnenbach|h|3||Brunnenbachsweg 1|38700||1o1|1o2|o
+Carlsruh - Hotel Garni|h|3||Waldweg 1|38700||1sf|1m5|o
+Dein Hotel|h|||Harzburger Straße 16|38700||1sj|1me|o
+Der Berghof|mh|||Ramsenweg 2B|38700||1qz|1oo|o
+Echtzeit|h|||Elbingeröder Straße 4|||1rf|1mw|o
+Eichsfelder Hütte|ah||||||1py|100|o
+Erholungswerk PPT e.V.|mh||||||1s4|1nv|o
+Fernblick|mh|||St.-Andreas-Weg 3|37444||1oc|w3|o
+Gebhardt|mh|||Bismarckstraße 6|38700||1rs|1lw|o
+Gästehaus Altes Forsthaus Braunlage|mh|||Harzburger Straße 8|38700||1rv|1mm|o
+Hapimag-Resort Braunlage|h|||Herzog-Wilhelm-Straße 2|38700||1qa|1n9|o
+Harz Hotel Altes Forsthaus Braunlage|h|||Harzburger Straße 7|38700||1rq|1mk|o
+Harz-BnB Werkmeister|mh|3|||||1mf|y1|o
+Harzheimat|mh|3||Waldweg 4|38700||1sk|1lx|o
+Hasselhof|h|3||Schützenstraße 6|38700||1op|1mq|o
+Haus Alte|mh||||||1lw|v0|o
+Haus Annette|mh|||Lederhecke 5A|38700||1py|1mf|o
+Haus Cornelia|mh|||Harzburger Straße 26A|38700||1sh|1mq|o
+Haus Fernblick|mh|||Herzog-Johann-Albrecht-Straße 27|38700||1s4|1m6|o
+Haus Gottlieb|mh|||Lauterberger Straße 43A|38700||1p6|1kc|o
+Haus Hampel|mh|||Harzburger Straße 17A|38700||1so|1m8|o
+Haus Heine|mh|||Waldweg 5|38700||1sk|1m3|o
+Haus Sonnenhof|h|||Herzog-Johann-Albrecht-Straße 50|38700||1s1|1l5|o
+Haus Thale|h|||Herzog-Johann-Albrecht-Straße 35|38700||1sc|1m3|o
+Haus Waldfrieden|mh|||Bismarckstraße 3|38700||1rp|1m6|o
+Haus Wiemann|mh|||Lauterberger Straße 13|38700||1pn|1ly|o
+Hochmoorbaude|ah|||Oderbrück Nord 8|37444||256|17c|o
+Hostel Braunlage|h|||Harzburger Straße 22A|38700||1sp|1me|o
+Hotel & Café Panorama|h||||||1rr|1kd|o
+Hotel Achtermann|h|||Lauterberger Straße 2|38700||1ps|1mu|o
+Hotel Angelo|h|||An der Skiwiese 12|37444||1nz|wb|o
+Hotel Bergkranz|h|||Lederhecke 5|38700||1pv|1mj|o
+Hotel Berliner Hof|h|||Elbingeröder Straße 12|38700||1rh|1nd|o
+Hotel Braunlage|h|||Marktstraße 7|38700||1qy|1my|o
+Hotel Brockenblick|h|||Wilhelm-Raabe-Straße 1|38700||1b1|22a|o
+Hotel Garni Am Hochwald|h|||Am Jermerstein 4|38700||1sg|1lc|o
+Hotel Harzidyll|h|||Bodestraße 4|38700||1pi|1n5|o
+Hotel Hecker|h|||Kleine Bergstraße 4|38700||1rw|1o9|o
+Hotel Landhaus Foresta|h|||Am Jermerstein 1|38700||1sl|1lk|o
+Hotel Paidion|h|3||Bahnhofstraße 12|38700||1pv|1my|o
+Hotel Pension Flamm|mh|||Arnikagrund 28|38700||1p9|1j8|o
+Hotel Pension Kilian|ch|||Am Schultal 6|38700||1qp|1lu|o
+Hotel Pension Schönberg|h|||Am Jermerstein 3|38700||1sj|1le|o
+Hotel Rehberg|h|3||Clausthaler Straße 4|37444||1o4|yi|o
+Hotel Rosenhof|h|3||Herzog-Johann-Albrecht-Straße 41|38700||1sj|1lp|o
+Hotel Rust|h|||Am Brande 5|38700||17y|20c|o
+Hotel Schneiderhof|h|||Bohlweg 2|38700||18i|224|o
+Hotel Teutonia|h|||Ramsenweg 4|38700||1r3|1og|o
+Hotel Viktoria - Bachhaus|h|||Fritz-Herzberg-Weg 1|38700||1qk|1mz|o
+Hotel Viktoria / Hotel-Restaurant-Bar|h|||Herzog-Wilhelm-Straße 10|38700||1qm|1mp|o
+Hotel Wappenhof|h|||Ramsenweg 3|38700||1r1|1oj|o
+Hotel-Pension Jagdhütte|mh|||Am Gesehr 5|37444||1o5|yr|o
+Internationales Haus Sonnenberg|ah||||||1se|yq|o
+Jangstel Inn|ah||||||1py|yq|o
+Jugendherberge Braunlage|ah|||von-Langen-Straße 28|38700||1ps|1is|o
+Kleines Berghaus|mh|3||von-Langen-Straße 6|38700||1qk|1ls|o
+Landhaus Fischer|mh|||Hangweg 1|37444||1nk|uy|o
+Landhaus Irmgard|mh||||||1rb|1ot|o
+Malepartushütte|ah|||Oderbrück Nord 9|37444||25a|17e|o
+Memory|h|||Hüttebergstraße 3|38700||1ri|1np|o
+Mona Lisa|mh|||Elbingeröder Straße 34|38700||1re|1ob|o
+Nationalpark-Jugendwaldheim Brunnenbachsmühle|ah|||Brunnenbachsmühle 1|38700||1jj|1p1|o
+Naturfreundehaus St. Andreasberg|ah||||||1pw|zm|o
+Oma Ida: Bed & Breakfast|h|||Kolliestraße 2|38700||1py|1n3|o
+Panoramic mit Hallenbad und Sauna|h|||Am Kurpark 3|38700||1ae|1z8|o
+Peiner Hütte|ah|||Oderbrück Nord 7|37444||25a|179|o
+Pension Alfa|mh|||St.-Andreas-Weg 1|37444||1o6|w9|o
+Pension Meyer|mh|||Harzburger Straße|38700||1s2|1mj|o
+Pension Neufang|mh|||Neufang 1|37444||1ng|vk|o
+Pension Parkblick|mh|3||Elbingeröder Straße 13|38700||1rd|1ne|o
+Rodelhaus|mh|||1|38700||1w4|1nx|o
+Schulland- und Jugendheim Haus Berlin|mh|||Am Gretchenkopf 27|38700||1ba|20e|o
+Schwalbennest|mh|||Zum Schwalbenherd 1|37444||1lx|vl|o
+Silbertanne|h|||Lange Straße 31|38700||18n|22f|o
+Skandinavia|h|3||Sudetenlandweg 2|37444||1om|x3|o
+Sonneneck|h|4||Hindenburgstraße 24|38700||19x|214|o
+The Hearts Hotel|h||||||1sb|1kn|o
+Ulrichshof|mh|||Oberförster-Ulrichs-Straße 16|38700||1sb|1lo|o
+Vier Jahreszeiten Hotel Garni|ch|||Quellenweg 3|37444||1ob|we|o
+Villa Brockenhexe|mh|||Tanner Straße 25|38700||1o0|1oi|o
+Villa Sonnenschein|mh|||Harzburger Straße 14|38700||1sb|1mi|o
+Villa Tannerhof|h|||Tanner Straße 23|38700||1o2|1oe|o
+Wagner|h|||Am Brunnen|38700||1rc|1mg|o
+Waidmannsheil|mh|||Obere Bergstraße 8|38700||1s3|1o6|o
+Waldhaus Oderbrück|ah|||Oderbrück Nord 4|37444||254|16v|o
+Waldhaus Wolfsbachmühle|h|||1|38700||192|1yt|o
+Waldhotel Achtermannstor|h|||Königskrug 14|38700||1wz|1co|o
+Wanderhütte Oderbrück|ah|||Oderbrück Nord 4a|37444||252|16w|o
+Zur Erholung|h|||Lauterberger Straße 10|38700||1pm|1m8|o
+bla bla Diner & Bar|h|||Harzburger Straße 16|38700||1sj|1me|o
+relexa Hotel Harz-Wald Braunlage|h|4||Karl-Röhrig-Straße 5A|38700||1tp|1mp|o
+Sonne, Harz und Sterne|ch||5|Hubertusstraße 21|38700||18l|22n|mo
+Harz Braunlage Familienapartments|ap||4|Am Kurpark 3|38700||1ah|1z4|mo
+Ferienwohnung Cosy Life|ap||2|Sudetenlandweg 7|37444||1ot|wt|mo
+Ferienwohnung Hexenstube im Panoramic Hohegeiß|ap||2|Am Kurpark 3|38700||1aa|1zc|mo
+Ferienwohnung Sagenstube im Panoramic Hohegeiß|ap||2|Am Kurpark 3|38700||1ab|1zc|mo
+4a|ch||||||19c|24p|mo
+4b|ch||||||19c|24n|mo
+4c|ch||||||19b|24l|mo
+Ahornblick|ch|3||Neue Heimat 3|38700||1ox|1jq|mo
+Albrecht|ch|3||Hilfe-Gottes-Teich-Weg 1|37444||1n5|wf|mo
+Altes Forsthaus Königskrug|ap||||||1wf|1ce|mo
+An der Quelle|ch|||Quellenweg 5|37444||1od|wb|mo
+Apartment 475|ch|||Am Kurpark 3|38700||1ad|1z2|mo
+Appartement touristique (nom non renseigné)|ap|||Tanner Straße 19a|38700||1o5|1o7|mo
+Appartement touristique (nom non renseigné)|ap|||Braunlager Straße 11|37444||1o5|zf|mo
+Appartementhaus Vierjahreszeiten I|ch||||||1qh|1mn|mo
+Appartementhaus Vierjahreszeiten II|ch|||Herzog-Wilhelm-Straße 36|38700||1qh|1mj|mo
+Appartmentresidenz Rust|ap||||||180|20s|mo
+Balzereit's|ch||||||1me|wl|mo
+Berghof Arnika|ch|||Auf der Höhe 34|37444||1me|tr|mo
+Bergtraum|ch|||Elbingeröder Straße 23|38700||1r9|1nv|mo
+Bergwelt|ch|||Herzog-Wilhelm-Straße 29|38700||1qv|1m6|mo
+Blockhaus|ch|||Am Jermerstein 8|38700||1si|1l5|mo
+Blockhäuser Harzblick|ch||||||19c|24s|mo
+Bock|ch|3|||||1md|w2|mo
+Carlsruh II|ch|3||Herzog-Johann-Albrecht-Straße 25|38700||1s2|1m6|mo
+Chalet (nom non renseigné)|ch|||Lauterberger Straße 58|38700||1ox|1kf|mo
+Chalet (nom non renseigné)|ch|||Arnikagrund 16|38700||1pb|1j2|mo
+Chalet (nom non renseigné)|ch|||Anemonenweg 8|38700||1ox|1j5|mo
+Chalet (nom non renseigné)|ch|||Schlesierweg 13|38700||1o1|1p7|mo
+Chalet (nom non renseigné)|ch|4||Am Gesehr 4b|37444||1o2|yp|mo
+Chalet (nom non renseigné)|ch|3||Promenade 1|37444||1n1|xp|mo
+Chalet (nom non renseigné)|ch|4||Neufang 2|37444||1nd|vb|mo
+Chalet (nom non renseigné)|ch|||Joachimsthaler Weg 3|37444||1og|wp|mo
+Chalet (nom non renseigné)|ch|||Promenade 13|37444||1mr|xb|mo
+Chalet (nom non renseigné)|ch|4||Herrenstraße 3|37444||1m9|wq|mo
+Chalet (nom non renseigné)|ch|4||Erzwäsche 3b|37444||1ml|vt|mo
+Chalet (nom non renseigné)|ch|||Glückauf-Weg 18|37444||1mi|y4|mo
+Chalet (nom non renseigné)|ch|||Marktstraße 6A|38700||1qw|1mw|mo
+Chalet (nom non renseigné)|ch|3||Wäschegrund 6|37444||1mf|ys|mo
+Chalet (nom non renseigné)|ch||||||1vb|1e8|mo
+Chalet (nom non renseigné)|ch||||||1o3|zh|mo
+Chalet (nom non renseigné)|ch||||||1rl|1ne|mo
+Chalet Residences Auberge|ap|||Herzog-Johann-Albrecht-Straße 46|38700||1s8|1l9|mo
+Chalet an der Bode|ch|||Marktstraße 12|38700||1rb|1n2|mo
+De Hollander Braunlage|ap|||Waldweg 3|38700||1sj|1m4|mo
+Der Buchenhof|ap|||Unter den Buchen 10|38700||1sp|1l3|mo
+Die Blockhütte|ch|||Arnikagrund 33|38700||1p5|1j5|mo
+Fam. Müller|ch|||Herzog-Johann-Albrecht-Straße 23|38700||1s1|1m6|mo
+Feriendomizil Tannenhof|ch|||Karl-Röhrig-Straße 6|38700||1to|1mf|mo
+Feriendomizil Tippe|ch|4||Birkenweg 15|38700||1qh|1k0|mo
+Ferienhaus Abraxas|ch|4||Herzog-Johann-Albrecht-Straße 9|38700||1re|1lz|mo
+Ferienhaus Andreasberg|ch|||Sperrental 2|37444||1n2|t6|mo
+Ferienhaus Antje|ch|||Harzburger Straße 15A|38700||1sh|1md|mo
+Ferienhaus BergMomente|ch|||Joachimsthaler Weg 5|37444||1oi|wn|mo
+Ferienhaus BergZeit|ch|||Am Schultal 14|38700||1qo|1le|mo
+Ferienhaus Blank|ch|||Mühlenstraße 18|37444||1m8|v7|mo
+Ferienhaus Bothe|ap|||Brockenblickstraße 5|38700||19o|237|mo
+Ferienhaus Kirstin|ch|3||Am Marienhof 8|38700||1p9|1jn|mo
+Ferienhaus Petra|ch|4||Herzog-Johann-Albrecht-Straße 59A|38700||1ru|1kn|mo
+Ferienhaus WanderZeit|ch|||Joachimsthaler Weg 4|37444||1ok|wq|mo
+Ferienresidenz an der Bode|ch|||Harzburger Straße 27c|38700||1sf|1mr|mo
+Ferienwohnung|ap||||||1tl|1m3|mo
+Ferienwohnung Antonia|ap|||Auf der Höhe 29|37444||1mc|tg|mo
+Ferienwohnung Baumann|ap|3||Herzog-Johann-Albrecht-Straße 15A|38700||1ru|1mc|mo
+Ferienwohnung Braunlage Harz|ap|||Oberförster-Ulrichs-Straße 9|38700||1s8|1lj|mo
+Ferienwohnung Brigitte|ap|||Am Schultal 2|38700||1qq|1m2|mo
+Ferienwohnung Brockenkabel|ap|||Wernigeröder Weg 3|38700||1q6|1mk|mo
+Ferienwohnung Glück Auf|ch|||Glückauf-Weg 4c|37444||1n8|yh|mo
+Ferienwohnung Holzwurm|ap|||Harzburger Straße 9|38700||1ry|1mm|mo
+Ferienwohnung Humm|ap|||An der Trift 7|37444||1oc|yj|mo
+Ferienwohnung Leonie|ap|||Bismarckstraße 1|38700||1rm|1me|mo
+Ferienwohnung Panoramablick|ap|||Hinrich-Wilhelm-Kopf-Straße 13|38700||1q8|1lp|mo
+Ferienwohnung Rohr|ap|4||Braunlager Straße 10|37444||1o4|zd|mo
+Ferienwohnung Rüsslers|ap|||Herzog-Johann-Albrecht-Straße 28|38700||1s6|1m0|mo
+Ferienwohnung Sildatke|ap|||Herzog-Johann-Albrecht-Straße 17A|38700||1rv|1mc|mo
+Ferienwohnung Weitze|ch|||Am Bahnhof 8|38700||1ou|1no|mo
+Ferienwohnungen Haus Anders|ap|4||Herzog-Wilhelm-Straße 37A|38700||1qe|1mi|mo
+Ferienwohnungen Walter|ap|||Sudetenlandweg 5|37444||1op|wv|mo
+Ferienwohnungen „Marienstift”|ap|||Clausthaler Straße 9|37444||1pa|xx|mo
+Freizeithaus Elisabeth|ch|||Schützenstraße 15|38700||1op|1md|mo
+Friedrichsruh|ch|3||Im Wiesengrund 16|38700||1qt|1l7|mo
+Glück auf|ch|||Braunlager Straße 2b|37444||1nt|ys|mo
+Gästehaus Foresta|ch|3||Unter den Buchen 4|38700||1s1|1ki|mo
+Gästehaus Henties|ch|||Brunnenbachsweg 3|38700||1o0|1o7|mo
+H.O.M.E Suites Braunlage|ap|||Gartenstraße 1|38700||1ra|1ol|mo
+Harzbaude|ch|||Im Wiesengrund 6|38700||1qw|1lo|mo
+Harzbude|ch|||Hüttebergstraße 2|38700||1rg|1nv|mo
+Harzdomicile|ap|||Am Amtsweg 1A|38700||1rk|1n5|mo
+Harzer Flair - Ferienappartement "Sonnenschein"|ap||||||1ri|1lx|mo
+Harzer Wiesenbaude|ch|||Kolliestraße 5|38700||1pj|1nx|mo
+Harzsonne|ch|||Am Hasselhof 4|38700||1oo|1mz|mo
+Haus Apel|ch|||Im Wiesengrund 18|38700||1qu|1l4|mo
+Haus Arno Kahn|ch|3||Am Schultal 18|38700||1qn|1l6|mo
+Haus Berger|ch||||||1mf|us|mo
+Haus Bergfreunde|ch|2||Katharina-Neufang-Straße 41|37444||1n1|ws|mo
+Haus Bergfried|ch|||Robert-Roloff-Straße 2|38700||1qe|1m5|mo
+Haus Bergwelt, Ferienwohnungen|ap|||Marktstraße 21|38700||1qr|1mq|mo
+Haus Berlin|ch|4||Katharina-Neufang-Straße 36|37444||1n3|us|mo
+Haus Blocksberg|ch||||||1rv|1lo|mo
+Haus Blume|ch|||Auf der Höhe 44|37444||1me|t8|mo
+Haus Bärbel|ch|2||Schulstraße 16|37444||1mg|x9|mo
+Haus Cedrik|ch|||Neue Heimat 10|38700||1p0|1jo|mo
+Haus Charlotte|ch|||Am Kurpark 4|37444||1n9|xx|mo
+Haus Clementine|ch||||||1nd|uu|mo
+Haus Drabik|ch|||von-Langen-Straße 18|38700||1qe|1kw|mo
+Haus Ferienidyll|ch|3||Flurweg 11|38700||1qf|1kr|mo
+Haus Fortuna|ch|||Harzburger Straße 26|38700||1sh|1mk|mo
+Haus Friedhelm|ch|||Harzburger Straße 18|38700||1sr|1m6|mo
+Haus Giebler|ch|||Katharina-Neufang-Straße 21|37444||1n8|uo|mo
+Haus Giesela|ap|||Dr.-Barner-Straße 6|38700||1s0|1ns|mo
+Haus Hecker|ch|||Brunnenbachsweg 2|38700||1o1|1o4|mo
+Haus Hirschmann|ap|||Herzog-Johann-Albrecht-Straße 57|38700||1rv|1kp|mo
+Haus Hoffmann|ch|||von-Langen-Straße 23|38700||1qm|1lb|mo
+Haus Hubertus|ch|4||Dr.-Vogeler-Straße 26|38700||1r3|1kk|mo
+Haus Hörnicke|ap|4||Sudetenlandweg 6|37444||1oq|x0|mo
+Haus Jasmin|ch|||Katharina-Neufang-Straße 2a|37444||1o1|w3|mo
+Haus Jesse|ch|||Am Zoll 1|38700||1p4|1k7|mo
+Haus Kaase|ap|||Brunnenbachsweg 5|38700||1nx|1oc|mo
+Haus Knopf|ch|||Herzog-Johann-Albrecht-Straße 36|38700||1se|1ls|mo
+Haus Käthe|ch|||Schlesierweg 17|38700||1o2|1pe|mo
+Haus Königskopf|ch|||Birkenweg 16|38700||1qm|1ke|mo
+Haus Mandy|ch||||||1ly|vh|mo
+Haus Melitta|ch|||Mühlenstraße 9|37444||1m1|vf|mo
+Haus Panorama|ch|3||Katharina-Neufang-Straße 10|37444||1np|vk|mo
+Haus Quellenweg|ch|||Quellenweg 2|37444||1oc|wl|mo
+Haus Rehblick|ch|||Katharina-Neufang-Straße 8|37444||1nq|vp|mo
+Haus Rudolph|ch|||Hinrich-Wilhelm-Kopf-Straße 2|38700||1qd|1m1|mo
+Haus Sabine|ch|||Am Schultal 10A|38700||1qs|1lj|mo
+Haus Schneemann|ap|||Brockenblickstraße 12|38700||19g|23d|mo
+Haus Schreyer|ch|3||St.-Andreas-Weg 2|37444||1o9|w6|mo
+Haus Steeg|ap||||||1pm|1mz|mo
+Haus Turmblick|ch|||Danielstraße 23|||1md|w6|mo
+Haus Wellner|ch|||Oberförster-Ulrichs-Straße 7|38700||1s6|1lj|mo
+Haus Wickenhagen|ch|||Am Schultal 16|38700||1qo|1la|mo
+Haus Winkel Ferienwohnungsvermietung|ap||||||1rr|1lz|mo
+Haus Zander|ch||||||1mi|xb|mo
+Haus am Kurpark|ch|||Am Kurpark 1|37444||1n5|xw|mo
+Haus am Schultal|ch|4||Am Schultal 7|38700||1qs|1lp|mo
+Haus im Arnikagrund|ch|3||Arnikagrund 4|38700||1pc|1jj|mo
+Haus im Grünen|ch|||Flurweg 6|38700||1qf|1km|mo
+Herberge Hogeyz|ap|||Kirchstraße 24a|38700||19q|22u|mo
+Heuboden|ch|||Braunlager Straße 9|37444||1o2|z9|mo
+Johanna und Max Apartment am Wald|ap|||Birkenweg 61|||1qn|1jp|mo
+Kofa|ch|4||Am Gesehr 3|37444||1o0|yw|mo
+Kühnes 4-Sterne-Komfort-Apartments|ap|4||Am Langen Bruch 2|38700||1qz|1ot|mo
+Landhaus Dobrick|ch|||Am Schultal 3|38700||1qs|1lx|mo
+Landhaus Dobrick|ch|5||Im Wiesengrund 28|38700||1qt|1kn|mo
+Landhaus Wiesengrund|ch|||Im Wiesengrund 8|38700||1qv|1ll|mo
+Lieblingsquartier|ch|||Clausthaler Straße 5|37444||1o7|yb|mo
+Lina´s Ferienwohnungen|ap||||||1n5|uo|mo
+Linus|ch|||Schwalbenherd 1|37444||1lv|vm|mo
+Maison d'hôtes (nom non renseigné)|mh|||Auf der Höhe 19|37444||1ma|tx|mo
+Maison d'hôtes (nom non renseigné)|mh|||Brauhausstraße 11|37444||1ly|vq|mo
+Mindener Hexenhütte|ch|4|||||1lx|vx|mo
+Paulsbergblick|ch|3||Lauterberger Straße 24|38700||1pg|1lk|mo
+Pension Tannenblick|ch|||Dr.-Vogeler-Straße 14|38700||1r0|1kg|mo
+Prinzenhof|ch|5||Katharina-Neufang-Straße 19|37444||1nb|ul|mo
+Reni|ch|3||Danielstraße 15|37444||1md|wf|mo
+Residenz am Kurpark "FEWO Luginsland"|ap|||Gartenstraße 1|38700||1rc|1oj|mo
+Schmidt|ch|||Blankenburger Straße 10|38700||1oo|1jn|mo
+Sonnenwinkel|ch|||Auf der Höhe 33|37444||1mb|t9|mo
+Stadt-Chalet|ch|||Marktstraße 16|38700||1r0|1ms|mo
+Susis Ferienwohnung|ap|4|||||1og|wp|mo
+Tango|ch|||Herrenstraße 19|37444||1m8|w7|mo
+The Cabin|ch|||Oderbrück-Süd 9|37444||24b|16p|mo
+Villa Gesine|ap|||Kurparkweg 2|38700||1qq|1n0|mo
+WLodgeOne|ap|||Herzog-Johann-Albrecht-Straße 59|38700||1rs|1km|mo
+Waldwinkel|ch|3||Am Fichtenhang 6|38700||1rq|1nn|mo
+Waldzwerge|ch|3||Anemonenweg 14|38700||1ot|1ja|mo
+Wintergartenhaus|ch|4||Kurparkweg 1|38700||1qn|1mz|mo
+Wohnen wie bei Freunden|ap|||Hinrich-Wilhelm-Kopf-Straße 13|38700||1q9|1lr|mo
+Wolke 7|ap|||Auf der Höhe 38|37444||1mf|tj|mo
+Wurmbergblick|ch|||Jägerstieg 7|38700||1ok|1ms|mo
+das KaLü|ch|||Hinrich-Wilhelm-Kopf-Straße 14|38700||1q2|1lm|mo
+mea vota|ch|||Herzog-Johann-Albrecht-Straße 24|38700||1s2|1m1|mo

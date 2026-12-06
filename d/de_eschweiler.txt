@@ -1,0 +1,8 @@
+@de_eschweiler|50.7|6.1|de|Eschweiler
+B&B Hotel|h|||Dürener Straße 7|||xn|1az|o
+Gut Merödgen|h||||||15q|1zx|o
+Hotel Flatten|h|||Röthgener Straße|52249||vr|17q|o
+Hotel Schwan|h|||Aachener Straße 141|52249||xv|12l|o
+Landhaus|h||||||u8|167|o
+Rinkens|h|||Fronhoven 70a|52249||18o|1gx|o
+Hôtel (nom non renseigné)|h|||Aachener Straße 133e|52249||xw|137|mo

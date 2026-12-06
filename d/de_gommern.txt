@@ -1,0 +1,11 @@
+@de_gommern|51.9|11.6|de|Gommern
+Wasserburg zu Gommern|h||15|Walther-Rathenau-Straße 9-10|39245||1b3|1ry|o
+Gaststätte & Pension zur alten Scheune|mh||10|Karl-Marx-Straße 8|39279||1e8|2ld|o
+Reiterhof Dame|mh||6|Dorfstraße 17|39175||1kr|1dj|o
+Zimmervermietung-Pension "Am Walde"|mh||4|Hermann-Ebel-Straße 11|39245||1bp|1nm|o
+Gasthof & Hotel Schwarzer Adler|h||||||1ut|2pa|o
+Hotel & Restaurant "Treff am Schloß"|h|||Alter Weg 44|39279||18k|2ox|o
+Hotel Robinien-Hof|h|||Salzstraße 49|39245||1ao|1p7|o
+Pension Elisabeth am Elberadweg|mh|||Lindenstraße 33|39264||129|2g8|o
+Zimmervermietung "Drewing"|mh|||Platz des Friedens 1|39245||1bw|1ti|o
+Erlebnis- und Bildungsbauernhof "Der Röhlsche Hof"|ap||||||1or|2ek|mo

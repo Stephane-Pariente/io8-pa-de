@@ -1,0 +1,13 @@
+@de_grasellenbach|49.5|8.7|de|Grasellenbach
+Burg Waldau|h||29|Volkerstraße 1a|64689||w4|17c|o
+Landgasthof Hagen|h|3|15|Güttersbacher Straße 6|64689||106|18v|o
+Doris|mh|3|||||zp|16r|o
+Gassbachtal|h|||Hammelbacher Straße 16|64689||zq|16d|o
+Gästehaus Dorflinde|h|||Siegfriedstraße 14|64689||zg|17j|o
+Hoffmann|mh|||Trommstraße 139|64689||vq|yn|o
+Kühler Grund|h|||Trommstraße 5|64689||vj|14j|o
+Naturfreundehaus Trommhaus|ah|||Mooswiese 67|64689||xh|ug|o
+Ringhotel Siegfriedbrunnen|h|4||Hammelbacher Straße 7|64689||zh|175|o
+Trommer Hof|h|||Auf der Tromm 7|64689||u1|va|o
+Waldpension Sattler|mh|||Waldstraße 3|64689||w9|19m|o
+Maison d'hôtes (nom non renseigné)|mh||||||11o|10s|mo

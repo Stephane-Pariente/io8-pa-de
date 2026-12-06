@@ -1,0 +1,7 @@
+@de_laufen|47.8|12.8|de|Laufen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Frechn Hof - Ferienhof Schauer|mh|||44|83410||xw|vd|o
+Gasthaus Greimel|pe||||||12w|11w||1
+Kapuzinerhof|h|||Schloßplatz 4|83410||12a|11p|o
+zum OXN|h|||Tittmoninger Straße 19|83410||11z|10y|o
+Bann Amarita|ap|||78|83410||tk|137|mo

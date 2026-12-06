@@ -1,0 +1,5 @@
+@de_weilderstadt|48.6|8.7|de|Weil der Stadt
+Nacht Quartier|h|||Brastraße 3|71263||19i|178|o
+Pension Ambrosia|mh||||||19v|16v|o
+Pension Rose|mh|||Hauptstraße 16|71263||1ah|169|o
+Säge|h||||||135|1d9|o

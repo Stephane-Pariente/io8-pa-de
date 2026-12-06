@@ -1,0 +1,4 @@
+@de_fleringen|50.1|6.3|de|Fleringen
+Hotel Restaurant Schoos|h|||7|54597||x9|1hl|o
+Appartement touristique (nom non renseigné)|ap|||Brunnenstraße 6a|54597||tp|1j9|mo
+Krausbuche|ap||||||tz|1io|mo

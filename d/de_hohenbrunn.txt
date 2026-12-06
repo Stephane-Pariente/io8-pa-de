@@ -1,0 +1,10 @@
+@de_hohenbrunn|47.9|11.5|de|Hohenbrunn
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gästehaus Einberger|pe|||Reitstetten 17|94568|||||1
+Gästehaus Kotter|mh|||Pfarrer-Wenk-Platz 4|85662||152|1k9|o
+Hotel Scharmerhof|h||||||15j|1k4|o
+Hotel am Wald|h|||Otto-Hahn-Straße 25b|85521||17g|1df|o
+Kleines Gästehaus Groß|mh|||Nelkenstraße 3a|85521||19k|1g0|o
+Pension Fritzmaier|mh|||Pfarrer-Wenk-Platz 3|85662||157|1k7|o
+Pension Rosa Schulz|mh||||||156|1kt|o
+Pension Wunder|mh||||||15a|1j3|o

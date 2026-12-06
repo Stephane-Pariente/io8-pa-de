@@ -1,0 +1,7 @@
+@de_grokarlbach|49.4|8.1|de|Großkarlbach
+Gasthaus Bengel|mh||||||19k|14o|o
+Hotel Restaurant Kempf|h||||||19d|14r|o
+Morrhof|h|||Hauptstraße 77|67229||125|y4|o
+Weingut Kurt Wolf|mh|||Hauptstraße 29|67229||12r|ys|o
+Weingut Winzergarten|h||||||133|zd|o
+Karlbacher Hof|ap||||67229||12f|yf|mo

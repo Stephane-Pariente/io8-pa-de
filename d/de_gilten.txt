@@ -1,0 +1,4 @@
+@de_gilten|52.5|9.4|de|Gilten
+Gästehaus Bock|mh|||Feldhagen 1|29690||1bd|xi|o
+Ferienhaus Fachwerkspeicher Suderbruch|ch|||Kirchstraße 3b|29690||1dj|xr|mo
+Ferienwohnung - Gästehaus Bock|ap|||Feldhagen 1|29690||1be|xi|mo

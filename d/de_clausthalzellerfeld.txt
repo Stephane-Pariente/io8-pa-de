@@ -1,0 +1,135 @@
+@de_clausthalzellerfeld|51.6|10.1|de|Clausthal-Zellerfeld
+Villa Kassandra|mh||40|Große Oker 3|38707||1jd|2p2|o
+Engel|h|3|25|Am Mühlenberg 1|38707||1kj|2os|o
+Moock's|h|3|25||||1kn|2ok|o
+AKZENT Hotel Goldene Krone|h|4|24|Kronenplatz 3|38678||1li|1th|o
+Landhotel Alte Aue|h|3|20|Marktstraße 17|38707||1kj|2nt|o
+Harzhotel Zum Prinzen|h||19||||1oe|1ty|o
+Cottage Klein Tirol|mh||8|Am Gallenberg 3|38709||1qm|1et|o
+Hotel Rathaus|h|3|8|Bohlweg 37|||1qt|1f5|o
+Wanderheim Wildemann|ah||8|Im Schwarzewald 21|38709||1ow|1cd|o
+Adriane|mh|||Am Schwarzenberg 5|38707||1ko|2o9|o
+Akademie des Sports|ah|||Adolf-Ey-Straße 9|38678||1me|1vu|o
+Am Oker|mh|||An der Silberhütte 20|38707||1m1|2lb|o
+An der Kristall Therme|mh|||Karl-Reinecke-Weg 31|38707||1iz|2nr|o
+Bergfrieden|mh|||Kleine Oker 8|38707||1jm|2pb|o
+Bsw Erlebnishotel Festenburg|h|||Festenburger Straße 3|38678||1tx|288|o
+Club-Sauna Waldfrieden|h|||Kleine Oker 19|38707||1jn|2qu|o
+DJH Jugendherberge Torfhaus|ah|||Torfhaus 3|38667||1jk|3cf|o
+Deutsches Haus|h|3|||||1ki|2nr|o
+Die Fellerei|h|||An der Trift 19|38678||1c4|1sw|o
+Die Harz-urlaubs-alm|h|||Am Brink 11|38678||1cy|1sz|o
+Ehrenberg|mh||||||1jl|2og|o
+Ferienhaus im Landhausstil|mh|||Am Rasenweg 5|38709||1qw|1ci|o
+Gruppenhaus Wildemann|mh|||Im Spiegeltal 59|38709||1su|1i0|o
+Gästehaus Tannenhof|mh|||An der Ziegelhütte 2|38678||1c8|1ph|o
+Harzhotel Zur Schmiede|h|3||Bergstraße 36a|38707||1ky|2ma|o
+Harzresort|h|||Torfhaus 2|||1k2|3dj|o
+Haupthaus|ah|||1|38678||1f5|1nt|o
+Haus Alexander|mh||||||1jo|2og|o
+Haus Dörthe|mh|||Auf dem Glockenberg 41|38707||1jq|2np|o
+Haus Georgenhöhe|mh|||Am Sanickel 17|38709||1sy|1g2|o
+Haus Hamburg|mh||||||1mp|2la|o
+Haus Heidi|mh|||Große Oker 4|38707||1j5|2p4|o
+Haus Hirschfelder|mh||||||1rb|1e0|o
+Haus Hohensee|mh|||Hoher Weg 8|38678||1p3|1u7|o
+Haus Nietmann|mh|||Breslauer Straße 3|38707||1jl|2nv|o
+Haus Regina|mh|||Grasstieg 2|38707||1lw|2l4|o
+Haus Reimann|mh|||Breslauer Straße 8|38707||1jn|2o1|o
+Haus Waldfrieden|h|||Bürgermeister-Breyel-Weg 1|38707||1jo|2r0|o
+Haus Wilma|mh|||Glockenbergweg 9|||1iw|2ob|o
+Hildesheimer Haus|h|||An der Trift 6a|||1c5|1sl|o
+Hotel Spiegeltaler Eck|h|||Im Spiegeltal 50|||1sq|1hv|o
+Hotel Zum Harzer|h|||Treuerstraße 6|38678||1oi|1t1|o
+Hotel-Pension Parkschlösschen|h|||Im Spiegeltal 39|38709||1sp|1gm|o
+Hotelpension Hafermarkt 2.0|h|||Schützenstraße 27|||1si|1f2|o
+Jugendhotel "Drei Bären"|ah|||Auf der Rose 11|38707||1if|2of|o
+Kersten|mh|||Breslauer Straße 20|38707||1k2|2nz|o
+Landhaus am Kunstberg|ah|||Bergmannsstieg 5a|38707||1j8|2r1|o
+Matthäus|mh||||||1f7|1nn|o
+Oker River Ranch|mh||||||1r3|2hk|o
+Orchidee|mh|||Oberstraße 48|38707||1j8|2oh|o
+Pension Grüne Insel|mh||||||1l9|2m5|o
+Pension Harzbiker|mh|||Glockenbergweg 11|38707||1iy|2oa|o
+Pension Harzkieker|mh|||Stettiner Straße 43|38707||1k3|2mp|o
+Pension Sonneck|mh|||Im Spiegeltal 41|38709||1sl|1gs|o
+Sankt Hubertus|mh|||An der Silberhütte 32|38707||1mf|2le|o
+Tobisan|mh|||Hüttenstraße 2|38707||1km|2np|o
+Vegane Bergpension|h|||Tannenhöhe 2|38707||1tc|2jr|o
+Villa Katze|mh|||Kleine Oker 10|38707||1jl|2pg|o
+Wolfs Hotel|h|||Goslarsche Straße 60|38678||1p8|1v1|o
+Zellerfelder Hof|h|||Marktstraße 13|38678||1o1|1tb|o
+Zur Tanne|mh|||Glockenbergweg 12|38707||1j2|2ob|o
+Alte Harzhütte|ch|||Am Kunstberg 46|38707||1im|2r5|mo
+Alter Bahnhof Altenau|ap||||||1jx|2kr|mo
+Appartement touristique (nom non renseigné)|ap|||Spiegelthaler Straße 23a|38678||1p7|1sw|mo
+Appartement touristique (nom non renseigné)|ap|||An der Bornkappe 2|||1ky|2p7|mo
+Appartement touristique (nom non renseigné)|ap|||Rothenberger Straße 8|||1kz|2lv|mo
+Appartement touristique (nom non renseigné)|ap||||||1jw|1is|mo
+Berghütte|ch|||Im Spiegeltal 52|||1so|1if|mo
+Bergwiesenalm|ch|||Alte Fuhrherrenstraße 2|38678||1de|1s7|mo
+Blockhaus Knyrim|ch|||Im Spiegeltal 52|||1so|1id|mo
+Campingplatz Prahljust|ap||||||1fd|1xd|mo
+Chalet (nom non renseigné)|ch||||||1mi|1zq|mo
+Chalet (nom non renseigné)|ch||||||1ms|207|mo
+Die Harz-urlaubs-alm|ch|||Am Ziegenberg 1|38678||1cq|1tt|mo
+FeWo Tymoshenko|ap|||Oberstraße 53|38707||1ix|2os|mo
+Ferienhaus Selke am Bach|ch|||An den Eschenbacher Teichen 38|38678||1ok|1w7|mo
+Ferienhaus Waldseebad|ch||||||1mj|1zz|mo
+Ferienhaus zum See|ch||||||1mk|1zx|mo
+Ferienpark Glockenberg|ch||||||1jk|2n3|mo
+Ferienpark am Waldsee|ch|||Mönchstalweg 30|38678||1mk|205|mo
+Ferienwohnung Am Kunstberg 29|ap|||Am Kunstberg 29|38707||1iu|2ra|mo
+Ferienwohnung Fuchs|ap|4||Auf dem Glockenberg 39|38707||1js|2nn|mo
+Ferienwohnung Haus Innerste|ap|||Am Rasenweg 7|38709||1qx|1cf|mo
+Ferienwohnungen Altes Rathaus|ap|||Bohlweg 32|||1qs|1ez|mo
+Gästehaus Sonne am Fluss|ch|||Mittelweg 7|||1cr|1s9|mo
+Haus (R)auszeit|ap|||Am Sanickel 22|38709||1su|1g6|mo
+Haus Bambi|ap|||Tannenhöhe 9|38707||1ta|2ji|mo
+Haus Mena Ferienwohnungen|ap|||Am Sanickel 15|38709||1sx|1g9|mo
+Haus am See im Harz|ch||||||1mo|200|mo
+Haus beim See|ch||||||1mk|206|mo
+Hermelin|ap|||Stettiner Straße 31|38707||1kc|2mf|mo
+Herzhausens - Seehaus|ch|||Ringstraße 8|38678||1e3|1tb|mo
+Johannes|ch||||||1fb|1nt|mo
+Kaminhaus 36|ch||||||1mo|20h|mo
+Kaminhaus 37|ch||||||1mm|20j|mo
+Kaminhaus 42|ch||||||1mi|20g|mo
+Kaminhaus 46|ch||||||1ml|20f|mo
+Kaminhaus 48|ch||||||1mj|208|mo
+Kaminhaus 49|ch||||||1mi|209|mo
+Kaminhaus 50|ch||||||1mh|20b|mo
+Kaminhaus 53|ch||||||1me|208|mo
+Kaminhaus 54|ch||||||1md|205|mo
+Kaminhaus 56|ch||||||1md|202|mo
+Kaminhaus 57|ch||||||1mf|202|mo
+Kaminhaus 59|ch|||Mönchstalweg 30.59|||1mh|206|mo
+Kaminhaus 61|ch||||||1mh|203|mo
+Lukas|ch||||||1fc|1np|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bergstraße 8|38707||1kf|2nj|mo
+Maison d'hôtes (nom non renseigné)|mh|||An der Silberhütte 24|38707||1m7|2lc|mo
+Maison d'hôtes (nom non renseigné)|mh|||Stettiner Straße 37|38707||1k9|2ml|mo
+Maison d'hôtes (nom non renseigné)|mh|||An der Silberhütte 46|38707||1my|2lh|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kleine Oker 30|38707||1jj|2r0|mo
+Markus|ch||||||1fb|1no|mo
+Naturhof Mühlenberg|ch|4||Mühlenberg|38678||1h7|1wv|mo
+Nurdachhaus 03|ch||||||1mj|1zr|mo
+Nurdachhaus 08|ch||||||1mh|1zy|mo
+Nurdachhaus 09|ch||||||1mg|1zy|mo
+Nurdachhaus 10|ch||||||1mf|1zv|mo
+Nurdachhaus 11|ch||||||1me|1zt|mo
+Nurdachhaus 16|ch||||||1mn|1zy|mo
+Nurdachhaus 18|ch||||||1mp|201|mo
+Nurdachhaus 24|ch||||||1mq|20d|mo
+Nurdachhaus 25|ch||||||1mp|20b|mo
+Nurdachhaus 26|ch||||||1mo|209|mo
+Nurdachhaus 28|ch||||||1mn|204|mo
+Nurdachhaus 32|ch||||||1mq|209|mo
+Selke´s exklusives Ferienhaus|ch|||An den Eschenbacher Teichen 40|38678||1oo|1w5|mo
+Torfhaus Harzresort|ch|||Torfhaus 2|38667||1jx|3do|mo
+Torfhaus Harzresort|ch||||||1ki|3cu|mo
+Waidmannsruh|ap|||Breslauer Straße 12|38707||1jr|2o1|mo
+Waldsee-Haus|ch||||||1mf|20c|mo
+Wolfswarte|ap|||Karl-Reinecke-Weg 23|38707||1iv|2o1|mo
+hausbarker|ap|||Mittelweg 4|38678||1cq|1sp|mo
+tomGalme|ch|||Am Brink 12|||1cr|1t2|mo

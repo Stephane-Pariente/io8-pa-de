@@ -1,0 +1,37 @@
+@de_pirna|50.8|13.8|de|Pirna
+Hotel & Gasthof Zur Post|h||127|Liebstädter Straße 30|01796||129|yk|o
+Deutsches Haus|h|4|40|Niedere Burgstraße 2|01796||198|141|o
+Aktiv Hotel|h||30|Rottwerndorfer Straße 56b|01796||148|13g|o
+Hotel „Elbparadies“|h||30|Oberposta 2|01796||19z|16z|o
+Sächsischer Hof|h||27|Gartenstraße 21|01796||191|10g|o
+Pirn'scher Hof|h||19|Am Markt 4|01796||195|13n|o
+Haus Friedland, Christliches Freizeitwerk e. V.|ah||11|Fichtenweg 13|01796||1fc|12i|o
+Pension Irene|mh||5|Heidenauer Straße 102|01796||17q|s4|o
+Pension am Elbhang|mh||5|Postaer Straße 4|01796||1ab|13y|o
+Finnlandhaus|mh||3|Am Wasserwerk 2a|01796||190|17u|o
+Pension 19|mh||2|Damaschkestraße 19|01796||1bx|136|o
+Am Malerweg|h||||||19b|144|o
+Copitzer Elbcafè|mh|||Hauptplatz 13|01796||1ab|128|o
+Designhotel Laurichhof|h|||Hauptplatz 4|01796||1ah|129|o
+Ferienhaus Elbidyll|mh|||Oberposta 42a|01796||17n|1e3|o
+Ferienwohnung am Hauptplatz|h|||Hauptplatz 5|01796||1ah|12c|o
+Fewo Schlossblick|mh|||Postaer Straße 19|01796||1a8|13w|o
+Gastwirtschaft Ziegelscheune im Waldpark|mh|||Ziegelstraße 4|01796||19b|15p|o
+Hotel-Pension Altjessen 57|mh|||Altjessen 57|||1gs|13r|o
+Jugendgästehaus Liebethal|ah|||Bei der Liebethaler Kirche 2-4|01796||1iz|17c|o
+Pension 13|mh|||Damaschkestraße 13|01796||1bz|136|o
+Pension Donatus|mh|||Niedere Burgstraße 3|01796||199|141|o
+Pension Schau|mh|||Joseph-Haydn-Straße 7|01796||10x|15r|o
+Pension am Schloßberg|mh|||Am Schloßberg 2|01796||191|144|o
+Refugium Elbschlösschen Pirna|h|||Am Elbufer 1|01796||19k|15d|o
+Ferienwohnung Pirna-Apartment|ap||3|Lange Straße 16|01796||19d|13o|mo
+Graupaer Donath's|ap||1|Prof.-Werner-Straße 57/59|01796||1il|115|mo
+Alte Knabenschule|ap||||||191|140|mo
+Appartement touristique (nom non renseigné)|ap|||Siegfried-Rädel-Straße 34|01796||18c|10n|mo
+Chalet (nom non renseigné)|ch|||Oberposta 6|01796||19u|17o|mo
+Elbinsel Apartments|ap|||Lugstraße 1b|01796||1bv|12s|mo
+Ferienwohnung Familie Johne|ap|3||Oberposta 45b|01796||176|1eq|mo
+Ferienwohnung Sandsteinzauber|ap|||Alt-Rottwerndorf 20|01796||yk|18v|mo
+Ferienwohnung Spatzennest|ap|||Eichendorffstraße 13|01796||1au|zx|mo
+Ferienwohnung bei Familie Dulz|ap|||Alt-Rottwerndorf 8|01796||yr|18m|mo
+Pension am Rundling|ch||||||1l9|13y|mo

@@ -1,0 +1,5 @@
+@de_hesel|53.2|7.4|de|Hesel
+Ferienhaus "Jantje"|ap|||Friedewaldstraße 34|26835||ui|1jp|mo
+Ferienwohnung|ap|||Sandwieke 65|26835||yo|17z|mo
+Ferienwohnung "Wilhelmine"|ap|||Stikelkamper Straße 26|26835||tz|1gf|mo
+Haus Moorgrund|ap|||Höster Straße 29|26835||zf|1px|mo

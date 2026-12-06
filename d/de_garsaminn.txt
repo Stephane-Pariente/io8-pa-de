@@ -1,0 +1,7 @@
+@de_garsaminn|48.0|12.1|de|Gars am Inn
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Au im Wald|mh||||||113|181|o
+Ferienhof Forstmoar|cp|||Babold 1|83536||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||16q|1b2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17m|1cl|mo
+Maison d'hôtes (nom non renseigné)|mh||||83546||1ag|1m7|mo

@@ -1,0 +1,9 @@
+@de_wehr|47.4|7.1|de|Wehr
+Hotel Klosterhof|h||37|Frankenmatt 8|79664||1tz|698|o
+Gasthof zur Sonne|h|||Enkendorfstraße 38|79664||1p3|66k|o
+Hotel Wehra|h|||Basler Straße 16b|79664||1fk|68f|o
+Ferienhaus Eifelheimat|ch|||Im Altenrath 26|56653||nc1|tz|mo
+Ferienwohnung Wehrer Kessel|ap|||Hinter der Mauer 4|56653||nbk|ue|mo
+Haus Kaiser|ap|||Krebsbachstraße 13|79664||1ry|68s|mo
+Haus Monika Berger|ap|||Eichendorffstraße 3|79664||1h6|6b9|mo
+Haus Senft|ap|||Wehratalstraße 24a|79664||1j5|6aj|mo

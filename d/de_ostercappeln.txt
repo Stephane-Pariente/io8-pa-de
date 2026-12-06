@@ -1,0 +1,3 @@
+@de_ostercappeln|52.2|8.0|de|Ostercappeln
+Venner Gasthaus|h|||Hauptstraße 15|49179||1f0|1ar|o
+Ferienwohnung Ostercappeln|ap|||Diepenauer Straße 2|49179||1fs|1wi|mo

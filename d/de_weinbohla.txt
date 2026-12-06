@@ -1,0 +1,17 @@
+@de_weinbohla|51.0|13.4|de|Weinböhla
+Ferienhaus in Weinböhla|mh||2|Rathausstraße 19|01689||18t|1a0|o
+Barbara|mh|||Moritzburger Straße 10a|01689||19n|1f7|o
+Kalinde|mh|||Sachsenstraße 10|01689||19h|1ad|o
+Laubenschlösschen|h|||Moritzburger Straße 79|01689||19c|1hv|o
+Overheu|mh|||Beethovenstraße 30|01689||19w|1e1|o
+Reblaus|mh|||Beethovenstraße 15|01689||19p|1cy|o
+Appartement touristique (nom non renseigné)|ap||||||19n|1d3|mo
+Appartement touristique (nom non renseigné)|ap||||||190|1a8|mo
+Domizil am Kirchplatz|ap|||Kirchplatz 15|01689||18y|19u|mo
+Ferien-Appartement Meyer- Overheu|ap|||Hauptstraße 10|01689||18z|1a7|mo
+Ferienhaus Heyne|ch|||Hauptstraße 46|01689||19b|1bu|mo
+Ferienwohnung Breuer|ap|||Mozartstraße 1|||19j|1bu|mo
+Ferienwohnung Fiebig|ap|||Köhlerstraße 35d|01689||16f|1cx|mo
+Ferienwohnung Weinböhla|ap|||Hauptstraße 44|||199|1bq|mo
+Heyne|ap|||Hauptstraße 46|01689||19c|1bs|mo
+Villa Elisabeth|ch|||Nordstraße 36|01689||1bz|1di|mo

@@ -1,0 +1,42 @@
+@de_baabe|54.2|13.5|de|Baabe
+Hotel Strandpavillon|h|3|28|Strandstraße 37|18586||191|1mz|o
+Pension Vineta|mh||11|Birkenallee 14|18586||17i|1jv|o
+ACÁ Hotel Mönchgut|h|||Strandstraße 31|18586||18y|1mq|o
+Birkenhof|h|||Birkenallee 7|18586||17k|1jn|o
+COOEE Ostseehotel Baabe -family & SPA|h|||Dorfstraße 2|18586||18i|1kk|o
+Ferienhotel Seestern|h||||||192|1nd|o
+Gästehaus Behnke|mh|||Strandstraße 13|18586||18q|1lp|o
+Hotel Rügen|h|||Dorfstraße 10|18586||18c|1k7|o
+Hotel Strandallee|h|||Strandstraße 18|18586||18n|1lz|o
+Hotel Störtebeker|h|3||Karl-Moritz-Straße 1|18586||194|1mf|o
+Hotel Villa Sano|h|3||Strandstraße 12-14|18586||18m|1ls|o
+Hotel am See|h||||||18m|1k9|o
+Pension "Am Meer" Baabe|h|||Strandstraße 40|18586||18x|1nc|o
+Pension Diwisch|mh|||Göhrener Chaussee 10|18586||183|1ke|o
+Strandburg|h|||Strandstraße 32|18586||18u|1mx|o
+Strandhotel Baabe|h|4|||||18r|1mm|o
+Villa Fröhlich|h|||Göhrener Weg 2|18586||18q|1kz|o
+Villa Granitz|h|||Birkenallee 17|18586||17k|1k4|o
+Villa Waldesruh|h|||Waldstraße 11|18586||190|1lc|o
+Waldidyll|h|||Jakobsberg 4|18586||18n|1n1|o
+Ostsee Engel Ferienwohnung|ap||2|Strandstraße 33|18586||18x|1mt|mo
+Appartmenthaus Hanseatic|ch|||Strandstraße 15a|18586||18q|1ls|mo
+Chalet (nom non renseigné)|ch|||Am Kurpark 1 A|18586||197|1n4|mo
+Chalet (nom non renseigné)|ch|||Fritz-Reuter-Weg 7|18586||199|1ma|mo
+Chalet (nom non renseigné)|ch|||Dorfstraße 72|18586||16q|1iv|mo
+Chalet (nom non renseigné)|ch||||||17d|1jp|mo
+Dumrath|ap|||Dorfstraße 66|18586||16t|1it|mo
+FeWo Villa Wauzi|ap|||Strandstraße 33|18586||18y|1mt|mo
+Ferienhaus Jordan|ap|||Dorfstraße 40|18586||17k|1j1|mo
+Haus Elisabeth|ap||||||18e|1k1|mo
+Haus MuT|ch|||Strandstraße 35|18586||18y|1mx|mo
+Haus Waterkant|ch|||Waldstraße 12|18586||190|1ll|mo
+Kurparkresidenz Baabe|ch|||Brautsteg 10|18586||199|1n2|mo
+Landhaus Wilkens|ch|||Fritz-Reuter-Weg 17|18586||19c|1mq|mo
+Lütt Hüsing|ch|||Strandstraße 39|18586||190|1n3|mo
+Meeresblick|ch|||Am Inselparadies 2|18586||19n|1mu|mo
+Ost-See-Blick Ferienwohnungen|ap|||Göhrener Chaussee 5|18586||18z|1l0|mo
+Residenz "Grüne Düne"|ch|||Fritz-Reuter-Weg 19|18586||19f|1mv|mo
+Villa Bella Casa|ch|||Waldstraße 10|18586||18y|1lj|mo
+Villa Waterkant|ch|||Waldstraße 14|18586||191|1ln|mo
+Waldperle|ch|||Strandstraße 41|18586||192|1n7|mo

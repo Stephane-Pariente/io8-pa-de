@@ -1,0 +1,8 @@
+@de_rotenburgwumme|52.9|9.2|de|Rotenburg (Wümme)
+Gästehaus Waldhof|mh||9|Hauptstraße 20|27356||1dh|176|o
+Bamans Hof|mh|||Alte Dorfstraße 4|27356||1e3|176|o
+Bmb|mh||||||xi|1hz|o
+DJH Jugendherberge Rotenburg (Wümme)|ah|||Verdener Straße 104|27356||1iq|1c2|o
+Hotel Garni|h||||||1lv|1jo|o
+Taranga|h||||||1mr|xh|o
+Wachtelhof|h|5||Gerberstraße 6|27356||1ky|1i8|o

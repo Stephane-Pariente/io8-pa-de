@@ -1,0 +1,3 @@
+@de_bergkamen|51.5|7.5|de|Bergkamen
+Hotel Kronenkurve|h|||Bambergstraße 89|59192||t7|139|o
+Zimmervermietung Am Römerlager|mo|||An der Bummannsburg 2|59192||163|1cw|o

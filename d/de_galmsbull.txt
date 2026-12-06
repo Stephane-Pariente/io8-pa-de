@@ -1,0 +1,5 @@
+@de_galmsbull|54.6|8.6|de|Galmsbüll
+Nahnshof|h|||Mitteldeich 15|25899||1c3|16c|o
+Hof Hilligenbohl|ap|||Norderster Weg 7|25899||179|1dz|mo
+Nielsen|ap||||||1co|104|mo
+Wohnen unter Reet|ch|||Kleiseerkoogsdeich 12|25899||10t|1a5|mo

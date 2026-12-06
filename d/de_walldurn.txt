@@ -1,0 +1,5 @@
+@de_walldurn|49.4|9.2|de|Walldürn
+Jugendherberge Walldürn|ah|||Auf der Heide 37|74731||1h8|1a1|o
+Pension Römischer König|mh|||Obere Vorstadtstraße 18|74731||1eu|1ac|o
+Zum Riesen|h|||Hauptstraße 14|74731||1ex|1aw|o
+Zum Ritter Sakira|h||||||1eo|1at|o

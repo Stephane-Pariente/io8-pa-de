@@ -1,0 +1,26 @@
+@de_oberkirch|48.3|7.9|de|Oberkirch
+Gasthaus zum Schwanen|h||9|Renchtalstraße 12|||1td|xg|o
+Gaisbacher Hof|h||||||1tw|1ek|o
+Haus am Berg|h||||||1ru|1hh|o
+Hotel Die Alm|h|||Alm 32|77704||1ly|1h0|o
+Landhotel Salmen|h|||Weinstraße 10|77704||1ze|1g0|o
+Obere Linde|h|4||Hauptstraße 25-27|77704||1rx|1ed|o
+Pflug|h|3||Hauptstraße 93|77704||1sx|1co|o
+Pflugwirts|h|||Haslacher Straße 48|77704||22a|19f|o
+Rebstock|h|||Meisenbühl 19|77704||1rk|14c|o
+Renchtalblick|h|||Bellensteinstraße 9|77704||1qj|1ca|o
+Rose|h|||Herztal 88|77704||1re|10u|o
+Waldhotel Grüner Baum|h|||Alm 33|77704||1lu|1gt|o
+Zur Sonne|h|||Hauptstraße 34|77704||1s3|1dn|o
+Dilgerhof|ap||4|Schlatten 15|77704||1pa|18o|mo
+Fiegenhof|ap||4|Wäldenstraße 38|77704||1aa|1ey|mo
+Appartement touristique (nom non renseigné)|ap||||||1oi|1gr|mo
+Bienehisli|ch||||||1k9|15t|mo
+Brennhisli|ch||||||1kc|15x|mo
+Ferienwohnung Jack-Inn|ap|||Steinstraße 12|77704||1wh|xm|mo
+Ferienwohnung Moosblick|ap|||Springstraße 49|77704||1xe|1c5|mo
+Hôtel (nom non renseigné)|h||||||1zb|1g2|mo
+Jugendhaus St. Hubertus|ch|||Schwend 30|77704||1we|1lm|mo
+Rebhisli|ch||||||1k8|15v|mo
+Schwarzwälder Waldhütten Zauber|ch|||Weintalstraße 28|77704||1k8|15l|mo
+Waldhisli|ch||||||1ka|15w|mo

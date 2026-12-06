@@ -1,0 +1,7 @@
+@de_markersdorf|50.9|14.7|de|Markersdorf
+Gerichtskretscham|mh|||Hohe Straße 3|02829||1wv|1jf|o
+Hotel Kreuzbergbaude|h||||||1j2|1n5|o
+Marschall Duroc|h|||Girbigsdorfer Straße 3|02829||1xn|1nl|o
+Naturpark Kanone|mo|||An der Kanone 1|02829||1wq|13t|o
+St. Wenzeslaus-Stift|mh||||||1iq|1mc|o
+Ferienwohnung Sonnenblume|ap|||Siedlerweg 28|02829||1nz|1nv|mo

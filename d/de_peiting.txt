@@ -1,0 +1,7 @@
+@de_peiting|47.6|10.8|de|Peiting
+Gasthaus Lamprecht|h||6|1|86971||1a2|sb|o
+Alpenhotel Pfaffenwinkel|h||||||1ik|xt|o
+Bioferien Martin Bleichner|ah||||||15b|10o|o
+Hotel Restaurant Dragoner/Grubers Steak-Stube|h|3|||||1i1|yb|o
+Kainz Hof|mh||||||15b|10s|o
+Zum Pinzger|h|||Hauptplatz 9|86971||1il|xz|o

@@ -1,0 +1,22 @@
+@de_elzach|48.0|7.9|de|Elzach
+Aktiv Hotel Elzach|h|||Am Schießgraben 11|79215||1cf|1b0|o
+Bäracker|h||||||1i0|278|o
+Elzland Hotel Pfauen|h|||Pfauenstraße 6&8|79215||1nf|1w5|o
+Ferienhaus Schlosshof|mh|||Schlosshofweg 3|79215||1qj|1bd|o
+Fewo Weitblick|h|||Auf dem Edler 22|79215||1a5|1cr|o
+Gästehaus|mh|||Waldkircher Straße 6|79215||1na|1v0|o
+Gästehaus|mh|||Triberger Straße 8A|79215||1ne|1vq|o
+Hotel Gasthof Adler|h|||Waldkircher Straße 2|79215||1na|1v8|o
+Hotel Gasthof Schützen|h|||Waldkircher Straße 5|79215||1n7|1uz|o
+Landgasthof Rössle|h|||Triberger Straße 35|79215||1ky|208|o
+Munde Biereck|h||||||1py|15r|o
+Richebächli|h|||Reichenbach 5|79215||1dl|1fh|o
+Schöne Aussicht|h||||||1hw|279|o
+Appartement touristique (nom non renseigné)|ap|5|||||1gr|1et|mo
+Bären Elzach|ap|||Hauptstraße 59|79215||1cj|1bq|mo
+Funihof|ap|||Schlosshofweg 1|79215||1pe|1dq|mo
+Isidorishof|ap|||Windenbach 3|77796||1sw|1zm|mo
+Maison d'hôtes (nom non renseigné)|mh|||Waldkircher Straße 1|79215||1ne|1v8|mo
+Prinzbachhof|ap||||||1sf|21q|mo
+S’Fleckli|ap|||Schlosshofweg 2|79215||1pi|1dl|mo
+Valentia Hütte|ch||||||1et|18m|mo

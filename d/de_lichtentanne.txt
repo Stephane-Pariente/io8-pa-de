@@ -1,0 +1,4 @@
+@de_lichtentanne|50.5|12.2|de|Lichtentanne
+Gasthof Thanhof|mh|||Thanhofer Straße 103|08115||1hf|1je|o
+Pension Roland Taut|mh|||Burgstraße 13|08115||1da|1kw|o
+Zum Hollerbusch|mh|||Alte Straße 15|08115||17a|1v6|o

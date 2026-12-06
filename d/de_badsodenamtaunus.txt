@@ -1,0 +1,14 @@
+@de_badsodenamtaunus|50.0|8.3|de|Bad Soden am Taunus
+Hotel Bonjour|h|4|40|Sebastian-Kneipp-Straße 9|65812||145|1m4|o
+Waldhotel Bad Soden|h||35|Sebastian-Kneipp-Straße 1|65812||13w|1lt|o
+Zur guten Quelle|h||7|Königsteiner Straße 178|65812||177|1h4|o
+Apart Hotel|h|||Parkstraße 3|65812||150|1jq|o
+Frankfurter Hof|h|||Dachbergstraße 2|||13l|1iv|o
+H+ Hotel Bad Soden|h|||Königsteiner Straße 88|65812||14r|1jl|o
+Hotel Batzenhaus|h|||Königsteiner Straße 157|65812||16t|1h6|o
+Hotel Concorde|h|3||Am Bahnhof 1|65812||13s|1kg|o
+Hotel Rheinischer Hof|h|||Am Bahnhof 3|65812||13v|1kg|o
+Milbor Hotel|h||||65812||13u|1k9|o
+Thermen Hotel|h||||||14y|1lj|o
+Ferienwohnung Schellberg|ap|||Am Schellberg 8|65812||16m|1hu|mo
+Hôtel (nom non renseigné)|h||||||13l|1k2|mo

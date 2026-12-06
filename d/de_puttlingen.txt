@@ -1,0 +1,13 @@
+@de_puttlingen|49.1|6.7|de|Püttlingen
+Appartement Etzenhofen|mh|||Hauptstraße 170|66346||1my|1mx|o
+Domizil Alte Post|h|||Bahnhofstraße 7|66346||1fx|1f9|o
+Hotel Stadt Püttlingen|h|||Am Burgplatz 18|66346||1fn|1ff|o
+FeWo Franzi|ap||1|Saarlouiser Straße 74|66346||1ox|1iw|mo
+FeWo Metzger|ap||1|Püttlinger Straße 14|66346||1id|1ir|mo
+FeWo Naturblick|ap||1|Fliederweg 10|66346||1na|1ks|mo
+Auberge d’Or|ch|||Grubenstraße 30|66346||1i9|1k9|mo
+Ferienwohnung Albert|ap|||Ludwigstraße 31|66346||1ed|1ct|mo
+Ferienwohnung Klein|ap|||Hauptstraße 93|66346||1le|1kk|mo
+Ferienwohnung Kockler|ap|||Kyllbergstraße 88|66346||1n6|1k1|mo
+Ferienwohnungen Bärenhaus|ap|||Am Pfarrgarten 4|66346||1ku|1i0|mo
+Ferienwohnungen Himbert|ap|||Engelfanger Straße 22a|66346||1ip|1j1|mo

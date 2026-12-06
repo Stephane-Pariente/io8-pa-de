@@ -1,0 +1,4 @@
+@de_alsdorf|50.7|6.0|de|Alsdorf
+City Hotel Alsdorf|h|||Hubertusstraße 8|52477||1cn|1a1|o
+Corso|h||||||1e1|197|o
+Hotel Haus Broichtal|h||||||19d|16y|o

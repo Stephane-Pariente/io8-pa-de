@@ -1,0 +1,18 @@
+@de_salzgitter|51.9|10.1|de|Salzgitter
+Haus Liebenhall|h||||||14j|240|o
+Hotel "Zur Linde"|mh|||Museumstraße 35|38229||1th|1tc|o
+Hotel An der Meesche|mh|||Söhlekamp 42|38228||1ui|1oa|o
+Hotel BonaMari|h||||||13c|20d|o
+Hotel Harßhof|h|||Braunschweiger Straße 128|38259||16g|24c|o
+Hotel Reiterhof|h||||||1cj|1qa|o
+Hotel am See|h|||Kampstraße 37-41|38226||1xj|1op|o
+Hotel-Gasthof Keune|h||||||1le|1zh|o
+Kaiserquelle|h|3||Söhlekamp 11|38228||1vc|1o7|o
+Kniestedter Hof|h|||Breslauer Straße 20|38259||162|23x|o
+Landhaus Nauenburg|h||||||19k|1bn|o
+Peak Hotel|h|||Burgbergstraße 147|38228||1pp|1g5|o
+Pension Stumpe|mh||||||1wi|2mh|o
+Ratskeller|h|||Marktplatz 10|38259||14u|23g|o
+Zur Linde|h|||Thingstraße 11|38239||26q|2hp|o
+Üfinger Hof|mh||||||2bg|2eo|o
+Hôtel (nom non renseigné)|h||||||14k|22p|mo

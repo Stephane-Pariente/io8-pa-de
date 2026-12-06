@@ -1,0 +1,9 @@
+@de_querfurt|51.1|11.3|de|Querfurt
+Hotel zur Sonne|h|||Freimarkt 4|06268||24q|2b7|o
+Pension Corina|h|||Querfurter Straße 27|06268||1sy|19a|o
+Querfurter Hof|h|||Merseburger Straße 05|06268||25u|2bg|o
+Quernetal|h||||||250|1sd|o
+Schloß Lodersleben|mh||||||254|1tf|o
+Zimmervermietung Bredy|mh|||Ziegelrodaer Straße 2|06268||1z7|1xb|o
+Ferienhaus Himmelsscheibe|ch|||Platz der Werktätigen 8|06268||1t6|1ao|mo
+Schloss Zingst Ferienwohnungen|ap|||Nebraer Straße 13|06268||1i3|216|mo

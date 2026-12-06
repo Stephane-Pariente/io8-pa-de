@@ -1,0 +1,41 @@
+@de_kressbronnambodensee|47.4|9.4|de|Kressbronn am Bodensee
+Gasthaus zum Rebstock|h|2|23|Hauptstraße 22|88079||1ij|1j6|o
+Boutique Hotel Friesinger|h||7|Bahnhofstraße 5|88079||1i1|1jm|o
+Bodensee-Hotel Sonnenhof|h|||Sonnenhof 8|88079||1fk|1mq|o
+Bürgerstüble|h|||Tunauer Weg 6|88079||1i0|1as|o
+Claudi`s Radl Stadl|h|||Kirchstraße 9/1|88079||1j0|1jh|o
+Frohe Aussicht|mh|||Kümmertsweiler 1|88079||1iv|1t5|o
+Fugunt|mh|||Betznauer Straße 23|88079||1jl|1ji|o
+Gasthaus Engel|mh||||||1ho|1jz|o
+Gasthaus Seerose|mh|||Nitzenweiler 12|88079||1mu|1r6|o
+Gasthof Brennerei zum Forst|mh|||Wiesenweg 6|88079||1ja|1o7|o
+Gasthof Löwen|mh||||||1j8|1ki|o
+Gasthof Prantl|mh||||||1j9|1k6|o
+Gästehaus Krone|mh||||||1hx|1k2|o
+Haus Gruber|mh|||Am Dorfbach 11|88079||1n7|1i5|o
+Haus Pfitzer-Dietenberger|mh|||Tunauer Weg 19|88079||1hu|1b2|o
+Hofgut am Schleinsee|mh||||||1no|1sa|o
+Hotel Krone|h|||Hauptstraße 41-45|88079||1i1|1jz|o
+Landgasthof Rössle|mh|||St.-Gallus-Straße 47|88079||1jk|1oh|o
+Pension am Bodensee|mh|||Bodanstraße 7|88079||1ga|1ix|o
+Rosenhof|mh|||Bodanstraße 2|88079||1gc|1ja|o
+Seehotel Kressbronn|h|||Uferweg 5|88079||1g2|1jc|o
+Teddybärenhotel|h|||Nonnenbacher Weg 33|88079||1i3|1jd|o
+Yachthotel Schattmaier|h|||Im Wassersportzentrum 12|88079||1fn|18l|o
+Appartement touristique (nom non renseigné)|ap|3|||||1g4|1nj|mo
+Appartement touristique (nom non renseigné)|ap||||||1hj|1l0|mo
+Berger Hof|ap|||Zum Berger Weiher 6|88079||1ly|1kv|mo
+Bootshaus Brunnenkresse|ch||||||1nf|1so|mo
+Die Hiemers|ap|4|||||1iz|1rj|mo
+Ferienhaus Behler|ap|3||Dorfstraße 55|88079||1fz|1nm|mo
+Ferienhof Büchele|ap|2||Hüttmannsberg 9|88079||1kl|1qg|mo
+Ferienhof Lang|ap|5||Hasenweide 18|88079||1fc|1nn|mo
+Ferienwohnung Brigitte Müller|ap|||Im Schöpfen 34|88079||1jf|1oz|mo
+Ferienwohnung Fischerdorf|ap|||Brühlstraße 32|88079||1gk|1ii|mo
+Ferienwohnung Seeschwalbe|ap||||||1gn|1ij|mo
+Ferienwohnungen Lavendel, Thymian & Rosmarin|ap||||||1no|1se|mo
+Ferienwohnungen Melisse & Liebstöckel|ap||||||1nq|1sa|mo
+Haus Fiegle|ap|||Mühlenweg 15|88079||1ge|1nh|mo
+Haus Schleinseeblick|ap|||Nitzenweiler 17|88079||1mo|1ra|mo
+Haus Schnell|ap|||6|88079||1kl|1lr|mo
+Schnaidter Hof|ch|||5|88079||1gh|1ae|mo

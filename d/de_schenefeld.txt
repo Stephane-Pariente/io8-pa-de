@@ -1,0 +1,4 @@
+@de_schenefeld|53.4|9.7|de|Schenefeld
+Hotel Klövensteen|h|||Hauptstraße 83|22869||1kc|wm|o
+Pension Wulff|h|||Hasselbinnen 4|22869||1hp|111|o
+XHG (guesthouse)|mh||||||1g0|10n|o

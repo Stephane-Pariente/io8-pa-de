@@ -1,0 +1,9 @@
+@de_wilthen|50.9|14.2|de|Wilthen
+Zur Linde|h||5||||1jm|1jt|o
+Landidyll Hotel Erbgericht|h|||Hauptstraße 25|02681||1ja|17f|o
+Naturfreundehaus Wilthener Hütte|ah|||Weifaer Straße 20|02681||1fy|1gc|o
+Oberer Gasthof|mh|||Neukircher Straße 32|02681||1j0|1ds|o
+Schöne Aussicht|h|||Sora 6|02681||1pd|1cs|o
+Alpakahof am Apfelwald|ap||||||1qa|15u|mo
+Appartement touristique (nom non renseigné)|ap|||Linkshäfen 1|02681||1jr|1kj|mo
+Ferienwohnung in den Bergen ***|ap|||Irgersdorf 4|02681||1mk|1ft|mo

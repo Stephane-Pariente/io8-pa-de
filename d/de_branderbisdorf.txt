@@ -1,0 +1,7 @@
+@de_branderbisdorf|50.7|13.1|de|Brand-Erbisdorf
+Brander Hof|h|||Markt 4|09618||1ba|1pn|o
+Pension Gisela|mh|||St. Michaeliser Straße 29|09618||1ae|1o9|o
+Pension Lange|mh|||Im Engen 1a|09618||14b|1gx|o
+Pension Sylvia|mh|||Ottengasse 1|09618||1ar|1mu|o
+Sporthotel Glück Auf Mönchenfrei|h|||Mönchenfrei 1|09618||100|1qp|o
+Zimmervermietung Hentzschel|h|||Untere Dorfstraße 47|09618||1a6|1na|o

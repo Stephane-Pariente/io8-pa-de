@@ -1,0 +1,17 @@
+@de_loffingen|47.7|8.1|de|Löffingen
+Bauernhof Schattenmühle|mh|||Schattenmühle 2|79843||13k|1pm|o
+Gasthaus Schattenmühle|h|||Schattenmühle 1|79843||13m|1pg|o
+Hotel Restaurant "Hexenschopf"|h|||Obere Hauptstraße 9a|79843||1f9|1wj|o
+Landgasthof Alpenblick|mh|||Bergstraße 37|79843||17u|1mx|o
+Landhotel Tanneneck|h|||An der Burg 1|79843||1jm|1xi|o
+Landhotel-Ochsen|h|||Rathausplatz 12|79843||1f4|1w4|o
+Ochsen|mh|||Lindenstraße 2|||1e8|2db|o
+Pension Schwarzwaldbahnhof|h|||Eisenbahnweg 1|||1ec|2at|o
+Verena`s Parkhotel|h|||Wildpark 1|79843||1jj|1u7|o
+Gästezimmer|ap||2|Stallegg 1|79843||17k|1hf|mo
+Chalet (nom non renseigné)|ch||||||1ru|224|mo
+Chalet (nom non renseigné)|ch||||||1jh|1t0|mo
+Haus Hirschen|ch|||Dorfstraße 5|79843||18c|2bw|mo
+Rochushaus|ch|||Rochusweg 3|79843||17a|1n2|mo
+Villa Grenzenlos|ap|||Bergstraße 33|||17x|1mm|mo
+Ökohaus Ibach|ch|||Studerstraße 14|79843||1fo|1zj|mo

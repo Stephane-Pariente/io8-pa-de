@@ -1,0 +1,5 @@
+@de_pudagla|53.8|13.9|de|Pudagla
+Ferienhaus Schulberg|mh|||Schulberg 1|17429||1ai|191|o
+Ferienhaus Wiesenstraße|mh|||Wiesenstraße 2|17429||1b7|19o|o
+Chalet (nom non renseigné)|ch||||||19f|13y|mo
+Chalet (nom non renseigné)|ch||||||19r|14h|mo

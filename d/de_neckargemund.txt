@@ -1,0 +1,30 @@
+@de_neckargemund|49.2|8.6|de|Neckargemünd
+Art Hotel|h|||Hauptstraße 40|69151||1i0|1j5|o
+Die Dependance|h|||Hauptstraße 57|69151||1i3|1iz|o
+Ilse Mayer|mh|||Pfluggasse 7|69151||1hq|1jk|o
+Jugendherberge Neckargemünd-Dilsberg|ah|||Untere Straße 1|69151||1j4|1tj|o
+Kredell|h|||Hauptstraße 67|69151||1i6|1it|o
+Zum Rössl|mh|||Heidelberger Straße 15|69151||1c2|1ba|o
+Ferienwohnung Am Elsenzhafen|ap||2|Hauptstraße 77a|69151||1i0|1il|mo
+Adler|ap|||Hauptstraße 30|69151||1hr|1jf|mo
+Am Hollmuth|ap|||Carl-Beck-Straße 32|69151||1fg|1jq|mo
+Appartement touristique (nom non renseigné)|ap|||Im Bildsacker 37|69151||1g2|1w4|mo
+Appartement touristique (nom non renseigné)|ap|||Finkenweg 1|69151||1i1|1uk|mo
+Appartement touristique (nom non renseigné)|ap|||Jakob-Bernhard-Straße 7|69151||1gw|1v8|mo
+Armitter|ap|||Im Schafgarten 9|69151||1hk|1vi|mo
+Baust|ap|||Konrad-von-Dürn-Straße 17|69151||1fz|1vz|mo
+Bißmann|ap|||Obere Straße 22|69151||1jd|1tm|mo
+Burgblick-Ziegler|ap|||Postweg 21|69151||1gq|1vs|mo
+Chalet (nom non renseigné)|ch|||Herrzehntenweg 14|69151||1fm|1ts|mo
+Chalet (nom non renseigné)|ch|||Ortsstraße 1|69151||1ij|1q5|mo
+Dilsberg Blick|ap|||Im Schafgarten 19|69151||1h7|1vl|mo
+Ferienwohnung Mohr|ap|||Heidelberger Straße 32|69151||1c5|1ba|mo
+Ferienwohnungen Flussufer - Altstadt|ap|||Am Hanfmarkt 16|69151||1ic|1il|mo
+G3 Boarding House|ap||||||19y|15g|mo
+Haus am Neckar|ap|||Am Mühlwald 6|69151||1ib|1q8|mo
+Hexenhaus|ch||||||1gm|1dw|mo
+Im Glück|ap||||||1db|19q|mo
+Pension Pflug|ap|||Bachgasse 1|69151||1dw|1u5|mo
+Schilderhäuschen|ap|||Am Hanfmarkt 4|69151||1i8|1im|mo
+Veste Dilsberg|ap|||Obere Straße 6|69151||1j5|1tm|mo
+Villa Veste Vos|ap|||Obere Straße 9|69151||1ja|1ti|mo

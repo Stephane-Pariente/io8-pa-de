@@ -1,0 +1,6 @@
+@de_riedstadt|49.7|8.3|de|Riedstadt
+Hotel 7 Schläfer|h|||Römerstraße 16|64560||10k|1f4|o
+Hotel Bett und Frühstück|h|||Backhausstraße 28|64560||18c|13p|o
+Hotel Hammann|h|||Ernst-Ludwig-Straße 11|64560||16n|1js|o
+Maison d'hôtes (nom non renseigné)|mh||||||126|19d|mo
+Naturfreundehaus Bootshaus Am Altrhein|ch|||Hallert 19|64560||xb|1d9|mo

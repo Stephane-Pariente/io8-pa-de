@@ -1,0 +1,4 @@
+@de_steinheimandermurr|48.8|9.1|de|Steinheim an der Murr
+Hotel Mühlenscheuer|h|||Mühlweg 5|71711||19q|1dw|o
+Höpfigheimer Hof|h|||Backhausstraße 5|71711||1eg|142|o
+Waldhotel Forsthof|h|||Forsthof 2|71711||1dq|1m8|o

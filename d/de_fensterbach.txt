@@ -1,0 +1,5 @@
+@de_fensterbach|49.3|11.9|de|Fensterbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel-Gasthof Wolfringmühle|h|||Wolfringmühle 3|92269||st|11o||1
+Hotel-Gasthof Wolfringmühle|h|4||Wolfringmühle 3|92269||st|11o||1
+Jugendlandheim Grimmerthal|ah||||||18a|15c|o

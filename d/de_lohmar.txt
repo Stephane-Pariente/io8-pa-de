@@ -1,0 +1,9 @@
+@de_lohmar|50.7|7.1|de|Lohmar
+Aggerschlösschen|h|||25|53797||1f3|14o|o
+Hotel am Stadthaus|h|||Hauptstraße 35|53797||13e|vl|o
+Landhotel Naafs-Häuschen|h||||||1lf|19j|o
+Lohmarer Brauhäuschen|h||||||11t|tz|o
+Zur Alten Fähre|h|||Brückenstraße 18|53797||136|se|o
+Adelenhof|ap||||||1oe|vi|mo
+Appartement touristique (nom non renseigné)|ap|||Jexmühle 51|53797||1me|15y|mo
+Heumann|ch|||Wiesenpfad 2|53797||13u|w4|mo

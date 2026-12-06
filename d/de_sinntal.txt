@@ -1,0 +1,4 @@
+@de_sinntal|50.1|9.4|de|Sinntal
+Bed & Breakfast by Lis|mh||||||165|1p2|o
+Landgasthof Jossgrund|h|||Spessartstraße 28|36391||12f|1hm|o
+Ferienhaus Emmerichsthal|ch||||||xh|1a4|mo

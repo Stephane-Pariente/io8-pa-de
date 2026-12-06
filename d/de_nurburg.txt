@@ -1,0 +1,21 @@
+@de_nurburg|50.2|6.8|de|Nürburg
+Dorint Hotel|h||||||11t|15k|o
+Döttinger Höhe|h||||||161|1eg|o
+Gästehaus Theresa|mh||||||14c|16k|o
+Gästezimmer Gabi Daun|mh||||||13y|166|o
+Haus Ringblick|mh||||||13f|16m|o
+Hotel Burgstube|h||||||14g|16o|o
+Hotel am Tiergarten|h|||Kirchweg 4|53520||13f|16i|o
+Hotel zur Burg|h||||||13v|16e|o
+Lindner Congress & Motorsport Hotel Nürburgring|h|4|||||10i|13t|o
+Lindner Eifeldorf Grüne Hölle|h||||||10e|14p|o
+Paddock|h|||Hauptstraße 34|53520||12v|15z|o
+Pension Daniels|mh|||Antoniusweg 1|53520||14a|17t|o
+Pension Familie Daun|mh|||Lächenweg 1|53520||13v|165|o
+Pension Zimmer|mh||||||12o|15x|o
+Pitlane|mh||||||13e|162|o
+Racer's Retreat|h||||||13i|16f|o
+Ring Inn Nürburg|mh|||Bergfriedenweg 1|53520||14j|15x|o
+Ringhaus - Home of Silver Arrows|h|||Hauptstraße 1|53520||14n|18k|o
+Getränke Schmitz|ch||||||13i|16l|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12s|15o|mo

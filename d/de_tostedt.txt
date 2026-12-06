@@ -1,0 +1,7 @@
+@de_tostedt|53.1|9.5|de|Tostedt
+Bostelmanns Hotel|h|||Unter den Linden 1|21255||1e5|1my|o
+Geyerhof|ah|||Riepshof 9|21255||131|1g0|o
+Hotel Wiechern|h|||Tostedter Straße 9|21255||1es|1sn|o
+Luetenshof - Heu-Hotel und Ferienwohnungen|ap|||Langeloh 2|21255||1d1|250|o
+bettis|mh|||Friedrich-Vorwerk-Straße 1|21255||1gp|1t2|o
+Claashoff Ferienwohnung|ap|||Hinter den Höfen 32|21255||1f7|1tb|mo

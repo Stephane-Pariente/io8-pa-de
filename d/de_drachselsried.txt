@@ -1,0 +1,49 @@
+@de_drachselsried|48.9|10.2|de|Drachselsried
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Berggasthof Hochstein|pe|||Hochfallweg 7|94256||1ka|m0u||1
+Berghütte Schareben|mh||||||1rs|m0b|o
+Ferienhotel Lindenwirt|h|||Unterried 9|94256||1i5|lxc|o
+Gasthof Oberried|pe|||Dorfstraße 21|94256||1jz|lwu||1
+Gasthof Pension "Zum Schlossbräu"|h|||Hofmark 1|94256||1l4|lpm|o
+Gutsgasthof Frath|pe|||Frath 5|94256|||||1
+Gästehaus Marianne|pe|||Hofmark 20|94256|||||1
+Gästehaus Ritz|pe|||Oberried, Schusterhöhe 5|94256||1is|ltw||1
+Hotel Falter|h|||Zellertalstraße 6|94256|||||1
+Hotel der Bäume|h|||Asbach 10|94256||1df|lmg||1
+Landhaus Riedelstein|pe|||Wieshof 2|94256|||||1
+Landhotel Margeritenhof|h|||Leitenfeld 9-11|94256||1io|lvt|o
+Restaurant Fräulein ANNA|h|||Zellertalstraße 6|94256||1li|lp4|o
+Wellness Hotel Riedlberg|h|4|||||1j2|m57|o
+Wellnesshotel Riedlberg|h|||Riedlberg 1|94256|||||1
+Berghof Kopp|ap|||Blachendorf 22|94256||||m|1
+Campingplatz Haufenmühle|cp||||||1kj|lpy|m|1
+Chalet Bauer|ap|||Schusterhöhe 34|94256||||m|1
+Das Bachhaus|ap|||Schönbacher Straße 38c|94256||||m|1
+Ferienanlage Riedbachtal|ap|||Schusterhöhe 3|94256||1j2|lua|m|1
+Ferienhaus Schönbacher Hütte|ch|||Schönbach 5|94256||1kk|m4q|mo
+Ferienhof Gröller|ap|||Grafenried, Kapellenweg 13|94256||||m|1
+Ferienhof Kopp|ap|||Oberried, Riedauerstraße 1|94256||||m|1
+Ferienhof Schauer|ch|||Bergstraße 11|94256||1dr|lol|mo
+Ferienhof Schmelmer|ap|||Kolbersbach 4|94256||||m|1
+Ferienwohnung Bauer|ap|||Fichtenweg 7|94256||||m|1
+Ferienwohnung Klaudia Müller|ap|||Oberried, Schusterhöhe 22|94256||||m|1
+Ferienwohnung Lettenmaier|ap|||Leitenfeld 3|94256||||m|1
+Ferienwohnungen Bruckmayer|ap|||Greilbühelweg 3 und 7|94256||||m|1
+Ferienwohnungen Edenhofer-Kollmer|ap|||Zellertalstraße 30|94256||||m|1
+Ferienwohnungen Schönbachtal|ap|||Schönbacher Straße 38a|94256||||m|1
+Gabelhof|ap|||Gabelhof 2|94256||||m|1
+Grundhof|ap|||Grund 1|94256||fph|1h2|m|1
+Gästehaus Danzer|ap|||Poschingerstraße 17|94256||||m|1
+Haus Gerlinde|ap|||Birkenweg 2|94256||||m|1
+Haus Heidi, Beck|ap|||Oberried, Mühlstraße 18|94256||||m|1
+Houerhof|ap|||Blachendorf 23|94256||||m|1
+Huber Maria|ap|||Kirchenstraße 9|94256||||m|1
+Kuchlerhof|ap|||Oberried, Dorfstraße 14|94256||||m|1
+Landhaus Zitzelsberger|ap|||Grafenried, Kapellenweg 6|94256||||m|1
+Landresort Muhrhof|ap|||Haberbühl 1|94256||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1hn|lxo|mo
+Pension Vogl|ap|||Poschingerstraße 6|94256||||m|1
+Sternenblick|ap|||Fichtenweg 2|94256||||m|1
+Waldhaus Sonnenberg|ap|||Staudenschedl 3|94256||||m|1
+Wellness-Ferienwohnungen Zellertalblick|ap|||Blachendorf 17|94256||||m|1
+Woidblick|ap||||||1me|lok|mo

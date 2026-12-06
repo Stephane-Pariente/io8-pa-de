@@ -1,0 +1,35 @@
+@de_pleinfeld|48.9|7.2|de|Pleinfeld
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel und Landgasthof Sonnenhof|h||55|Sportpark 9|91785||1my|t3l|o
+Sonnenhof|h||55|Sportpark 9-11|91785||1mv|t3h|o
+Floating Village Brombachsee|h||||||1qn|srv|o
+Gästehaus Kleeberger|mh|||Obere Dorfstraße 37|91785||1oo|sth|o
+Landhaus Folk|mh|||6|91785||1tu|t17|o
+Naturfreundehaus Brombachsee|ah|||Eichenweg 3|91785||1kw|t1b|o
+Pension "Zottmann"|mh|||Untere Dorfstraße 39a|91785||1oy|suy|o
+Pension Krone|mh|||Obere Dorfstraße 24|91785||1om|st1|o
+Pension Ritzer|h|||6|91785||1tc|t6x|o
+Zum Blauen Bock|h|||Brückenstraße 5|91785||1kz|t80|o
+Appartement touristique (nom non renseigné)|ap|||Sportpark 19/19a|91785||1my|t2z|mo
+BrombachSeeZeit|x|||Sportpark 30|91785||||m|1
+Brombachsee FeWo|ch|||Regelsbergstraße 16|91785||1oa|sqi|mo
+Chalet (nom non renseigné)|ch|||Leitenbuckstraße 2a|91785||1os|ssd|mo
+FEWO Christa Maurer|ap|||Untere Dorfstraße 6|91785||1oo|str|mo
+FEWO Hans-Werner Zeth|ap|||Pleinfelder Straße 6|91785||1v3|t52|mo
+FEWO Karl-Heinz Baumann|ap|||Sportpark 25|91785||1mv|t30|mo
+FeWo "Seebär" Fam. Storz|ch||||||1ny|sr4|mo
+FeWo Beim Schmied|ch||||||1om|st4|mo
+FeWo Riedl "Urlaub beim Krammer"|ap|||Obere Dorfstraße 40|91785||1om|sti|mo
+FeWo Ritzer|ch||||||1ov|ssi|mo
+Ferienhaus Krohe|ch||||||1o4|sra|mo
+Ferienhaus St. Florian|ap|||24|91785||1hy|slu|mo
+Ferienhaus Zum Holzwurm|ap|||31|91785||1hu|slw|mo
+Ferienwohnung FELI|ap|||Sportpark 27|91785||jb7|12t|m|1
+Ferienwohnung Gertrud Schiele|ap|||Kirschenweg 8|91785||||m|1
+Ferienwohnung Schertel|ap|||23a|91785||1hy|sm6|mo
+Ferienwohnungen Alois Gerstner|ap|||Obere Dorfstraße 30|91785||1oj|stb|mo
+Hofknecht|ap|||Kohlplatte 14|91785||1ld|ta1|mo
+K. u. B. Zwitzler|ch|||Leitenbuckstraße 4|91785||1ov|sse|mo
+Krohe|ch|||Bahnberg 30|91785||1o5|srb|mo
+Silver House|ap||||||1v7|t51|mo
+Xadu Greenhouse|ch|||St. Veit 41|91785||1l2|syf|mo

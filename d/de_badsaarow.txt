@@ -1,0 +1,26 @@
+@de_badsaarow|52.1|13.8|de|Bad Saarow
+Precise Resort Bad Saarow am Scharmützelsee|h||152|Parkallee 1|15526||12i|1rn|o
+a-ja Resort Bad Saarow|h||150|Am Golfplatz 2|15526||14x|1s3|o
+Villa Contessa|h|5|7|Seestraße 18|15526||1h4|1zb|o
+Bahnhofshotel Die Neue Bühne|h||||||1hu|21b|o
+Hotel Esplanade Resort & Spa|h|4||Seestraße 49|15526||1hb|1wf|o
+Hotel Raueneck|h|||Ahornallee 5|15526||1hl|1xw|o
+Hotel Victoria Suites|h|||Am Kurpark 3|15526||1gw|20c|o
+Jugendherberge Bad Saarow|ah|||Dorfstraße 20|15526||19v|21t|o
+Pension Friederike|mh|||Am See 49|15526||1oy|24d|o
+Pension Rosengarten|h|||Platanenstraße 1a|15526||1eg|1us|o
+Pfauenhof|mh||||||19z|1iy|o
+Restaurant Hotel am Werl|h|||Silberberger Straße 51|15526||1cq|1ut|o
+Velotel|h|||Ulmenstraße 2|15526||1hk|20z|o
+Appartement touristique (nom non renseigné)|ap||||||1gi|1zy|mo
+August Schulze der Büdner|ch||||||1a2|21m|mo
+Charming Appartments|ap||||||186|23h|mo
+Ferienhof am Trift|ch||||||19w|220|mo
+Ferienwohnung Liesbeth|ap|||Am Weinberg 10|15526||1ct|1u9|mo
+Goetheresidenz|ap|||Goethestraße 6|15526||1ct|20y|mo
+Haus Elsbeth|ch|||Am Weinberg 10|15526||1cu|1u8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1oz|24b|mo
+Salzträume am See|ch|||Silberberger Straße 16|15526||1gj|1v4|mo
+Tetensvilla|ch|||Seestraße 25|15526||1hd|1z3|mo
+Ulmenhaus|ch|||Ulmenstraße 16|15526||1hg|1z4|mo
+zur Alten Gärtnerei|ch|||Kolpiner Straße 15|15526||1ic|1t1|mo

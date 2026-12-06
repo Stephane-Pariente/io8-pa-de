@@ -1,0 +1,5 @@
+@de_reichenbachanderfils|48.6|9.3|de|Reichenbach an der Fils
+Hotel Apart|h|3|13|Wilhelmstraße 47|73262||uw|1at|o
+Hotel Garni Mila|h||13|Blumenstraße 47|73262||vb|19y|o
+Hotel zum Bock|h|||Karlstraße 6/1|73262||v0|18r|o
+Wolfs Stuben|h|||Ulmer Straße 12|73262||uc|19l|o

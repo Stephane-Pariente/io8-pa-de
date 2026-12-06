@@ -1,0 +1,66 @@
+@de_neuharlingersiel|53.5|7.5|de|Neuharlingersiel
+Pension Sandra|mh||4|Altharlingersiel Ortskern 4|26427||1g4|20d|o
+Am alten Hafen|mh|||Altharlingersiel Ortskern 7|26427||1ft|20e|o
+DJH Resort Club-Jugendherberge Neuharlingersiel|ah|||Bettenwarfen 2-14|26427||1gz|1fg|o
+Haus Medusa|mh|||Blockshausen 18|26427||1i6|1hf|o
+Haus Remmers|mh|||Altharlingersiel Ortskern 28|26427||1er|20s|o
+Haus Sandkasten|mh|||Klein Margens 1|26427||1bx|1c2|o
+Haus am Meer|h|||Nordseestraße 16|26427||1iw|1j3|o
+Hotel Peters|h|||Seriemer Weg 8|26427||1j2|1lp|o
+Hotel Rodenbäck|h|||Am Hafen Ost 2|26427||1jg|1km|o
+Hotel-Pension Holum garni|h|||Großholum-West 3|26427||1e7|1fj|o
+Janssen´s Hotel|h|||Am Hafen West 7|26427||1jn|1kd|o
+Kastanienhof|ah||||||1f9|1nn|o
+Kissmann "von Eucken-Weg 21"|h|||Von-Eucken-Weg 21|26427||1iv|1lf|o
+Landhaus am Grafthof|mh|||Mühlenstrich 5a|||1gc|1js|o
+Landhotel Bauernstuben|h|||Großholum-Dorfstraße 10|26427||1e7|1fp|o
+Logia Hotel Garni|h|||Altharlingersiel Ortskern 14-16|26427||1fu|204|o
+Mingers|h|||Am Hafen West 1|26427||1ji|1ke|o
+Nordstern - Hotel & Restaurant|h|4||Ostbense an der L 5 9|26427||1fd|xv|o
+Oll School|mh|||Altharlingersiel Ortskern 10|26427||1fz|208|o
+Pension "Die Schlafstube"|h|||Großholum-Ost 4|26427||1e7|1g0|o
+Pension Hillrichshof|mh|||Fetter Strich 2|26427||1hf|1fu|o
+Poggenstool|h|||Addenhausen 1|26427||1j6|1hz|o
+Strandhotel|h|||Zum Deich 4|26427||1jg|1hq|o
+Teestube am Seedeich|h|||Deichringstraße 27|26427||1j0|1gu|o
+Wiesenhof Nordsee|ap||4|Hartward-Ost 8|26427||1b7|xk|mo
+Appartement touristique (nom non renseigné)|ap||||||1h6|1yx|mo
+Appartement touristique (nom non renseigné)|ap|||Bootsweg 16|26427||1iu|1i9|mo
+Appartementhaus "Störmhuus"|ap|||Am Hafen Ost 18|26427||1jn|1kt|mo
+Deichhof Ostbense|ap|||Ostbense an der L 5 8|26427||1fp|13i|mo
+Ferienhaus "Carolinenhof 9"|ch|||Carolinenhof 9|26427||1il|1kr|mo
+Ferienhaus Friesenkate|ch|||Nelkenweg 3a|26427||1j2|1id|mo
+Ferienhaus Konteradmiral Varrentrapp|ch|||Blockshausen 3|26427||1ic|1he|mo
+Ferienhaus Land Unter|ap|||Nordseestraße 12|26427||1iz|1ix|mo
+Ferienhaus Wattwurm|ch|||Bojenweg 8|26427||1in|1j9|mo
+Ferienhof Albers|ap|||Buschhaus 4|26427||1dq|19i|mo
+Ferienhof Heyken „Hof up de Höcht“|ap|||Großholum-Dorfstraße 11|26427||1e1|1fx|mo
+Ferienwohnung auf dem „Berghof“|ap|||Marz 1|26427||1cd|13e|mo
+Ferienwohnung „Oll Köken“|ap|||Carolinenhof 10|26427||1ir|1kj|mo
+Ferienwohnungen Hillrichshof|ap|||Fetter Strich 2A|26427||1hj|1fl|mo
+Ferienwohnungen „Diekhuus“|ap|||Nordsternweg 2|26427||1fw|yh|mo
+Galerie Deichblick|ap|||Osquarder Weg 24|26427||1b0|w1|mo
+Hanna Jacobs|ap|||Seriemer Weg 2|26427||1j1|1lg|mo
+Haus Andreesen|ap|||Mühlenstrich 6|26427||1id|1hk|mo
+Haus Dörpschool|ap|||Großholum-Dorfstraße 12|26427||1e2|1fn|mo
+Haus Eilers|ap|||Möwenweg 8|26427||1ip|1iw|mo
+Haus Gorch Fock|ap|||Seriemer Weg 5|26427||1j4|1li|mo
+Haus Katenbrink|ch|||Bojenweg 12|26427||1il|1j5|mo
+Haus Morgenstern|ap|||Ankerweg 8|26427||1jb|1iy|mo
+Haus Nordsee|ap|||Zum Deich 12|26427||1jd|1ht|mo
+Haus ter Haar|ap|||Süderriff 15|26427||1ie|1ja|mo
+Hôtel (nom non renseigné)|h|||Osterweg 10|26427||1j9|1lr|mo
+Kissmann "Alt-Addenhausen 2"|ch|||Alt Addenhausen 2|26427||1ip|1h3|mo
+Kissmann "Bootsweg 18"|ch|||Bootsweg 18|26427||1it|1i8|mo
+Landhaus Meer|ap|||Ostbense am Deich 13|||1gi|11y|mo
+Landhaus Osquard|ch|||Muschelweg 1|26427||1at|w7|mo
+Landhaus „Schwanenhof“|ap|||Ostbense an der L 5 11|26427||1f7|wv|mo
+Lord Nelson|ch|||Nelkenweg 1a|26427||1j5|1ii|mo
+Maison d'hôtes (nom non renseigné)|mh|||Nelkenweg 1|26427||1j7|1ij|mo
+Marlies|ap|||Seriemer Weg 13|26427||1j7|1m2|mo
+Neptunhuus|ch|||Seglerweg 20|26427||1im|1id|mo
+Nordseekrabbe Appartements|ap|||Carolinenhof 7|26427||1io|1ky|mo
+Reit- u. Ferienhof Maack|ap|||Ostbense an der L 5 3|26427||1f7|13d|mo
+Shalom|ap|||Blockshausen 26|26427||1i4|1hq|mo
+Süderriff 20|ap||||||1ia|1j8|mo
+Utkiek im Wohnhaus Sandkuhle|ch|||Schillhörn 6|26427||1h7|1yw|mo

@@ -1,0 +1,11 @@
+@de_montabaur|50.3|7.7|de|Montabaur
+Hotel Löwenguth|h|||Elgendorfer Straße 47|56410||11w|wf|o
+Hotel Peterstor|h|||Peterstorstraße 1|56410||11a|10v|o
+Hotel Schloss Montabaur|h|4|||||12j|zg|o
+Pension Schmidt|mh||||||t8|1ah|o
+Posthotel Hans Sacks|h|||Bahnhofstraße 30|56410||129|za|o
+Schlemmer|h||||||11p|10i|o
+Tin Inn|h||||||yy|wv|o
+Ferienwohnung Bleicher|ap|4||Sonnenring 3|56410||13a|131|mo
+Homebase - Jewelhouse|ch|||Bahnhofstraße 18|56410||125|zr|mo
+Rossbergerhof|ap|||Rossberger Hof 4|56410||10q|155|mo

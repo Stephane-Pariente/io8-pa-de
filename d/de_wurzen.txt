@@ -1,0 +1,19 @@
+@de_wurzen|51.2|12.6|de|Wurzen
+Herrenhaus Schmölen|mh||||||15u|yr|o
+Pension "Am Bahnhof"|mh|||Stephanstraße 1|04808||19q|11q|o
+Pension am Markt|mh|||Liegenbank 3|||1b3|11g|o
+Pension-CD International|mh|||Albert-Kuntz-Straße 21|04808||1bx|11q|o
+Pilgerherberge "Zur Kräuterfee"|ah||||||1b9|123|o
+Pilgerherberge des katholischen Pfarramts|ah||||||1b7|16b|o
+Schloss Wurzen|h||||||1b4|10s|o
+Ferienwohnung Daniel Schirmer|ap||1||||1ai|10r|mo
+Apartment "König Georg"|ap||||||1dg|z9|mo
+Fair Schlafen|ap|||Dresdener Straße 38|04808||1a0|13h|mo
+Ferienwohnung "Zur alten Tischlerei"|ap||||||1a9|13j|mo
+Ferienwohnung Knispel|ap||||||16z|1dt|mo
+Ferienwohnung Petzold|ap||||||1aq|12r|mo
+Ferienwohnung Sebastian|ap||||||1bj|14g|mo
+Ferienwohnung in Wurzen - Familie Ilgner|ap||||||1dq|11e|mo
+Ferienwohnungen Krückeberg|ap||||||1cl|12p|mo
+Ferienwohnungen Wurzen "Ringelnatz & Lichtwer"|ap||||||1cd|125|mo
+Schlafen im Muldetal|ap||||||15p|11c|mo

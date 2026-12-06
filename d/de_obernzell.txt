@@ -1,0 +1,7 @@
+@de_obernzell|48.4|13.4|de|Obernzell
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Alte Schiffspost|h|||Marktplatz 1|||16q|1ut|o
+Gasthof "Hotel zur Post"|h|||Hauptstraße 22-24|94130||19k|1ec|o
+Hotel Edlhof|h|||Edlhofstraße 10|94130||19o|1ai|o
+Landhotel Donaublick|h|||Matzenberger Straße 36|94130||18g|1t1|o
+Ferienwohnung Fam. Wandl|ap|||Jochensteiner Straße 25|94130||||m|1

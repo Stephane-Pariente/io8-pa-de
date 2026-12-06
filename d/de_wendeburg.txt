@@ -1,0 +1,4 @@
+@de_wendeburg|52.2|10.2|de|Wendeburg
+Altes Landhaus Meerdorf|h|3|10|Woltorfer Straße 13|38176||14l|wb|o
+Hotel zum Jägerheim|h|||Meerdorfer Straße 40|38176||14v|17n|o
+Wendezeller Stuben|h|||Braunschweiger Straße 35|38176||xx|1ie|o

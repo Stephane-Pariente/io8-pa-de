@@ -1,0 +1,5 @@
+@de_tawern|49.5|6.4|de|Tawern
+Gästezimmer Scheidt|mh||2||||1cf|ww|o
+Ferienwohnung Schreiner|ap||2|Trierer Straße 13|54456||1c0|yd|mo
+Ferienwohnung Alfred Fettes|ap||||||1bv|vu|mo
+Ferienwohnung Hardwald|ap||||||19t|zc|mo

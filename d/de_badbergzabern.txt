@@ -1,0 +1,22 @@
+@de_badbergzabern|48.9|7.8|de|Bad Bergzabern
+Freizeit- und Begegnungsstätte Haus am Wonneberg|ah||15|Wiesenstraße 20/22|76887||1io|1g1|o
+Am Wonneberg|mh|||Beethovenstraße 16a-16b|76887||1i2|1h5|o
+Bergzaberner Hof|h|4||Königstraße 55-57|76887||1kb|1j5|o
+DJH Südpfalz-Jugendherberge|ah|||Altenbergweg 0|76887||1ka|1gv|o
+Gästehaus Ehrhardt|mh|||Königstraße 3|76887||1jw|1ie|o
+Gästehaus Schönblick|mh|||Petronellastraße 14|76887||1iy|1hq|o
+Gästehaus Ursula|mh|||Lessingstraße 13|76887||1it|1hs|o
+Hotel Luise|h|||Kurtalstraße 60|76887||1jk|1ew|o
+Hotel Luisenpark|h|3||Kurtalstraße 57|76887||1jh|1en|o
+Hotel Seeblick|h|||Kurtalstraße 71|76887||1jo|1dt|o
+Interest|mh|||Tabernae-Montanus-Straße 17|76887||1ib|1h2|o
+Kurparkblick|h|3||Kurtalstraße 47|76887||1je|1fr|o
+Pfalzblick|mh|||Mozartstraße 17|||1i5|1h8|o
+Pfälzer Wald|h|||Kurtalstraße 77|76887||1k6|1cp|o
+Sonne|mh|||Beethovenstraße 18|||1i2|1h0|o
+Südpfalz|mh|||Tabernae-Montanus-Straße 15|76887||1ic|1h9|o
+Waldblick|mh|||Tabernae-Montanus-Straße 9|76887||1ie|1hg|o
+Weinberg|mh|||Richard-Wagner-Straße 2|||1i9|1hc|o
+Weinstraße|mh|||Tischbergerstraße 3|76887||1i5|1gk|o
+Haus Astrid und Christian Knorn|ap|||Neugasse 22|76887||1jw|1ja|mo
+Rundblick|ap|||Tabernae-Montanus-Straße 18|||1if|1h5|mo

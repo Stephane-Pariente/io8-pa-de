@@ -1,0 +1,13 @@
+@de_lich|50.3|8.6|de|Lich
+Landhaus Klosterwald|h||18|Zum Klosterwald 1|35423||1i2|1fp|o
+Die Pforte|ah||2|Ortsstraße 35|35423||1uj|2c9|o
+Haus Herrenhof|mh||||||1tq|2j9|o
+Haus an der Sonne|mh||||||1uw|2d4|o
+Holländischer Hof|h|||Braugasse 8|35423||1oz|1oq|o
+Hotel Ambiente|h|||Hungener Straße 46|35423||1mw|1q0|o
+Hotel Schneider|h|||Oberstadt 25|35423||1p9|1pl|o
+Löwenstein Hotel|h||||||1nz|1oq|o
+Pfaffenhof|h|||Butzbacher Straße 25|35423||1di|180|o
+Steinesmühle|ah||||||1wg|2g0|o
+Ferienwohnung Ronge|ap||||||1p9|1pd|mo
+Pension am Römerhof|ap||||||17v|12o|mo

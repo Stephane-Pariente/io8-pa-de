@@ -1,0 +1,6 @@
+@de_holzkirchen|47.7|11.5|de|Holzkirchen
+Alte Post|h||||83607||1cy|1k0|o
+Hotel Altwirt|h||||||149|1da|o
+Hotel Konrad Pötzel Holzkirchen|h|||Rosenheimer Straße 16-18|83607||1eb|1kn|o
+Pension Rauferhof|mh|||Miesbacher Straße 29|83607||1d4|1m9|o
+Snooze Apartments Holzkirchen|ap||||||1e1|1jh|mo

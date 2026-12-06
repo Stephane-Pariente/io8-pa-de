@@ -1,0 +1,5 @@
+@de_bohmte|52.2|8.1|de|Bohmte
+Gieseke-Asshorn|h|||Bremer Straße 55|49163||1ae|1n4|o
+Hotel Knostmann|h|||Reininger Straße 6|49163||1ua|1go|o
+Hotel Restaurant Leckermühle|h|||Leckermühle 7|49163||14f|16f|o
+Casa Luisa Am Eichenhof|ch|||Bruchheide 5B|49163||1ea|1kl|mo

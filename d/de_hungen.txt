@@ -1,0 +1,8 @@
+@de_hungen|50.3|8.8|de|Hungen
+Landhotel Nonnenroth|h||9|Hauptstraße 2|35410||1ow|us|o
+Hotel am Markt|h|||Liebfrauenberg 3|35410||1cn|rz|o
+Appartement touristique (nom non renseigné)|ap||||||1cf|s9|mo
+Elsa|ap||||||1ci|rx|mo
+Ferienwohnungen am Grauberg|ap|||Graubergstraße 27|35410||1l7|11u|mo
+Frieda|ap||||||1ci|rv|mo
+Horloffblick|ap||||||1d2|t7|mo

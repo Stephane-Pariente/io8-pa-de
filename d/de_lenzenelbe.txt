@@ -1,0 +1,13 @@
+@de_lenzenelbe|52.9|11.2|de|Lenzen (Elbe)
+Alte Wassermühle Lenzen|h|||Mühlenweg 33|19309||1il|27e|o
+Appartementhof Fastnacht am See|mh|||Leuengarten 1|19309||1ml|2mq|o
+Haus Lenzen e. V.|mh|||Leuengarten 2|19309||1ma|2n5|o
+Historische Burgschule|mh|||Schulstraße 9|19309||1gz|24o|o
+Pension Bartoschewitz|mh|||Hamburger Torstraße 1|19309||1i4|23r|o
+Zur Hauptwache Gästezimmer|mh|||Hauptwache 1|19309||1gy|23x|o
+Zur Waldschänke|mh||||||24k|1g0|o
+ahead burghotel|h|4||Burgstraße 3|19309||1gs|24z|o
+Chalet (nom non renseigné)|ch||||||1mn|2m3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1il|27i|mo
+Maison d'hôtes (nom non renseigné)|mh|||Zur Kegelbahn 9|19309||1lo|1r4|mo
+StayRaus GmbH|ch||||||1mp|2me|mo

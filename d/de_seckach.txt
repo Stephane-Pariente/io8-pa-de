@@ -1,0 +1,5 @@
+@de_seckach|49.3|9.2|de|Seckach
+Christophorus|mh|||Klingestraße 11|74743||130|17m|o
+Elisabeth|mh|||Klingestraße 7|74743||12t|17j|o
+Pension Paula|mh|||Brückenstraße 1|74743||10v|1c4|o
+Sankt Rafael|mh||||||13i|171|o

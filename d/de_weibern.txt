@@ -1,0 +1,7 @@
+@de_weibern|50.3|7.0|de|Weibern
+Hotel und Landgasthof Zum Bockshahn|h||||56746||12v|un|o
+Hotel-Restaurant Eifelstube|h|||Bahnhofstraße 4|56745||tj|142|o
+Appartement touristique (nom non renseigné)|ap|||Am Sonnenhang 9|56745||un|15n|mo
+Ferienwohnung Schmitt|ap|||Eichertstraße 8|56745||tj|13q|mo
+Fewo Alte Mühle|ap|||Eichertstraße 70|56745||s8|12h|mo
+Hôtel (nom non renseigné)|h||||||yk|y5|mo

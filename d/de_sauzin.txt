@@ -1,0 +1,4 @@
+@de_sauzin|53.9|13.6|de|Sauzin
+Appartement touristique (nom non renseigné)|ap||||||x5|1e4|mo
+Appartement touristique (nom non renseigné)|ap|||Koppelweg 7b|17440||xf|1d7|mo
+Ferienwohnungen Dirk Ostmann|ap|||Koppelweg 13a|17440||xf|1co|mo

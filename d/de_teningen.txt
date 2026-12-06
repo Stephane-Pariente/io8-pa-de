@@ -1,0 +1,12 @@
+@de_teningen|47.9|7.6|de|Teningen
+Hiss Brunnenhof, Hofladen|mh||||||1j6|14j|o
+Krone|h|||Bottinger Straße 29/1|79331||1kv|1dn|o
+Landgasthof Löwen|h|||Breisacher Straße 15|79331||1lb|1cn|o
+Rebstock|h|||Wirtstraße 2|79331||1h8|1fb|o
+Steakhaus Alte Schmiede|mh|||Hauptstraße 19|79331||1ug|1l3|o
+Weingut Hiss|mh||||||1hv|14x|o
+Appartement touristique (nom non renseigné)|ap|||Sophie-Deicke-Weg 10-12|79331||1lp|1dv|mo
+Appartement touristique (nom non renseigné)|ap|||Hauptstraße 19|79331||1ug|1l4|mo
+Ferienwohnungen Ehrler|ap|||Mundinger Weg 6|||1u3|1mm|mo
+Maison d'hôtes (nom non renseigné)|mh|||Sanderstraße 4|79331||1uf|1ls|mo
+Storchenhof Teningen|ap|||Bahlinger Straße 25|79331||1qv|1lf|mo

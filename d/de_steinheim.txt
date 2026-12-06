@@ -1,0 +1,7 @@
+@de_steinheim|51.7|8.8|de|Steinheim
+Hotel Hegge|h|||Koobenweg 1|32839||10p|1zp|o
+Hotel Stadt Steinheim|h|||Bahnhofsallee|32839||1as|28a|o
+Hubertus|h||||||1a1|2ae|o
+NOX Bed & Breakfast|h|||Rochusstraße 21|32839||1ah|2a2|o
+Pension Altes Forsthaus|mh|||Leopoldstaler Straße 3|32839||xg|1d3|o
+Im Herzen von Steinheim|ap|||Neue Straße 11|32839||1a0|29g|mo

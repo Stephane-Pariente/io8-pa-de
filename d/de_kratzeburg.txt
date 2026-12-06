@@ -1,0 +1,13 @@
+@de_kratzeburg|53.3|12.8|de|Kratzeburg
+Familienferienpark Dambeck|mh||||||13v|132|o
+Ferienhof zu den Linden|mh||||||y6|10e|o
+Alte Poststelle|ap||2|Dorfstraße 24|17237||zq|132|mo
+Chalet (nom non renseigné)|ch|||Dalmsdorf 36|17237||z6|10l|mo
+Ferienwohung Ausgangspunkt|ap|||Dalmsdorf 9|17237||xy|109|mo
+Granzin3|ap||||||uw|tg|mo
+Habola|ch|||Dorfstraße 24 b|17237||zr|138|mo
+Havel Alm|ap|||Dorfstraße Kratzeburg 2a|17237||101|15h|mo
+Maison d'hôtes (nom non renseigné)|mh|||Granzin 13|17237||vc|sm|mo
+Seehaus Hartwigsdorf|ap||||||159|1cu|mo
+Trinogga|ap|||38|17237||v6|sp|mo
+Zum Schlafwandler|ap|||Dorfstraße Kratzeburg 2|17237||101|15e|mo

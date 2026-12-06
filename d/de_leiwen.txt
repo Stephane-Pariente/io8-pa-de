@@ -1,0 +1,31 @@
+@de_leiwen|49.7|6.7|de|Leiwen
+Pension Günther Scholtes|mh||5|Schulstraße 5|54340||yg|1dx|o
+Pension-Restaurant Rauchfang|mh||4||||v7|1l2|o
+Gästehaus Alexanderhof|mh|4||Liviastraße 24|54340||wz|1do|o
+Gästehaus Annemie|mh|||Klostergartenstraße 8|54340||xy|1ed|o
+Gästehaus Renate|mh|3||Matthiasstraße 22|54340||xb|1dc|o
+Gästehaus Vinum|mh|||Poststraße 1|54340||xj|1eb|o
+Gästehaus-Strausswirtschaft Löwenhof|mh|||Flurgartenstraße 2|54340||yy|1e7|o
+Hof Sonnental|mh|3||Schulstraße 19|54340||y7|1cy|o
+Hotel Alte Metzgerei|h|||Römerstraße 11|54340||xm|1en|o
+Landal Sonnenberg|h|||1|54340||tc|1hl|o
+Schu|mh|||Mühlenstraße 4|54340||y6|1e9|o
+Sektstuuf St. Laurentius|mh|||Euchariusstraße 15|54340||xy|1ew|o
+Weingut Kurtrierer Hof|mh|||Tränkgasse 4|54340||yb|1en|o
+Weingut Sandra Berweiler|mh|||Euchariusstraße 35|54340||yl|1e8|o
+Weingut-Gästehaus Loersch-Eifel|mh|||Tannenweg 11|54340||uk|1iz|o
+Weingut-Gästehaus Porten|mh|3||Am Sportplatz 5a|54340||yi|1d4|o
+Weingut-Pension Feller-Porten|mh|||Matthiasstraße 23|54340||x1|1dp|o
+Weinhaus Weis|h|||Römerstraße 10|54340||xn|1ei|o
+Ferienwohnung Cäcilia|ap||6|Matthiasstraße 15|54340||wv|1ec|mo
+Gästehaus Katrin|ap||4||||xo|1dp|mo
+Appartement touristique (nom non renseigné)|ap||||||xn|1e4|mo
+Appartment Haus Thielen|ap|||Liviastraße 45|54340||x6|1d2|mo
+Ferienweingut Schlöder|ap|||Urbanusstraße 15a|54340||xx|1ce|mo
+Ferienwohnung Burdenski|ap|||Kirchgasse 18|54340||xf|1d7|mo
+Wein- & Gästehaus "St. Maximin" Riesling-Weingut Alfons Stoffel|ap|||Maximinstraße 15|54340||xm|1d7|mo
+Weingut Christian Scholtes|ap|||Schulstraße 1-1a|54340||ym|1dz|mo
+Weingut Norbert Wagner|ap|||Mühlenstraße 6|54340||y5|1e4|mo
+Weingut Peter Loewen-Erben|ap|||Am Bahnhof 1a|54340||xj|1ez|mo
+Weingut Ulrike Thul|ap|||Liviastraße 61|54340||xk|1cm|mo
+Ökoweingut M. Weis-Prüm|ap|||Euchariusstraße 33|54340||yi|1e9|mo

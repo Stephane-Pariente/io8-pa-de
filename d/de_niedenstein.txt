@@ -1,0 +1,4 @@
+@de_niedenstein|51.1|9.2|de|Niedenstein
+Landhotel & Gasthaus Altenburg|h|||Hauptstraße 36|34305||126|tz|o
+Chalet (nom non renseigné)|ch||||||13f|zi|mo
+Villa Sunshine|ch|||Zur Sandkuhle 13|||107|zf|mo

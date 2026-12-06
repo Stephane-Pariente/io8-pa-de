@@ -1,0 +1,7 @@
+@de_arneburg|52.5|11.9|de|Arneburg
+Pension Anker|mh||3|Elbstraße 17|39596||1c4|t7|o
+Elbehafenhaus Arneburg|ch|||An der Elbe 6|39596||1cg|uf|mo
+Ferienwohnung Sommer|ap|||Tangermünder Straße 25|39596||1b8|t4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1co|sl|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1co|tq|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1c7|t0|mo

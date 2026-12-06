@@ -1,0 +1,4 @@
+@de_kirchlinteln|52.7|9.2|de|Kirchlinteln
+Ev. Freizeitheim Lehringen|ah||7|Lehringen 13|27308||1fb|1ii|o
+Hasenheide|ah|||An der Hasenheide 1|27308||1d5|12t|o
+Hotel-Gasthaus "Zur Linde"|h|||Neddener Dorfstraße 33|27308||1g3|19r|o

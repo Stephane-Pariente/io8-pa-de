@@ -1,0 +1,3 @@
+@de_talheim|48.9|9.0|de|Talheim
+Gasthaus Mühlau|h|||Schloßstraße 6|74388||1fo|1hh|o
+Gasthaus Sonne|mh|||Sonnenstraße 44|74388||1ea|1i9|o

@@ -1,0 +1,4 @@
+@de_frittlingen|48.0|8.6|de|Frittlingen
+Gasthaus Felsen|mh|||Schulstraße 7|78665||z3|ub|o
+Gasthaus Kreuz|mh|||Hauptstraße 56|78665||z9|u0|o
+Gasthaus Sonnenstüble|h|2||Kapellenstraße 7|78665||zi|tm|o

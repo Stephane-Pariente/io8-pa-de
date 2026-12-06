@@ -1,0 +1,34 @@
+@de_dingolfing|48.4|12.3|de|Dingolfing
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Palko|h|3|34|Hans-Sachs-Straße 1|84130||1vw|1k9|o
+Othello|h|3|27|Fischerei 19|84130||1s7|1i5|o
+Tassilo|h|3|14|Mühlbachgasse 2|84130||1s6|1i9|o
+ADEBAR Stadthotel|h|||Rennweg 2|84130||1sb|1hw|o
+Ambienthotel Tassilo|h|||Mühlbachgasse 2|84130|||||1
+Aparthotel Othello|h|||Mühlbachgasse 2|84130|||||1
+City Apart Hotel|h|||Römer Str. 15|84130||1uf|1bv||1
+Gasthaus "Zum Lamm"|mh||||||1rb|1jt|o
+Gasthaus Brauerei Wasserburger Dingolfing|mh||||||24u|1ig|o
+Gasthaus Schermau|mh||||||1i0|1ck|o
+Gasthaus Wasserburger Frauenbiburg|mh||||||1ib|1eq|o
+Gasthaus des Heinrid Seflmeier|mh||||||24x|1ig|o
+Handelshof Postbräu GmbH|pe|||Bruckstraße 7|84130|||||1
+Hotel Bavaria Garni|h|||Mengkofener Str. 4|84130||1wq|1fo||1
+Hotel Garni Max Zwo|h|3||Gobener Weg 30|84130||1u9|1e0||1
+Hotel Garni Maximilian|h|||Wollerstraße 2|84130|||||1
+Hotel Garni Maximillian|h|3||Wollerstraße 2|84130||1rz|1jj|o
+Hotel Palko Garni- und Apartmenthotel|h|||Hans Sachs Straße 1|84130|||||1
+Hägele Stadtpension Gästehäuser|mh||||||1qq|1gl|o
+Motel Q|mo|||Kirchgasse 8|84130||1ri|1j7|o
+Pension Garni "Goldener Stern KG"|pe|||Tannenstraße 17|84130|||||1
+Pension Goldener Stern|h|||Tannenstraße 17|84130||1re|1gt|o
+Pension Isar|h||||||1si|1l0|o
+Pension Kupferkanne|pe|||Krautaustr. 33|84130||1qs|1gp||1
+Pension Roßmeier|mh||||||1xg|1tg|o
+Postbräu|h|||Bruckstraße 7|84130||1rn|1iq|o
+Räucherhansl|h||||||1kx|17l|o
+nahdran-aparthotel|h||||||1rf|11d|o
+Apartmenthaus Dingolfing|ap||||||1yn|1dy|mo
+Hôtel (nom non renseigné)|h|||Weidenstraße 1|84130||1re|1gr|mo
+Laurent Immobilien|ap||||84130||1ut|1f8|mo
+Meier Sacherl|ch|||Oberholzhausen 10|84130||1ew|1c4|mo

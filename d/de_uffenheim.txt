@@ -1,0 +1,5 @@
+@de_uffenheim|49.4|10.1|de|Uffenheim
+Gasthof Schwarzer Adler|h|||Adelhofer Straße 1|97215||14l|zf|o
+Landgasthof Lichterhof|h|||Marktplatz 14|97215||14h|zz|o
+Wellnesshotel Obere Mühle|h|||Mühlstraße 33|97215||156|14p|o
+Ferienwohnung Biohof Kilian|ap|||Schnappgasse 6|||zh|ul|mo

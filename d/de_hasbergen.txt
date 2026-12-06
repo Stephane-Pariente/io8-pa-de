@@ -1,0 +1,5 @@
+@de_hasbergen|52.1|7.8|de|Hasbergen
+Boardinghouse bed & butter|mh|||Tecklenburger Straße 40|||13s|188|o
+Gasthaus Riga|mh||||||109|160|o
+OS Hotel|h|||Rheiner Landstraße 8|49205||1ak|19q|o
+Grüner Weg|ch|||Grüner Weg 13|49205||18p|15z|mo

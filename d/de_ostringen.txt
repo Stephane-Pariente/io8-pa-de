@@ -1,0 +1,5 @@
+@de_ostringen|49.0|8.6|de|Östringen
+Hotel Östringer Hof|h||||||1ou|uy|o
+Kreuzberghof|h|||Am Kreuzbergsee 1|76684||1du|1n2|o
+Ristorante Da Gianni|h|||Rettigheimer Straße 29|76684||1q1|uo|o
+Villa Heitlinger|h|||Am Mühlberg 3|76684||1d2|1f4|o

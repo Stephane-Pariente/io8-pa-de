@@ -1,0 +1,18 @@
+@de_spremberg|51.3|14.2|de|Spremberg
+1A Hostel Zimmer Frei|mh|||Karl-Marx-Straße 4|03130||22b|1br|o
+Christels Scheune|mh||||||20j|1g4|o
+Hotel Georgenberg|h||||||23w|1hn|o
+Hotel Stadt Spremberg|h|||An Markt 5|||23j|1dw|o
+Pension Casa Mia|h|||Senftenberger Straße 68|03130||208|zn|o
+Pension Molly|mh||||||1xv|14q|o
+Pension am Rathaus|mo|||Jüdengasse 5|||236|1du|o
+Radhaus Spremberg|ah|||Dresdener Straße 33|03130||22g|1b6|o
+Radlers Rast|mh|||Lieskauer Dorfstraße 30|03130||229|2it|o
+Restaurant & Hotel Georgenberg|h|||Slamener Höhe 19|03130||23v|1hn|o
+Spreehotel Spremberg|h|||Bergstraße 30|03130||24c|1cl|o
+Stadt Spremberg "Inselperle"|h||||||23k|1e3|o
+Villa 55|h|||Dresdener Chaussee 106|03130||1rm|12f|o
+Zum Burglehn|mh|||Burgstraße 5|03130||23f|1d1|o
+Zur Post|h|||Lange Straße 24|03130||235|1cu|o
+Appartement touristique (nom non renseigné)|ap||2||||26k|19f|mo
+Appartement touristique (nom non renseigné)|ap||||||1hb|t0|mo

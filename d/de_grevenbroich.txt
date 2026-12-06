@@ -1,0 +1,15 @@
+@de_grevenbroich|50.9|6.4|de|Grevenbroich
+PLAZA INN Grevenbroich|h||134|Montanusstraße 100|41515||1gf|1i8|o
+Drei Könige|h||6|Neusser Straße 49|41516||1rv|1r9|o
+Noithausen, Restaurant/Hotel|h||6|Fröbelstraße 62|41515||1l5|1ff|o
+Auerbachhaus|ah|||Stadtparkinsel 46|41515||1h8|1g2|o
+Erftruhe|h|||Hemmerdener Weg 55|41516||1ly|1lk|o
+Frühstückspension Stenbrock|mh|||Lohweg 6a|41516||1q5|272|o
+Haus Laach|h|||Am Bärenbroich 42|41515||1ej|1az|o
+Hotel - Restaurant Stenbrock|h|||Jakobusplatz 7|41516||1pl|274|o
+Hotel Elsen|h||||||1ha|1d0|o
+Hotel Haus Kirsch|h||||||1a1|1h8|o
+Hotel Sonderfeld|h|||Bahnhofsvorplatz 6,8|41515||1hm|1ee|o
+Hotel Stadt Grevenbroich|h|||Röntgenstraße 40|41515||1fr|1j1|o
+Just Stay|h|||Marie-Juchacz-Straße 9|41515||1fh|1ks|o
+Zur alten Schmiede|mo|||Karl-Oberbach-Straße 25|41515||1g2|1gu|o

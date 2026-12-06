@@ -1,0 +1,18 @@
+@de_bergischgladbach|50.8|6.9|de|Bergisch Gladbach
+Kölner Hof Refrath|h|3|30|Lustheide 45a|51427||15j|1n1|o
+Alt Refrath Garni|h|||Kicke 11|||1a8|1nk|o
+Apartment Zaubersee|mh|||Dolmanstraße 54|51427||18i|1nn|o
+Gronauer Tannenhof|h|||Robert-Schuman-Straße 2|51469||1cv|1p7|o
+Hotel Goethehaus|h|||Markt 3|51429||1a4|20m|o
+Hotel Hansen|h|||Paffrather Straße 309|51469||1j8|1jj|o
+Hotel Malerwinkel|h|||Fischbachstraße 3|51429||19x|20x|o
+Hotel Silence Garden|h||||||150|1fv|o
+Kardinal-Schulte-Haus|h|||Overather Straße 51-53|51429||18q|233|o
+Malteserkomturei|h|||Herrenstrunden 23|51465||1lj|25y|o
+Naturfreundehaus Hardt|ah|||Hardt 44|51429||1dn|23g|o
+Privathotel Bremer|h|4||Dombach-Sander-Straße 72|51465||1go|1zl|o
+Refrather Hof|h|||Dolmanstraße 25|51427||18q|1nb|o
+Romantik Waldhotel Mangold|h|||Am Milchbornbach 39-43|51429||1bd|1zn|o
+Schlosshotel Bensberg|h||||51429||1ad|20t|o
+Ferienwohnung Familie Brass|ap||3|Herkenrather Straße 221|51465||1ge|23f|mo
+Ferienwohnung am Obstgarten|ap||||51469||1dw|1so|mo

@@ -1,0 +1,6 @@
+@de_marquartstein|47.6|12.3|de|Marquartstein
+Kindercamp Sonnenhof|ah||16|4|83250||14z|18o|o
+Gasthof Pension Prinzregent|h|2||Loitshauser Straße 5|83250||17w|18y|o
+Weßner Hof|h|3||Pettendorf 11|83250||1am|18n|o
+Appartement touristique (nom non renseigné)|ap|4|||||19k|17k|mo
+Ferienwohnung Achentraum|ap||||||1bv|1bh|mo

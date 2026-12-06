@@ -1,0 +1,5 @@
+@de_bechstedt|50.5|11.0|de|Bechstedt
+Zum Trippstein|mh|||Ortsstraße 25|||18w|1ct|o
+Zur Traube|h|||Ortsstraße 15|||18r|1d1|o
+Gästehaus KulturNaturHof|ch||5|Ortsstraße 18|07426||18n|1cv|mo
+Ferienwohnung Kulturnaturhof|ap|||Ortsstraße 18|07426||18m|1cu|mo

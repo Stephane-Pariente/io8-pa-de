@@ -1,0 +1,18 @@
+@de_lippstadt|51.5|8.2|de|Lippstadt
+B&B Hotel|h||98|Unionstraße 1|59557||1bb|165|o
+Haus Holtdirk|h|3|34|Quellenstraße 80|59556||1od|125|o
+Business Boarding Lippstadt|h||||||1dn|zh|o
+Drei Kronen|h||||||1d0|14l|o
+Gold Wok|h|||Cappeler Stiftsallee 25|59556||1et|rx|o
+Haus Ulrike|mh|||Am Kurpark 8|59556||1mm|11r|o
+Haus Waldblick|h|||Walkenhausweg 17|59556||1oc|13t|o
+Hotel Klusenhof|h|||Klusestraße 1|59556||1mf|114|o
+Jonathan|h||||||1mb|11b|o
+Kurpension Horstmann|mh|||Kurgartenweg 2|59556||1mn|133|o
+Lippischer Hof|h||||||1d1|13n|o
+Mc Sleep|mo||||||1d5|13f|o
+Pension Haus Frenser|h|||Birkenweg 13|59556||1ly|10u|o
+Quality Hotel Lippstadt|h|||Lippertor 1|59555||1dj|14g|o
+Rixbecker Alpen|h|||Alpenstraße 2|59558||1ao|1ep|o
+Boardinghouse Lippstadt|ap|||Cappeltor 1|59555||1d5|13f|mo
+Bright|ap|||Klusetor 8|59555||1c9|15c|mo

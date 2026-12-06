@@ -1,0 +1,8 @@
+@de_isselburg|51.7|6.2|de|Isselburg
+Brüggenhütte|h|||Hahnerfeld 23|46419||16l|23j|o
+Haus Korfu|h||||||14t|1qi|o
+Hotel Krasemann|h|3||Deichstraße 12|46419||x0|2dy|o
+Landhaus zur Issel|h|||Minervastraße 26|46419||118|20v|o
+Parkhotel Wasserburg Anholt|h|4|||||141|1r3|o
+Gästehaus Hardenberg der Wasserburg Anholt|ch|||Dwarsefeld 12b|46419||1bb|1ix|mo
+Maison d'hôtes (nom non renseigné)|mh||||||10x|1zg|mo

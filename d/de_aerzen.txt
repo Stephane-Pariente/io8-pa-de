@@ -1,0 +1,7 @@
+@de_aerzen|51.9|9.1|de|Aerzen
+Schloss Schwöbber|h|5|67|Schwöbber 9|31855||1az|165|o
+Gudrun's Gästehaus|mh|||Gartenweg 1|31855||15d|17y|o
+Hotel Deutsches Haus|h||||||154|19f|o
+Hotel-Restaurant Landluft|h||||||1dw|13x|o
+Lönskrug|h||||||1c6|x6|o
+Waldquelle|h|||Waldquelle 1|31855||187|18p|o

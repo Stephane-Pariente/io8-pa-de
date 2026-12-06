@@ -1,0 +1,4 @@
+@de_guntersleben|49.7|9.8|de|Güntersleben
+Pension Ilona|mh||10|Rimparer Straße 16|||1az|tr|o
+Gästehaus Schäfer|mh|||Gramschatzer Straße 1|97261||1b7|ts|o
+Pension Meyer|mh||||||17t|17n|o

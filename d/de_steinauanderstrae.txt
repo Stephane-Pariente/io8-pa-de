@@ -1,0 +1,12 @@
+@de_steinauanderstrae|50.1|9.2|de|Steinau an der Straße
+Brathähnchen Farm|h||20|Im Ohl 1|36396||1t8|257|o
+Deutsches Haus|h||16||||23j|1pj|o
+Schützenhof|h||13|Am Wennsberg 1|||228|1pu|o
+Burgmannenhaus|h||5||||1n1|20g|o
+Fremdenzimmer Westenberger|mh||1|Oberdorfstraße 5a|36396||22t|1p3|o
+Gasthaus-Pension Zum Jossatal|h||||||12l|24x|o
+Haus Sigrid Zimmervermietung|mh|||Auf der Leimenheeg 4|36396||1lj|20u|o
+Kleinhotel Steinau-Rabenstein|ch||||||257|1bz|o
+Ferienwohnung Schultheis|ap|||Hofrasen 11|36396||178|2fq|mo
+Maison d'hôtes (nom non renseigné)|mh|||Zur Warte 11|36396||1l3|2b1|mo
+Sand68|ap||||||184|2g7|mo

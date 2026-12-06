@@ -1,0 +1,13 @@
+@de_alfdorf|48.7|9.5|de|Alfdorf
+Gasthof Hirsch|mh|||Untere Schloßstraße 46|73553||13h|1pg|o
+Gästehaus Waibel|mh||||||182|2a0|o
+Schumpp-Hrusa|mh||||||13z|1ox|o
+Ferienhaus Hüttenbühl|ap|||Hüttenbühlstraße 5|73553||1h4|1k5|mo
+Ferienhof Engel|ap|||Burgholzer Straße 31|73553||1df|1cv|mo
+Ferienwohnung Hamp|ap|||Staufenstraße 19|73553||14r|1oo|mo
+Ferienwohnung Jäger|ap|||Gartenstraße 4|73553||13a|1fa|mo
+Ferienwohnung Lang|ap|||Strutweg 40/1|73553||12i|1gi|mo
+Ferienwohnung Schotthof|ap||||||1dn|1wv|mo
+Gästewohnung Berger|ap|||Mühlrainweg 20|73553||1b4|1d9|mo
+Gästezimmer Beckers|ap|||Schützenstraße 45|73553||14c|1nk|mo
+Landhaus Joos|ap|||Kapfhofweg 3|73553||1a7|1rg|mo

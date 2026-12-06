@@ -1,0 +1,7 @@
+@de_lautzenhausen|49.8|7.1|de|Lautzenhausen
+B&B Hotel Frankfurt-Hahn Airport|h||107|Flugplatz Hahn Gebäude 619|55483||14d|1b6|o
+My Place|h||30|Hauptstraße 8|55483||12e|1cl|o
+Bajazzo|h|||Hauptstraße 28|55483||12d|1c0|o
+Fortuna|h|||Hauptstraße 68|55483||12t|1ba|o
+Landhotel Airport-Inn|h|||Büchenbeurener Straße 11|55483||121|1cf|o
+Village Hotel|h|||Hauptstraße 23|55483||129|1c6|o

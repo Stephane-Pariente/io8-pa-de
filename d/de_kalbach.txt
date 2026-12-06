@@ -1,0 +1,8 @@
+@de_kalbach|50.2|9.4|de|Kalbach
+Gastwirtschaft Zur Linde|mh|||Waldstraße 9|||1u2|1ui|o
+Gästehaus Steinkammerblick|mh||||||1k3|1e2|o
+Landgasthof Lang zum Adler|mh|||Am Fennbach 13|36148||1kw|24w|o
+Landgasthof Rhönsicht|mh|||Neuweg 2|36148||1er|2fo|o
+Landhotel Grashof|h|||Grashof 4|||1m7|1pw|o
+Zum Taufstein|h|||Sparhofer Weg 21|36148||1cs|26h|o
+Chalet (nom non renseigné)|ch||||||19q|27i|mo

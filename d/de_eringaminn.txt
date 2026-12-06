@@ -1,0 +1,12 @@
+@de_eringaminn|48.2|13.0|de|Ering am Inn
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Eckinger-Wirt|pe|||Bahnhofstr. 11|94140||sa|14i||1
+Gasthof Eckinger-Wirt|pe|||Bahnhofstr. 11|94140||sa|14i||1
+Schlosspension Ering|pe|||Schloßring 2|94140|||||1
+Edhof|ap|||Edhofstr. 10|94140||||m|1
+Ferienwohnung "Altes Zollhaus"|ap|||Paul-Sporrer-Str. 23|94140||||m|1
+Ferienwohnung "Altes Zollhaus"|ap|||Paul-Sporrer-Str. 23|94140||||m|1
+Ferienwohnung Bellissima|ap|||Westring 5a|94140||||m|1
+Ferienwohnung Bellissima|ap|||Westring 5a|94140||||m|1
+Haus Reichenbacher|ap|||Blumengasse 1|94140||||m|1
+Haus Reichenbacher|ap|||Blumengasse 1|94140||||m|1

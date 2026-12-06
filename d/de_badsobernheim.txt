@@ -1,0 +1,11 @@
+@de_badsobernheim|49.6|7.5|de|Bad Sobernheim
+Weinhotel Johann Tullius|h||24|Kreuznacher Straße 12-14|55566||1ku|1c2|o
+Gästehaus Scheib|mh||4|Leinenborner Weg 70|55566||1fb|1ad|o
+Pension Wenzel|mh||3|Felkestraße 29|55566||1e8|17k|o
+Pension Reinhard|mh||2|Staudernheimer Straße 61|55566||1f4|196|o
+Bollants im Park|h|||Felkestraße 100|55566||1d0|17q|o
+Hotel Maasberg Therme|h|4|||55566||1kd|14g|o
+Kunsthaus Linn Pension|mh|||Marktplatz 7a|55566||1f6|16d|o
+Max-Willner-Heim|mh|||Korczakstraße 16|55566||1di|193|o
+Pension Klein|mh|||Flurstraße 23|55566||1ls|1bt|o
+Ferienwohnungen Bei Christa|ap|||Flurstraße 16|55566||1lo|1c8|mo

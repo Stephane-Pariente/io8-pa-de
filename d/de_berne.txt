@@ -1,0 +1,5 @@
+@de_berne|53.0|8.3|de|Berne
+Hans-Martin u. Martina Wöbken Zimmervermietung|mh|||Deichstraße 152|27804||1e8|1um|o
+Hotel-Restaurant Weserblick|h|||Juliusplate 7|27804||1ir|1ne|o
+Stedinger Landhaus|h|||Bettingbührener Straße 51|27804||1k7|1bn|o
+Dat lütte Huus achtern Diek|ch|||Deichstraße 158|27804||1e6|1vd|mo

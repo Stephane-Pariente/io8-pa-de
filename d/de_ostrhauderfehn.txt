@@ -1,0 +1,4 @@
+@de_ostrhauderfehn|53.0|7.5|de|Ostrhauderfehn
+Hotel Meyerhoff|h|||Holterfehner Straße 49|26842||192|xr|o
+Zur alten Schleuse|h||||||yy|ve|o
+Zum Meer|ch|||1. Südwieke 102b|26842||zk|vf|mo

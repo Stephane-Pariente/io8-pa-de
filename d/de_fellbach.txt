@@ -1,0 +1,15 @@
+@de_fellbach|48.6|9.1|de|Fellbach
+Hotel Zum Hirschen|h||9|Hirschstraße 1|70734||1li|1d6|o
+Best Western Plus Hotel|h||||||1lu|1bj|o
+Best Western Plus Hotel Fellbach-Stuttgart|h|||Tainer Straße 9|70734||1lv|1bj|o
+City Hotel|h|||Bruckstraße 3|70734||1n2|1d9|o
+Das Weinberghaus|h|||Untertürkheimer Straße 125|70734||1il|19o|o
+Hotel Alte Kelter|h||||||1jw|1c3|o
+Hotel Bürkle|h||||||1r3|1ao|o
+Hotel Eintracht|h|||Bahnhofstraße 170|70736||1p4|1bt|o
+Hotel Grüner Baum|h|||Gotthilf-Bayh-Straße 9/1|70736||1sd|18z|o
+Hotel Hirsch|h|||Kanalstraße 1|70736||1t1|19d|o
+Hotel Ritz|h|||Ohmstraße 3|70736||1ph|1el|o
+Hotel Traube|h|||Hofener Straße 12|70736||1vj|18x|o
+Hotel am Kappelberg|h||||||1l1|1ei|o
+Waldhorn Hotel Garni|h||||||1ks|1db|o

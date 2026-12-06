@@ -1,0 +1,4 @@
+@de_rangsdorf|52.1|13.3|de|Rangsdorf
+Hong Xing Waldrestaurant|h|||Sachsenkorso 99|15834||1j4|144|o
+Seehotel Berlin-Rangsdorf|h|4||Am Strand 1|15834||1h3|vj|o
+Seebadhof|ap|||Seebadallee 20|15834||1h3|xf|mo

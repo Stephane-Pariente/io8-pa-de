@@ -1,0 +1,16 @@
+@de_uslar|51.4|9.4|de|Uslar
+Baumhaushotel|h||||||2dg|17n|o
+Fröhlich-Höche|h|||Amelither Straße 6|37170||27w|18s|o
+Gast- und Pensionshaus Schmidt|h||||||243|126|o
+Gasthaus "Zur Erholung"|mh|||Meinte 8|37170||25o|1uu|o
+Gasthaus Köhlerhof|h|3||Grimmerfelder Straße 1|37170||26v|2nf|o
+Landgasthaus Zur Linde|h|||Ahornallee 32|37170||1cv|1wk|o
+Landhotel am Rothenberg|h|||Rothenbergstraße 4|37170||209|2lr|o
+Menzhausen|h||||||1zu|1tb|o
+Chalet (nom non renseigné)|ch|||Mühlenwiese 1|37170||23u|1rp|mo
+Ferienhaus Oberweser|ch||||||1p4|1pj|mo
+Ferienhaus Peters|ch|||Lindenhof 5|37170||23c|1ro|mo
+Ferienwohnung Eckhardt|ap|||Landstraße 13|37170||1r8|20a|mo
+Ferienwohnung Fasse|ap|||Heiligenhöfe 1|37170||26w|2o4|mo
+Ferienwohnung Ide|ap|||Landstraße 41|37170||1si|1zx|mo
+Otte|ap|||Kastensiekstraße 2|37170||28u|19e|mo

@@ -1,0 +1,10 @@
+@de_ahaus|51.9|6.7|de|Ahaus
+Ahauser Land- & Golfhotel|h|||Schmäinghook 36|48683||1mr|1qq|o
+Bredeck-Bakker|h||||||1rf|1n6|o
+Haarmühle|h||||||1sn|1d3|o
+Hampshire|h|||Schmäinghook 36|48683||1mn|1qq|o
+Hof zum Ahaus|h||||||1ae|244|o
+Hotel Franke|h|||Haaksbergener Straße 6|48683||1r5|1nk|o
+Hotel Haus im Flör|h|||Hörsteloe 49|48683||1hh|1nk|o
+Alte Bäckerei|ap|||Alstätter Friedhofstraße 7|48683||1rh|1n0|mo
+Ferienhof Eilers|ch|||Barle 7|48683||17o|1rs|mo

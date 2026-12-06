@@ -1,0 +1,9 @@
+@de_hemmoor|53.5|8.9|de|Hemmoor
+Börde-Pension Ahrens|mh|||Bremervörder Straße 48|||z9|1gj|o
+Ferienpark Kreidesee Hemmoor|h|||Cuxhavener Straße 1|21745||1je|1qp|o
+Flußhotel Zum Seefahrer|h|||Achthöfener Deich 10|||1no|20k|o
+Pension Kolibri|mh|||Cuxhavener Straße 41|21745||1mg|1oj|o
+Apartments Ferienpark Kreidesee|ap||17|Cuxhavener Straße 1|21745||1kh|1rg|mo
+Appartement touristique (nom non renseigné)|ap||4|Am Kreidesee 1|21745||1jk|1r2|mo
+Ferienwohnung - Liegeplatz No 44|ap||1|An der Heide 44|21745||1hj|1zk|mo
+Chalet (nom non renseigné)|ch|||Am Kreidesee 28|21745||1jd|1qo|mo

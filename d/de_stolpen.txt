@@ -1,0 +1,19 @@
+@de_stolpen|50.9|13.9|de|Stolpen
+Ferienwohnung Winter|mh||2|Untere Straße 12|01833||148|18x|o
+Bauernwirtschaft Handwerkerhaus|h|||Hauptstraße 120|01833||15u|1vw|o
+Burghotel Stolpen|h|||Schloßstraße 12|01833||15e|1fk|o
+Goldner Löwe|h|||Markt 4|01833||15i|1ek|o
+Gästehaus Locanda al Castello|mh|||Dresdner Straße 32|01833||15e|1e0|o
+Landhotel “Zum Erbgericht” Heeselicht|h|4||Am Markt 8|01833||u2|1gx|o
+Pension Zumpe|mh|||Schulstraße 14|01833||12v|120|o
+Pension Zur Puppenstube|mh|||Wesenitzstraße 31|01833||12c|13m|o
+Pensionshuhn|mh|||Hofestraße 20c|01833||tt|1hg|o
+Rölligs Kinderhof|ah|||Hofestraße 3|01833||ta|1iw|o
+"Urlaub auf dem Lande"|ap|||Hauptstraße 52|01833||13a|1ps|mo
+Annas Refugium|ap|||Schloßstraße 14a|01833||15f|1fg|mo
+Ferienwohnung Dürr|ap|||Alte Straße 3|01833||12q|1sx|mo
+Ferienwohnung Förster|ap|||Eschenallee 4|01833||126|13m|mo
+Ferienwohnung Märzenbecher|ap|||Hofestraße 18a|01833||tf|1hx|mo
+Ferienwohnung Roch|ap||||||13n|1k2|mo
+Ferienwohnungen Beier|ap|||Hauptstraße 65|01833||134|1ln|mo
+Ferienwohnungen im Landstreicherhaus|ap|||Hauptstraße 81|01833||13j|1mf|mo

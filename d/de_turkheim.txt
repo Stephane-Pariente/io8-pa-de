@@ -1,0 +1,5 @@
+@de_turkheim|47.9|10.5|de|Türkheim
+Hotel Rosenbräu|h||20|Rosenstraße 14|86842||18s|12f|o
+Pension Stern|mh||5||||19m|133|o
+Villa Zollhaus Bed & Breakfast|mh|3||Dorfstraße 1|86842||138|13o|o
+Waldoase|ap|||Waldsiedlung 2|86842||15i|v6|mo

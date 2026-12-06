@@ -1,0 +1,6 @@
+@de_meisenheim|49.6|7.5|de|Meisenheim
+Gästehaus im Tal|mh||||||ru|1ao|o
+Landhotel am Wasserrad|h|||Am Wehr 2|55590||u0|1bz|o
+Meisenheimer Hof|h|||Obergasse 33|55590||tt|1bb|o
+Weingut Barth|mh|||Lindenallee 23|55590||ts|1aq|o
+Hôtel (nom non renseigné)|h||||||tu|1bb|mo

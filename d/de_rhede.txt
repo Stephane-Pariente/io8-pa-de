@@ -1,0 +1,18 @@
+@de_rhede|51.7|6.5|de|Rhede
+Hotel Stadthöfe Rhede|h|||Stadthöfe 7|46414||12t|1ij|o
+Hotel-Restaurant Deitmer|h|||Hohe Straße 8|46414||12u|1ih|o
+Hotel-Restaurant Hungerkamp|h|||Dännendiek 12|46414||110|1k3|o
+Landhaus Grüneklee|h||||||z1|25m|o
+Landhaus am See|h|||Schloßstraße 5|46414||13v|1ki|o
+Ferienhaus Adele|ch|||Bocholter Straße 5|46414||11i|19r|mo
+Ferienwohnung Am Eselhaus|ap|||Am Räuschbach 2|46414||ur|19l|mo
+Ferienwohnung Drießen - Angelika|ap|||Flurstraße 37|46414||14w|1iv|mo
+Ferienwohnung Drießen - Münsterland|ap|||Hardtstraße 20|46414||12i|1hs|mo
+Ferienwohnung Eimers|ap|||Am Wald 5|46414||12j|1lr|mo
+Ferienwohnung Elbers Ulrike und Bernd|ap|||Krommerter Straße 6|46414||x6|1j7|mo
+Ferienwohnung Essing|ap|||Kiwittstegge 28|46414||1ep|1nt|mo
+Ferienwohnung Familie Passerschröer|ap|||Krechtinger Straße 60|46414||10j|1ja|mo
+Ferienwohnung Stadtpause Gudula|ap|||Hohe Straße 2|46414||12y|1ij|mo
+Ferienwohnungen Krasemann|ap|||Barloer Straße 6b|46414||14y|1hn|mo
+Hôtel (nom non renseigné)|h||||||x3|1j6|mo
+Urlaub im Bauwagen|ap|||Zu den Tonwerken 29|46414||154|1bp|mo

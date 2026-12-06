@@ -1,0 +1,7 @@
+@de_werbenelbe|52.7|11.8|de|Werben (Elbe)
+Pension Roter Adler|mh||3|Marktplatz 13|39615||18q|1et|o
+Pension zum Biedermeier|mh||2|Kirchstraße 23|39615||18j|1ev|o
+Deutsches Haus|h|||Seehäuser Straße 10|39615||18h|1e2|o
+Ferienhaus St. Johannis|mh|||Fabianstraße 11|39615||18g|1ef|o
+Flusshof|mh|||Räbelsche Dorfstraße 27|39615||11u|1rc|o
+Pension Schorlemmer|mh||||||18t|1eq|o

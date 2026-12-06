@@ -1,0 +1,5 @@
+@de_lichtensteinsa|50.6|12.5|de|Lichtenstein/Sa.
+Hotel Parkschlößchen|h||24|Rödlitzer Straße 11|09350||15f|128|o
+Pension Heinrichsort|ah||||||zh|12q|o
+Pension am Wind Lichtenstein|mh|||Am Wind 14|09350||158|yd|o
+Waldgasthof Alberthöhe|h|||Niclaser Straße 51|09350||125|xz|o

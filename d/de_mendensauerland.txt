@@ -1,0 +1,13 @@
+@de_mendensauerland|51.3|7.6|de|Menden (Sauerland)
+Hotel Central Frido&Rübe|h||16||||132|1gx|o
+Come In|h|||Fröndenberger Straße 31|58706||14q|1er|o
+Gasthaus Zum Anker|h|||Bodelschwinghstraße 39|58706||||o
+Gasthof Zur Post|h|||Hüstener Straße 61|58708||rt|25q|o
+Halinger Hof|mh|||Halinger Dorfstraße 1|58708||18m|112|o
+Haus Lenze|h||||||w4|1xt|o
+Hotel Come In Haus II|h|||Mendener Straße 66|58706||yr|1oq|o
+Hotel Restaurant Menden|h|||Unnaer Landstraße 2|58708||14n|1dc|o
+Hotel-Restaurant Am Rathaus|h|||Querstraße 8|58706||12b|1hx|o
+Hotel-Restaurant Bieberstuben|h|||Bieberkamp 14|58710||uv|1tu|o
+Jodokushütte|ah||||||174|21p|o
+Bienenkörbchen|ap|||Im Tiergarten 21|58708||1a8|1uz|mo

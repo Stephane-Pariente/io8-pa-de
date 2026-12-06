@@ -1,0 +1,10 @@
+@de_mengen|47.9|9.2|de|Mengen
+Bed & Breakfast Nörz|mh|||Wilhelmstraße 9|88512||16c|12g|o
+Hotel Baier|h|||Hauptstraße 10|88512||16c|11d|o
+MEN Hotel|h|||Kanalstraße 20|88512||16d|yz|o
+Privat Pension Otto Kirchenbaur|mh|||Keltenweg 2|88512||179|vh|o
+Rebstock|h|||Hauptstraße 93|88512||15a|zy|o
+Zum Fliegerwirt|h|||Flugplatz 34|88512||17d|1a1|o
+Chalet (nom non renseigné)|ch||||||yq|136|mo
+Hôtel (nom non renseigné)|h||||||16a|ym|mo
+Maison d'hôtes (nom non renseigné)|mh|||Gartenstraße 58|88512||17f|wr|mo

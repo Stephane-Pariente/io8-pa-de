@@ -1,0 +1,8 @@
+@de_schlepzig|51.9|13.7|de|Schlepzig
+Hotel Müggenburg|h||||||10g|1hu|o
+Landhaus Spreewald|mh|||Dorfstraße 19a|15910||z9|1kd|o
+Schullandheim Schlepzig|ah||||||zp|1ib|o
+Spreewaldresort Seinerzeit|h|4||Dorfstraße 53|15910||zw|1gg|o
+Zum Unterspreewald|mh|||Dorfstraße 41|15910||zq|1hq|o
+Beim Kahnfährmann|ap|||Dorfstraße 71|15910||zn|1hv|mo
+Spreewald Marie|ap|||Dorfstraße 75|||zj|1if|mo

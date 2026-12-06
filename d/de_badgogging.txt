@@ -1,0 +1,8 @@
+@de_badgogging|48.7|11.6|de|Bad Gögging
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Dorint Marc Aurel Resort|h|||Heiligenstädter Straße 34 - 36|93333|||||1
+Hotel Centurio***|h|3||Am Brunnenforum 6|93333||x5|1ga||1
+Kaiser Trajan Kurhotel*** & Klinik|h|||Römerstraße 8|93333|||||1
+Park-Pension Kronauer|pe|4||Am Gries 10|93333||yi|1eu||1
+The Monarch Hotel|h|4||Kaiser-Augustus-Straße 36|93333|||||1
+Appartement touristique (nom non renseigné)|ap||||||zt|1hg|mo

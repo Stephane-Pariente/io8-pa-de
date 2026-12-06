@@ -1,0 +1,4 @@
+@de_pastetten|48.1|11.8|de|Pastetten
+Gasthof Eisenberger|mh||||||13x|120|o
+Gästehaus Dürnberg|mh|4||3|85669||ye|vc|o
+Pension RoBi|mh|||Am Etzfeld 4|85669||un|171|o

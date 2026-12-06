@@ -1,0 +1,12 @@
+@de_schonau|49.3|8.6|de|Schönau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Baumhaus Hotel Voglsam|ap|||Voglsam 1|84337|||||1
+Landheim Lessingschule|ah|||Ziegelhäuser Straße 90|69250||129|1hy|o
+Pfälzer Hof|mh||||||118|1lx|o
+Chalet (nom non renseigné)|ch|||Wallonenstraße 3|69250||131|1n4|mo
+Ehemaliges Kurhaus|ap|||Neckarsteinacher Straße 9|69250||10x|1mf|mo
+Ferienwohnung Familie Nagel|ap|||Panoramastraße 43|69250||19f|1lr|mo
+Ferienwohnung Müller|ap|||Brunnenbergstraße 72a|69250||xr|1l2|mo
+Ferienwohnung Schmitt|ap|||Tuchmacherweg 14|69250||14e|1mg|mo
+Ferienwohnung Wonde|ap|||Leutersbergstraße 2b|69250||16n|1lj|mo
+Steinachblick|ap|||In den Kreuzwiesen 19|69250||yg|1lu|mo

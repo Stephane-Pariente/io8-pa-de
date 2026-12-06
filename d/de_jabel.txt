@@ -1,0 +1,6 @@
+@de_jabel|53.4|12.4|de|Jabel
+Domäne Neu Gaarz|h|||Dorfstraße 6|17194||1ec|112|o
+Jugendwaldheim Loppin|ah||||||139|xx|o
+Hôtel (nom non renseigné)|h||6|Hoher Damm 7|||12d|145|mo
+Ferienhaus mit Ruderboot|ch||||||10s|12v|mo
+Haus am See Jabel GbR|ch||||||10f|12h|mo

@@ -1,0 +1,176 @@
+@de_winterberg|51.0|8.3|de|Winterberg
+Heidehotel Hildfeld|h||40|Am Ufer 13|59955||1v5|22k|o
+Landhotel Grimmeblick|h||30|Am langen Acker 5|59955||1ka|22w|o
+Boutiquehotel Liebesglück - Genießen zu zweit|h||25|Nuhnestraße 5|59955||1hq|1se|o
+Landhotel Flora & Fauna|h||21|Grenzweg 2|59955||16j|17q|o
+zur Post|h|3|19|Winterberger Straße 10|59955||19w|1fr|o
+Muh've In|h||11|Am Waltenberg 33|59955||1hq|1rd|o
+Ferienhaus Hanjopkes|mh||6|Neuastenberger Straße 38|59955||197|1ex|o
+Hotel Forsthaus|h|3|6|Orkestraße 14|59955||1jp|1t8|o
+Pension Haus Sonnenheim|mh||6|Am Ufer 1|59955||1vi|22a|o
+Hildfelder Stübchen|mh||5|Hildfelder Straße 43|59955||1vl|21s|o
+Pension Padberg|mh||5|Zum Pölz 4|59955||1vo|21j|o
+Gasthof Sonnental Bed&Breakfast|mh||4|Küstelberger Straße 19|59955||1r2|20p|o
+Pension Werner|mh||4|Zur Legge 3|59955||1vi|226|o
+526|h||||||1aq|1gf|o
+Aktiv Hotel|h|||Schneilstraße 4|59955||1gf|1nb|o
+Altstadt Hotel|h|||Hauptstraße 34|59955||1hz|1u3|o
+An den Linden|mh|4|||||1jw|1un|o
+Appart-Hotel Harmonie|ap||||||1fx|1o7|o
+Avital Resort - Hotels Winterberg|h|4||Auf der Wallme 5|59955||1h8|1ti|o
+Bed & Breakfast Am Knittenberg|mh|||Am Knittenberg 1|59955||1ku|23w|o
+Berghaus Winterberg|h|||Am Gerkenstein 21|59955||19o|1e4|o
+Berghotel Astenkrone|h|||Astenstraße 24|59955||1gq|1a0|o
+Berghotel Lenneplätze|h|3||Lenneplätze 3|59955||1b9|1e6|o
+Big Country House|h|||Neuastenberger Straße 21|59955||18t|1ex|o
+Blueberry Hill Ferienhaus|mh|||Unterm Kreuz 22|59955||1zj|1sy|o
+Central-Hotel|h||||||1hr|1rj|o
+Centrum Savita|h|||In der Burbecke 15|59955||21u|1tn|o
+Clubhotel Hochsauerland|h|||Zum Hohlen Rain 28|59955||16b|1xx|o
+DJH Jugendherberge Winterberg|ah|||Winterberger Straße 1|59955||1bc|1g4|o
+DJH Sportheim Neuastenberg|ah|||Zur Lenneplätze 11|59955||1aq|1f4|o
+De Gasterei|mh|||Am Dorfgarten 4|59955||1gi|1a3|o
+Der Brabander|h|4||Am Waltenberg 65|59955||1hc|1p8|o
+Dorint Resort Winterberg/Sauerland / Bergresort Hochsauerland|h|||Dorfstraße 1|59955||1an|1fr|o
+Engemann Kurve|h|4||Haarfelder Straße 10|59955||1i8|1rl|o
+Forsthaus|h|||Am Waltenberg 91|59955||1gb|1lt|o
+Gasthaus "Astenblick"|h|||Bundesstraße 14|59955||16n|190|o
+Gasthof Ahrekeller|mh|||Zum Homberg 4|59955||14v|1ws|o
+Gasthof Haus Hubertus|h||||||1xo|13a|o
+Gasthof Müller|h|||Im Orketal 23|59955||1km|240|o
+Gästehaus Mira|mh|||Bildchenweg 21|59955||1ha|1a2|o
+Gästehaus am Berg|mh|||Auf der Weide 14|59955||1gh|1az|o
+Hapimag Resort|h||||||1js|1vg|o
+Hapimag Resort Winterberg|h|||Holtener Weg 21|59955||1jn|1v8|o
+Haus 1|h||||||1ar|1fr|o
+Haus 2|h||||||1al|1ft|o
+Haus 3|h||||||1am|1fw|o
+Haus 4|h||||||1aq|1fw|o
+Haus Astenberg|h|4||Astenberg 3|59955||1bn|1fm|o
+Haus Berchstein|mh|||Grenzweg 8|59955||16s|17z|o
+Haus Christina|mh|||Astenstraße 2|59955||1g7|1bn|o
+Haus Clemens|h|||Renauweg 48|59955||1hh|1am|o
+Haus Hubertus|mh|||Grenzweg 4|59955||16m|17x|o
+Haus Sonneborn|h|3||Drosselweg 3|59955||1he|1sh|o
+Hessenhof|h|||Am Waltenberg 1|59955||1i0|1sg|o
+Hostel Erlebnisberg Kappe|ah|||Am Waltenberg 89|59955||1g9|1m3|o
+Hotel Altastenberg|h|||Astenstraße 8|59955||1g5|1as|o
+Hotel Astenstübchen|h|||Winterberger Straße 3|59955||1b3|1fp|o
+Hotel Centrum Winterberg|h|||Hauptstraße 19|59955||1hx|1tm|o
+Hotel Der Schöne Asten - Resort Winterberg|h|3||Renauweg 54|59955||1hs|1au|o
+Hotel Herrloh|h|||Herrlohweg 3|59955||1hn|1pc|o
+Hotel Löffler|h|||Bergfreiheit 60|59955||1ru|1ew|o
+Hotel Marleen|h||||||1x5|1ak|o
+Hotel Niedersfeld|h|3||Ruhrstraße 50|59955||1zy|1ra|o
+Hotel Schneider|h|3||Am Waltenberg 58|59955||1he|1qf|o
+Hotel Weigels Bergfreiheit|h|||Bergfreiheit 56|59955||1rm|1f0|o
+Hotel Winterberg|h|||In der Renau 1|59955||1g0|1gq|o
+Hotel Zur Sonne|h|||Schneilstraße 1|59955||1gg|1n1|o
+Kahler Asten|h|||Astenturm 1|59955||1du|1gi|o
+Kleines Hotel Wemhoff|h|||Astenstraße 6|59955||1g5|1b2|o
+Landgasthof Gilsbach|h|3||Bundesstraße 25|59955||16r|18s|o
+Landgasthof Wüllner|h|||Bödefelder Straße 32|59955||1x1|115|o
+Landhaus Fernblick|h|||Wernsdorfer Straße 44|59955||1i0|1vx|o
+Landhaus Pension Voß|mh|3||Kampstraße 5|59955||1ya|1r9|o
+Landhotel Fernsicht|h|3|||||1fs|1nw|o
+Landhotel-Gasthof Zur Post|h|3||Bundesstraße 20|59955||16z|190|o
+Lorenz|mh||||||19g|1et|o
+Mollseifer Hof|mh|||In der Trift 1|59955||184|1jz|o
+Naturfreundehaus Mollseifen|ah|||In der Trift 2|59955||183|1ju|o
+Nuhnetal|h|3|||||1hl|1s3|o
+Oversum|h|4||Am Kurpark 6|59955||1in|1ud|o
+Pension Haus Brieden|mh|||Astenstraße 17|59955||1g8|1ab|o
+Pension Haus Butz|h|3|||||1hu|1u4|o
+Pension Haus Gerke|mh|||Grenzweg 14|59955||170|185|o
+Pension Haus Talblick|mh|||Buchenweg 30|59955||1fq|1np|o
+Pension Mountain View Sauerland|mh|3||Astenweg 1|59955||1a3|1fn|o
+Pension Schmidt Mühlenhof|h|||Sorpestraße 90|59955||1r5|188|o
+Pension Walddorf|mh|||Ruhbergstraße 7|59955||18o|1l6|o
+Pension zum Kreuzberg|h|3|||||1hc|1t3|o
+Sauerland Villa|ah|||Dr.-Suren-Straße 10|59955||1g1|1mp|o
+Upland Parcs|h||||||1jz|1vk|o
+Zum Dorfkrug|mh|||Im Bentheim 3|59955||168|215|o
+Homebase Vacation FOREST & MOUNTAIN|ap||4|Fichtenweg 21|59955||1gr|1ns|mo
+Mountainside|ap||2|Am Bergelchen 66|59955||20h|1sw|mo
+500|ch||||||1ar|1g9|mo
+501|ap||||||1aq|1g9|mo
+502|ch||||||1aq|1g9|mo
+503|ch||||||1aq|1g8|mo
+504|ch||||||1ap|1g7|mo
+524|ch||||||1aq|1gd|mo
+525|ch||||||1aq|1ge|mo
+527|ap||||||1aq|1gf|mo
+528|ch||||||1aq|1gg|mo
+529|ch||||||1ar|1gh|mo
+530|ch||||||1ar|1gh|mo
+576|ch||||||1ao|1g0|mo
+577|ch||||||1ao|1g0|mo
+578|ch||||||1ap|1g0|mo
+579|ch||||||1ap|1g0|mo
+580|ch||||||1aq|1g0|mo
+581|ch||||||1ar|1g0|mo
+582|ch||||||1ar|1g0|mo
+583|ch||||||1as|1g2|mo
+584|ch||||||1as|1g3|mo
+585|ch||||||1as|1g4|mo
+586|ch||||||1at|1g5|mo
+587|ch||||||1at|1g6|mo
+588|ch||||||1as|1g7|mo
+589|ch||||||1av|1g8|mo
+590|ch||||||1av|1g8|mo
+591|ch||||||1av|1g9|mo
+592|ch||||||1aw|1ga|mo
+593|ch||||||1aw|1gb|mo
+594|ch||||||1at|1gf|mo
+595|ch||||||1at|1ge|mo
+596|ch||||||1at|1gd|mo
+597|ch||||||1as|1gc|mo
+598|ch||||||1as|1gc|mo
+599|ch||||||1as|1gb|mo
+601|ap||||||1ap|1ga|mo
+627|ap||||||1ap|1gg|mo
+Apartment Juliane|ap||||||1hl|1ro|mo
+Apartments am Waltenberg|ap||||||1h6|1pe|mo
+Appartement 21105|ap||||||1if|1tr|mo
+Appartement touristique (nom non renseigné)|ap||||||16e|1zc|mo
+Appartement touristique (nom non renseigné)|ap|||Hellenstraße 58|59955||1i7|1u8|mo
+Bürgers Hof|ap|||3|59955||142|157|mo
+Bürgers Jagdhütte|ap|||Hoheleye 14|59955||14j|15t|mo
+Chalet (nom non renseigné)|ch||||||1g0|1o6|mo
+Chalet (nom non renseigné)|ch||||||1ji|1lb|mo
+Chalet (nom non renseigné)|ch||||||1jq|1mn|mo
+Chalet (nom non renseigné)|ch||||||1j5|1lk|mo
+Chalet (nom non renseigné)|ch||||||1j7|1mf|mo
+Chalet (nom non renseigné)|ch||||||1jq|1m1|mo
+Chalet (nom non renseigné)|ch||||||1gf|1nt|mo
+Chalets Winterberg|ch||||||1g6|1mi|mo
+Dorfschule Mollseifen|ap|||Höhendorfstraße 12|59955||188|1k2|mo
+Ferienhaus Franzes|ap|||Lenneweg 1|59955||16x|18p|mo
+Ferienhaus Fröhlking|ap|||Unterm Dumel 6|59955||1jy|1ti|mo
+Ferienhaus Haus Winterberg|ap||||||1ih|1vq|mo
+Ferienhaus Ribbers|ap|||Alter Weg 30|59955||17j|19g|mo
+Ferienhof Schmidt-Köss|ap|||Am Eggenberg 3|59955||1z8|1er|mo
+Ferienpark Winterberg|ch|||Fichtenweg 28|59955||1g8|1mp|mo
+Ferienwohnung Schmitten|ap|||Am Postteich 24|59955||1hl|1vt|mo
+Ferienwohnung Seeblick|ap|||Im Orketal 7|59955||1k5|236|mo
+Ferienwohnung Steinhausen|ap|||Dr.-Suren-Straße 1|59955||1g9|1n8|mo
+Ferienwohnungen Braun|ap|||Marktstraße 2|59955||1i6|1t1|mo
+Fewo Marion|ap|||Wittgensteiner Straße 17|59955||172|18i|mo
+Golfhof|ap||||||1ki|1n8|mo
+Haus 11|ch||||||1gk|1nv|mo
+Haus Cramer|ap|||Marktstraße 8|59955||1i5|1t8|mo
+Haus Emma|ch||||||1w6|22e|mo
+Haus Fröhlking|ap|||Hellenstraße 7|59955||1ic|1tt|mo
+Haus Reinhild|ap|||Grenzweg 10|59955||16t|181|mo
+Haus Ruhrkopfblick|ap|||Hellenstraße 44|59955||1ie|1tv|mo
+Haus Schneekappe|ap|||Kapperundweg 6|59955||1f9|1ll|mo
+Hoheleyer Hof|ap||||||13o|136|mo
+Köhlerhütte|ch||||||1fb|1dr|mo
+Piste & Pedale|ap|||Kapperundweg 4|59955||1fn|1l5|mo
+TOPLokatie Sauerland|ap|||Höhendorfstraße 5|59955||18a|1jy|mo
+UplandParcs Bergblick|ap|||Buchenweg 38|59955||1fm|1n4|mo
+UplandParcs Bergresidence|ap||||||1jz|1vj|mo
+UplandParcs Winterberg|ch|||Fichtenweg 12|59955||1ge|1nx|mo
+Uplandparcs Sauerland|ch|||Am Eschenberg 1a|59955||1ut|1q5|mo
+Villa Libra Winterberg|ap|||Am Schieferberg 29|59955||1sc|1es|mo
+Villa Nordhang|ap|||In der Renau 5|59955||1fm|1gm|mo

@@ -1,0 +1,5 @@
+@de_muhlhausenthuringen|51.1|10.3|de|Mühlhausen/Thüringen
+Adams Pension und Ferienwohnungen|mh|||Allerheiligengasse 2|99974||ui|18z|o
+Hotel Stadt Mühlhausen|h|||Kasseler Straße 5|99974||t2|12e|o
+City-Apartments Mühlhausen|ap||4|Untermarkt 12|99974||tq|18d|mo
+Adams Ferienwohnungen|ap|||Steinweg 61|99974||um|18y|mo

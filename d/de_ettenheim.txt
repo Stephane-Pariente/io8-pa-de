@@ -1,0 +1,10 @@
+@de_ettenheim|48.1|7.6|de|Ettenheim
+Apartment Grefenstein|h|||Tullastraße 11b|77955||198|1lp|o
+B&B Hotel Rust-Ettenheim|h|||Rudolf-Hell-Straße 22|77955||1cm|1ef|o
+Deutscher Hof|h||||||17j|1ng|o
+Gasthaus zum Lamm|h|||Friedrichstraße 12|77955||16j|1na|o
+Gästehaus Alte Brauerei|mh||||||16x|1mg|o
+Metzgereigasthof Rebstock|mh||||||14w|201|o
+Zur alten Brauerei|h|||Freiburger Straße 2|77955||16x|1mf|o
+Am Kirchberg|ap||||||16e|1n8|mo
+Ferienwohnungen Adler|ap|||Schmieheimer Straße 12|||1aa|1ni|mo

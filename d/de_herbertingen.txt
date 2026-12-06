@@ -1,0 +1,5 @@
+@de_herbertingen|47.9|9.2|de|Herbertingen
+Brauereigasthof Adler|mh|||Ortsstraße 1|88518||1dc|1jc|o
+Gasthof zum Löwen|mh|||Riedlinger Straße 1|||1u3|16x|o
+Hotel & Restaurant Engel|h|||Bahnhofstraße 1|88518||18p|1u3|o
+ehemaliges Pfarrhaus|mh|||Rathausweg 6|88518||19i|24q|o

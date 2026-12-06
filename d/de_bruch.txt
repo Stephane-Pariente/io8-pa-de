@@ -1,0 +1,6 @@
+@de_bruch|49.8|6.6|de|Bruch
+Schlossstube Plein|mh||7||||vc|1dg|o
+Pension Hoffmann|mh||4||||17w|1fa|o
+Burg Pension Bruch|mh|4|||||16f|1fg|o
+Gasthaus Kronauer|mh||||||11d|1at|o
+Pitsch|mh|||Borweg 4|54518||173|1ff|o

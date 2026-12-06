@@ -1,0 +1,10 @@
+@de_schwabhausen|48.1|10.6|de|Schwabhausen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus und Hotel Göttler Josef|pe|3||Dorfstraße 31|85247|||||1
+Hotel "Landgasthof"|h|||Wechmarer Straße 4|99869||lik|zu|o
+Hotel Josef Göttler|h|3||Dorfstraße 31|85247||1k6|62a|o
+Hotel Lachner|h|||Dorfstraße 6|85247||1in|5yi|o
+Landgasthof Haagen|pe|||Friedberger Straße 25|85247|||||1
+Roatel Schwabhausen|h|||An der B247|99869||lld|yr|o
+Wirtshaus Oberbachern|h|||Dorfstraße 53|||1eu|5wr|o
+Hôtel (nom non renseigné)|h||||||1pq|630|mo

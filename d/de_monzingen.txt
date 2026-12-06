@@ -1,0 +1,10 @@
+@de_monzingen|49.6|7.4|de|Monzingen
+Weingut Alt|mh||7|Hauptstraße 67|55569||1jn|1h6|o
+Gästehaus Schönheim|mh||3|Soonwaldstraße 30a|55569||1kb|1h1|o
+Gästehaus Christmann|mh|3|2|Hauptstraße 84|55569||1jt|1h3|o
+Nahemühle|mh|||Nahemühle 1|55569||1ic|1c7|o
+Gästehaus Schäfer|ap||2|Kirbachstraße 21|55569||1k2|1is|mo
+Gästehaus Hammer|ap|3|1|Jahnstraße 16|55569||1jj|1io|mo
+Ferienwohnung Hammon|ap|4||Soonwaldstraße 7b|55569||1iv|1gg|mo
+Wanderheim|ch||||||1li|1jn|mo
+Weingut Heinrich|ap|||Soonwaldstraße 34|55569||1kh|1gw|mo

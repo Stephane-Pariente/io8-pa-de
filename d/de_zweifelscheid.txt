@@ -1,0 +1,4 @@
+@de_zweifelscheid|49.9|6.1|de|Zweifelscheid
+Ferienhaus Eifel-Atrium|ch|||Engelsdorf 3a|54673||13h|172|mo
+Ferienhaus Eifellandhaus|ch|||Engelsdorf 2|54673||13h|16y|mo
+Ferienhaus Engelsdorf|ch|||Engelsdorf 4|54673||13e|16y|mo

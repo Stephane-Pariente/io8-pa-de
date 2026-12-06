@@ -1,0 +1,15 @@
+@de_herrieden|49.0|10.2|de|Herrieden
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Landgasthof-Hotel Bergwirt|h||59|1|91567||1vn|299|o
+Landgasthof Birkel|h||25|10|91567||1n4|2b7|o
+Gasthaus Limbacher|mh|||Vordere Gasse 34|91567||1t3|2a6|o
+Gasthaus und Pension Zum Nussbaum UG|pe|||Birkach 32|91567|||||1
+Hotel - Landgasthof Zum Bergwirt|h|||Schernberg 1|91567|||||1
+Hotel Landgasthof Zum Bergwirt - Herrieden|h|||Schernberg 1|91567|||||1
+Landhotel Zur Sonne - Herrieden|h|||Vordere Gasse 5|91567|||||1
+Landhotel zur Sonne|h|||Vordere Gasse 5|91567||1ss|2ac|o
+Radlerherberge|ah|||Pfarrgasse 2|91567||20k|1zq|o
+Altmühlhof|ap|||12|91567||1o6|2g4|mo
+Ferienbauernhof Herrmann - Herrieden|x|||Veldener Straße 16|91567||||m|1
+Ferienwohnung Oeckinghaus|x|||Oberschönbronn 22|91567||||m|1
+Landgasthof "Zum Nußbaum"|ap|||32|91567||1iq|1j6|mo

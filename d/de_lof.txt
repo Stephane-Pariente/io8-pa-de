@@ -1,0 +1,13 @@
+@de_lof|50.1|7.3|de|Löf
+Lellmann|h||60|Alte Moselstraße 36|56332||11m|13v|o
+Casa Brasil|mh||3||||10r|146|o
+Gästehaus Burgberg|mh||2|Moselufer 6|56332||15q|13r|o
+BIO-Ferienweingut Leyendecker|mh|||Moselufer 13|56332||160|13n|o
+Café Braun|mh|||Alte Moselstraße 51|56332||11f|140|o
+Gästehaus Hotel Langen|h|||Oberdorfstraße 7|56332||163|13d|o
+Hotel Restaurant Langen|h|3||Oberdorfstraße 6|56332||161|13a|o
+Panorama-Café|mh|||Panoramastraße 1|56332||15u|13o|o
+Parkhotel Krähennest|h|4||Auf der Kräh 2|56332||106|134|o
+Traube|h|||Alte Moselstraße 2|56332||12j|13d|o
+Weinhaus Fries|mh|||Moselufer 14|56332||161|13n|o
+Haus Erika|ap||1|Panoramastraße 26|56332||15s|136|mo

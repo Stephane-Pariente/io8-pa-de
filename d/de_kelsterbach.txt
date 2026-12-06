@@ -1,0 +1,23 @@
+@de_kelsterbach|49.9|8.3|de|Kelsterbach
+Hey Lou Hotel Frankfurt Airport|h||234|Isarstraße 2|65451||122|1d6|o
+Platzhirsch Living|h||151||||15o|1s6|o
+Hotel Lindenhof|h||46|An der Siedlung 1|65451||179|1rk|o
+Hotel Zeltinger Hof|h||25|Waldstraße 73|65451||184|1qr|o
+Darmstädter Hof|h||11|Rüsselsheimer Straße 31|65451||193|1r2|o
+Airport Hotel Tanne|h||||||16x|1t3|o
+Moxy|h|||Am Weiher 1|65451||16o|1py|o
+NH Frankfurt Airport|h|4|||||15o|1w6|o
+Pension Bunz|mh||||||16u|1rs|o
+Pension Fasanenhof|mh|||Fasanenweg 3|65451||15m|1vc|o
+Pension Katharina|mh||||||18j|1r6|o
+Pension Kelstergrund|mh||||||1b8|1sq|o
+Pension Taunusblick|mh|||Rüsselsheimer Straße 81|65451||18k|1pk|o
+Pension Zum Ebbes|mh||||||18y|1qu|o
+Sunset|h|||Am Weiher 16|65451||16g|1qe|o
+Vienna House Easy by Wyndham|h|||Am Weiher 20|65451||16d|1qn|o
+Zimmervermietung Fromm|mh|||Treburer Straße 11|65451||17j|1s1|o
+Zleep Hotel|h|||Fujiallee 11|65451||16n|1pm|o
+Zum Laternche|mh||||||17p|1qx|o
+Zum Taubengrund|h||||||159|1w2|o
+Zum schwarzen Bock|h|||Gerauer Straße 2-4|65451||186|1t4|o
+ibis Frankfurt Airport|h|2||Langer Kornweg 9a-11|65451||16u|1ou|o

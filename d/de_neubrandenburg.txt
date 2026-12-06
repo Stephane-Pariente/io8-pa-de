@@ -1,0 +1,17 @@
+@de_neubrandenburg|53.4|13.1|de|Neubrandenburg
+Parkhotel Neubrandenburg|h|3|61|Windbergsweg 4|17033||166|18h|o
+Hotel Horizont|h||59|Otto-von-Guericke-Straße 7|17033||1b2|uq|o
+Badehaus|h|3|35|Parkstraße 3|17033||14y|15x|o
+Hostel am Güterbahnhof|ah||16|Am Güterbahnhof 4|17033||18l|19y|o
+Hotel Jahnke|h|||Rostocker Straße 12|17033||17r|15v|o
+Hotel Weinert|h|||Ziegelbergstraße 23|17033||176|1bj|o
+Landhotel Broda|h|||Oelmühlenstraße 29|17033||16f|12v|o
+Nobel Hobel|mh||||||18q|16f|o
+Pension Vier Tore|mh|||Adolph-Kolping-Straße 4|17034||1ee|1fk|o
+St. Georg|h|||Sankt Georg 6|17033||17s|14p|o
+Stadtteiltreff KULTIV e.V.|mh|||Eichhorster Straße 1|17034||195|1f3|o
+Appartement touristique (nom non renseigné)|ap|||Brinkstraße 16|17033||18g|14h|mo
+Chalet (nom non renseigné)|ch||||||146|1fa|mo
+Haus Mellin|ap|||Wiesenstraße 2c|17036||188|1q5|mo
+Maison d'hôtes (nom non renseigné)|mh|||Brinkstraße 16|17033||18f|14h|mo
+Porto dell' amore|ap|||Augustastraße 7|17033||12f|17d|mo

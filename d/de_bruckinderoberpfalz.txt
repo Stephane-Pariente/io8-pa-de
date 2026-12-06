@@ -1,0 +1,5 @@
+@de_bruckinderoberpfalz|0|0|de|Bruck in der Oberpfalz
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Bergerwirt|pe|||Hauptstraße 28|92436|||||1
+Casa de Galli|ap|||Osserstraße 9|92436||||m|1
+Ferienhaus Rötzer – Forsthausschmankerl mit Sauna, Whirlpool und Grill|ap|||Mappach 7|92436||||m|1

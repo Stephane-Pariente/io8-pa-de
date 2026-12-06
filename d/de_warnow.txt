@@ -1,0 +1,7 @@
+@de_warnow|53.7|11.1|de|Warnow
+Ferienhaus Möller|ch||3||||1m0|wv|mo
+Gutshaus Thorstorf|ch||||||1li|x3|mo
+Gutsscheune Thorstorf|ch|||Pappelweg 7|23936||1ln|we|mo
+Pension Rabe|ch||||||1bw|10s|mo
+Seehof|ch|||Dorfstraße Warnow 13|23936||1g0|sk|mo
+Wiesenblick|ch|||Dorfstraße Warnow 14a|23936||1g4|ss|mo

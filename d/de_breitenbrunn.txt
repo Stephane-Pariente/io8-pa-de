@@ -1,0 +1,17 @@
+@de_breitenbrunn|47.9|10.2|de|Breitenbrunn
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gästehaus Barbara|mh|||2 1/2|87739||1h1|18p|o
+Sportpark Rabenberg e.V.|h||||||jpq|jme|o
+Appartmenthaus|ap|||Am Sauberg 10|08359||jqd|jue|mo
+Ferienhaus am Waldrand|ap|||Premerzhofener Str. 43|92363||||m|1
+Ferienwohnung Brock - Hof Raimund Götz|ap|||Buch 17|92363||||m|1
+Ferienwohnungen Plankl|ap|||Premerzhofer Str. 11 a|92363||||m|1
+Haus 1|ch||||||jqa|jue|mo
+Haus 2|ch||||||jq8|juf|mo
+Haus 3|ch||||||jq8|juh|mo
+Haus 4|ch||||||jq8|juj|mo
+Haus 5|ch||||||jqc|jul|mo
+Haus 6|ch||||||jqd|jum|mo
+Haus 7|ch||||||jqe|jul|mo
+Sauberghaus|ap||||||jqk|juj|mo
+Waldhaus|ch||||||jqq|jtw|mo

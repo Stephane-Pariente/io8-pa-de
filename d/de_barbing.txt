@@ -1,0 +1,10 @@
+@de_barbing|48.9|12.1|de|Barbing
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof-Pension Deutsch|pe|||Straubinger Straße 15|93092||sr|rw||1
+Gästehaus "Zum Burgstall"|mh|||Burgstraße 9|93092||tc|1o4|o
+Hotel-Pension am Donaubogen|pe|||Obere Dorfstraße 28|93092|||||1
+Karl Wirt|mh|||Obere Dorfstraße 17|93092||vs|104|o
+Landgasthof Geser|pe|||Kirchplatz 4|93092||w8|10n||1
+Pension zum Vogelherd|h||||||w6|1tb|o
+Rita's Unterschlupf|mh|||Hauptstraße 16a|93092||ut|1ek|o
+Altwasser Donau|ch||||||ub|190|mo

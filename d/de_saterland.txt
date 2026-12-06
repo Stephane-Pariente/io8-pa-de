@@ -1,0 +1,5 @@
+@de_saterland|52.9|7.5|de|Saterland
+Landgasthof Dockemeyer|h||||||1h8|1i9|o
+Saterländer Hof|h|4||Hauptstraße 466|26683||1jx|1dw|o
+Chalet (nom non renseigné)|ch|||Ostermoorstraße 88|26683||1mv|1hi|mo
+Ferienwohnung Am Nordwald|ap|||Dahlienweg 74|26683||14w|1ww|mo

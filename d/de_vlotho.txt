@@ -1,0 +1,6 @@
+@de_vlotho|52.0|8.6|de|Vlotho
+Gutshof Hankenegge|mh||||||130|2c1|o
+Hotel und Restaurant Stille|h|||Seebruchstraße 35|32602||11a|1yt|o
+Landhotel Ellermann|h|||Detmolder Straße 250|32602||12d|1dl|o
+Moorland Bad Senkelteich|h||||||10j|24k|o
+Remedium-ad Apartments|ap|||Lange Straße 69|||1b5|216|mo

@@ -1,0 +1,17 @@
+@de_nohfelden|49.4|6.9|de|Nohfelden
+Victor's Seehotel Weingärtner|h|4|88|Bostalstraße 12|66625||1av|18b|o
+Merkers-Bostal|h||20|Bostalstraße 46|66625||1bg|16q|o
+An der Burg|h|||Am Burghof 4|66625||1fz|1vy|o
+Gasthaus Lindenhof|h|||Eckersbergstraße 1|66625||16o|wp|o
+Hotel Seerose Bostalsee|h|||Staudammstraße 5|66625||197|1fy|o
+Landhaus Mörsdorf|h|||Nahestraße 41|66625||154|18b|o
+Seezeitlodge Hotel & SPA|h|||Am Bostalsee 1|66625||18w|1c1|o
+Zum alten Zoll|mh|||Zum alten Zoll 1|66625||1hj|1tx|o
+Appartement touristique (nom non renseigné)|ap|||Im Hirzenbruch 2|66625||1au|17q|mo
+Center Parcs Park Bostalsee|ch||||||1bz|1d8|mo
+DB Anlage Heisterberg|ch||||||146|1tz|mo
+Ferienwohnung Anna|ap||||||1cd|1m0|mo
+Ferienwohnung Mali|ap|||Bostalstraße 31|66625||1b5|16w|mo
+Gästezimmer Gierend|ap|||Seestraße 6|66625||19r|1h5|mo
+Haus Auenland|ap|||Bostalstraße 4|66625||1ag|189|mo
+Max Braun Zentrum|ch||||||12d|1j0|mo

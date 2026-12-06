@@ -1,0 +1,88 @@
+@de_lindaubodensee|47.4|9.5|de|Lindau (Bodensee)
+Bayerischer Hof|h|5|101|Bahnhofplatz 2|88131||142|1el|o
+Hotel vis à vis|h|3|72||||148|1ee|o
+Hotel Reutemann|h|4|62|Ludwigstraße 23|88131||147|1et|o
+Zum Stift|h||35|Stiftsplatz 1|88131||14u|1fx|o
+Inselhotel Lindau|h|3|28|Maximilianstraße 42|88131||14k|1eo|o
+Hotel Möve garni|h||27|Auf der Mauer 21|88131||152|1f5|o
+Inselhostel Lindau|ah||16||||14d|1ee|o
+Ratsstuben|h||14|Ludwigstraße 7|88131||14i|1ff|o
+Gästehaus Wolf|mh||3||||1kl|1gx|o
+Adler|h||||||1hx|1f2|o
+Aeschacher Bistro|mh||||||17d|1gc|o
+Alte Post|h|||Fischergasse 3|88131||14s|1gg|o
+Bad Schachen|h||||||17w|19z|o
+Bayerischer Hof|h||||||1dp|1nk|o
+Bodenseehotel|h||||||16j|1ko|o
+Bodenseezeit|h||||||12b|1sx|o
+Casa Rindler|mh||||||1c6|1wm|o
+Das Ludwig|h|||Ludwigstraße 36-38|88131||14c|1eu|o
+Ferienhaus Hand in Hand|mh||||||1ec|1wj|o
+Ferienhaus Martin|mh||||||1d1|1ug|o
+Ferienhof Obsthof Schwand|mh||||||18q|17i|o
+Freihof|h|||Freihofstraße 2|88131||16v|1lt|o
+Gastezimmer Hozici|mh|||Bei der Heidenmauer 3|||155|1ge|o
+Gasthof Inselgraben|h|||Hintere Metzgergasse 4-8|88131||14f|1ep|o
+Gasthof Ziegler|h|||Bodenseestraße 32|88131||1ic|1f1|o
+Golfhotel Bodensee|h||||||1id|1qm|o
+Gästehaus Breyer|mh||||||1at|1fd|o
+Gästehaus Grimm|mh||||||16d|1h4|o
+Gästehaus Lädine|mh||||||14t|1ex|o
+Gästehaus Reischmann|mh||||||1gx|1cc|o
+Hotel Am Rehberg|h|||Am Rehberg 29|88131||170|1hg|o
+Hotel Anker|h|2||Bindergasse 17|88131||14k|1fl|o
+Hotel Auf d' Steig|h||||||181|1ng|o
+Hotel Brugger Garni|h||||||151|1gb|o
+Hotel Café Ebner|h|||Friedrichshafener Straße|88131||17s|1gb|o
+Hotel Ebnet Garni|h|||Johannesweg 3|88131||18p|19t|o
+Hotel Engel|h|||Schafgasse 4|88131||14p|1ev|o
+Hotel Garni Spiegel|h|||In der Grub 1|88131||14x|1fk|o
+Hotel Helvetia|h|||Inselgraben 3|88131||147|1ex|o
+Hotel Montfort-Schlössle|h|||Streitelsfinger Straße 38|88131||1ab|1oq|o
+Hotel Nagel|h||||||12t|1sd|o
+Hotel Restaurant Lindenallee|h||||||188|19d|o
+Hotel Reulein|h||||||17z|1n7|o
+Hotel Schönau|h||||||1cp|1cb|o
+Hotel Seerose Lindau|h|||Auf der Mauer 3|88131||154|1fx|o
+Hotel garni Viktoria|h|||Auf der Mauer 27|88131||150|1ey|o
+Jugendherberge Lindau|ah||||||16t|1jk|o
+Kellereistueble Pension Garni|mh||||||1c9|1cn|o
+Köchlin|h||||||183|1kl|o
+Landhaus Meyer|mh|||Schönauer Straße 31|88131||1ap|1dc|o
+Landhotel Adler|h||||||1gb|1wh|o
+Landhotel Martinsmühle|h|3||25|88131||1j6|16c|o
+Lindauer Hof|h|4||Dammgasse 2|88131||14b|1f6|o
+Max|h||||||178|1ey|o
+Noris|h|||Brettermarkt 13|88131||14d|1fq|o
+Parkhotel Lindau|h||||||18d|1af|o
+Pension Seereich|mh||||||160|1ib|o
+Premier Inn Lindau Hotel|h|||Josephine-Hirner-Straße 4|88131||153|1ql|o
+Reutiner Hof|h||||||19a|1kd|o
+Schöngarten Garni|h|3|||||18x|1fq|o
+The Medusa Hotel|h|||Schafgasse 10|88131||14s|1ev|o
+Villino|h||||||1aj|1c1|o
+Westküste Hostel|ah|||Hintere Insel 1|88131||14f|1dw|o
+Wilhelmshöhe|mh||||||18n|16g|o
+Zum Zecher|h||||||12f|1so|o
+das mietwerk I Hostel Lindau|ah||||||173|1g8|o
+Antons Ferienwohnungen|ap||||||1ee|1qu|mo
+Dreher Ferienwohnungen Seeblick|ap||||||1ad|1av|mo
+FeWo Hochbuch|ch|3|||||1a5|1fu|mo
+Ferienhof Baur|ap||||||1it|1rv|mo
+Ferienwohnung Alte Konditorei Familie Vogler|ap|||Hintere Metzgergasse 14|88131||14d|1er|mo
+Ferienwohnung Billet|ap||||||1dx|1nq|mo
+Ferienwohnung Dr. Hotz|ap||||||14k|1fp|mo
+Ferienwohnung Heiner Unglaub|ap||||||1dg|1p9|mo
+Ferienwohnung Kullik|ap||||||1dv|1wc|mo
+Ferienwohnung Schiermeyer|ap||||||1di|1w7|mo
+Ferienwohnungen Hotz|ap||||||1b2|1bn|mo
+GITZ Ferienwohnung|ap||||||1ey|1ku|mo
+Hauptsache am Bodensee|ap||||||14i|1fm|mo
+Haus Dhayana|ap||||||193|19u|mo
+Hopfenscheune|ap||||||1al|1fd|mo
+Hôtel (nom non renseigné)|h||||||1cp|1c2|mo
+Landhaus Cramer|ap||||||1a4|1ai|mo
+Landhaus Kaeß|ap||||||1fc|1qj|mo
+Pilgerherberge Lindau|ap||||||18s|1mq|mo
+Veh Studios|ap|||Badstraße 6a|88131||18l|1a2|mo
+Zur Färb|ap||||||152|1f2|mo

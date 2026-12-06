@@ -1,0 +1,7 @@
+@de_zeitlarn|48.9|11.9|de|Zeitlarn
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gaststätte Götzfried|mh|||Fischergasse 1|93197||1d0|1lb|o
+Hotel Bartholomäus|h|||Hauptstraße 81|93197||1bu|1jz|o
+Papillon|h||||||1bm|14d|o
+Shared Living|ap|||Birkenstraße 4|93197||||m|1
+Tiny-House & Wellness Zeitlberg|ap|||Zeitlbergstraße 4a|93197||||m|1

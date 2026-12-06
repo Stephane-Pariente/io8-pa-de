@@ -1,0 +1,42 @@
+@de_kleve|51.6|5.9|de|Kleve
+DJH Jugendherberge Kleve|ah||35|St. Annaberg 2|47533||1ew|1le|o
+Akzent City Hotel Kleve|h|||Lindenallee 37|47533||1ek|1sf|o
+Altes Forstamt|mh|||Grenzallee 66|47533||1h9|1p0|o
+Gästezimmer "Schmidthausen"|mh|||Düffelgaustraße 83|47533||1vz|1c3|o
+Haus Ida|h|||Nimweger Straße 99|47533||1gu|1na|o
+Hotel Schwanenburg|h|||Turmstraße 53|47533||1fp|1vb|o
+Hotel-Restaurant Zur Post|h|||Hagsche Straße 44|47533||1fg|1te|o
+Privatzimmer "Schübel"|mh|||Hamstraße 33|47533||1b9|1jj|o
+Privatzimmer Gästehaus "Hasenkath am Deich"|mh|||Grindweide 3|47533||1ri|1nd|o
+Rebeige|mh|||Papenfeldweg 1a|47533||1kl|1i9|o
+Schloss Gnadental|ah|||Gnadenthal 8|47533||1la|1lp|o
+Wasserburg Rindern|h|||Wasserburgallee 120|47533||1l6|1ru|o
+elaya hotel kleve|h|||Bensdorpstraße 1, 3, 5|47533||1gw|1vb|o
+Appartement "Drususdeich"|ap|||Drususdeich 34|47533||1mm|1rp|mo
+Appartement touristique (nom non renseigné)|ap||||||1fm|1tw|mo
+Ferienhaus "Nellessen"|ch|3||Alexanderstraße 20|47533||1b6|1ne|mo
+Ferienwohnung|ap|||Triftstraße 17|47533||1e4|1si|mo
+Ferienwohnung "Am Hügelweg"|ap|||Ruppenthaler Weg 44|47533||1ed|1kr|mo
+Ferienwohnung "Bed no Breakfast"|ap|||Kalkarer Straße 64|47533||1f8|1wx|mo
+Ferienwohnung "Burggarten" und "Galleien"|ap|||Burggarten 12|47533||1f4|1vp|mo
+Ferienwohnung "Düffel"|ap|||Mauritiussiedlung 35|47533||1r6|1ms|mo
+Ferienwohnung "Familie Pau"|ap|3||Kahle Plack 3|47533||190|1jw|mo
+Ferienwohnung "Fischergaube"|ap|||Postdeich 250|47533||1q2|21v|mo
+Ferienwohnung "Fristerhof"|ap|||Fristerweg 35|47533||1tk|1gg|mo
+Ferienwohnung "Fuchs-Bau"|ap|||Großer Heideberg 23|47533||1g1|1t6|mo
+Ferienwohnung "Gertzen"|ap|||Heinrichsstraße 12|47533||1dj|1n5|mo
+Ferienwohnung "Haggenmüller"|ap|||Am Stein 30|47533||19u|1ii|mo
+Ferienwohnung "Haus am Damm"|ap|||Auf dem Sand 35|47533||1hm|23y|mo
+Ferienwohnung "Interbieten"|ap|3||Schlehhecke 69|47533||1b5|1kl|mo
+Ferienwohnung "Kalkarer Straße"|ap|||Kalkarer Straße 45|47533||1fl|1wr|mo
+Ferienwohnung "Klever Berg"|ap|3||Königsallee 253|47533||1g7|1n2|mo
+Ferienwohnung "Materborner Allee"|ap|||Materborner Allee 31|47533||1cd|1oq|mo
+Ferienwohnung "Op de Drususdick"|ap|||Drususdeich 77a|47533||1ni|1ra|mo
+Ferienwohnung "Pitzner"|ap|||Geldenberg 15|47533||19q|1jc|mo
+Ferienwohnung "Rehsol"|ap|4||Am Stein 12|47533||19e|1i9|mo
+Ferienwohnung "Schlickum"|ap|||Grüner Heideberg 21|47533||1g0|1tg|mo
+Ferienwohnung "Zur Materborner Schweiz"|ap|4||Saalstraße 27|47533||1cx|1j0|mo
+Ferienwohnung & Privatzimmer "Huis te Cleeff"|ap|||Wasserstraße 42|47533||1fm|1uq|mo
+Gästehaus "Hasenkath am Deich"|ap|3||Grindweide 3|47533||1ri|1ne|mo
+Ketelwaldhof Ferienwohnung|ap|4||Engelsstraße 8a|47533||15o|1mw|mo
+Waldwohnung "Geurtz"|ap|||Pastoratsweg 27|47533||196|1i3|mo

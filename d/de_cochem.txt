@@ -1,0 +1,115 @@
+@de_cochem|50.0|7.0|de|Cochem
+DJH Moseltal-Jugendherberge|ah||156|Klottener Straße 9|56812||16u|1bp|o
+Moselromantik Hotel Panorama|h||53|Klostergartenstraße 40-44|56812||129|1eo|o
+Hotel Karl Müller|h|3|44|Moselpromenade 9|56812||14h|1aa|o
+Hotel Karl Noss|h||37|Moselpromenade 17|56812||148|1af|o
+Moselromantik Hotel Weißmühle|h|3|36|Wilde Endert 2|56812||18e|12k|o
+Hotel Weinhof|h||35|Moselpromenade 27|56812||141|1ai|o
+Cochemer Jung|h|3|31|Moselpromenade 2|56812||14s|1a6|o
+Hotel Alte Thorschenke|h|3|27|Brückenstraße 3|56812||14w|19u|o
+Hotel Zehnthof|h||24|Zehnthausstraße 9,11|56812||14o|1ba|o
+Flair Hotel am Rosenhügel|h||23|Valwiger Straße 57|56812||13x|1bv|o
+Parkhotel Cochem|h||22|Sehler Anlagen 1|56812||12d|1cg|o
+Am Hafen|h|3|20|Uferstraße 3|56812||14t|1b4|o
+Hotel Traumblick|h|3|20|Bergstraße 6|56812||152|1bc|o
+Hotel Haus Sonnschein|mh||18|Kerwerstraße 1-5|56812||14g|1b6|o
+Hotel Vintage|h||17|Brauselaystraße 5-7|56812||16b|1cc|o
+Hotel-Café Germania|h||17|Moselpromenade 1|56812||14t|1a8|o
+Hotel Weinstuben Hieronimi|h||16|Uferstraße 14-15|56812||144|1b9|o
+Hotel Holl|h||15|Endertstraße 54|56812||15d|18l|o
+Hotel Weinhaus Gräfen|h||15|Endertstraße 27|56812||150|194|o
+Mosellandhotel im Enderttal|h||15|Endertstraße 39|56812||157|18v|o
+Boutique Hotel Villa Cuchema|h||12|Ravenéstraße 34|56812||15x|1ad|o
+Gästehaus Albers|mh||12|Schloßstraße 1|56812||148|1a8|o
+Hotel Villa Vinum Cochem|h||12|Moselstraße 18|56812||15y|1ai|o
+La Baia Hotel & Restaurant|h||12|Moselpromenade 1|56812||14u|1a8|o
+Pension Hendriks|mh||12|Jahnstraße 8|56812||147|196|o
+Pension Schneider|mh||12|Im Brühl 24|56812||124|1df|o
+Weinhaus Klasen|h|3|11|Sehler Anlagen 8|56812||12e|1cw|o
+Pension Regina/Gräfenhaus|mh||10|Remaclusstraße 2|56812||14c|1b8|o
+Hotel am Markt|h||9|Markt 14|56812||14f|1a0|o
+Hotel-Restaurant Gute Quelle|h||9|Talstraße 6|56812||13u|1bh|o
+Pension Dapper|mh||9|Moselstraße 24|56812||167|1aj|o
+Zum Weingutsmuseum|h||9|Ravenéstraße 13|56812||158|1a4|o
+Hotel Ravene|h||8|Ravenéstraße 43|56812||15w|1a9|o
+Osteria Del Vino|mh||8|Endertstraße 23|56812||14y|197|o
+Pension Eckerskorn|mh||8|Bergstraße 72|56812||16h|1ch|o
+Weingut Winzerhof Haxel|mh||8|Endertstraße 24-28|56812||152|197|o
+Beim Weinbauer|h||7|Moselpromenade 11-12|56812||14f|1ac|o
+Café Pension Becker|mh||7|Oberbachstraße 22|56812||14c|19r|o
+Hotel-Restaurant Lohspeicher|h||7|Obergasse 1|56812||14f|19y|o
+Pension Arkade|h||7|Bernstraße 4|56812||14h|1a5|o
+Zum fröhlichen Weinberg|mh||7|Schlaufstraße 11-13|56812||146|19q|o
+Pension Heib|mh||6|Kaasstraße 5|56812||13s|1bg|o
+Altes Fährhaus|mh||4|Uferstraße 19|56812||13v|1ba|o
+Ferienweingut Birgit u. Werner Gansen|mh||4|Ellerer Straße 59|56812||11j|1cv|o
+Haus Möwe|mh||4|Zehnthausstraße 12,14|56812||14r|1b7|o
+Pension Lange|mh||4|Endertstraße 52|56812||15c|18n|o
+Pension Max|mh||4|Endertstraße 120|56812||162|174|o
+Pension Romantika|mh||4|Löhrstraße 3|56812||14a|19o|o
+Altes Winzerhaus|h|||Sehler Anlagen 15|56812||12e|1dc|o
+Aparthotel|h|||Im Brühl 2|56812||12f|1cr|o
+Burg-Hotel|h|||Moselpromenade 23|56812||145|1ah|o
+Chapeau-claque|mh|||Endertstraße 13|56812||14w|19c|o
+Gasthaus Lenz|mh||||||14b|1be|o
+Gästehaus Friedrichs|mh||||||13w|1am|o
+Gästehaus Hallmann|mh||||||14c|1b5|o
+Gästehaus Milz|mh||||||13v|1an|o
+Haus Brühl|mh||||||12b|1cu|o
+Haus Burgfrieden|mh|||Moselpromenade 37|56812||13t|1ao|o
+Haus Fingerhut|mh|||Endertstraße 114|56812||161|17i|o
+Haus Rossi|mh|||Zehnthausstraße 65|56812||145|1bg|o
+Haus Sylvia|mh||||||14p|1ba|o
+Haus Thiel|mh||||||14m|1ba|o
+Haus Thies|mh|||Im Brühl 4|56812||12b|1cs|o
+Hotel Hegenbarth's|h|3||Brauselaystraße 27|56812||15s|1bz|o
+Hotel Stumbergers|h|||Sehler Anlagen 29|56812||12h|1ec|o
+Hotel Winneburg|h|||Endertstraße 141|56812||189|141|o
+Hotel-garni »Zur schönen Aussicht«|h|||Sehler Anlagen 22|56812||12g|1dr|o
+Moselromantik-Hotel Keßler-Meyer|h|4||Am Reilsbach 10-14|56812||120|1ed|o
+Moselstern Hotel Brixiade|h|||Uferstraße 13|56812||149|1b8|o
+Moselstern Hotel Triton|h|||Uferstraße|56812||14e|1b6|o
+Pension Elisabeth|mh|||Zehnthausstraße 52, 54|56812||142|1bf|o
+Pension Moselvilla|mh|||Ravenéstraße 32|56812||15w|1ad|o
+Pension Winne Muller|mh|||Burgfrieden 14|56812||141|1ag|o
+Union Hotel Cochem|h|||Moselpromenade 16|56812||14b|1ad|o
+Villa Tummelchen Hotel Pension|h|3||Schloßstraße 22|56812||142|1a3|o
+Haus Erholung|ap||11|Moselpromenade 64|56812||12j|1c7|mo
+Haus von Hoegen|ap||6|Im Brühl 16|56812||128|1d5|mo
+Villa Sonnenblick|ap||6|Valwiger Straße 51|56812||143|1br|mo
+Ferienwohnungen Haus "Zur Linde"|ap||5|Talstraße 2|56812||13t|1bb|mo
+Anitas Ferienhaus|ap||4|Am Reilsbach 26|56812||11w|1dm|mo
+Haus Flora|ap||4|Stablostraße 35|56812||17b|1ch|mo
+Ferienwohnungen Gräf|ap||3|Oberbachstraße 69|56812||141|19a|mo
+Haus Elsbeth|ap||3|Oberer Weg 22|56812||12d|1cc|mo
+Moselapart|ap||3|Moselpromenade 31|56812||13y|1al|mo
+Ad Monte|ap||2|Oberbachstraße 17|56812||14c|19v|mo
+Haus Moselpanaroma|ap||2|Moselpromenade 56|56812||12q|1bn|mo
+Mosel-Suiten|ap||2|Moselpromenade 61|56812||12m|1c1|mo
+Appartement Moselblick|ap||1|Moselpromenade 54|56812||12s|1bk|mo
+Ferienwohnung Burgenblick|ap||1|Valwiger Straße 43|56812||148|1bl|mo
+Ferienwohnung Ziemons|ap||1|Ellerer Straße 61|56812||11h|1cr|mo
+Haus Mosel-Oase|ap||1|Ellerer Straße 14|56812||129|1dm|mo
+Am alten Apfelbaum|ap|||Am Reilsbach 17|56812||11u|1eo|mo
+Apartment Cochemer Kaffeerösterei|ap|||Pinnerstraße 8|56812||162|1a2|mo
+Apartment Haus Panorama|ap||||||12f|1dw|mo
+Ferienhaus Am Reilsbach|ch|||Am Reilsbach 25|56812||11x|1ed|mo
+Ferienhaus Dreilinge|ch|||Bergstraße 104|56812||16o|1dg|mo
+Ferienhaus Villa Rosi|ch|||Kelberger Straße 5|56812||142|191|mo
+Ferienwohnung Burgblick|ap|||Im Brühl 10|56812||12a|1cy|mo
+Ferienwohnung Hölzenbein|ap|||Endertstraße 112|56812||161|17l|mo
+Ferienwohnungen Stadtgeflüster|ap|||Briederweg 13|56812||153|19p|mo
+Gute Quelle guest rooms|ap||||||14n|1be|mo
+Gästehaus Aladin|ap|||Endertstraße 74|56812||15j|189|mo
+Gästehaus Maibauer|ap|||Endertstraße 102|56812||15y|17p|mo
+Happy Mary|ch||||||19h|x8|mo
+Haus Christ|ap|||Kapellenstraße 59|56812||17f|1d3|mo
+Haus Karina|ap|||Zehnthausstraße 48|56812||145|1be|mo
+Haus Mosella|ap|||Sehler Anlagen 12|56812||12f|1d6|mo
+Haus Märtens|ap|||Am Rosenbrunnen 7|56812||17j|1di|mo
+Haus Winkelchen|ch|||Im Winkel 6b|56812||128|1dw|mo
+Holiday Appartement|ap|||Moselpromenade 24|56812||142|1ag|mo
+Maison d'hôtes (nom non renseigné)|mh|||Klostergartenstraße 48|56812||129|1es|mo
+Maison d'hôtes (nom non renseigné)|mh|||Brausestraße 5|56812||12f|1dv|mo
+Waldhaus Laura|ch||||||18e|134|mo
+Weinstube Zum Kapuziner|ap|||Pater-Martin-Straße 10|56812||14j|1aa|mo

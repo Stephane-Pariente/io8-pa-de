@@ -1,0 +1,47 @@
+@de_spiegelau|47.3|8.8|de|Spiegelau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Palmberger Hof|h|3|28|Sternweg 2|94518||ceg|z1r|o
+Pension Waldblick|mh||9||||cgr|z6i|o
+Berggasthof Grobauer|h|||Kreuzbergstraße 8|94518||cb5|z2c|o
+Café Ulanbator|pe|||Pfarrer-Schweikl-Str. 2|94518|||||1
+Das Palmberger|h|||Sternweg 2|94518|||||1
+Ferienhof Friedl|h|||Langdorfer Straße 3|94518||ceu|z1s|o
+Gasthof Genosko|pe|||Hauptstraße 11|94518||cg8|z7g||1
+Hotel - Cafe Würzbauer|h|||Hauptstraße 68|94518||cgb|z40|o
+Hotel Salzsäumerhof|h|||Pfarrer-Schweikl-Straße 4|94518||cgo|z6h|o
+Hotel Waldfrieden|h|||Waldschmidtstr. 10|94518||cfr|z4y||1
+Hotel-Pension Würzbauer|pe|||Hauptstr. 68|94518|||||1
+Landhotel Tannenhof|h|||Auf der List 27|94518||cg6|z2e||1
+Nationalparkstern|h|||Langdorfer Straße 1|94518||cer|z1u|o
+Panoramahotel Grobauer - Servus bei Freunden|h|||Kreuzbergstr. 7-9|94518|||||1
+Pension Bergliebe|pe|||Auf der List 18|94518||vd|bcw||1
+Pension Steinklamm|mh|||Steinklammstraße 14|94518||cfl|z6k|o
+Haus Jägerfleck|ap||8|Jägerfleck 1a|94518||cjo|z8w|mo
+Appartementhaus Fuchsenstein|ap||||||cax|z4c|mo
+Chalet (nom non renseigné)|ch|||Dr.-Geiger-Straße 2b|94518||cfn|z7u|mo
+Ferienanlage Waldeck|ap|||Dr. Geiger-Str. 4|94518||1ku9|ykq|m|1
+Ferienhaus Bärenhöhle|ap|||Eppenschlager Str. 3|94518||||m|1
+Ferienhaus Döringer|ap|||Neuhütte 6|94518||||m|1
+Ferienhaus Klingenbrunn|ap|||Lusenweg 1|94518||||m|1
+Ferienhaus Tannenzweig|ap|||Hohe Tann Straße 20|94518||||m|1
+Ferienhaus Waldspecht|ch|||Trosselweg 1|94518||ci1|z63|mo
+Ferienwohnung Bauer|ap|||Palmberger Straße 55b|94518||cfc|z3m|mo
+Ferienwohnung Einberger|ap|||Watzlikstraße 5a|94518||cgn|z3n|mo
+Ferienwohnung Garhammer|ap|||Brachweg 4|94518||||m|1
+Ferienwohnung Monika|ap|||Schulstr. 16|94518||||m|1
+Ferienwohnung Nationalparkblick|ap|||Auf der List 17|94518||tjw|x4|m|1
+Fewo Ambros|ap|||Palmberger Str. 57|94518||||m|1
+Fewo Einberger|ap|||Watzlikstr. 5 a|94518||||m|1
+Fewo Hani|ap|||Schulstr. 39a Haus 1|94518||||m|1
+Fewo Lippl - Haus am Nationalpark|ap|||Hohe-Tann-Str. 19 a|94518||||m|1
+Fewo Stadler|ap|||Rachelstr. 7|94518||||m|1
+Fewo Waidla|ap|||Schartenweg 6|94518||||m|1
+Gästehaus Apfelbacher|ap|||Eppenschlager Str. 3|94518||cg9|yyl|m|1
+Haus Bruni|ap|||Martin-Luther-Str. 6|94518||cfw|z6j|m|1
+Haus der sieben Schwaben|ap|||Scheibenweg 11a|94518||||m|1
+Natur und Camping am Nationalpark|cp|||Bergstraße 44|94518||||m|1
+Rachel Base Camp|cp|||Schwarzachstraße 25|94518||||m|1
+Villa Petzold|ap|||Neuhammerweg 8|94518||pmh|q2r|m|1
+Waldhaus Flammersberger|ap|||Eppenschlager Straße 5|94518||||m|1
+Waldoase|ap|||Fuchsensteinstraße 14|94518||car|z41|mo
+Wohlfühlwohnungen Köckeis|ap|||Gartenweg 9|94518||||m|1

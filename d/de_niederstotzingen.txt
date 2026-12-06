@@ -1,0 +1,6 @@
+@de_niederstotzingen|48.4|10.0|de|Niederstotzingen
+Adler|h||||||16p|1ks|o
+Gasthof zum Adler|mh|||Von-Maldeghem-Straße 30|||uh|1zi|o
+Hotel Krone|h|||Im Städtle 9|89168||13c|1sv|o
+Lonetalhotel|h|||Oberdorfstraße 31|89168||165|1kt|o
+Chalet (nom non renseigné)|ch||||||y6|1bm|mo

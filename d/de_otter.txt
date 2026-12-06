@@ -1,0 +1,4 @@
+@de_otter|53.1|9.6|de|Otter
+Ferienclub Otter|ah|||Kiebitzmoor 12|21259||14m|11k|o
+Ferienwohnung Zum Regenbogen|ap|||Ottermoorer Weg 1|21259||vh|1ew|mo
+Henkenhoff Ferienwohnung|ap|||Dorfstraße 5|21259||vm|1dt|mo

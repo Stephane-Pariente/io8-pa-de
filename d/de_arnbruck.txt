@@ -1,0 +1,45 @@
+@de_arnbruck|49.0|9.6|de|Arnbruck
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Café Pension Wastl|mh|||9|93471||11i|pus|o
+Exenbacher Hof|pe|||Exenbach 1|93471|||||1
+Exenbacher Hof - Pension|pe|||Exenbach 1|93471|||||1
+Ferien auf dem Schedlbauernhof, Familie Graßl|mh||||||102|q7n|o
+Ferienhaus Woferlhof|pe|||Gutendorf 16|93471|||||1
+Gasthaus "zur Poschinger Hütte"|pe|||Trautmannsried 10|93471|||||1
+Gästehaus am Bach Inh. Elisabeth Morell & Wilhelm Stratz|mh||||||107|q81|o
+Holel Linde|h||||||104|q8e|o
+Landgasthof Unterschaffer|pe|||Graf-Arno-Straße 7|93471|||||1
+Landhaus Harmonie|pe|||Fichtenweg 7|93471||z7|q8g||1
+Landhotel Rappenhof|h|||Rappendorf 5|93471||11m|pus||1
+Pension Köppl|pe|||Rappendorf 9|93471|||||1
+Pension Lederer|pe|||Zellertalstraße 8|93471||zz|q78||1
+Schoffahanslhof|pe|||Baumgarten 1|93471|||||1
+Achatz Josef sen FW|ap|||Scharebenstr. 5a|93471||||m|1
+Aschenbrenner Max Ferienwohnungen|ap|||Wetterfeldstraße 18|93471||||m|1
+Blank Hannelore FW|ap|||Pfarrer-Fink-Straße 5|93471||||m|1
+Chalet Waldstadl/ Andrea's Woidhaisl|ap|||Trautmannsried 18b|93471||||m|1
+Chalet-Enzian-Bayerwald|ap|||Waldsiedlung 5|93471||||m|1
+Erlebnispension Zum Wanderer Sepp|ap|||Höbing 16|93471||||m|1
+Exenbacher Hof Traumbauernhaus s´Haisl|ap|||Exenbach 1|93471||||m|1
+FeWo Reisinger|ap|||Trautmannsried 19|93471||||m|1
+Ferienhaus Weps|ap|||Arberstraße 12|93471||||m|1
+Ferienhaus Wieser|ap|||Hötzelsried 25|93471||||m|1
+Ferienhof Gruber|ap|||Erlenweg 1|93471||wa2|10r|m|1
+Ferienwohnung Bauer|ap|||Pfarrer-Fink-Straße 6|93471||||m|1
+Ferienwohnung Breu|ap|||Raiffeisenweg 3|93471||||m|1
+Ferienwohnung Feigl|ap|||Pfarrer-Fink-Straße 7|93471||||m|1
+Ferienwohnung Josef Müller|ap|||Waltersau 11|93471||||m|1
+Ferienwohnung Meindl|ap|||Bach 8|93471||||m|1
+Ferienwohnung Riedelstein|ap|||Eichenweg 3|93471||||m|1
+Ferienwohnung Weiß|x|||Höbing 20|93471||||m|1
+Ferienwohnungen Baur|ap|||Scharebenstraße 7A|93471||||m|1
+Ferienwohnungen Kroiß|ap|||Ecker Str. 18a|93471||||m|1
+Ferienwohnungen Weiß|ap|||Fichtenweg 18|93471||||m|1
+Habicht Ferienhaus|ap|||Zellertalstr. 8a|93471||||m|1
+Haus Gerda|ap|||Arberstraße 13|93471||zv|q8k|mo
+Haus Gerda - Ferienwohnung 1|ap|||Arberstr. 13|93471||||m|1
+Müller Josef sen. FW|ap|||Waltersau 14|93471||||m|1
+Nehl Erna FW|ap|||Wetterfeldstraße 1|93471||||m|1
+Pension Egner-Rieß|ap|||Wetterfeldstraße 5|93471||||m|1
+Schedlbauernhof|ap|||Graf-Arno-Str. 5|93471||||m|1
+Schötz Brigitte FW|ap|||Wetterfeldstraße 3|93471||||m|1

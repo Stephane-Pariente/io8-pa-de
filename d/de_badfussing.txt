@@ -1,0 +1,250 @@
+@de_badfussing|48.2|13.1|de|Bad Füssing
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Richstein´s Posthotel ***S|h||44|Inntalstraße 36|94072||142|1q3|o
+Al Comparir del Sole|mh|||Treidlerweg 1|94072||yz|1oi|o
+Alexandra|mh|||Safferstettener Straße 30|94072||14s|1mn|o
+Aparthotel Christine ***S|h|||Dr.-Heim-Straße 14|94072||15f|1nc|o
+Aparthotel Glockenspiel|h|||Dr.-Heim-Straße 10|94072||15h|1n6|o
+Aparthotel Grabner|h|||Bachstraße 35|94072||14u|1l3|o
+Aparthotel Pension Rossmayer|h|||Birkenallee 6|94072||15c|1mx|o
+Aparthotel Rossini|h|||Goethestraße 6|94072||166|1nz|o
+Apparementhaus Stephanie|h|||Finkenstraße 7|94072||14b|1pk|o
+Appartementhaus Stöckl|h|||Pockinger Straße 2-4|94072||17k|1mx|o
+Appartementhotel Chalet Swiss|ap|||Prof.-Böhm-Straße 8|94072||16c|1mz|o
+Appartementhotel Cura|ap|||Kurallee 22|94072||162|1oh|o
+Appartementhotel Fidelio|h|||Beethovenstraße 4|94072||15z|1oa|o
+Appartementhotel Victoria|h|||Beethovenstraße 1|94072||15v|1oj|o
+Bayerischer Hof|h|||Kurallee 18|94072||166|1ob|o
+Bayern Residenz|h|||Birkenallee 1|94072||15i|1mp|o
+Bio Thermalhotel Falkenhof ****|h|4||Paracelsusstraße 4|94072||15o|1pk|o
+Boutique-Hotel Diana|h|||Kurallee 12|94072||16j|1np|o
+City Apartmenthotel|ap|||Prof.-Böhm-Straße 9|94072||168|1n5|o
+Europa Residenz|h|||Beethovenstraße 7|94072||15p|1oa|o
+Frühstückspension Hager|mh|||Blumenstraße 3|94072||10b|1o3|o
+Gasthaus Glaser G***|mh|||Herrenstraße 4|94072||tz|18k|o
+Gäste- u. Appartementhaus Roswitha Huber|mh|||Hartkirchener Straße 7|94072||173|1xz|o
+Gästehaus Brunner|mh|||Sickingergasse 1|94072||z0|1mn|o
+Gästehaus Chalet Perle|mh|||3a|94072||1a1|20r|o
+Gästehaus Ehgartner|mh|||Safferstettener Straße 28|94072||14u|1mk|o
+Gästehaus Ehrenthaler|mh|||9|94072||195|1z1|o
+Gästehaus Gross|mh|||Oberreuthen 3|94072||192|1z9|o
+Gästehaus Hellmannsberger|mh|||11|94072||197|1z4|o
+Gästehaus Huber|h|||Birkenweg 9|94072||155|1nn|o
+Gästehaus Hutter|mh|||Lederergasse 3|94072||14h|1ms|o
+Gästehaus Krenn|mh|||Poststraße 4|94072||16w|1x9|o
+Gästehaus Wagner|mh|||Obere Inntalstraße 15|94072||10d|1on|o
+Haslinger Hof|h||||||15u|1gd|o
+Haus Anneliese|mh|||Untere Inntalstraße 30|94072||16i|1wc|o
+Haus Beate|mh|||Untere Inntalstraße 84|94072||15e|1tk|o
+Haus Bärbel|mh|||Göschlweg 5|94072||16i|1vi|o
+Haus Carola|h|||Birkenweg 11|94072||154|1ne|o
+Haus Eleonore|mh|||Auenstraße 17|94072||136|1q6|o
+Haus Hauptenbuchner|mh|||Josef-Starkl-Straße 3|94072||um|190|o
+Haus Hildegard|mh|||Goethestraße 10|94072||162|1ns|o
+Haus Hildegunde|h|||Inntalstraße 46|94072||14b|1qy|o
+Haus Kotlik|mh|||Treidlerweg 17|94072||yl|1nz|o
+Haus Lissi|mh|||Voglöd 8|94072||1ck|22x|o
+Haus Maria|mh|||Andreas-Hofer-Straße 5|94072||181|1ne|o
+Haus Regina|mh|||6|94072||1a8|1mg|o
+Haus Wiesengrund|mh|||Angering 11|94072||1bf|1lx|o
+Haus am Waldrand|mh|||1|94072||19z|1qo|o
+Haus im Gewölbe|h|||Steinreuther Straße 3|94072||14z|1me|o
+Hotel & Appartementhof Waldeck ****|h|||Paracelsusstraße 12|94072||15y|1qa|o
+Hotel Aqua Blu|h|||Prof.-Böhm-Straße 3|94072||16k|1na|o
+Hotel Astoria|h|||Kurallee 10|94072||16m|1ni|o
+Hotel Brunnenhof|h|||Schillerstraße 9|94072||163|1nk|o
+Hotel Dein Franz|h|||Thermalbadstraße 19|94072||168|1mr|o
+Hotel Fent|h|||Schöchlöd 1|94072||194|1pt|o
+Hotel Frechdachs|h|||Paracelsusstraße 5|94072||16d|1p6|o
+Hotel Garni und Appartementhaus Fichtenwald|h|||Finkenstraße 10|94072||14f|1pt|o
+Hotel Holzapfel ****S|h|||Thermalbadstraße 5|94072||177|1my|o
+Hotel Juwel ****|h|||Thermalbadstraße 12|94072||16m|1mj|o
+Hotel Olympia|h|||Thermalbadstraße 16|94072||16b|1mh|o
+Hotel Promenade|h|||Kurallee 20|94072||164|1of|o
+Hotel Reindl garni ***S Suiten & Appartments|h|||Thermalbadstraße 15-17|94072||16e|1ms|o
+Hotel Riedenburg|h|||Inntalstraße 51|94072||14k|1r0|o
+Hotel Sacher-Stoiber e.K.|h|||Schillerstraße 3|94072||169|1nr|o
+Hotel Schweizer Hof *****|h|||Thermalbadstraße 11|94072||16i|1my|o
+Hotel Schweizer Hof Betriebs-GmbH|h|4||Thermalbadstr. 11|94072|||||1
+Hotel Schweizer Hof Betriebs-GmbH|h|4||Thermalbadstr. 11|94072|||||1
+Hotel Schweizer Hof Betriebs-GmbH|h|4||Thermalbadstr. 11|94072|||||1
+Hotel Vital Vallaster KG|h|||Pockinger Straße 6|94072||17n|1n2|o
+Hotel Vogelsang|h|||Ludwig-Thoma-Weg 13|94072||14s|1nh|o
+Hotel garni "Hubertushof"|h|||Safferstettener Straße 21|94072||154|1mr|o
+Hotel garni Bellevue|h|||Antoniusweg 1|94072||15p|1u3|o
+Hotel garni Lorenz|h|||Goethestraße 1|94072||168|1o9|o
+Johannesbad Hotel Füssinger Hof ***|h|||Thermalbadstraße 9|94072||16p|1mv|o
+Johannesbad Hotel Königshof|h|3||Richard-Wagner-Straße 1|94072||15n|1ou|o
+Johannesbad Hotel Phönix|h|3||Ludwig-Thoma-Weg 21|94072||15a|1ov|o
+Johannesbad Thermalhotel Ludwig Thoma|h|4||Ludwig-Thoma-Weg 23|94072||15c|1p3|o
+Kur- & Aparthotel Gundula|h|||Untere Inntalstraße 44|94072||16b|1vi|o
+Kur- & Aparthotel Mayerhof|h|4||Paracelsusstraße 2|94072||15k|1pe|o
+Kurhotel Lichtquelle|h|||Rathausstraße 1|94072||165|1na|o
+Kurhotel Panland|h|||Thermalbadstraße 14|94072||16g|1mi|o
+Kurhotel San Andreas|h|||Goethestraße 12|94072||15z|1nq|o
+Kurhotel Sonnenhof|h|||Schillerstraße 4|94072||16c|1ng|o
+Kurhotel Zink|h|||Thermalbadstraße 1|94072||17d|1n4|o
+Kurhotel unter den Linden|h|||Schillerstraße 8|94072||168|1nf|o
+Kurpension Freudenstein|h|||Kurallee 14|94072||16g|1nx|o
+Kurpension und Appartementhof Waldfrieden|h|||Amselweg 14|94072||14u|1qq|o
+Landhaus Riedl|h|||Nussbaumweg 1|94072||142|1qe|o
+Landhaus am Wald|mh|||Angering 10|94072||1bg|1m8|o
+My Mühlbach - Premium Wellness Resort ****S|h|||Bachstraße 15|94072||14d|1mb|o
+Ortner´s Resort *****|h|4||Pockinger Straße 1-5|94072||17k|1mq|o
+Parkhotel|h|||Waldstraße 16|94072||174|1o4|o
+Pension Dornröschen|h|||Dr.-Heim-Straße 26|94072||14x|1nt|o
+Pension Füssinger Alm|mh|||Wies 2|94072||120|1pk|o
+Pension Maximilian|h|||Birkenweg 21|94072||150|1ms|o
+Riedlhof|h|||Bachstraße 23|94072||14i|1ly|o
+Thermalresort Köck|h|||Waldstraße 8|94072||17a|1ng|o
+Thermen Club Hotel ***S|h|||Safferstettener Straße 17-19|94072||159|1mu|o
+Thermen-Hotel Apollo|h|||Mozartstraße 1|94072||15h|1oz|o
+Thermenhotel Gass OHG|h|||Finkenstraße 6|94072||14d|1px|o
+Thermenhotel Quellenhof ****|h|||Dr.-Koch-Straße 2|94072||17e|1mj|o
+Thermenhotel Rottaler Hof|h|||Richard-Wagner-Straße 5|94072||15k|1on|o
+Thermenhotel Tannenhof|h|||Kurallee 25|94072||15x|1p1|o
+Vital Hotel Jagdhof|h||||||16u|1fn|o
+Vitalhotel "Vier Jahreszeiten"|h|||Birkenweg 12|94072||156|1na|o
+Voglöder Hof|mh|||7|94072||1ci|22u|o
+Wellnesshotel Wittelsbach|h|||Beethovenstraße 8|94072||15t|1o3|o
+Wunsch-Hotel Mürz - Natural Health & Spa|h|||Birkenallee 7-9|94072||15c|1n7|o
+Würdinger Hof|h|||Untere Inntalstraße 39|94072||16a|1vp|o
+Zentral Hotel|h|||Goethestraße 3|94072||163|1o3|o
+Appartementhaus Sibylle|ap||7|Inntalstraße 32|94072||141|1pt|mo
+Appartementhaus Putz|ap||6|Inntalstraße 47 A|94072||14c|1qs|mo
+...mein Graml|ap|||Lederergasse 11|94072||14d|1mt|mo
+App. Haus Doppelhammer ***S|ap|||Herrenstraße 28|94072||to|17r|mo
+App. Haus zum Fuchswirt|ap|||Untere Inntalstraße 16|94072||16n|1x7|mo
+App. im Bruckmeier Haus|ap|||Safferstettener Straße 40|94072||14j|1mc|mo
+App.-Haus "Zum Inn"|ap|||Magazinstraße 10|94072||168|1xc|mo
+App.-Haus Elisabeth Winklhofer|ap|||Bachstraße 14|94072||14b|1mk|mo
+App.-Haus Herbert & Walter|ap|||Dorfstraße 7-9|94072||16m|1wn|mo
+App.-Haus Holmernhof I+II|ap|||Andreas-Hofer-Straße 6|94072||17v|1nl|mo
+App.-Haus Korbinian|ap|||Antoniusweg 4|94072||15v|1u4|mo
+App.-Haus Passau|ap|||Birkenallee 11|94072||15a|1ne|mo
+App.-Haus Steinreuther Hof|ap|||Steinreuth 7|94072||18e|1jt|mo
+App.-Haus Werner Hauptenbuchner|ap|||Aigener Straße 43|94072||x3|1bx|mo
+App.-Haus am Brückerl|ap|||Metzgerstraße 25|94072||165|1xj|mo
+App.-Haus zur Europa Therme|ap|||Paracelsusstraße 6|94072||15r|1pq|mo
+Appartement Alois Wimmer|ap|||Voglöd 2a|94072||1c7|22i|mo
+Appartement Erlkönig Riedl|ap|||Goethestraße 8|94072||164|1nv|mo
+Appartement Feigl|ap|||Penninger Weg 20|94072||wh|18x|mo
+Appartement Geiselberger|ap|||Untere Inntalstraße 50|94072||169|1v8|mo
+Appartement Hapselhuber|ap|||Obere Inntalstraße 76|94072||ys|1ml|mo
+Appartement Haus Hamburg|ap|||Safferstettener Straße 15|94072||15c|1mp|mo
+Appartement Haus Salzburg|ap|||Prof.-Böhm-Straße 7|94072||16c|1n7|mo
+Appartement Schanner|ap|||Hibingerstraße 6|94072||z9|1op|mo
+Appartementhaus "Haflinger Hof"|ap|||Obere Inntalstraße 53|94072||za|1ng|mo
+Appartementhaus "Josefiburg"|ap|||Leonhardiweg 3|94072||ub|18b|mo
+Appartementhaus Absmeier|ap|||Steinreuther Straße 6|94072||155|1mf|mo
+Appartementhaus Achmannhof|ap|||Andreas-Hofer-Straße 1|94072||184|1n9|mo
+Appartementhaus Albrecht|ap|||Birkenweg 10|94072||158|1ni|mo
+Appartementhaus Alexandra|ap|||Safferstettener Straße 30|94072||14r|1mn|mo
+Appartementhaus Andrea|ap|||Untere Inntalstraße 21|94072||16d|1ws|mo
+Appartementhaus Andreas|ap|||Hochrainstraße 11|94072||15z|1ua|mo
+Appartementhaus Anita F***|ap|||Aigener Straße 18-20|94072||xb|1dg|mo
+Appartementhaus Badria|ap|||Göschlweg 8|94072||16m|1vl|mo
+Appartementhaus Barbarossa|ap|||Bachstraße 31|94072||14r|1ld|mo
+Appartementhaus Bavaria|ap|||Kurallee 6|94072||16o|1nd|mo
+Appartementhaus Berlin|ap|||Birkenweg 15|94072||151|1n2|mo
+Appartementhaus Bern|ap|||Untere Inntalstraße 78|94072||15h|1tp|mo
+Appartementhaus Birkenhof|ap|||Birkenallee 12 - 12 A|94072||150|1nh|mo
+Appartementhaus Elfriede|ap|||Untere Inntalstraße 62|94072||15y|1ul|mo
+Appartementhaus Elke|ap|||Lederergasse 9A|94072||14b|1mz|mo
+Appartementhaus Erlenhof|ap|||Bachstraße 33|94072||14t|1l8|mo
+Appartementhaus Fasenhof/Vogelweide|ap|||Asperweg 5|94072||z8|1mr|mo
+Appartementhaus Gabi|ap|||Obere Inntalstraße 48a|94072||zj|1nb|mo
+Appartementhaus Geranienhof|ap|||Bachstraße 22|94072||14p|1lx|mo
+Appartementhaus Hager|ap|||Obere Inntalstraße 47|94072||zg|1nj|mo
+Appartementhaus Helga|ap|||Hibingerstraße 12|94072||zg|1oy|mo
+Appartementhaus Inge F****/F***|ap|||Metzgerstraße 15 A|94072||168|1xz|mo
+Appartementhaus Irmgard|ap|||Metzgerstraße 3|94072||16j|1xn|mo
+Appartementhaus Josef|ap|||Paracelsusstraße 8|94072||15t|1px|mo
+Appartementhaus Kristall|ap|||Steinreuther Straße 8 A|94072||15b|1me|mo
+Appartementhaus Lechner|ap|||Alte Innstraße 9|94072||zo|1o3|mo
+Appartementhaus Lydia|ap|||Martinweg 2|94072||15m|1tz|mo
+Appartementhaus Mailhammer|ap|||Lederergasse 13|94072||14a|1mq|mo
+Appartementhaus Margarita|ap|||Andreasstraße 2|94072||14p|1m0|mo
+Appartementhaus Maximilian F****/F***|ap|||Metzgerstraße 15|94072||169|1xv|mo
+Appartementhaus Michl|ap|||Riedenburger Weg 2|94072||145|1qv|mo
+Appartementhaus Moser|ap|||Untere Inntalstraße 8 A|94072||16u|1xn|mo
+Appartementhaus Nöbauer|ap|||Gutenbrunnstraße 2|94072||181|1nl|mo
+Appartementhaus Nürnberg|ap|||Heilig-Geist-Straße 1|94072||15j|1mu|mo
+Appartementhaus Pöppl|ap|||Safferstettener Straße 12|94072||15f|1mi|mo
+Appartementhaus Reislhuber|ap|||Andreasstraße 6|94072||14s|1m5|mo
+Appartementhaus Reiterhof|ap|||Reiterweg 1|94072||149|1t4|mo
+Appartementhaus Resch|ap|||Oberreuthen 8|94072||193|1yx|mo
+Appartementhaus Safferstetten|ap|||Ludwig-Thoma-Weg 8|94072||14m|1n8|mo
+Appartementhaus Schillerhof|ap|||Safferstettener Straße 11|94072||15l|1mp|mo
+Appartementhaus Scholz|ap|||Alte Innstraße 27|94072||z3|1og|mo
+Appartementhaus Seefeld|ap|||Heilmühlerweg 4|94072||16o|1v4|mo
+Appartementhaus Silke|ap|||Steinreuther Straße 12 A|94072||159|1m7|mo
+Appartementhaus Silvia|ap|||Inntalstraße 35 A|94072||147|1py|mo
+Appartementhaus Sonneneck|ap|||Sonneneck 1|94072||zb|1ms|mo
+Appartementhaus St.Florian|ap|||Tränkeweg 32|94072||17n|1u3|mo
+Appartementhaus Stangl|ap|||Kirchenweg 4, 4a|94072||1af|244|mo
+Appartementhaus Steiger|ap|||Obere Inntalstraße 30a|94072||104|1ny|mo
+Appartementhaus Theresa|ap|||Bachstraße 26|94072||14s|1lp|mo
+Appartementhaus Thermenblick|ap|||Thermalbadstraße 6|94072||170|1mm|mo
+Appartementhaus Thermenhof|ap|||Thermalbadstraße 8|94072||16s|1mh|mo
+Appartementhaus Wimmerhof|ap|||Rathausstraße 5|94072||15h|1oi|mo
+Appartementhaus Würding|ap|||Dorfstraße 5|94072||16p|1x1|mo
+Appartementhaus Zehentstadl|ap|||Herrenstraße 5|94072||tz|18z|mo
+Appartementhaus Zur Eiche|ap|||Bachstraße 40|94072||151|1l2|mo
+Appartementhof Aichmühle|ap|||Untere Inntalstraße 91|94072||152|1t6|mo
+Appartementhof Unsinger|ap|||2|94072||1by|22i|mo
+Appartmenthaus "Chalet Sarah"|ap|||Inntalstraße 29|||149|1pg|mo
+Appartmenthaus Kapsreiter|ap|||Thermalbadstraße 18|94072||168|1mf|mo
+Appartmenthaus Meier|ap|||Birkenweg 7|94072||159|1nq|mo
+Camping & mehr Holmernhof|ap|||Am Tennispark 10|94072||181|1lf|mo
+Das Royal|ap|||Goethestraße 5|94072||15z|1o1|mo
+Die Hecke|ap|||1|94072||17g|1rq|mo
+Eichenhof|ap|||Wies 7|94072||13m|1sn|mo
+Elfriede Freudenstein|ap|||Steinreuther Straße 16|94072||15e|1m0|mo
+Ferienhaus Stephanie|ap|||Finkenstraße 7|94072||||m|1
+Ferienhof Huber|ap|||Alte Innstraße 25|94072||z6|1ob|mo
+Ferienhof Stempfl|ap|||Wies 4|94072||11x|1rh|mo
+Gaby Appartements|ap|||Friedensweg 4|94072||14q|1mu|mo
+Gästehaus Bamba|ap|||1|94072||17b|1hw|mo
+Gästehaus Fuchs|ap|||Dorfstraße 8|94072||16q|1wj|mo
+Hackerhof|ap|||13|94072||s4|zg|mo
+Haus Beate|ap|||Obere Inntalstraße 67|94072||z0|1n3|mo
+Haus Birgit|ap|||Untere Inntalstraße 3|94072||16j|1y2|mo
+Haus Brandmeier|ap|||Heidwiesstraße 19|94072||yj|1nn|mo
+Haus Bratke|ap|||Obere Inntalstraße 56|94072||zb|1n6|mo
+Haus Bremen|ap|||Birkenallee 16|94072||14x|1nj|mo
+Haus Capri|ap|||Göschlweg 10|94072||16p|1vj|mo
+Haus Domini|ap|||Obere Inntalstraße 34|94072||zx|1nt|mo
+Haus Frankenberger|ap|||Holzhaus 1|94072||1ao|1vb|mo
+Haus Frankfurt|ap|||Dr.-Heim-Straße 16|94072||15d|1ng|mo
+Haus Freudenstein|ap|||Heidwiesstraße 7|94072||yp|1n2|mo
+Haus G.Kaiser|ap|||Pichlstraße 36|94072||13o|1lo|mo
+Haus Hilgarth|ap|||Sickingergasse 8|94072||yw|1mf|mo
+Haus Josef Hager|ap|||Holzhäuserstraße 2|94072||xg|1dm|mo
+Haus Mayer|ap|||Auenstraße 10|94072||13d|1q5|mo
+Haus Michael|ap|||Am Gaßl 2|94072||zf|1nr|mo
+Haus Mirabell|ap|||Birkenallee 10|94072||159|1n6|mo
+Haus München|ap|||Birkenallee 14|94072||14w|1ne|mo
+Haus Neun|ap|||Obere Inntalstraße 49|94072||zf|1ni|mo
+Haus Simon|ap|||Ludwig-Thoma-Weg 9|94072||14r|1n3|mo
+Haus Stuttgart|ap|||Dr.-Heim-Straße 18|94072||15b|1nm|mo
+Haus Tobias|ap|||Ludwig-Thoma-Weg 3|94072||14p|1ms|mo
+Haus Toni|ap|||Pichlstraße 4|94072||zn|1nb|mo
+Haus Volk|ap|||Hochrainstraße 8|94072||164|1uf|mo
+Haus Wenig|ap|||Obere Inntalstraße 71|94072||yz|1my|mo
+Haus am Freizeitpark|ap|||Dr.-Heim-Straße 2|94072||15p|1mq|mo
+Haus an der Therme|ap|||Sonnenstraße 1|94072||16t|1ma|mo
+Haus im Obstgarten|ap|||Safferstettener Straße 27|94072||14v|1mq|mo
+Holmernhof Camping & mehr...|cp|5||Am Tennispark 10|94072||||m|1
+Hôtel (nom non renseigné)|h||||||17f|1md|mo
+Kastanienhof|ap|||Obere Inntalstraße 32b|94072||101|1nt|mo
+Landhaus Petra|ap|||Magazinstraße 18|94072||15w|1wy|mo
+Landhaus Schwarz|ap|||2|94072||195|1y4|mo
+Landhaus Sonnengarten|ap|||Untere Inntalstraße 79|94072||15h|1tz|mo
+Landhaus Strangmüller|ap|||Untere Inntalstraße 73|94072||15n|1u9|mo
+Landhaus Waldesruh|ap|||1a|94072||1a9|1th|mo
+Praschlhof|ap||||||xe|1ch|mo
+Thermen-Residenz|ap|||Bachstraße 29|94072||14p|1li|mo
+Urlaub am Johannesbad|ap|||Aichmühlweg 3|94072||15k|1sq|mo
+Waldhof Pilzweger|ap|||Eitlöd 2|94072||17l|1rt|mo
+Wohnpark Inntalhof|ap|||Sperberweg 2|94072||zz|1mu|mo

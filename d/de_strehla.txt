@@ -1,0 +1,12 @@
+@de_strehla|51.2|13.0|de|Strehla
+Jugendherberge Strehla|ah|2|19|Torgauer Straße 33|01616||186|1pv|o
+Ambiente Hotel Strehla|h|||Torgauer Straße 20|01616||16r|1qf|o
+Bäckerei & Café & Pension Behnisch|mh|||Markt 3|01616||16f|1qz|o
+Fahrradpension Burkhardt|mh|||Elbwinkel 1|01616||150|1wr|o
+Gästehaus "Am Nixstein"|mh|||Trebnitzer Weg 10|01616||1aq|1s1|o
+Pension & Gästewohnung Fischer GbR|mh||||||168|1r0|o
+Pilgerhaus Strehla|ah||||||16q|1q4|o
+Triems|mh|||Dorfstraße|01616||1g9|1i0|o
+zur Nixe|mh|2||Am Wasserturm 16a|01616||169|1p1|o
+Ferienwohnung Strehla|ap||||||16c|1rm|mo
+Geipel|ap||||||13x|1u5|mo

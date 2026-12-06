@@ -1,0 +1,13 @@
+@de_viernheim|49.4|8.4|de|Viernheim
+AP Hotel Mannheim Viernheim|h|||Einsteinstraße 13|68519||15m|1d1|o
+Best Western Hotel Viernheim Mannheim|h|||Am Alten Weinheimer Weg 1A|68519||12v|1id|o
+Central-Hotel am Königshof|h|4||Hölderlinstraße 2-4|68519||101|19x|o
+Donnici im Schwyzerhüsli|h||||||15c|1ge|o
+Hessischer Hof|h|||Mannheimer Straße 55|68519||10e|1co|o
+Hotel Andermann|h|||Heinrich-Lanz-Ring 10|68519||103|18t|o
+Hotel Garni Am Kapellenberg|h|||Mannheimer Straße 59|68519||10c|1cj|o
+Hotel Pension Polzin|ah|||Hügelstraße 24|68519||11l|1dl|o
+Hotel Post i|h|3||Luisenstraße 1-3|68519||12j|1da|o
+Hotel Tenne|h|||Kiesstraße 2|68519||10g|1cr|o
+NH Hotel|h|4||Bürgermeister-Neff-Straße 12|68519||za|1av|o
+Hôtel (nom non renseigné)|h||||||1aq|1ht|mo

@@ -1,0 +1,5 @@
+@de_kordel|49.7|6.5|de|Kordel
+Gasthaus Reichert|mh||||||133|116|o
+Hotel Restaurant Burg Ramstein|h||||||yc|13w|o
+Villa Vontenie|h|||Burg Ramstein 1|54306||y7|13t|o
+Chalet (nom non renseigné)|ch||||||w7|149|mo

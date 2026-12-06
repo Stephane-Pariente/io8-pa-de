@@ -1,0 +1,10 @@
+@de_badnenndorf|52.2|9.2|de|Bad Nenndorf
+Deisterblick|h|||Finkenweg 1|31542||121|1j8|o
+Grandhotel Esplanade|h|||Bahnhofstraße 8|31542||11k|1ch|o
+Haus Verena|mh|||Hindenburgstraße 8|31542||12a|1by|o
+Hotel|h||||||152|1et|o
+Hotel & Restaurant Buchenfürst|h|||Buchenallee 44|31542||11i|1im|o
+Hotel Berlin|h|||Hauptstraße 37|31542||122|1f3|o
+Romantikhotel Schmiedegasthaus Gehrke|h|4||Riepener Straße 21|31542||14i|115|o
+Zur Bradtmühle|h||||||17a|12d|o
+Ferienwohnung Haase|ap||||||18c|15c|mo

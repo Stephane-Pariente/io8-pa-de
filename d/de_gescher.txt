@@ -1,0 +1,4 @@
+@de_gescher|51.8|6.9|de|Gescher
+Dom Hotel|h|||Kirchplatz 6|48712||17d|ta|o
+Tenbrock|h|||Hauskampstraße 12|48712||174|uu|o
+Zur Krone|h|||Hauptstraße 39|48712||17f|th|o

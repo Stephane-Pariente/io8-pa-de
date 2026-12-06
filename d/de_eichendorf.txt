@@ -1,0 +1,4 @@
+@de_eichendorf|48.5|12.6|de|Eichendorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Pension Kirschner|mh|||Lappersdorf 34|94428||12c|1i4|o
+Zum Alten Brauhaus|pe|||Exing 7|94428||121|1em||1

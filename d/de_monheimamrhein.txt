@@ -1,0 +1,7 @@
+@de_monheimamrhein|50.9|6.7|de|Monheim am Rhein
+Gästehaus|h||20|Hofstraße|40789||1g9|1ex|o
+Achat Comfort Hotel|h|||Delitzscher Straße 1|40789||1fx|1g0|o
+Baumberger Rheinterrassen|h|||Klappertorstraße 47|40789||1o4|1dr|o
+Hey Lou Hotel Monheim am Rhein|h|||Rheinpromenade 2|40789||1js|1fj|o
+Hotel am Wald|h|3||An der Alten Ziegelei 4|40789||1hw|1ne|o
+Zum Vater Rhein|h|||An d'r Kapell 4|40789||1j3|1f6|o

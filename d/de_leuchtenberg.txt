@@ -1,0 +1,4 @@
+@de_leuchtenberg|49.4|12.1|de|Leuchtenberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof-Pension Lindenhof|pe|||Äußerer Markt 4|92705|||||1
+Ferienwohnung Süß|ap|||Unteres Tor 7|92705||1ie|171|m|1

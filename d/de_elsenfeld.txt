@@ -1,0 +1,3 @@
+@de_elsenfeld|49.7|9.0|de|Elsenfeld
+Eckhaus No. 3|ap|||Jahnstraße 3|63820||147|18z|mo
+Villa Bianca|ap||||||15d|198|mo

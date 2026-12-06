@@ -1,0 +1,7 @@
+@de_geisenhausen|48.3|12.1|de|Geisenhausen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension Gangkofner|mh||1|St.-Theobald-Straße 10|84144||1bb|19q|o
+Bildungshaus der Bayerischen Trachtenjugend|h|||Holzhausen 1|84144|||||1
+Bildungshaus der Bayerischen Trachtenjugend|pe|||Holzhausen 1|84144|||||1
+Gästehaus Hundhammer|mh||||||1dz|13t|o
+Pension Geno|mh|||Hauptstraße 26b|84144||1bu|17l|o

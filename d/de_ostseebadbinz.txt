@@ -1,0 +1,175 @@
+@de_ostseebadbinz|54.2|13.4|de|Ostseebad Binz
+Hotel Meersinn Binz|h||68|Schillerstraße 6-10|18609||1k3|1mv|o
+Dormero|h|4|50||||1rt|1eg|o
+AKZENT Apartmenthotel Binz|h|||Dollahner Straße 15a|18609||1ks|1k2|o
+Aparthotel Ostsee|h|||Strandpromenade 6|18609||1j5|1pe|o
+Aparthotel Rialto|h|||Hauptstraße 21|18609||1jy|1nd|o
+Aparthotel Villa Osada|h|||Marienstraße 3|18609||1kd|1mh|o
+BelVedere|h|||Strandpromenade 37|18609||1kq|1m7|o
+Bergschloss|mh||||||1iv|1lx|o
+Binzer Hof|h|||Lottumstraße 15-17|18609||1kw|1lk|o
+Centralhotel|h|3||Hauptstraße 13|18609||1jq|1n0|o
+DJH Jugendherberge Binz|ah|2||Strandpromenade 35|18609||1kn|1me|o
+DJH Jugendherberge Prora|ah|3||Nordstrand 507-509|18609||1xs|1b5|o
+Deutsche Flagge|h|||Schillerstraße 9|18609||1k4|1ml|o
+Dorint Strandhotel|h|||Strandpromenade 58|18609||1le|1l8|o
+Dünenhaus|h|||Strandpromenade 23|18609||1ju|1nq|o
+Esplanade|h|||Hauptstraße 23|18609||1jz|1nf|o
+Grand Hotel Binz|h|||Strandpromenade 7|18609||1j7|1p2|o
+Haus Colmsee|mh|||Strandpromenade 8|18609||1jc|1ox|o
+Haus Edelweiß|mh|||Lottumstraße 27|18609||1l8|1l7|o
+Haus Frithjof|mh|||Dünenstraße 1|18609||1kc|1lv|o
+Haus Klünder|mh|||Strandpromenade 12|18609||1jj|1ol|o
+Haus Strandburg|mh|||Strandpromenade 36|18609||1kn|1m8|o
+Haus Zobler|mh|||Hauptstraße 19|18609||1jx|1nb|o
+Haus am See|mh|||Schmachterseestraße 5|18609||1ja|1ls|o
+Hotel CERÊS AM MEER|h|5||Strandpromenade 24|18609||1jw|1nl|o
+Hotel Getreuer Eckart|h|||Jasmunder Straße 3|18609||1ji|1m8|o
+Hotel Granitz|h|||Bahnhofstraße 2|18609||1ja|1mb|o
+Hotel Im Schwedischen Hof|h|||Sonnenstraße 1|18609||1k8|1li|o
+Hotel Meerzeit|h|||Bahnhofstraße 17|18609||1ib|1ln|o
+Hotel Villa Neander|h|||Hauptstraße 16|18609||1jo|1n4|o
+Hotel am Meer & Spa|h|||Strandpromenade 34|18609||1kl|1mk|o
+Nixe Boutiquehotel & Spa|h|4||Strandpromenade 10|18609||1jg|1or|o
+Pension Anker|mh|||Bahnhofstraße 18|18609||1iy|1lv|o
+Pension Sanddorn|mh||||||1ja|1mv|o
+Pension Villa Sola Bona|mh|||Bahnhofstraße 34|18609||1ik|1lg|o
+Prora Solitaire|h|||Südstrand 200-202|18609||1s8|1e4|o
+Residenz Königin Augusta|mh|||Dünenstraße 8|18609||1kn|1lm|o
+Sonnenschein|mh|||Dünenstraße 2|18609||1ke|1lx|o
+Strandhotel Binz|h|||Strandpromenade 33|18609||1kj|1mm|o
+Strandhotel Zur Promenade|h|||Strandpromenade 46|18609||1l7|1lk|o
+Strandschloss|h|||Hauptstraße 25|18609||1k1|1nh|o
+Suite Hotel|h||||||1ju|1mn|o
+Travel Charme Kurhaus Binz|h|||Strandpromenade 27|18609||1k5|1n7|o
+Vier Jahreszeiten Binz|h|4||Zeppelinstraße 8|18609||1jt|1mr|o
+Villa Aegir|h|||Strandpromenade 47|18609||1la|1lh|o
+Villa Concordia|h|||Lottumstraße 23|18609||1l4|1ld|o
+Villa Esperance|h|||Schillerstraße 15|18609||1k9|1m6|o
+Villa Freia|h|||Strandpromenade 17-18|18609||1jo|1o5|o
+Villa Frigga|h|||Strandpromenade 19|18609||1jp|1o1|o
+Villa Haiderose|h|||Strandpromenade 14|18609||1jk|1of|o
+Villa Helene|h|||Strandpromenade 48|18609||1lc|1le|o
+Villa Imperial|h|||Strandpromenade 20|18609||1jq|1ny|o
+Villa Marianne|mh|||Lottumstraße 11|18609||1kq|1lt|o
+Villa Ruscha|h|||Strandpromenade 31|18609||1kg|1mr|o
+Villa Salve|h|||Strandpromenade 41|18609||1kx|1lx|o
+Villa Schwanebeck|h|||Margaretenstraße 18|18609||1k8|1mr|o
+Villa Seefrieden|mh||||||1jd|1lr|o
+Villa Seerose|mh|||Jasmunder Straße 15|18609||1jv|1lg|o
+Villa Seydlitz|mh|||Lottumstraße 25|18609||1l7|1la|o
+Villa Strandburg|mh|||Strandpromenade 36|18609||1kq|1mb|o
+Villa Vogelsang|mh|||Jasmunder Straße 5|18609||1jk|1m6|o
+Wohnpark Binz|mh|||Wylichstraße 6|18609||1k4|1m0|o
+a cappella Apartments|mh|||Dünenstraße 6|18609||1kk|1lq|o
+nymphe strandhotel & apartments|h|||Strandpromenade 48|18609||1l9|1ld|o
+Mariandl am Meer|ap||128||||1vn|1c2|mo
+An der Düne|ap|||Dünenstraße 24a|18609||1l3|1ko|mo
+Appartementhaus Gutenberg|ap|||Pestalozzistraße 14|18609||1jv|1l6|mo
+Deutsches Haus|ch|||Wylichstraße 11|18609||1k9|1m0|mo
+Dünenresort Binz|ap|||Dünenstraße 30|18609||1l6|1kv|mo
+Dünenresort Binz Whg. 418|ap|||Dünenstraße 30|18609||1l7|1ky|mo
+Eden|ch||||||1j8|1nm|mo
+FeWo Weltmann|ap|||Dollahner Straße 5|18609||1kb|1ks|mo
+Ferienanlage Bräuning|ap|||Dollahner Straße 10|18609||1km|1kl|mo
+Ferienhaus Marie|ch|||Goethestraße 8|18609||1ku|1l4|mo
+Ferienhaus Marius|ch|||Dünenstraße 15|18609||1kv|1l4|mo
+Ferienhaus Strandamsel|ch|||Amselweg 1 a|18609||1i9|1nj|mo
+Ferienwohnungen Familie Remus|ap|||Dünenstraße 7a|18609||1kk|1lf|mo
+Ferienwohnungen Krause|ap|||Bahnhofstraße 28|18609||1ir|1li|mo
+Gästehaus Hopp|ap|||Dollahner Straße 16|18609||1ks|1ke|mo
+Halali|ch|||Strandpromenade 1|18609||1j4|1q8|mo
+Haus Atlantic|ap||||||1l6|1lm|mo
+Haus Caspar David|ap|||Dünenstraße 10|18609||1kq|1lh|mo
+Haus Dohrmann|ap|||Südstraße 18a|18609||1t2|1cs|mo
+Haus Elise|ch||||||1jj|1n8|mo
+Haus Emsland|ap|||Dünenstraße 5a|18609||1kg|1ln|mo
+Haus Felicitas|ap|||Wylichstraße 15|18609||1kf|1m6|mo
+Haus Frohsinn|ap|||Schmachterseestraße 2|18609||1jd|1lw|mo
+Haus Godewind|ap|||Bahnhofstraße 40|18609||1ib|1lh|mo
+Haus Hügel|ap|||Sonnenstraße 4|18609||1ka|1ll|mo
+Haus Jasmund|ap|||Pestalozzistraße 18|18609||1jw|1l9|mo
+Haus JoJo|ap|||Dünenstraße 20|18609||1kw|1l8|mo
+Haus Karoline|ap|||Margaretenstraße 22|18609||1kb|1mv|mo
+Haus Keferstein|ap|||Dünenstraße 7|18609||1kk|1li|mo
+Haus Krakow|ap|||Waldstraße 2|18609||1k6|1lp|mo
+Haus Loreley|ap|||Zeppelinstraße 3|18609||1jo|1me|mo
+Haus Margarete|ap|||Margaretenstraße 8a|18609||1js|1m5|mo
+Haus Metropol|ap|||Schillerstraße 11|18609||1k5|1mf|mo
+Haus Mozart|ch|||Wylichstraße 2|18609||1jo|1lk|mo
+Haus Rotkäppchen|ch|||Schillerstraße 12|18609||1ka|1mf|mo
+Haus Schwanenwinkel am See|ap|||Pestalozzistraße 9|18609||1jp|1l6|mo
+Haus Sonja|ap|||Dollahner Straße 15b|18609||1kp|1k2|mo
+Haus am Park|ch||||||1ja|1nf|mo
+Haus in der Sonne|ap|||Heinrich-Heine-Straße 13|18609||1ji|1o3|mo
+Hus Übi|ap|||Dünenstraße 17a|18609||1kz|1kz|mo
+Hôtel (nom non renseigné)|h|||Lottumstraße 23a|18609||1l3|1la|mo
+Kleiner Falke|ap|||Dünenstraße 13|18609||1kq|1l6|mo
+MEER Ferienwohnungen|ap||||||1jf|1n2|mo
+Min Hüsung Apartments|ap|||Wylichstraße 13|18609||1kc|1m3|mo
+Njoerd by Rujana|ap|||Südstrand 304|18609||1tt|1d5|mo
+Residenz Bel Vital|ap|||Proraer Straße 1|18609||1lc|1l1|mo
+Residenz Seeterassen|ap|||Bahnhofstraße 11|18609||1in|1lo|mo
+Residenz an der Prorer Wiek|ch|||Heinrich-Heine-Straße 9|18609||1jk|1nw|mo
+Salzinsel Binz|ap|||Margaretenstraße 14|18609||1jy|1mc|mo
+Saphir|ap|||Margaretenstraße 12|18609||1jv|1ma|mo
+Seeschloss|ch|||Strandpromenade 5|18609||1j5|1pl|mo
+Silberner Fisch|ap|||Strandpromenade 32|18609||1ki|1mp|mo
+Sonnen blick|ch||||||1jf|1my|mo
+Sonnenanbeter - Haus Jahreszeiten|ap|||Margaretenstraße 20|18609||1k8|1mu|mo
+Strandgut|ap|||Dünenstraße 9|18609||1kn|1lf|mo
+Villa Aesculap|ap|||Heinrich-Heine-Straße 3|18609||1jn|1nl|mo
+Villa Agnes|ch|||Strandpromenade 2|18609||1j3|1q5|mo
+Villa Ahlbeck|ch||||||1ja|1n6|mo
+Villa Allegra|ap|||Paulstraße 4|18609||1jo|1ml|mo
+Villa Ambienta|ch|||Heinrich-Heine-Straße 6|18609||1jn|1nb|mo
+Villa Annabelle|ch|||Heinrich-Heine-Straße 1|18609||1jq|1nh|mo
+Villa Asta|ap|||Schillerstraße 13|18609||1k8|1ma|mo
+Villa Augustine|ap|||Putbuser Straße 34|18609||1ja|1od|mo
+Villa Baltik|ap|||Strandpromenade 13|18609||1jj|1oj|mo
+Villa Beatrice|ap|||Putbuser Straße 26,28|18609||1j6|1om|mo
+Villa Charlotte|ap|||Strandpromenade 22|18609||1js|1ns|mo
+Villa Danae|ap|||Pantower Weg 9A|18609||1ib|1ks|mo
+Villa Daphne|ap|||Pantower Weg 9|18609||1id|1kq|mo
+Villa Dieckmann|ch||||||1ja|1mn|mo
+Villa Düne|ap|||Wylichstraße 4a|18609||1jz|1m0|mo
+Villa Glückspilz|ch|||Strandpromenade 16|18609||1jm|1o9|mo
+Villa Granitz|ap|||Klünderberg 36|18609||1i9|1nr|mo
+Villa Gudrun|ap|||Strandpromenade 43|18609||1l0|1lp|mo
+Villa Herbstwind|ap|||Pestalozzistraße 11|18609||1jq|1l3|mo
+Villa Hoffnung|ap|||Dünenstraße 3|18609||1ke|1lr|mo
+Villa Iduna|ap|||Margaretenstraße 17|18609||1k9|1mk|mo
+Villa Jagdschloss|ch||||||1ja|1mr|mo
+Villa Judith|ap|||Schmachterseestraße 3|18609||1ja|1lz|mo
+Villa Libelle|ch||||||1jb|1nm|mo
+Villa Lindholm|ap|||Sonnenstraße 8|18609||1k1|1lf|mo
+Villa Malepartus|ch|||Heinrich-Heine-Straße 8|18609||1jm|1ne|mo
+Villa Malte|ap|||Klünderberg 29|18609||1i9|1nv|mo
+Villa Maria|ap||||||1ke|1mn|mo
+Villa Mathilda|ap|||Putbuser Straße 33|18609||1ja|1oi|mo
+Villa Meernixe|ap|||Lottumstraße 19|18609||1l0|1lh|mo
+Villa Mona Lisa|ch|||Putbuser Straße 3|18609||1ja|1mj|mo
+Villa Monbijou|ap|||Hauptstraße 15|18609||1js|1n2|mo
+Villa Quisisana|ch|||Strandpromenade 15|18609||1jl|1oc|mo
+Villa Sanssouci|ap|||Bahnhofstraße 1|18609||1j1|1m8|mo
+Villa Seeblick|ap|||Strandpromenade 44|18609||1l4|1lo|mo
+Villa Seerosen|ap|||Pestalozzistraße 3|18609||1jj|1ll|mo
+Villa Seewind|ap|||Margaretenstraße 10|18609||1ju|1m8|mo
+Villa Seiler|ap||||||1jg|1mq|mo
+Villa Sirene|ap|||Strandpromenade 11|18609||1jh|1oo|mo
+Villa Stranddistel|ap|||Strandpromenade 9|18609||1je|1os|mo
+Villa Strandeck|ch|||Strandpromenade 3|18609||1j3|1px|mo
+Villa Strandidyll|ap|||Strandpromenade 40|18609||1kw|1m1|mo
+Villa Strandperle|ch|||Strandpromenade 3a|18609||1j3|1q0|mo
+Villa Strandwall|ap|||Schillerstraße 11a|18609||1k6|1mc|mo
+Villa Sturmvogel|ch|||Strandpromenade 4|18609||1j3|1pt|mo
+Villa Sylvia|ap||||||1jq|1mu|mo
+Villa Tusculum|ap|||Heinrich-Heine-Straße 5|18609||1jo|1np|mo
+Villa Undine|ap|||Strandpromenade 30|18609||1ke|1mt|mo
+Villa Vesta|ap|||Hauptstraße 18|18609||1jp|1n6|mo
+Villa Victoria|ap|||Putbuser Straße 29|18609||1j9|1o1|mo
+Villa Wende|ap|||Putbuser Straße 18|18609||1j6|1ny|mo
+Villa a Capella|ap|||Dünenstraße 5b|18609||1ki|1ll|mo
+Villa am Kurpark|ap|||Heinrich-Heine-Straße 11|18609||1jk|1o0|mo
+Waldrebe|ch||||||1ji|1n1|mo
+Weißes Rössl|ap|||Strandpromenade 32|18609||1kh|1mp|mo

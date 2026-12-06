@@ -1,0 +1,17 @@
+@de_growittensee|54.2|9.6|de|Groß Wittensee
+Schützenhof|h|3||Rendsburger Straße 2|24361||1k0|1a4|o
+A 1|ch||||||1gi|zk|mo
+B 2|ch||||||1gg|zh|mo
+C 3|ch||||||1gf|zf|mo
+D 4|ch||||||1gg|zm|mo
+E 5|ch||||||1gf|zk|mo
+F 6|ch||||||1ge|zh|mo
+Ferienwohnung Loerke|ap|||Bürgermeisterkoppel 3|24361||1jt|1a0|mo
+G 7|ch||||||1gf|zo|mo
+H 8|ch||||||1ge|zm|mo
+Hof Wittensee|ap||||||1gx|11b|mo
+I 9|ch||||||1gd|zj|mo
+J 10|ch||||||1ge|zq|mo
+K 11|ch||||||1gc|zo|mo
+L 12|ch||||||1gb|zl|mo
+ja|ch|||Dorfstraße 38|24361||1kw|1b2|mo

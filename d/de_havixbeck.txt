@@ -1,0 +1,8 @@
+@de_havixbeck|51.8|7.2|de|Havixbeck
+Hotel Beumer|h|||Bestensee-Platz 2|48329||1cx|1mo|o
+Hotel Teitekerl|h|||Lasbeck 43|48329||197|1fy|o
+Kemper|h|||Altenberger Straße 14|48329||1d2|1n3|o
+Chalet (nom non renseigné)|ch|||Natrup 6|48329||16q|1rw|mo
+Chalet (nom non renseigné)|ch|||Natrup 20|48329||155|1tb|mo
+Chalet (nom non renseigné)|ch|||Natrup 1|48329||14l|1rt|mo
+Ferienhof Jeiler - Torhaus + FeWo|ch|||Poppenbeck 16|48329||1cv|1fd|mo

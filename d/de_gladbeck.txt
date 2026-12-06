@@ -1,0 +1,3 @@
+@de_gladbeck|51.4|6.8|de|Gladbeck
+Haus Kleimann-Reuer|h|||Hegestraße 89|45966||1cm|182|o
+van der Valk|h|||Bohmertstraße 333|45964||16z|1b8|o

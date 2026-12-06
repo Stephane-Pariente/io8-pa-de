@@ -1,0 +1,16 @@
+@de_seligenstadt|49.9|8.8|de|Seligenstadt
+Hotel Mainchateau|h||21|Kleine Maingasse 16-18|63500||13z|1dh|o
+Zum Ritter|h||20|Würzburger Straße 31|63500||12x|1bz|o
+Apartments Seligenstadt|h||10|Berliner Straße 7|63500||16l|1ba|o
+Chaacis Home|mh|||Rektor-Weil-Straße 16|63500||12t|1aw|o
+Frankfurter Hof|h||||||13y|1cl|o
+Genussreich|h||||||12g|18y|o
+Hotel Columbus|h|||Am Reitpfad 4|63500||16v|zf|o
+Hotel-Pension Elysee|h||||||163|1bl|o
+Kuhn's Pension|h|||Dieselstraße 7|63500||12u|1hq|o
+Landgasthof Neubauer|h|||Westring 3A|63500||12e|193|o
+Serways Hotel Weiskirchen|mo||||63110||17l|tu|o
+Zu den Drei Kronen|h|||Freihofplatz 4|63500||13o|1d0|o
+Ferienwohnung Altstadtglück|ap||||||141|1d4|mo
+Ferienwohnung Groeneveld|ap||||||147|1cw|mo
+Klosterblick|ch||||||139|1dh|mo

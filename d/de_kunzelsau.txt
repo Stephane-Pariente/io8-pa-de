@@ -1,0 +1,7 @@
+@de_kunzelsau|49.1|9.5|de|Künzelsau
+Gästehaus Engel|mh|||Keltergasse 57|74653||1dw|1gg|o
+Hotel Anne-Sophie|h|||Hauptstraße 22-28|74653||1dl|1gn|o
+Landgasthof Adler|h|||Steinbacher Weg 4|74653||1fp|1kp|o
+Myhotel|h|||Robert-Bosch-Straße 14|74653||178|1es|o
+Zum Engel|mh|||Schnurgasse 5|74653||1do|1gs|o
+Zum Wilden Mann|h|2|||||1dv|1gv|o

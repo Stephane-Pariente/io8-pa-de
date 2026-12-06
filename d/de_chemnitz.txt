@@ -1,0 +1,58 @@
+@de_chemnitz|50.6|12.6|de|Chemnitz
+Hotel & Boardinghouse alexxanders|h||33|Ludwig-Kirsch-Straße 9|09130||1u0|2l9|o
+Hotel Abendroth|h|3|32|Hofer Straße 11a|09224||1jp|1kv|o
+Pension Seitz|mh||8|Rudolf-Krahl-Straße 36|09116||1ty|24x|o
+Villa Chopin|mh||3||||1ov|2aq|o
+50’s ville Motel|mo|||Zwickauer Straße 128a|09116||1qa|2ak|o
+Achat|h|3||Winklhoferstraße 14|09116||1n3|24s|o
+Alte Gemeinde|mh|||Stöcklstraße|09125||1ck|2hs|o
+Alte Mühle|h|4|||||1ou|1wr|o
+Artes|h|4||Leipziger Straße 214|09114||1zm|23r|o
+Avenue|mh|||Klarastraße 10|09131||1xe|2oa|o
+B&B Hotel Chemnitz|h|||Zwickauer Straße 13|09112||1rd|2f8|o
+Biendo Hotel|h||||||1t4|2hw|o
+Bonifatia|mh|||Ludwig-Kirsch-Straße 12|09130||1tv|2lg|o
+C-YOU Hotel Chemnitz|h|||Dresdner Straße 136|09131||1wz|2oc|o
+CVJM "Rehgarten" Tagungs-und Freizeitzentrum|ah|||Rehgartenweg 1|09247||22z|21j|o
+Café & Hotel zur Talsperre|h|||Anton-Herrmann-Straße 2|09123||1bq|2wp|o
+Café Pension Helene|h|||Adelsbergstraße 10|09126||1rz|2mo|o
+City Hotel Chemnitz|h|||Blankenauer Straße 75|09113||1yt|2jb|o
+CityScape Hotel|h|||Straße der Nationen 37|09111||1vh|2jb|o
+DJH Jugendherberge Chemnitz "eins"|ah|||Getreidemarkt 1|09111||1sp|2fw|o
+Emmi am Zöllnerplatz|mh|||Zöllnerplatz 22|09111||1wg|2iw|o
+Feel Good Hotel|h||||||1jm|2bv|o
+Folklorehof Grüna|h|||Pleißaer Straße 18|09224||1no|1hd|o
+Forsthaus Grüna|h|4||Rabensteiner Straße 17|09224||1ph|1j4|o
+Grünaer Hof|h|3||Chemnitzer Straße 98|09224||1mr|1g5|o
+Hotel "Schloss Rabenstein"|h|||Oberfrohnaer Straße 149|09117||1su|1o3|o
+Hotel Chemnitzer Hof|h|4||Theaterplatz 4|09111||1ua|2ij|o
+Hotel Elisenhof|h|||Mühlenstraße 102|09111||1vx|2i5|o
+Hotel Siegmar|h|||Curiestraße 3a|09117||1nm|1vg|o
+Hotel Super 8|h|||Stefan-Heym-Platz 3|09111||1sw|2ic|o
+Hotel Sächsischer Hof|h|||Brühl 26|09111||1v0|2i0|o
+Hotel am Europark|h|||Schulstraße 33|09125||1i5|2fa|o
+Hotel an der Oper|h|4||Straße der Nationen 56|09111||1ty|2ip|o
+Jugendherbergge Chemnitz|ah|||Augustusburger Straße 369|09127||1qq|2xo|o
+Kunterbunt|mh|||Karl-Liebknecht-Straße 49|09111||1vk|2ip|o
+PLAZA INN Chemnitz|h|4||Wildparkstraße 6|09247||217|1zi|o
+Pension "Anno Tomina"|mh||||||1vt|2mp|o
+Pension "Tiffany"|ah|||Clausstraße 54|||1qt|2mr|o
+Pension Am Wiesengrund|mh|||Untere Hauptstraße 146|09228||28c|261|o
+Pension Hoefti|mh|||Bernhardstraße 37|09126||1ri|2m7|o
+Restaurant Felsendome|mh|||Weg nach dem Kalkwerk 4|09117||1tn|1vm|o
+Röhrsdorfer Hof|h|||Limbacher Straße 14|09247||20y|1s9|o
+Schachthaus Mittelbach|mh|||Landgraben 8|09224||1j5|1ex|o
+Schlosshotel Wasserschloss Klaffenbach|h|||Wasserschloßweg 6|09123||1ax|28k|o
+Schullandheim im Küchwald|ah|||Küchwaldring 28|09113||1xt|2fb|o
+Seaside Residenz Hotel|h|4||Bernsdorfer Straße 2|09126||1qf|2io|o
+Wohnhotel Kappel|mh||||||1o9|2be|o
+c/o 56 Chemnitz|h|||Salzstraße 56|09113||1wl|2fy|o
+Limehome|ap||26||||1sr|2g7|mo
+Apartmenthaus Home24|ap||||||1vd|2m2|mo
+Apartments Chemnitztal|ap|||Chemnitztalstraße 120|09114||222|2gd|mo
+City Hideaways|ap||||||1ml|2p9|mo
+Maison d'hôtes (nom non renseigné)|mh|||Hedwigstraße 17|09125||1c1|2gx|mo
+Pension Gablenz|ap|||Augustusburger Straße 250|09127||1rk|2sm|mo
+Pension Püschmann|ch||||||1l5|2ay|mo
+Sachsofon|ap|||Augustusburger Straße 244|||1rm|2sf|mo
+Upholstery|ap||||||1uz|2cg|mo

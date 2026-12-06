@@ -1,0 +1,10 @@
+@de_leutesdorf|50.3|7.2|de|Leutesdorf
+Ferienhaus Rheinzeit 614|mh||||||157|1gf|o
+Gästezimmer Mertesacker|mh||||||170|1dc|o
+Gästezimmer Rita Wolf|mh||||||162|1ex|o
+Jugendherberge Kloster Leutesdorf|ah|||Rheinstraße 25|56599||15s|1fh|o
+Leutesdorfer Hof|h|||Kirchstraße 1|56599||15y|1eu|o
+Leyscher Hof|h|||August-Bungert-Allee 9|56599||153|1gq|o
+Pension "Geysirblick"|mh||||||16r|1df|o
+Pension Christel Schwarz|mh||||||16t|1ea|o
+Pension am Rheinsteig|mh|||Rheinstraße 14|||156|1gh|o

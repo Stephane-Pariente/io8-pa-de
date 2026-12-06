@@ -1,0 +1,9 @@
+@de_lauchhammer|51.3|13.6|de|Lauchhammer
+Ferienwohnung Auszeit|mh|||Rosa-Luxemburg-Straße 16|01979||1q9|1st|o
+Ferienwohnung Weser|mh||||||1re|1rn|o
+Hotel „Zum Mückenberger Hof“|h|||Senftenberger Straße 2|01979||1bo|134|o
+Pension-Lichtenberger|h|||Windmühlenstraße 25|01979||1gm|1ct|o
+Restaurant & Pension Seewaldblick|mh|||Sportplatzstraße 3|01979||1lz|u6|o
+Zur Oase|mh|||Maasbergstraße 6|01979||1nl|s1|o
+Apartment Gästehaus am schmalen See|ap|||Lauchhammer Straße 101|01979||1nj|15d|mo
+Ferienwohnung Richter|ap|||Bärhaus 3|||17r|1b3|mo

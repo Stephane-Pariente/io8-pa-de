@@ -1,0 +1,7 @@
+@de_sulzheim|49.7|7.9|de|Sulzheim
+Landgasthof und Hotel Goldener Adler|h|||Otto-Drescher-Straße 12|97529||1wq|iu0|o
+Ferienwohnung Alte Schule|ap|||Hauptstraße 19|55286||13v|1ho|mo
+Ferienwohnung Eschenfelder|ap|||Im Wiesengrund 16|55286||13k|1jd|mo
+Ferienwohnung Ohl|ap|||Bachgasse 2|55286||140|1hf|mo
+Ferienwohnung Schuhmacher / Theil|ap|||Hauptstraße 28|55286||13v|1hk|mo
+Ferienwohnung Serbest|ap|||Am Schlehdorn 5|55286||134|1iv|mo

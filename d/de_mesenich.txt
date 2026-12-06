@@ -1,0 +1,20 @@
+@de_mesenich|49.9|7.0|de|Mesenich
+Moselgasthof Andries|mh||11|Am Bühl 7|56820||1ir|1ia|o
+Weinhof & Pension Schneiders-Andres|mh||11|Briederner Weg 29|56820||1jt|1if|o
+Weingut & Gästehaus Freimuth|mh||10|Briederner Weg 3|56820||1iz|1il|o
+Serwazi-Wein|mh||6|Zehnthofstraße 16|56820||1ig|1io|o
+Wein- und Gästehaus M. Bai|mh||6|Zehnthofstraße 11|56820||1ip|1iq|o
+Gästehaus & Weingut Lenartz-Beth|mh||5|Briederner Weg 12|56820||1je|1io|o
+Pension & Weingut Servaty's Sonnhof|mh||5|Wiesenweg 37|56820||1kc|1hx|o
+Ferienweingut Pauly|mh|3|4|Briederner Weg 15|56820||1je|1ij|o
+Weingut E. Serwazi|mh||4|Briederner Weg 20|56820||1jq|1in|o
+Weingut Hirschen-Schuster|mh||4|Weinbergstraße 26|56820||1j0|1iv|o
+Weingut Manfred Andres|mh||4|Im Winkel 19|56820||1j1|1i4|o
+Weinhaus Dernst|mh||4|Wiesenweg 13|56820||1jd|1id|o
+Bleck's Vista|mh||3|Römerstraße 4|56820||1ic|1iy|o
+Weingut Arens-Hirschen|mh|3|3|Pützstraße 12|56820||1is|1it|o
+Weingut Kochems|mh||3|Wiesenweg 41|56820||1kg|1hw|o
+Weinhaus Arens|mh||3|Weinbergstraße 7|56820||1is|1iu|o
+Gästehaus Brauweiler Hof|mh|4|2|Kirchstraße 6|56820||1ij|1it|o
+Ferienhaus Mohr|ap|||Römerstraße 3|56820||1if|1iz|mo
+Weingut Lenartz Ferienwohnung|ap|||Briederner Weg 14|56820||1jg|1in|mo

@@ -1,0 +1,11 @@
+@de_reichenbachol|51.0|14.6|de|Reichenbach/O.L.
+Gasthof Goldene Krone|mh|||Dorfstraße 51|02894||z7|162|o
+Pension Rotsteinblick|mh|||Dorfstraße 86|02894||yd|1f0|o
+Reichenbacher Gleisbett|mh|||Bahnhofstraße 14|02894||11s|1iw|o
+Zimmervermietung Gorille|mh|||Görlitzer Straße 45|02894||144|1l1|o
+Appartement touristique (nom non renseigné)|ap|||Dorfstraße 102|02894||xr|1g7|mo
+Chalet (nom non renseigné)|ch|||Dorfstraße 233|02894||tr|1e4|mo
+Ferienwohnung EselGlück|ap|||Am Friedenstal 15|02894||1d0|17e|mo
+Ferienwohnung Preis|ap|||Trebe 43|02894||zu|1eq|mo
+Frenzel’s Ferienwohnung|ap|||Niederreichenbach 23a|02894||12i|1fr|mo
+Haubner Mühle|ap|||Paulsdorfer Straße 175a|02894||w4|1fy|mo

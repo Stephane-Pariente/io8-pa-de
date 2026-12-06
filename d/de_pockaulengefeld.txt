@@ -1,0 +1,9 @@
+@de_pockaulengefeld|50.5|13.0|de|Pockau-Lengefeld
+Landhotel Pockau|h||17|Otto-Hertel-Straße 4A|09509||1jc|1sc|o
+Bergschlößchen|h|||Mühlenweg 1|09509||1jl|1ro|o
+Gaststube "Zur Bleiche"|mh|||Oederaner Straße 70|09514||1qd|1jq|o
+Hotel Waldesruh|h|3||Obervorwerk 1|09514||1mi|1ct|o
+Strobelmühle|ah|||Marienberger Straße 36|09509||1e3|1mo|o
+Ferienhaus Becker Pockau|ch|||Olbernhauer Straße 30|09509||1kk|1tc|mo
+Maison d'hôtes (nom non renseigné)|mh|||Neuer Weg 2|09509||1l0|1pa|mo
+Sapana|ap|||Eppendorfer Straße 2|09514||1u3|1mp|mo

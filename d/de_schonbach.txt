@@ -1,0 +1,4 @@
+@de_schonbach|50.1|6.8|de|Schönbach
+Kretscham|h|||Löbauer Straße 1|02708||7f4|1nz2|o
+Landgasthaus "Zum Kreuzberg"|h|||Mühlenweg 1|54552||w1|15f|o
+Kulturfabrik Schönbach|ap|||Beiersdorfer Straße 1|02708||7eu|1nyn|mo

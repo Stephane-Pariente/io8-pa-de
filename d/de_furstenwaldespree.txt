@@ -1,0 +1,15 @@
+@de_furstenwaldespree|52.2|13.9|de|Fürstenwalde/Spree
+Hüblers Schlafquartier|mh||3|Wilhelmstraße 42|15517||17r|1cu|o
+Villa Strohsack|ah||2||||18x|16y|o
+Albena|h|||Kirchhofstraße 6H|15517||196|1ag|o
+Appartementhaus|mh|||Gartenstraße 42|15517||18t|19k|o
+Haus am Spreebogen|h||||||18m|176|o
+Kaiserhof|h|4||Friedrich-Engels-Straße 1A|15517||18u|18s|o
+Pension "Zur Hofschänke"|h|||Grenzstraße 22|15517||14f|164|o
+Pension Spreemühle|mh|||Tränkeweg 10|15517||149|1fr|o
+Pension Zum Weinberg|h|||Ernst-Thälmann-Straße 94|15517||1dq|18z|o
+Zimmervermietung Irene Deike|mh|||Küstriner Straße 12|15517||1aw|1a4|o
+Ferienwohnung|ch||1|Bischofstraße 2|15517||199|1a7|mo
+Ferienwohnung Fürstenwalde|ch||1|Bischofstraße 2|15517||199|1a8|mo
+Ferien bei Kay|ch|||Wiesenweg 31M|15517||1lp|15n|mo
+Quartier 55|ch|||Ernst-Thälmann-Straße 55|15517||1bi|18s|mo

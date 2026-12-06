@@ -1,0 +1,4 @@
+@de_herleshausen|50.9|9.9|de|Herleshausen
+Schlosshotel Hohenhaus|h||||||135|1e0|o
+Schneider|h|||Am Anger 7|37293||tj|20w|o
+Haus Ringgau|ch|||Pater-Haimo-Weg 1|37293||153|1q9|mo

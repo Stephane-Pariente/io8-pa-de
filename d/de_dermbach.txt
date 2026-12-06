@@ -1,0 +1,9 @@
+@de_dermbach|50.5|10.0|de|Dermbach
+SaxenHof|h||27|Bahnhofstraße 2|36466||1nz|xb|o
+Hotel Zum Rhönpaulus|h|||Bahnhofstraße 21|36466||1ne|xw|o
+Pension Reinhardt|mh|||Wassergasse 9|36466||192|yz|o
+Wohnzimmer|h|||Bahnhofstraße 2|36466||1o0|xa|o
+Zur Grünen Kutte|h|||9|36466||1s8|1ia|o
+Ferienhaus zum Weinberg|ch|||Georgenstraße 1|36466||18k|yz|mo
+Ferienwohnung Zenti|ap|||Goethestraße 15|36466||1br|tx|mo
+Rhöner FerienWohnung|ap|||Obertor 1|36466||26j|10a|mo

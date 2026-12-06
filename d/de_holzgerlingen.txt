@@ -1,0 +1,5 @@
+@de_holzgerlingen|48.5|8.9|de|Holzgerlingen
+CVJM Haus Seebrücke|ah||||||12k|10x|o
+Gärtner|h|||Römerstraße 29|71088||114|uc|o
+Naturfreundehaus Im Eschelbachtal|ch|||Am Eschelbach 34|71088||122|zx|mo
+Schönbuch Apart|ap|||Bühlenstraße 81|71088||14f|z5|mo

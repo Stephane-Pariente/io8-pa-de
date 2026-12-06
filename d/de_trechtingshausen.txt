@@ -1,0 +1,4 @@
+@de_trechtingshausen|49.9|7.7|de|Trechtingshausen
+Burg Reichenstein|h||21|Burgweg 24|55413||ti|16k|o
+Gästezimmer Elvira Kindel|mh||1|Mainzer Straße 31|55413||uq|15c|o
+Ross und Rose|mh|||Mainzer Straße 30|55413||up|15h|o

@@ -1,0 +1,5 @@
+@de_welschneudorf|50.2|7.6|de|Welschneudorf
+Ferienwohnung Birkenweg|mh|||Birkenweg 8|56412||1cc|1ik|o
+Landgasthaus Hotel Waldesruh|mh|||Gartenstraße 4|56412||1bn|1i3|o
+Rückerhof|h||||||1bn|1j9|o
+Gesindehaus Ferienwohnungen|ap||||||1bk|1je|mo

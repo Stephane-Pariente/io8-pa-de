@@ -1,0 +1,15 @@
+@de_wildpoldsried|47.6|10.3|de|Wildpoldsried
+Ferienhof und Baumhaus Hotel Allgäu|h||||||zf|u1|o
+Goldener Stern|mh||||||1a5|s9|o
+Kultiviert|h|||Marktoberdorfer Straße 3|87499||1ae|sk|o
+Landgasthof Hirsch|mh||||||1ag|se|o
+Baumrevier|ch||||||zq|vp|mo
+Freisitz|ch||||||zt|vh|mo
+Höhenluft|ch||||||zk|vb|mo
+Landei Ahorn|ch||||||zo|v6|mo
+Landei Eiche|ch||||||zh|v9|mo
+Oberstübchen|ch||||||zl|vp|mo
+Vogelfrei|ch||||||zj|vc|mo
+Weitblick|ch||||||zm|va|mo
+Wendepunkt|ch||||||zs|vq|mo
+Zeitraum|ch||||||zo|va|mo

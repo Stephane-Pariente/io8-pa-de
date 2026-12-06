@@ -1,0 +1,7 @@
+@de_woltersdorf|52.3|13.6|de|Woltersdorf
+EC Begegnungs- und Bildungszentrum Woltersdorf|mh|||Parkstraße 12|15569||157|194|o
+EC-Bildungs- und Begegnungszentrum Woltersdorf|mh||||||156|198|o
+Fährhaus Seminar-Hotel|h|||Fährweg 7|15569||18s|1ar|o
+Hotel Kranichsberg|h|3||An der Schleuse 4|15569||13l|1a7|o
+Auberge de jeunesse (nom non renseigné)|ah||||||14t|19r|mo
+Zum Gashäuschen|ch||||||15r|17g|mo

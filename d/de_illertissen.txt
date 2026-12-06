@@ -1,0 +1,11 @@
+@de_illertissen|48.1|9.9|de|Illertissen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof zur Stadt|mh|||Königstraße 43|||uf|1bc|o
+Hotel Landgasthaus Illertal|h|||Eldernweg 2-4|89257||u6|1h3|o
+Hotel Sonnenhof|h|||Sankt-Johannes-Straße 38|89257||135|1ko|o
+Hotel am Schloss|h|||Schloßallee 17|89257||xu|1mx|o
+ILL Hotel Illertissen|mo|||Leitschäcker 3|89257||x0|1qw|o
+Illertisser Hof|h|||Carnac-Platz 9|89257||xn|1kh|o
+Kolb|h||||||y0|1jq|o
+Pension Arche Noah|h|||Illertisser Straße 6|||uz|1bt|o
+Camping Illertissen GbR|cp|||Dietenheimer Straße 91|89257||||m|1

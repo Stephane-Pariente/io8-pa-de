@@ -1,0 +1,4 @@
+@de_hallerndorf|49.6|10.9|de|Hallerndorf
+Gasthof Schneider|h|2||Pautzfelder Straße 16|91352||19u|zs|o
+Gasthof Schneider Gästehaus|h|||Pautzfelder Straße 16|91352||19v|zq|o
+Gästehaus Kammerer|mh|||Pautzfelder Straße 36|91352||199|zx|o

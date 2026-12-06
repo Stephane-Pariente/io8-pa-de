@@ -1,0 +1,10 @@
+@de_tannenberg|50.5|12.8|de|Tannenberg
+Hotel Am Sauwald|h||19|Annaberger Straße 52|09468||sc|1df|o
+Landhotel "Zum Hammer"|h||18|Untere Dorfstraße 21|09468||ua|169|o
+Pension Waldschänke|mh||||||tz|t7|o
+Erzgebirgsferienhaus Landmann|ch|||Am Sportplatz 12|09468||tk|13c|mo
+Ferienhaus Seidel|ch|||Annaberger Straße 49|09468||tq|1bn|mo
+Ferienwohnung "Sonnenhöhe"|ap|||Siedlungsstraße 45|09468||tt|138|mo
+Ferienwohnung Kämpf|ap|||Geyersche Straße 30|09468||w0|10e|mo
+Ferienwohnung Rotbuche|ap|||Obere Dorfstraße 23|09468||tn|12g|mo
+Ferienwohnung Wohnen in der Natur|ap|||Untere Dorfstraße 54|09468||ur|18k|mo

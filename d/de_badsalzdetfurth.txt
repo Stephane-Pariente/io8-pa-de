@@ -1,0 +1,6 @@
+@de_badsalzdetfurth|51.9|9.9|de|Bad Salzdetfurth
+Hotel Kronprinz|h||35||||19t|u8|o
+Altes Forsthaus Garni|h||18||||1sq|183|o
+Landhotel Lechstedter Obstweinschänke|h|3|15|Ringstraße 7|31162||1o3|zk|o
+Gasthof Bock|h|||Hildesheimer Straße 11|31162||1i8|yr|o
+Gästehaus Zur Linde|mh|||Unterstraße 84|31162||1ac|um|o

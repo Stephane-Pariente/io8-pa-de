@@ -1,0 +1,5 @@
+@de_korner|51.1|10.4|de|Körner
+Amtshof|h|||Amtshof 3|99998||15t|1ax|o
+Langer Gang|h||||||15u|1ag|o
+Pilgerherberge|mh||||||15x|1b0|o
+Sporthotel|h||||||13l|1yw|o

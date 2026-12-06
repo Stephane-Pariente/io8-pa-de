@@ -1,0 +1,17 @@
+@de_ravensburg|47.6|9.4|de|Ravensburg
+GINN City & Lounge Hotel|h|3|124|Eisenbahnstraße 57|88214||1f2|1le|o
+B&B Hotel Ravensburg|h||109|Brühlstraße 16|88212||1g0|1kj|o
+Residenz|h|3|34|Herrenstraße 16|88212||1en|1nt|o
+Sennerbad|h||24|Am Sennerbad 22;24|88212||1fv|1j7|o
+Hotel zwölf87|h||22|Schulgasse 10|88214||1ed|1n4|o
+Hotel Storchen|h||20|Wilhelmstraße 1|88212||1ey|1nv|o
+Engel|h||10|Marienplatz 71|||1ez|1nf|o
+Gästehaus Bantle|mh||6|Charlottenstraße 32|88212||1f3|1mu|o
+Bärengarten|h|||Schützenstraße 21|88212||1fw|1ne|o
+Jugendherberge Veitsburg Ravensburg|ah|||Veitsburgstraße 1|88212||1dg|1o9|o
+Kaiserhof Ravensburg|h|||Eisenbahnstraße 26|88212||1ey|1mc|o
+Pension Rose|h|||Alberskircher Straße 3/1|88213||156|tr|o
+Bio-Obsthof Geiger|ap|||10|88213||1fv|10v|mo
+Feriendomizil Dressel|ap|||Schloßhalde 45|||1lo|14u|mo
+Landvogtei Bei Geli|ap|||Alberskircher Straße 3|88213||156|tv|mo
+Loyerhof Rist|ap|||Oberhofener Weg 16|88214||z1|1pw|mo

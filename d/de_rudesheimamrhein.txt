@@ -1,0 +1,41 @@
+@de_rudesheimamrhein|49.8|7.7|de|Rüdesheim am Rhein
+Parkhotel Rüdesheim|h||91|Rheinstraße 21-23|65385||1df|1q0|o
+Hotel Felsenkeller|h|3|60|Oberstraße 39/41|65385||1dv|1pl|o
+Berg's Alte Bauernschänke|h|4|54|Niederwaldstraße 23|65385||1gd|1an|o
+Rheinhotel Lamm|h||40|Rheinuferstraße 6|65385||1g1|1a2|o
+Rüdesheimer Hof|h||37|Geisenheimer Straße 1|65385||1ds|1qv|o
+Hotel Altes Haus|h||32|Lorcher Straße 8|65385||1gd|1aa|o
+Hotel Zwei Mohren|h||30|Rheinuferstraße 1|65385||1fm|1ac|o
+Rheinhotel Germania|h||25|Bahnhofstraße 4|65385||1fu|1ac|o
+Hotel Café Post|h||18|Rheinuferstraße 2a|65385||1fr|1a9|o
+Pension Post|mh||13|Rheinstraße 12|65385||1de|1pg|o
+Pension Johanna|mh||4|Rheinuferstraße 13|65385||1gq|19v|o
+Burg Rheinstein|h||3||||1hv|17x|o
+Altdeutsche Weinstube|h|||Grabenstraße 4|65385||1dm|1qy|o
+Central Hotel|h|||Kirchstraße 6|65385||1dr|1qd|o
+Gasthof Schuster|mh|||Niederwaldstraße 4|65385||1g6|1ac|o
+Hajo's Hotel Germania|h|3||Rheinstraße 10|65385||1dd|1pa|o
+Haus Schmelzeis|mh|||Rheinuferstraße 8|65385||1g8|19x|o
+Hotel Höhn|h|||Zum Niederwald-Denkmal 1|65385||1eb|1qg|o
+Hotel Krone|h|||Rheinstraße 30|65385||1dg|1qk|o
+Hotel Krone|h|5||Rheinuferstraße 10|65385||1ga|19w|o
+Hotel Lindenwirt|h|||Amselstraße 4|65385||1do|1pd|o
+Hotel Restaurant Monte Somma|mh|||Lorcher Straße 5|65385||1ge|1a6|o
+Hotel Rheinstein-Boppestübche|h|||Niederwaldstraße 8|65385||1g8|1ad|o
+Hotel Rose|h|||Wilhelmstraße 27|65385||1eh|1r1|o
+Hotel Schön|h|||Rheinuferstraße 2-4|65385||1fv|1a6|o
+Hotel Trapp|h|||Kirchstraße 7|65385||1du|1qg|o
+Hotel Unter den Linden|h|3||Rheinallee 1|65385||1gy|19t|o
+Jagdschloss Niederwald|h|3||1|65385||1fl|1eq|o
+Landgasthof Germania|h|||Hauptstraße 41|||1hw|1h6|o
+Pension Blattersbach|mh|||Peterstraße 29|65385||1e7|1sa|o
+Pension Herz|mh||||||1f8|1qz|o
+Pension Milberg|mh|||Am Rathaus 2|65385||1gx|19w|o
+Rheinhotel|h|||Geisenheimer Straße 25-27|65385||1dw|1rw|o
+Rüdesheimer Schloss|h|||Steingasse 10|65385||1dk|1p7|o
+Weingut & Gasthof Krancher|h|||Eibinger Oberstraße 4|65385||1g5|1s7|o
+Zum Bären|h|||Schmidtstraße 31|65385||1e4|1qc|o
+Zum grünen Kranz|h|3||Oberstraße 44|65385||1e1|1pw|o
+Ferienwohnung ZwoZwo|ap||3|Schmidtstraße 22|65385||1e0|1qh|mo
+Das Rebenhaus|ap|||Am Niederwald 2|65385||1ek|1ki|mo
+Ferienwohnung "Die 3 am Rhein"|ap|||Oberstraße 3|65385||1di|1o4|mo

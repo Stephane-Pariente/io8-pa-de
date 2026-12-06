@@ -1,0 +1,6 @@
+@de_tittmoning|47.9|12.6|de|Tittmoning
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Inspiration|h|3||Mayerhofen 9|84529||y1|1cp||1
+Pension Rapp|mh||||||1bj|13d|o
+Wirt z' Kay|pe|||Waginger Straße 24|84529|||||1
+Landhof Schuhbeck|x|||Waginger Straße 10|84529||||m|1

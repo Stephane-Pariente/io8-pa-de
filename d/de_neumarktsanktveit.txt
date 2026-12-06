@@ -1,0 +1,4 @@
+@de_neumarktsanktveit|48.2|12.4|de|Neumarkt-Sankt Veit
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Gasthof zur Post|h||10|Stadtplatz 21|84494||18t|ty|o
+Gästehaus Trappentreu|x|||Bahnhofstraße 23|84494||18v|t3|m|1

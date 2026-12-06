@@ -1,0 +1,8 @@
+@de_ellingen|48.9|10.8|de|Ellingen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Chalet (nom non renseigné)|ch||||||19s|18y|mo
+Ferienhaus Breit|ch|||Ziegelweg 3|91792||19s|18y|mo
+Ferienhaus Wasser|ap|||Bahnhofstraße 3|91792||19o|19v|mo
+Ferienwohnung Prima Domus|ap|||Hinterm Spital 10|91792||||m|1
+Fremdenzimmer Krach|ap|||Rauschenberg 3|91792||19u|1as|mo
+White House|ch||||||19t|18u|mo

@@ -1,0 +1,10 @@
+@de_rabenau|50.5|8.8|de|Rabenau
+Gasthaus Rundteil|ah||||||3ic|11t5|o
+Hofgut Rüddingshausen|h|||Weitershainer Straße 3|35466||1fx|wa|o
+Hotel Rabennest|h|||Nordstraße 8|01734||3lt|11di|o
+König Albert Höhe|h|||Höhenstraße 26|01734||3lu|11ay|o
+Naturhotel Heidemühle|h|||Heidestraße 73|01734||3cl|11q1|o
+Pension zur Kipse|mh|||Kipsenweg 2|01734||3f4|11tn|o
+Ferienwohnung Rabenhaus|ap||||||3lr|11ct|mo
+Hainerhof|ap||||||1de|16q|mo
+Zum Rabenauer Grund|ap|||Freitaler Straße 41|01734||3lc|11c5|mo

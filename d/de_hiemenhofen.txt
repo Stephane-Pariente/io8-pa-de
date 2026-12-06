@@ -1,0 +1,6 @@
+@de_hiemenhofen|47.7|10.4|de|Hiemenhofen
+Ferienhof Aufmuth|mh|||Bergmangstraße 18|87674||z2|1ff|o
+Gasthof Walburg|h||||||ww|1gm|o
+Landhaus Hubertus|h||||||12g|1gp|o
+Ferienwohnung|ap||||||wt|1fl|mo
+Kimpelehof|ap||||||14o|1j9|mo

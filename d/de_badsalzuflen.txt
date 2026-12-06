@@ -1,0 +1,39 @@
+@de_badsalzuflen|51.9|8.6|de|Bad Salzuflen
+Stadt Hamburg|h|3|35|Asenburgstraße 1|32105||1fl|17w|o
+Adlerhorst|mh|||Grabenstraße 20|32105||1eq|14i|o
+Arminius|h|4||Ritterstraße 2-8|32105||1f4|158|o
+Berghof|h|||Berghof 6|||1cr|1lf|o
+Best Western|h||||||1eo|153|o
+Boardinghouse CityHome|h|||Lietholzstraße 22|32105||1gm|173|o
+Boutique Hotel|h|||Schießhofstraße 19|32105||1f1|146|o
+Brunnenhof|mh|||Beetstraße 64|32105||1gf|17x|o
+Eichenhof|h|||Friedenstraße 3|32105||1fm|13m|o
+Friends Hotel Bad Salzuflen|h||||||1g8|17g|o
+Grüner Sand|h|||Lohheide 41|32107||1bs|13f|o
+Haus Erdbrügger|h|||Am Schliepsteiner Tor 6|32105||1fs|14n|o
+Haus Friederike|mh|||Parkstraße 67|32105||1hs|16i|o
+Haus Germania|mh|||Bismarckstraße 15-17|32105||1gb|14j|o
+Haus Hansa|mh|||Parkstraße 36-40|32105||1gl|15r|o
+Haus Meyer|mh|||Von-Stauffenberg-Straße 17|32105||1f6|15u|o
+Haus Niedersachsen|mh|||Wenkenstraße 39|32105||1fp|15m|o
+Hetland|h|||Kirchheider Straße 48|32108||1j1|1kd|o
+Hostel am Garten|ah|||Roonstraße 23|32105||1g6|13p|o
+Hotel Junkerhaus|h|||Begastraße 11|32108||1bg|17s|o
+Hotel Lippold|h||||||1g8|16l|o
+Hotel Maritim|h|||Parkstraße 53|32105||1he|165|o
+Hotel Rosengarten|h|||Bismarckstraße 8|32105||1g0|14m|o
+Hotel Schneider-Hof|h|||2|32108||1nf|197|o
+Kleiner Grünauer|h|||Wenkenstraße 1 - 5|32105||1fa|14t|o
+Kurpark Haus|mh|||Parkstraße 32|32105||1gi|15n|o
+Kurpark Hotel|h|||Parkstraße 5|32105||1gc|155|o
+Kurpark Suites|h|||Moltkestraße 7-9|32105||1ga|142|o
+Kurvilla Fürstin Pauline|mh|||Moltkestraße 2|32105||1g9|14f|o
+Lippischer Hof|h|||Mauerstraße 1|32105||1f5|143|o
+Riedhotel|h|||Riedweg 24|32107||1el|wh|o
+Sonnenhof|mh|||Gröchteweg 2|32105||1fq|13t|o
+Villa Dürkopp|h|||Obernbergstraße 2|32105||1hf|151|o
+Villa zur schönen Aussicht|mh|||Wenkenstraße 24|32105||1fm|15q|o
+Wewelsburg|h|||Schloßstraße 61|32108||1cj|17h|o
+Zum Löwen|h|||Sylbacher Straße 223|32107||z1|19n|o
+Ferienwohnung Lippold|ap||||||1g8|16l|mo
+Ferienwohnung Villa Greve|ap||||||1fq|14n|mo

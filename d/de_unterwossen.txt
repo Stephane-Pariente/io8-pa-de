@@ -1,0 +1,19 @@
+@de_unterwossen|47.6|12.3|de|Unterwössen
+Astrid|h|4||Wendelweg 15-17|83246||10q|18b|o
+Eberharter Hof|mh|||Hadergasse 1|83246||113|18j|o
+Gern²|mh|||Hadergasse 20|83246||10s|19o|o
+Hotel Gabriele|h|3||Bründlsberggasse 14|83246||11x|1at|o
+Hotel Gasthof Sonnenbichl|h||||||v8|1bo|o
+Pension Monika|mh|||Hauptstraße 104a|83246||107|197|o
+Göllner Hof|ap||2|Postweg 4|83246||121|176|mo
+Appartement touristique (nom non renseigné)|ap|||Hauptstraße 113|83246||107|19p|mo
+Beim Kaindei|ap|||Dorfstraße 17 a|83246||tx|1e8|mo
+Berghof Moar|ap|||Hochgernweg 75|83246||11k|1d7|mo
+Das Poststüberl|ch|||Leithengasse 6 b|83246||v4|1ej|mo
+ErholungsWerk Post Postbank Telekom e.V.|ch|||Leithengasse 6|83246||v4|1er|mo
+Ferienanlage Erholungswerk Post|ch|||Leithengasse 6 a|83246||v3|1en|mo
+Fewo Steiner am See|ap||||||zn|1bz|mo
+Grundner Hof|ap||||||11t|1bn|mo
+Keramik-Alm|ch|||1|83246||wf|1d2|mo
+Lohei|ch|||Schmidfeldweg 2|83246||100|19p|mo
+Manzenbergerhof|ap||||83246||127|1cn|mo

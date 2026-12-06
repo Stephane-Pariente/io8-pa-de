@@ -1,0 +1,13 @@
+@de_seebach|48.4|8.0|de|Seebach
+Berghotel Mummelsee|h|||Schwarzwaldhochstraße 11|77889||1il|1jw|o
+Bäuerlehof|mh|||Sommerseite 55|||1dr|1h6|o
+Hirsch|h|||Ruhesteinstraße 17|77889||1cv|1aw|o
+Pension Wiesengrund|mh|||Wiesenstraße 5|99846||jff|im6|o
+Seebach Hotel|h|||Ruhesteinstraße 67|77889||1cq|1js|o
+Acherner Skihütte|ch||||||1bl|1sq|mo
+Altenteil|ch|||6|77889||1h1|17q|mo
+Appartement touristique (nom non renseigné)|ap||||||1fr|1bi|mo
+Brennhäusle|ch|||6|77889||1gy|17w|mo
+Ferienhof Bohnert|ap|||Bohnertshöfe 6|77889||1dj|1bf|mo
+Ferienhof Fischer|ap|||Busterbachstraße 13|77889||1ft|1bg|mo
+Hilsenhof|ch|||6|77889||1h1|17t|mo

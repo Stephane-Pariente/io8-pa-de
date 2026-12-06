@@ -1,0 +1,9 @@
+@de_beratzhausen|48.9|11.6|de|Beratzhausen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Mirbeth|mh||||||1fg|xv|o
+Gasthof-Metzgerei-Pension Mosner|pe|||Gottfried-Kölwel-Platz 4|93176|||||1
+Landgasthof Schnaus|pe|||Dorfstraße 42|93176|||||1
+Pension Hummel|h|||Pfraundorfer Straße 10|||1ih|1mo|o
+Petermichl|mh|||Marktstraße 35|93176||1ie|1le|o
+Zum Eisenkini|h|||Mausheim 2|93176|||||1
+Ferienwohnung Adolphs|ap|||Parsbergerstraße 27|93176||||m|1

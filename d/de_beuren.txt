@@ -1,0 +1,8 @@
+@de_beuren|48.4|9.2|de|Beuren
+Beurener Hof|h|3|10|Hohenneuffenstraße 16|72660||1af|1l6|o
+Gästehaus Lichterturm|mh||4|Löwenstraße 1|72660||1b7|1ld|o
+Gästehaus Buch|mh|||Hohenneuffenstraße 5|72660||1am|1lf|o
+Hotel Garni Hartmann|h||||||16s|1df|o
+Hotel-Gasthof Traube|h||||||16w|1cx|o
+Ferienwohnungen Wahl|ap||4||||1aa|1kb|mo
+Ferienwohnung Haus Gentner|ap|||An der Raise 6|72660||1al|1lw|mo

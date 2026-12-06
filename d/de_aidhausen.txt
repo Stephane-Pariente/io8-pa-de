@@ -1,0 +1,6 @@
+@de_aidhausen|50.0|10.3|de|Aidhausen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Appartement Ferienhaus Haßgautor|x|||Torstraße 13|97491||||m|1
+Haßgautor|ap|||Torstraße 13|97491||1gg|17x|mo
+Landquartier Friesenhausen|x|||Dalbergstr. 4|97491||||m|1
+Wiesnblick Café & Zimmer|x|||Im Götzengrund 1|97491||||m|1

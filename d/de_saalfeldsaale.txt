@@ -1,0 +1,28 @@
+@de_saalfeldsaale|50.4|11.1|de|Saalfeld/Saale
+Am Hohen Schwarm|h|||Schwarmgasse 18|07318||1wm|21x|o
+Bohlenblick|h|||Geschwister-Scholl-Straße 7|07318||1rk|260|o
+Hotel ASTERRA|h|||Am Sperberhölzchen 34|07318||1t9|23d|o
+Hotel Anker Saalfeld|h|||Markt 25,26|07318||1wx|20m|o
+Hotel Bergfried|h||||||1s5|22r|o
+Hotel Müller|h|3||Lachenstraße 52|07318||1zd|220|o
+Hotel Tanne|h|||Saalstraße 35|07318||1x9|218|o
+Hotel Weltrich|h|||Saalstraße 44|07318||1x8|21i|o
+Hotel-Garni Rennsteigblick|h|||Am Markt 5|07318||10n|wj|o
+Landgasthof und Pension Zum Goldberg|mh|||Goldgräberstraße 55|07318||153|17c|o
+Oldtimer Hotel Saalfeld|h|||Paul-Auerbach-Straße 21|07318||||o
+Ponyhof Lositz|mh|||Lositz 10|07318||1gf|1va|o
+Schlosshotel Eyba|h|||23|07318||1ln|1u2|o
+Waldhotel Mellestollen|h|||Wittmannsgereuther Straße|07318||1sg|1la|o
+Waldpension Glanzberg|h|||Wickersdorf 8|07318||1g1|169|o
+Alte Bäckerei|ap|||Johannisgasse 4|||1wk|20m|mo
+DachüberdemKopf|ap||||||1w5|1y1|mo
+Ferienhaus "Am Schleifenbach"|ap|||Altes Gehege 13|||1t3|1z2|mo
+Ferienwohnung Elster|ap||||||1vv|20q|mo
+Ferienwohnung Familie Tietz|ap||||||1xh|20l|mo
+Ferienwohnung Gäbler|ap||||||1vx|212|mo
+Haus am Mühlberg|ch||||||1jf|1bu|mo
+Herberge 28|ap||||||1x5|216|mo
+Hôtel (nom non renseigné)|h||||||1lp|1tz|mo
+Landhaus Marina|ch|||Werksiedlung 5a|07318||104|vn|mo
+Sommerfrische Burkersdorf - Ferienwohnung Saalfeld|ap|||Burkersdorf 38|07318||1t3|z3|mo
+ThüringenApartments Südstadt|ap||||||1vd|20t|mo

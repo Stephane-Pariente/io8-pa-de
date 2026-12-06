@@ -1,0 +1,7 @@
+@de_burgkunstadt|50.0|11.1|de|Burgkunstadt
+Hotel-Gasthof Drei Kronen|h|||Lichtenfelser Straße 24|96224||13l|14b|o
+Vollumen Apartment-Hotel|h||||||1bg|tc|o
+Zum Anker|h|||Bamberger Straße 15|96224||14e|zw|o
+rot. Restaurant & Hotel|h|||Mainrother Straße 11|96224||145|1sz|o
+Hôtel (nom non renseigné)|h|||Lichtenfelser Straße 36|96224||13p|141|mo
+Landhaus Schneider|ap|||4|96224||127|1bu|mo

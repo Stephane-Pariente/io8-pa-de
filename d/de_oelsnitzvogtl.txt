@@ -1,0 +1,7 @@
+@de_oelsnitzvogtl|50.3|12.0|de|Oelsnitz/Vogtl.
+Am Mühlteich|h||||||12h|x8|o
+DJH Jugendherberge Taltitz "Talsperre Pirk"|ah|||Dobenecker Weg 27|08606||zl|wm|o
+Hotel Altdeutsche Bierstube|h|||Feldstraße 9|08606||wl|1cj|o
+Landhotel|mh|||Plauensche Straße 161|08606||10m|1aa|o
+Zum grünen Baum|h|||Straße zum Ferienheim 1|08606||128|wg|o
+Zur Friedrichsruh|mh||||||vd|1d7|o

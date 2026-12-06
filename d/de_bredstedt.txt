@@ -1,0 +1,5 @@
+@de_bredstedt|54.5|8.8|de|Bredstedt
+Fridas Nordseehotel|h||||||ws|19w|o
+Hotel Restaurant Friesenhalle|h|||Herrmannstraße 1|25821||x0|19e|o
+Villa Ulmenhof|h|3||Tondernsche Straße 4|25821||yl|18d|o
+Wassermühle|ch|||Mühlendamm 5|||xc|196|mo

@@ -1,0 +1,26 @@
+@de_oberried|47.7|7.7|de|Oberried
+Berghotel Schauinsland|ch||25|Schauinslandstraße 389|79254||1my|1io|o
+Berggasthaus Stollenbacher Hütte|mh|||Stollenbachstraße 8|79254||1ke|25z|o
+Haldenmeierhof|mh||||||1hl|1hl|o
+Hotel Die Halde|h|||Halde 2|||1h5|1hj|o
+Landgasthof zum Schützen|mh|||Weilersbachstraße 7|79254||1vw|1zj|o
+Meierhof|mh||||||1rk|20c|o
+Pension Schweizer|mh|||Silberbergstraße 2|79254||1kl|1ob|o
+Zum Goldenen Adler|h|4||Hauptstraße 58|79254||1si|1wq|o
+Appartement touristique (nom non renseigné)|ap|||Silberbergstraße 22|79254||1js|1id|mo
+Appartement touristique (nom non renseigné)|ap||||||1k5|1it|mo
+Appartement touristique (nom non renseigné)|ap||||||1jc|1jx|mo
+Appartement touristique (nom non renseigné)|ap|||Katzensteig 3a|||1fd|1xm|mo
+Bühlhof|ap|||Rundweg 17|79254||1io|1iu|mo
+Dobelhof|ap|||Silberbergstraße 10|79254||1l4|1kg|mo
+Ferienwohnung Kuchler|ap|||Dorfstraße 20|94256||atc|158e|mo
+Ferienwohnung Schauinsland|ap|||Kirchweg 2|79254||1k5|1iy|mo
+Freiburger Hütte|ch||||79254||1e2|2dp|mo
+Gästehaus Lauby|ap|||Weilersbachstraße 20a|79254||1uy|24s|mo
+Haus Rees in Hofsgrund|ap|||Silberbergstraße 1|79254||1k9|1oa|mo
+Helmlehofhäusle|ch||||||1vd|20c|mo
+Reesbauernhof|ap|||Rainweg 7|||1ix|1mu|mo
+Roteckgut|ch|||Roteckweg 29|||1p8|2ds|mo
+Sonneck-Hütte|ch||||||1v3|27l|mo
+Steiertbartlehof|ap||||||1w0|1xn|mo
+Zur Linde - "Napf"|ap|||Feldbergstraße 14|79254||1ga|237|mo

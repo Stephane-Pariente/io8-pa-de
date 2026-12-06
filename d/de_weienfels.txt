@@ -1,0 +1,17 @@
+@de_weienfels|51.0|11.7|de|Weißenfels
+Parkhotel Güldene Berge|h|4|32|Langendorfer Straße 94|06667||1h5|22x|o
+Warias Am Markt|h||27|Markt 14|||275|1f5|o
+Bootshaus Weißenfels|mh||3||||1l0|1w9|o
+Altes Brauhaus|mh|||Fischgasse 22|||1k3|23q|o
+Gasthaus und Pension zu Schortau|mh||||||24b|1bs|o
+Hotel "Schöne Aussicht"|h|||Naumburger Landstraße 1|06667||1g8|1sw|o
+Jägerhof|h|3||Nikolaistraße 51|06667||1ja|228|o
+Pension am Klemmberg|h|||Alte Bergstraße 17|06667||1k0|25b|o
+Pension am Märchenbrunnen|mh|||Merseburger Straße 41|06667||1m1|22b|o
+Roter Löwe|mh||||||1l7|221|o
+Sport- und Tourist-Hotel|h||||||1jv|1z4|o
+The Moon|h||||||1mn|22h|o
+Herberge am Jakobsweg|ap||2|August-Bebel-Straße 2|06667||1tw|1ec|mo
+Chalet (nom non renseigné)|ch||||||1yj|1n1|mo
+Ferienwohnung "Zur Pfarre"|ap|||Leißlinger Hauptstraße 14|06667||1et|1mv|mo
+Zimmervermietung Wolf|ch|||Seumestraße 46|06667||1hd|26z|mo

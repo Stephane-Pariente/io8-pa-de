@@ -1,0 +1,10 @@
+@de_rodelsee|49.6|10.1|de|Rödelsee
+Demel Gästezimmer|mh|||Wiesenbronner Straße 5|97348||zr|147|o
+Haus Respiratio|mh||||||yw|1bu|o
+Hotel Stegner|h|||Mainbernheimer Straße 26|97348||zb|134|o
+Hotel Winzerstube|h|||Wiesenbronner Straße 4|97348||zp|146|o
+Hotel am Schwanberg|h|||Im Grund 3|97348||10b|14y|o
+Rödelseer Schwan|h|||Am Buck 1|97348||zv|14s|o
+FeWo Brand/Ziegenhorn|ap|||An der Schwanleite 2|97348||zr|167|mo
+FeWo Haus Bayer|ap|||Fröhstockheimer Weg 8|97348||zq|139|mo
+FeWo Klein|ap|||Wiesenbronner Straße 1|97348||zq|144|mo

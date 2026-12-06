@@ -1,0 +1,8 @@
+@de_rosenbachvogtland|50.4|11.9|de|Rosenbach/Vogtland
+Haus Vogtland|mh||6|Bahnhofstraße 25|08548||14e|1f2|o
+Pension Folger|mh||4||||142|1ei|o
+Gästehaus "Linde"|mh||2||||wb|xs|o
+Friedenshort|mh|||Hohe Straße 32|08539||12d|146|o
+Gasthof "Teichmühle"|mh|||Schneckengrüner Straße 12|08539||vg|zh|o
+Pension Syrau|mh||||||13x|1ek|o
+Ferienhaus "Am Espiggut"|ch||1||||ze|xi|mo

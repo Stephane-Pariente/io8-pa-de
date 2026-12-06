@@ -1,0 +1,5 @@
+@de_burbach|50.6|7.9|de|Burbach
+Hotel Bechtel|h|||Heisterner Weg 49|57299||17k|19x|o
+Hotel-Restaurant Windeck|h||||||17z|1va|o
+Fotografie & Gestaltung Anneke Hagen-d eWaal|ap|||Sangstraße 3a|57299||183|1v2|mo
+Grillhütte Holzhausen|ch||||||13b|1si|mo

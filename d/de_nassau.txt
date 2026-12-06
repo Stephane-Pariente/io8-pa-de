@@ -1,0 +1,9 @@
+@de_nassau|50.2|7.6|de|Nassau
+Ferienwohnungen Villa Berggarten|mh|||Bezirksstraße 27|56377||t7|1ja|o
+Hotel Am Rosengarten|h|3||Doktor-Haupt-Weg 4|56377||w6|1ig|o
+Hotel-Restaurant "Zum goldenen Fass"|h|||Dienethaler Straße 3|56377||tv|1gx|o
+Lahnromantik|h|3||Bezirksstraße 20|56377||tp|1ig|o
+Pension Brückenschänke|mh|||Brückenstraße 11|56377||tz|1h7|o
+Ferienwohnung "Gerstner"|ap|||Köpfchensweg 12|||sq|1e1|mo
+Ferienwohnung "Im Mühlbachtal"|ap|||Im Mühlbachtal 11|||t1|1iw|mo
+Ferienwohnung "Matzat"|ap|||Grabenstraße 1|||vk|1jj|mo

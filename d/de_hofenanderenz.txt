@@ -1,0 +1,4 @@
+@de_hofenanderenz|48.6|8.4|de|Höfen an der Enz
+Bussard|mh|||Bahnhofstraße 24|75339||1j1|1dy|o
+Café Blaich|mh|||Hindenburgstraße 55|75339||1l6|1ey|o
+Hotel Ochsen|h|4||Bahnhofstraße 2|75339||1jm|1en|o

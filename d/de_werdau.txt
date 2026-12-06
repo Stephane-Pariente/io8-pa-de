@@ -1,0 +1,6 @@
+@de_werdau|50.6|12.2|de|Werdau
+Eiskristall Cafe|h|||Uferstraße 2|08412||10u|1cd|o
+Hotel Friesen|h||||||11g|1gm|o
+Hotel In der Mühle|h|||Mühlweg 1|08412||ue|1kz|o
+Katharinen-Hof|h||||||zj|1bg|o
+Maison d'hôtes (nom non renseigné)|mh||||||16j|1k4|mo

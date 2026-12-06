@@ -1,0 +1,18 @@
+@de_rathenow|52.4|12.2|de|Rathenow
+The Cottage Antik-Hotel|h||14|Dorfstraße 15|14712||208|1g4|o
+Zur alten Stadtmauer|mh||8|Jederitzer Straße 19|14712||1mb|118|o
+Ferien- und Freizeithof Rausch|ah|||Dorfstraße 32|14712||204|1gm|o
+Guthan's Landhaus|ah|||Dorfstraße 17|14712||20e|1gc|o
+Hotel Garni Fürstenhof|h|3||Bahnhofstraße 13|14712||1jo|161|o
+Kulinarische Zauberei|mh|||Bahnhofstraße 25|14712||1k2|15y|o
+Pension "Märkische Bierstuben"|h|||Große Milower Straße 49|14712||1iv|12c|o
+Pension Paasche|mh|||Vor dem Haveltor 8|14712||1m9|zk|o
+Pension Tivoli|h|||Karl-Gehrmann-Straße 43 D|14712||1m0|17g|o
+Pension am Königsgraben|mh|||Rathenower Straße 2|14712||18x|t6|o
+Pension am See|mh|||Schneidemühle 8|14712||1xj|1li|o
+Semliner Hof|h||||||1zq|1g1|o
+Sonn'Idyll|h|||Semliner Straße 19-21|14712||1o0|131|o
+Waldschloss|h|||Berliner Straße 34|14712||1kf|16k|o
+Zimmervermietung Gertraud|mh|||Philosophenweg 8|14712||1ku|17o|o
+jupiter|mh|||Feriensiedlung Waldesruh|||27n|1wj|o
+Ferienwohnung Landlust|ap|||Ferchelsstraße 4|||1ro|sk|mo

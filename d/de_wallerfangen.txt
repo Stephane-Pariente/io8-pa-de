@@ -1,0 +1,6 @@
+@de_wallerfangen|49.2|6.5|de|Wallerfangen
+Haus Sonnental|ah|||Haus Sonnental 1|66798||10s|1hc|o
+Jugenddorf Blauloch|ah||||||ym|1g8|o
+Scheidberg|h|||St.Vallier Straße 1|66798||xw|19c|o
+Waldesruh|h|||Siersburger Straße 8|66798||13z|1cw|o
+Appartement touristique (nom non renseigné)|ap|||Im Schmalzgarten 4|66798||10q|18b|mo

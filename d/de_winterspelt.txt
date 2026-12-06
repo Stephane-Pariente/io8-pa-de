@@ -1,0 +1,5 @@
+@de_winterspelt|50.1|6.1|de|Winterspelt
+Gasthaus - Pension Waldtalsmühle|mh||||||sp|s3|o
+Haus Hubertus|h|3||Hauptstraße 34|54616||vo|vc|o
+Haus Zwicker|h||||||12k|1fm|o
+Haus Eifelwelt|ch|||Pulverstraße 17|54616||v6|ua|mo

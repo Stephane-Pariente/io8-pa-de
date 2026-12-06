@@ -1,0 +1,11 @@
+@de_badabbach|48.8|11.8|de|Bad Abbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel-Cafe Rathaus|h||8|Kaiser-Karl-V.-Allee 6|93077||11d|1ud|o
+Gaststätte Donaulände|mh||4|Kanalstraße 22|93077||10r|1j0|o
+Pension Schröppel|mh||4||||157|1o7|o
+Gästehaus Lodermeier|mh||||||15n|1n7|o
+Gästehaus Turmblick|h|||Kurallee 1|93077||zd|1v8|o
+Hotel Elisabeth|h|3||Ratsdienerweg 4-8|93077||10m|1u9|o
+Hotel Post|h|||Am Markt 21|93077||11s|1up|o
+Pension Hermann|mh|||Kaiser-Karl-V.-Allee 54|93077||10i|1t1|o
+Ferienwohnung Lodermeier|ap|||Donaustraße 63|93077||||m|1

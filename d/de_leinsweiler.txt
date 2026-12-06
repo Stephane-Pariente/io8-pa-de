@@ -1,0 +1,10 @@
+@de_leinsweiler|49.0|7.9|de|Leinsweiler
+Ferienhof Weinstraße Nr.1|mh|||Weinstraße 1|76829||1el|xe|o
+Hotel Leinsweiler Hof|h|4||1|76829||1e5|ye|o
+Hotel und Restaurant Castell|h|3||Hauptstraße 32|76831||1em|y8|o
+Hotel-Restaurant Rebmann|h|||Weinstraße 8|76829||1ew|x7|o
+Weingut Schunck|mh||||||1ev|x0|o
+Gästehaus Erlenwein|ap||4|Hauptstraße 4|76829||1eq|x5|mo
+Am alten Rebenhang|ap|||An der Halde 11|76829||1f9|wb|mo
+FeWo Stübinger|ap|||Trifelsstraße 8|76829||1ey|wv|mo
+Kastanienhof|ch|||Weinstraße 13|76829||1ez|xc|mo

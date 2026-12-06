@@ -1,0 +1,7 @@
+@de_hasloch|49.6|9.3|de|Hasloch
+Gästehaus Hirschen|mh|||Rößweg 2|97907||1ko|1e6|o
+Hasselberger Hof|mh|||Rößweg 4|97907||1km|1e4|o
+Heidis Häuschen|h||||||1sp|19p|o
+Pension Zwieselmühle|mh||||||1ur|1e7|o
+Travelers-Home|mh|||Bahnhofstraße 1|97907||1gn|1el|o
+Haus Heidi, Ferienwohnungen|ap|||Am Brunnen 1|97907||1l1|1eg|mo

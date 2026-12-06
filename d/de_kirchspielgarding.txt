@@ -1,0 +1,4 @@
+@de_kirchspielgarding|54.2|8.6|de|Kirchspiel Garding
+Fortuna|ap|||Borsthusen 31a|25836||t0|19e|mo
+Landladen Kühl|ap|||Hülkenbüll 2|25836||wn|1em|mo
+Nordseehof Peters|ch|4||Iversbüller Weg 10|25836||13x|1ff|mo

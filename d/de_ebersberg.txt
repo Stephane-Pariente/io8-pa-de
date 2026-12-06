@@ -1,0 +1,4 @@
+@de_ebersberg|47.9|11.8|de|Ebersberg
+Seeluna|h|3|21|Am Priel 3|85560||1f8|1a5|o
+Business Class Hotel Ebersberg|h||||||1hx|19s|o
+Privatzimmer Zimmermann|ap||2|10|85560||1d7|1oq|mo

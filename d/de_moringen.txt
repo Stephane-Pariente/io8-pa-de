@@ -1,0 +1,7 @@
+@de_moringen|51.6|9.6|de|Moringen
+Gästehaus Heise|mh||||||19v|186|o
+Gästehaus Ropeter|mh||||||1bd|17z|o
+Landhaus Eggers|mh|||Schafanger 1|37186||11u|1g0|o
+Wo Hase & Igel|mh|||Forsthaus Grimmerfeld 2|37186||wo|10l|o
+Hôtel (nom non renseigné)|h||||||1aq|17y|mo
+Zimmervermitung Karl Heinz Deterding|ch|||Am Thie 3|37186||11g|1gz|mo

@@ -1,0 +1,6 @@
+@de_linden|50.4|8.5|de|Linden
+Ibis Budget|h||61|Gottlieb-Daimler-Straße 8|35440||12f|160|o
+Gästehaus Häuser|mh|||Großen-Lindener-Straße 3a|35440||zn|1cl|o
+Hotel Anker|h|||Frankfurter Straße 59|35440||zz|14x|o
+Landgasthof Zum Löwen|h|||Rathausstraße 6|35440||zj|1cv|o
+SleepySleepy Hotel|h||||||12c|15p|o

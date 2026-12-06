@@ -1,0 +1,16 @@
+@de_schwetzingen|49.2|8.4|de|Schwetzingen
+Achat Hotel|h|3|69|Schälzigweg 1-3|68723||1e1|1ag|o
+Adler Post|h|||Schloßstraße 3|68723||1fe|1bo|o
+Celine Hotel|h|||Karlsruher Straße 1|68723||1f3|1by|o
+Central Hotel|h|||Gartenstraße 5|68723||1gu|1ad|o
+Central Hotel|h|||Grenzhöfer Straße 34|68723||1h1|1be|o
+Gästehaus Central Hotel|h||||||1j3|18r|o
+Gästehaus am Schloss|h|||Karlsruher Straße 3|68723||1ez|1bz|o
+Hotel Altavilla garni|h|||Dreikönigstraße 8|68723||1fm|1by|o
+Hotel Berlin|h|||Liselottestraße 22|68723||1h2|1cd|o
+Hotel Villa Bassermann|h|||Bahnhofanlage 6|68723||1f3|1db|o
+Hotel am Theater|h||||||1fp|1b4|o
+Mainzer Rad|mh|||Marktplatz 4|68723||1lb|16m|o
+Pension Brenner|mh|||Kleine Krautgärten 5|68723||1h5|179|o
+Villa Benz Hotel garni|h||||||1e2|1as|o
+eXo Square Hotel|h||||||1de|1f5|o

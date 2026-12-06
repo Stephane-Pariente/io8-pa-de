@@ -1,0 +1,40 @@
+@de_landshut|48.4|12.0|de|Landshut
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+THE GOOD ONE Hotel|h||53|Flurstraße 2|84032||16y|127|o
+Goldene Sonne|h|4|49|Neustadt 520|84028||11w|16v|o
+Stadthotel Herzog Ludwig|h||26|Neustadt 519|84028||11u|16w|o
+Achat Hotel Kaiserhof|h|||Papiererstraße 2|84034||11u|14w|o
+Apartimo|h|||Seligenthaler Straße 40|84034||14a|148|o
+Apartimo Landshut|h|||Seligenthaler Straße 40|84034|||||1
+B&B Hotel|h|||An der Überführung 6|84032||15l|12l|o
+B&B Hotel Landshut|h|||An der Überführung 6|84032|||||1
+Boardinghouse|mh|||Sankt-Wolfgang-Platz 10|||15r|11a|o
+Cafe Himmel|h|||Isargestade 734|84028||12v|16c|o
+City Hotel Isar-Residenz|h|||Papiererstraße 6|84034||11y|14s||1
+Cristallo|h|||Seligenthaler Straße 28|84034||145|14m|o
+Flüchtlingsheim der Stadt Landshut|ah|||Klötzlmüllerstraße 140|||10j|y9|o
+Gasthof Ulrich Meyer|pe|||Dekan-Simbürger-Str. 22|84030||15v|1ag||1
+Hotel Amalia|h|||Postplatz 395-397|84028||12n|16h||1
+Hotel Freischütz|h|||Börmergasse 1|84028||126|16p|o
+Hotel Fürstenhof|h|||Stethaimerstraße 3|84034||147|151|o
+Hotel Luitpold|h|||Luitpoldstraße 43|84034||135|130||1
+Hotel Park-Café|h|||Papiererstraße 36|84034||132|13z||1
+Hotel-Gasthof-Biergarten Ochsenwirt|h|||Kalcherstr. 30|84036|||||1
+Hotel-Restaurant Goldene Sonne|h|||Neustadt 520|84028|||||1
+Simones Hotel & Restaurant Fürstenhof|h|||Stethaimerstraße 3|84034|||||1
+Simones Hotel & Restaurant Fürstenhof|h|||Stethaimerstraße 3|84034|||||1
+Simones Hotel Fürstenhof|h|||Stethaimerstraße 3|84034|||||1
+Tafernwirtschaft Hotel Schönbrunn|h|||Schönbrunn 1|84036||15q|1ht||1
+Weihenstephaner Stuben|h|3||Nikolastraße 51|84034||14i|12v|o
+ibis Landshut City|h|||Bahnhofplatz 2|84032||150|12n||1
+Apartment Landshut|ap|||Sebastianiweg 8|84028||||m|1
+Ferienwohnung Elli|ap|||Lainerbuckel 26|84036||||m|1
+Ferienwohnung Kühne|ap|||Frühlingstr. 7|84034||||m|1
+Ferienwohnung Nepomuk|ap|||Ländgasse 121|84028||||m|1
+Ferienwohnung Nepomuk|ap|||Ländgasse 121|84028||||m|1
+Ferienwohnung hinter der Residenz|ap|||Ländgasse 127 a|84028||||m|1
+Hofberg Villa|ch|||Gerhart-Hauptmann-Straße 6|84036||10j|19l|mo
+Hofberg Villa / Urlaub in Bayern|ap|||Gerhart-Hauptmann-Straße 6|84036||||m|1
+Isarcamping Landshut|cp|||Breslauer Straße 122|84028||||m|1
+PREMIUM-Ferienwohnung am Regierungsplatz|ap|||Regierungsstrasse 544|84028||||m|1
+Wohnmobilstellplatz Grieserwiese|cp|||Preysingallee|84028||||m|1

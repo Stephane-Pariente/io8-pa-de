@@ -1,0 +1,3 @@
+@de_allenbach|49.6|7.0|de|Allenbach
+Hotel Steuer|h|3||Hauptstraße 10|55758||16y|199|o
+Waldgasthaus am Schwarzenbruch|h|||Wohnplatz Hüttgeswasen 1|55758||ze|zm|o

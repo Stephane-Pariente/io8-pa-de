@@ -1,0 +1,5 @@
+@de_ravenstein|49.2|9.4|de|Ravenstein
+Schlosshotel Ravenstein|h|||Lindenplatz 4|74747||1jj|to|o
+Werners Kneipe|mh|||Stifterstraße 2|74747||1s6|17a|o
+Appartement touristique (nom non renseigné)|ap|||Erlenweg 4|74747||1jp|u7|mo
+Gästehaus Weber|ap|||Tannenweg 8|74747||1kd|u1|mo

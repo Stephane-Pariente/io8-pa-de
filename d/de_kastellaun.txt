@@ -1,0 +1,7 @@
+@de_kastellaun|49.9|7.3|de|Kastellaun
+Badische AmtsKellerey|h|||Schloßstraße 19|56288||1br|12j|o
+BurgStadt Hotel|h|||Südstraße 34|56288||1ap|16n|o
+Haus FUNtasie|ah|||Südstraße 26|56288||1al|15z|o
+Landgasthof Altes Stadttor|h||||||1bn|13d|o
+Schlummerkiste|h||||||1bo|136|o
+Drexel|ap||||||19y|11u|mo

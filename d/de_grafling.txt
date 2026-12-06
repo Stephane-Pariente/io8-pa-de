@@ -1,0 +1,5 @@
+@de_grafling|48.7|12.8|de|Grafling
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Landhotel Bayerwald|h|||Wühnried 26|94539||1t2|1je||1
+Appartement touristique (nom non renseigné)|ap|||29|94539||1wn|1f9|mo
+Chalet (nom non renseigné)|ch|||5|94539||1f5|1gy|mo

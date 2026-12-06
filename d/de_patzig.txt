@@ -1,0 +1,4 @@
+@de_patzig|54.3|13.2|de|Patzig
+Chalet (nom non renseigné)|ch|||Hofstraße 11|18528||1ac|1gd|mo
+Ferienunterkünfte Villmann|ap|||Heideweg 7|18528||1a6|1j1|mo
+Ferienwohnung Burgert|ap|||Hofstraße 7a|18528||1a2|1g6|mo

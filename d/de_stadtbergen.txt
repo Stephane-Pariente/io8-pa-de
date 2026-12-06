@@ -1,0 +1,3 @@
+@de_stadtbergen|48.2|10.7|de|Stadtbergen
+Hotel Weinberger|h|||Bismarckstraße 55|86391||1a4|16y|o
+Waldhotel Ziegelstadel|h|||Beim Ziegelstadel 11|86391||18m|102|o

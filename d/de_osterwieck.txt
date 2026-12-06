@@ -1,0 +1,7 @@
+@de_osterwieck|51.8|10.6|de|Osterwieck
+Brauner Hirsch|h||23|Stephanikirchgasse 1|38835||1bq|u7|o
+Casa Culina Gästehaus|mh||5|Oesternstraße 1|38836||1p1|1ta|o
+Pension zur Bahn|mh||3|Bahnhofstraße 11|38835||1pf|1em|o
+Hotel & Spa Wasserschloss Westerburg|h|4|||||1nk|21w|o
+Harzspecht|ap|||Ernst-Thälmann-Straße 9|38835||1am|w7|mo
+Zur Linde|ap|||Lindenstraße 3|38835||1o7|1dl|mo

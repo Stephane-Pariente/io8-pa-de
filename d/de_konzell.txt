@@ -1,0 +1,10 @@
+@de_konzell|48.9|12.6|de|Konzell
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Wellness-Park-Hotel Reibener Hof|h|4|28|Reiben 1|94357||1ht|yz|o
+Gasthof Kienberger|h||||||1ni|rw|o
+Hotel & SPA Reibener-Hof|h|||Reiben 1|94357|||||1
+Ferienwohnung "Fuchsbau"|ap|||Denkzell 35|94357||||m|1
+Ferienwohnung Konzell|ap|||Haidstraße 3|94357||||m|1
+Hilmer Gästehaus|ap|||Haidstr. 3|94357||||m|1
+Kreut 3|ap|||Kreut 3|94357||||m|1
+KreutDrei|ap|||3|94357||1g1|ww|mo

@@ -1,0 +1,7 @@
+@de_burgthann|49.2|11.2|de|Burgthann
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Burghotel|h|||Burgstraße 3|90559||16y|wc|o
+Burgschänke|h|3||Burgbergweg 4|90559||172|w4|o
+Burgschänke, Restaurant & Hotel|h|||Burgbergweg 4|90559|||||1
+Gasthof zum Goldenen Hirschen|h|||Burgstraße 2|90559||16y|w6|o
+Goldener Hirsch|pe|||Burgstraße 2|90559|||||1

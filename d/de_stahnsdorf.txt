@@ -1,0 +1,6 @@
+@de_stahnsdorf|52.2|13.0|de|Stahnsdorf
+Pension Geranienhof|mh||||||1fb|1pc|o
+Pension Keller|mh|||Fichtestraße 1|14532||1ab|1ly|o
+Pension Lea-Marlene|mh|||Lindenstraße 7 A|14532||1h7|1pd|o
+Sonneneck|h||||||1fc|1ia|o
+Appartement touristique (nom non renseigné)|ap|||Rosenweg 9 A|14532||1ex|1pw|mo

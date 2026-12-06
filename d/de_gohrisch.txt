@@ -1,0 +1,31 @@
+@de_gohrisch|50.7|13.9|de|Gohrisch
+Parkhotel Margaretenhof|h||45|Pfaffendorfer Straße 89|01824||1mh|1hv|o
+Hotel Deutsches Haus|h||28|Cunnersdorfer Straße 20|01824||1f0|1p9|o
+Pension Waldidylle|mh||13|Papstdorfer Straße 130|01824||1m0|1m3|o
+Waldgasthof & Pension Liethenmühle|mh||10|Liethenhäuser 3|01824||1k9|1xd|o
+Gasthof Sennerhütte|mh||8|Königsteiner Straße 11|01824||1n5|1kl|o
+Bauernhaus Vetter|mh||5|Bauerngasse 97|01824||1ie|1sk|o
+Pension Landhaus Gohrisch|mh||4|Pfaffendorfer Straße 61|01824||1mw|1ko|o
+Urlaub im Schäferwagen|ah||4|Stiller Grund 2|01824||1lv|1lv|o
+Ferienpension Gabriele|mh||3|Bauerngasse 91a|01824||1ir|1tc|o
+Gästehaus Schmidt|mh|||Bauerngasse 91|01824||1it|1te|o
+Hotel „Albrechtshof“|h|||Papstdorfer Straße 131|01824||1lu|1mj|o
+Kinder und Jugenddorf ERNA|ah|||Pionierlagerstraße 89a|01824||1fi|1yi|o
+Pension & Landgasthaus „Erholung“|mh|||Neue Hauptstraße 119|01824||1ml|1lk|o
+Villa Irene|mh|||Pladerbergstraße 37|01824||1mw|1jm|o
+Alter Gutshof|ch|5||Alte Hauptstraße 23|01824||1ia|1pr|mo
+Appartement touristique (nom non renseigné)|ap||||||1ii|1sb|mo
+Chalet (nom non renseigné)|ch||||||1lt|1un|mo
+Dessauer Hütte|ch|||Bauerngasse 90|01824||1iu|1tq|mo
+Ferien am Wald|ap|||Alter Schulweg 70b|01824||1lo|1ub|mo
+Ferienanlage "Haus am Bergwald"|ch|||Hauptstraße 2|01824||1kk|1yr|mo
+Ferienhaus "Großsedlitz"|ch||||||1ih|1sj|mo
+Ferienhaus "Meißen"|ch||||||1ih|1sk|mo
+Ferienhaus "Stolpen"|ch||||||1ih|1sg|mo
+Ferienhaus "Weesenstein"|ch||||||1ih|1sh|mo
+Ferienhaus Villa Maria|ap|||Sonnenstraße 156a|01824||1mh|1mp|mo
+Ferienhof Mandry|ap|||Neue Bauerngasse 62|01824||1m5|1vf|mo
+Ferienwohnung Troge|ap||||||1fa|1ok|mo
+Grüner Hof|ch|||Neue Hauptstraße 123|01824||1mf|1lr|mo
+Haus of Loards Ferienapartements|ap|5||Neue Bauerngasse 38|01824||1lj|1wa|mo
+Pension Lietheneck|ch|||Liethenhäuser 1|01824||1kb|1yk|mo

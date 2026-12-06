@@ -1,0 +1,4 @@
+@de_hochkirch|51.0|14.4|de|Hochkirch
+LandGut Rodewitz|h||3|Rodewitz 1|02627||1ba|1fo|o
+Aßmann|mh|||Steindörfel 7b|02627||170|148|o
+Ferienhaus Torbogen 38|ch|||Meschwitz 38|02627||13s|11r|mo

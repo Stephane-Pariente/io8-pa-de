@@ -1,0 +1,9 @@
+@de_wildflecken|50.2|9.7|de|Wildflecken
+Doggia|h||12|Eckartsrother Straße 94|97772||15s|191|o
+Pension "Zum Stern"|mh||8|Rhönstraße 69|97772||15a|1ew|o
+Pension Baier|mh||6|Rhönstraße 76|97772||150|1es|o
+Privatpension Lieb|mh|||Am Lösershag 21|97772||14m|1hf|o
+FeWo Wildflecken|ap||||||1ca|1lg|mo
+Ferienwohnung Otto Karl und Heidrun Hüfner|ap|||Am Auersberg 7|97772||1aj|1fj|mo
+Ferienwohnungen Abersfelder|ap|||Sonnenstraße 89|97772||1cs|1jh|mo
+Ferienwohnungen Karuth|ap|||Sonnenstraße 20|97772||1d9|1mk|mo

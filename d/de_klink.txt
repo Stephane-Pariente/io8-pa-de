@@ -1,0 +1,8 @@
+@de_klink|53.3|12.5|de|Klink
+Seehotel Schloss Klink|h|4|30|Schloßstraße 6|17192||1dq|ys|o
+Altes Gutshaus|h||||||1dz|yr|o
+Sea You|h||||||1e7|yf|o
+Sembziner Hof|h||||||18z|ue|o
+Appartementhaus "Alter Speicher"|ap||||||1e5|ys|mo
+Ferienhäuser Klink|ch||||||1h1|12c|mo
+Kells Appartements|ap||||||1ec|ys|mo

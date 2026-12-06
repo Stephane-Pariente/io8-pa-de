@@ -1,0 +1,24 @@
+@de_solingen|51.0|6.8|de|Solingen
+Blade Solingen|h||100|Teschestraße 34|42655||1dv|25t|o
+B&B Hotel|h||72|Kamper Straße 18|42699||18a|1lc|o
+Hotel - Pension Schlafpunkt GmbH Solingen|h||30|Peter-Rasspe-Straße 8|42651||1fy|2bl|o
+Biologische Station Waldschule|ah||5|Strohnerhöh 1|42659||11e|2jm|o
+hotel trafohaus|h||1|Garnisonstraße 26|42653||1me|23k|o
+Casa Pedro|h|||In der Freiheit 42|42653||1lt|23a|o
+Goldener Löwe|h||||||1b7|25h|o
+Gräfrather Hof|h|4||In der Freiheit 48|42653||1lw|23e|o
+Hotel Hölscher|h|||Friedrich-Ebert-Straße 71|42719||1fe|1wm|o
+Hotel Hölterhoff|h|||Hildener Straße 89|42697||1an|1fg|o
+Hotel Laber|h|||Wermelskirchener Straße 19|42659||12d|2qq|o
+Hotel Landhaus Schmalzgrube|h|||Mangenberger Straße 356|42655||196|1tu|o
+Jugendherberge Solingen-Gräfrath|ah|||Flockertsholzer Weg 10|42653||1mq|27c|o
+JustStay|h||||||1gx|21u|o
+Kempe Komfort plus|h|||Caspersbroicher Weg 3|42697||1as|1l1|o
+Natturfreundehaus Theegarten|ah||||||1by|2dq|o
+Naturfreundehaus Holzerbachtal|ah|||Eipaßstraße 25b|42719||1k2|1xf|o
+Waldhaus Pfaffenberg|ah|||Pfaffenberg 65|42659||120|2gc|o
+Zur Burgstiege|h|||Schloßbergstraße 24, 26|42659||12c|2oz|o
+Zur Post|h|||Gräfrather Markt 1|42653||1lx|23c|o
+Zur Post Solingen|h||||||138|1nm|o
+Chalet (nom non renseigné)|ch|||Mangenberger Straße 76|||1bs|22c|mo
+Villa Biso|ap|||Hasencleverstraße 19|42659||11n|2oe|mo

@@ -1,0 +1,8 @@
+@de_schwabach|49.2|10.9|de|Schwabach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Das Goldschläger|h|||Nürnberger Straße 2-4|91126||102|xu|o
+Holiday Inn Express|h|||Wendelsteiner Straße 4|91126||y2|13n|o
+Hotel Centro|h|||Südliche Mauerstraße 9|91126||zv|we|o
+Hotel Centro Schwabach|h|||Südliche Mauerstr. 9|91126|||||1
+Hotel Porlein|h|||Zöllnertorstraße 10|91126||zs|wl|o
+Raab's Inspektorsgarten|h|||Äußere Rittersbacher Straße 14|91126||vm|xu|o

@@ -1,0 +1,4 @@
+@de_straubenhardt|48.7|8.4|de|Straubenhardt
+Krone|mh|||Marktplatz 7|75334||173|10r|o
+Landgasthof Rössle|mh|||Neuenbürger Straße 1|75334||13p|10l|o
+Waldhorn|mh|||Kernstraße 1|75334||15b|16j|o

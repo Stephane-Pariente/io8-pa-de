@@ -1,0 +1,18 @@
+@de_haselunne|52.5|7.2|de|Haselünne
+Gasthof Vennemann|h||20|Laurentiusstraße 6|49740||1c7|1ih|o
+Hotel Tau Lünne|h||11|Löninger Straße 26|49740||1dg|2e7|o
+Hotel zum Wacholderhain|h||9|Brandenburger Straße 25|49740||1bh|2d2|o
+Ferienhof Dröge-Polle|mh||6|Poller Straße 19|49740||162|2as|o
+Bed&Breakfast Flechum|mh||3|Am Sandpool 46|49740||1ll|2qi|o
+An der Biberburg|mh|||Am Glockenturm 10|49740||1ep|1p7|o
+Burghotel|h|||Steintorstraße 10|49740||1cb|275|o
+Gästehaus Hotel Restaurant Zum Wacholderhain|h|||Sudetenring 9|49740||1bd|2ct|o
+Hotel Haus am See|h|||Am See 2|49740||1b8|2bl|o
+Landgasthof Redeker|h|3||Laurentiusstraße 2|49740||1bt|1il|o
+Ferienhaus am See|ch|4|4|Ostpreußenweg 2|49740||1b6|2cl|mo
+Angelikas Ferienparadies|ap|||Am Sportplatz 3|49740||1mg|255|mo
+Chalet (nom non renseigné)|ch||||||1b3|2er|mo
+Ferienhof Seitz|ap|||Schulstraße 3|49740||1cb|1ip|mo
+Ferienwohnung Lake|ap|||Schulstraße 5|49740||1c9|1iu|mo
+Ferienwohnung Lembeck|ap|||Kirchstraße 15|49740||1c2|27c|mo
+Zur Alten Fähre|ap|||Zur Alten Fähre 28|49740||1bx|1t8|mo

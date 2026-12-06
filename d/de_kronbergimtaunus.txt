@@ -1,0 +1,7 @@
+@de_kronbergimtaunus|50.0|8.3|de|Kronberg im Taunus
+Welcome Hotel|h||96|Bahnhofstraße 38|61476||1e4|1nt|o
+Concorde Hotel Viktoria|h||42|Viktoriastraße 7|61476||1fh|1lf|o
+Posthaus Hotel Residenz|h|3|21|Berliner Platz 7-9|61476||1dl|1mu|o
+Fritz-Emmel-Haus|ah|||Königsteiner Straße 33|61476||1fl|1ha|o
+Hotel Haus Altkönig|h|||Altkönigstraße 30|61476||1g4|1u4|o
+Schlosshotel Kronberg|h|||Hainstraße 25|61476||1gi|1mh|o

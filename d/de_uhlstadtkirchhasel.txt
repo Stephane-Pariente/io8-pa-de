@@ -1,0 +1,13 @@
+@de_uhlstadtkirchhasel|50.6|11.2|de|Uhlstädt-Kirchhasel
+Ferienwohnung Monteurzimmer Haus Patze Vacation Apartment|h||||||1cu|1ek|o
+Gasthaus "Am Floßanger"|mh|||Weißen 60|07407||11l|1xe|o
+Gasthaus "Zum Goldenen Roß"|mh|||Jenaische Straße 78|07407||13u|23y|o
+Haus Auerhahn|mh|||Bachstraße 18|07407||1cs|18b|o
+Hotel & Restaurant Weißenburg|h|||Weißen 3|||10f|1wi|o
+Kains Hof|h|||Weißen 19|07407||11y|1x8|o
+Thüringer Landhotel Edelhof|h|||Kolkwitz 27|07407||y0|1o3|o
+Elvi's Ferienhof|ch|||Kolkwitz 39|07407||xy|1oi|mo
+Ferienwohnung Gartenblick|ap|||Bachstraße 16|07407||1cq|184|mo
+Ferienwohnungen Peupelmann|ap|||Engerda 1|07407||1g4|1jq|mo
+Ferienwohnungen Siebert|ap|||Zum Schindsattel 10|07407||1d4|16l|mo
+Hexhaus|ch|||Mötzelbach 9a|07407||16g|1kw|mo

@@ -1,0 +1,31 @@
+@de_glucksburg|54.7|9.4|de|Glücksburg
+Aarskogs Boutique Hotel|h|||Paulinenallee 5|24960||13r|13b|o
+Alter Meierhof|h|||Uferstraße 1|24960||y6|ru|o
+Ferienhaus Nordlys|mh|||Alter Schulweg 9|24960||14q|1gl|o
+Ferienhaus Pelikan|mh|||Moonstraße 2|24960||yg|12w|o
+Ferienhaus Seeblick|mh|||Alter Schulweg 20|24960||14p|1gb|o
+Gästehaus Bartsch|mh|||Ziegeleiweg 3|24960||1a7|1ir|o
+Gästehaus Gestrup|mh|||Schlossallee 62|24960||109|14j|o
+Gästehaus Käte Petersen|mh|||Bockholm 17|24960||11a|1gz|o
+Hotel Knurrhahn|h|||Sandwigstraße 21|24960||13p|120|o
+Hotel am Wasserschloss|h|||Schlossallee 32|24960||10p|14y|o
+Lodge am Meer|h|||Drei 5|24960||178|1gw|o
+Ostsee-Strandhaus|h||||||188|1he|o
+Ostseeblick Christophersen|mh|||Alter Schulweg 18|24960||14q|1g6|o
+Pension Am Erlengrund|mh|||Schwennaustraße 22|24960||148|143|o
+Pension Jepsen|mh|||Sandwigstraße 12|24960||13z|11p|o
+Reichs Hotel|h|||Sandwigstraße 17|24960||13k|11w|o
+Strandhotel Glücksburg|h|4||Kirstenstraße 6|24960||13e|10q|o
+artefact Gästehaus|mh|||Bremsbergallee 35|24960||11l|19l|o
+Segelblick Lee|ch|5|4|Holnisser Strandweg 9|24960||18w|1gv|mo
+Segelblick Luv|ch|5|4|Holnisser Strandweg 8|24960||18x|1gx|mo
+Ferienwohnung Koje am Leuchtturm|ap||2|Am Leuchtturm 2|24960||184|1bp|mo
+Chalet (nom non renseigné)|ch|||Holnisser Strandweg 37|24960||18w|1h3|mo
+Ferienwohnung Bockholm|ap|||Alter Schulweg 16|24960||14s|1g6|mo
+Ferienwohnung Meeresbrise Schausende|ap|||Am Leuchtturm 2|24960||184|1bn|mo
+Ferienwohnung Schmedes|ap|||Am Leuchtturm 4|24960||18d|1bp|mo
+Ferienwohnung Smucke Stuuv I|ap|||Am Leuchtturm 2|24960||183|1bm|mo
+Ferienwohnungen Intermar|ap|||Fördestraße 2|24960||132|10f|mo
+Fjordstuga|ch|||Am Krogbarg 19|24960||14b|1g3|mo
+Fördehus Brügge-Moysich|ch|||Tannenweg 4|24960||191|1cl|mo
+Strandhof Holnis|ch|||Holnisser Noorstraße 2|24960||19c|1gw|mo

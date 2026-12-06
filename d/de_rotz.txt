@@ -1,0 +1,17 @@
+@de_rotz|48.7|8.3|de|Rötz
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Beim Braun|pe|||Trobelsdorf 3|92444|||||1
+Die Wutzschleife|h|4||Hillstett 40|92444||4ys|wb2|o
+Hotel Bergfried|h|||Bauhof 7|92444||516|wfi|o
+Hotel Wutzschleife|h|||Hillstett 40|92444|||||1
+Hotel-Landgasthof Henghuber|h|||Grassersdorf 1|92444||54t|wkh||1
+Lasserhof|pe|||Grub 5|92444|||||1
+Blockhütte bei den Hühnchen|ap|||Böhmerstraße 51|92444||||m|1
+Eisenbahner-Wanderheim Hillstett|ch|||Hillstett 50|92444||4yr|wak|mo
+Ferienapartment mit Panoramablick|ap|||Hillstett 40i|92444||||m|1
+Feriendorf Glasgarten|ap|||Hillstett 40|92444||4yd|wb3|m|1
+Ferienwohnung "Ausblick"|ap|||Am Buchenberg 12|92444||e76|uz|m|1
+Ferienwohnung "Haus Monika"|ap|||Voitsried 16|92444||1d6|15en|m|1
+Ferienwohnung Reitinger|ap|||Gartenzell 19|92444||||m|1
+Ferienwohnung Robl|ap|||Haidackerstraße 11|92444||||m|1
+Zum Fischerwirt|ap|||Am Ziegelanger 5|92444||||m|1

@@ -1,0 +1,15 @@
+@de_halternamsee|51.6|6.9|de|Haltern am See
+Hotel Am Turm|h||14|Turmstraße 4|45721||13o|277|o
+Pension Peveling|mh||9|Kusenhorster Straße 17|45721||s7|19k|o
+Georgshütte|ah||5|Annaberg 29|45721||z5|1y6|o
+Hotel Himmelmann|h|||Dorstener Straße 650|||vu|1i0|o
+Jugendbildungsstätte Gilwell St. Ludger|ah|||Annaberg 31|45721||yt|1yf|o
+Jugendherberge Haltern am See|ah|||Stockwieser Damm 255|45721||161|2o2|o
+Pension Abendroth|mh|||Mühlenstraße 27|45721||146|283|o
+Pfeiffer's Sythener Flora|h||||||1b1|2ix|o
+Ratshotel|h|||Mühlenstraße 5|45721||13v|27t|o
+Seehof|h|4||Hullerner Straße 102|45721||12r|2ht|o
+Sondermann|h|||Rekumer Passage 48|45721||148|26u|o
+Der Holzmichel|ap|||Borkenbergestraße 14|45721||12a|2zw|mo
+Ferienwohnung Lippeaue|ap|||Westruper Straße 290|45721||zq|2wx|mo
+Ferienwohnungen Fischer|ap|||Zum Dülmener See 37|45721||1kx|2l4|mo

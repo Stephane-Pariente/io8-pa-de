@@ -1,0 +1,7 @@
+@de_katzhutte|50.4|10.8|de|Katzhütte
+Waldgasthof Massermühle (Geschlossen)|mh||18|Masserberger Straße 25|98746||11o|1cm|o
+Massermühle (Geschlossen)|h|||Masserberger Straße 25 a|98746||11o|1cm|o
+Waldpension-Amselheim|mh||||||16q|1vs|o
+Zum Ritter|mh|||Eisfelder Straße 22|98746||13i|1q4|o
+Chalet (nom non renseigné)|ch|||Masserberger Straße 2|98746||11q|1o1|mo
+Maison d'hôtes (nom non renseigné)|mh||||||14y|1zq|mo

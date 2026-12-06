@@ -1,0 +1,9 @@
+@de_salzhausen|53.1|10.0|de|Salzhausen
+Rüter's Hotel|h||17|Hauptstraße 1|21376||z2|1am|o
+Hof Rieckmann|mh|||Bruchweg 4|||yv|1go|o
+Pension Braatz|mh|||Am Waldbad 2|||xw|1da|o
+Hof Bahn|ap||5|Eyendorfer Straße 50|21376||w6|19j|mo
+Chalet (nom non renseigné)|ch|||Hohe Heide 2i|21376||13o|194|mo
+Chalet (nom non renseigné)|ch|||Hohe Heide 4|21376||13q|18h|mo
+Chalet (nom non renseigné)|ch|||Hohe Heide 7|21376||13f|17d|mo
+Chalet (nom non renseigné)|ch||||||13t|17h|mo

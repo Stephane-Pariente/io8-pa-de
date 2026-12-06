@@ -1,0 +1,15 @@
+@de_zeltingenrachtig|49.8|6.9|de|Zeltingen-Rachtig
+Hotel Stephanus|h|4|43|Uferallee 9|54492||16d|wm|o
+Hotel und Restaurant Ehses|h||11|Kunibertstraße 18|54492||16j|wm|o
+Ferienhaus Raju|mh||4|Uferallee 22|54492||16k|vr|o
+Deutschherrenhof|h|||Deutschherrenstraße 23|54492||18u|s2|o
+Gasthaus Feyen|mh|||Kurfürstenstraße 1|54492||16c|xg|o
+Hotel Winzerverein|h|3||Burgstraße 7|54492||169|xt|o
+Rochter Landhotel|h||||||18p|s7|o
+Saengerheim|mh|||Gestadestraße 5|54492||196|ry|o
+Vegan Hotel Nicolay 1881|h|||Uferallee 7|54492||16b|wr|o
+Wein- und Gästehaus Gabriel|mh|||Sankt Stephanstraße 10|54492||16a|xf|o
+Wein-Quartier|mh||||||1a0|sx|o
+Zeltinger Hof|h|||Kurfürstenstraße 76|54492||16l|wn|o
+Ackermann|ap||||||17o|tk|mo
+Moselstudio Rosenburgblick|ap||||54492||16e|xl|mo

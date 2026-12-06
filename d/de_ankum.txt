@@ -1,0 +1,9 @@
+@de_ankum|52.3|7.7|de|Ankum
+Billenkamp|h|||Hauptstraße 2|49577||1v5|1co|o
+Ferienhof Schmidt|h|||Tütingen 8|49577||1sj|1b5|o
+Hotel Giersfeld|h|||Zum Golfplatz 10|49577||1eb|1e5|o
+Hotel Raming|h|||Hauptstraße 21|49577||1v8|1bj|o
+Landhotel Schmidt|h|||Hauptstraße 35|49577||1vc|1az|o
+Reiterhof Eilfort|h|||Tütingen 6|49577||1r1|1ae|o
+Ferienwohnung Rad und Rose|ap|||Meisenfeldweg 23|49577||1u1|10t|mo
+Waldhaus|ch|||Zum Golfplatz 53|49577||1d7|1ft|mo

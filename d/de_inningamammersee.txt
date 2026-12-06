@@ -1,0 +1,6 @@
+@de_inningamammersee|47.9|11.0|de|Inning am Ammersee
+Hotel Ammi|h|||Billerberg 1|||1gp|16p|o
+Hotel Mutz|h|||Fischerstraße 14-16|82266||19a|19h|o
+Pension Waldeck|mh||||||193|130|o
+Alter Lauterbacher Hof|ap|||Am Krebsbach 1|82266||19h|19p|mo
+Chalet (nom non renseigné)|ch|||Fischerstraße 1|||19n|18w|mo

@@ -1,0 +1,11 @@
+@de_satow|53.8|11.6|de|Satow
+Evangelisches Freizeitheim Hanstorf|ah||||||1uq|2ov|o
+Ferienhof Hanstorf|mh|||Doberaner Straße 51|18239||1v2|2op|o
+Gutshaus Gerdshagen|mh|||Zum Buschlingsberg 2|18239||1ia|1ud|o
+Hotel Weide|h||||||1ff|25r|o
+Ostsee-Frauenzimmer|mh|||Dorfstraße 15|18239||1rv|2fl|o
+Schlossgut Gorow|h|||Zu den Linden 1|18239||1rq|2r1|o
+ZurDeutschen Eiche|mh||||||1r9|2ey|o
+Ferienwohnung Harmonie|ap||||||1x1|273|mo
+Ferienwohnung Miekenhagen|ap|||Alter Kastanienweg 6|18239||1d2|1x4|mo
+Waldgut Rosenhagen|ap|||Zum Gutshaus 11|18239||1ca|1j4|mo

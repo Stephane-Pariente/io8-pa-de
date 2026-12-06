@@ -1,0 +1,46 @@
+@de_nordhausen|51.3|10.6|de|Nordhausen
+Hotel Nordhausen|h||41|Freiherr-vom-Stein-Straße 48|99734||1ik|1et|o
+NDH Hotel|h||21|Rothenburgstraße|99734||1gu|1o1|o
+Gästehaus Rothleimmühle|ah||18|Parkallee|99734||1m6|1ga|o
+Pension Rüdigsdorfer Schweiz|mh||12|Winkelberg 13/15|99734||1ut|1od|o
+Irodion|mh||10|August-Bebel-Platz 36|99734||1ka|1jv|o
+Am Kesselberg|h|||Wehrstraße 7|99734||1b0|1l6|o
+Apartmenthotel Zur Helme|h|||Rinnestraße 27|99734||1ag|1mn|o
+Fürstenhof|h|||Bahnhofstraße 13|99734||1hw|1gu|o
+Gästehaus "Zum Felsenkeller"|mh|||Unter dem Schellenberg 9|99734||1pn|23n|o
+Harzer Natur- und Freizeitakademie Rittergut Harzrigi|ah|||Am Kirchholz 1|99734||1q3|1mj|o
+Hofbräu Zur Schönen Aussicht|h|||Stolberger Straße 135|99734||1nu|1ky|o
+Hotel Wolfsmühle|h|||Zur Wolfsmühle 20|99734||1tv|2j4|o
+Hotel am Stadtpark|h|2||Parkallee 8a|99734||1ph|1ed|o
+Jugend-Hostel Nordhausen|ah|||Taschenberg 38|99734||1iq|1ki|o
+Landgasthof "Zur Goldenen Aue"|h|||Nordhäuser Straße 63|99734||1fo|1v4|o
+Obergrasmühle|h|||Obergrasmühle 1|99734||1l7|26e|o
+Pension Christa|mh|||Stolberger Straße|99734||1lu|1k1|o
+Pension Hildebrandt|mh|||Nordhäuser Straße 37|99734||1g6|1tr|o
+Pension Karin|mh|||Rolandstraße 12|99734||1s6|1di|o
+Pension Vogler|mh|||Harzstraße 21|99734||1q5|1e9|o
+Pension am Sundhäuser See|mh|||Uthleber Weg 27|99734||1ek|1mb|o
+Pension am Sundhäuser See/Bungalows|mh||||||1eg|1ml|o
+Rittergut Harzrigi|ah|||Am Kirchholz|99734||1q6|1mm|o
+Zimmervermietung Wattrodt|mh|||Strohmühlenweg 1a|99734||1hr|1nl|o
+Appartement touristique (nom non renseigné)|ap||2|Parkallee|99734||1nn|1f8|mo
+Apartment *Harzblick*|ap|||Altendorf 3|99734||1l8|1gy|mo
+Apartment am Kunsthaus Nordhausen|ap||||||1ma|1ji|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1l4|26i|mo
+Chalet (nom non renseigné)|ch|||13|||1hx|1h5|mo
+Der Gutshof|ap|||Harzstraße 61|99734||1ru|1f4|mo
+Ferienhaus 1|ch||||||1eg|1lz|mo
+Ferienhaus 2|ch||||||1eg|1lx|mo
+Ferienhaus 3|ch||||||1eg|1lw|mo
+Ferienhaus 4|ch||||||1ef|1lv|mo
+Ferienhaus 5|ch||||||1ef|1lt|mo
+Ferienhaus Am Forellensee|ch||||||1dz|1nj|mo
+Ferienwohnung A. Huhn|ap|||Spangenbergstraße 15|99734||1j3|1f4|mo
+Ferienwohnung Adrian Schäfer I-II|ap|||Querstraße 3|99734||1nk|1bv|mo
+Ferienwohnung Adrian Schäfer III-V|ap||||||1nj|1bh|mo
+Ferienwohnung Röpke|ap|||Heinrichsweg 17|99734||1l9|1lj|mo
+Ferienwohnung Tabatt|ap|||Erfurter Straße 17|99734||1ht|1ip|mo
+Haus Ella|ch|||Seestraße 19|99734||1dd|1nj|mo
+Tabatt|ap||||||1hv|1ir|mo
+TinySky - Resort|ch|||Friedrichstraße 12A|||1hs|1h3|mo
+Villa Wohli|ap|||Frankenstraße|99734||1lk|1lp|mo

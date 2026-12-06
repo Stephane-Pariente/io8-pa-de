@@ -1,0 +1,5 @@
+@de_brandis|51.2|12.4|de|Brandis
+Brandiser Parkhotel|h|3|55|Bahnhofstraße 22 - 24|04821||102|1m6|o
+Hotel Seerose|h||14|Kiebitzgrund 1|04824||wj|197|o
+Ferienwohnung|ap|||Dorfstraße 23|04824||yd|190|mo
+Ferienwohnung Gasthof Zur Krone|ap|||Dorfstraße 30|04824||yh|196|mo

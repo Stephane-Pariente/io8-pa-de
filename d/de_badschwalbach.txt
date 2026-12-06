@@ -1,0 +1,11 @@
+@de_badschwalbach|50.0|7.9|de|Bad Schwalbach
+Hotel Kaiserhof|h|3|26|Goetheweg 1a-1b|65307||12k|1ah|o
+Julius-Rumpf-Heim|ah||17|Lorcher Straße 61|65307||x3|s7|o
+Zum Wispertal|mh||9|Wisperstraße 1|65307||116|11u|o
+Haus Lantin|mh||6|Pestalozzistraße 21|65307||12l|1bt|o
+Haus am Park|h||6|Badweg 13|65307||11d|19h|o
+Fortuna|mh||4|Brunnenberg 7|65307||121|1bb|o
+Föhrenhof|h|||Martha-von-Opel-Weg 28|65307||11q|18z|o
+Gästehaus Dick|h|||Lorcher Straße 8|65307||xb|v7|o
+Haus Angelika|mh|||Badweg 11|65307||11g|19m|o
+Hotel Malepartus|h|||Brunnenstraße 43|65307||12e|1b1|o

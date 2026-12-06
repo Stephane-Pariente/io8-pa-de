@@ -1,0 +1,4 @@
+@de_nustrow|53.9|12.4|de|Nustrow
+Gut Nustrow|h|||Dorfstraße 45|18195||wl|1j5|o
+Herrenhaus Viecheln|ap||||||vx|1xx|mo
+Hôtel (nom non renseigné)|h||||||wd|1in|mo

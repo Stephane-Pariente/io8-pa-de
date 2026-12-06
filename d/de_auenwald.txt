@@ -1,0 +1,4 @@
+@de_auenwald|48.8|9.4|de|Auenwald
+Bildungs- u. Begegnungsstätte der Deutschen Pfadfinderschaft St. Georg|ah|||Schloßweg|71549||122|10d|o
+Ferienwohnung Glaser|ap|||Rottmannsberg 3|71549||15t|10b|mo
+Ferienwohnung Leister|ap|||Bert-Brecht-Weg 1|71549||138|t8|mo

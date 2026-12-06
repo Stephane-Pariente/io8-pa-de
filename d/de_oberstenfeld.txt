@@ -1,0 +1,3 @@
+@de_oberstenfeld|48.9|9.2|de|Oberstenfeld
+Gasthof Ochsen|mh|||Ortsstraße 46|71720||15u|1it|o
+Landgasthof Neuwirtshaus|mh|||2|71720||t6|13q|o

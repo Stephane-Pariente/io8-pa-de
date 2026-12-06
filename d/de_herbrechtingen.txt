@@ -1,0 +1,8 @@
+@de_herbrechtingen|48.4|10.0|de|Herbrechtingen
+Adler|h||||||1r7|1d5|o
+Freizeitheim Hausen|mh|||Kirchstraße 24|89542||196|z9|o
+Grüner Baum|h|||Lange Straße 46|||1pj|1cu|o
+Haus Kallenberg|mh||||||1oy|14i|o
+Hotel Hoffmann|h|||Ostpreußenstraße 1|||1rr|1db|o
+Orange - Apartments|mh||||||19n|z8|o
+Ferienwohnung am Eselsburger Tal|ap||2|Eselsburger Straße 27/1|89542||1o3|1d3|mo

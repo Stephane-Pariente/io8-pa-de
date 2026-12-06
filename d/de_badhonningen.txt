@@ -1,0 +1,10 @@
+@de_badhonningen|50.4|7.2|de|Bad Hönningen
+Abelangy's|h||||||vx|tv|o
+Gasthof Zur alten Feuerwache|h||||53557||w9|ty|o
+Gästehaus Sonnenschein|mh||||||v6|uo|o
+Haus Christel|mh|||Bischof-Stradmann-Straße|53557||wh|uk|o
+Haus Melanie|mh|||Am Paffelter 1|53557||x3|tv|o
+Hotel St. Pierre|h|||Hauptstraße 138|53557||w7|tp|o
+Park-Hotel|h||||||v8|ts|o
+Pension Thurat|mh||||||z0|xb|o
+Zur Rheinschanz|mh|||Schmiedgasse 17|53557||vu|ti|o

@@ -1,0 +1,17 @@
+@de_altenstadt|47.7|8.8|de|Altenstadt
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Zum Rössle|h|3|21|Memminger Straße 62|89281||3jn|a57|o
+Hotel & Cafe am Limes|h|2|16|Philipp-Reis-Straße 5a|63674||ju2|1a8|o
+Altenstädter Mönchhof|h||12|Mönchgasse 5|63674||jyc|13m|o
+zimmer-weiss|mh||4||63674||juy|194|o
+Bürgerstuben|h|||Memminger Straße 77|89281||3jw|a4v|o
+Eversleigh Illereichen|mh|||Marktstraße 1|89281||3ko|a6o|o
+Garni Illertal|h|||Bahnhofstraße 10|89281||3k0|a43|o
+Gasthaus Zum Krug|mh|||Holzbergstraße 11|89281||3mz|adi|o
+Gasthof Janser|mh|||Burgstraße 2|86972||12w|g1c|o
+Hotel Blum|h||||||3u2|am5|o
+Hotel Landgasthof Fischer|h|||Memminger Straße 35|89281||3kr|a4p|o
+Hotel zum Landknecht|h|||Altenstädter Straße 45|63674||jzl|1dh|o
+Room in the city Russotto|h|||Vogelsbergstraße 2|63674||jy5|13h|o
+Ferienwohnung Vroni|ap|||Lindenweg 8|||12n|g0y|mo
+Monteurhaus Villa Rotter|ap|||Hauptstraße 47|92665||||m|1

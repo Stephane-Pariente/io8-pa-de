@@ -1,0 +1,10 @@
+@de_reichshof|50.8|7.5|de|Reichshof
+Haus Waldblick|h||8|Zur Mühle 2|51580||16j|1oe|o
+Hotel Restaurant Barbarossa|h|||Reichshofstraße 26|51580||1g7|1hh|o
+Hotel zur Post|h|||Siegener Straße 43|51580||12x|1wu|o
+Landhaus Wuttke|h||||||10y|1z3|o
+Ferienwohnung Berg|ap|||Am Fehlberg 1|51580||1fs|1hj|mo
+Ferienwohnung Schmargendorf|ap|||Auf der Höhe 30|51580||1gw|1j1|mo
+Ferienwohnung Valperz|ap||||||1h0|1im|mo
+Landhaus Lüdorf|ap|||Hölsterlöh 1|51580||1at|1cv|mo
+Villa Ruth|ap|||Wildberger Straße 29|51580||11d|21u|mo

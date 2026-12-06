@@ -1,0 +1,4 @@
+@de_heusenstamm|49.9|8.6|de|Heusenstamm
+Birkeneck|h|||Ernst-Leitz-Straße 16|63150||14v|1hf|o
+Mein SchlossHotel|h|||Frankfurter Straße 9|63150||18e|1m2|o
+Villa Sofie|h|||Wiesenbornweg 1|63150||18g|1lx|o

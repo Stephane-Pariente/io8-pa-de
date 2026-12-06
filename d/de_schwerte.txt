@@ -1,0 +1,13 @@
+@de_schwerte|51.3|7.4|de|Schwerte
+Bed & Breakfast No. 1 - Minihotel|mh||2|Mühlenstraße 1A|58239||12y|1bq|o
+Altes Pfarrhaus - Gästehaus am Ruhrtalradweg|mh|||Lindenufer 6|58239||wz|1aw|o
+Gutshof "Wellenbad"|h|||Zum Wellenbad 7|58239||167|1rg|o
+Haus Breer|h|||Reichshofstraße 104|58239||xl|yt|o
+Haus Villigst|mh||||||12g|1ha|o
+Hotel Ostentor|h|||Schützenstraße 3|58239||13v|1ca|o
+Hotel Restaurant Menzebach|h|||Ostenstraße 23|58239||13e|1bq|o
+Naturfreundehaus Jugendtagungsstätte Ebberg|ah|||Ebberg 1|58239||y6|vr|o
+Reichshof|h|||Bahnhofstraße 32|58239||13k|18r|o
+Ferienwohnung Die-Kalinkas|ch|||Hagener Straße 188|58239||zf|179|mo
+Hôtel (nom non renseigné)|h||||||sz|1df|mo
+Naturfreundehaus|ch|||Waldstraße 30|58239||19y|1b9|mo

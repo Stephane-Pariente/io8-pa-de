@@ -1,0 +1,58 @@
+@de_krov|49.8|6.9|de|Kröv
+Springiersbacher Hof|h||28|Robert-Schuman-Straße 44|54536||1ea|1gj|o
+Hotel Ratskeller|h||18|Robert-Schuman-Straße 49|54536||1e5|1gf|o
+Haus Sonnenlay|h||13|Im Flurgarten 19|54536||1ck|1fj|o
+Hotel Echternacher Hof|mh||9|Moselweinstraße 24|54536||1ef|1h0|o
+Winkelwerkstatt|h||9|Robert-Schuman-Straße 46|54536||1e8|1gi|o
+Privatzimmer Walter Bechtel|mh||4|Karolingerstraße 21|54536||1do|1fr|o
+Weingut Dreigiebelhaus|mh|3|4|Karolingerstraße 1|54536||1dj|1g8|o
+Weingut Felix Wey|mh||4|Zum Montroyal 24|54536||1eo|1of|o
+Weingut Steuer|mh|3|2|Kinheimer Straße 6|54536||1cj|1ca|o
+Privatzimmer Hans-Peter Schetter|mh|4|1|Im Flurgarten 28|54536||1ci|1fb|o
+Ferienweingut Beitzel|mh|||Plenterstraße 75|54536||1ci|1ep|o
+Ferienweingut Kneib|mh|3||Plenterstraße 62|54536||1cs|1ey|o
+Ferienweingut Manfred Schneiders|mh|||Jesuitenhofstraße 21|54536||1d1|1el|o
+Ferienweingut Rolf & Ute Fanselow|mh|||Robert-Schuman-Straße 179|54536||1d0|1dx|o
+Ferienweingut Römer-Knodt|mh|||Bei Neukreuz 12|54536||1cm|1bx|o
+Ferienweingut Weber-Theo Weber|mh|||Im Flurgarten 36|54536||1cc|1f5|o
+Gasthof Alwin Hahn|mh|4||Moselweinstraße 18|54536||1ei|1h6|o
+Gutsweinschänke Müllers|mh|||Robert-Schuman-Straße 59|54536||1e0|1g5|o
+Gästehaus Mosella|mh|||Im Flurgarten 2|54536||1d5|1fr|o
+Gästehaus Reichshof|mh|||Karolingerstraße 29|54536||1dv|1fq|o
+Gästehaus Rosel & Hans Trossen|mh|4||Moselweinstraße 98|54536||1d4|1g3|o
+Haus Klosterblick|mh|||Im Flurgarten 37|54536||1c7|1f9|o
+Hotel Panorama|mh|||Moselweinstraße 21|54536||1e6|1gw|o
+Kallfels Wein & Landhaus|mh|||Im Flurgarten 49|54536||1bv|1et|o
+Karolingerhof - Dormitorium|h|||Reißstraße 9|54536||1ds|1ft|o
+Pension Weinhaus Lenz|mh|||Moselweinstraße 74|54536||1de|1g9|o
+Privatzimmer Gerhard u. Christel Trossen|mh|4||Jesuitenhofstraße 31|54536||1cw|1eb|o
+Privatzimmer Guido Junglen|mh|||Raiffeisenstraße 4|54536||1dz|1gc|o
+Privatzimmer Günter Dietrich|mh|||Im Hostert 18|54536||1dl|1dz|o
+Privatzimmer Hans Schneiders|mh|||Robert-Schuman-Straße 151|54536||1d6|1ei|o
+Privatzimmer Johannes Schnitzius|mh|||Moselweinstraße 84|54536||1d9|1g4|o
+Privatzimmer Josef Engels|mh|3||Selchertstraße 4|54536||1e5|1f1|o
+Privatzimmer Reinfried Schnitzius|mh|3||Im langen Morgen 34|54536||1c3|1ed|o
+Privatzimmer Ulrike Schneiders|mh|||Bergstraße 6|54536||1dy|1fd|o
+Staffelter Hof|mh|4||Robert-Schuman-Straße 208|54536||1d3|1dv|o
+Steinfelderhof|mh|||Robert-Schuman-Straße 56a|54536||1e6|1gb|o
+Weingut & Gästehaus Hüls-Rosendahl|mh|||Moselweinstraße 44|54536||1e2|1go|o
+Weingut Beitzel-Römer|mh|3||Stablostraße 29|54536||1co|1e8|o
+Weingut Bruno Römer|mh|||Robert-Schuman-Straße 175|54536||1d2|1e0|o
+Weingut Christoffel|mh|3||Robert-Schuman-Straße 58|54536||1e5|1ga|o
+Weingut Edgar Jacoby|mh|||Stablostraße 4|54536||1ca|1f3|o
+Weingut Jörg Beth|mh|||Robert-Schuman-Straße 47|54536||1e5|1gj|o
+Weingut Ketter|mh|||Robert-Schuman-Straße 1|54536||1eo|1hj|o
+Weingut Knodt-Trossen|mh|||Plenterstraße 47|54536||1d1|1fd|o
+Weingut Knodt-Trossen|mh|||Robert-Schuman-Straße 158|54536||1dk|1ev|o
+Weingut Kurt Junglen Erben|mh|3||Kesselstattstraße 5|54536||1cx|1ff|o
+Weingut Markus Junglen|mh|4||Stablostraße 20|54536||1cp|1ea|o
+Weingut Weinfelderhof|mh|||Im langen Morgen 30|54536||1c6|1ek|o
+Weinhof Gassen|mh|3||Robert-Schuman-Straße 204|54536||1d4|1e1|o
+Chalet (nom non renseigné)|ch|||Feriendorf Mont-Royal 80|54536||1fv|1md|mo
+Chalet (nom non renseigné)|ch|||Feriendorf Mont-Royal 88|54536||1fr|1lr|mo
+Chalet (nom non renseigné)|ch|||Feriendorf Mont-Royal 77|54536||1ff|1mf|mo
+Chalet (nom non renseigné)|ch|||Feriendorf Mont-Royal 130|54536||1g8|1m4|mo
+Chalet (nom non renseigné)|ch|||Feriendorf Mont-Royal 144|54536||1gc|1mp|mo
+Ferienwohnung & Weingut Schnitzius|ap|||Stablostraße 27|54536||1cn|1e9|mo
+Gästehaus Kirchlay|ap|||Bayersbach 9|54536||1er|1gt|mo
+Landal Mont Royal|ch||||||1f7|1m9|mo

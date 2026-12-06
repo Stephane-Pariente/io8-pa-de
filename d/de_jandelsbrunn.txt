@@ -1,0 +1,16 @@
+@de_jandelsbrunn|48.6|12.8|de|Jandelsbrunn
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienhof Jakob|mh|||27|94118||ut|6ra|o
+Hofstüberl|pe|||Poppenreut 12|94118|||||1
+Hotel-Restaurant Sommer|pe|||Hauptstraße 8|94118|||||1
+Ferienhaus Pfarrgütl|ap|||Bergstraße 21|94118||||m|1
+Ferienhaus Rosenberger|ap|||Mitterau 6|94118||||m|1
+Ferienhof Höpfl|ap|||Pfifferhof 27|94118||||m|1
+Ferienhof Jakob Rohrhof|x|||Rohrhof 27|94118||||m|1
+Ferienwohnung Bayerwaldblick|ap|||Aßberg 4|94118||||m|1
+Ferienwohnung Reischl|ap|||Wolfau 6|94118||||m|1
+Ferienwohnung Stockinger|ap|||Reichling 9|94118||||m|1
+Ferienwohnung Voß|ap|||Josef-Lang-Straße 24|94118||||m|1
+Ferienwohnung am Wollaberg|ap|||Hinterwollaberg 2|94118||||m|1
+Haus Kinateder|ap|||Grund 12|94118||||m|1
+Müllerhof|ap|||Pfifferhof 30|94118||sxd|1hf|m|1

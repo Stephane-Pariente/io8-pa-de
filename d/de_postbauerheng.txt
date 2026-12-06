@@ -1,0 +1,5 @@
+@de_postbauerheng|49.1|9.0|de|Postbauer-Heng
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Postbauer-Heng|h|||Marktplatz 17|92353||1ke|i5r||1
+Gästehaus Steiner|x|||Sperlingweg 14|92353||fjo|vd|m|1
+Radler-Stall|ch|||Neumarkter Straße 37|||1hs|i7c|mo

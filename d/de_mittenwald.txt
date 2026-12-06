@@ -1,0 +1,46 @@
+@de_mittenwald|47.3|11.1|de|Mittenwald
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Alpenglanz|mh||||||12v|16e|o
+Alpenhof Mittenwald|mh|||Am Anger 20|82481||14b|193|o
+Alpenrose|h||||||13c|18m|o
+B&B Hotel|h|||Mühlenweg 10|82481||12f|1a1|o
+Garni Edlhuber Mittenwald|h|||Innsbrucker Straße 33|82481||11a|18w|o
+Gästehaus Faltermeier|mh|||Bahnhofstraße 22|82481||135|19b|o
+Gästehaus Franziska Hotel Garni|mo|||Innsbrucker Straße 24|82481||11v|18a|o
+Gästehaus Im Gries|mh||||||13h|18a|o
+Gästehaus Lärchenhang|mh|2||Lauterseeweg 9|82481||12g|161|o
+Gästehaus Simon|mh|||Soiernstraße 6|82481||13k|1a7|o
+Haus Bäumler|mh|||Klausnerweg 26|82481||13b|16x|o
+Haus Höhenheim|mh|||Laintalstraße 42|82481||133|16o|o
+Haus Sophia|mh||||||132|178|o
+Hotel Bichlerhof|h|||Adolf-Baader-Str. 5|82481||12k|17z||1
+Hotel Drachenburg|h|||Im Kreuth 7|82481||12a|15w|o
+Hotel Garni Sonnenbichl|h|||Klausnerweg 32|82481||136|16w|o
+Hotel Rieger|h|3||Dekan-Karl-Platz 28|82481||12k|18b|o
+Jodlergruß|mh|||Adolf-Baader-Straße 2|82481||12o|180|o
+Jugendherberge Mittenwald|ah|||Buckelwiesen 7|82481||1cf|1b6|o
+Laintalpforte|mh||||||12u|16i|o
+Landhaus Bergglück|mh|||Gröblweg 6|82481||145|18a|o
+Post Hotel Mittenwald|h|4||Karwendelstraße 14|82481||137|18u|o
+Schwalbennest|mh|||Gröblweg 34|82481||14o|197|o
+Ferienappartementhaus Hubertushof|ap||17||||13n|19y|mo
+Appartement touristique (nom non renseigné)|ap|||Am Unteren Rain 74|82481||15w|1cm|mo
+FeWo Familie Sieß|ap|||Zur Kreidemühle 19|82481||11z|19b|mo
+Ferienhaus 4erspitzblick|ch|||Isarauenstraße 6a|82481||11m|19x|mo
+Ferienhaus Almroeserl|ap|||Isarauenstraße 36|82481||12f|1aq|mo
+Ferienhaus Fellner|ch|||Ludwig-Murr-Straße 8|82481||12v|17i|mo
+Ferienhaus Stoaröserl|ch|||Isarauenstraße 6|82481||11n|19v|mo
+Ferienwohnung Haus Bergblick|ap||||||11x|19f|mo
+Ferienwohnung Karwendelliebe|x|5||Albert-Schott-Str. 9|82481||||m|1
+Ferienwohnung Weitblick|x|||St. Nikolausweg 1|82481||||m|1
+Ferienwohnungen Die Sailerei|ap|||Klammstraße 34|82481||126|17s|mo
+Ferienwohnungen Haus Minge|ap|||Schanzweg 1|82481||11n|188|mo
+Ferienwohnungen am Obermarkt|ap||||||12y|18l|mo
+Gästehaus Mühlrad'l|ap|||Weidenweg 1a|82481||12k|1aa|mo
+Haus Baumgartner|ap|||Weidenweg 10|82481||12g|1am|mo
+Haus Posaunenklang|ap|||Mauthweg 34|82481||11k|18l|mo
+Haus Seewinkl|ch||||||13a|12k|mo
+Karls Design Apartments|ap|||Dekan-Karl-Platz 25|82481||12j|18m|mo
+Kärntner Alm|ch||||||142|17l|mo
+Luttenseehof|ap|||Gröblweg 41|82481||17g|16s|mo
+Maison d'hôtes (nom non renseigné)|mh|||Laintalstraße 34|82481||132|16x|mo

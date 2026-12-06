@@ -1,0 +1,24 @@
+@de_schwabischhall|48.9|9.5|de|Schwäbisch Hall
+Qubixx StadtMitteHotel|h||70|Weilerwiese 3|74523||1o2|1sr|o
+Einkorn|ah||8||||1h0|24k|o
+Das Haus am Hang|mh|||Stuttgarter Straße 14|74523||1mv|1r9|o
+Die Krone|h|4||Schmiedsgasse 1|74523||1ls|240|o
+Dormero Hotel|h|||Klosterstraße 2-4|74523||1mx|1uc|o
+Gasthof-Metzgerei Zum Hirsch|h|||Sulzdorfer Straße 14|74523||1lj|24m|o
+Hotel - Restaurant Sonneck|h|||Fischweg 2|74523||1pu|1ob|o
+Hotel Garni Ueber-Nacht|h||||||1lt|24d|o
+Hotel Goldener Adler|h|||Am Markt 11|74523||1n6|1ty|o
+Hotel Hohenlohe|h||||||1no|1sm|o
+Hotel Kronprinz|h|4||Bahnhofstraße 17|74523||1m9|1t7|o
+Hotel Pflug|h|||Weckriedener Straße 2|74523||1q0|1zd|o
+Jugendherberge Schwäbisch Hall|ah|||Langenfelder Weg 5|74523||1mu|1va|o
+Landhaus Rössle|h|||Zeilwiesen 5|74523||1u3|279|o
+Rosenbühl|h|||Rosenbühl 5|74523||1mu|1ug|o
+Schöne Aussicht|h|||Hohenlohestraße 14|74523||1w0|1gu|o
+Smartino|h|||Dolanallee 17|74523||1ml|25w|o
+Trip Inn Hotel - Der Adelshof|h|||Am Markt 12-13|74523||1n5|1u3|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1w8|1ej|mo
+Blockhütte|ch||||||1oa|1gb|mo
+Ferienhof Lang|ap|||8|74523||1dt|1mh|mo
+Ferienwohnung "Im Dorf"|ap||||||1g0|1y9|mo
+Maison d'hôtes (nom non renseigné)|mh|||Spitalmühlenstraße 25|74523||1px|1td|mo

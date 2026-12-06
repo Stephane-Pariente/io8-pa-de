@@ -1,0 +1,9 @@
+@de_mayen|50.2|7.1|de|Mayen
+DJH Vulkanpark-Jugendherberge Mayen|ah|||Am Knüppchen 5|56727||116|vu|o
+Eifeler Hof|h|||Koblenzer Straße 15|56727||109|z6|o
+Hotel Jägerhof|h|||Ostbahnhofstraße 33|56727||zz|11h|o
+Hotel Zum Alten Fritz|h|||Koblenzer Straße 56|56727||zn|10z|o
+Hotel zur Traube|h|||Bäckerstraße 6|56727||zi|y0|o
+MYK Hotel Mayen|h||||||zy|131|o
+Maifelder Hof|h|||Polcher Straße 72|56727||yd|z1|o
+Pension Wolff|mh||||||10b|uk|o

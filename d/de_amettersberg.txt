@@ -1,0 +1,3 @@
+@de_amettersberg|50.9|11.2|de|Am Ettersberg
+Brunnenmeisterei|ap|||Nermsdorf 12|99439||1fc|1bc|mo
+Zur Krautheimer Mühle|ap|||Hanfsack 63|99439||1gg|u2|mo

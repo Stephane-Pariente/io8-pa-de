@@ -1,0 +1,4 @@
+@de_nortorf|54.0|9.7|de|Nortorf
+Alter Landkrug|h|||Große Mühlenstraße 13|24589||1ay|16h|o
+Gasthof Ritzebüttel|h|||Rendsburger Straße 11|24589||1bz|13t|o
+Kirchspiels Gasthaus|h|||Große Mühlenstraße 9|24589||1ax|16o|o

@@ -1,0 +1,6 @@
+@de_kiefersfelden|47.5|12.0|de|Kiefersfelden
+Best Western Hotel Kiefersfelden|h||100|Kaiserreich-Straße 19|83088||xd|1jr|o
+Gasthaus Schaupenwirt|mh|||Kaiser-Franz-Josef-Allee 26|83088||wx|1e6|o
+Pension Floriberg|mh|||Mühlenstraße 41|83088||12t|1es|o
+Water, Ski & Mountain Lodge|mh||||||zl|1gp|o
+Alpen-Landhaus|ap||||||w3|1fz|mo

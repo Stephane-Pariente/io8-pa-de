@@ -1,0 +1,5 @@
+@de_zellertal|49.5|8.0|de|Zellertal
+Gästehaus Lind|h|||Bubenheimer Straße 1|67308||138|115|o
+Gästehaus Roß|mh||||||14y|1ay|o
+Zum schwarzen Herrgott|mh|||Zeller Hauptstraße 4|67308||15f|136|o
+Altes Pfarrhaus Zell|ch||||||15l|126|mo

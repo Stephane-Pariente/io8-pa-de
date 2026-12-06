@@ -1,0 +1,6 @@
+@de_badberneckimfichtelgebir|49.9|11.5|de|Bad Berneck im Fichtelgebirge
+FeWo Engelhard|mh||||||15k|1dg|o
+Hotel Café Pension Blüchersruh|h||||||13c|1be|o
+Hotel Lindenmühle|h|3||Kolonnadenweg 1|95460||15s|1d0|o
+Hotel Merkel|h||||||15j|1cu|o
+ehem. Hotel am Kurpark|h||||||15r|1d7|o

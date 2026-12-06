@@ -1,0 +1,5 @@
+@de_neusorg|0|0|de|Neusorg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Sonnental|h|||Kösseinestraße 8|95700|||||1
+Ferienhaus Familie Strama|ap|||Am Hügel 11|95700||||m|1
+Haus Evi|ap|||Riglasreuth 75|95700||||m|1

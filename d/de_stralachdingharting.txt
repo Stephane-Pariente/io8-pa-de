@@ -1,0 +1,6 @@
+@de_stralachdingharting|47.8|11.4|de|Straßlach-Dingharting
+Fremdenzimmer Hans Beierbeck|mh|||Kleindinghartinger Straße 2|82064||1e3|xa|o
+Hotel Seidl|h|||Deisenhofner Straße 1|82064||1e8|xt|o
+Pension Grund|h|||Tölzer Straße 20|82064||1jm|vv|o
+Pension Wieser|mh|||Ölschlagerweg 13|82064||1dl|we|o
+Waldhaus Deininger Weiher|h|||Deininger Weiher 4|82064||1ak|yj|o

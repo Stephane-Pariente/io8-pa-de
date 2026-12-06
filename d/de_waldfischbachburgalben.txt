@@ -1,0 +1,4 @@
+@de_waldfischbachburgalben|49.1|7.5|de|Waldfischbach-Burgalben
+Naturfreundehaus Galgenberghaus|ah|||Schloßstraße 28a|67714||1ep|1b7|o
+Tagungshaus Maria Rosenberg|h|||Rosenbergstraße 22|67714||1cm|13y|o
+Zum Schwan|mh|||Hauptstraße 119|67714||1el|150|o

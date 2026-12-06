@@ -1,0 +1,4 @@
+@de_oberthulbaotthulba|50.0|9.8|de|Oberthulba OT Thulba
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Rhöner Land|h||||||1j8|15y|o
+Naturcamp Thulba|x|||Untere Au 3|97723||1c0|ys|m|1

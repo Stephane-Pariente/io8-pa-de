@@ -1,0 +1,8 @@
+@de_tittling|48.6|13.2|de|Tittling
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus Kerber|mh||18||||x6|zt|o
+Gasthof zur Post|mh|||Marktplatz 6|94104||zj|1e2|o
+Gasthof-Hotel Habereder|mh||||||zf|1e5|o
+Hotel Seehof Tauer|h|3||Seestraße 20|94104||141|16v|o
+Ferienhof Schmauss|ap|||Böhmreut 2|94104||18i|1hr|mo
+Ferienwohnung Baumeister|ap|||Kirchweg 11|94104||||m|1

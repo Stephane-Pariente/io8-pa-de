@@ -1,0 +1,4 @@
+@de_hessigheim|48.8|9.0|de|Hessigheim
+exNicrum|h||5|Rathausstraße 2|74394||1hb|1gl|o
+Bauernhäusle|mh|||Mittelgasse 1|||1hd|1gh|o
+Pfitzenmaier|mh||||||1hc|1g9|o

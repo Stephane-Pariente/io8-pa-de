@@ -1,0 +1,8 @@
+@de_illschwang|49.3|11.5|de|Illschwang
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Landhotel Weißes Roß|h|||Am Kirchberg 1|92278||154|1f6|o
+Landhotel Weißes Roß Hans-Jürgen Nägerl GmbH & Co. KG|h|||Am Kirchberg 1|92278|||||1
+Weißes Roß|h|||Am Kirchberg 1|92278||156|1f9|o
+Ferienwohnung im Grünen|ap|||Am Kuhberg 1|92278||||m|1
+Ferienwohnung im Grünen|ap|||Am Kuhberg 1|92278||||m|1
+Monika Ertl|ch||||||160|1rl|mo

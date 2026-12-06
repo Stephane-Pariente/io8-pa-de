@@ -1,0 +1,20 @@
+@de_thurmansbang|53.4|6.5|de|Thurmansbang
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Das Dreiburgensee|h|||Oisching 4|94169|||||1
+Gasthof zur Post|pe|||Kirchstraße 6|94169|||||1
+Haus Rita|pe|||Eggenreuth 4|94169|||||1
+Vital & Gesundheitshotel Schürger|h|||Ginghartinger Straße 2|94169|||||1
+Blockhaus Appartement Ebenreuth|ap|||Ebenreuth 38|94169||||m|1
+Ferienhof Murr|ap|||Gingharting 9|94169||||m|1
+Ferienhof Schon|ap|||Haundorf 9|94169||||m|1
+Ferienwohnung Anita Benz|ap|||Hochfeld 10|94169||||m|1
+Ferienwohnung Fernblick|ap|||Lärchenweg 11|94169||||m|1
+Ferienwohnung Rosemarie|ap|||Am Anger 4|94169||||m|1
+Ferienwohnung Sonnensitz|ap|||Fuchsweg 18|94169||||m|1
+Ferienwohnung Waldbach Oase|ap|||Rettenbach 17|94169||||m|1
+Ferienwohnungen Röder|ap|||Wiesen 12|94169||||m|1
+Haus "Marie"|ap|||Bayerwaldstr. 46|94169||1fz|19t|m|1
+Landurlaub Eichinger|ap|||Haundorf 7|94169||||m|1
+Ludwigslust|ap||||||1g1|19q|mo
+Villa Atelier|ap||||||1g1|19o|mo
+Wohnmobil-Stellplätze in Thurmansbang|cp|||Schulstraße 5|94169||||m|1

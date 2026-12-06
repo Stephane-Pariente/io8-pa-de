@@ -1,0 +1,5 @@
+@de_langgons|50.3|8.4|de|Langgöns
+Paul Schneider Freizeitheim|mh|||Strauchhof 1|35428||1h0|1gm|o
+Ferienwohnung Rosita|ap||3|Am Wingert 12a|35428||1hx|218|mo
+Appartement touristique (nom non renseigné)|ap||||||18o|1g0|mo
+Ferienwohnung Langgöns|ap||||||19b|1jt|mo

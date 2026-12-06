@@ -1,0 +1,7 @@
+@de_colditz|50.9|12.6|de|Colditz
+DJH Jugendherberge Colditz|ah|||Schloßgasse 1|04680||1s4|1lr|o
+Parkhotel Muldental|h|||Muldenaue 5|04680||1k3|1li|o
+Rüsterhof|mh|||Dorfstraße 48|04680||1j3|1rt|o
+Sägemühle Lastau|mh|||Muldenaue 4|04680||1hn|1mr|o
+Waldhaus Colditz|h|||Lausicker Straße 60|||1s6|1f3|o
+Ferienwohnung Schlosswächter|ap|||Kirchberg 5|04680||1rv|1lj|mo

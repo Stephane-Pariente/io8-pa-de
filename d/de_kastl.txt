@@ -1,0 +1,11 @@
+@de_kastl|49.2|11.5|de|Kastl
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Forsthof|h||19|Amberger Straße 2|92280||1au|1dt|o
+Land-gut-Hotel Forsthof GbR|h|||Amberger Straße 2|92280|||||1
+Schwarzer Bär|mh|||Marktplatz 13|92280||1b5|1e6|o
+Seminarhaus und Pension Wolfsfeld|pe|||Wolfsfeld 12|92280|||||1
+Ferienhaus Schöberlein|ap|||Marktplatz 17|92280||||m|1
+Ferienwohnung Willner|x|||Klosterbergstr. 18 b|92280||||m|1
+Ferienwohnung Willner|ap|||Klosterbergstr. 18 b|92280||||m|1
+Maison d'hôtes (nom non renseigné)|mh|||Marktplatz 17|92280||1b1|1e5|mo
+Spirklwirt z‘Kastl|x|||Altöttinger Str. 12|84556||||m|1

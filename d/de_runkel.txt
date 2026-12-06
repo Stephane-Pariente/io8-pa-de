@@ -1,0 +1,18 @@
+@de_runkel|50.2|8.0|de|Runkel
+Alte Färberei|mh|||Borngasse 1|65594||1l3|17p|o
+Der Sonnenhof|h|||Sonnenhof 28|65594||1i6|145|o
+ESV Jugend- und Wanderheim|ah|||In der Spaich 1|||1lp|1fa|o
+Hofener Mühle|mh|||1|65594||1os|17i|o
+Hotel-Restaurant Landhaus Schaaf|h|3||Oberstraße 15|65594||1m0|18e|o
+Pension "Unterm Burgfels"|mh|||Burgstraße 18|||1l8|17b|o
+Pension Lindenhof|mh||||||1cv|xj|o
+Ferienappartement Taunusblick|ap|||Wehrleystraße 8|65594||1k9|1ap|mo
+Ferienhaus Arfurt|ch|||Langgasse 44|65594||1l5|1iy|mo
+Ferienhaus Lahnblick|ap|||Linsenberg 19|65594||1ky|17h|mo
+Ferienwohnung Am Emsbach|ap|3||Unterau 5|65594||1hq|yf|mo
+Ferienwohnung Enold's Hundekörbchen|ap|||Wehrleystraße 9|65594||1kj|1am|mo
+Ferienwohnung Jäger|ap|||Am Schlossersgraben 7|65594||1h6|zb|mo
+Ferienwohnung Lahnwiesen|ap|||Steedener Hauptstraße 74|||1nm|zg|mo
+Gut Bunt|ch|||Wiesenstraße 2|65594||1qh|18c|mo
+Haus Burglick|ap|||Am Rotweinberg 6|65594||1lq|151|mo
+Manfred Krämer|ap|||Rosengartenstraße 10|65594||1lj|116|mo

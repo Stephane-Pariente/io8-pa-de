@@ -1,0 +1,4 @@
+@de_stoltebull|54.5|9.7|de|Stoltebüll
+Ferienhof Messer|ap|||Stenneshöh 1|24409||1e4|1ei|mo
+Ferienhof Sell|ch|||Sünnerschau 16|24409||1hs|1f2|mo
+Waldhaus|ch||||||1dh|1ed|mo

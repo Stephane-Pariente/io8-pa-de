@@ -1,0 +1,13 @@
+@de_kunzell|50.4|9.6|de|Künzell
+Bäder Park Hotel|h|4|142|Harbacher Weg 66|36093||12c|y0|o
+Tagungshotel Wiesenhaus|h||26||36093||ur|19f|o
+Wiesenhaus|h||26||36093||up|19g|o
+Landgasthof Reith|h||24|Keuloser Straße 8-10|36093||13z|wz|o
+Bildungsstätte Josef-Engling-Haus|mh||18|Marienhöhe 1|36093||t5|1hw|o
+Der Florenberg|h||18||||yb|xi|o
+Gaststätte-Pension Lindenhof|mh||18|Lindenstraße 2|36093||13d|13i|o
+Argenta Living 131|h|||Turmstraße 131|36093||114|xb|o
+Argenta Living 16|h|||Philipp-Reis-Straße 16|36093||119|x7|o
+Gasthof zur Linde|h|||Wernaustraße 7|||x6|10z|o
+Hotel Rhönblick|h|||Rochusstraße 1|36093||13z|17o|o
+Zum weißen Rößel|mh|||Friesenhausener Straße 6|36093||ta|1im|o

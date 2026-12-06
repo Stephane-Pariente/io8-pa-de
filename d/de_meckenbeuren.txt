@@ -1,0 +1,13 @@
+@de_meckenbeuren|47.5|9.4|de|Meckenbeuren
+Gasthof Adler|h||||||1ov|1iu|o
+Gasthof zum Hirsch|mh|||Lindauer Straße 51|88074||1m5|1jx|o
+Haus Theresia|mh||||||1gh|17p|o
+Hotel Garni "Haus Martha"|h|||Hügelstraße 21|88074||1ei|16c|o
+Hotel Jägerhaus|h|||Madenreute 13|88074||1m1|1mz|o
+Hotel Löwen|h|||Hauptstraße 136|88074||1g9|180|o
+Hotel Wiesental|h|||Tettnanger Straße 56|88074||1hx|1an|o
+Landhaus Monika|mh|||Schachenstraße 13|88074||1gd|17o|o
+Ferienwohnungen Weishaupt|ap|||Pfingstweider Straße 30|88074||1dg|17p|mo
+Ranch A + D Wagner|ap|||1|88074||1qw|18w|mo
+Ravensburger Spieleland Feriendorf|ch||||||1mm|1h9|mo
+bodenseelodge Reute|ap||||||1ep|165|mo

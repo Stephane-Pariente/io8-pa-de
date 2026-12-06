@@ -1,0 +1,6 @@
+@de_kabschutztal|51.0|13.2|de|Käbschütztal
+Gut Frohberg|h|||Schönnewitz 9|01665||ys|1ge|o
+Chalet (nom non renseigné)|ch||||||12x|1fd|mo
+Ferienwohnung Meissen - Landurlaub|ap||||||y9|1gk|mo
+Luminohof|ap|||1|01665||12v|1fd|mo
+Schwalbennest|ap|||Kaisitz 3a|01665||17i|1gd|mo

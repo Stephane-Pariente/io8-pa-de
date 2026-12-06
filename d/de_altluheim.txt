@@ -1,0 +1,3 @@
+@de_altluheim|49.1|8.3|de|Altlußheim
+Blautannen|h||14|Blautannenstraße 2|68804||1j7|1l4|o
+Luxhof (geschlossen)|h|||Ketscher Landstraße 2|68804||1ov|17o|o

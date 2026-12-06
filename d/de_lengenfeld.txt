@@ -1,0 +1,9 @@
+@de_lengenfeld|50.4|12.2|de|Lengenfeld
+Attikos|h|||Am Park 2|08485||1ax|1cg|o
+Lengenfelder Hof|h|3|||08485||1b0|1a3|o
+Pumphut's Scheune|mh|||Feldstraße 4|08485||16d|1iu|o
+Chalet (nom non renseigné)|ch||||||1ll|1l8|mo
+Heidi|ch||||||1lq|1l8|mo
+Helene|ch||||||1lp|1la|mo
+Helga|ch||||||1lp|1l7|mo
+Hildegard|ch|4||Waldsiedlung 70|08485||1lk|1l9|mo

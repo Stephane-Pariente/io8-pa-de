@@ -1,0 +1,3 @@
+@de_rietheimweilheim|47.9|8.6|de|Rietheim-Weilheim
+Hotel-Restaurant Lamm|h|||Untere Hauptstraße 11|78604||yu|1cg|o
+travelINjoy|h|||Langes Gewand 3|78604||107|1cq|o

@@ -1,0 +1,9 @@
+@de_putzbrunn|47.9|11.6|de|Putzbrunn
+Alter Wirt|h|||Feldstraße 9|85640||1di|vk|o
+B&B Hotel München-Putzbrunn|h|||Michael-Haslbeck-Straße 26a|85640||1d7|yi|o
+Fillion|mh|||Glonner Straße 13|85640||1da|vu|o
+Gästehaus Knödelhof|mh|||Glonner Straße 20|85640||1ct|w1|o
+Ibis Budget|h||||||1da|y8|o
+Landhotel Mittermüller|h|||Münchner Straße 56|85640||1e0|sn|o
+Pension Bernd Langhein|mh|||Glonner Straße 26|85640||1cn|we|o
+Pension Renate Langhein|mh|||Glonner Straße 24|85640||1co|wb|o

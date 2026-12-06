@@ -1,0 +1,133 @@
+@de_grainau|47.3|10.8|de|Grainau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel am Badersee|h|4|154|Am Badersee 1-5|82491||1cb|1nq|o
+Alpenchalet "Zum-Jeremia" + ÜF|mh|||Am Zigeunerbergl 5|82491||1cp|1tb|o
+Bayern Resort Hotel + Landhäuser-Fewos|mh|||Zugspitzstraße 53|82491||1bc|1sl|o
+Berghotel Hammersbach|h|4||Kreuzeckweg 4|82491||19u|1wc|o
+Eibsee-Hotel|h|4||Am Eibsee 1|82491||17w|1gq|o
+Gästehaus "Zum Wurzer"|mh|3||Oberer Dorfplatz 6|82491||1bd|1qu|o
+Gästehaus Alpenrose|mh|||Zugspitzstraße 34|82491||1b5|1sq|o
+Gästehaus Am Kurpark|mh|3||Am Brücklesbach 3|82491||1cf|1qm|o
+Gästehaus Am Sonnenrain|mh|3||Am Rain 2, 4|82491||1d9|1o6|o
+Gästehaus Annelie|mh|4||Loisachstraße 67|82491||1e6|1uc|o
+Gästehaus Beer|mh|||Höhenrainweg 16|82491||1di|1pa|o
+Gästehaus Ferienglück|mh|||Waxensteinstraße 13|82491||1cp|1qe|o
+Gästehaus Florian|mh|||Loisachstraße 33|||1dv|1qt|o
+Gästehaus Gansler + Fewos|mh|3||Höhenrainweg 1|82491||1dc|1pb|o
+Gästehaus Geiger + Fewos|mh|3||Am Krepbach 2|82491||1d8|1q8|o
+Gästehaus Hubertus|mh|||Zugspitzstraße 82|82491||1bd|1un|o
+Gästehaus Huis'n + Fewos|mh|3|||||1bm|1qu|o
+Gästehaus Lechner|mh|||Schwarzenkopfweg 5|82491||1bk|1t2|o
+Gästehaus Marianne + Fewos|mh|4||Alpspitzstraße 5|82491||1d1|1qi|o
+Gästehaus Neuner|mh|||Kramergasse 4|82491||1cv|1rn|o
+Gästehaus Ostler|mh|||Törlenweg 3|82491||1b8|1qr|o
+Gästehaus Preibisch|mh|||Zugspitzstraße 45|82491||1ba|1s8|o
+Gästehaus Rosemarie|mh|||Loisachstraße 35|82491||1dw|1qx|o
+Gästehaus Schönanger + Fewo "Alm"|mh|3||Schönangerstraße 7|82491||1co|1n3|o
+Gästehaus Steinbrecher|mh||||||1b3|1sj|o
+Gästehaus Wagner|mh|||Am Schmiedenrain 1|82491||1da|1xo|o
+Haus Babinger|mh|||Zugspitzstraße 20|82491||1b6|1s4|o
+Haus Bergruh|mh||||||1d6|1pn|o
+Haus Hiebl|mh|||3|82491||17o|1j1|o
+Haus Ostler|mh||||||1b3|1s8|o
+Haus Sonnenschein Hotel garni und Ferienwohnungen|ap|||Stepbergweg 6|82491||1d6|1r4|o
+Haus Tilly|mh|3||Kramergasse 6|82491||1cw|1rq|o
+Hotel Alpspitz|h|3||Loisachstraße 58|82491||1e5|1vc|o
+Hotel Bergland|h|3|||||1cv|1qr|o
+Hotel Cafe Nuss|h|||Waxensteinstraße 29;31|82491||1cb|1qh|o
+Hotel Garni Jägerhof|mh|||Im Grünmoos 1|82491||1cp|1qj|o
+Hotel Grainauer Hof|h||||||1dl|1x9|o
+Hotel garni Haus Sonneneck|h|||Waxensteinstraße 23|82491||1ci|1qg|o
+Hotel garni Längenfelder Hof|mh||||||1bo|1wp|o
+Hotel garni Post|mh||||||1bb|1rf|o
+Hotel garni Zum Franziskaner|mh||||||1da|1pr|o
+Hotel-Restaurant Alpenhof|h|4|||||1cl|1rp|o
+Hotel-Restaurant Richter|h|||Zugspitzstraße 74|82491||1bd|1ua|o
+Höhenrain|h||||||1da|1pu|o
+Iglu-Dorf Zugspitze|h|||Gletscherrundweg|82475||v9|1d9|o
+Quellenhof|h|||Schmölzstraße 1|82491||1cx|1ws|o
+Romantik Alpenhotel Waxenstein|h|4|||||1d9|1p5|o
+Ferienwohnung Landhaus am Weiher|ap||3|Waldwinkl 9|82491||1bs|1rg|mo
+"Ferienhäusl Reiser"|ch|||Am Krepbach 6|82491||1d8|1qh|mo
+Alpine Blue Apartments|ap||||||1dg|13a|mo
+Appartement touristique (nom non renseigné)|ap|||Am Kurpark 2|82491||1bs|1qu|mo
+Buchenhof|ap|||Loisachstraße 68|82491||1dz|1vq|mo
+FeWo Am Wiesenrand|ap|||Stepbergweg 12|82491||1dl|1r1|mo
+FeWo Riesserbaur|ap||||||1bo|21g|mo
+FeWo Riesserbaur holiday|ap||||||1ba|20t|mo
+Ferienhaus "Am Aschaubichl"|ch|||Alpspitzstraße 37|82491||1cm|1s3|mo
+Ferienhaus "zum Hanspaul"|ch|2|||||1d3|1pp|mo
+Ferienhaus Bachmaier|ap|||Am Brücklesbach 1|82491||1cc|1qm|mo
+Ferienhaus Frühholz|ch|5||Zugspitzstraße 100|82491||1bk|1vc|mo
+Ferienhaus Hochleitner|ch|3|||||1b6|1s9|mo
+Ferienhaus Nagler|ap|3||Danielstraße 21|82491||1e8|1uq|mo
+Ferienhaus Ostler|ch||||||1bi|1tn|mo
+Ferienhaus Rassbichler|ch|3||Rießerkopfweg 16|82491||1aa|1xj|mo
+Ferienhaus Regina|ch|4||Törlenweg 14|82491||1bc|1q0|mo
+Ferienhaus Rieger|ap|||Zugspitzstraße 10|82491||1bd|1rl|mo
+Ferienhaus Umstädter-Geiger|ch|4||Waxensteinstraße 18|82491||1cs|1q7|mo
+Ferienhaus Wetterstein|ap|||Waxensteinstraße 26|82491||1cj|1qa|mo
+Ferienhaus-Heimhof|ch||||||1bv|21a|mo
+Ferienwohnung Bartlechner|ap||||||1b9|1q1|mo
+Ferienwohnung Haus Moser|ch|||Am Krepbach 17|82491||1de|1qt|mo
+Ferienwohnung Pfanzelter|ap||||||1bb|1pv|mo
+Ferienwohnungen Barbara Seufferth|ap|4||Waldwinkl 3|82491||1bn|1rm|mo
+Ferienwohnungen Zugspitze|ap|||Am Brücklesbach 7|82491||1ck|1ql|mo
+Fewo "Köllmeier"|ch|3||Degernau 4|82491||1by|1ww|mo
+Fewo Berghoamat|ap||||||1d0|1qe|mo
+Fewo Elsner|ch|3||Edelweißweg 7|82491||1bp|1r8|mo
+Fewo Fritz|ch|4||Lärchwaldstraße 18, 20|82491||1c4|1lz|mo
+Fewo Gufler|ch|||Wettersteinweg 13|82491||1d6|1r7|mo
+Fewo Haus Bergheim|ch|3||Alpspitzstraße 7|82491||1d1|1ql|mo
+Fewo Haus Göttfried|ch|||Waxensteinstraße 25|82491||1cg|1qg|mo
+Fewo Haus Renate|ch|4||Zugspitzstraße 116|82491||1bq|1w1|mo
+Fewo Kärstedt|ch|||Rießerkopfweg 13|82491||1ag|1xo|mo
+Fewo Puit-Hansi|ch|||Neuneralmweg 7|82491||1b0|1r0|mo
+Fewo Spiegl Haus "Resi-Hansi"|ch|3||Rosenweg 1|82491||1ba|1qx|mo
+Fewo Wachterhaus|ch|||Zugspitzstraße 96|82491||1bi|1v6|mo
+Fewos "Am Enzianweg"|ch|4||Enzianweg 6|82491||1al|1wz|mo
+Fewos Am Krepbach|ch|||Am Krepbach 8|82491||1d9|1ql|mo
+Fewos Andrea|ch|3||Schönangerstraße 4|82491||1cx|1nd|mo
+Fewos Appl|ch|||Alpenrosenweg 3|82491||1af|1wn|mo
+Fewos Ettl|ch|||Am Gschwendt 2|82491||1b0|1s2|mo
+Fewos Gertrud Zach|ch|||Höhenrainweg 9|82491||1dh|1ot|mo
+Fewos Gästehaus Klotz|ch|||Hammersbacher Fußweg 28|82491||1b0|1uc|mo
+Fewos Gästehaus Maurer|ch|3||Höhenrainweg 18|82491||1de|1p7|mo
+Fewos Gästehaus Rosemarie|ch|||Enzianweg 7|82491||1al|1wq|mo
+Fewos Haus Diepold "Zum Wias"|ch|3||Zugspitzstraße 57|82491||1b9|1ss|mo
+Fewos Haus Maurer|ch|3||Zugspitzstraße 3|82491||1bl|1r4|mo
+Fewos Haus Reindl|ch|||Stepbergweg 11|82491||1dg|1qs|mo
+Fewos Haus Reindl|ch|4||Nelkenweg 1|82491||1aj|1x7|mo
+Fewos Haus zum Niklos|ch|||Höllentalstraße 6|82491||1a2|1vp|mo
+Fewos Hördegen|ch|3||Breitackerweg 18|82491||1ab|1wo|mo
+Fewos Kebinger|ch|||Kramergasse 1|82491||1cz|1r7|mo
+Fewos Kral|ch|3||Zugspitzstraße 47|82491||1ba|1sa|mo
+Fewos Landhaus Längenfelder Hof|ch|3||Längenfelderstraße 6|82491||1bq|1wo|mo
+Fewos Landhaus Ostler|ch|||Neuneralmweg 5|82491||1b1|1qx|mo
+Fewos Massari|ch|||Lärchwaldstraße 7, 9|82491||1cg|1m8|mo
+Fewos Märkl|ch|3||Rosenweg 9|82491||1b8|1r9|mo
+Fewos Ostler|ch|||Kreuzeckweg 34|82491||1ag|1xi|mo
+Fewos Petra Buchwieser|ap|||Zugspitzstraße 7|82491||1bh|1r9|mo
+Fewos Reiser|ch|||Am Krepbach 10|82491||1d9|1qp|mo
+Fewos Toedt|ch|3||Hirschbichlweg 10|82491||1dj|1qq|mo
+Fewos Walter|ch|||Lärchwaldstraße 25, 27|82491||1c6|1ma|mo
+Fewos Winderl|ch|||Zugspitzstraße 19|82491||1bi|1rh|mo
+Fewos Zugspitze|ch|||Loisachstraße 17|82491||1dq|1q4|mo
+Fewos Zum Robert´n - Haus Grasegger|ch|||Höllentalstraße 18|82491||1ak|1v3|mo
+Gästehaus Bergland|ch|3||Zugspitzstraße 9|82491||1bm|1r7|mo
+Gästehaus Dörfler|ch|3||Waldwinkl 4|82491||1bn|1rs|mo
+Haus "Zur Zugspitze"|x|||Eibseestraße 31|82491||||m|1
+Haus Alpenblick|ch|3||Alpspitzstraße 11|82491||1d1|1qq|mo
+Haus Brandweger|ap|||Zugspitzstraße 36|82491||1b1|1sq|mo
+Haus Diepold Zum Bär'n|ap|||Törlenweg 12|82491||1bc|1q4|mo
+Haus Meidel|ch|3|||||1bj|1qr|mo
+Haus Waldwinkl|ch|3||Waldwinkl 8|82491||1bs|1ro|mo
+Haus Werdenfels|ap|||Waxensteinstraße 34|82491||1ca|1q5|mo
+Haus Wienertoni|ch|3|||||1be|1rb|mo
+Landhaus Bader|ch|3||Zugspitzstraße 32|82491||1b5|1sm|mo
+Landhaus Bartlechner|ch||||||1bn|1tv|mo
+Landhaus Steinbrech|ch|||Höhenrainweg 7|82491||1df|1ox|mo
+Landhaus Südwind|ch|||Höhenrainweg 5|82491||1da|1oz|mo
+Landhaus und Haus Reiser|ch|3|||||1bb|1qb|mo
+Malerhäusl|ch|||Am Kurpark 4|82491||1bs|1qw|mo
+Zugspitzerei Chalet Ferienwohnungen|ch|||Alpspitzstraße 42|82491||1cg|1s3|mo

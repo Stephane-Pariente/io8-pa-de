@@ -1,0 +1,18 @@
+@de_wesseling|50.7|6.8|de|Wesseling
+Hotel am Rhein|h|3|68|Auf dem Rheinberg 2|50389||zp|1eb|o
+Hotel Grand Tour Cologne|h||29|Hans-Sachs-Straße 7|50389||114|16u|o
+Hotel Pontivy|h||26|Cranachstraße 75|50389||tq|1fa|o
+Hotel Central Wesseling|h||25|Bahnhofstraße 2|50389||yc|1dt|o
+Die Schlafbude|h||24|Bonner Straße 83|50389||y1|1fw|o
+Hotel Adler|h||10|Ahrstraße 31|50389||vr|1fq|o
+Kölner Hof|h|2|8|Kölner Straße 83|50389||zx|1d2|o
+Monteurzimmer Bains|mh||||||sm|1kf|o
+Zimmer Müller|mh||||||uu|1dz|o
+Luzia 13|ap||2||||xr|1gt|mo
+Apartment Köln-Bonn|ap||||||z8|16j|mo
+Apartment Wesseling Nauerz|ap||||||yp|1ds|mo
+Apartments Zara|ap||||||x8|1ai|mo
+Appartement touristique (nom non renseigné)|ap|||Bergerstraße 44a|||zk|158|mo
+Appartment Wesseling Nauerz|ap||||||zy|168|mo
+Ferienwohnung Wilhelms|ap||||||zt|163|mo
+Pension Bertels|ch|||Sternenstraße 17|50389||10g|14t|mo

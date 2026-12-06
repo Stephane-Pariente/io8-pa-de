@@ -1,0 +1,6 @@
+@de_thum|50.5|12.8|de|Thum
+Hotel "Zur Linde"|h||18|Straße der Freundschaft 95|09419||19x|zh|o
+Haus des Gastes|h|||Neumarkt 4|09419||1bo|16d|o
+Ferienwohnung Goldammer|ap|||Stollberger Straße 4|09419||1bc|15q|mo
+Ferienwohnung Jahn|ap|||Geyersche Straße 11|09419||19h|z7|mo
+Ferienwohnungen Reuther|ap|||Am Graben 11|09419||1f0|1f1|mo

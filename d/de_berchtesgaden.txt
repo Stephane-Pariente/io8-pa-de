@@ -1,0 +1,96 @@
+@de_berchtesgaden|47.5|12.8|de|Berchtesgaden
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Kempinski Hotel Berchtesgaden|h||138|Hintereck 1|83471||114|1wg|o
+Alpenhof|h|||Richard-Voss-Straße 30|||sc|1jl|o
+Alpenhotel Bergzauber|h|3||Renothenweg 2|83471||15v|22w|o
+Alpenhotel Denninglehen|h|||Am Priesterstein 7|83471||164|23y|o
+Alpenhotel Fischer|h|4||Königsseer Straße 51|83471||xu|1k4|o
+Alpenhotel Fischer, Wenig|h|||Königsseer Straße 51|83471|||||1
+Alpenhotel Kronprinz|h|||Kälbersteinstraße 8|83471||zu|1i1|o
+Alpenhotel Kronprinz SH|h|||Kälbersteinstraße 8|83471|||||1
+Alpenresidenz Buchenhöhe|h|||Buchenhöhe 36|83471||10b|21q|o
+Alpinhotel Berchtesgaden|h|3||Roßfeldstraße 34|83471||16b|21w|o
+Apartmenthaus Grünberger|mh|||Hansererweg 5|83471||z9|1k1|o
+Ascherlehen|mh|||Obergerner Weg 10|83471||17y|1ih|o
+Auerwirt|mh|||Kirchplatz 2|83471||168|1zw|o
+Berggasthof Pechhäusl|h|4||Roßfeldstraße 140|83471||135|27v|o
+Brunnerlehen|mh|||Gerner Straße 15|83471||184|1kb|o
+Gasthof Maria Gern|h|||Kirchplatz 3|83471||16l|1ke|o
+Grünberger|h|3||Hansererweg 1|83471||z3|1jy|o
+Gästehaus Renoth|mh||||||zb|1il|o
+Haus Frauenlob Renoth-Hirt|mh|3|||||197|1j8|o
+Haus Kunibert|mh|||Kälbersteinstraße 44|||11i|1j0|o
+Hotel AlpinaRos|h||||83471||103|1kf|o
+Hotel AlpinaRos - Demming|h|||Sunklergäßchen 2|||103|1kf|o
+Hotel Bavaria|h|||Sunklergäßchen 11|83471||zv|1kf|o
+Hotel Edelweiss|h|||Maximilianstraße 2|83471||10p|1k1|o
+Hotel Krone|h||||||12s|1mb|o
+Hotel Neuhäusl|h|4||Wildmoos 45|83471||19c|24s|o
+Hotel Vier Jahreszeiten|h|||Maximilianstraße 20|83471||zq|1jg|o
+Jugendhotel Seimler|h|||Maria-am-Berg 4|83471||13s|1ps|o
+Landhaus Freund|mh||||||11d|1lw|o
+Landhaus Heinz|mh|||Kälbersteinstraße 36|||116|1io|o
+Landhotel Priesterstein|h|||Roßfeldstraße 31|83471||16f|21r|o
+Neuhäusl|mh|||Klammweg 23|83471||183|1ju|o
+Pension Angerer|mh|||Mieslötzweg 26|83471||11v|1qw|o
+Pension Anötzlehen|mh|||Mieslötzweg 23|83471||12b|1qf|o
+Pension Belvedere|h|||Eberweinweg 1|83471||108|1iy|o
+Pension Haus am Berg|mh||||||zz|1il|o
+Pension Madllehen|mh|3||Roßfeldstraße 119|83471||13j|26b|o
+Pension Meisl|mh|||Wildmoos 42|83471||19b|250|o
+Pension Unterbergsblick|mh|||Locksteinstraße 31|83471||12n|1l7|o
+Schwabenwirt|h|||Königsseer Straße 1|83471||z0|1jv|o
+Sonnenhof|h|||Hansererweg 9|83471||z4|1kf|o
+Sporthotel Seimler|h|||Maria-am-Berg 3-5|83471||13r|1pe|o
+Alpen Landhaus Villa Bello|ap|||Am Priesterstein 8|83471||15z|23y|mo
+Alpenraum Ferienwohnungen|ap|||Roßfeldstraße 25|83471||16e|21a|mo
+Bergromantik Fritzenlehen|ap|||10|83471||14h|246|mo
+Brunner|ap|||Berchtesgadener Straße 102|83483||zm|1fw|mo
+Chalet Almrausch|ch||||||14p|1u1|mo
+Chalet Alpenrose|ch||||||14q|1u2|mo
+Chalet Edelweis|ch||||||14o|1u1|mo
+Chalet Enzian|ch||||||14o|1u0|mo
+Dürrlehen|ap||||||1ba|1lh|mo
+Ferienhof Jagerlehen|ap|||Roßfeldstraße 74|83471||17i|24e|mo
+Ferienhäuser Heißbäck des Sozialwerks der Bundesfinanzverwaltung e.V.|ap|||Roßfeldstraße 11|83471||13h|25z|mo
+Ferienparadis Alpenglühn|ap|||Wiesenweg 4|83471||13a|1ou|mo
+Ferienwohnung Bergblick|ap|||Weißensteiner Weg 19|83471||15w|227|mo
+Ferienwohnung Berghäusl|ap|||Weißensteiner Weg 31|83471||15p|22y|mo
+Ferienwohnung Decker-Spychala|ap|||3|83471||12u|263|mo
+Ferienwohnung Hinterseer|ap|||12|83471||152|1yq|mo
+Ferienwohnung Kainhäusl|ap|||Auer Straße 52|83471||160|1yo|mo
+Ferienwohnung Kainlehen|ap|||Roßfeldstraße 6|83471||160|20b|mo
+Ferienwohnung Lockstein|ap|||Am Lockstein 1|83471||11y|1kk|mo
+Ferienwohnung Malterlehen|ap|||Malterweg 9|83471||16m|1zu|mo
+Ferienwohnung Mariedei|ap|||Am Priesterstein 10|83471||15w|23v|mo
+Ferienwohnung Therese Stangassinger|ap|||Sonnenbichlweg 15|83471||16y|20t|mo
+Ferienwohnung Untersbergblick Oberau|ap|||Schulweg 42|83471||15j|205|mo
+Ferienwohnungen Angerer Vogeleben|ap|||Stangerweg 14|83471||142|1tk|mo
+Ferienwohnungen Antenbichllehen|ap|||Weißensteiner Weg 16|83471||15s|223|mo
+Ferienwohnungen Aschauer|ap|||Richard-Voss-Straße 1|83471||ts|1jb|mo
+Ferienwohnungen Bergrast|ap|||Mühlauer Freie 20|83471||163|22j|mo
+Ferienwohnungen Brunnerlehen|ap|||Spornhofweg 25|83471||13k|1u8|mo
+Ferienwohnungen Hafnerlehen|ap|||14|83471||15a|1ys|mo
+Ferienwohnungen Kilianhof|ap|||Salzburger Straße 41|83471||14j|1rm|mo
+Ferienwohnungen Maurerlehen|ap|||11|83471||155|1ym|mo
+Ferienwohnungen Oberau|ap|||Mühlauer Freie 19|83471||163|22n|mo
+Ferienwohnungen Sattllehen|ap|||14|83471||14d|23t|mo
+Ferienwohnungen Stablehen|ap|||Am Priesterstein 5|83471||161|247|mo
+Gästehaus Gmundtal|ap||||||zi|1fe|mo
+Gästehaus Sonnenbichl|ap|||Sonnenbichlweg 25|83471||179|20s|mo
+Gästehaus Woferllehen|ap|||16|83471||15d|1yn|mo
+Hammererlehen|ap||||||12r|1o8|mo
+Haus Brandleiten|ap|||Roßfeldstraße 51|83471||16r|22v|mo
+Haus Kehlsteinblick|ap|||Schulweg 10|83471||15u|20h|mo
+Haus Königsleiten|ap|||Roßfeldstraße 59|83471||16y|232|mo
+Haus Sonnblick|ap|||Roßfeldstraße 49|83471||16o|224|mo
+Haus Wiesenrand|ap|||Obersalzbergstraße 4|83471||15v|1zv|mo
+Hôtel (nom non renseigné)|h||||||136|27v|mo
+Kurz|ap||||||zx|1g4|mo
+Landhaus Kranzbichl|ap||||||10z|1ma|mo
+Landhaus Königsleiten|ap|||Roßfeldstraße 55|83471||16x|22w|mo
+Pension Lehnhäusl|ap|||Wildmoos 89|83471||19s|23s|mo
+Scheifler|ap|||Am Rad 3|83471||12u|1mj|mo
+Sportpension Färbinger|ap|||Mühlauer Freie 36|83471||16i|239|mo
+The Sleeping Goat|ap|||Berchtesgadener Straße 104|83483||zn|1g4|mo
+Widlbrand|ap|||Richard-Voss-Straße 25|||t1|1kq|mo

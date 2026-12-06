@@ -1,0 +1,14 @@
+@de_grassau|47.6|12.2|de|Grassau
+Berghotel Adersberg|h|||2|83224||1fm|1h1|o
+Fetznhof|mh|||Fetznweg 15|83224||1f0|224|o
+Fetznhof - Zuhäusl|mh|||Fetznweg 16|83224||1ex|227|o
+Gasthaus Café König|mh|||Bernauer Straße 5|83224||1hw|1mh|o
+Gasthof Fischerstüberl|h|||Hauptstraße 15|83224||1hs|1nm|o
+Gasthof Messerschmied|mh|||Grassauer Straße 1|83224||1ht|1mx|o
+Golf Resort Achental|h|4||Mietenkamer Straße 65|83224||1fl|21k|o
+Hoderhof|mh||||||1h4|1mt|o
+Hotel Sperrer|h|||Marktstraße 4|83224||1ds|1y4|o
+Salnerhof|mh|||Kirchplatz 6|83224||1i4|1nu|o
+Ferienwohnung Grießenböck|ap||||||1e3|1y3|mo
+Ferienwohnungen Großrachlhof|ap||||||1bu|1wb|mo
+Weissenhof|ap|||Bernauer Straße 51|83224||1ih|1k0|mo

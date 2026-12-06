@@ -1,0 +1,7 @@
+@de_wolfratshausen|47.8|11.3|de|Wolfratshausen
+Landhaus Café|h||25|Sauerlacher Straße 10|82515||vb|xv|o
+AS Hostel|h||||||tu|z7|o
+Hotel Isartaler Hof|h|||Sauerlacher Straße 47c|82515||vt|10q|o
+Hotel Märchenwald Garni|h|||Kräuterstraße 37|82515||uf|12g|o
+Humplbräu|h||||||vo|wo|o
+Hôtel (nom non renseigné)|h||||||uh|12e|mo

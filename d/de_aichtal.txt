@@ -1,0 +1,3 @@
+@de_aichtal|48.5|9.1|de|Aichtal
+Gästehaus Lina|mh|||Grötzinger Straße 21|72631||yl|13e|o
+Gästehaus Luik|mh||||||xz|13s|o

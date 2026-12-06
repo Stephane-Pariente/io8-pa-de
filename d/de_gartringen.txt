@@ -1,0 +1,5 @@
+@de_gartringen|48.5|8.7|de|Gärtringen
+Glaser Gästehaus|h|||Robert-Bosch-Straße 8|71116||129|1mi|o
+Grüner Baum|mh||||||yj|1gp|o
+Kerzenstüble|h|||Böblinger Straße 2-4|71116||12h|1m9|o
+La Pineta Fremdenzimmer|h|||Stuttgarter Straße 1|||136|1l8|o

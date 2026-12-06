@@ -1,0 +1,15 @@
+@de_hodenhagen|52.6|9.4|de|Hodenhagen
+Roomingtons Lüneburger Heide|h|4||Hudemühlenburg 18|29693||17p|1gc|o
+Zur Kastanie|h||||||17u|1gb|o
+the cosy home|mh||||||1b3|1ja|o
+Abenteuer-Lodges|ch||||||15t|1q2|mo
+Dschungel-Lodges|ch||||||15z|1p3|mo
+Jambo-Lodges|ch||||||161|1o1|mo
+Masai-Mara-Lodges|ch||||||162|1nq|mo
+Rezeption Masai-Mara-Lodges|ch||||||16b|1o2|mo
+Rezeption Safari-Lodges|ch||||||163|1pm|mo
+Rezeption Tongasoa-Lodges|ch||||||14z|1pp|mo
+Safari-Lodges|ch||||||15v|1pl|mo
+Safari-Lodges|ch||||||166|1pz|mo
+Tongasoa-Lodges|ch||||||14v|1po|mo
+Zelt-Lodges|ch||||||15s|1ov|mo

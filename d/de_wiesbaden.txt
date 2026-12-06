@@ -1,0 +1,59 @@
+@de_wiesbaden|49.9|8.0|de|Wiesbaden
+IntercityHotel Wiesbaden|h||216|Klingholzstraße 6|65189||1b8|1vh|o
+Select Hotel Wiesbaden City|h||132|Georg-August-Zinn-Straße 2|65183||1fm|1vb|o
+Hotel Alina|h||46|Wiesbadener Straße 124|55252||z2|222|o
+citta trüffel hotel|h|4|30|Webergasse 6-8|65183||1f8|1vc|o
+Nassauer Hof|h||12|Rheingaustraße 2|65201||148|1jh|o
+Gästehaus Kranig|mh||6|Elisabethenstraße 6|65203||122|1tm|o
+Pension & Café Rosalie|mh||6||||19z|2no|o
+Achat Premium City-Wiesbaden|h|3||Mauritiusstraße 7|65183||1ej|1tu|o
+Adina Apartement Hotel Wiesbaden|h|||Taunusstraße 1a|65183||1fs|1vr|o
+Art Hotel Ambassador|h|||Borsigstraße 1|||17i|2m1|o
+Aurora|h|||Untere Albrechtstraße|65185||1ci|1v4|o
+B&B Hotel|h|||Borsigstraße 30|65205||17x|2jf|o
+B&B Hotel Wiesbaden|h|||Mainzer Straße 89|65189||19v|1xm|o
+Best Western Hotel Wiesbaden|h|||Mainzer Straße 74|65189||1bh|1x8|o
+Business Hostel Wiesbaden PRIME|h||||||1do|1ux|o
+City Hotel|h|3|||||1er|1tc|o
+Courtyard by Marriott|mh|||Ostring 9|65205||18c|2nx|o
+DJH Jugendherberge Wiesbaden|ah|3||Blücherstraße 66|65195||1eh|1p5|o
+Das kleine Hotel|h|||Feldstraße 6|65183||1g5|1tl|o
+Dorint Pallas Wiesbaden|h|5||Auguste-Viktoria-Straße 15|65185||1cd|1we|o
+Gästehaus - Hotel Mechtildshausen|h|||Mechtildshausen 1|65205||12c|2hj|o
+Haus A|ah||||||1el|1p9|o
+Holiday Inn Express|h||||||1ba|20i|o
+Hotel & Café am Schloss Biebrich|h|||Rheingaustraße 146-148|65203||120|1tl|o
+Hotel Alexander|h|||Rheinstraße 72|65185||1d9|1te|o
+Hotel Ambrosia|h|||Alfred-Schumann-Straße 9|65201||14f|1iz|o
+Hotel Fontana|h|||Sonnenberger Straße 62|65193||1fv|1z7|o
+Hotel Hansa|h|||Bahnhofstraße 23|65185||1db|1v8|o
+Hotel Klemm|h|||Kapellenstraße 9|65193||1ge|1v8|o
+Hotel Link|h|||Karl-Lehr-Straße 24|65201||14j|1j2|o
+Hotel Luisenhof|h||||||1du|1v8|o
+Hotel Meuser|h|||Stettiner Straße 13|65203||129|1um|o
+Hotel Nassauer Hof|h|||Kaiser-Friedrich-Platz 3-4|65183||1ff|1vr|o
+Hotel Oranien|h|4||Platter Straße 2|65193||1f6|1t8|o
+Hotel Stolberg|h|||Stolberger Straße 60|65205||18g|2n3|o
+Hotel Toskana|h|||Kreuzberger Ring 32|65205||16n|28w|o
+Hotel am Kochbrunnen|h||||||1g3|1v9|o
+Hotel am Landeshaus|h|||Moritzstraße 51|||1br|1uc|o
+Hotel am Schlosspark|h|||Armenruhstraße 2|65203||130|1u0|o
+Hotel zur Rose|h|||Bremthaler Straße 1|65207||1ti|2c0|o
+Jägerhof|h|||Bahnhofstraße 6|65185||1dq|1vc|o
+Landhaus Diedert|h|||Am Kloster Klarenthal 9|65195||1ij|1ja|o
+Mercure Wiesbaden City|h|||Bahnhofstraße 10-12|65185||1dm|1vd|o
+Motel One|h|2||Kaiser-Friedrich-Ring 81|65185||1bh|1uv|o
+Naturfreundehaus Heidehäuschen|ah|||Freudenbergstraße 241|65201||1ae|1en|o
+Pension Tannenhof|h|||Alte Dorfstraße 57|65207||1e1|2us|o
+Pentahotel Wiesbaden|h|||Abraham-Lincoln-Straße 17|65189||1a3|23k|o
+Premier Inn Wiesbaden City Centre Hotel|h|||Gustav-Stresemann-Ring 6|65189||1bu|1x3|o
+Radisson Blu Schwarzer Bock|h||||||1fi|1v5|o
+Ring Hotel|h|||Bleichstraße 29|65183||1e7|1si|o
+Town Hotel|h|||Spiegelgasse 5|||1fe|1vg|o
+Wiesbaden Army Lodge|h|||Mississippistraße 45|||1cz|236|o
+Zum Rosengarten|h|||Hochheimer Straße 156|||u5|2ee|o
+tinyTwice Hotel Wiesbaden|h|||Otto-von-Guericke-Ring 5|65205||17x|2lf|o
+cosy Appartment in Wiesbaden|ap||4|Friedrichstraße 12|65185||1e4|1vm|mo
+Appartement touristique (nom non renseigné)|ap|||Quellbornstraße 54|65201||18e|17s|mo
+Banaba|ap|||Georg-Krücke-Straße 1|||1fm|1o0|mo
+Maison d'hôtes (nom non renseigné)|mh|||Alt Auringen 10|65207||1o4|2j0|mo

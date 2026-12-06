@@ -1,0 +1,6 @@
+@de_ranis|50.5|11.4|de|Ranis
+Papilio|ah|||Ludwigshof 14|07389||1au|1f2|o
+Pension Deutscher Garten|mh|||Bahnhofstraße 9|07389||18y|18n|o
+Café Ilse - Ferienwohnungen|ap|||Am Burgparkplatz 2|07389||19k|1ad|mo
+Ferienwohnung Fernblick|ap|||Schulstraße 9|07389||18j|1bm|mo
+Pension Stejskal|ch|||Wilhelmsdorfer Straße 11a|07389||186|18p|mo

@@ -1,0 +1,7 @@
+@de_rosendahl|51.9|7.0|de|Rosendahl
+B&b|mh|||Am Spielberg 34|48720||xi|25v|o
+Feldkamp|h|||Schückinghof 4|48720||z4|23l|o
+Haus Veltrup|h||||||170|2r1|o
+Jägerheim|h|||Höpingen 9|48720||10q|2e7|o
+Appartement touristique (nom non renseigné)|ap|||Höven 24|48720||sc|1dc|mo
+Ferienwohnung Holste|ap|||Grüner Winkel 1|48720||wj|1k1|mo

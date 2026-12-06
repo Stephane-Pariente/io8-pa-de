@@ -1,0 +1,4 @@
+@de_munderkingen|48.1|9.5|de|Munderkingen
+Garni|h|||Donaustraße 21|89597||11s|13y|o
+Rose|mh|||Donaustraße 2|89597||12e|13t|o
+Villa Sonnenschein|ah||||||11z|tw|o

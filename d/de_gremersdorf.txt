@@ -1,0 +1,5 @@
+@de_gremersdorf|54.2|10.7|de|Gremersdorf
+Hof Friedrichsthal|mh|||Friedrichstal 1|23758||w4|1q1|o
+Hotel Gremersdorf|h|||Am Hotel Gremersdorf 1|23758||10m|1sn|o
+Altes Backhaus|ch||||||15m|1o3|mo
+Chalet (nom non renseigné)|ch|||Am Lindenplatz 6|23758||123|1e8|mo

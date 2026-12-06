@@ -1,0 +1,24 @@
+@de_badfallingbostel|52.7|9.5|de|Bad Fallingbostel
+DJH Jugendherberge Bad Fallingbostel|ah|||Liethweg 1|29683||1bb|1in|o
+De Bommelser Kaffeestuv|mh||||||1v9|1gw|o
+Deutsches Haus|h|||Hauptstraße 26|29683||1kg|22v|o
+Haus am Walde|h|||Soltauer Straße 14|29683||1az|1j2|o
+Hotel Sanssouci|h||||||1aq|199|o
+Lieth-Hotel Grünreich|h||||||1af|1lm|o
+Park Hotel Berlin|h|||Düshorner Straße 7|29683||19q|1gz|o
+Pension Strohm Lieth-Cafe|mh||||||1ab|1lo|o
+Pension Wittenberg|mh||||||1ix|21u|o
+Stadt Hotel|h|||Kirchplatz 1|29683||1a0|1hx|o
+The K's Hotel|h|||Gustaf-de-Laval-Straße 5|29683||177|1hl|o
+Tini|h|||8|29683||1ts|28x|o
+Zum Böhmegrund|h||||||1iu|20s|o
+Am alten Schafstall|ap||||||1c6|1a2|mo
+Bultmann´s Hof|ap|||Visselhöveder Straße 5|29683||1kr|1zo|mo
+FeWo Suck|ap|||Zum Bürgerpark 3|29683||1jm|222|mo
+Ferienwohnung Hellmann|ap||||||1as|19l|mo
+Hof Düshop|ap|||Düshop 1|29683||1hn|1xv|mo
+Katmanns Hof|ap|||Visselhöveder Straße 3|29683||1kt|1zw|mo
+Lührshof|ap||||||1xt|20h|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1d4|1si|mo
+Oesenhof|ap|||8|29683||1st|1qf|mo
+Villa Heidetraum|ch|||Feldstraße 7|29683||1jl|21s|mo

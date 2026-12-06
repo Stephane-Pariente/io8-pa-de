@@ -1,0 +1,5 @@
+@de_osterburken|49.3|9.3|de|Osterburken
+Märchenwald|h|4||Boschstraße 14|74706||10a|13m|o
+Römerhof|h|||Wannestraße 1|74706||108|wu|o
+Zum Ross|mh|||Rinschbachstraße 31|74706||1c3|uk|o
+Gästehaus Niklas|ap||||74706||10a|z8|mo

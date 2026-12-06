@@ -1,0 +1,55 @@
+@de_badreichenhall|47.5|12.7|de|Bad Reichenhall
+Hotel Bayern Vital|h|4|89|Luitpoldstraße 8|83435||1rq|1d0|o
+Hotel am Rupertuspark|h||16|Friedrich-Ebert-Allee 16|83435||1s6|1cn|o
+Amber Hotel Bavaria|h|||Am Münster 3|83435||1s9|1ff|o
+Aparthotel am Schroffen|h|||Am Schroffen 1|83435||1nw|1b4|o
+Avalon|h|||Bahnhofplatz 14|83435||1rz|1ep|o
+Berghotel Predigtstuhl|h||||||1iy|1d6|o
+Boardinghouse Das RUNDUM|h|||Baderstraße 3|83435||1qm|1f5|o
+Boutique-Hotel Villa Sonnenhof|h||||||1q2|1fm|o
+Brauereigasthof Bürgerbräu|h|3||Waaggasse 1|83435||1po|1cp|o
+Brucknerbauer|mh|||Sieben-Palfen-Weg 5|83435||1pj|13j|o
+Gablerhof|h|||Nonn 55|83435||1u8|1c3|o
+Galerie Hotel|h|||Mackstraße 2|83435||1rf|1ek|o
+Gäs|mh||||||1tm|1h2|o
+Gästehaus Auhaus|mh|||Hainbuchenplatz 17|83435||1s7|18j|o
+Gästehaus Baumgart|mh|||Salzburger Straße 55b|83435||1tn|1h1|o
+Gästehaus Chr. Mauerer|mh||||||1t2|1dx|o
+Gästehaus Jodlbauer|mh|||Bruckthal 15|83435||1rb|13g|o
+Gästehaus Scheil Apartments|mh|||Untersbergstraße 29|83435||1ze|1qq|o
+Hotel Almrausch|h|||Frühlingstraße 5|83435||1s5|1dw|o
+Hotel Alpenrose|h|3||Luitpoldstraße 19|83435||1rm|1cu|o
+Hotel Erika|h|||Adolf-Schmid-Straße 3|83435||1qz|1fc|o
+Hotel Sonnenbichl|h|||Adolf-Schmid-Straße 2|83435||1r0|1ey|o
+Hotel St. Georg|h|||Friedrich-Ebert-Allee 20|83435||1sa|1cj|o
+Hotel Tivoli|h||||||1qd|1et|o
+Hotel Vier Jahreszeiten|h|||Rinckstraße 1|83435||1rq|1em|o
+Ibis Styles Bad Reichenhall|h|||Ludwigstraße 35|83435||1qo|1dw|o
+Kleinreiterhof|h|||Reichenhaller Straße 8|83435||1ve|1kg|o
+Kurhotel Alpina|h|||Adolf-Schmid-Straße 5|83435||1qs|1f8|o
+Kurhotel Falter|h|||Traunfeldstraße 8|83435||1sa|1dp|o
+Landhaus Heisenbauer|mh|||Bruckthal 14|83435||1rg|13q|o
+Landhotel Sonnleiten|h|||Nonn 27|83435||1tu|1a2|o
+Leitnerhof|mh|||Nonn 86|83435||1t1|16h|o
+Pension Lex|h|||Salzburger Straße 42|83435||1t7|1gx|o
+Quellenhof|mh|||Nonn 18|83435||1tr|1a6|o
+Salzburger Hof|h|||Mozartstraße 7|83435||1rt|1ff|o
+Schwarzenbach|mh|||Nonn 91|83435||1t6|15r|o
+Villa Dora|h|||Frühlingstraße 12|83435||1s2|1e1|o
+Villa Palmina|h|||Mackstraße 4|83435||1rh|1en|o
+Villa Rein Boutiquehotel|h|||Frühlingstraße 8|83435||1s1|1e0|o
+Villa Steiermark|h|||Riedelstraße 4|83435||1rv|1c7|o
+FeWo AlpenPanorama|ap|||Baderstraße 5|||1qm|1f6|mo
+Ferienappartements Mauerer|ch|4||Ludwig-Thoma-Straße 1 a|83435||1su|1dj|mo
+Ferienwohnung Amschl und Wank|ap|||Auenstraße 16|83435||1vv|1j4|mo
+Ferienwohnung Bachmaier|ap|||Thumseestraße 20|83435||1ou|17s|mo
+Ferienwohnung Birle|ap|||Grenzlandstraße 8|83435||1wb|1n3|mo
+Ferienwohnung Böhlein|ap|||Ludwig-Thoma-Straße 4|83435||1su|1dp|mo
+Ferienwohnung Dennerl|ap|||Kurfürstenstraße 13|83435||1ru|1bw|mo
+Ferienwohnung Geigl|ap|||Grenzlandstraße 25|83435||1wn|1nh|mo
+Ferienwohnung Untersbergblick|ap||||||1vh|1nc|mo
+Haus Corona|ap|||Frühlingstraße 19|83435||1sk|1e7|mo
+Hôtel (nom non renseigné)|h|||Nonn 94|83435||1t8|15v|mo
+Maison d'hôtes (nom non renseigné)|mh|||21|83435||1tj|19y|mo
+Schafferbauer|ap|||Salzburger Straße 82|83435||1vd|1jy|mo
+Villa Sudrow|ap||||||1ro|1ep|mo

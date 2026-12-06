@@ -1,0 +1,4 @@
+@de_badschwartau|53.8|10.5|de|Bad Schwartau
+Haus Magdalene|mh|||Lübecker Straße 69|23611||vi|1i3|o
+Waldhotel Riesebusch|h|3||Sonnenweg 1|23611||zs|1jl|o
+Haus Hasse|ap|||Rantzauallee 54|||xs|1fc|mo

@@ -1,0 +1,4 @@
+@de_ortenburg|48.4|13.1|de|Ortenburg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Wellnesshotel Zum Koch|h||59|Vorderhainberg 8|94496||13d|11n|o
+Wellnesshotel Zum Koch e.K.|x|4||Vorderhainberg 8|94496|||||1

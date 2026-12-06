@@ -1,0 +1,10 @@
+@de_zellamehlis|50.5|10.5|de|Zella-Mehlis
+Gerlindes Pension|mh|||Lämmermannstraße 18|98544||17v|17l|o
+Hotel Stadt Suhl|h||||||16j|1bh|o
+Hotel Waldmühle|h|3|||||1bk|1fn|o
+Mehl'ser Stübchen|mh||||||196|17x|o
+Meyers Pension|mh|||Talstraße 44|98544||17u|17o|o
+Schullandheim "Am Lerchenberg"|ah||||||17g|1bj|o
+Toschis Station|mo|||An der Quelle 5|98544||13v|1ez|o
+Zum Schotten|mh||||||16h|1b8|o
+Villa "WanderLux"|ap|||Gewerbestraße 5|98544||149|1dp|mo

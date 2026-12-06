@@ -1,0 +1,3 @@
+@de_drakenburg|52.5|9.1|de|Drakenburg
+Hotel am Weserwehr|h|||Lange Straße 18|31623||1g3|ut|o
+Zimmervermietung Reußwig|mh||||||1g1|uj|o

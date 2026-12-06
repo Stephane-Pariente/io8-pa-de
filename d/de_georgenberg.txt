@@ -1,0 +1,8 @@
+@de_georgenberg|49.5|12.3|de|Georgenberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Biohotel Goldene Zeit|h|||Hinterbrünst 21|92697||1h6|16z|o
+Kastanienhof|h|||Hinterbrünst 55|92697||1gv|183|o
+Landhotel Kastanienhof|h|||Hinterbrünst 55|92697|||||1
+Ute's Pension|pe|||Hinterbrünst 80|92697|||||1
+Ferienwohnung Knecht|ap|||Alte Königsstraße 8|92697||||m|1
+Modul Häuser Maurer|ap|||Neuenhammer 8|92697||||m|1

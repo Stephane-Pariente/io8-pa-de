@@ -1,0 +1,3 @@
+@de_rehna|53.6|10.9|de|Rehna
+Hotel Stadt Hamburg-Rehna|h|3|15|Markt 5|19217||1e8|159|o
+Gästehaus 22 am Klostergarten|mh||3||||1ee|15x|o

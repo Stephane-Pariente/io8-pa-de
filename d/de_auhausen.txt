@@ -1,0 +1,6 @@
+@de_auhausen|48.8|10.5|de|Auhausen
+Pension Bühlhof|mh|||2|86736||1of|x4|o
+Wellnesspension Horndasch - Haus Alexandra|mh||||||1lt|zb|o
+Wellnesspension Horndasch - Haus Renate|mh||||||1lp|zb|o
+Familienbauernhof Wüst|ap|3||6|86736||1e4|1b6|mo
+Ferienwohnungen zum Alten Bahnhof|ap|||Bergstraße 2|86736||1m6|ye|mo

@@ -1,0 +1,224 @@
+@de_bodenmais|47.3|7.0|de|Bodenmais
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Tannenhof|h||14|Jahnstraße 6|94249||dly|1b30|o
+Hotel Waldblick|ch||2|Mais 14|94249||131o|1agv|o
+Aktiv- und Wohlfühlhotel Hammerhof|h|||Kothinghammer 1|94249|||||1
+Annie´s Bergwelt|pe|||Unterlohwies 1 D + 4 A|94249|||||1
+Appart-Hotel Wildererstuben|h|||Bahnhofstraße 43-45|94249||dnh|1b32||1
+Arber-Hotel am Rothbach|h|||Miesleuthenweg 10|94249|||||1
+BERGlässig|h|4||Kötztinger Straße 34|94249||dnw|1b0t|o
+BERGlässig Hotel Bodenmais|h|||Kötztinger Straße 34|94249|||||1
+Bauernhaus|mh||||||dh6|1axv|o
+Bio Sportpension|h|||Bauernanger 1|94249||dn2|1b1d|o
+Bodenmaiser Hof|h||||||dns|1b3c|o
+Das Kronberg|h|||Kronbergweg 4|94249||dlm|1b2n||1
+Das Kronberg - Adults only Hotel|h|||Kronbergweg 4|94249|||||1
+Dolce Vita|h|||Hölzlweg 10|94249||dmk|1b4g|o
+Drei Tannen|pe|||Tannenweg 6|94249|||||1
+Erlebnisbauernhof Sternhof|pe|||Mais 2 a|94249|||||1
+Ferien- und Aktiv-Hotel zum Arber|h|||Rechenstraße 32|94249||dnu|1b4z|o
+Gasthaus Pension Sternknöckel|pe|||Waid 4|94249|||||1
+Gasthof Adam Bräu|h||||||dnk|1b37|o
+Gasthof-Pension Zum Rechen|pe|||Rechenstraße 7 u. 11|94249|||||1
+Gästeh.Hutterer|pe|||Regenerstr. 29|94249|||||1
+Gästehaus Anne|h||||||dmt|1b37|o
+Gästehaus Deml|mh|||Hölzlweg 7|94249||dms|1b4a|o
+Gästehaus Dietl|pe|||Ambrosweg 13|94249|||||1
+Gästehaus Iris (Nichtraucherhaus)|pe|||Bergmeister-Stölzl-Straße 3|94249|||||1
+Gästehaus Vogl|pe|||Mais 4|94249|||||1
+Gästehaus Wölfl|pe|||Jahnstraße 35|94249|||||1
+Haus Arberbrunnen|mh|||Scherau 3a|94249||dp3|1b4g|o
+Haus Leutner|pe|3||Am Wiesengrund 8|94249||dmt|1b14||1
+Haus Talblick|pe|||Klause 35|94249|||||1
+Haus Vierjahreszeiten|pe|||Silberberg 8|94249||2wa|1689||1
+Hotel Bayerischer Hof|h|||Bahnhofstraße 29|94249||dn3|1b39||1
+Hotel Berghof|h|||Lärchenweg 34|94249||dnj|1b6c|o
+Hotel Bergknappenhof|h|4||Silberbergstr. 8 - 10|94249||dlz|1b3u||1
+Hotel Böhmhof|h|||Böhmhof 1|94249||diy|1b5k|o
+Hotel Christinenhof|h|||Rißlochweg 28|94249||dok|1b3w||1
+Hotel Der Fenzlhof|h|||Rechenstr. 8 und 9|94249|||||1
+Hotel Hammerhof|h|||Kothinghammer 1|94249||dm6|1av1|o
+Hotel Hofbräuhaus|h||||||dmn|1b2f|o
+Hotel Neue Post|h|||Kötztinger Straße 25|94249||dnd|1b1g|o
+Hotel Riederin|h|||Riederin 1|94249||dke|1b15|o
+Hotel Sonnleitn|h|||Rißlochweg 39|94249|||||1
+Hotel Waldhaus|h||||||dpn|1b50|o
+Hotel-Pension Anke|h|||Berggasse 21|94249|||||1
+Hubertus|h|3||Amselweg 2|94249||dnw|1b1l|o
+Komfort-& Wellnesspension Rehwinkel|pe|||Buchenweg 6|94249|||||1
+Königshof|h||||||doj|1b0z|o
+Landhaus Koller|pe|||Amselweg 5|94249|||||1
+Landhaus Meine Auszeit (Bodenmais)|pe|||Buchenweg 12|94249|||||1
+Montara Suites Bodenmais|pe|||Rechenstr. 38|94249|||||1
+Mooshof|h|4||Mooshof 7|94249||dp4|1awp||1
+Natura Hotel Bodenmais|h|||Scharebenstr. 31|94249||dol|1b0b||1
+Pension Arberblick|mh|||Kötztinger Straße 14|94249||dn7|1b20|o
+Pension Bayerwald|pe|||Lehmgrubenweg 14|94249|||||1
+Pension Ferienhaus Brem|pe|||Silberberg 18|94249|||||1
+Pension Peter Hof|mh|||Teisnacher Straße 18|94249||dmr|1b1h|o
+Pension Rehwinkel|mh|||Buchenweg 6|94249||dnt|1b4b|o
+Pension Talblick|mh|||Klause 35|94249||dp2|1b13|o
+Pension zur Klause|pe|||Klause 1a|94249||doi|1b15||1
+Pension/Ferienwohnung Gästehaus Stern|pe|||Bergmeister-Stölzl-Str. 12|94249|||||1
+Peterhof|pe|||Teisnacherstraße 18|94249|||||1
+Rothbacher Hof|h|3||Miesleuthenweg 10|94249||dlx|1b2o|o
+Schuasterhof|pe|||Teisnacher Straße 40|94249|||||1
+Seidel|mh|||Rechensöldenweg 7|94249||doh|1b31|o
+Seminaris Sunday SeeHotel Potsdam|h||||||1334|1adm|o
+Sonnenfels|mh|||Klause 18|94249||dp5|1b0m|o
+Vier Jahreszeiten|mh|||Silberberg 8|94249||dlh|1b60|o
+Villa Montara|mh|||Rechenstraße 38|94249||do7|1b4n|o
+Wander- u. Aktivhotel Adam-Bräu|h|||Bahnhofstr. 53|94249|||||1
+Wander- und Aktivhotel Adam Bräu|h|||Bahnhofstraße 49-53|94249|||||1
+Wellness- u.Vitalhotel Böhmhof|h|||Böhmhof 1|94249|||||1
+Wellness- und Wohlfühlhotel Waldeck|h|||Arberseestraße 37-39|94249|||||1
+Wellnesshotel Hofbräuhaus|h|||Marktplatz 5|94249|||||1
+Wilderer-Stuben|mh|||Bahnhofstraße 43|94249||dnf|1b3b|o
+Winterfeld Guest House Bodenmais|h|||Ambrosweg 14|94249|||||1
+Landhaus Margarita|ap||5|Silberbergstraße 38|94249||dlq|1b5j|mo
+Ferienhaus Terracotta|ch||3||||pis|xw9|mo
+Altes Forsthaus|ap|||Walzenstraße 7|94249||di8|1b6p|mo
+Am Glasgarten - Gästehaus Rainer|ap|||Dirnauweg 3|94249||||m|1
+Am Schmuggerbühl|ap|||Amselweg 3|94249||||m|1
+Appartement touristique (nom non renseigné)|ap||||||dms|1b45|mo
+Appartement touristique (nom non renseigné)|ap||||||di9|1b6v|mo
+Arberflimmern|ap|||Berggasse 9 b|94249||||m|1
+Atelierhaus Ida Segl|ch||||||dh2|1axs|mo
+BIO Appartement Resort|ap|||Waldglashüttenstr. 1|94249||||m|1
+Bodenmaiser Herz-Hoamad|ap|||Miesleuthenweg 38|94249||||m|1
+Camping Resort Bodenmais|cp|||Regener Straße 45|94249||dk5|1b46|m|1
+Chalet (nom non renseigné)|ch||||||dhb|1axd|mo
+Dahoam am Silberberg|ap|||Silbergstraße 40|94249||||m|1
+FW Paradies unterm Arber IV|ap|||Rechensöldenweg 29|94249||||m|1
+Familienferienhaus Rossberger|ap|||Hölzlweg 5 b|94249||||m|1
+Ferienhaus Am Kurpark|ap|||Finkenweg 3|94249||||m|1
+Ferienhaus Bergwald|ap|||Klause 31|94249||doz|1b1d|m|1
+Ferienhaus Brigitte|ap|||Pfarrer-Schedlbauer-Str. 26b|94249||cmq|1eqs|m|1
+Ferienhaus Felgenhauer|ap|||Miesleuthenweg 58|94249||||m|1
+Ferienhaus Gabi|ap|||Bergmeister-Stölzl-Straße 6 a|94249||||m|1
+Ferienhaus Isolde|ap|||Ambrosweg 15|94249||||m|1
+Ferienhaus Leutner|ap|||Miesleuthenweg 30|94249||||m|1
+Ferienhaus Saller|ap|||Miesleuthen 3|94249||||m|1
+Ferienhaus Siebenschläfer|ap|||Dirnauweg 9|94249||e14|ucv|m|1
+Ferienwohnung Abendrot|ap|||Berggasse 11 a|94249||piy|xwo|m|1
+Ferienwohnung Am Bad|ap|||Rißlochweg 9|94249||||m|1
+Ferienwohnung Am Blumengarten|ap|||Berggasse 5|94249||||m|1
+Ferienwohnung Am Hüttenweg|ap|||Hüttenweg 9-11|94249||||m|1
+Ferienwohnung Am Panoramaweg|ap|||Rechenstraße 24 b|94249||||m|1
+Ferienwohnung Am Sonnenhang|ap|||Am Sonnenhang 1|94249||||m|1
+Ferienwohnung Am Zechenhaus|ap|||Silberberg 9|94249||||m|1
+Ferienwohnung Amselhof am Kurpark|ap|||Finkenweg 8|94249||||m|1
+Ferienwohnung Andrea|ap|||Regener Str. 18|94249||||m|1
+Ferienwohnung Arberhirte|ap|||Silberbergstraße 3|94249||||m|1
+Ferienwohnung Auf der Kohlstatt|ap|||Silberberg 2 b|94249||||m|1
+Ferienwohnung Bauer-Power|ap|||Finkenweg 7|94249||||m|1
+Ferienwohnung Ebner|ap|||Arberseestr. 47|94249||||m|1
+Ferienwohnung Ellerbeck|ap|||Arberseestraße 26|94249||||m|1
+Ferienwohnung Gampe|ap|||Ambrosweg 3 a|94249||||m|1
+Ferienwohnung Göstl (Nichtraucher)|ap|||Amselweg 11|94249||||m|1
+Ferienwohnung Hirtreiter|ap|||Lärchenweg 30|94249||||m|1
+Ferienwohnung Hitzenbichler|ap|||Lärchenweg 21 a|94249||||m|1
+Ferienwohnung Holzer Helga|ap|||Scherau 5 a|94249||||m|1
+Ferienwohnung Josefine|ap|||Finkenweg 5|94249||||m|1
+Ferienwohnung KUCHL Restaurant|ap|||Bahnhofstr. 31|94249||||m|1
+Ferienwohnung Koning|ap|||Dirnauweg 15|94249||||m|1
+Ferienwohnung Kottulinsky|ap|||Am Sonnenhang 20|94249||||m|1
+Ferienwohnung Landhaus Andreas|ap|||Bergmeister-Stölzl-Str. 11|94249||||m|1
+Ferienwohnung Landhaus Florian|ap|||Hüttenweg 4b|94249||||m|1
+Ferienwohnung Landhaus Korte|ap||||||doi|1b4v|mo
+Ferienwohnung Laura|ap|||Unterlohwies 17 C|94249||||m|1
+Ferienwohnung Michael Vogl|ap|||Mais-Sternpoint 24|94249||||m|1
+Ferienwohnung Neumaier|ap|||Scharebenstr. 11|94249||||m|1
+Ferienwohnung Olga|ap|||Am Lehen 10|94249||||m|1
+Ferienwohnung Piatka Andres|ap|||Pfarrer-Schedlbauer-Str. 28|94249||||m|1
+Ferienwohnung Pollakowski|ap|||Unterlohwies 1|94249||||m|1
+Ferienwohnung Ronsberger K.|ap|||Mais 22|94249||||m|1
+Ferienwohnung Silberberg (Piatka)|ap|||Pfarrer-Schedlbauer-Str.28|94249||||m|1
+Ferienwohnung Silbereisen|ap|||KötztingerStraße 24|94249||||m|1
+Ferienwohnung Sonja|ap|||Dirnauweg 11|94249||1i9|wug|m|1
+Ferienwohnung Thomas Pledl|ap|||Drosselweg 8|94249||||m|1
+Ferienwohnung Vogl|ap||||||dpq|1atj|mo
+Ferienwohnung Wölfl Christian|ap|||Teisnacher Str. 7|94249||||m|1
+Ferienwohnung Zech|ap|||Miesleuthen 4|94249||||m|1
+Ferienwohnung Zum Markt|ap|||Hadergasse 14|94249||||m|1
+Ferienwohnungen Am Silberberg|ap|||Silberberg 8|94249||||m|1
+Ferienwohnungen Ambrosius|ap|||Ambrosweg 7|94249||||m|1
+Ferienwohnungen Barbara|ap|||Lehmgrubenweg 32|94249||||m|1
+Ferienwohnungen Bernhard Fritz|ap|||Kronbergweg 15|94249||||m|1
+Ferienwohnungen Carolin|ap|||Sternpoint 32|94249||||m|1
+Ferienwohnungen Christa|ap|||Drosselweg 8|94249||||m|1
+Ferienwohnungen Edeltraud|ap|||Rechenstraße 46|94249||||m|1
+Ferienwohnungen Geiger|ap|||Waldweg 5|94249||||m|1
+Ferienwohnungen Gstöttner|ap|||Dirnauweg 20|94249||||m|1
+Ferienwohnungen Haus Carola|ap|||Pfarrer-Schedlbauer-Str. 20|94249||||m|1
+Ferienwohnungen Haus Elisabeth|ap|||Hadergasse 15|94249||||m|1
+Ferienwohnungen Haus Irene|ap|||Tannenweg 4|94249||||m|1
+Ferienwohnungen Hittenpichl|ap|||Silberbergstr. 27 + 30|94249||||m|1
+Ferienwohnungen Jonuscheit|ap|||Lärchenweg 32|94249||||m|1
+Ferienwohnungen Kirchberger|ap|||Rechenstraße 24b|94249||dnl|1b4g|mo
+Ferienwohnungen Kirchberger|ap|||Bahnhofstraße 39|94249||dnb|1b38|mo
+Ferienwohnungen Koller|ap|||Lehmgrubenweg 25|94249||||m|1
+Ferienwohnungen Koller M.u.P.|ap|||Ambrosweg 29|94249||||m|1
+Ferienwohnungen Kollmeier|ap|||Miesleuthenweg 12|94249||||m|1
+Ferienwohnungen Krause-Ertl|ap|||Pfarrer-Schedlbauer-Str. 17|94249||||m|1
+Ferienwohnungen Kuchler|ap|||Jahnstraße 31|94249||||m|1
+Ferienwohnungen Kummrow|ap|||Dirnauweg 22|94249||||m|1
+Ferienwohnungen Köppl|ap|||Bergmeister-Stölzl-Str. 7|94249||||m|1
+Ferienwohnungen Maurer|ap|||Mühlgasse 6|94249||||m|1
+Ferienwohnungen Muhr|ap|||Am Sonnenhang 4|94249||||m|1
+Ferienwohnungen Panorama|ap|||Drosselweg 3|94249||||m|1
+Ferienwohnungen Paradies u. Arber (Peter)|ap|||Rechensöldenweg 29|94249||||m|1
+Ferienwohnungen Pfeffer|ap|||Sternpoint 16|94249||||m|1
+Ferienwohnungen R. Gstöttner|ap|||Rißlochweg 1|94249||||m|1
+Ferienwohnungen Rossberger|ap||||||dmn|1b3s|mo
+Ferienwohnungen Schiltenstein|ap|||Unterlohwies 3 B|94249||||m|1
+Ferienwohnungen Schönblick u. Dorfblick|ap|||Drosselweg 9|94249||||m|1
+Ferienwohnungen Sonneneckerl|ap|||Am Sonnenhang 9|94249||||m|1
+Ferienwohnungen Sonnenwinkel|x|||Unterlohwies 22|94249||253|ruq|m|1
+Ferienwohnungen Stadler|ap|||Silberbergstraße 36|94249||||m|1
+Ferienwohnungen Sunnwies|ap|||Hüttenweg 4 A|94249||dlj|1b4g|m|1
+Ferienwohnungen Walter Fenzl|ap|||Rechenstraße 9|94249||||m|1
+Ferienwohnungen Weiherwiesel|ap|||Miesleuthenweg 22|94249||||m|1
+Ferienwohnungen Wirth|ap|||Am Sand 3|94249||||m|1
+Ferienwohnungen Wölfl|ap|||Ambrosweg 30|94249||||m|1
+Ferienwohnungen Wölfl Gusti|ap|||Lärchenweg 32 A|94249||||m|1
+Ferienwohnungen am Rechensölden|ap|||Rechensöldenweg 15|94249||||m|1
+Ferienwohnungen am Weberfeld|ap|||Weberfeld 6|94249||||m|1
+Gusti`s Ferienhaus|ap|||Rißlochweg 50d|94249||||m|1
+GutsAlm Harlachberg|ap|||Harlachberg 1 und 2|94249||||m|1
+Gästehaus Biggi|ap|||Regener Str. 24|94249||dla|1b3u|m|1
+Gästehaus Helga|ap|||Lärchenweg 31|94249||dnn|1b5r|m|1
+Haus Andreas|ap|||Jahnstraße 21|94249||ly4|1a6|m|1
+Haus Anna|ap|||Pfarrer-Schedlbauer-Straße 24|94249||||m|1
+Haus Arberblick (Früchtl)|ap|||Lehmgrubenweg 40|94249||||m|1
+Haus Arberbrunnen/Waldesperle|ap|||Scherau 3 a|94249||||m|1
+Haus Christof|ap|||Auf der Kohlstatt 1|94249||||m|1
+Haus Drei Birken|ap|||Unterlohwies 12|94249||||m|1
+Haus Irene|ap|||Tannenweg 4|94249||dnv|1b4k|mo
+Haus Karola|ap|||Regener Str. 31|94249||||m|1
+Haus Magdalena|ap|||Unterlohwies 4|94249||||m|1
+Haus Roman|ap|||Am Wiesengrund 16|94249||||m|1
+Haus Seidl|ap|||Rechensöldenweg 7|94249||||m|1
+Haus Waldesperle|ap|||Scherau 3|94249||dp0|1b4g|mo
+Hittenpichl|ap|||Silberbergstraße 27|94249||dlq|1b4o|mo
+Kollmaier Otto|ap|||Regener Str. 24a|94249||||m|1
+Kronbergblick|ap|||Pfarrer-Schedlbauer-Str. 28a|94249||||m|1
+Landhaus Freiblick|ap|||Amselweg 12|94249||||m|1
+Landhaus Korte (nur Erwachsene)|ap|||Waldweg 2|94249||||m|1
+Landhaus Mariele|ap|||Ambrosweg 4|94249||dlj|1b4o|m|1
+Landhaus Wolf|ap|||Rechenstr. 14|94249||||m|1
+Landhaus Zum Hirten|ap|||Waldglashüttenstr. 3|94249||||m|1
+Landhaus zur Loipe|ap|||Hirtenweg 16|94249||dn8|1b0x|mo
+Lederer Chalets|ap||||||dng|1b47|mo
+Pension Anna|ap|||Hölzlweg 9|94249||dmp|1b4d|m|1
+Pension Haus Marianne|ap|||Bahnhofstraße 34|94249||||m|1
+Pension Haus Sonnenfels|ap|||Klause 18|94249||8mu|hev|m|1
+Pension Melanie|ap|||Ambrosweg 11|94249||q2r|u6r|m|1
+Pension Weigert|ap|||Silberberg 13|94249||dlf|1b64|m|1
+Pension auf der Wies|ap|||Regener Straße 29-31|94249||dl1|1b40|mo
+Reisemobil-Stellplatz in Bodenmais|cp|||Kötztinger Straße|94249||||m|1
+Schmuckstück|ap|||Bahnhofstraße 57|94249||||m|1
+Villa Relax - Ferienwohnungen & Hallenbad & Relaxgarten|ap|||Buchenweg 10|94249||||m|1
+Wellness-Ferienwohnungen Rossberger|ap|||Dirnauweg 6 - 8|94249||||m|1
+Wiesnschlafhäusl|ch||||||dhb|1axh|mo
+Wohlfühl-Ferienwohnungen Kirchberger|ap|||Bahnhofstraße 39|94249||||m|1

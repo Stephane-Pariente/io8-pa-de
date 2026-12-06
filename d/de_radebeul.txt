@@ -1,0 +1,47 @@
+@de_radebeul|50.9|13.4|de|Radebeul
+Goldener Anker|h||60|Altkötzschenbroda 61|01445||1kw|1ri|o
+Jugendherberge Dresden-Radebeul|ah|2|23|Weintraubenstraße 12|01445||1kk|1zf|o
+Good Stay|h||15|Kötzschenbroder Straße 185|01139||1h6|23w|o
+Ott|mh||9|Altkötzschenbroda 38|01445||1ks|1t3|o
+Ferienobjekt beim Steinmetzen|mh|||Am Gottesacker 2|01445||1kt|1u9|o
+Friesenhof|mh|||Altlindenau 16|01445||1qy|1sx|o
+Gästehaus Hoflößnitz|mh|||Lößnitzgrundstraße 19|01445||1ml|20o|o
+Haus Steinbach|mh|||Bennostraße 41|01445||1m1|240|o
+Hotel Villa Elbling|h|||Meißner Straße 326|||1n0|1p9|o
+Kaden|mh|||Dresdner Straße 20|01445||1ii|25j|o
+Landhotel Gut Wildberg|h||||||1kd|1do|o
+Lößnitzer Hof|mh|||Meißner Straße 202|01445||1ld|1wa|o
+Pension An der Jungen Heide|mh|||Einsteinstraße 28|01445||1k4|294|o
+Pension Birgit Oehmichen|mh|||Meißner Straße 309|01445||1m9|1ql|o
+Pension Britta|mh|||Buchholzweg 15|01445||1q1|1vg|o
+Pension Katrin|mh|||Meißner Straße 463|01445||1op|1jy|o
+Pension Lehmann|mh|||Meißner Straße 315|01445||1mg|1qb|o
+Pension Nippgen|mh|||Rietzschkegrund 23|01445||1ro|1n0|o
+Pension Radebeul|mh|||Kötitzer Straße 108b|01445||1mp|1io|o
+Pension Schallon|mh||||||1k9|241|o
+Pension Trauschke|mh|||Eduard-Bilz-Straße 18|01445||1ka|25d|o
+Pension am Elberadweg|mh|||Kötzschenbrodaer Straße 127|01445||1jo|1wd|o
+Radisson Blu Park Hotel & Conference Centre|h|4||Nizzastraße 55|01445||1l4|242|o
+Radler Pension|mh|||Gradsteg 1|01445||1ky|1sp|o
+Restaurant und Pension "Zur Welle" am Bilzbad|mh|||Meiereiweg 108|01445||1q1|1x2|o
+Villa Constantia|h|||Karl-Marx-Straße 8|01445||1k4|27j|o
+Villa Sorgenfrei|h|||Augustusweg 48|01445||1lz|24e|o
+West|h|||Nach der Schiffsmühle 2|01445||1pe|1he|o
+Zimmervermietung Freudenthal|mh|1||Maxim-Gorki-Straße 4|01445||1ks|24a|o
+Zu den Linden|mh|||Meißner Straße 64|01445||1js|27e|o
+Zum Pfeiffer|h|||Pfeifferweg 51|01445||1od|1zn|o
+Zur Guten Quelle|mh||||||1in|1zn|o
+Ferienwohnung Gertler|ap||2|Fürstenhainer Straße 4|01445||1ko|1ts|mo
+Alte Apotheke|ap|||Altkötzschenbroda 48|01445||1kt|1sb|mo
+Appartement touristique (nom non renseigné)|ap|||Meißner Straße 322|01445||1my|1ph|mo
+Appartement touristique (nom non renseigné)|ap|||Altnaundorf 6|01445||1ml|1l2|mo
+Ferienhaus Im Paradies|ch|||Paradiesstraße 48|01445||1mt|1zh|mo
+Ferienwohnung Flohr|ap||||||1ki|266|mo
+Ferienwohnung Harazim|ap|||Hauptstraße 33|01445||1ke|264|mo
+Retzschgut|ap|||Weinbergstraße 20|01445||1mj|225|mo
+Sonnenhof|ap|||Altkötzschenbroda 26|01445||1kx|1sj|mo
+Villa Frederick|ap||||01445||1ml|1kt|mo
+Villa Maibeere|ap||||01445||1mm|1kt|mo
+WEINbauer etc|ap|||Altkötzschenbroda 46|01445||1ks|1sj|mo
+Weidlich|ap|||August-Kaden-Straße 29|01445||1qa|1vj|mo
+Zum Böhmischen Bürgergarten|ap|||Kötitzer Straße 2|01445||1l0|1qv|mo

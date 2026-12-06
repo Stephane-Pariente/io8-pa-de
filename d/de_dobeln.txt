@@ -1,0 +1,10 @@
+@de_dobeln|51.0|12.9|de|Döbeln
+Natur-und Freizeitzentrum Töpelwinkel|ah||18|Töpelwinkel 22|04720||xl|xg|o
+Döbelner Hof|h|||Bäckerstraße 8|04720||xt|1p5|o
+Gasthof & Pension Strammer Leutnant|mh|||Theodor-Kunzemann-Straße 8|04720||x4|1mq|o
+Hotel Bavaria|h|||Marktstraße 3|04720||xz|1ps|o
+Hotel Masten|h|||Harthaer Straße 20|04720||yq|1b2|o
+Kanuheim auf der Bischofswiese|mh|||Bischofswiese 1|04720||10w|140|o
+Pension 3 Eichen|mh||||||zx|1bm|o
+Pension Forsthaus|mh|||Siedlung Roßweiner Straße 35|04720||sp|1sa|o
+Weiße Taube|h|3||Eisenbahnstraße 1|04720||zm|1il|o

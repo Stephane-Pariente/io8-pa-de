@@ -1,0 +1,5 @@
+@de_uttenweiler|48.0|9.4|de|Uttenweiler
+Gasthaus Schönblick|mh|||Zum Bussen 24|88524||18g|17c|o
+Gasthof zum Eck|mh||||||1ar|xp|o
+Landgasthof Sonne|mh||||||1ar|y2|o
+Chalet (nom non renseigné)|ch||||||14h|1wu|mo

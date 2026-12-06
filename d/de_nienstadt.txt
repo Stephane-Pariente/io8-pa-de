@@ -1,0 +1,4 @@
+@de_nienstadt|52.1|9.0|de|Nienstädt
+Berghotel Sülbeck|h|||Bergstraße 4|31688||1gk|174|o
+Sülbecker Krug|h|||Mindener Straße 6|31688||1gi|165|o
+Hof Gottschalk|ap||||||1k3|11k|mo

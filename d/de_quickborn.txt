@@ -1,0 +1,12 @@
+@de_quickborn|53.6|9.1|de|Quickborn
+Hotel Quickborner Hof|h||187|Kieler Straße 91|25451||10k|64v|o
+Bed and Breakfast Quickborn|mh|||Rader Straße 1|25712||36h|wj|o
+BoardingHouse Quickborn|mo|||Justus-von-Liebig-Ring 7|||110|68d|o
+Hamburger Hof|h||||||yj|68r|o
+Hotel Landhaus Saggau|h||||||194|6fy|o
+Hotel Quickborn|h|||Auf dem Halenberg 6|25451||13f|6ie|o
+Hotel-Restaurant Seegarten (geschlossen)|h|||Harksheider Weg 258|25451||yi|6g9|o
+Kramer's Gasthof|h||||||17s|6bv|o
+Rosa-Scholl-Haus|ah||||||vx|69m|o
+ibis budget Hamburg Quickborn|h|||Pascalkehre 10|25451||148|6io|o
+Apartment Quartier 55|ap|||Friedrichsgaber Straße 55|25451||14x|6hl|mo

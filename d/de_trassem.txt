@@ -1,0 +1,4 @@
+@de_trassem|49.4|6.4|de|Trassem
+Haus Jochem|h|||Brückenstraße 2a|||1eh|zw|o
+Schau ins Land|h||||||1c8|z3|o
+St. Erasmus|h|||Kirchstraße 6a|54441||1ci|yb|o

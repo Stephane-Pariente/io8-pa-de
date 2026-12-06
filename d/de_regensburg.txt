@@ -1,0 +1,111 @@
+@de_regensburg|48.8|11.9|de|Regensburg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Premier Inn Regensburg City Centre Hotel|h||169|Johanna-Kinkel-Straße 7|93049||1n0|1c7|o
+Leonardo Smart Hotel Regensburg|h||144|Friedrich-Niedermayer-Straße 1|93049||1n5|1fx|o
+Hampton by Hilton Regensburg|h||131|Johanna-Dachs-Straße 10|93055||1ok|1oh|o
+Ibis Styles Regensburg|h||125|Bamberger Straße 28|93059||1rl|1eo|o
+ibis Regensburg City|h|2|114|Furtmayrstraße 1|93053||1mh|1k8|o
+Altstadthotel Arch|h|4|93|Haidplatz 2-4|93047||1oz|1hp|o
+tB&B Hotel|h||73|Junkersstraße 1|93055||1iq|1x7|o
+Hotel Central Regensburg CityCentre|h|3|70|Margaretenstraße 18|93047||1n3|1h9|o
+Hotel zum Ritter St. Georg|h|3|61|Karl-Stieler-Straße 8|93051||1iv|1d4|o
+Jugendherberge Regensburg|ah||44|Wöhrdstraße 60|93059||1pf|1me|o
+St. Georg - business hotel|h||30|Karl-Stieler-Straße 9|93051||1iy|1d4|o
+Luis Stadl|h||18|Wöhrdstraße 33|93059||1po|1l9|o
+Schloss Weichs|mh||13|Weichser Schloßgasse 11a|93059||1q1|1o3|o
+AltstadtQuartier Hotel Münchner Hof|h|||Tändlergasse 9|93047|||||1
+Altstadthotel Am Pach|h|||Untere Bachgasse 9|93047||1ov|1i6|o
+Atrium im Park Hotel|h|||Im Gewerbepark D90|93059||1s7|1rg|o
+B&B Hotel Regensburg-City|h|||Landshuter Straße 111|93053|||||1
+Best Western Premier|h|||Ziegetsdorfer Straße 111|93051||1m8|17r|o
+Bischofshof|h|||Krauterermarkt 3|93047||1p5|1iz|o
+Bischofshof Braustuben|h|||Dechbettenerstraße 50|93049||1nm|1d3||1
+Bohemian|h|||Gesandtenstraße 12|93047||1oq|1hc|o
+Das Götzfried - Kultur und SPA Hotel|h|||Wutzlhofen 1|93057|||||1
+Dechbettener Hof|h|||Dechbetten 11|93051||1lr|18f|o
+Elements|h||||||1ox|1jl|o
+Eurostars Park Hotel Maximilian|h|4||Maximilianstraße 28|93047||1nr|1jg|o
+Gasthof Parzefall|mh|||Obertraublinger Straße 54|93055||1g7|1uw|o
+Goldener Kranich|mh||||||1pe|1h2|o
+Goldenes Kreuz|h||||||1p2|1hg|o
+Green Spirit Hotel|h|||Frankenstraße 9e|93059||1rc|1i8||1
+Gästehaus 33|h||||||1o6|1np|o
+Gästehaus Bavaria|h|3||Belgrader Straße 2|93055||1ne|1st|o
+Gästehaus der Katholischen Akademie|pe|||Ostengasse 27|93047|||||1
+HERZOGSHOF – Boutique-Hotel am Dom|h|||Domplatz 3|93047|||||1
+Hansa Apart-Hotel Regensburg|h|||Friedenstraße 7|93051||1mb|1h2|o
+Haus Zion|mh|||Weingartenstraße 6|93053||1f2|1kx|o
+Herzogshof|h|4||Domplatz 3|93047||1os|1jf|o
+Hostel am Ostentor|ah||||||1ov|1kl|o
+Hotel Amy|h|||Donaustaufer Straße 70|93059||1rq|1nb|o
+Hotel Bischofshof am Dom|h|||Krauterermarkt 3|93047|||||1
+Hotel DOCK 1|h|||Alte Straubinger Straße 7|93055|||||1
+Hotel DOCK1|h|||Alte Straubinger Straße 7|93055||1np|1qe|o
+Hotel Das Regensburg|h|||Jesuitenplatz 1|93047||1k2|1r2||1
+Hotel David|h|||Goldene-Bärenstraße 7|93047||1pf|1ij||1
+Hotel Gasthaus Alter Schlachthof|pe|||Am alten Schlachthof 9|93055|||||1
+Hotel Goliath am Dom|h|4||Goliathstraße 10|93047||1p7|1iq||1
+Hotel Haslbach|h|3||Pilsen-Allee 265-271|93057||1zt|1th|o
+Hotel INCLUDiO|h|4||Hermann-Höcherl-Straße 2|93055||1ff|1wf||1
+Hotel Jakob|h|||Jakobstraße 14|93047||1ot|1g1|o
+Hotel Jakob Regensburg|h|||Jakobstraße 14|93047|||||1
+Hotel Luis|h|||Landshuter Straße 24|93047||1ng|1lm|o
+Hotel Lux|h|||Stadtamhof 24|93059||1qr|1iv||1
+Hotel Orphée - Künstlerhaus Andreasstadel|h|||Andreasstraße 26|93059||1qb|1jl|o
+Hotel Orphée Großes Haus|h|||Wahlenstr. 1|93047||1oy|1i4||1
+Hotel Platin|h|||Donaustaufer Straße 224|93055||1ro|1tk|o
+Hotel Rosi|h|3||Fröhliche-Türken-Straße 11|93047||1nv|1j1|o
+Hotel St. Georg|h|3||Karl-Stieler-Straße 8|93051|||||1
+Hotel Weidenhof|h|||Maximilianstraße 23|93047||1nz|1jp||1
+Hotel Wiendl|h|||Universitätsstraße 9|93053||1ly|1hn|o
+Hotel am Peterstor|mh|3||Fröhliche-Türken-Straße 12|93047||1nx|1iz|o
+Hotel zum Blauen Krebs|h|||Krebsgasse 6|93047||1ox|1hf|o
+Hotel-Pension Hottentotten Inn|h|||Auweg 1a|93055||1o6|1pv|o
+Hotel-Restaurant Götzfried|h|4||Wutzlhofen 1|93057||1x6|1pt|o
+Hotel-Restaurant Held|h|4||Irl 11|93055||1kl|229|o
+Ibis Regensburg Zentrum|h|||Weißenburgstraße 30|93055||1nb|1m9|o
+Jugendfreizeitstätte Haslbach|ah|||Brunnholzweg 25|93057||21n|1q8|o
+Kaiserhof|h|3||Kramgasse 10-12|93047||1p0|1ip|o
+Katharinenhof|mh|||Prüfeninger Straße 83|93049||1ns|1a0|o
+Kolping Hotel|h|||Adolph-Kolping-Straße 1|93047||1oy|1k5|o
+Kultur/Jugendherberge Regensburg|ah|||Wöhrdstr. 60|93059|||||1
+Little 7 Boutique Hotel|h|||Sankt-Georgen-Platz 8|93047||1p6|1jx|o
+Münchner Hof|h|||Tändlergasse 9|93047||1ow|1ii|o
+Novotel|h|||Landshuter Straße 27|93055||1n8|1m7|o
+Ostello|h|||Schäffnerstraße 20|93047||1o1|1jb|o
+PLAZA INN Regensburg|h|4||Grunewaldstr. 16|93053||1iw|1s4||1
+Pension Holzgarten|mh||||||1qp|1n1|o
+Rote 19|h|||Obermünsterstraße 19|93047||1o2|1iv|o
+Roter Hahn|h|||Rote-Hahnen-Gasse 10|93047||1os|1hq|o
+Sorat Insel-Hotel Regensburg|h|||Müllerstraße 7|93059||1pw|1i5|o
+Spitalgarten|h|||Sankt-Katharinen-Platz 1|93059||1q8|1if|o
+Stadthotel Bernstein|h|3||Hildegard-von-Bingen-Straße 6|93053||1lb|1pd|o
+Stadthotel Regensburg|h|||Gutenbergstraße 17|93051|||||1
+Testhaus COS.|h|||Im Gewerbepark D80|93059|||||1
+ZAR Hotel Vitalis|h||||||1ko|1a8|o
+elaya hotel regensburg city center|h|||Maximilianstraße 22|93047||1o0|1jl|o
+piano nobile|mh|||Rehgäßchen 1|93047||1pj|1gt|o
+the niu Sparrow|h|||Kirchmeierstraße 8|93051||1mh|1fm|o
+Altstadtinsel Schwanenplatz|ap|||Schwanenplatz 2|93047||||m|1
+Arnulfsplatz Aparts|ap|||Arnulfsplatz 5|93047||1p3|1gk|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1lf|1ql|mo
+Aufhauser Hof|ch|||Erhardigasse 11|93047||1ou|1jx|mo
+Aufhauser Hof Regensburg|ap|||Erhardigasse 11|93047||||m|1
+Domresidenz Apartments|ap||||||1p1|1ii|mo
+Donaupromenade/Brüssing|ap|||Gichtlgasse 2|93047||||m|1
+FeWo Stork|ap|||Alte Straubinger Straße 31|93055||1nm|1r6|mo
+Ferienwohnung Buhl|ap|||Agnes-Miegel-Weg 16|93055||||m|1
+Ferienwohnung Nentwich|ap|||Hafnersteig 7|93051||1lw|1eb|mo
+Ferienwohnung Schäffer|ap|||Bertastraße 7|93049||||m|1
+Ferienwohnung am Herzogspark|ap|||Stahlzwingerweg 31|93047||||m|1
+Ferienwohnungen Babo 6|ap|||Babostraße 6|93055||||m|1
+Ferienwohnungen Ratisbona|ap|||Landshuter Straße 48a|93053||1m7|1n4|mo
+Ferienwohnungen Schmid|ap|||Silberne-Fisch-Gasse 6|93047||||m|1
+Ferienwohnungen Wassergasse|ap|||Wassergasse 11|93059||||m|1
+Ferienwohnungen Wolke|ap|||Speichergasse 1|93047||||m|1
+Fishermen`s Friends Regensburg|ap||||||1px|1hc|mo
+Karmeliten am Dom /Brüssing|ap|||Speichergasse 1|93047||||m|1
+Regensburg-Spatz|ap|||Richard-Wagner-Straße 7|93055||1nu|1ly|mo
+Suite|ap|||Lederergasse 2|93047||1pn|1g6|mo
+Testhaus OBS|ap|||Im Gewerbepark D80|93059||||m|1
+Traumwohnung am Altstadtrand|ap|||Hornstraße 12 b|93053||||m|1

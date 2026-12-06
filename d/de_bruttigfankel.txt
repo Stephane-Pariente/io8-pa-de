@@ -1,0 +1,28 @@
+@de_bruttigfankel|50.0|7.1|de|Bruttig-Fankel
+Hotel Merle|h||21|Moselstraße 21|56814||yx|zx|o
+Gästezimmer Götz|mh||3|Hauptstraße 77|56814||102|10j|o
+Ferienweingut Klein-Götz|mh|||Kirchstraße 15|56814||11f|11n|o
+Ferienweingut Ostermann|mh|||Hauptstraße 8|56814||11p|11s|o
+Ferienweingut Schneiders|mh|||Am Moselufer 7-8|56814||11l|11g|o
+Ferienweingut Thiesen|mh|||Schulstraße 16|56814||zc|103|o
+Gästehaus Andrae|mh|3||Gartenstraße 2|56814||10v|10h|o
+Gästehaus Claudia Schmiedel|mh|||Ahornweg 15|56814||zt|zu|o
+Gästehaus Rübenach|mh|||Ahornweg 6|56814||zu|102|o
+Gästehaus Steuer|mh|||Erlenweg 2|56814||zf|zu|o
+Haus Mühlenruh|mh|||Mühlenbachstraße 26|56814||119|127|o
+Hotel & Restaurant Pfeffermühle|h|||Himpfenstraße 5|56814||111|10u|o
+Hotel Rebstock|h|||Moselstraße 12|56814||yq|zy|o
+Moselpension Bruttig|mh|||Klosterstraße 2|56814||116|10u|o
+Pension / Weingut "Brunnenhof"|mh|||Brunnenstraße 32|56814||z1|10p|o
+Pension Gabi|mh|||Schunk'sche Straße 2|56814||11k|11k|o
+Zum Guten Onkel|h|2||Bergstraße 6|56814||11t|11x|o
+Ferienwohnung Steck|ap||7|Weingartenstraße 6|56814||10x|11e|mo
+Ferienweingut "Haus Götterlay"|ap||3|Im Bungert 7|56814||ze|10d|mo
+Ferienwohnungen der Familie Ernst|ap||2|Im Bungert 21|56814||zs|10h|mo
+Moseltraum|ap||2|Ahornweg 22|56814||zw|zq|mo
+Fachwerkhaus-Bergmeister|ch|||Brunnenstraße 19|56814||yr|107|mo
+Ferienwohnung Jobelius|ap|||Im Bautel 2|56814||z7|109|mo
+Ferienwohnung bei Roland u. Brigitte Kolb|ap|||Ahornweg 28|56814||zq|zp|mo
+Ferienwohnungen Leisch-Kreutz|ap|||Hauptstraße 27|56814||10u|112|mo
+Ferienwohnungen Zabel|ap|||Schulstraße 1|56814||zs|10d|mo
+Ferienwohung Josef Bauer|ap|||Brunnenstraße 33|56814||z3|10o|mo

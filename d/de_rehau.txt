@@ -1,0 +1,8 @@
+@de_rehau|50.1|11.9|de|Rehau
+Fränkischer Hof|h|3|34|Sofienstraße 19|95111||14b|11p|o
+Gasthof Zm Seifert|mh||||||14z|10x|o
+Haus Tannenberg|ah||||||111|ws|o
+Hirschbergheim|ah||||||yt|ul|o
+Hotel Krone|h|||Friedrich-Ebert-Straße 13|95111||14w|111|o
+Auberge de jeunesse (nom non renseigné)|ah||||||112|wo|mo
+Ferienwohnung Müller|ap|||107|95111||1io|1mz|mo

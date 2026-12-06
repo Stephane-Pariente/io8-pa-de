@@ -1,0 +1,21 @@
+@de_norderstedt|53.5|9.8|de|Norderstedt
+Nordport Plaza|h|4|188|Südportal 2|22848||16q|1f1|o
+PLAZA INN Schmöker-Hof|h||122|Oststraße 18|22844||1pt|1qp|o
+Hotel Wilhelm-Busch|h||68|Segeberger Chaussee 45|22850||1ew|1l8|o
+Friesenhof|h||47|Segeberger Chaussee 84a|22850||1ew|1n5|o
+Betreuung in der Notunterkunft|ah|||Langenharmer Weg 132|||1lf|1p1|o
+Frederikspark|h||||||1t2|1gj|o
+Hostel Norderstedt|ah||||||1u6|1ex|o
+Hotel & Restaurant Zur Glashütte|h|||Segeberger Chaussee 309|22851||1ix|1xf|o
+Hotel Garni Maromme ***|h|3||Marommer Straße 58|22850||1h1|1i0|o
+Hotel Hamburg Nord|h||||||1su|1py|o
+Hotel Heuberg|h|||Kahlenkamp 2|22848||1bs|1b0|o
+Hotel Kampe ***|h|3||Marommer Straße 60-62|22850||1h3|1i4|o
+Hotel Stadt Norderstedt|h|3|||||1f9|1t2|o
+Hotel garni zum Kaffeekännchen|h|||Ulzburger Straße 571|22844||1rz|1im|o
+Norderstedter Hof|h|3||Mittelstraße 54|22851||1g2|1u7|o
+Nordic Hotel|h|3||Ulzburger Straße 389|22846||1nh|1jd|o
+PLAZA Premium Parkhotel Norderstedt|h|||Buckhörner Moor 100|22846||1ld|1gm|o
+Reiterhof Ohlenhoff|h|||Ohlenhoff 18|22848||1ck|19x|o
+Rooftop Apartment|ap||4|Oststraße 87|22844||1uz|1p6|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ohechaussee 61|22848||1dl|1hg|mo

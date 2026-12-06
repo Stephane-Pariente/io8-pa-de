@@ -1,0 +1,13 @@
+@de_furstenfeldbruck|48.0|11.0|de|Fürstenfeldbruck
+Fürstenfelder|h|4|99|Mühlanger 5|82256||1c6|1xj|o
+Amper Art Hotel Boardinghouse|h||20|Kurt-Huber-Ring 7|82256||18w|1r2|o
+Brucker Gästehaus|h|||Kapellenstraße 3|82256||1ev|1yi|o
+Hans-Leipelt-Haus|ah||||||10j|14t|o
+Hotel Hartmann an der Amperbrücke|h|||Leonhardsplatz 1|82256||1d3|1z5|o
+Hotel St. Blasius|h|||Kirchstraße 8|||1b2|10n|o
+Hotel Zum Unterwirt|h|||Klosteranger 7|82256||1ga|1pv|o
+Landhotel - Gasthof Drexler|h|||Dorfstraße 4|82256||1e1|1fo|o
+Pucher Hof|h|||Pucher Straße 13|82256||1do|1y6|o
+Pucherhof Gästehaus|h|||Jakob-Groß-Straße 2b|82256||1dt|1y4|o
+Romantik Hotel zur Post|h|4||Hauptstraße 7|82256||1de|1yv|o
+Unique Inn Boardinghouse|h||||||141|1kp|o

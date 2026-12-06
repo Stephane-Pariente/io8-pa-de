@@ -1,0 +1,16 @@
+@de_murnauamstaffelsee|47.5|11.0|de|Murnau am Staffelsee
+Hotel Angerbräu|h||27|Untermarkt 44|82418||1cu|1jt|o
+La Strada|h||6|Seidlstraße 12|82418||1c6|1k8|o
+Alpenhof Murnau|h|||Ramsachstraße 8|82418||1au|1i5|o
+Galerie & Art-Hotel|h||||||1d1|1mm|o
+Griesbräu zu Murnau|h|||Obermarkt 37|82418||1dz|1ju|o
+Gästehaus am Schloss|mh||||||1dd|1k7|o
+Haus Andre|mh||||||1fa|1ia|o
+Haus am Gries|h|||Griesbräustraße 5|82418||1dx|1jj|o
+Klausenhof|h||||||1d9|1jf|o
+Pension Osterbichl|mh|||Am Osterbichl 2|82418||1e3|1nh|o
+Pension Sankt Leonhard|mh|||Leonhardistraße 2|82418||1gb|1pk|o
+Sporerhof|mh||||||1f3|1i9|o
+City Suites Murnau|ap||10|Reschstraße 19|82418||1ec|1j2|mo
+Georgihof|ap||||||1at|1g7|mo
+Gästehaus Angerer|ap||||||1e5|1nk|mo

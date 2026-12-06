@@ -1,0 +1,20 @@
+@de_autres|0|0|de|Allemagne
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienwohnung Bork|pe|||||||||1
+Gasthaus|pe|||||||||1
+Gasthaus Flieger|pe|||||||||1
+Gasthaus Lohmer|pe|||||||||1
+Gasthaus Oberwirt|pe|||||||||1
+Gasthaus Sonne (Hotel garni)|h||||||||o
+Gasthaus Zeitlstadt|pe|||||||||1
+Goldene Krone|h||||||||o
+Gästehaus Fragner|h||||||||o
+Hotel Habichtstein|h||||||||o
+Jugendherberge Tannenlohe|ah|||||||||1
+Kloster Cornberg|h||||||||o
+Landhotel-Reiterhof "Zum Matthiasl"|pe|||||||||1
+Strand-Hotel Dittrich|h||||||||o
+- Kur- & Feriencamping Holmernshof’s Dreiquellenbad|cp||||||||m|1
+Ferienwohnung Deller|ap||||||||m|1
+Haus Annemarie|ap||||||||mo
+art'appart - kempinski plaza|ap||||||||mo

@@ -1,0 +1,5 @@
+@de_salzkotten|51.5|8.4|de|Salzkotten
+Gästehaus Fraune|h|||Westernstraße 15|33154||1lx|1es|o
+Hotel Walz|h|3||Paderborner Straße 21|33154||1ci|1nd|o
+Sälzer-Hof|h|||Am Stadtgraben 28|33154||1b6|1li|o
+Westfälischer Hof|h|||Lange Straße 4|33154||1bm|1kf|o

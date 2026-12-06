@@ -1,0 +1,4 @@
+@de_seelbachbeihamm|50.6|7.5|de|Seelbach bei Hamm
+Haus S.E.E.|mh|||Am Kloster 12|57577||123|1by|o
+Marienthaler Hof|h|||Am Kloster 4|57577||124|1c7|o
+Waldhotel|h||||||11y|1bl|o

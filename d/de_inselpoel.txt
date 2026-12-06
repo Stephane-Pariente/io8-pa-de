@@ -1,0 +1,27 @@
+@de_inselpoel|53.8|11.2|de|Insel Poel
+Stilbruch|mh||5|Gollwitz 15|23999||1ph|267|o
+Andre Plath|mh||||||1gt|1he|o
+Haus Mertinat|mh|||Hinter Wangern 4|23999||1ct|1gh|o
+Inselhotel Poel|h||||||1p6|25q|o
+Pension Seeblick|mh||||||1hd|1df|o
+Traditionshaus Seeblick|h||||||1nl|1rk|o
+Zur Büdnerei|mh|||Weitendorf 5a|23999||1f1|1qf|o
+Zur Seemöwe|h|||Möwenweg 7|23999||1j0|1uw|o
+Inselurlaub Rüsch|ch||2||||1d9|225|mo
+Appartement touristique (nom non renseigné)|ap||1||||1cl|21u|mo
+Bungalow Bruhn|ch||1||||1ch|21r|mo
+Appartement touristique (nom non renseigné)|ap||||||1ey|1q4|mo
+Chalet (nom non renseigné)|ch||||||1h7|1dw|mo
+Ferienwohnung|ap||||||1d1|227|mo
+Gutshaus Wangern|ap|||Wangern 17|23999||1fr|1m4|mo
+Haus Arche|ap||||||1h7|1db|mo
+Haus Sansibar auf Poel|ch|||Seestraße 65a|23999||1mp|1ut|mo
+Immenhof Poel|ap||||||1fx|1j0|mo
+Knurrhahn|ap||||||1hi|1d4|mo
+Pension Schwartz|ap|||Gollwitz 23|23999||1oz|268|mo
+Poeler Forellenhof|ch|||Niendorf 13|23999||1i5|1wl|mo
+Reethus Blinkfüer|ch|||Fischerstieg 39b|23999||1h6|1dl|mo
+Seeblick|ch|||Fährdorf-Dorf 4|23999||1cn|21w|mo
+Sturmmöwe|ap||||||1hh|1du|mo
+Südwester|ap||||||1hg|1de|mo
+Zum Breitling|ch|||Fährdorf-Dorf 18|23999||1cb|21s|mo

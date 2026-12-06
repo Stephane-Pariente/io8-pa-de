@@ -1,0 +1,8 @@
+@de_ratzeburg|53.5|10.6|de|Ratzeburg
+CVJM Freizeit- und Segelzentrum|ah|||Domhof 36|23909||1k8|1c0|o
+DJH Jugendherberge Ratzeburg|ah|||Reeperbahn 6-14|23909||1jv|1bn|o
+Der Seehof|h|4||Lüneburger Damm 1|23909||1ja|19l|o
+Farchauer Mühle|h||||||1df|18f|o
+Ferienpension Haus Waldesruh|mh|||Waldesruher Weg 10|23909||1fx|19y|o
+Wittlers Hotel|h|||Große Kreuzstraße 11|23909||1jo|1c3|o
+Chalet (nom non renseigné)|ch|||Domhof 25a|23909||1kv|1ce|mo

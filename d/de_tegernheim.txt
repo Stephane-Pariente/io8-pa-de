@@ -1,0 +1,9 @@
+@de_tegernheim|48.9|12.0|de|Tegernheim
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Dream Inn Hotel Regensburg|h||109|Von-Heyden-Straße 12-14|93105||y9|18y|o
+Walhalla Zen Hotel|h||18|Gewerbegebiet Nord 6A|93105||ym|19v|o
+Hotel von Heyden|h|||Von-Heyden-Str. 26|93105||y4|199||1
+Hotel-von-Heyden|h|||Von-Heyden-Str. 26|93105||y4|199||1
+Pension Götzfried|mh|||Donaustraße 13|93105||xg|1cz|o
+Walhalla Hotel Regensburg @ Hoeferer by Bavaria Forst GmbH & Co. KG|h|4||Gewerbegebiet Nord 6a|93105|||||1
+WalhallaHotel@Hoeferer by Bavaria Forst GmbH & Co. KG|h|||Gewerbegebiet Nord 4-6a|93105|||||1

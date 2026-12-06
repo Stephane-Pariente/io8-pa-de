@@ -1,0 +1,26 @@
+@de_heiligenhafen|54.2|10.8|de|Heiligenhafen
+Baltic Kölln|h||||||1c5|1ep|o
+Beach Motel Heiligenhafen|mo|||Seebrückenpromenade 3|23774||1e0|1dh|o
+Bretterbude|h|||Seebrückenpromenade 4|23774||1dz|1dw|o
+Hafenhotel Meereszeiten|h|||Am Yachthafen 2-4|23774||1cg|1en|o
+Hotel Deutsches Haus|h||||||1bv|1d8|o
+Hotel Miramare|h|||Bergstraße 20|23774||1bv|1cl|o
+Hotel Seestern|h||||||1cb|1ee|o
+Hotel Stadt Hamburg|h||||||1c2|1eo|o
+Nordpol|h||||||1c6|1el|o
+Strandhuus (ehem. Strandhotel)|h|||Steinwarder 33|23774||1ef|17e|o
+Tom's Hus|h|||Hermann-Löns-Straße 3 - 9|23774||19j|1he|o
+Ostseegluck-heiligenhafen---strandnah-mit-binnensee-zugang|ap||3|Steinwarder 39|23774||1dz|19x|mo
+Ostsee-Loge Heiligenhafen: 270° Panorama & Penthouse-Feeling - Turm 111|ap||2|Steinwarder 39|23774||1eh|16r|mo
+Ostseepanorama-heiligenhafen---ferienwohnung-mit-meerblick|ap||2|Steinwarder 39|23774||1eh|16n|mo
+ostsee-loge-heiligenhafen-270-panorama-penthouse-feeling|ap||2|Steinwarder 39|23774||1ej|16o|mo
+Ferienwohnung Nautilus Ostsee-Ferienpark Heilgenhafen|ap||1|Ostsee-Ferienpark 1000 / K|23774||1di|15u|mo
+Ferienhaus Fischers Fritz|ch|||Brückstraße 32|23774||1cc|1e8|mo
+Ferienhaus am Binnensee|ch|||Am Strande 10|23774||1cc|1dm|mo
+Ferienwohnung Annelies|ap||||||1bj|1en|mo
+Ferienwohnung Heimathafen -barrierefrei-|ap||||||1c5|1d5|mo
+Haus Utkiek|ch|||Graswarderweg 32b|23774||1dz|1el|mo
+Mien Tied Achtern|ap|||Thulboden 33|23774||1bu|1f0|mo
+Mien Tied Ferienwohnungen "Mittenmang"|ap|||Thulboden 33|23774||1bt|1f0|mo
+Strand Resort Marina|ch||||23774||1dt|1e9|mo
+Villa Strandgut|ch|||Am Ufer 9|23774||1bb|1gx|mo

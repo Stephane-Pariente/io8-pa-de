@@ -1,0 +1,8 @@
+@de_markterlbach|49.3|10.4|de|Markt Erlbach
+Gasthof zum Stern|h|||Lindenstraße 62|91459||1jj|1ed|o
+Landhotel Rangau|h|||Lindenstraße 30|91459||1je|1fo|o
+Neue Krone|h|||31|91459||1r1|1zx|o
+Zellers Pension|mh|||Nürnberger Straße 14|91459||1hl|1zs|o
+Die WolkenGuckerei|ap||2|Simon-Frühwald-Straße 2|91459||1g1|1v9|mo
+Ferienbauernhof Rangau|ap|||Siedelbach 34|91459||1lu|2az|mo
+Ferienhof Frankenhöhe|ap|||8|91459||1m7|227|mo

@@ -1,0 +1,4 @@
+@de_motten|50.2|9.6|de|Motten
+Gasthof und Hotel Rhönperle|h|||Zum Schmelzhof 32-34|97786||1c7|1b3|o
+Gasthof zur grünen Au|h|||Fuldaer Straße 16|97786||1iz|1bh|o
+Gästehaus Link|mh|||Fuldaer Straße 23|97786||1jk|1aw|o

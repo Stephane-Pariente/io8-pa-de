@@ -1,0 +1,4 @@
+@de_uhingen|48.6|9.4|de|Uhingen
+Gerber Park Hotel|h||29|Kanalstraße 47|73066||u0|1cx|o
+Gästehaus Zeppelin|h||19|Zeppelinstraße 37|73066||tn|1ha|o
+Hotel Ochsen|h|||Ulmer Straße 8|73066||td|1ff|o

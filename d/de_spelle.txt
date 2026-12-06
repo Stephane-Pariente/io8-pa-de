@@ -1,0 +1,4 @@
+@de_spelle|52.2|7.3|de|Spelle
+Ferienhof Aa-Schleife|mh||||||18d|1br|o
+Hotel Wübbel|h|||Schulstraße 8|||17o|15b|o
+Krone|h|||Bernard-Krone-Straße 15|48480||18g|1c0|o

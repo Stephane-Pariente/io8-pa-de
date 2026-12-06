@@ -1,0 +1,31 @@
+@de_zandt|47.5|10.2|de|Zandt
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Berggasthof Ellegg-Höhe - Zimmer|mh||8||||x3|1k4|o
+Alpenblick - Zimmer + FeWo|mh||||||x5|1ka|o
+Hotel Früchtl - Wirtshaus Zum Bräu|h|||Kirchplatz 1|93499|||||1
+Landgasthof Blasini - Pfahlhof|pe|||Pfahl 7|93499|||||1
+Landhauspension Simmelhof|pe|||Unterstocka 2|93499|||||1
+Wirtshaus Alte Post - Hotel Garni|h|||Chamer Straße 2|93499|||||1
+Apartment-Ferienwohnung Penzkofer|ap|||Kellerbergstraße 39|93499||||m|1
+Apartmentanlage am Kellerberg|ap|||Am Kellerberg 96/97/98|93499||||m|1
+Ferienhaus "Bärbel"|ap|||Am Kellerberg 52|93499||||m|1
+Ferienhaus Bolle|ap|||Am Kellerberg 43|93499||||m|1
+Ferienhaus Waldesruh|ap|||Am Kellerberg 28|93499||ur|1o4|m|1
+Ferienhof Eggel - Ferienwohnungen|ap|3|||||ww|1p0|mo
+Ferienhof Panko - Ferienwohnung|ap||||||x7|1k8|mo
+Ferienhof Speiser - Ferienwohnungen|ap|3|||||xa|1kw|mo
+Ferienhäuser Schlossberg|ap|||Am Kellerberg 91/12|93499||||m|1
+Ferienwohnung Baumgartner|x|||Ringstraße 12|93499||||m|1
+Ferienwohnung Bothe|ap|||Gartenstraße 11|93499||||m|1
+Ferienwohnung Göhl|ap||||||wd|1nk|mo
+Ferienwohnung Penzkofer|ap|||Kirchplatz 8|93499||||m|1
+Ferienwohnung Unglert|ap||||||vy|1m9|mo
+Ferienwohnung Wenzl|ap|||Ammerhof 5|93499||||m|1
+Ferienwohnung Zaglmann|ap|||Wiesenweg 4|93499||||m|1
+Ferienwohnung Zebrowski|x|||Ringstraße 23|93499||||m|1
+Landhaus Bergsonne - Ferienwohnungen|ap||||||wl|1ld|mo
+Landhaus Suntheim - Ferienwohnungen|ap|4|||||x3|1k8|mo
+Löwe Apartments|ap||||||11i|1ft|mo
+Ottos Auszeit|ap||||||x4|1jq|mo
+Stauffer - Ferienwohnungen|ap||||||w8|1ng|mo
+Waldhäuschen Zandt|ap|||Am Kellerberg 62|93499||||m|1

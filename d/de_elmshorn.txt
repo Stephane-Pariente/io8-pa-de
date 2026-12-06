@@ -1,0 +1,6 @@
+@de_elmshorn|53.6|9.5|de|Elmshorn
+Drei Kronen|h|||Gärtnerstraße 92|25335||17j|14u|o
+Hotel Royal|h|||Lönsweg 5|25335||18i|153|o
+Novum Hotel Sportlife Elmshorn|h||||||15e|1gp|o
+Schleswig-Holstein-Hotel|h|3||Werner-von-Siemens-Straße 5|25337||14c|1kr|o
+sportlife|h||||||15f|1gt|o

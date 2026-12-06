@@ -1,0 +1,12 @@
+@de_suderburg|52.7|10.3|de|Suderburg
+Pension am Hardausee|mh||8||||1al|zr|o
+Gasthof Hösseringer Hof|mh||||||17z|wo|o
+Landgasthof Puck|h|||Am Dorfkrug 5|||1rx|140|o
+Rasthuus Alte Schule|mh||||||17u|vu|o
+dat Uhlenhus|mh||||||20t|17w|o
+Ferienhaus Ortheide 67|ch|4|6|Ortheide 67|29556||1vh|11g|mo
+Ferienhaus Ortheide 68|ch|4|6|Ortheide 68|29556||1vj|11l|mo
+Ferienwohnung & Appartement Drögemüller|ap|4||Mühlenstraße 7|29556||1ri|13g|mo
+Ferienwohnung im Heidjerhaus|ap||||||17u|vm|mo
+Gästezimmer am alten Kaffee Hof|ap|||Hauptstraße 25|29556||1is|16d|mo
+Landhaus Kiesow|ch|||Burgstraße 14|29556||1i8|16h|mo

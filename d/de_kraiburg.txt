@@ -1,0 +1,5 @@
+@de_kraiburg|48.0|12.3|de|Kraiburg
+Bruckmühle|mh|||Bruckmühlweg 1|84559||1ez|zp|o
+Gasthof Unterbräu|h|||Bahnhofstraße 12|84559||1f6|zi|o
+Hardthaus|h||||84559||1el|zq|o
+Eggerhof|ap|||Franking 3|84574||16f|x3|mo

@@ -1,0 +1,7 @@
+@de_reinhardshagen|51.3|9.4|de|Reinhardshagen
+Gästehaus Weserland|mh|||Ahletal 2|||1cm|1qc|o
+Landhotel Hist. Brauhaus erbaut 1318|h|||Kirchplatz 9|34359||1i0|1ko|o
+Pension Dettmar|mh|||Am Weserufer 9|34359||1et|1nx|o
+Pension Zimmermann|mh||||||1bk|1mk|o
+Weigands Hotel Peter|h|||Untere Weserstraße 2|34359||1iz|1kq|o
+Appartement touristique (nom non renseigné)|ap||||||1gb|1h6|mo

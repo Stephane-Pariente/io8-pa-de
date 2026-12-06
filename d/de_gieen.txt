@@ -1,0 +1,28 @@
+@de_gieen|50.4|8.5|de|Gießen
+Best Western Hotel Steinsgarten|h|4|122|Hein-Heckroth-Straße 20|35390||1e9|1ew|o
+Primetime Hotel|h||40|Oberlachweg 14|35394||1iq|1n9|o
+Hotel Altes Eishaus|h||35|Wißmarer Weg 45|35396||1jm|1bu|o
+Liebig-Hotel|h||30|Liebigstraße 21|35390||1e6|1an|o
+Hotel heyligenstaedt|h||21|Aulweg 41|35392||1cr|1dk|o
+Pension an der Hessenhalle|mh||14|Rodheimer Straße 41a|35398||1gd|18z|o
+B&B Hotel Gießen|h|||Schanzenstraße 11|35390||1ff|1ar|o
+City Hotel Gießen|h|||Kreuzplatz 2|35390||1fi|1ci|o
+GIEßENAU|h|||Wetzlarer Straße 103|35398||186|12x|o
+Gästehaus Wilhelma|mh||||||1dt|1aj|o
+Hotel Adler|h|||Bahnhofstraße 99|35390||1dw|19l|o
+Hotel Köhler|h|||Westanlage 33-35|35390||1ex|1ay|o
+Hotel Tandreas|h|4||Licher Straße 55|35394||1ew|1hb|o
+Hotel am Ludwigsplatz|h|||Ludwigsplatz 8|35390||1et|1ee|o
+Landgasthaus Auenhof|h|||Vixröder Straße 5|35396||1mf|1q9|o
+Parkhotel Friedrichstraße|h|||Friedrichstraße 1-3|35392||1do|19r|o
+Parkhotel Sletz|h|3||Wolfstraße 26|35394||1f1|1ga|o
+Residenz Hotel Gießen|h|||Wiesecker Weg 12|35396||1ie|1f8|o
+Smart-Hotel Flamingo (self Check-in)|h|||Westanlage 20|35390||1f2|1b2|o
+Trip Inn City Hotel Gießen|h|||Westanlage 30-32|35390||1fa|1ar|o
+Appartement touristique (nom non renseigné)|ap||||||1c4|1al|mo
+Ferienhaus "Am alten Friedhof "|ch|||Wolfstraße 28|35394||1f0|1g9|mo
+Ferienwohnung Angelika Zahradka|ap|3||Frankfurter Straße 381|35398||16j|152|mo
+Ferienwohnung-City|ap|||Grünberger Straße 43|||1f8|1fz|mo
+Ferienwohnungen in Gießen|ap|||August-Hermann-Francke-Weg 21|35394||1hm|1lp|mo
+Gießener Bett|ap||||||1em|1b4|mo
+Mietwohnungen in Giessen|ap|||Kirchstraße 26|35396||1l1|1m8|mo

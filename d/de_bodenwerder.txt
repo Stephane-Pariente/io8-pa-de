@@ -1,0 +1,7 @@
+@de_bodenwerder|51.8|9.4|de|Bodenwerder
+Goldener Anker|h|||Weserstraße 13|37619||1cp|w1|o
+Haus Hubertus|mh|||Alpkestraße 30|37619||1ao|yd|o
+Hotel Restaurant Königszinne|h|||Linser Straße 12|37619||1ea|xs|o
+Parkhotel Goldlinde & Restaurant|h|||Münchhausenplatz 4|37619||1cr|vj|o
+Parkresidenz am Mühlentor|mh|||9|||1e4|wa|o
+Pension Sonnenschein|mh|||Poller Straße 1|37619||1cs|v9|o

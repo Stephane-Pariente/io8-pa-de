@@ -1,0 +1,5 @@
+@de_niederwinkling|48.7|12.6|de|Niederwinkling
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Buchners Niederwinkling Hotel & Restaurant|h|||Hauptstraße 20 -22|94559|||||1
+Gästehaus Mikes|mh||||||10z|w5|o
+Plank-Hof|ap|||19|94559||14m|1cc|mo

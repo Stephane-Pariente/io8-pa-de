@@ -1,0 +1,4 @@
+@de_schaafheim|49.7|8.8|de|Schaafheim
+Gasthaus Zur Brücke|mh|||Ringstraße 44|64850||1gc|1nr|o
+Haus Irene|mh|||Daimlerstraße 10|64850||1s6|1ix|o
+Landhaus Hotel Müller|h||||||1sm|1vk|o

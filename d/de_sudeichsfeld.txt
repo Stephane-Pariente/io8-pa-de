@@ -1,0 +1,16 @@
+@de_sudeichsfeld|51.0|10.1|de|Südeichsfeld
+Alter Bahnhof|h|||Bahnhofstraße 69|99988||1an|1tu|o
+Ferienhaus Auf der Heide|mh|||Auf der Heide 1|99976||1mf|uo|o
+Gästehaus Henning|mh|4||Treffurter Straße 6|99988||19o|1or|o
+Pension Ingrid Herz|mh|||Thonstraße 49|99988||1ag|1pi|o
+Zimmervermietung Herz|mh|||Friedensstraße 47|99988||1dc|1ew|o
+Zum Eichsfelder Fleischer|h|||Karlstraße 24|99988||19p|1nq|o
+Ahorn|ch||||||1an|1u1|mo
+Appartement touristique (nom non renseigné)|ap||||||1ao|1td|mo
+Buche|ch||||||1ao|1u2|mo
+Eiche|ch||||||1am|1u5|mo
+Ferienwohnung Göbel|ap|||Siedlung 23|99988||1cl|1g0|mo
+Ferienwohnung am Anger|ap||||||1ct|1e6|mo
+Linde|ch||||||1an|1u5|mo
+Maison d'hôtes (nom non renseigné)|mh|||Hauptstraße 25|99988||1a0|1pj|mo
+Parkettlegermeister Andreas Kaufhold|ch|||Karlstraße 8|99988||19g|1ok|mo

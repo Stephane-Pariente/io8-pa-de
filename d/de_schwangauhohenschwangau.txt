@@ -1,0 +1,4 @@
+@de_schwangauhohenschwangau|47.4|10.6|de|Schwangau-Hohenschwangau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+AMERON Neuschwanstein Alpsee Resort & Spa|x|4|137|Alpseestr. 21|87645||16t|12a|m|1
+Ferienwohnung Königsschloss|x||2|Pfleger Rothut Weg 13|87645||||m|1

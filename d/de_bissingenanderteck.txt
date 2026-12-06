@@ -1,0 +1,6 @@
+@de_bissingenanderteck|48.4|9.3|de|Bissingen an der Teck
+Krone|mh||8|Eduard-Mörike-Straße 33|73266||1du|1mg|o
+Gasthof Adler|mh|||Vordere Straße 43|||1jd|1h3|o
+Wanderheim Burg Teck|mh||||||1gh|1bf|o
+Freizeitheim Sigelshütte|ch|||Hörnle 1|||1jc|1cg|mo
+Otto-Mörike-Haus|ch||||||1hy|1d4|mo

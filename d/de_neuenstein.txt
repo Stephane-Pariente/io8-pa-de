@@ -1,0 +1,10 @@
+@de_neuenstein|49.1|9.4|de|Neuenstein
+Landgasthof Hess|h||45|Geistalstraße 8|36286||e0t|1be|o
+Hotel-Pension Waldblick|mh|2|13|Hählganser Straße 45|36286||drw|1vq|o
+Pension Peter|mh||3|An der Geis 3|36286||e07|10d|o
+Gästehaus Schmidt|mh|||Schulstraße 21|36286||dvw|1jz|o
+Hotel am Schloß - Garni|h|||Hintere Straße 20|74632||t8|1dz|o
+Landgasthof Hotel Will|h|2||Am Sportplatz 1|36286||dv9|1qi|o
+Motel Hohenlohe|mo|||Carl-Benz-Straße 13|74632||vu|1ia|o
+VR-Serviced Apartments Obergeis|ap||20|Kreuzeichenstraße 2 a|36286||dx5|1j7|mo
+Ferienhaus Haag|ch|||6|74632||11t|1a9|mo

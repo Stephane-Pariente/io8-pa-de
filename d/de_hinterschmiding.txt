@@ -1,0 +1,23 @@
+@de_hinterschmiding|47.5|7.7|de|Hinterschmiding
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus zur Linde|h||||||5w9|17z|o
+Gasthof-Pension Krückl|pe|||Dorfplatz 27|94146|||||1
+Gasthof-Pension Zur Alten Post|pe|||Hauptstraße 43|94146||abi|19u7||1
+Gasthof-Pension-Hotel Breit|h|||Freyunger Straße 53|94146||a61|19dt||1
+Landgasthof ZUR NEUEN POST Familie Wurm in Herzogsreut|pe|||Hauptstraße 14|94146|||||1
+Landgasthof zur Neuen Post|mh|||Hauptstraße 14|94146||aay|19tv|o
+Landgasthof-Ferienwohnungen-Metzgerei Mayerhofer|pe|||Dorfplatz 24|94146|||||1
+Appartement touristique (nom non renseigné)|ap|||Hauptstraße 37|94146||abd|19u2|mo
+Fereinhaus Pfänderblick|ch||||||sb|fuj|mo
+Feriengut Bauer|ap|||Bergstr. 5|94146||||m|1
+Ferienhäuser Lenz|ap|||Viertelwegsiedlung 7|94146||||m|1
+Ferienwohnung Degenhart|ap|||Hofreutstraße 13|94146||610|16m|m|1
+Ferienwohnung Gaukel|ap|||Rachelweg 5|94146||||m|1
+Ferienwohnung Haidlblick|ap|||Kriegerweg 3|94146||||m|1
+Ferienwohnung Hanner|ap|||Viertelweg 6|94146||||m|1
+Ferienwohnung Irmi|ap|||Hofreutstraße 45|94146||uj|g1o|m|1
+Ferienwohnung Paul|ap|||Marienstraße 1|94146||1so|13zh|m|1
+Ferienwohnung Vaas|ap|||Schwendreuter Str. 6|94146||||m|1
+Haidel Residenz|ap|||Schwendreuter Straße 6|94146||||m|1
+Haidl-Hütte|ap|||Haidlstraße 5|94146||||m|1
+Schwarzwald Domizil Uhlsberg|ap||||||681|199|mo

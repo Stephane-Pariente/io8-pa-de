@@ -1,0 +1,6 @@
+@de_berghulen|48.3|9.6|de|Berghülen
+Gasthof-Hotel Zum Ochsen|h|||Blaubeurer Straße 14|89180||195|18g|o
+Ferienwohnung Ruopp|ap||||||182|1f6|mo
+Ferienwohnung Sandra|ap||||||18x|19r|mo
+Heidehof Blockhütten|ch||||||1d9|14a|mo
+Lamm|ap||||||19k|18o|mo

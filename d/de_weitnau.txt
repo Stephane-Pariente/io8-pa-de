@@ -1,0 +1,5 @@
+@de_weitnau|47.5|10.0|de|Weitnau
+Gasthaus Adler|h||||||135|yq|o
+Gasthof Krone|h|||Kirchstraße 33|87480||12v|za|o
+Hanusel Hof|h|||Helingerstraße 5|87480||187|1j8|o
+Landhaus Pfanzelt|ah|||Herdebuchweg 19|||12h|124|o

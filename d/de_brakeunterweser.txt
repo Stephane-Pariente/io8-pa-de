@@ -1,0 +1,6 @@
+@de_brakeunterweser|53.2|8.3|de|Brake (Unterweser)
+Bed & bike|ah||||||z4|1f3|o
+Bett und Bike|ah||||||zd|1f2|o
+Kajüte|ah|||Breite Straße 17|26919||z5|1ey|o
+hotel 53° nord|h|||Kirchenstraße 1|26919||zb|1ed|o
+Chalet (nom non renseigné)|ch|||Feldstraße 55|26919||wq|1d5|mo

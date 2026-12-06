@@ -1,0 +1,13 @@
+@de_bastorf|54.0|11.5|de|Bastorf
+Pension Schmelzer|mh|||Zum Strande 6|18230||12o|1do|o
+TonArt|mh||||||w7|1bm|o
+Zum Leuchtturm|mh||||||z9|1i9|o
+Chalet (nom non renseigné)|ch||4||||w1|1cf|mo
+Alte Schule Mechelsdorf|ap|||Dorfstraße 16|18230||wa|1cu|mo
+Chalet (nom non renseigné)|ch|||Seeweg 4c|18230||xz|160|mo
+Ferienwohnungen & Ferienhaus Familie Walter|ap|||Zum Strande 1a|18230||12i|1dx|mo
+Gutspark Seeblick|ap||||||12h|1dm|mo
+Haus Rieden-Max|ap||||||146|1fr|mo
+Hôtel (nom non renseigné)|h|||Kühlungsborner Straße 1|18230||yw|1jm|mo
+Jagdschloss Hohen Niendorf|ap|||Parkstraße 19|18230||vf|1k9|mo
+Zum Riedensee|ap|||Zum Rieden 3|18230||13o|1f6|mo

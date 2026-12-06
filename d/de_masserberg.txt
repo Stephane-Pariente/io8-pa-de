@@ -1,0 +1,52 @@
+@de_masserberg|50.3|10.7|de|Masserberg
+Werrapark Resort Hotel Frankenblick|h||81|Am Kirchberg 15|98666||1jg|1jw|o
+Pension Schmidt|mh||5|Kirchbergweg 14|98666||1kk|1qz|o
+Auerhahn am Rennsteig|h|||Neustädter Straße 1|98666||1p9|22m|o
+Boutique Hotel Residenz|h|4||Kurhausstraße 9|98666||1o2|247|o
+Gasthof Schwarzer Adler|h|||August-Bebel-Straße 4|98666||1jl|1vc|o
+Hotel Daheim|ap|||Kurhausstraße 10|98666||1oh|231|o
+Hotel Haus Oberland|h|3||Rennsteigstraße 2|98666||1o5|21r|o
+Hotel Rennsteig|h|4||Am Badehaus 1|98666||1o4|22b|o
+Kurhaus Masserberg|h|||Kurhausstraße 12|98666||1o8|238|o
+Masserberger Ski-und Wander-Hostel|ah|||Prof.-Georg-Lenz-Straße 13|98666||1ob|23z|o
+Pension "Haus Baschin"|mh|||Kurhausstraße 3|98666||1on|230|o
+Pension "Zur Sommerwand"|mh|||Hauptstraße 88|98666||1pu|24b|o
+Pension "Zwei Türmchen"|mh|||Hauptstraße 13|98666||1oq|229|o
+Pension Breitenborn|mh|||Hauptstraße 32|98666||1p2|22w|o
+Pension Uschi|mh|3||Badstraße 3|98666||1py|240|o
+Schullandheim Kammbergbaude|ah|||Rudolf-Breitscheid-Straße 90|98666||1lx|1sn|o
+Schöne Aussicht|h|||An der Schönen Aussicht 3|98666||1pb|23b|o
+Ferienhaus Juliane|ch|4|4||||1jh|1kp|mo
+Ferienwohnung Am Kirchberg|ap||3|Kirchbergweg 5|98666||1ks|1qt|mo
+Arche Masserberg|ch|||Prof.-Georg-Lenz-Straße 18|98666||1o1|24i|mo
+Ferienhaus "Wiesenweg"|ch|||Wiesenweg 11|98666||1py|227|mo
+Ferienhaus Am Wald|ch|||Unterende 1|98666||1qa|251|mo
+Ferienhaus Andreas|ch|||Hauptstraße 52|98666||1ph|23d|mo
+Ferienhaus Barbara|ch|||Talstraße 83 A|98666||1hz|1sd|mo
+Ferienhaus Elke|ch|||Neue Straße 9|98666||1pr|22n|mo
+Ferienhaus Erwin Beyer|ch|||Ferienhausgebiet Bärenhecke 18|98666||1jm|1kk|mo
+Ferienhaus Katrin|ch|||Hauptstraße 109|98666||1q1|24v|mo
+Ferienhaus Residenz|ch|||Forsthausstraße 13|98666||1os|23c|mo
+Ferienhaus Schilling|ch|||August-Bebel-Straße 34|98666||1ki|1vz|mo
+Ferienhaus Theresa|ch|||Ferienhausgebiet Bärenhecke 21|98666||1ju|1ks|mo
+Ferienhaus Wiesengrund|ch|||Hauptstraße 56|98666||1pk|23g|mo
+Ferienwohnung "Wiesenweg"|ch|||Wiesenweg 5|98666||1pv|22d|mo
+Ferienwohnung Beckmann|ap|||Hauptstraße 55|98666||1pe|235|mo
+Ferienwohnung Christel Lyhs|ap|||Talstraße 83|98666||1hy|1se|mo
+Ferienwohnung Elise|ap|||Hauptstraße 69a|98666||1po|237|mo
+Ferienwohnung Familie Krannich|ap|||Marienstraße 19|98666||1q2|22j|mo
+Ferienwohnung Gatzer|ap|||Neue Straße 11|98666||1pt|22t|mo
+Ferienwohnung Gehricke|ap|||Marienstraße 15|98666||1q1|22n|mo
+Ferienwohnung Helene|ap|||Herrenhausstraße 18|98666||1oe|24a|mo
+Ferienwohnung Koch|ap|||Hauptstraße 19|98666||1ou|22g|mo
+Ferienwohnung Ludwig|ap|||Hauptstraße 105|98666||1py|24l|mo
+Ferienwohnung Ludwig|ap|||Marienstraße 13|98666||1q0|22p|mo
+Ferienwohnung Rainer Wittmann|ap|||Rauchgründlein 8|98666||1ij|1uw|mo
+Ferienwohnung Rauche|ap|||Hauptstraße 53|98666||1pd|234|mo
+Ferienwohnung Roswitha Friedrich|ap|||Ferienhausgebiet Bärenhecke 11|98666||1jp|1kj|mo
+Ferienwohnung Weidt|ap|3||Am Reheberg 4|98666||1oh|23y|mo
+Haus Björn|ap|||Ferienhausgebiet Bärenhecke 42|98666||1je|1kn|mo
+Haus Fernblick Masserberg|ch|||Badstraße 1|98666||1pz|244|mo
+Martins Ferienhaus am Simmersberg|ch|||Simmersbergstraße 48a|98666||1ja|1ix|mo
+Rennsteig Wanderhütte|ch|||Prof.-Georg-Lenz-Straße 22|98666||1ny|24n|mo
+Werrapark Resort Ferienhausanlage Am Sommerberg|ch|||Zur Werraquelle 23|98666||1jm|1w0|mo

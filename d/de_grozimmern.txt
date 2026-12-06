@@ -1,0 +1,5 @@
+@de_grozimmern|49.7|8.7|de|Groß-Zimmern
+Aviva Apartments|h|||Röntgenstraße 16|64846||1e0|ul|o
+Hotel an der Waldstraße|h|||Waldstraße 42|64846||1de|y4|o
+Il Classico|mh||||||1bs|zv|o
+Apartment Hope Inn|ap||3|Reinheimer Straße 22|64846||1bf|107|mo

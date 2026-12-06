@@ -1,0 +1,5 @@
+@de_neuberg|50.0|8.8|de|Neuberg
+Hotel bei den Tongruben|h||28|Im Unterfeld 19|63543||1f5|1hw|o
+Zum Adler|h|||Wilhelmstraße 15|63543||1go|1i0|o
+Ferienwohnung|ap|||Kirchstraße 1|||1pm|1fw|mo
+Reiter- und Ferienhof „Kastanienhof“|ap||||||1pl|1fw|mo

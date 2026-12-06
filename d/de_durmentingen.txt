@@ -1,0 +1,3 @@
+@de_durmentingen|48.0|9.4|de|Dürmentingen
+Burghotel|mh|||Bussenstraße 8|||w2|11j|o
+Gästehaus Diesch|mh|||Bohlenweg 26|||wa|12b|o

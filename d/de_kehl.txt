@@ -1,0 +1,24 @@
+@de_kehl|48.4|7.7|de|Kehl
+Hafen 17|h||17|Hafenstraße 17|77694||1ef|tb|o
+Apart Hotel|h|||Fabrikstraße 1|77694||1bv|w7|o
+B&B Hotel|h|||Allensteiner Straße 15|77694||1dg|w5|o
+Baldner's Gasthof Schwanen|h|||Hauptstraße 20|77694||1ck|u0|o
+DORMERO Hotel Kehl|h|||Hauptstraße 183|77694||1an|ye|o
+Europa-Hotel|h|||Straßburger Straße 9|77694||1d1|w5|o
+Fontanehouse|mh|||Schöneberger Weg 2|77694||18a|108|o
+Gasthaus Blume|mh|||Freiburger Straße 45|77694||1l5|122|o
+Guesthouse 329|h||||||183|11q|o
+Gästehaus Krone|h|||Auf dem Bühl Auf dem Bühl 4|||1ab|1at|o
+Hirsch|h|||Gerbereistraße 20|77694||1b1|1cd|o
+Hotel Calamus|h|||Boschstraße 6|77694||15o|12x|o
+Hotel KELKO 1A|h|||Landstraße 1a|77694||1a0|19w|o
+Hotel Öschger|h|||Kirchstraße 1|77694||xe|xl|o
+Jugendherberge Kehl|ah|||Altrheinweg 11|77694||19w|u7|o
+Küferstüble|mh|||Gerbereistraße 14|77694||1ap|1c2|o
+Lamm|h||||||1bu|vc|o
+Ochsen|h|||Zirkelstraße 33|77694||1a5|1b8|o
+Restaurant Pizzeria Schwert;Hotel Schwert|h|||Hauptstraße 51|77694||1ca|ui|o
+Rosengarten|h|||Jahnstraße 8|77694||1bw|ud|o
+Schwanen|h|||Landstraße 3|77694||19s|1b0|o
+ates Hotel Kehl|h|||Straßburger Straße 18|77694||1cv|u4|o
+Ferienwohnung Rheinvorland|ap|||Nordstraße 13|77694||1rx|16n|mo

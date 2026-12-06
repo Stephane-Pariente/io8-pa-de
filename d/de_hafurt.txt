@@ -1,0 +1,16 @@
+@de_hafurt|49.9|10.3|de|Haßfurt
+Altstadthotel|h|||Pfarrgasse 2|97437||10v|1li|o
+Hotel Walfisch|h|||Obere Vorstadt 8|97437||10h|1mj|o
+Hotel Weingut Goger|h|||Bamberger Straße 22|97437||z7|1zc|o
+LandPension Stützenmühle|mh|||Stützenmühle 1|97437||1aj|1q2|o
+Mathes|h|||Industriestraße 55-57|97437||11r|1te|o
+Meehäusle|ah|||Am Hafen 6|97437||z3|1nx|o
+Villa Drägerstein|mh|||Ringstraße 15|97531||yl|14e|o
+Ferienhaus im Nassachtal|ap|||Im Wehrlein 21|97437||11k|1ly|mo
+Ferienwohnung Auszeit|ap|||Pfälzer Straße 11|97437||125|1mw|mo
+Ferienwohnung Elke|ap|||Sudetenstraße 3|97437||11y|1nd|mo
+Ferienwohnung Gaukler|ap|||Wachthügelstraße 5|97437||16l|216|mo
+Ferienwohnung Kirsten|ap|||Schwalbenweg 3|||12u|1lq|mo
+Ferienwohnung Nesselweg|ap|||Nesselweg 12|97437||11m|1j6|mo
+Ferienwohnung Wintergarten|ap|||Im Wehrlein 17|97437||11k|1m2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||13c|1ns|mo

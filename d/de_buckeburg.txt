@@ -1,0 +1,10 @@
+@de_buckeburg|52.1|8.8|de|Bückeburg
+Brauhaus Bückeburg|h|||Braustraße 1|31675||18l|1wy|o
+Bückeburger Hof|h|||Rintelner Straße 30|31675||164|1xq|o
+Hotel & Restaurant Große Klus|h|||Am Klusbrink 19|31675||1ak|1dt|o
+Hotel & Restaurant Schäferhof|h|||Rusbender Straße 31|31675||1lv|1zn|o
+Hotel Am Schlosstor|h|||Lange Straße 31|31675||18l|1w2|o
+Hotel Ambiente|h||||||17u|1xv|o
+Jetenburger Hof|h|||Jetenburger Straße 33|31675||1ae|1xg|o
+Krummenbauer|h|||Röcker Straße 8|31675||191|1np|o
+Ratsklause|h||||||1aj|16q|o

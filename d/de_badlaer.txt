@@ -1,0 +1,15 @@
+@de_badlaer|51.9|7.9|de|Bad Laer
+Biohotel Melter|h|3|22|Finkenweg 4|49196||1km|1hy|o
+Gasthof Plengemeyer|h||6|Glandorfer Straße 27|49196||1iw|1b9|o
+Ferienhaus Hestermeyer|mh|||Venner Ring 20|49196||1ll|12q|o
+Ferienhotel Haus Höpke|h|||Thieplatz 9|49196||1je|1gq|o
+Haus Becker|h||||||1jv|1gt|o
+Haus Nazareth|h|||Iburger Straße 23|49196||1mf|1ez|o
+Haus Ridder|mh|||Versmolder Straße 1|49196||1ic|1o8|o
+Haus Schulte|mh|||Springhof 3|49196||1le|1hn|o
+Hotel Mönter-Meyer|h|||Winkelsettener Ring 7|49196||1hq|1i2|o
+Hotel Restaurant "Haus Große Kettler"|h|3||Bahnhofstraße 11|49196||1kf|1gw|o
+Hotel Storck|h|||Paulbrink 4|49196||1k8|1ga|o
+Landidyll Haus Nesemeyer|h|3||Amselweg 1|49196||1kp|1ig|o
+Pension Haus Sonnenwinkel|mh|||Winkelsettener Ring 11|49196||1gj|1ik|o
+Pension Wortmann|mh|||Winkelsettener Ring 10|49196||1h1|1jk|o

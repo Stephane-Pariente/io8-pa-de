@@ -1,0 +1,4 @@
+@de_neubeuern|47.6|12.0|de|Neubeuern
+Hofwirt|h||12|Marktplatz 5|83115||1ch|12m|o
+Burgdacherl|h|||Marktplatz 23|83115||1c9|12d|o
+Niederauer Hof|mh|||Niederau 1|83115||197|135|o

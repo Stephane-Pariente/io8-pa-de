@@ -1,0 +1,6 @@
+@de_kestert|50.0|7.5|de|Kestert
+Pension Scheid|mh||6|Kirchstraße 3|56348||1g7|156|o
+Enjoy Hotel Krone|h|||Rheinstraße 38|56348||1fo|14x|o
+Hotel Restaurant Krone|h|||Rheinstraße 37|56348||1fl|14w|o
+Hotel Schlaadt|h|||Kirchstraße 7|56348||1g5|156|o
+Zur Traube|h|||Rheinstraße 32|56348||1fe|14t|o

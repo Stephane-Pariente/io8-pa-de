@@ -1,0 +1,7 @@
+@de_neuenburgamrhein|47.7|7.4|de|Neuenburg am Rhein
+Gasthof Adler Hotel-Restaurant|h|2||Breisacher Straße 20|79395||w4|18k|o
+Hotel Check Rhein|h||||||vh|196|o
+Hotel Krone|h|||Breisacher Straße 1|79395||vr|185|o
+Hotel Weisses Kreuz|h||||||vl|18n|o
+Hotel am Stadthaus|h||||||w3|19b|o
+Neunburger Hof|h||||||v6|196|o

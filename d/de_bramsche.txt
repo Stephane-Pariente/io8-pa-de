@@ -1,0 +1,18 @@
+@de_bramsche|52.2|7.7|de|Bramsche
+Konvent Kloster Malgarten|mh||15||||1wo|2ir|o
+AKZENT Hotel Surendorff|h|3||Dinglingsweg 1|49565||1rc|23l|o
+IDINGSHOF Hotel & Restaurant|h|||Bührener Esch 1|49565||1nq|28w|o
+Kaffeehaus Penterknapp|h||||||1eg|29b|o
+Kloster Malgarten|h|||Am Kloster 2a|49565||1x3|2iu|o
+Penterknapp|h|||Osnabrücker Straße 64|49565||1ei|29c|o
+Zur Krim|h|||Lindenstraße 69|49565||1of|24d|o
+Ferienhof Bühning|ch|||Schagen 1|49565||1fc|1yi|mo
+Ferienhof Bühning|ch|||Schleptruper Strang 91|49565||1fk|2fu|mo
+Gut Sögeln|ap|||An der Lindenallee 5|||1xd|2dk|mo
+Haus am Freibad|ch|||Zum Freibad 1|49565||1wm|1ay|mo
+Hof Thöle|ch|||Kalkrieser Weg 29|49565||1jn|2vu|mo
+Hôtel (nom non renseigné)|h||||||1h2|2rt|mo
+Kopmann|ch|||Am Gehnesch 2|49565||1vp|1fn|mo
+Naturfreundehaus Berghof|ch|||Osnabrücker Straße 60|49565||1g8|28p|mo
+Pension Teuteberg|ch|||Am Mittellandkanal 53|49565||1hf|20u|mo
+Rote Mühle|ch|||Venner Straße 55|49565||1k5|30a|mo

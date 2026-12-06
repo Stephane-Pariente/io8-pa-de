@@ -1,0 +1,6 @@
+@de_salzbergen|52.2|7.2|de|Salzbergen
+Zur Ems|h||15|Emsstraße 12|48499||za|176|o
+Hotel Alt Salzbergen|h||5|Bahnhofstraße 15|48499||y3|157|o
+Bolte|h|||Bahnhofstraße 23|48499||y2|14v|o
+ROSI'S Salzbergen|mo||||||z4|1ri|o
+Ferienhof Oetkeshook|ch|||Venhauser Straße 3|48499||131|1e7|mo

@@ -1,0 +1,13 @@
+@de_chorin|52.7|13.7|de|Chorin
+Hotel Haus Chorin|h|3||Neue Klosterallee 10|16230||1j1|1ex|o
+Pension Bernt Neumann|mh|||Seestraße 34|16230||1fh|1c2|o
+Pension Buntspecht|mh|||Choriner Dorfstraße 8|16230||1jy|1bb|o
+Schwarzer Adler|mh|||Brodowiner Dorfstraße 80|16230||1mv|20f|o
+Seehotel Mühlenhaus|h|||Ragöser Mühle 1|16230||1e9|1a6|o
+Siegi's Landhauspension|mh|||Brodowiner Dorfstraße 47|16230||1ka|1yo|o
+Bocksche Wirtschaft|ap|||Brodowiner Dorfstraße 5a|16230||1nb|20y|mo
+Das Haus am Klostersee|ch||||||1hx|1hd|mo
+Dreigärten Brodowin|ap|||Brodowiner Dorfstraße 81|16230||1mz|20j|mo
+Ferienwohnung "Kolle Seele"|ap|||Kolle Seele 7|16230||1t9|192|mo
+Landhaus Brodowin|ch|||Brodowiner Dorfstraße 79b|16230||1mw|204|mo
+fermate|ap|||Brodowiner Dorfstraße 65|16230||1lw|1zw|mo

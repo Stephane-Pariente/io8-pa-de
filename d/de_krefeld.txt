@@ -1,0 +1,35 @@
+@de_krefeld|51.1|6.3|de|Krefeld
+Hotel garni Bayernstube|h||20||||1qc|1cz|o
+Roatel Willich|mo||4||||1e9|1ly|o
+Orange Inn|mh||2|Am Egelsberg 32|47802||26v|2av|o
+Alte Post|h|||Uerdinger Straße 550a|47800||1w4|2fd|o
+B&B Hotel Krefeld-City|h|||Bahnstraße 73|47799||1rl|24b|o
+B&B Hotel Krefeld-Süd|h|||Europark Fichtenhain A 1|47807||1i8|1z6|o
+B&B Hotel Willich|h||||||1bv|1mz|o
+Benger|h|||Uerdinger Straße 620|47800||1ws|2gh|o
+Brangshof Gästehaus|mh||||||1fh|199|o
+City Hotel|h||||||1s1|240|o
+Garden Hotel Krefeld|h|||Schönwasserstraße 12a|47800||1tk|2ay|o
+Gästehaus Räck|h||||||1ai|1yq|o
+H&H Messemotels|mo|||Römerstraße 12|47809||1rg|2vz|o
+Haus Vorst|h||||||1ks|zi|o
+Hotel Bayrischer Hof|h|||Hansastraße 105|||1qw|22h|o
+Hotel Europa|h|3||Albrechtplatz 8|47799||1rk|239|o
+Hotel Holiday Inn Express Krefeld|h|||Kommunikationsstraße 1|47807||1i2|219|o
+Hotel Hubertus Hamacher|h||||||1as|1th|o
+Hotel Klings|h|||Krefelder Straße 81|47839||22z|1n3|o
+Hotel Restaurant Willicher Hof|h||||||1ap|1tc|o
+Hotel am Nordwall|h||||||1tg|1yr|o
+Ibis Budget Duesseldorf Messe Krefeld|h|||Hansastraße 28,30|47799||1r4|23j|o
+Krefelder Hof|h|4||Uerdinger Straße 245|47800||1u5|28a|o
+Landhotel Classhof|h||||||1c9|1pk|o
+Mercure Tagungs & Landhotel Krefeld|h|4||Elfrather Weg 5|47802||26y|2cv|o
+Niederrheinischer Hof|h|||Hülser Straße 398-402|47803||1xi|1ui|o
+Pension Rörtgen|mh|||Niederstraße 78|47829||1zo|2oy|o
+Rheinschenke|h||||||1s9|2uk|o
+Villa Medici|h|||Schönwasserstraße 73|47800||1um|2ag|o
+Villa Medici|h||||||1u2|2au|o
+Zur Brücke|h|||Viktor-Jakubowicz-Straße 4|47829||1wu|2oi|o
+Haus am See|ch|||Vennikelstraße 133|47802||281|2gk|mo
+LiRo Apartments|ap|||Gladbacher Straße 169|47805||1oy|20l|mo
+Quartier Selders|ap||||||14r|1se|mo

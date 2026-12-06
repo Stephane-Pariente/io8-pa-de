@@ -1,0 +1,3 @@
+@de_polle|51.8|9.2|de|Polle
+Haus Hesse|mh|||Hohe Feldstraße 34|37647||s9|1jd|o
+Haus Olandt|ch|||Hohe Feldstraße 19|37647||s2|1ji|mo

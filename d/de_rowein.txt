@@ -1,0 +1,7 @@
+@de_rowein|50.9|13.0|de|Roßwein
+Landhotel Sonnenhof|h||26|Ossig 9e|04741||1jy|1g2|o
+Pension Hennig|mh|||Bahnhofstraße 17|04741||18s|1es|o
+Pension zur Schäferei|mh|||Siedlungsstraße 1|04741||1bc|1uf|o
+Appartement touristique (nom non renseigné)|ap|||Hauptstraße 5|04741||1c7|1u6|mo
+Chalet (nom non renseigné)|ch||||||1ba|1ug|mo
+Islandpferdehof Zweinig|ap|||Zweinig 1|04741||1h6|1al|mo

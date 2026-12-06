@@ -1,0 +1,229 @@
+@de_leipzig|51.1|12.1|de|Leipzig
+The Westin Leipzig|h|4|436|Gerberstraße 15|04105||1wj|24k|o
+H2 Hotel|h||337|Sachsenseite 5|04103||1vy|270|o
+NH Leipzig Messe|h|4|308|Fuggerstraße 2|04158||2c1|28p|o
+Motel One Leipzig-Post|h||300||||1uc|26o|o
+Radisson Blu|h|4|224|Augustusplatz 5-6|04109||1u4|26e|o
+Radisson Hotel Leipzig|h|4|224|Berliner Straße 24|04105||1xb|25p|o
+Sunday Hotel Leipzig City|h||205|Goethestraße 11|04109||1vd|262|o
+NH Leipzig Zentrum|h||197|Burgplatz 5|04109||1tu|240|o
+Hyperion|h||189|Sachsenseite 7|04103||1vw|26w|o
+Steigenberger Grandhotel Handelshof|h||177|Salzgäßchen 6|04109||1ut|24r|o
+LOGINN Hotel Leipzig by ACHAT|h||170|Fuggerstraße 3|04158||2bs|28c|o
+ibis budget Leipzig City|h||168|Reichsstraße 19|04109||1vg|24s|o
+Adina Apartment Hotel Leipzig|h||166|Brühl 50|04109||1vf|253|o
+Légère Express|h||166|Seemannstraße 2|||1sq|29s|o
+ibis Leipzig City|h||125|Reichsstraße 17|04109||1vd|24s|o
+H+ Hotel Leipzig|h|4|122|Gutenbergplatz 1-5|04103||1tr|29h|o
+Best Western Hotel Leipzig City Center|h||115|Kurt-Schumacher-Straße 3|04105||1w8|25c|o
+Victors Residenz-Hotel Leipzig|h|4|101|Georgiring 13|04103||1vo|26u|o
+Achat Hotel|h||100|Salzhandelsstraße 2|04158||2ch|22s|o
+Lumière Boutiquehotel im Fürstenhof|h|5|100|Tröndlinring 8|04105||1w0|23s|o
+Suite Hotel Leipzig|h|4|81|Permoserstraße 50|04328||1xk|2mq|o
+McDreams Hotel|h||79|Zschochersche Straße 48b|04229||1ro|1to|o
+B&B Hotel|h|2|78|Torgauer Straße 277a|04347||222|2qy|o
+Schloss Breitenfeld|h||74|Lindenallee 8|04158||2cw|1v3|o
+Galerie Hotel Leipziger Hof|h||73|Hedwigstraße 1-3|04315||1we|2c6|o
+Jugendherberge Leipzig|ah||57|Volksgartenstraße 24|04347||1yl|2gp|o
+LE Hotel|h||35||||2ea|29a|o
+Emily Hotel|h||30|Zschortauer Straße 68|04129||267|29c|o
+Fregehaus|h||20|Katharinenstraße 11|||1v7|249|o
+Gästezentrum Ernst Jäschke|mh||12||||1rz|26z|o
+Hostel Blauer Stern|ah||11|Lindenauer Markt 20|04177||1u2|1sz|o
+Strohmann‘s Pension|h||7|Sandberg 49|04178||1wk|17z|o
+Pension und FeWo Löhr|mh||4|Buchenwaldstraße 2|04158||284|25i|o
+A&O Hostel|ah|2||Brandenburger Straße 2|04103||1vx|27c|o
+AMANO Home Leipzig|h|||Nikolaistraße 59|04109||1vn|25e|o
+ASG mbH Azubi Jugendwohnheim|ah|||Seehausener Straße 27E|04158||29x|25r|o
+Adagio|h|||Seeburgstraße 96|04103||1t1|27p|o
+Alt Connewitz|h|||Meusdorfer Straße 47a|04277||1l7|25c|o
+Alt Mockau|mh|||Kieler Straße 36|04357||24u|2gz|o
+Alte Bahnstation Leipzig-Möckern|mh|||Kirschbergstraße 57|04155||21c|1xz|o
+Amedia Hotel & Suites|h|||Windscheidstraße 23|04277||1mv|22r|o
+Aparion Apartments|mh|||Reichsstraße 16|04109||1v6|24z|o
+ApartHotel VacApps|ap|||Hermann-Liebmann-Straße|04315||1ux|2d7|o
+Apartementhaus|mh|||Hans-Driesch-Straße 52|04179||1wk|1n0|o
+Apartment Central Leipzig|h|||Pfaffendorfer Straße 4-10|04105||1w6|23h|o
+Apartment Central Thomaskirche|h|||Dorotheenplatz 3b|04109||1ua|22i|o
+Apartment Central am Zoo|h|||Pfaffendorfer Straße 3|04105||1w6|23d|o
+Apartmenthaus Elster Lofts|mh|||Nonnenstraße 21|04229||1ra|1v8|o
+Apartmenthaus Haus Feuerbach|mh|||Feuerbachstraße 17|04105||1w8|1z2|o
+Apartmenthotel Quartier M|h|||Markgrafenstraße 10|04109||1tz|23n|o
+Arena City Hotel Leipzig|h||||||1w4|1zf|o
+Art Hotel City Leipzig|h|4||Eutritzscher Straße 15|04105||1xc|24o|o
+Astral Inn|h|||Fabrikstraße 17|04178||1xl|1i9|o
+Auberge Leipzig|mh||||||1wh|17h|o
+Auenwald|mo|||An der Elster 34|||23h|1mk|o
+Aviva|h|3||Zschortauer Straße 96|04129||27c|290|o
+B&B Hotel|h|||Nikolaistraße 34|||1va|25b|o
+B&B Hotel|h|||Föpplstraße 7|04347||22c|2ko|o
+Balance Hotel|h|||Breslauer Straße 33|04299||1ph|2fo|o
+Best Western Hotel Windorf|h|||Ernst-Meier-Straße 1|04249||1j3|1p6|o
+Best Western Plus Royal Suites|h|||Wintergartenstraße 4|04103||1vm|273|o
+Best Western Premier Royal Blue|h|||Grimmaische Straße 19|04109||1uo|25b|o
+Big Mama|h|3||Kurt-Schumacher-Straße 23|04105||1wn|258|o
+Book Hotel|h|3||Auguste-Schmidt-Straße 6|04103||1th|265|o
+Brera Serviced Appartments|h|||Große Fleischergasse 19|04109||1v6|23m|o
+Brigitte|mh|||Getzelauer Straße 32|||1fi|2bz|o
+Capri by Fraser|h|||Brühl 76|04109||1v8|25w|o
+Casablanca|mh|||Ossietzkystraße 36/38|04347||204|2f6|o
+Days Inn Leipzig City Centre|h|||Gerichtsweg 12|04103||1u2|29n|o
+Days Inn Leipzig Messe|h|||Seehausener Straße 29|04158||29x|264|o
+Dorint Hotel Leipzig|h||||||1ta|283|o
+Drei Linden|h|3||Kastanienweg 11|04178||1w0|1bx|o
+Elaya Hotel Leipzig City Center|h|||Hainstraße 21|04109||1ve|23v|o
+Engelsdorfer Backhaus|mh||||||1tb|2wn|o
+Felix Suiten|h||||||1ui|26k|o
+Ferienwohnungen im "Fleckschen Gut"|mh|||Augustinerstraße 18|04289||1le|2iz|o
+Fortuna Klause|mh|||Riesaer Straße 101|04328||1wh|2uf|o
+Fürstenhof|h|||Tröndlinring 8|04105||1w0|23s|o
+Gasthaus Neue Pfefferkiste|mh||||||1vu|2jd|o
+Gaststätte "Neuer Weg" (Schönfeld)|mh|||Bachstelzenweg|||213|1vl|o
+Good Morning+ Leipzig|h|||Tauchaer Straße 260|04349||26o|2pf|o
+Groners Hostel|ah|||Katharinenstraße 13|04109||1v9|24a|o
+Guesthouse|mh|||Mendelssohnstraße 7|04109||1up|20t|o
+Gwuni Mopera|h||||||1t7|25p|o
+Gästehaus Leipzig|h|||Wächterstraße 32|04107||1t0|22r|o
+H4 Hotel Leipzig|h|4||Schongauerstraße 39|04328||1xi|2ub|o
+Herberge + Sauna am Gutspark|mh||||||1jv|1rt|o
+Herberge in der Buttergasse|mh|2|||||1jt|1ru|o
+Homeplanet Hostel|ah|||Bornaische Straße 56|04277||1lf|25u|o
+Hostel & Garten Eden|ah|||Demmeringstraße 57|04177||1th|1qt|o
+Hostel & Hotel Five Elements|ah|||Kleine Fleischergasse 8|04109||1v2|23u|o
+Hostel Viktoria|ah|||Viktoriastraße|04317||1rt|2ci|o
+Hotel Adler|h|||Jesewitzer Straße 10|04318||1vw|2ih|o
+Hotel Am St. Georg|h|||Brodauer Weg 25|04129||270|26c|o
+Hotel Atlas|h|||Eisenbahnstraße 10|||1wb|2ad|o
+Hotel Berlin|h|||Riebeckstraße 30|04317||1rn|2ch|o
+Hotel Carl von Clausewitz|h|||Muldentalstraße 44|04288||1eo|2s6|o
+Hotel Gasthof Alt Engelsdorf|h|||Engelsdorfer Straße 290|04319||1t8|2yx|o
+Hotel Hiemann|h||||||2a0|23c|o
+Hotel Leipzig City Nord by Campanile|h|||Wittenberger Straße 87|04129||21m|27b|o
+Hotel Markgraf|h|||Körnerstraße 36|04107||1qj|24h|o
+Hotel Michaelis|h|||Paul-Gruner-Straße 44|04107||1rh|248|o
+Hotel Residenz|h|||Residenzstraße 43|04356||2gv|2n1|o
+Hotel am Bayrischen Platz|h|||Paul-List-Straße 5|04103||1s2|26a|o
+Hotel de Saxe|h|||Gohliser Straße 25|04155||1za|22q|o
+Hotel und Restaurant zur Messe|h|||Delitzscher Landstraße 56|04158||29k|248|o
+Hotel zur alten Stadtkellerei Leipzig|h|||Dessauer Straße 6|04129||1zf|283|o
+INNSIDE by Meliá|h|||Gottschedstraße 1|04109||1ul|237|o
+IntercityHotel Leipzig|h|4||Tröndlinring 2|04105||1vz|24p|o
+Internationales Gästehaus Leipzig|mh|||Heinrichstraße 39,41|||1to|2bk|o
+Jahrhunderthotel Leipzig|h|||Prager Straße 153|04317||1p0|2d4|o
+Leipzig Apartmenthaus|h||||||1w4|29g|o
+Leipziger Hotel|h|||Hallesche Straße 190|04159||279|1bj|o
+Lindenau Inn|h||||||1tf|1u9|o
+Luga Homes|h|||Kurt-Schumacher-Straße 31|04105||1wp|258|o
+MEININGER Hotel Leipzig Hauptbahnhof|h|||Brühl 69|04109||1vb|25w|o
+Marriott|h|||Am Hallischen Tor 1|04109||1vl|24y|o
+Me and All Hotel Leipzig|h|||Wintergartenstraße 15-17|04103||1vr|27e|o
+Meisterzimmer|mh||||||1r0|1oq|o
+Merseburger Hof|h|||Merseburger Straße 107|04177||1tz|1r2|o
+Miaboda Appartements|mh|||Paul-Gruner-Straße 44A|04107||1ri|244|o
+Motel One Leipzig-Augustusplatz|h|2||Ritterstraße 4|04109||1um|25k|o
+Motel One Leipzig-Nikolaikirche|h|2||Nikolaistraße 23|04109||1ux|256|o
+Multitude|ah||||||1td|1u5|o
+Music Hostel im Noch Besser Leben|h||||||1s6|1ss|o
+N8 Rooms|mo||||||1sc|25i|o
+Parkhotel Diani|h|4||Connewitzer Straße 19|04289||1kp|2gz|o
+Pension "Lutherburg"|mh||||||20t|27k|o
+Pension 15Ahh|mh|||Gräfestraße 15A|04129||23d|26n|o
+Pension Am Bahnhof Holzhausen|mh|||Stötteritzer Landstraße 37|04288||1lc|2sa|o
+Pension Am Stadtrand Leipzig|mh||||||26e|28z|o
+Pension Am Thekla-Park|mh|||Tauchaer Straße 84|04349||25m|2k0|o
+Pension Auenwald|mh||||||1vv|1pi|o
+Pension Bautzmann|mh|||Bautzmannstraße|04315||1vq|2g0|o
+Pension Bremer|mh|||Lindenthaler Hauptstraße 139|04158||272|1qc|o
+Pension Burgaue|mh|||Südstraße 9|04178||206|1hp|o
+Pension Citynah Leipzig|mh|||Zweinaundorfer Straße 18a|04318||1t7|2ej|o
+Pension Geistert|mh|||Bahnhofsallee|04288||1eq|2u9|o
+Pension Gießerstraße|mh|||Gießerstraße 96|04229||1of|1qn|o
+Pension Großmann|mh|||Karl-Liebknecht-Straße 22|04107||1rm|23v|o
+Pension L.E.|ah|||Arndtstraße 46|04275||1py|24d|o
+Pension Lehdenhof|h|||Albrecht-Dürer-Weg 14|04328||1x1|2sj|o
+Pension Leipzig|mh|||Nordstraße 58|04105||1xn|24a|o
+Pension Leipzig Süd|mh|||Fichtestraße 12|||1o6|23g|o
+Pension Lindenthal|h|||Lindenthaler Hauptstraße 46|04158||29h|1rr|o
+Pension M14|mh|||Johannes-R.-Becher-Straße 10|04279||1jk|2as|o
+Pension Petit|mh|||Am Eichwinkel 8b|04279||1et|2ab|o
+Pension Probstheida|mh|||Russenstraße 57|||1le|2jw|o
+Pension Schützenhof|h|||Hans-Driesch-Straße 2b|04179||1xk|1td|o
+Pension Zur 102|mh|||Georg-Schumann-Straße 102|04155||216|20v|o
+Pension am Stern|mh|||Bornaische Straße 124|04279||1if|27e|o
+Pension piano forte|mh||||||1qz|248|o
+Pension „Preußenstraße"|mh||||||1ka|2n4|o
+Pentahotel Leipzig|h|||Großer Brockhaus 3|04103||1ux|27p|o
+Plagwitzer Hof|h|||Gießerstraße 28|||1qv|1r5|o
+Premier Inn|h|||Brandenburger Straße 2b|04103||1vs|275|o
+Premier Inn Leipzig City Oper|h|||Goethestraße 8|04109||1v5|25y|o
+Royal International|h|||Richard-Wagner-Straße 10|04109||1vp|24z|o
+Sachsenpark Hotel|h|4||Walter-Köhn-Straße 3|04356||2bf|2bv|o
+SchlafGut AppartementHotel|h|2||Nürnberger Straße 1|04103||1u2|276|o
+SchlafGut Pension|h|||Brühl 64-66|04109||1vb|25g|o
+Schloss Breitenfeld Tagungszentrum|h|4||Lindenallee 8|04158||2ct|1vd|o
+Schwalbennest|mh|||Hegelstraße 1|04157||22y|25o|o
+Seaside Park|h|||Richard-Wagner-Straße 7|04109||1vm|25h|o
+Seminaris Hotel Leipzig|h|4||Hans-Driesch-Straße 27|04179||1xd|1oj|o
+Space Hotel|h|2||Wurzner Straße 4|04315||1ub|2de|o
+Spirit Lodge|ah|||Zschochersche Straße 23|04229||1si|1ud|o
+Stern Hotel Garni|h|||Merseburger Straße 160c|04179||1vh|1lt|o
+TH Hotel Leipzig Messe|h|||Delitzscher Landstraße 47|04158||29c|248|o
+Townhouse Vagabond Club|h|||Thomaskirchhof 13/14|04109||1uc|23q|o
+Trafford Sky Homes|h|4||Nikolaistraße 20|04109||1v4|25d|o
+Travel24 Hotel - Ringmessehaus|h|||Tröndlinring 9|04105||1w3|23n|o
+ViaCity|h|3||Karl-Liebknecht-Straße 40|04107||1qq|23y|o
+Voyage Pension|mh|||Erikenstraße 8|04249||1a1|1lz|o
+Werner-Heisenberg-Haus|mh|||Vor dem Hospitaltore 2|04103||1s5|29x|o
+Wombat’s City Hostel Leipzig|ah|||Jacobstraße 1|04105||1vw|22o|o
+Zills Tunnel|mh|||Barfußgäßchen 9|04109||1uw|23x|o
+Zimmervermietung Gehring|mh||||||16u|1ax|o
+Zimmervermietung Markus Kiy|ah|||Georg-Schwarz-Straße 16|||1ui|1qz|o
+Zur Sonne|h||||||1qo|2qd|o
+acora|h|||Anton-Zickmantel-Straße 44|04249||1kd|1pl|o
+pension adagio|mh|||Heinrich-Mann-Straße 32|04157||23v|23z|o
+prima|mh|||Dresdner Straße 82|04317||1u2|2cy|o
+FEWO-Knobloch|ap||4||||1lq|2r0|mo
+Ferienwohnung Leipzig Ost|ap||2|Stegerwaldstraße 4|04318||1t7|2gy|mo
+Ferienwohnung Lillehus|ap||1|Täschners Garten 4|04288||1l6|2pn|mo
+ART-HAUS-LEIPZIG Apartments|ap||||||1vm|2ic|mo
+Abito Suites|ch|||Grimmaische Straße 16|04109||1ug|25n|mo
+Alter Bahnhof Stötteritz|ch|||Güntzstraße 2|04299||1qd|2er|mo
+Apartments Leipzig|ap|||Riebeckstraße|04317||1rp|2ci|mo
+Appartement touristique (nom non renseigné)|ap||||||1pc|1we|mo
+Appartement touristique (nom non renseigné)|ap|||Augustinerstraße 22|04289||1le|2iu|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1r0|2po|mo
+Baumhaus|ch||||||24e|26f|mo
+Chalet (nom non renseigné)|ch||||||1g1|279|mo
+City Park Apartment Rosa|ap|||Rosa-Luxemburg-Straße 40|04315||1w9|29j|mo
+Die Senfbude - Apartments and Workshops|ap|||Albrechtshainer Straße 28a|04316||1pw|2m5|mo
+FeWo-Handke|ap|||Zum Kleingartenpark|04318||1vj|2i8|mo
+Ferienwohnung Brammer|ap||||04275||1o7|21w|mo
+Ferienwohnung Sachse|ap|||Ludwig-Hupfeld-Straße 1|||1y4|1k1|mo
+Ferienwohnung am Auwald|ap|||Perrestraße 2|04229||1nu|1w5|mo
+Finnhütte 1|ch||||||22w|1mm|mo
+Finnhütte 10|ch||||||22x|1mb|mo
+Finnhütte 11|ch||||||22x|1m9|mo
+Finnhütte 2|ch||||||22w|1ml|mo
+Finnhütte 3|ch||||||22w|1mk|mo
+Finnhütte 4|ch||||||22w|1mi|mo
+Finnhütte 5|ch||||||22w|1mh|mo
+Finnhütte 6|ch||||||22w|1mg|mo
+Finnhütte 7|ch||||||22x|1me|mo
+Finnhütte 8|ch||||||22x|1md|mo
+Finnhütte 9|ch||||||22x|1mc|mo
+Gregor Ku Apartment|ap||||||1tp|2g1|mo
+Gästewohnung im Auewald|ch|||Marienweg 1|||226|1tv|mo
+Habyt|ap|||Berliner Straße 22|||1x8|25r|mo
+Home Shanti|ap|||Schletterstraße 18|04107||1rx|250|mo
+LieferMaus.de - Getränke Lieferservice Leipzig|ap|||Riesaer Straße 54|04328||1w0|2ox|mo
+Lss|ch|||Lauchstädter Straße 10|04229||1ri|1u0|mo
+Maison d'hôtes (nom non renseigné)|mh||||||232|2h8|mo
+Maison d'hôtes (nom non renseigné)|mh|||An den Theklafeldern 1|04328||1xo|2o6|mo
+Riemann2|ap|||Riemannstraße 54|04107||1se|239|mo
+SchlafGut CityAppartements|ch|||Nordstraße 1|04105||1vy|24a|mo
+Schöner Wohnen in Leipzig - Long Stay Apartments|ap|||Henricistraße 7|04177||1u0|1tj|mo
+Villa-LE|ap||||||1kw|2d6|mo
+Wohnung Rocco|ap|||Holsteinstraße 5|04317||1sb|2eo|mo
+Wohnungsvermietung Schmidt|ap|||Seitenstraße 26|04288||1e8|2tt|mo
+Yuma Apartments|ap||||||1xa|25c|mo
+ZEITRAUM10 Apartmentvermietung|ap|||Wurzner Straße|04315||1uh|2dj|mo

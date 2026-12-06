@@ -1,0 +1,11 @@
+@de_lonitz|50.5|12.6|de|Lößnitz
+Pension zur Linde|mh||2|Kühnhaider Straße 38|08294||x1|17m|o
+Berggasthof & Pension Neu-Friedrichsruh|mh|||Lenkersdorfer Straße 6|08294||z9|180|o
+Gasthof Dreihansen|mh|||Dreihansner Straße 8|08294||wh|14c|o
+Landpension Hübner|mh|||Hauptstraße 10|08294||10u|143|o
+Naturherberge Affalter|ah|||Weg zur Jugendherberge 4|08294||11d|182|o
+Pension Simone|mh|||Hauptstraße 23b|08294||129|15o|o
+Ferienhaus Nobis|ch|||Hauptstraße 103|08294||15x|1ar|mo
+Ferienwohnung "Schönburgscher Hof"|ap|||Hartensteiner Straße 7|08294||16k|1bc|mo
+Ferienwohnung Kupke|ap|||Forststraße 12D|08294||17i|1c1|mo
+Maison d'hôtes (nom non renseigné)|mh|||Dreihansner Straße 8a|08294||wj|148|mo

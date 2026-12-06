@@ -1,0 +1,5 @@
+@de_erlenbach|49.0|9.1|de|Erlenbach
+Gasthof Rebstock|h|||Weinsberger Straße 14|74235||1b1|1ap|o
+Gaststätte Ludwig|h|||Hauptstraße 19|74235||1c0|18y|o
+Gaststätte Schanzenbach|h|||Hauptstraße 31|74235||1c6|18s|o
+Hôtel (nom non renseigné)|h|||Heilbronner Straße 20|74235||1bn|188|mo

@@ -1,0 +1,5 @@
+@de_bellheim|49.0|8.1|de|Bellheim
+Knittelsheimer Mühle|h|3|10||||1jg|18a|o
+Bellheimer Braustübl|h|||Hauptstraße 78|76756||1h4|1dh|o
+Gästehaus Bell Inn|mh|||Zeiskamer Straße 45|76756||1i4|1do|o
+Lindner's Hotel|h|||Postgrabenstraße 54|76756||1iz|1d6|o

@@ -1,0 +1,20 @@
+@de_senheim|49.9|7.1|de|Senheim
+Hotel - Weingut Schützen|h||11|Brunnenstraße 13|56820||1fp|v6|o
+Altes Weingut an der Vogtei|mh||6|Neustraße 16|56820||1fe|uz|o
+Pension Moselblick|mh||5|Fährstraße 17|56820||1fr|sx|o
+Gästehaus Mogge|mh||3|Recklinghäuser Straße 4|56820||1fr|v5|o
+Gästehaus Richard Sehl|mh||2|Im Kalmet 8|56820||1e7|tq|o
+Bei Stenze|mh|||Neustraße 15|56820||1fh|v4|o
+Ferienweingut Karl Desoye|mh|||Brunnenstraße 15|56820||1fq|va|o
+Gästehaus Thiesen|mh|||Altmai 41|56820||1fx|va|o
+Hotel "Zur Brücke"|h|||Moselweinstraße 3|56820||1f8|sf|o
+Hotel Weinhaus Halfenstube|h|||Moselweinstraße 30|56820||1fv|ss|o
+Hotel-Restaurant Deis|h|||Moselweinstraße 38|56820||1g0|sk|o
+Pension Weingut Enck-Menten|mh|||Zeller Straße 48|56820||1eo|uj|o
+Weingut Brennerei Loescher Erben|mh|||Neustraße 3|56820||1fn|v7|o
+Weingut Friedrich Schmitz|mh|||Altmai 33|56820||1fw|v5|o
+Weingut Wilfried Boos|mh|||Am Gestade 1|56820||1fu|ug|o
+Ferienwohnung Weingut Vornhecke|ap|||Zeller Straße 74|56820||1ef|uj|mo
+Ferienwohnungen Sehl|ap|||Brunnenstraße 26|56820||1fr|vd|mo
+Gästehaus Desoye-Becker|ap|||Zeller Straße 9|56820||1f2|uw|mo
+Weingut-Ferienwohnungen Deis|ap|||Zeller Straße 33|56820||1eo|up|mo

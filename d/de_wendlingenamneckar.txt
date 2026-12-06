@@ -1,0 +1,4 @@
+@de_wendlingenamneckar|48.5|9.2|de|Wendlingen am Neckar
+Hotel Villa Behr|h|4|12|Behrstraße 90|73240||1cf|1cz|o
+FAIR HOTEL Erbschenk|h||||||1c3|1e2|o
+Löwen|h|||Nürtinger Straße 1|73240||1ax|1bw|o

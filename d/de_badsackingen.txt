@@ -1,0 +1,16 @@
+@de_badsackingen|47.4|7.8|de|Bad Säckingen
+Hotel am Hochrhein|h|3|72|Rheinuferstraße 30|79713||159|10i|o
+Kater Hiddigeigei|h||11|Tanzenplatz 2|||162|15e|o
+ChickNick's im Scheffelhof|h||||||165|13o|o
+Gästehaus Hallwyler Hof|mh|||Rheinbrückstraße 48|79713||163|15n|o
+Heuhotel Isele Hof|mh||||||192|170|o
+Hotel Goldener Knopf|h|||Rathausplatz 9|79713||16d|15p|o
+Hotel Rheinsberg|h||||||18w|1f3|o
+Hotel Schneider|h|||Gießenstraße 21|79713||15u|14f|o
+Hotel Schweizerblick|h|||Schneckenhalde 1|79713||191|134|o
+Hotel St. Fridolin|h||||||195|17m|o
+Hotel Zur Flüh|h|3||Weihermatten 38|79713||17w|118|o
+Restaurant und Hotel Zum Schwarzen Walfisch|h||||||16d|15d|o
+Appartment am Waldbad|ap|||Bannweg 2|79713||19v|15k|mo
+City Apartment|ap|||Werderstraße 11|79713||16i|14d|mo
+Ferienwohnung Theobald|ap|||Purkersdorfer Straße 35|79713||195|153|mo

@@ -1,0 +1,6 @@
+@de_malsch|48.7|8.2|de|Malsch
+Auf der Bühn'|h|3|||||1fb|zj|o
+FeWo Haus Marlies|mh||||||47g|3np|o
+Hotel Kraichgauidylle|h|||Hauptstraße 65|69254||47h|3p6|o
+Millennium Motel|h|3||Daimlerstraße 47|76316||1gi|tf|o
+B&B Kolhof|ap|||Zamárdi Straße 25|69254||489|3s3|mo

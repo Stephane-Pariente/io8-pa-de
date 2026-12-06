@@ -1,0 +1,6 @@
+@de_sattelbogen|49.0|12.5|de|Sattelbogen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Sattelbogener Hof|h|||Im Wiesental 2|93455||un|w3||1
+Chalet (nom non renseigné)|ch||||||tt|xd|mo
+Chalet (nom non renseigné)|ch||||||tv|y2|mo
+Chalet (nom non renseigné)|ch||||||u9|x5|mo

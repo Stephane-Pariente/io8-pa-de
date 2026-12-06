@@ -1,0 +1,12 @@
+@de_plattling|48.6|12.7|de|Plattling
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Bayerischer Löwe|h|||Straubinger Straße 31|94447||1ef|1a1|o
+Hotel Liebl|h||||||1do|19v|o
+Hotel Preysinghof|h|||Preysingplatz 19|94447||1d9|1c3|o
+Hotel Zur Isar|h|3||Passauer Straße 2|94447||1ck|1cs||1
+Hotel-Restaurant Liebl|h|||Bahnhofsplatz 3|94447|||||1
+vila-belaggio|pe|||Bahnhofsplatz 13|94447|||||1
+villa belaggio|mh|||Bahnhofplatz 13|94447||1dm|19f|o
+Boardinghouse Plattling|ap|||Deggendorfer Straße 73|||1ff|1ff|mo
+Ferienwohnung Birkenmayer|ap|||Schiltorn-Isarweg 11|94447||||m|1
+Wohnmobilstellplatz Plattling|cp|||Georg-Eckl-Straße|94447||||m|1

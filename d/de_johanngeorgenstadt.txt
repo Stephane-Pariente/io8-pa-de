@@ -1,0 +1,15 @@
+@de_johanngeorgenstadt|50.3|12.5|de|Johanngeorgenstadt
+Hotel Erlebnis Wald|h||16|Schwefelwerkstraße 36|08349||10o|1hd|o
+An der Kammloipe|h||||||10n|1hs|o
+EC Heim|mh||||||120|1lu|o
+Haus Auersberg|mh|||Sauschwemme 4|08349||13w|17k|o
+Jugendherberge Johanngeorgenstadt|ah|||Hospitalstraße 5|08349||y5|1r6|o
+Landhaus Sonnentau|h|||Schwefelwerkstraße 34|08349||10l|1hg|o
+Pension Edelweiß|mh|||Jugelstraße 18|08349||xq|1pz|o
+Pension Erbgericht|mh|||Preißler-Zechenweg 1|08349||v7|1kf|o
+Pension Oberwildenthal|mh||||||11a|14c|o
+Wanderheim|mh|||Jugelstraße 52|08349||w0|1k2|o
+Ferienwohnung "Sauschwemme"|ap||2|Suaschwemme 11|08349||12f|17a|mo
+Ferienhaus am Wald|ch|||Sosaer Straße 10|08349||141|1ea|mo
+Ferienzimmervermietung "Zur alten Poststraße"|ap|||Pachthausstraße 38|08349||119|1ub|mo
+Schanzenbaude an der Erzgebirgsschanze|ch||||||yx|1jz|mo

@@ -1,0 +1,16 @@
+@de_forbach|48.5|8.1|de|Forbach
+Das Waldhaus|h|||Hauptstraße 2|76596||1dg|20g|o
+Gästehaus Braun|h|||Herrenwies 23|76596||18d|19y|o
+Haus Herrenwies|mh||||||18d|1b7|o
+Heinrich-Kastner-Jugendherberge Forbach-Herrenwies|ah|||33|76596||18i|186|o
+Hotel Bergschössl Herrenwies|h|||Herrenwies 21|76596||189|19y|o
+Hotel-Pension am Mühlbach|h|||Mühlbachweg 4|76596||1dl|1z4|o
+Landgasthof Waldhorn|h|||Murgtalstraße 67|76596||1fa|20p|o
+Löwen|mh||||||1dd|20c|o
+Naturfreundehaus Holderbronn|ah|||Holderbronnenweg 45|76596||19g|1xf|o
+Pfadfinderzentrum Raumünzach|mh|||8|76596||12s|1xi|o
+Privatpension Wunsch|mh|||Klammstraße 18|76596||1dg|1z7|o
+Freizeitheim Forbach|ch|||Erbersbronn 13|76596||11i|1qd|mo
+Freizeitheim der Christuskirche|ch|||Kirschbaumwasen 4|76596||z2|1ym|mo
+Naturfreundehaus Adolf Blessing|ch|||Erbersbronn 8|76596||121|1qw|mo
+Ski- und Wanderheim TB Gaggenau|ch|||16|76596||un|158|mo

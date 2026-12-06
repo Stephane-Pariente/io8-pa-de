@@ -1,0 +1,26 @@
+@de_mulheimanderruhr|51.2|6.7|de|Mülheim an der Ruhr
+B&B Hotel|h||101|Tourainer Ring 31|45468||1se|1eg|o
+Best Western|h|4|51|Hans-Böckler-Platz 19|45468||1rs|1g1|o
+Hotel Franky´s Wasserbahnhof Mintard|h|3|19|August-Thyssen-Straße 129|45481||1cy|1l0|o
+Bungalow am Schloß Broich|h||4|Am Bahnhof Broich 4|45479||1qw|1bm|o
+Dümptener Hof|h||||||20n|1g6|o
+Gartenhotel Luisental|h|||Trooststraße 2|45468||1p5|1dn|o
+Haus Kastanienhof|h|||Dimbeck 27|45470||1p6|1g5|o
+Holiday Inn Express|h|3||Schloßstraße 44|45468||1r3|1dr|o
+Hotel Am Schloß Broich|h|||Am Schloß Broich 27|45479||1qy|1bl|o
+Hotel Friederike|h|||Friedrichstraße 32|45468||1q6|1e6|o
+Hotel Kocks|h|||Mühlenberg 20|45479||1qt|1c0|o
+Hotel Thiesmann|h||||||1of|1gh|o
+Hotel U.|h|3||Aktienstraße 241|45473||1w8|1lh|o
+Hotel am Oppspring|h|||Werdener Weg 45|45470||1p2|1ii|o
+Hotel am Ruhrufer|h|||Dohne 105|45468||1nx|1d6|o
+Just Stay|h|||Mellinghofer Straße 277|45475||1zs|1g7|o
+Kämpgens Hof|h|||Denkhauser Höfe 46|45475||1zv|1ha|o
+Minsu|h|||Kohlenstraße 3|||1sh|1er|o
+Mölleckens Altes Zollhaus|h|||Duisburger Straße 239|45478||1rd|14f|o
+Raffelberger Hof|h|||Akazienallee 19|45478||1t6|yc|o
+Sassenhof|h|||Schellhockerbruch 23|45478||1or|10l|o
+T&T Hotel by Thiessmann|h|||Kalkstraße 23|45468||1s0|1h7|o
+Tante ALMA‘s|h|||Schloßstraße 28-30|||1ra|1e6|o
+Apartment Scharpenberg|ap|||Scharpenberg 57a|45468||1oz|1el|mo
+Gästehaus Mülheim|ap|||Goetheplatz 4|45468||1t0|1hr|mo

@@ -1,0 +1,6 @@
+@de_ammerndorf|47.5|9.3|de|Ammerndorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienhaus Anna|x|||Meisenweg 7|90614||192|1et|m|1
+Ferienwohnung (im Bau)|ch|||Marktplatz 4|90614||eth|byu|mo
+Ferienwohnung Fam. Kirschbaum|x|||Vogtsreichenbacher Str. 4|90614||||m|1
+Ferienwohnungen Gabriele Großmann|ap||||||erp|brg|mo

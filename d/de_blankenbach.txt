@@ -1,0 +1,3 @@
+@de_blankenbach|49.9|9.1|de|Blankenbach
+Hotel Brennhaus Behl|h|||Krombacher Straße 2|63825||1a1|108|o
+Landhotel Windlicht|h|||Tannenstraße 1|||1c9|ui|o

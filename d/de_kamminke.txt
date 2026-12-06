@@ -1,0 +1,10 @@
+@de_kamminke|53.7|14.1|de|Kamminke
+Jugendbegegnungs- und Bildungsstätte Golm|ah||36|Dorfstraße 33|17419||1d3|tu|o
+Gasthaus "Haffblick"|h|2||Wieckstraße 12|17419||1ax|uc|o
+Ferienhaus "Uns Hus"|ch||||||1bg|t2|mo
+Ferienhaus Hornhecht|ch||||||1bg|t4|mo
+Ferienhaus Juhnke|ch||||||1du|u6|mo
+Ferienhaus „Uns lütt‘ krup unner“|ch||||||1dw|u3|mo
+Ferienwohnung Zawalla|ap||||||1dj|uk|mo
+Ferienwohnungen Krohn|ap|||Dorfstraße 4|17419||1dv|tw|mo
+Inselglück Usedom|ch|||Mühlenweg 2|17419||1bo|tb|mo

@@ -1,0 +1,5 @@
+@de_winnenden|48.7|9.2|de|Winnenden
+Central Hotel|h|||Max-Eyth-Straße 7|71364||1cj|1gp|o
+Hahnen|h||||||13h|19a|o
+Le Village|h|||Max-Eyth-Straße 41|71364||1bq|1eb|o
+Traube Hanweiler|h|||Weinstraße 59|71364||16l|1fi|o

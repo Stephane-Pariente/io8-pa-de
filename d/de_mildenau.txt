@@ -1,0 +1,5 @@
+@de_mildenau|50.4|12.9|de|Mildenau
+Naturfreundehaus Rauschenbachmühle|ah|||Pfaumühlenstraße 2|09456||1d2|1jo|o
+Pension Mildenau|mh|||Dorfstraße 82|09456||1gt|1b4|o
+Ferienwohnung Preßnitztal|ap||||||1io|1q3|mo
+Hermergut|ch||||||1ac|1e2|mo

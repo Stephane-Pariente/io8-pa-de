@@ -1,0 +1,6 @@
+@de_burgstargard|53.3|13.2|de|Burg Stargard
+Hotel zur Burg|h||24|Am Markt 10-11|17094||1i7|uj|o
+Burghotel Stargard|h|||Burg 1|17094||1gv|ti|o
+Jugendherberge|ah|||Dewitzer Chaussee 7|17094||1i3|xd|o
+Maison d'hôtes (nom non renseigné)|mh|||Sabeler Weg 4|17094||1hq|uz|mo
+Waldpark Kreuzbruchhof|ap||||||1ou|11y|mo

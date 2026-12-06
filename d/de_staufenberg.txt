@@ -1,0 +1,14 @@
+@de_staufenberg|50.5|8.6|de|Staufenberg
+Biberfarm|h||||||6io|7nx|o
+Burghotel Staufenberg|h|4||Burggasse 10|35460||19q|za|o
+Gasthaus & Hotel "Felseneck"|mh|||Burggasse 7|35460||19m|zj|o
+Gasthaus zur Linde|h|||Treiser Straße 22|35460||18v|145|o
+Hotel Gut Wissmannshof|h||||||6te|7lv|o
+Hotel zum Ritter|h|||Herzogstraße 4|34355||6km|819|o
+Jugendburg und Sportbildungsstätte Sensenstein|ah||||||68w|81y|o
+Landheim "Haus Waldfried"|ah||||34355||6qe|7jd|o
+Pension Herbold|mh|||Gartenstraße 4|34355||6l7|7ob|o
+Pension Rialto|mh|||Gartenstraße 32|34355||6lg|7np|o
+Zum König von Hannover|mh|||Hannoversche Straße 22|34355||6l7|7np|o
+Zur Ecke 1|mh|||Obere Dorfstraße 2|34355||6ku|7nj|o
+Dahlheim-Ferien|ap||1|Sensensteinstraße 3a|34355||6cc|815|mo

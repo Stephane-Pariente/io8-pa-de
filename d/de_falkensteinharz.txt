@@ -1,0 +1,10 @@
+@de_falkensteinharz|51.5|11.1|de|Falkenstein/Harz
+Falk & Frei|h||24|Selketal 1|06463||1gb|1cn|o
+Forsthaus Friedrichshohenberg (Herberge, Pension)|ah|||Jägerhaus 1|06463||1mt|1sk|o
+Harz-Ring|h|||Froser Straße 1A|06463||213|213|o
+Pension "Zum Forsthaus"|mh|||Degenershausen 2|06543||1fz|1kb|o
+Pension Karina|mh||||||1sq|1tq|o
+Urlaub mit Herz im Harz|ap||3||||1lu|1hh|mo
+Ferienwohnung "Ihre Auszeit am Golfplatz"|ap|||Allee 8b|06463||1l1|1fx|mo
+Ferienwohnungen "Selketal" und "Eva"|ap|||Allee 13|06463||1l8|1ge|mo
+Thalmühle|ap|||Selketal 4|06463||1fa|1b1|mo

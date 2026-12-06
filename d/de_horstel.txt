@@ -1,0 +1,12 @@
+@de_horstel|52.1|7.4|de|Hörstel
+Bed, Bike, Breakfast bei Bruno|mh||1|Hainbuchenweg 17|48477||1ba|1bw|o
+AKZENT Hotel Saltenhof|h|||Kreimershoek 71|48477||1b2|19h|o
+Am nassen Dreieck|h|||Huckbergstraße|||1dh|1kb|o
+Gästehaus Am Hermann|mh|||Beethovenstraße 5|48477||19m|1ps|o
+Landgasthaus-Hotel Wenninghoff|h|||Hauptstraße 13|48477||1t2|tm|o
+Landhotel Altmann|h|||Ostenwalder Straße 109|48477||1uj|1dv|o
+Parkhotel Surenburg|h|4||Surenburg 13|48477||16m|1j7|o
+Privathotel Riesenbeck|h|||Sünte-Rendel-Straße 5|48477||18t|1qx|o
+Sasse|h||||||1sv|tj|o
+Xtra Gleis|h|||Bahnhofstraße 52|48477||1ib|1h9|o
+Münsterlandblick|ch|||Brumleystraße 53|48477||17c|20s|mo

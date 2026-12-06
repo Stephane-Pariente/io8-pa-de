@@ -1,0 +1,8 @@
+@de_grabfeld|50.3|10.2|de|Grabfeld
+Hotel am Rosenhügel Jüchsen|h|3|18|Aroldshäuser Straße 2|98631||1dl|2aj|o
+Dingslebener Gästehaus|mh||||||10p|316|o
+Pension Haack|mh|||Meininger Straße 30|98631||1fj|2an|o
+Chalet (nom non renseigné)|ch|4|||||1ak|15p|mo
+Ferienhaus "Zur Kuhtrift"|ch|||Am Hopfengarten 4|98631||182|1c3|mo
+Ferienhaus Jüchsental|ch|||Gasse 6|98631||15o|2r5|mo
+Ferienwohnung "Honigbergblick"|ap|||Heinrich-Heine-Straße 36|98631||1fw|2ah|mo

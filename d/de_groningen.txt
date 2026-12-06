@@ -1,0 +1,3 @@
+@de_groningen|51.8|11.1|de|Gröningen
+Pension Aigner|h||4|Göckingkstraße 22|39397||12b|wh|o
+Gasthof Jacobshöhe|h||||||128|s3|o

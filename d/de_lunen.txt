@@ -1,0 +1,10 @@
+@de_lunen|51.4|7.3|de|Lünen
+Retro-Art-Hotel Lünen|h|3|70|Dortmunder Straße 10|44536||1n8|1of|o
+Brauhaus Drei Linden|h|||Lange Straße 71|44532||1mr|1q2|o
+Haus Wieneke|mh||||||1rk|1mh|o
+Hotel An der Persiluhr|h|||Münsterstraße 25|44534||1ob|1qh|o
+Hotel am Siebenpfenningsknapp|h|||Borker Straße 281|44534||1wt|1l5|o
+Jugendherberge Cappenberger See|ah|||Richard-Schirrmann-Weg 7|44534||1tl|1ty|o
+Pension Am Leezenpatt|mh|||Bismarckstraße 23|44532||1lf|1p4|o
+Ringhotel Am Stadtpark|h||||||1mh|1r4|o
+Westermann's|h|||An der Wethmarheide 120|44536||1hx|1e3|o

@@ -1,0 +1,6 @@
+@de_frankenthalpfalz|49.4|8.2|de|Frankenthal (Pfalz)
+Victor's Residenz-Hotel Frankenthal|h|4|104|Mina-Karcher-Platz 9|67227||zz|166|o
+ACHAT Hotel|h|||Mahlastraße 18|67227||zi|16p|o
+Frankenthaler Hof|h|||Wormser Straße 134|67227||15d|16p|o
+Hotel Central|h||||||11b|170|o
+Hotel Weinstube Filling|h|||Nürnberger Straße 14|67227||11e|17u|o

@@ -1,0 +1,7 @@
+@de_spangenberg|51.0|9.5|de|Spangenberg
+Schloss Spangenberg|h||30|Zum Schloß 1|34286||x7|18z|o
+Brunnenblick|mh||||||wc|1aa|o
+Esse-Stuben|mh||||||x6|17r|o
+Das Sommerhaus - Buntekuh|ch|||Im Tal 13|34286||16p|1hx|mo
+Die Waldschmiede|ap|||Am Breiten Berge 2|||1c1|1ov|mo
+Ferienwohnung "Bunte Kuh"|ap||||||15x|1im|mo

@@ -1,0 +1,8 @@
+@de_tutzing|47.8|11.1|de|Tutzing
+Behringerheim|mh||||||tf|1bd|o
+Engelhof|h|||Heinrich-Vogl-Straße 9|82327||u4|1cj|o
+Gästehaus Maria-Hilf|mh|||Hauptstraße 17|82327||tn|1dj|o
+Hotel Garni Möwe|h|||Kirchenstraße 4a|82327||ue|1d6|o
+Hotel Garni zum Reschen|h||||||ur|1eg|o
+Hotel am See|h|||Marienstraße 16-18|82327||ur|1ew|o
+Tutzinger Hof|h|||Hauptstraße 32|82327||u8|1e5|o

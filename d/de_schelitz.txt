@@ -1,0 +1,14 @@
+@de_schelitz|49.8|10.8|de|Scheßlitz
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gaststätte Giechburg|h||5|1|96110||172|1x5|o
+Brauerei Hartmann|h|||Fränkische-Schweiz-Straße 26|96110||1ds|28g|o
+Hotel Gasthof Krapp|h||||||1d2|1t9|o
+Hotel Schloss Burgellern|h|4||Kirchplatz 1|96110|||||1
+Hotel Sonne|h|||Fränkische-Schweiz-Straße 1|96110||1e5|27b|o
+Naturfreundehaus Bamberg|ah|||Rabensteinweg 23|96110||1bp|21u|o
+Schloß Burgellern|h|4||Kirchplatz 1|96110||1g6|1w4|o
+Würgauer Haus|ah||||||1el|28i|o
+Appartement touristique (nom non renseigné)|ap||||||1du|2qk|mo
+Chalet Weinberg|ch|||Oberer Weinberg 22|96110||1ee|26u|mo
+Ferienidyll|ap|||Jägersteig 18|96110||18j|1z0|mo
+Motel (nom non renseigné)|mo||||||1it|1hq|mo

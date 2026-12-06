@@ -1,0 +1,19 @@
+@de_attendorn|51.0|7.7|de|Attendorn
+Hanse Hotel|h|4|42|Finnentroper Straße 26|57439||yx|1n8|o
+Hof Roscheid|h||2||||11e|11f|o
+Akademie Biggesee|ah||||||w6|1d7|o
+Ferienhof Familie Pulte|mh||||||xm|1yg|o
+Haus Schnepper|h|||Talstraße 19|57439||tc|1zj|o
+Hotel Haus Biggen|h||||||10z|1s0|o
+Hotel Rauch|h||||||yt|1kk|o
+Hotel Restaurant Mertens|h||||||v6|1d7|o
+Hotel Struck|h|4||Repetalstraße 245|57439||xn|23r|o
+Hotel zur Post|h|||Niederste Straße 7|57439||z4|1ks|o
+Landhotel Repetal|h|||Dünscheder Straße 8|57439||y9|23z|o
+Pension Droege|mh||||||w0|1x7|o
+Pension H. Goebel|mh|||Kapellenweg 3|57439||xk|23j|o
+Pension Keseberg|mh||||||149|18r|o
+Pension Wicker|mh||||||12z|1ib|o
+Romantikhotel Platte|h|4||Repetalstraße 219|57439||vg|21w|o
+Villa Klassika - Pension Jürgens|mh|||Repetalstraße 249|57439||xt|23x|o
+Ferienwohnungen Haus Schulte|ap||||||uo|1rg|mo

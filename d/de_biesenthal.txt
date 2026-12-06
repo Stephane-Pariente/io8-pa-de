@@ -1,0 +1,5 @@
+@de_biesenthal|52.6|13.4|de|Biesenthal
+Ferienpark am Hellsee|mh|||Hellmühler Weg|16359||16o|1hw|o
+Kleines Rathaus|mh|||Berliner Straße|16359||19v|1s7|o
+Pension am Wukensee|mh|||Akazienallee 5|16359||1d9|1l6|o
+Gästewohnung der Stadt|ch||||||1ab|1vk|mo

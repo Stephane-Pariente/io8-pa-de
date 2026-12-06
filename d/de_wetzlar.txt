@@ -1,0 +1,43 @@
+@de_wetzlar|50.4|8.3|de|Wetzlar
+Michel Hotel Wetzlar|h|4|150|Bergstraße 41|35578||16b|1m6|o
+Best Western Hotel Wetzlar|h|3|68|Karl-Kellner-Ring 42|35576||18c|1jn|o
+Hotel Bürgerhof|h||62|Konrad-Adenauer-Promenade 20|35578||172|1l3|o
+Sport- und Bildungsstätte Wetzlar|ah||35|Friedenstraße 99|35578||142|1qc|o
+Naunheimer Mühle|h|4|33|Mühle 2|35584||1dy|1q9|o
+Hotel Spilburg|h||20|Schanzenfeldstraße 13|35578||161|1ra|o
+Hotel Herzoglicher Hof|h||16|Herzoglicher Hof 1e|35578||175|1k0|o
+Gasthof Adler|mh||7|Gießener Straße 1|35582||18c|2az|o
+Restaurant-Pension Adria|mh||6|Hauptstraße 55|35579||14l|169|o
+B&B Hotel|h|||Wolfgang-Kühle-Straße 2|35576||19u|1m8|o
+City Hotel Wetzlar|h|||Bahnhofstraße 31|35576||19l|1k5|o
+DJH Jugendherberge Wetzlar|ah|||Richard-Schirrmann-Straße 3|35578||14l|1nv|o
+Ernst Leitz Hotel|h|||Am Leitz-Park 8|35578||169|1t6|o
+Gambrinus Hotel & Restaurant|h|||Gießener Straße 20|35582||18b|2bj|o
+Hotel Blankenfeld|h|||Im Amtmann 20|35578||14t|1s5|o
+Hotel Wöllbacher Tor|h|||Goethestraße 14|35578||17g|1kv|o
+Lupo Tec|mh|||Edgar-Hobinka-Straße 5|35578||163|1rz|o
+Pension Domblick|mh|||Langgasse 64B|||17w|1j9|o
+Spilburg Apartments|h|||Spilburgstraße 3|35578||15i|1pk|o
+Wetzlar Altstadt|mh|||Krämerstraße 2|35578||174|1jr|o
+Wetzlarer Hof|h|||Obertorstraße 3|35578||16s|1l4|o
+Gästehaus Alte Druckerei|ch||4||||1e4|1g2|mo
+Maison d'hôtes (nom non renseigné)|mh||4|Lahnstraße 39|35578||176|1jh|mo
+Adapt Apartments Wetzlar|ap|||Gloelstraße 4|35576||18w|1jz|mo
+Appartement touristique (nom non renseigné)|ap|||Philippstraße 21|35586||1em|1fs|mo
+Ferienwohnung Albini|ap|||Albinistraße 6|35576||195|1ji|mo
+Ferienwohnung Alpenkristall 2|ap|||Stoppelberger Hohl 41|35578||13t|1mr|mo
+Ferienwohnung Sonnenblick Wetzlar|ap|||Am Hainberg 48|35585||1mq|1qr|mo
+Ferienwohnung Wetzlar Am Bleistift|ap|||Stoppelberger Hohl 75|35578||13m|1na|mo
+Ferienwohnung Wetzlar-Nauborn|ap|||Zum Kirschenwäldchen 6|35580||104|1he|mo
+Ferienwohnung am Dom|ap|||Schmiedgasse 8|35578||174|1kf|mo
+Ferienwohnung am Wetzbach|ap|||Nauborner Straße 146|35578||13a|1k2|mo
+Ferienwohnung in Wetzlar|ap|||Stoppelberger Hohl 111|35578||13c|1oo|mo
+Ferienwohnung in Wetzlar|ap|||Geiersberg 10|35578||16a|1ko|mo
+Ferienwohnungen in Wetzlar|ap|||Reinbergstraße 11|35580||107|1fh|mo
+Ferienwohungen La Villa|ap|||Rückersboden 18|35579||130|15r|mo
+Fewo Wetzlar|ap|3||Schöne Aussicht 23|35585||1na|1py|mo
+Haus Adelheid|ap|||Johanneshof 53|35578||13p|1kn|mo
+Haus Leipscher|ch|||Braunfelser Straße 66|35578||15w|1d4|mo
+Siebenmühlental|ap|||Zum Boden 29|35580||123|1he|mo
+Zimmervermietung Lautz|ap|||Wacholderberg 2a|35583||19f|1rl|mo
+Zuhause auf Zeit|ap|||Birkenweg 14|35586||1fg|1gs|mo

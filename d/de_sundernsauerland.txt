@@ -1,0 +1,46 @@
+@de_sundernsauerland|51.1|7.8|de|Sundern (Sauerland)
+Pension Rademacher|mh|1|10||||y1|1rs|o
+Landgasthof & Pension Brinkschulte|mh||8|Enkhauser Straße 27|59846||23u|190|o
+Gasthof-Pension Ermes|mh||4||||13d|1br|o
+Bauern-Pension Becker|mh||||||12s|1ir|o
+Haus Berghoff - Apartmenthotel|h|||In der Ecke 6|59846||1f5|1gi|o
+Haus Buntspecht|mh||||||1i4|1fq|o
+Haus Bücher|mh||||||1zb|180|o
+Hotel & Restaurant Seegarten|h|4||Zum Sorpedamm 21|59846||1y1|17p|o
+Hotel Landhaus Klöckener|h|||Stockumer Straße 44|59846||1fb|1h0|o
+Hotel Panoramablick|h|||Wildewiese 10|59846||12q|1i3|o
+Hotel Sunderland|h|||Rathausplatz 2|59846||1rv|1lb|o
+Jugendherberge Sorpesee|ah|||Am Sorpesee 7|59846||1xb|188|o
+Landgasthof Kleiner|h||||||1hx|1fx|o
+Lübke‘s Grillwerk|h||||||1eo|15v|o
+NaturHotel Steinberg|h|||Wildewiese 1c|59846||12l|1ix|o
+Pension Babilon|mh|||Zum Steinbusch 25|59846||1zc|17v|o
+Pension Café Pott|mh||||||18c|1td|o
+Pension Gut Stockum|mh|||Zum Hafen 5|59846||1i8|1g6|o
+Pension Hoppe|mh|||Auf'm Stein 1|59846||155|1dy|o
+Pension Meisterjahn|mh|||Sorpestraße 75|59846||1yr|1ao|o
+Seehof|h|||Zum Sorpedamm 1-4|||1ya|19a|o
+Willecke - Landhotel - Gasthof|h||||||1hy|1fk|o
+Annika|ch||||||1tt|125|mo
+Appartement touristique (nom non renseigné)|ap|||Zum Sorpedamm 49|59846||1wz|179|mo
+Clara|ch|||Am Sorpesee 197|59846||1tp|124|mo
+Ella|ch||||||1tx|12c|mo
+Emma|ch||||||1tr|12c|mo
+Finn|ch||||||1tu|11z|mo
+Frieda|ch||||||1tv|126|mo
+Greta|ch||||||1tv|128|mo
+Ida|ch||||||1tu|12c|mo
+Jette|ch||||||1tu|123|mo
+Lina|ch||||||1tx|12a|mo
+Lotta|ch||||||1tu|129|mo
+Madita|ch||||||1ts|128|mo
+Malte|ch||||||1tu|121|mo
+Marit|ch||||||1tt|126|mo
+Mats|ch||||||1tu|11x|mo
+Michel|ch||||||1tn|126|mo
+Milla|ch||||||1tw|12d|mo
+Nele|ch||||||1tn|126|mo
+Nils|ch||||||1tp|125|mo
+Pia|ch||||||1ts|129|mo
+Ronja|ch||||||1ts|12b|mo
+Ylvie|ch||||||1tm|126|mo

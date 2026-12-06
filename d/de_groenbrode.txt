@@ -1,0 +1,174 @@
+@de_groenbrode|54.2|10.9|de|Großenbrode
+Haus am Sund|h|||Strandstraße 1|||1ad|1f2|o
+Hotel am Wind|h||||||177|1ew|o
+Zur Mole|h||||||16l|1ek|o
+A 141|ch|||Strandstraße 13/141|||18h|1ep|mo
+A 143|ch|||Strandstraße 13/143|||18e|1er|mo
+A 147|ch|||Strandstraße 13/147|||18c|1ez|mo
+A 149|ch|||Strandstraße 13/149|||18e|1ev|mo
+A 153|ch|||Strandstraße 13/153|||18n|1ev|mo
+B 135|ch|||Strandstraße 13/135|||18q|1ev|mo
+B 138|ch|||Strandstraße 13/138|||18m|1et|mo
+B 140|ch|||158|||18j|1ep|mo
+B 144|ch|||158|||18d|1es|mo
+B 146|ch|||158|||18a|1ew|mo
+B 148|ch|||158|||18d|1ex|mo
+B 150|ch|||158|||18f|1eu|mo
+B 152|ch|||158|||18i|1eu|mo
+B 154|ch|||Strandstraße 13/154|||18l|1et|mo
+B 156|ch|||Strandstraße 13/156|||18j|1es|mo
+B 158|ch|||158|||18j|1ev|mo
+Belvedere|ap|||Südstrand 28|23775||18d|1g0|mo
+C 136|ch|||Strandstraße 13/136|||18p|1et|mo
+C 139|ch|||Strandstraße 13/139|||18k|1eo|mo
+C 142|ch|||Strandstraße 13/142|||18g|1eq|mo
+C 145|ch|||Strandstraße 13/145|||18b|1et|mo
+C 155|ch|||Strandstraße 13/155|||18m|1eo|mo
+C 161|ch|||Strandstraße 13/161|||18g|1ex|mo
+C 163|ch|||Strandstraße 13/163|||18e|1ey|mo
+C 165|ch|||Strandstraße 13/165|||18b|1f1|mo
+D 134|ch|||Strandstraße 13/134|||18r|1ey|mo
+D 151|ch|||Strandstraße 13/151|||18g|1eu|mo
+D 157|ch|||Strandstraße 13/157|||18l|1ew|mo
+D 160|ch|||157|||18i|1ez|mo
+D 162|ch|||Strandstraße 13/162|||18g|1f0|mo
+E 137|ch|||Strandstraße 13/137|||18o|1er|mo
+E 159|ch|||Strandstraße 13/159|||18j|1ey|mo
+E 164|ch|||Strandstraße 13/164|||18d|1f0|mo
+FeWo & Meer|ap||||||18r|1h9|mo
+Fewo "Ostseeblick"|ch|||Südstrand 5|23775||18s|1hk|mo
+Haus 1|ch|||Strandstraße 32/1|||19d|1fh|mo
+Haus 10|ch|||Strandstraße 32/10|||19m|1fp|mo
+Haus 100|ch|||Strandstraße 32/100|||198|1g9|mo
+Haus 101|ch|||Strandstraße 32/101|||199|1g4|mo
+Haus 102|ch|||Strandstraße 32/102|||19g|1g6|mo
+Haus 103|ch|||Strandstraße 32/103|||19g|1g9|mo
+Haus 104|ch|||Strandstraße 32/104|||19h|1gb|mo
+Haus 105|ch|||Strandstraße 32/105|||19i|1gd|mo
+Haus 106|ch|||Strandstraße 32/106|||19j|1gf|mo
+Haus 107|ch|||Strandstraße 32/107|||19k|1gh|mo
+Haus 108|ch|||Strandstraße 32/108|||19l|1gk|mo
+Haus 109|ch|||Strandstraße 32/109|||19l|1gn|mo
+Haus 11|ch|||Strandstraße 32/11|||19m|1fs|mo
+Haus 110|ch|||Strandstraße 32/110|||19l|1gp|mo
+Haus 111|ch|||Strandstraße 32/111|||19j|1gq|mo
+Haus 112|ch|||Strandstraße 32/112|||19i|1gr|mo
+Haus 113|ch|||Strandstraße 32/113|||19g|1gq|mo
+Haus 114|ch|||Strandstraße 32/114|||19e|1gp|mo
+Haus 115|ch|||Strandstraße 32/115|||19d|1gn|mo
+Haus 116|ch|||Strandstraße 32/116|||19c|1gk|mo
+Haus 117|ch|||Strandstraße 32/117|||19c|1gh|mo
+Haus 118|ch|||Strandstraße 32/118|||19c|1ge|mo
+Haus 119|ch|||Strandstraße 32/119|||19c|1gc|mo
+Haus 12|ch|||Strandstraße 32/12|||19n|1fv|mo
+Haus 120|ch|||Strandstraße 32/120|||19d|1g9|mo
+Haus 121|ch|||Strandstraße 32/121|||19d|1g7|mo
+Haus 122|ch|||Strandstraße 32/122|||19g|1gg|mo
+Haus 123|ch|||Strandstraße 32/123|||19h|1gj|mo
+Haus 124|ch|||Strandstraße 32/124|||19i|1gg|mo
+Haus 125|ch|||Strandstraße 32/125|||19j|1gk|mo
+Haus 126|ch|||Strandstraße 32/126|||19j|1gn|mo
+Haus 127|ch|||Strandstraße 32/127|||19h|1go|mo
+Haus 128|ch|||Strandstraße 32/128|||19g|1gm|mo
+Haus 129|ch|||Strandstraße 32/129|||19f|1gj|mo
+Haus 13|ch|||Strandstraße 32/13|||19n|1fy|mo
+Haus 130|ch|||Strandstraße 32/130|||19e|1gg|mo
+Haus 131|ch|||Strandstraße 32/131|||19e|1gd|mo
+Haus 132|ch|||Strandstraße 32/132|||19e|1g9|mo
+Haus 133|ch|||Strandstraße 32/133|||19e|1g4|mo
+Haus 14|ch|||Strandstraße 32/14|||19l|1g3|mo
+Haus 15|ch|||Strandstraße 32/15|||19l|1g6|mo
+Haus 16|ch|||Strandstraße 32/16|||19k|1g4|mo
+Haus 17|ch|||Strandstraße 32/17|||19b|1fj|mo
+Haus 19|ch|||Strandstraße 32/19|||198|1fl|mo
+Haus 20|ch|||Strandstraße 32/20|||197|1fm|mo
+Haus 21|ch|||Strandstraße 32/21|||196|1fo|mo
+Haus 22|ch|||Strandstraße 32/22|||195|1fr|mo
+Haus 23|ch|||Strandstraße 32/23|||196|1ft|mo
+Haus 24|ch|||Strandstraße 32/24|||196|1fw|mo
+Haus 25|ch|||Strandstraße 32/25|||198|1fx|mo
+Haus 26|ch|||Strandstraße 32/26|||199|1fy|mo
+Haus 27|ch|||Strandstraße 32/27|||19b|1fy|mo
+Haus 28|ch|||Strandstraße 32/28|||19e|1fy|mo
+Haus 29|ch|||Strandstraße 32/29|||19d|1fv|mo
+Haus 30|ch|||Strandstraße 32/30|||19c|1ft|mo
+Haus 31|ch|||Strandstraße 32/31|||19a|1ft|mo
+Haus 32|ch|||Strandstraße 32/32|||198|1fs|mo
+Haus 33|ch|||Strandstraße 32/33|||199|1fp|mo
+Haus 34|ch|||Strandstraße 32/34|||19a|1fo|mo
+Haus 35|ch|||Strandstraße 32/35|||19c|1fn|mo
+Haus 36|ch|||Strandstraße 32/36|||19d|1fm|mo
+Haus 37|ch|||Strandstraße 32/37|||19f|1fm|mo
+Haus 38|ch|||Strandstraße 32/38|||19h|1fn|mo
+Haus 39|ch|||Strandstraße 32/39|||19j|1fo|mo
+Haus 40|ch|||Strandstraße 32/40|||19k|1fr|mo
+Haus 41|ch|||Strandstraße 32/41|||19k|1ft|mo
+Haus 42|ch|||Strandstraße 32/42|||19k|1fw|mo
+Haus 43|ch|||Strandstraße 32/43|||19k|1fz|mo
+Haus 44|ch|||Strandstraße 32/44|||19j|1g1|mo
+Haus 45|ch|||Strandstraße 32/45|||19h|1g2|mo
+Haus 46|ch|||Strandstraße 32/46|||19i|1fy|mo
+Haus 47|ch|||Strandstraße 32/47|||19i|1fu|mo
+Haus 48|ch|||Strandstraße 32/48|||19i|1fr|mo
+Haus 49|ch|||Strandstraße 32/49|||19g|1fp|mo
+Haus 50|ch|||Strandstraße 32/50|||19e|1fp|mo
+Haus 51|ch|||Strandstraße 32/51|||19b|1fq|mo
+Haus 52|ch|||Strandstraße 32/52|||19e|1fs|mo
+Haus 53|ch|||Strandstraße 32/53|||19g|1fu|mo
+Haus 54|ch|||Strandstraße 32/54|||19g|1fx|mo
+Haus 55|ch|||Strandstraße 32/55|||19f|1g0|mo
+Haus 56|ch|||Strandstraße 32/56|||19m|1g1|mo
+Haus 57|ch|||Strandstraße 32/57|||19n|1g3|mo
+Haus 58|ch|||Strandstraße 32/58|||19n|1g6|mo
+Haus 59|ch|||Strandstraße 32/59|||19o|1g9|mo
+Haus 60|ch|||Strandstraße 32/60|||19o|1gc|mo
+Haus 61|ch|||Strandstraße 32/61|||19o|1gg|mo
+Haus 62|ch|||Strandstraße 32/62|||19p|1gk|mo
+Haus 63|ch|||Strandstraße 32/63|||19p|1go|mo
+Haus 64|ch|||Strandstraße 32/64|||19p|1gr|mo
+Haus 65|ch|||Strandstraße 32/65|||19j|1g6|mo
+Haus 66|ch|||Strandstraße 32/66|||19j|1g9|mo
+Haus 67|ch|||Strandstraße 32/67|||19k|1gb|mo
+Haus 68|ch|||Strandstraße 32/68|||19m|1g9|mo
+Haus 69|ch|||Strandstraße 32/69|||19m|1gd|mo
+Haus 70|ch|||Strandstraße 32/70|||19n|1gf|mo
+Haus 71|ch|||Strandstraße 32/71|||19n|1gi|mo
+Haus 72|ch|||Strandstraße 32/72|||19o|1gl|mo
+Haus 73|ch|||Strandstraße 32/73|||19o|1go|mo
+Haus 74|ch|||Strandstraße 32/74|||19n|1gr|mo
+Haus 75|ch|||Strandstraße 32/75|||19o|1gu|mo
+Haus 76|ch|||Strandstraße 32/76|||19m|1gu|mo
+Haus 77|ch|||Strandstraße 32/77|||19l|1gv|mo
+Haus 78|ch|||Strandstraße 32/78|||19j|1gv|mo
+Haus 79|ch|||Strandstraße 32/79|||19h|1gv|mo
+Haus 8|ch|||Strandstraße 32/8|||19l|1fk|mo
+Haus 80|ch|||Strandstraße 32/80|||19g|1gv|mo
+Haus 81|ch|||Strandstraße 32/81|||19e|1gu|mo
+Haus 82|ch|||Strandstraße 32/82|||19c|1gu|mo
+Haus 83|ch|||Strandstraße 32/83|||19d|1gr|mo
+Haus 84|ch|||Strandstraße 32/84|||19c|1gq|mo
+Haus 85|ch|||Strandstraße 32/85|||19b|1go|mo
+Haus 86|ch|||Strandstraße 32/86|||19a|1gl|mo
+Haus 87|ch|||Strandstraße 32/87|||19a|1gj|mo
+Haus 88|ch|||Strandstraße 32/88|||199|1gg|mo
+Haus 89|ch|||Strandstraße 32/89|||199|1gd|mo
+Haus 9|ch|||Strandstraße 32/9|||19m|1fn|mo
+Haus 90|ch|||Strandstraße 32/90|||19a|1ga|mo
+Haus 91|ch|||Strandstraße 32/91|||19a|1g8|mo
+Haus 92|ch|||Strandstraße 32/92|||19b|1g6|mo
+Haus 93|ch|||Strandstraße 32/93|||19c|1g3|mo
+Haus 94|ch|||Strandstraße 32/94|||19c|1g0|mo
+Haus 95|ch|||Strandstraße 32/95|||19a|1g1|mo
+Haus 96|ch|||Strandstraße 32/96|||198|1g0|mo
+Haus 97|ch|||Strandstraße 32/97|||196|1fz|mo
+Haus 98|ch|||Strandstraße 32/98|||197|1g2|mo
+Haus 99|ch|||Strandstraße 32/99|||198|1g5|mo
+Haus Hamburg-Berlin|ap|||Am Hohen Ufer 48|23775||19i|1kd|mo
+Haus Sanddorn|ch|||Südstrand 60|||18m|1hp|mo
+Haus2|ch|||Strandstraße 32/2|||19f|1fh|mo
+Haus3|ch|||Strandstraße 32/3|||19g|1fi|mo
+Haus4|ch|||Strandstraße 32/4|||19i|1fj|mo
+Haus5|ch|||Strandstraße 32/5|||19j|1fh|mo
+Haus6|ch|||Strandstraße 32/6|||19l|1fh|mo
+Haus7|ch|||Strandstraße 32/7|||19k|1fk|mo
+Ostseeapartments am Fehmarnsund|ap|||Südstrand 30|23775||189|1g8|mo

@@ -1,0 +1,11 @@
+@de_zislow|53.3|12.2|de|Zislow
+Landhaus DIE ARCHE|h|||Lenzer Weg 1|17209||12w|124|o
+Schullandheim Zislow|ah||||||10g|wr|o
+Chalet (nom non renseigné)|ch||||||12p|126|mo
+Chalet (nom non renseigné)|ch||||||15c|vm|mo
+Ferienanlage Pontus 18|ch|||Zylinderberg 18|17209||108|ut|mo
+Ferienanlage Pontus 19|ch|||Zylinderberg 19|17209||107|ut|mo
+Ferienanlage Pontus 20|ch|||Zylinderberg 20|17209||107|uq|mo
+Ferienhaus zur Sonne|ch|||Zylinderberg 17|17209||108|uw|mo
+Ferienwohnung Pferdehof Zislow|ap|||Alter Forsthof 5|17209||10r|xr|mo
+Haus am See|ch|||Zylinderberg 41|17209||10e|v6|mo

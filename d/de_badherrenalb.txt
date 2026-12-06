@@ -1,0 +1,26 @@
+@de_badherrenalb|48.6|8.3|de|Bad Herrenalb
+Schwarzwald Panorama Hotel|h||97|Rehteichweg 22|76332||1js|122|o
+Ferienheim Aschenhütte|ah|||Aschenhüttenweg 44|76332||1d6|17f|o
+Fidelitas|mh|||Dobler Straße 38|76332||1ji|13n|o
+Gaistaler Hof|h|3||Gaistalstraße 143|76332||1ee|15f|o
+Haus der Kirche|h||||||1js|144|o
+Henhöferheim|h|||Wallfahrtstraße 70|76332||1o4|1gh|o
+Hotel Harzer am Kurpark|h|3||Kurpromenade 1|76332||1iz|11n|o
+Hotel Kull von Schmidsfelden|h|||Bernsteinweg 3|76332||1jb|11s|o
+Hotel-Café Waldschlößchen|h|||Im Wiesengrund 7|76332||1eu|14n|o
+Lamm|h|||Mönchstraße 31|76332||1or|18z|o
+Nashira Kurpark Hotel|h|4||Kurpromenade 23/1|76332||1jh|12g|o
+Naturfreundehaus Gaistal|ah|||Am Viehtrieb 8|76332||1bq|14l|o
+Parkhotel Adrion|h|||Oswald-Zobel-Straße 11|76332||1iq|133|o
+Parkhotel Luise|h|||Dobler Straße 26|76332||1j8|135|o
+Pension Brunhilde|mh|||Steudingerweg 16|76332||1ar|11k|o
+Pension Haus Tannenblick|mh|||Am Wurstberg 25|76332||1hm|120|o
+Pension Mönchklause|mh||||||1p6|19y|o
+Waldschlößchen|h||||||1eu|14n|o
+Schwarzwaldstrand|ch||10|Schwimmbadstraße 27|76332||1hl|100|mo
+Appartement touristique (nom non renseigné)|ap|||Kurpromenade 29|||1jo|12u|mo
+Die Fünf|ap||||||1c0|14v|mo
+Die Sechs|ap||||||1c0|14u|mo
+Die Vier|ap|||Buckelweg 88|76332||1c1|14x|mo
+Eva-Maria|ap||||||1d9|15h|mo
+Waldhaus|ch|||Wallfahrtstraße 70/1|76332||1nz|1gk|mo

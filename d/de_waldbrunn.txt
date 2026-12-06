@@ -1,0 +1,11 @@
+@de_waldbrunn|49.3|8.9|de|Waldbrunn
+Landgasthof Haus Odenwald|mh||12||||19k|1d7|o
+Gasthaus "Zum Engel"|h||||||19g|1k7|o
+Landgasthof Badischer Hof|h||||||35a|6u8|o
+Landgut Katzenbuckel|h||||||1ag|14c|o
+Landheim Unterhöllgrund|ah|||13|69429||1f5|18y|o
+Sockenbacher Hof|h||||||19e|1cy|o
+Waldbrunner Hof|h|||Hauptstraße 20|97295||3j6|6yb|o
+Appartement touristique (nom non renseigné)|ap|||Freiherr-von-Drais-Straße 6|69429||1a9|17r|mo
+Haus Irmgard|ch|||Im Hirschhorn 17|69429||18a|17i|mo
+Kastanienhof Krämer|ap|||Koppelweg 2|69429||19s|1es|mo

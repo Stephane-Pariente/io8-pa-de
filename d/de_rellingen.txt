@@ -1,0 +1,6 @@
+@de_rellingen|53.5|9.7|de|Rellingen
+Rellinger Hof|h||44|Hauptstraße 31|25462||15h|102|o
+Akropolis|mh|||Eichenstraße 2|25462||179|wp|o
+Hotel & Restaurant Rellinger Hof|h|||Hauptstraße 31|25462||15h|101|o
+Hotel Krupunder Park|h|||Altonaer Straße 325|25462||yv|1d1|o
+Thesdorfer Hof|h||||||14z|ws|o

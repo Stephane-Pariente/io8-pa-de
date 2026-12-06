@@ -1,0 +1,59 @@
+@de_goweinstein|49.6|7.6|de|Gößweinstein
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Landgasthof Frankenstern|h||15|29|91327||1ea|stw|o
+Behringers Freizeit -& Tagungshotel GmbH|h|||Behringersmühle 23|91327|||||1
+Frankenhöhe|mh|||1|91327||1ce|t34|o
+Gasthaus Roppelt|mh|||Kirchenstraße 3|91327||170|sa1|o
+Gasthaus zum Felsentor|h|||Türkelstein 7|91327||16b|spe|o
+Gasthof Schönblick|mh|||August-Sieghardt-Straße 8|91327||1c1|sw7|o
+Gasthof zur Rose|mh||||||1b6|stt|o
+Haus Ailsbachruh|mo||||||1eb|st2|o
+Haus Alexander|mh|||20|91327||1e1|st0|o
+Haus Körber|mh|||An der Martinswand 32|91327||1ae|srr|o
+Hotel - Restaurant - Café Krone mit FeWos|h|||Balthasar-Neumann-Straße 9|91327|||||1
+Hotel Garni Regina|h|3||Sachsenmühler Straße 1|91327||1a4|ssf||1
+Hotel Stempferhof|h|4||Badangerstraße 33|91327||1cf|sux|o
+Hotel-Gasthof Stern|h|||Pezoldstraße 5|91327||1b1|stw|o
+Hotelchen Schönblick|x|||August-Sieghardt-Straße 8|91327|||||1
+Krone|h|||Balthasar-Neumann-Straße 9|91327||1bd|su2|o
+Landhaus Fränkischer Hahn|h|||Badangerstraße 35|91327||1c9|suv|o
+Landhotel-Gasthof Stern|x|||Pezoldstraße 5|91327|||||1
+Matratzenlager Hirtenhof|ah||||||1jn|sqq|o
+Pension Bärtlein|mh|||Burgstraße 10|91327||1bc|sto|o
+Pension Gisela und Ferienwohnungen|pe|||Karl-Brückner-Straße 1|91327|||||1
+Pension Gästehaus Jutta|pe|||Karl-Brückner-Straße 4|91327||1b4|sto||1
+Pension Haus Martinswand|pe|||An der Martinswand 20|91327|||||1
+Pension Zweck|pe|||Pezoldstraße 9|91327||1b0|sts||1
+Pension am Kirschgarten|mh|||Leimersberg 44|91327||y7|soy|o
+Pension am Wald|mh|||24a|91327||1ab|sll|o
+Tagungshotel Behringers|h|3||23|91327||1e2|sts|o
+Zum Löwen|mh|||Balthasar-Neumann-Straße 5|91327||1ba|sty|o
+Zur Post|mh|||Balthasar-Neumann-Straße 10|91327||1bd|sub|o
+Am Bärenstein|ch||||||1a7|stk|mo
+Ferienhaus Sylvia Forster|x|||Krachershöhe 6|91327||||m|1
+Ferienhaus am Klostergarten|x|||Viktor-von-Scheffel-Straße 10|91327||||m|1
+Ferienwohnung Am Steinacker|x|||Heinrich-Faust-Straße 3|91327||||m|1
+Ferienwohnung Barbara Brütting|x|||Krachershöhe 2|91327||||m|1
+Ferienwohnung Barbara Dütsch|x|||Hühnerloh 10|91327||||m|1
+Ferienwohnung Familie Haas|x|||Unterailsfeld 28|91327||||m|1
+Ferienwohnung Haus Barbara|x|||Leutzdorf 30|91327||||m|1
+Ferienwohnung Haus Christina|x|||Balthasar-Neumann-Straße 16|91327||||m|1
+Ferienwohnung Haus Wagnershöhe|x|||An der Wagnershöhe 9|91327||||m|1
+Ferienwohnung Karl Meis|x|||Am Büchenstock 4|91327||||m|1
+Ferienwohnung Klaus Wiesheier|ap||||||ye|spa|mo
+Ferienwohnung Margarete Arnold|x|||Heinrich-Faust-Straße 4|91327||||m|1
+Ferienwohnung Polzer|x|||Heinrich-Faust-Straße 16|91327||||m|1
+Ferienwohnung Thiem|x|||Leutzdorf 37|91327||||m|1
+Ferienwohnung Xaver Bauer|ap||||||z3|srx|mo
+Ferienwohnungen Am Bärenstein|x|||Am Bärenstein 36|91327||||m|1
+Ferienwohnungen Barbara Reichold|x|||Hutstraße 9|91327||||m|1
+Ferienwohnungen Fritzerhof|x|||Brunnenstraße 9|91327||||m|1
+Ferienwohnungen Marga Neuner|x|||Etzdorf 12|91327||||m|1
+Fritzerhof|ap|||Brunnenstraße 9|91327||ym|stb|mo
+Gasthof Café Zum Löwen|x|||Balthasar-Neumann-Straße 5|91327||||m|1
+Gasthof Fränkische Schweiz|x|||Pezoldstraße 20|91327||||m|1
+Gasthof Zur Post - Restaurant - Café|x|||Balthasar-Neumann-Str. 10|91327||tep|zp|m|1
+Gasthof zur Behringersmühle|x|||Behringersmühle 8|91327||1dz|ssy|m|1
+Haus Christina|ap|||Balthasar-Neumann-Straße 16|91327||1bf|suv|mo
+Scheffel-Gasthof|x|||Balthasar-Neumann-Straße 6|91327||1bc|su6|m|1
+Wohnmobilstellplatz Gößweinstein|x|||Viktor-von-Scheffel-Straße (Parkplatz am Friedhof)|91327||||m|1

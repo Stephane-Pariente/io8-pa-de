@@ -1,0 +1,30 @@
+@de_scheidegg|47.4|9.7|de|Scheidegg
+Hotel Edita|h|4|93|Am Hammerweiher 3|88175||1cb|140|o
+Hotel Beim Stöckeler|h||27|Kirchstraße 1|88175||1eh|15j|o
+Alpenloge Hotel|h||9|Kirchenanger 6|88175||12u|199|o
+Gästehaus Reichart|mh||7||||16n|192|o
+Ferienhaus Herzlich|h||5|Hochbergstraße 16|88175||1f5|17f|o
+Gasthof Pension Hirsch|mh|||6|88175||170|16c|o
+Gästehaus Bergblick Hotel Garni|h|||Am Brunnenbühl 12|88175||1ek|18l|o
+Gästehaus Monfort|mh||||||1e9|16n|o
+Gästehaus Pfanner|mh||||||129|1a0|o
+Haus Bergsicht|mh||||||13d|182|o
+Hotel Allgäu Garni|h||||||1eo|18i|o
+Hotel Post|h|||Kirchplatz 5|88175||1ek|15b|o
+Landhotel Herzberger|h|||Bräuhausstraße 28|88175||1fe|15c|o
+Pension Bergwald|h||||||1cn|13o|o
+Wellnesshotel Birkenmoor|h|||Am Brunnenbühl 10|88175||1ek|18d|o
+Appartement touristique (nom non renseigné)|ap||||||1dl|18r|mo
+Chalet (nom non renseigné)|ch||||||136|19d|mo
+Chalet (nom non renseigné)|ch||||||16k|176|mo
+Chalet (nom non renseigné)|ch||||||16z|17n|mo
+Chalet (nom non renseigné)|ch|||Moosweg 13|88175||133|18m|mo
+Ellerhof Scheidegg|ap||||||174|16f|mo
+Feriendorf des Erholungswerks Post Postbank Telekom e.V.|ap||||||1cj|15p|mo
+Ferienwohnung Sulzbergblick|ch||||||16j|17j|mo
+Ferienwohnungen Kati|ap|||Bräuhausstraße 23|||1f7|15c|mo
+Gästehaus Sinz|ch||||||138|19f|mo
+Haus Marianne|ch||||||133|19r|mo
+Hôtel (nom non renseigné)|h||||||1fe|15c|mo
+Landhaus Blumenau|ch||||||12q|19c|mo
+Landhaus Rustica|ch||||||13a|19h|mo

@@ -1,0 +1,4 @@
+@de_sinzheim|48.6|8.0|de|Sinzheim
+Haus am See|h|||Eichenweg 38|76547||16x|1f6|o
+Landgasthof Ochsen|h|3||Hauptstraße 83|76547||191|19o|o
+Rebstock|h|||Jagdhausstraße 55|76547||1ao|1fe|o

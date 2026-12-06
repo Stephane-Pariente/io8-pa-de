@@ -1,0 +1,76 @@
+@de_uberlingen|47.6|8.9|de|Überlingen
+DJH Jugendherberge Martin-Buber-Jugendherberge Überlingen|ah|3|62|Alte Nußdorfer Straße 26|88662||17w|275|o
+Höhengasthaus Haldenhof|mh||6|Haldenhofweg 51|88662||1ld|1hb|o
+Anke`s Pension|mh|||Goldbach 18|88662||1ci|1tr|o
+Apart Hotel Stadtgarten|h|||Bahnhofstraße 20|88662||1b2|1xo|o
+Bad Hotel - Gästehaus|h||||||1an|1ym|o
+Bad Hotel - Villa Seeburg|h|||Bahnhofstraße 1|88662||1ak|1yn|o
+Bad Hotel Überlingen|h|4||Christophstraße 2|88662||1ap|1yy|o
+Ferienhaus Weishaupt|h|||Bamberger Straße 12|88662||1k3|2j9|o
+Freizeitheim Lindenwiese|mh|||Lindenbühlstraße 50|88662||1ja|2cs|o
+Gästehaus Am Andele|mh|||Zum Brandbühl 11|88662||1do|275|o
+Gästehaus Bodenseepension|mh||||||1bk|23o|o
+Gästehaus Graf|mh|||Theodor-Hetzer-Straße 16|88662||1ao|24i|o
+Gästehaus Kussberger|mh|||Goldbacher Straße 6|88662||1b3|1x4|o
+Gästehaus Simone|mh|||Heinrich-Emerich-Straße 39|88662||19p|25h|o
+Gästehaus Wassmer|mh|||Nußdorfer Straße 19|88662||190|243|o
+Haus Fernblick|mh|||Max-Bommer-Weg 47|88662||1by|24e|o
+Haus La Perla|mh|||Nußdorfer Straße 51|88662||18o|25c|o
+Hotel Alpenblick Garni|h|||Nußdorfer Straße 35|88662||18u|24q|o
+Hotel Bürgerbräu|h||||||1b3|201|o
+Hotel Dischinger|h|||Zeughausgasse 1|88662||1ac|1zh|o
+Hotel Garni Wiestor|h|||Wiestorstraße 17|88662||1av|20i|o
+Hotel Garni Zähringer Hof|h||||||1a6|20s|o
+Hotel Kreta|h|||Seepromenade 3|88662||1ab|1zl|o
+Hotel La Fleur|h||||||1ae|202|o
+Hotel Naturata|h|||Rengoldshauser Straße 21|88662||1co|2bn|o
+Hotel Ochsen|h|3||Münsterstraße 48|88662||1a3|20z|o
+Hotel Restaurant Capri|h|||Jakob-Kessenring-Straße 36|88662||1aa|1zt|o
+Hotel Schäpfle|h||||||1ag|1zj|o
+Hotel Seegarten|h|||Seepromenade 7|88662||1a8|1zq|o
+Hotel Seepark Garni|h|||Zur Forelle 1|88662||16e|292|o
+Hotel Villa Rosengarten|h|||Bahnhofstraße 12|88662||1ay|1y0|o
+Hotel Zum Römer|h|||Jakob-Kessenring-Straße 10|88662||1ag|1zi|o
+K-Hotel|h|||Grabenstraße 8|88662||1aj|1zh|o
+Katharinenhof|mh||||||1ae|2iu|o
+Landgasthof Keller|h|||Riedweg 2|88662||1kd|2m7|o
+Landhaus Grafenholz|h|||Grafenholzweg 13|88662||1ac|26s|o
+Landhotel Schellenberg|h|||Schellenberg 1|88662||1ll|2k4|o
+Parkhotel St. Leonhard|h|||Obere Sankt-Leonhard-Straße 71|88662||19w|26y|o
+Pension Hagen|mh|||Heinrich-Emerich-Straße 28/30|88662||19v|24u|o
+Pension Haus Seeblick|mh|||Alte Owinger Straße 9|88662||1c3|228|o
+Pension Haus Seefrieden|mh|||Untermaurach 1|88662||14m|2f6|o
+Pension Klosterhof|mh|||Christophstraße 17|88662||1ao|1zc|o
+Pension Ritsche|mh|||Zur Forelle 6|88662||162|29a|o
+Romantikhotel Johanniter Kreuz|h|4||Johanniterweg 11|88662||1dw|27l|o
+Rotes Haus|h|||Obertorstraße 12|88662||1ap|220|o
+Röthe|h|||Uhlandstraße 2|88662||1be|1xp|o
+Schwedenhof Ferienhäuser|mh|||Zur Weinhalde 10|88662||1rg|1ia|o
+Seehotel Schäpfle|h|||Seepromenade 1|88662||1ae|1zg|o
+Sternen|h||||||1jz|1h3|o
+Strandhotel Seehof|h|3||Strandweg 6|88662||18w|236|o
+Wirtshaus zum Felsen|h|||Obere Bahnhofstraße 30|88662||1bd|1up|o
+Wohlfühlhotel Sonnengarten|h|3||Zum Brandbühl 19|88662||1dv|276|o
+Unterm alten Apfelbaum|ap||4|Riedbachstraße 6|88662||1aq|2fp|mo
+luv stay|ap||4|Seepromenade 11|88662||1a0|20f|mo
+Haus Nr. 49|ap||3|Aufkirch 49|88662||1el|1xf|mo
+Appartement touristique (nom non renseigné)|ap||2|Aufkirch 23|88662||1el|1xq|mo
+Abacco Überlingen|ap|||Brunnenstraße 30|88662||1g4|1ru|mo
+Appartement touristique (nom non renseigné)|ap||||||1hw|2b3|mo
+Appartement touristique (nom non renseigné)|ap||||||1k5|2ht|mo
+Appartement touristique (nom non renseigné)|ap|||Zum Känzele 2|88662||1g7|1rr|mo
+Bauernhof Längle|ap||||||1et|22d|mo
+Chalet (nom non renseigné)|ch||||||1rh|1i9|mo
+Chalet (nom non renseigné)|ch||||||1hy|2b4|mo
+FeWo Farm100 Öko-Livestyle|ap||||||1el|22a|mo
+Ferienwohnung In der hohen Eich|ap||||||1md|2k1|mo
+Ferienwohnung Mohring|ap|||Nußdorfer Straße 33|88662||18v|24n|mo
+Ferienwohnung Speitel|ap|||Zum Hecht 13|88662||15l|2c1|mo
+Gripsholm|ch|||Zur Weinhalde 10a|88662||1rf|1i8|mo
+Gästehaus Grundler|ch|||Aufkirch 49a|88662||1en|1xh|mo
+Hof Höllwangen|ch|||Höllwangen 15|88662||1jh|1vo|mo
+Lönneberga|ch|||Zur Weinhalde 10b|88662||1re|1ib|mo
+Maison d'hôtes (nom non renseigné)|mh|||Schulstraße 9|88662||1a4|20n|mo
+Seemomente|ap|||Jakob-Kessenring-Straße 2|88662||1ai|1zg|mo
+Vimmerby|ch|||Zur Weinhalde 10c|88662||1rh|1i9|mo
+Waldkristall|ap|||Abigstraße 11|88662||1cd|285|mo

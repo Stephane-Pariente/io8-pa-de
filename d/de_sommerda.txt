@@ -1,0 +1,6 @@
+@de_sommerda|51.0|11.0|de|Sömmerda
+An der Stadtmauer|mh||||||187|wu|o
+Balkan|h|||Thomas-Müntzer-Straße 5|99610||16v|x5|o
+Ballhaus|h|||Feldstraße 19|99610||173|wt|o
+Hotel & Restaurant Thüringer Hof|h|||Weißenseer Straße 39|99610||19r|w0|o
+Hotel Erfurter Tor|h|||Kölledaer Straße 32;33|99610||180|x8|o

@@ -1,0 +1,6 @@
+@de_hettstedt|51.5|11.3|de|Hettstedt
+Pension Quaranta|mh||3|Molmecker Straße 19a|06333||13a|1ld|o
+Ferienwohnungen Hornickel|mh|||Molmecker Straße 53|06333||12b|1kg|o
+Gasthaus & Pension "Zur Sonne"|mh||||||1dq|zb|o
+Planteurhaus|mh|3||Zum Planteurhaus 1|06333||1az|1eb|o
+Maison d'hôtes (nom non renseigné)|mh||||||1do|z2|mo

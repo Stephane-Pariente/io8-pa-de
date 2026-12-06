@@ -1,0 +1,231 @@
+@de_cuxhaven|53.6|8.4|de|Cuxhaven
+havenhostel Cuxhaven|h||100|Kapitän-Alexander-Straße 16|27472||21d|2ca|o
+Hotel Seelust|h|4|83|Cuxhavener Straße 65;67|27476||27i|1wz|o
+Das Donners|h||70|Am Seedeich 2|27472||230|2cp|o
+DJH Jugendherberge Cuxhaven-Duhnen|ah||66|Schlensenweg 2|27476||27c|1y8|o
+Moin! und Meer Hotel|h|4|56|Steinmarner Straße 83;89;87|27476||27b|20y|o
+Stadt Cuxhaven|h|3|42|Alter Deichweg 11|27472||22g|2c3|o
+Hotel Neuses|h|3|36|Schmetterlingsweg 6|27478||1ou|212|o
+Meeresruh|h||18||||27f|1we|o
+Aparthotel Kamp|ap|||Duhner Strandstraße 9|27476||27b|1ul|o
+Apartmenthaus am Meer|h|||Cuxhavener Straße 103|27476||275|1v7|o
+Appartment Haus Elbe|mh||||||26w|22a|o
+Armarova|mh|||Heidhöhn 17|27476||20f|1lf|o
+B&B Hotel Cuxhaven|h|||Grodener Chaussee 25|27472||1ys|2e1|o
+Badhotel Sternhagen|h|5||Cuxhavener Straße 86|27476||27j|1w8|o
+Beachhotel Cuxhaven|h|||Am Sahlenburger Strand 3|27476||20x|1i7|o
+Bellevue|h||||||27a|1ui|o
+Christiansen|h||||||27a|1vb|o
+Deichgraf|h|||Nordfeldstraße 16|27476||288|22m|o
+Deutsches Haus|h||||||1q8|2vr|o
+Duhner Landhaus|h|||Sahlenburger Weg 2|27476||272|1vl|o
+Döser Strand|mh||||||287|218|o
+Gästehaus Heidi Weiß|mh||||||22o|2ck|o
+Gästehaus Heil|mh|||Steinmarner Straße 51|27476||271|21s|o
+Gästehaus Janßen|h||||||26u|245|o
+H&P Residenz Hohe Lith 1|mh||||||27n|1yg|o
+H&P Residenz Hohe Lith 2|mh||||||27h|1ye|o
+H&P Residenz Hohe Lith 3|mh||||||27m|1yl|o
+H&P Residenz Hohe Lith 4|mh||||||27g|1yk|o
+H&P Residenz Kormoran|mh||||||27y|226|o
+H&P Rezeption|mh||||||289|22p|o
+Haus Bärbel (Haupthaus)|mh|||Cuxhavener Straße 101a|27476||270|1vd|o
+Haus Bärbel (Nebenhaus)|mh|||Cuxhavener Straße 101a|27476||272|1va|o
+Haus Elena|mo||||||234|2cg|o
+Haus Nordseegruß|mh|||Mühlentrift 45|27476||27p|20n|o
+Haus Nordseeküste|h|||Hermann-Daur-Weg 21|27476||263|1wp|o
+Haus Nordstern|mh|||Steilsand 1|27476||280|216|o
+Haus Strandkorb|mh|||Alter Duhner Weg 9|27476||27b|1zy|o
+Haus Wattenpost|h|||Duhner Strandstraße 19|27476||275|1ue|o
+Hohenzollernhof|h||||||22o|2cn|o
+Hotel Beckröge|h|||Dohrmannstraße 9|27472||24n|28v|o
+Hotel Deichvoigt|h||||||23u|2a5|o
+Hotel Muschelgrund|h|4||Muschelgrund 1|27476||20u|1ig|o
+Hotel Seemeile|h|||43-45|||270|220|o
+Hotel Seeschwalbe|h|3||Cuxhavener Straße 87;89|27476||27b|1w3|o
+Hotel Strandhus|h|||Am Sahlenburger Strand 25|27476||20a|1hk|o
+Hotel Strandperle|h||||||277|1uf|o
+Hotel Wattenkieker|h|3||Am Sahlenburger Strand 27|27476||20a|1hb|o
+Hotel Wehrburg|h|3||Wehrbergsweg 53|27476||26j|1t8|o
+Hotel Wernerwald|h||||||201|1ia|o
+Hotel am Königshof|h|||Hauptstraße 67A|27478||1ps|222|o
+Hus Kiek In De See|h||||||24e|29d|o
+Hus Möhlenbarg|mh||||||27d|210|o
+Jugendbildungsstätte "Haus zur Sahlenburg"|ah|||Hans-Claußen-Straße 1|27476||20j|1km|o
+Kleine Perle|h|||Hinter der Kirche 26|27476||273|23a|o
+Kupfer-Kessel|mh||||||20j|1kx|o
+Luv & Lee|mh|||Am Dorfacker 11|27476||26j|1w3|o
+MeerZeit|h|||Steinmarner Trift 8|27476||27m|20j|o
+Meeresfriede|h||||||26w|1um|o
+Meereswoge|mh||||||20k|1ku|o
+Meereswoge|mh|||Cuxhavener Straße 83|27476||27d|1w7|o
+Mertinkus Nordseehotel Garni|h|||Nordheimstraße 57|27476||20p|1qu|o
+Münchener Löwenbräu|h|||Poststraße 105|27474||22x|28z|o
+NatureCamp Cuxhaven|mh|||Hörstdiek 3|27478||1rf|21i|o
+Neptun's Ankerplatz|h|||Bei der Kirche 6a|27476||26o|23x|o
+Norddeutscher Hof|h|||Jacobistraße 21|27478||1jf|2r8|o
+Nordic Vida|h|||Steinmarner Straße 73-75|||277|218|o
+Nordseewellen|mh||||||27d|22m|o
+PuraVida|h|||Steinmarner Trift 17|27476||27z|20c|o
+Schleusenhof Döscher|mh||||||1rw|2u5|o
+Seehotel Neue Liebe|h||||||25w|270|o
+Seeschlößchen|h|||Duhner Strandstraße 21|27476||277|1u3|o
+Stella Maris|h|||Oskar-von-Brock-Straße 16|27476||1zz|1ju|o
+Strandhotel Duhnen|h|4||Duhner Strandstraße 7|27476||27b|1ur|o
+Villa Caldera|h||||||24g|29a|o
+Wind und Mehr|mh||||||27e|20b|o
+Wittenhöhen Haus|h||||||219|1nn|o
+Zimmervermietung Schwerdtfeger|mh||||||20l|213|o
+Zum Surgrund|h|||Nordheimstraße 116|27476||20l|1o8|o
+Zur Post|h|||Cuxhavener Straße 101|27476||276|1va|o
+Hohe Worth|ap||67|Cuxhavener Straße 41|27476||27m|1xz|mo
+Residenz am Yachthafen|ch||21||||23j|2d5|mo
+Haus Küstenzauber Laura & Sarah|ap||7|Prinzessinnentrift 1|27476||25n|26p|mo
+Lootsenhuus|ap||4|Marienstraße 34|27472||23h|2aw|mo
+Schillingshof - Kamp|ap||4|Nordheimstraße 41|27476||20n|1rv|mo
+Ferienwohnungen Wasserturm|ap||3|Bahnhofstraße 11|27472||20s|2bk|mo
+Hohe Geest Wohnung 6|ap||3|Hans-Retzlaff-Straße 2|27476||20r|1jr|mo
+Alte Liebe|ch|||Alter Duhner Weg 7j|27476||277|204|mo
+Am Sahlenburger Strand 1|ap|||Am Sahlenburger Strand 1|27476||210|1ic|mo
+Angelas Ferienwohnung|ap||||||283|21l|mo
+Apartmenthaus Düne|ap|||Duhner Strandstraße 3|27476||278|1ux|mo
+Appartement touristique (nom non renseigné)|ap||||||276|20e|mo
+Appartementhaus Bernstein|ap|||Sahlenburger Weg 27|27476||26e|1vs|mo
+Appartementhaus Seehund|ap|||Am Sahlenburger Strand 40|27476||203|1h1|mo
+Appartmenthaus Marbijes|ap|||Hans-Claußen-Straße 7|27476||20n|1k7|mo
+Austernfischer / Stockente R50|ch||||||25p|1u7|mo
+Barbara u. Peter Behrens Ferienwohnungen|ap|||Badehausallee 18|27476||251|278|mo
+Berger Appartements - Haus Seemuschel|ap|||Rugenbargsweg 41|27476||265|1un|mo
+Blue Ocean|ch|||Wehrbergsweg 36|27476||26l|1s6|mo
+Bootshaus appartements|ap||||||24k|28w|mo
+Butendieksweg 99a|ch|||Butendieksweg 99a|27476||21d|1m6|mo
+Chalet (nom non renseigné)|ch||||||1qv|1e1|mo
+Chalet (nom non renseigné)|ch|||Alter Duhner Weg 7e|27476||279|202|mo
+Crazy Funny Farm|ap||||||1uk|1fb|mo
+Dallacker 5|ap||||||25s|1u6|mo
+Dat Hus|ch|||Ostlandweg 2|27476||1zq|1t9|mo
+Deichauszeit|ap|||Mühlentrift 36|27476||27l|20s|mo
+Diekhus Döse|ap|||Steinmarner Trift 18|27476||281|20k|mo
+Duhner Brandung|ap|||Wehrbergsweg 22|27476||26w|1ud|mo
+Duhner Brise|ch|||Nordstraße 5|27476||26u|1u2|mo
+Duhner Buernhus|ap|||Cuxhavener Straße 100a|27476||27a|1vf|mo
+Duhner Düne|ap|||Am Wattenweg 3|27476||275|1un|mo
+Duhner Strandhus|ap|||Cuxhavener Straße 37|27476||27n|1y4|mo
+Dünenkönig|ap|||Dünenweg 43a|27476||25j|1py|mo
+Elbsegler|ap||||||266|1w0|mo
+FeWo Elke Da Cunha|ap||||||26a|22m|mo
+FeWo Hannoversche Straße 50|ch|||Hannoversche Straße 50|27476||20y|1m0|mo
+FeWo Janos|ap||||||267|22o|mo
+FeWo Kap Horn|ap|||Steinmarner Straße 104|27476||27h|20i|mo
+Ferienhaus Duhner Heide|ap|||Christian-Brütt-Weg 35|27476||25j|1rc|mo
+Ferienhaus Jakobeit|ch|||Hoffmann-von-Fallersleben-Straße 10|27474||21c|255|mo
+Ferienhaus Küstenkönig|ch|||Satelsrönne 51|27476||265|1rj|mo
+Ferienhaus Nordstern|ch|||Satelsrönne 49a|27476||264|1rh|mo
+Ferienhaus Speckert|ch||||||25z|1wd|mo
+Ferienwohnung Duhnen|ap|||Wehrbergsweg 32f|27476||26y|1t6|mo
+Ferienwohnung Haus Nordseegruß II|ap|||Badehausallee 20|||24z|278|mo
+Ferienwohnung Jonathan|ap|||Hamburger Straße 28|27476||20t|1m8|mo
+Ferienwohnung Marlis Wolf|ap||||||25u|1x0|mo
+Ferienwohnung Meeks|ap||||||27k|1zr|mo
+Ferienwohnung Mienert - FeWo Küstensnak|ap|||Franz-Grabe-Straße 18a|27478||1kl|2qy|mo
+Ferienwohnung Möwe|ap|||Hamburger Straße 24|27476||20t|1m2|mo
+Ferienwohnung Nordseepalais|ap|||Duhner Allee 4|27476||27b|1wd|mo
+Ferienwohnung Residenz Wattwagen|ap|||Büttpedderweg 2|27476||26u|1we|mo
+Ferienwohnung im Butendieksweg 86c|ap|||Butendieksweg 86b,86c|27476||21g|1n3|mo
+Ferienwohnungen Alter Duhner Weg|ch|||Alter Duhner Weg 15|27476||27b|1zr|mo
+Ferienwohnungen Haus Frauenpreiss|ap||||||200|1j3|mo
+Ferienwohung Admiralsgarten|ap||||||26l|1tj|mo
+Fischerhus Duhnen|ch|||Nordstraße 9|27476||26x|1u0|mo
+Frische Brise|ap|||In der Wolskermarsch 3|27476||20m|1j2|mo
+Gästehaus Alexandra|ch||||||273|24f|mo
+Gästehaus Peters|ap|||Nordstraße 1|27476||26s|1u4|mo
+Gästhaus Dembski|ch||||||26e|1wd|mo
+H&P Residenz Steinmarne|ap|||Cuxhavener Straße 31-33|27476||27m|1yb|mo
+Hamburger Straße 7 OG und EG|ch|||Hamburger Straße 7|27476||20x|1mg|mo
+Haus Auf der Düne|ap|||Voßhörn 7|27476||26g|1tv|mo
+Haus Britta|ch|||Poseidonweg 28|27476||27b|1zf|mo
+Haus Dallacker 55|ap|||Dallacker 55|27476||25s|1sx|mo
+Haus Deichkieker|ch|||Poseidonweg 2|27476||27d|1za|mo
+Haus Dortmund|ap|||Carl-Vinnen-Weg 9b|27476||25s|1w4|mo
+Haus Duhner Strand|ap|||Cuxhavener Straße 5|27476||27h|1zj|mo
+Haus Elisabeth|ap|||Wehrbergsweg 39|27476||26n|1tw|mo
+Haus Eversand 1 und 2|ch|||Carl-Vinnen-Weg 23|27476||25p|1ve|mo
+Haus Gorch Fock|ap|||Voßhörn 17|27476||269|1tr|mo
+Haus Horizont|ap|||Am Sahlenburger Strand 7a|27476||20t|1i1|mo
+Haus Ingeborg|ap|||Dallacker 25|27476||25s|1t7|mo
+Haus Ingrid|ch|||Poseidonweg 33|27476||27b|1za|mo
+Haus Leuchtfeuer|ap|||Voßhörn 34|27476||25y|1ti|mo
+Haus Meeresbrandung|ap|||Duhner Strandstraße 31|27476||273|1tp|mo
+Haus Meeresgruß|ap|||Wehrbergsweg 31|27476||26o|1u4|mo
+Haus Mühlentrift|ap|||Mühlentrift 28|27476||27j|211|mo
+Haus Nautic|ap||||||269|26p|mo
+Haus Nicole|ap|||Voßhörn 11|27476||26e|1tu|mo
+Haus Nige Wark|ap|||Dünenweg 17|27476||25z|1qu|mo
+Haus Nordseeperle|ap|||Dünenweg 15|27476||260|1qw|mo
+Haus Op de Geest|ap|||Rugenbargsweg 37|27476||267|1up|mo
+Haus Pacific|ch|||Cuxhavener Straße 88a|27476||27k|1w2|mo
+Haus Padua|ap|||Voßhörn 18|27476||26a|1tm|mo
+Haus Scharhörn|ap|||Voßhörn 24a|27476||266|1tk|mo
+Haus Scharhörn-Riff|ap|||Rugenbargsweg 41a|27476||264|1ur|mo
+Haus Seestern|ch|||Im Wiesengrund 8|27476||22k|1zm|mo
+Haus Sonneneck Wohnung 1-4|ap|||Dallacker 24|||25z|1t6|mo
+Haus Steinmarne|ch|||Poseidonweg 13|27476||27e|1zj|mo
+Haus Strandblick|ap|||Am Wattenweg 5|27476||277|1ul|mo
+Haus Strandburg|ap|||Voßhörn 17a|27476||267|1tr|mo
+Haus Strandkrabbe|ch||||||27f|20f|mo
+Haus Strandrose|ap|||Am Ringwall 56|27476||25d|1q1|mo
+Haus Sönke|ch|||Poseidonweg 8|27476||27d|1ze|mo
+Haus Trossenstek|ch||||||280|20y|mo
+Haus Watt'n Traum|ap|||Nordheimstraße 19|27476||20o|1sm|mo
+Haus Wattenblick|ap|||Wehrbergsweg 28|27476||26r|1ty|mo
+Haus Wexler|ch|||Am Flockengrund 29|27476||21e|1lv|mo
+Haus Wexler 26/1-4|ap||||||21g|1lo|mo
+Haus Zyrus|ap|||Voßhörn 13|27476||26c|1tt|mo
+Haus am Waldbad Ferienwohnungen|ap|||Wernerwaldstraße|27476||202|1io|mo
+Haus im Wiesengrund|ch|||Häfchenweg 14|27476||25x|1s4|mo
+Heidhöhn|ch||||||20i|1l4|mo
+Hof Wellenreiter|ch||||||24l|1s7|mo
+Hus achtern Diek|ap|||Strichweg 142|27476||25u|25n|mo
+Häfchenweg 12|ap||||||25z|1s1|mo
+Höckerschwan D7|ch||||||25s|1u5|mo
+Jan am Strand|ap|||Nordfeldstraße 8|27476||288|22c|mo
+Kurparkresidenz|ap|||Kurparkallee 41|27476||28g|24c|mo
+Küstentraum|ap|||Dünenweg 25|27476||25v|1qk|mo
+Lachmöwe / Regenpfeifer D3|ch||||||25r|1u7|mo
+Land und Meer Ferienapartments|ap|||Nordheimstraße 177|27476||20p|1ld|mo
+Lord Nelson|ch|||Nordfeldstraße 22|27476||288|23i|mo
+Meerholung|ap|||Wernerwaldstraße|27476||1zz|1io|mo
+Muschelsucher|ch|||Satelsrönne 9a|27476||25u|1qv|mo
+Nautilus Duhnen|ap||||||274|1tu|mo
+Nige Ooge|ap|||Nordheimstraße 165|27476||20o|1lw|mo
+Nordsee Oase 1 und 2|ap|||Nordheimstraße 137|27476||20p|1n3|mo
+NordseeHeide-Lodges Cuxhaven|ap|||Nordheimstraße 152a|27476||20h|1mi|mo
+Nordseebrandung|ap||||||20s|1j8|mo
+Palais am Meer 2|ap||||||277|1we|mo
+Residenz Alte Liebe|ch||||||23i|2da|mo
+Residenz Meeresbrandung|ch||||||273|1tp|mo
+Residenz Meeresbrandung Haus II|ch||||||26z|1tr|mo
+Residenz Windjammer|ap|||Dünenweg 6|27476||267|1ra|mo
+Rhododendron|ap|||Am Ringwall 50|27476||25e|1pz|mo
+Schullandheim Bad Oeynhausen-Werste|ch||||||264|1rt|mo
+Seehütte|ch||||||26m|1sc|mo
+Sehütte Ferienwohnungen|ap|||Wehrbergsweg 34|27476||26m|1sc|mo
+Sleep Spaces Sahlenburg|ch|||Wernerwaldstraße 6|27476||1z0|1gu|mo
+Storchennest - Ferienwohnungen|ap|||Am Altenwalder Bahnhof 11|27478||1q3|233|mo
+Strand Gut|ch||||||281|20w|mo
+Strand Palais Ferienresidenz|ap|||Wehrbergsweg 32b|27476||26z|1tl|mo
+Strand-Villa|ap|||Wehrbergsweg 41|27476||26m|1tu|mo
+Strandhochhaus Sahlenburg|ap|||Hans-Claußen-Straße 19|27476||20x|1iq|mo
+Strandkoenig|ap|||Dünenweg 1|27476||26a|1rk|mo
+Strandpalais Duhnen|ch|||Wehrbergsweg 32c|27476||26w|1tn|mo
+Strandpalais Duhnen 3|ch|||Wehrbergsweg 32d|27476||26u|1tg|mo
+Strandpalais Duhnen 4|ch|||Wehrbergsweg 32e|27476||26t|1ta|mo
+Strandpalais Duhnen 5|ch|||Wehrbergsweg 32f|27476||26x|1t7|mo
+Trafalgar|ch|||Nordfeldstraße 22A|27476||284|23d|mo
+Treuberg Rooms|ap|||Hinter der Kirche 28|||276|23b|mo
+Villa Döser Strand|ap|||Mühlentrift 36|27476||27k|20s|mo
+Villa Meeresblau|ap|||Strandhausallee 8,10|27476||27g|21n|mo
+Wasserturm Cuxhaven-Lüdingworth|ch|||Osterende 40b|27478||1gf|2y2|mo
+Wehrbergsdüne|ap|||Wehrbergsweg 26|27476||26s|1u0|mo
+Windmühle Betty|ch|||Steffens Mühlentrift 8|27478||1i5|34n|mo
+kleine Nixe|ch||||||27y|209|mo

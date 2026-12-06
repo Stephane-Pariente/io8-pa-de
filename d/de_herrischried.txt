@@ -1,0 +1,4 @@
+@de_herrischried|47.5|7.9|de|Herrischried
+Haus Hotzenwald|mh|||Höfstraße 18|79737||1jd|to|o
+Hotel-Pension Waldheim|h|||Kleinherrischwand 26|79737||1fo|w2|o
+Naturfreundehaus Wehrhalden|ah|||Lochhäuser 25|79737||1ig|v7|o

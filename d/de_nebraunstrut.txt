@@ -1,0 +1,7 @@
+@de_nebraunstrut|51.1|11.4|de|Nebra (Unstrut)
+Hotel Himmelsscheibe|h|||Schloßhof 4-5|06642||1fj|1d1|o
+Jugendherberge Nebra|ah|||Altenburgstraße 29|06642||1hg|1br|o
+Motel an der B180|mo||||||1jp|20j|o
+Pension Sommerfrische|mh|||Erich-Langrock-Straße 19|06642||1go|1fa|o
+Schlosshotel Himmelsscheibe|h|||Schloßhof 4-5|06642||1fm|1cx|o
+Waldschlößchen|h|||An der Steinklöbe 13|06642||1bu|12p|o

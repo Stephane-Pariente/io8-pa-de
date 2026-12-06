@@ -1,0 +1,11 @@
+@de_muhramsee|49.0|10.6|de|Muhr am See
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus zum Hirschen|mh||||||168|yf|o
+Pension zum Schwan|mh||||||174|up|o
+Alte Schneiderei|ap|||Bahnhofstraße 8|91735||173|ve|mo
+Appartement touristique (nom non renseigné)|ap||||||16f|vj|mo
+Ferienhaus „Emmi“|ap|||Grabenweg 3|91735||17dg|kt8|m|1
+Ferienwohnung Muhr am See - Zugvogel|ap|||Fichtenstraße 14|91735||16q|uy|mo
+Ferienwohnung Seitz|ch|||Kreuzgasse 5|||17c|va|mo
+Pension Scherer|ch|||Zur Raumlach 6|91735||168|uj|mo
+SeeOase|ap|||Weiherstraße 7|||163|yl|mo

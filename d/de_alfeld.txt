@@ -1,0 +1,4 @@
+@de_alfeld|49.3|11.4|de|Alfeld
+Brauner Hirsch|h|||Waller 1a|91236||yq|sg|o
+Landgasthof "Zur Schmiede"|h|||Lieritzhofen 20|91236||yv|ue|o
+Landgasthof Sörgel|h|||Lieritzhofen 25|91236||yk|v3|o

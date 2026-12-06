@@ -1,0 +1,4 @@
+@de_marienflie|53.1|12.0|de|Marienfließ
+Klostergartenhotel Marienfließ|h||10|Stift Marienfließ 10|16945||1oi|13t|o
+Pension im Gutshaus Frehne|mh|||Frehner Allee 70|16945||1i1|1cy|o
+Zur Alten Eiche|mh||||||1ow|12w|o

@@ -1,0 +1,13 @@
+@de_overath|50.8|7.1|de|Overath
+Hotel Garni Schmithausen|h||5|Immekeppelerteich 46|51491||18a|144|o
+Altenbrücker Mühle|h||||||14e|xu|o
+Bergischer Hof|h|||Pilgerstraße 64|51491||110|1r8|o
+Fischermühle|h|||Fischermühle 1|51491||w3|1xr|o
+Haus Thal|h||||||196|14g|o
+Hotel Lüdenbach|h|||Klef 99|51491||158|1lq|o
+Hotel Zum Eulenthal|mh|||Eulenthaler Straße 47|51491||wh|1ih|o
+Messehotel Sülztal|h||||||145|uz|o
+Sülztaler Hof|h|||Lindlarer Straße 83|51491||18h|12a|o
+Chalet (nom non renseigné)|ch|||Hasenberg 2|51491||uw|1dj|mo
+Fewo Erlenhof|ap||||||1ba|220|mo
+Hôtel (nom non renseigné)|h||||||15z|1m5|mo

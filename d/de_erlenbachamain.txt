@@ -1,0 +1,5 @@
+@de_erlenbachamain|49.7|9.0|de|Erlenbach a.Main
+City Hotel Balonier|h||12|Elsenfelder Straße 30a|63906||td|187|o
+Garni Hotel Tannenhof|h|||Am Stadtwald 66|63906||ti|1bb|o
+Gästehaus Christina|mh||||||ze|1k6|o
+Hotel garni "Bei Liebe's"|h|||Mechenharder Straße 5|63906||sg|196|o

@@ -1,0 +1,7 @@
+@de_klausdorf|54.3|12.9|de|Klausdorf
+Hotel Seeblick|h|||Am Hafen 2|||118|100|o
+Pension Zum Bodden|mh||||||111|107|o
+Schwalbenhof|h||||||vn|vr|o
+Boddennest|ap||||||114|zu|mo
+FeWo zwischen Wald und Strand|ap|||Karl-Krull-Weg 1|18445||10y|zf|mo
+Ferien- und Anglerdomizil Beese|ap|||Am Hafen 12|18445||10y|10d|mo

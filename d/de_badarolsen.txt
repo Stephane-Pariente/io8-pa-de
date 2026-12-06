@@ -1,0 +1,140 @@
+@de_badarolsen|51.1|8.8|de|Bad Arolsen
+Waldgut Schloss Höhnscheid|h||31|Höhnscheid 1|34454||1e9|2ea|o
+Gästehaus Haide|mh||||||25z|1zj|o
+Hotel Brunnenhaus Schloss Landau|h|4||Am Grafenschloß 1|34454||1vt|266|o
+Hotel Luisen-Mühle|h|3||Luisenmühler Weg 1|34454||21x|1jt|o
+Hotel Pfeifferling|h||||||1ea|2n5|o
+Kastanie|h||||||1tr|1a2|o
+Mansion|mh|||Königsbergallee 35|34454||23t|1q8|o
+Pension Brigitte Weber|mh|||Burgstraße 7|34454||26r|1zn|o
+Pension C. Röhr|mh|||Prof.-Bier-Straße 59|34454||27y|1l8|o
+Pension Dorn|mh|||Katthagen 16|34454||27e|20k|o
+Pension Herbert Simon|mh|||Prof.-Bier-Straße 96|34454||28t|1ll|o
+Pension Inge Petersen|mh|||Remmeker Ring 66|34454||25i|1wq|o
+Pension König|mh|||Prof.-Bier-Straße 7|34454||26o|1jb|o
+Pension Rasch|mh|||Hoppenhof 11|34454||272|20g|o
+Waldecker Taverne|mh||||||1vg|268|o
+Welcome Hotel Bad Arolsen|h|4||Königin-Emma-Straße 10|34454||25k|1q8|o
+Zum Holländer Hof|h|||Schloßstraße 26|34454||25p|1p9|o
+Zur Post|h|||Burgstraße 32|34454||277|207|o
+101 - Ida|ch|||Feriendorf am Twistesee 101|34454||220|1zh|mo
+102|ch|||Feriendorf am Twistesee 102|34454||21z|1zc|mo
+104|ch|||Feriendorf am Twistesee 104|34454||222|1zc|mo
+105|ch|||Feriendorf am Twistesee 105|34454||223|1zc|mo
+106|ch|||Feriendorf am Twistesee 106|34454||225|1zd|mo
+107|ch|||Feriendorf am Twistesee 107|34454||226|1ze|mo
+108 - Kleine Auszeit|ch|||Feriendorf am Twistesee 108|34454||226|1zh|mo
+112|ch|||Feriendorf am Twistesee 112|34454||221|1zs|mo
+113|ch|||Feriendorf am Twistesee 113|34454||220|1zr|mo
+114|ch|||Feriendorf am Twistesee 114|34454||21y|1zr|mo
+115|ch|||Feriendorf am Twistesee 115|34454||21x|1zs|mo
+116 - Charlotte|ch|||Feriendorf am Twistesee 116|34454||21w|1zt|mo
+117 - Gala|ch|||Feriendorf am Twistesee 117|34454||21u|1zu|mo
+118|ch|||Feriendorf am Twistesee 118|34454||21s|1zu|mo
+119|ch|||Feriendorf am Twistesee 119|34454||21q|1zu|mo
+12 - Waldquartier|ch|||Feriendorf am Twistesee 12|34454||22p|1yj|mo
+120|ch|||Feriendorf am Twistesee 120|34454||21p|1zr|mo
+121|ch|||Feriendorf am Twistesee 121|34454||21p|1zo|mo
+122|ch|||Feriendorf am Twistesee 122|34454||221|1zm|mo
+123|ch|||Feriendorf am Twistesee 123|34454||21o|1zk|mo
+124 - Seeblick|ch|||Feriendorf am Twistesee 124|34454||22s|1z5|mo
+126|ch|||Feriendorf am Twistesee 126|34454||21s|1zo|mo
+127|ch|||Feriendorf am Twistesee 127|34454||21y|1zo|mo
+128|ch|||Feriendorf am Twistesee 128|34454||21x|1zm|mo
+129 - Lamm|ch|||Feriendorf am Twistesee 129|34454||21w|1zk|mo
+132|ch|||Feriendorf am Twistesee 131|34454||21t|1zj|mo
+133|ch|||Feriendorf am Twistesee 133|34454||21r|1zl|mo
+134|ch|||Feriendorf am Twistesee 134|34454||21p|1zf|mo
+135|ch|||Feriendorf am Twistesee 135|34454||21r|1ze|mo
+136|ch|||Feriendorf am Twistesee 136|34454||21r|1zb|mo
+137|ch|||Feriendorf am Twistesee 137|34454||21q|1zb|mo
+139 - e-domizil|ch|||Feriendorf am Twistesee 139|34454||21m|1zc|mo
+14|ch|||Feriendorf am Twistesee 14|34454||22r|1yf|mo
+140|ch|||Feriendorf am Twistesee 140|34454||21m|1za|mo
+145|ch|||Feriendorf am Twistesee 145|34454||21p|1z7|mo
+146|ch|||Feriendorf am Twistesee 146|34454||21r|1z7|mo
+15|ch|||Feriendorf am Twistesee 15|34454||22s|1ye|mo
+151|ch|||Feriendorf am Twistesee 151|34454||222|1z6|mo
+152|ch|||Feriendorf am Twistesee 152|34454||223|1z5|mo
+153|ch|||Feriendorf am Twistesee 153|34454||225|1z4|mo
+154|ch|||Feriendorf am Twistesee 154|34454||226|1z4|mo
+155|ch|||Feriendorf am Twistesee 155|34454||228|1z4|mo
+2|ch|||Feriendorf am Twistesee 2|34454||22r|1ya|mo
+20|ch|||Feriendorf am Twistesee 20|34454||22u|1yh|mo
+36|ch|||Feriendorf am Twistesee 36|34454||22h|1yl|mo
+37|ch|||Feriendorf am Twistesee 37|34454||22g|1yn|mo
+38|ch|||Feriendorf am Twistesee 38|34454||22i|1yr|mo
+39|ch|||Feriendorf am Twistesee 39|34454||22f|1yo|mo
+4|ch|||Feriendorf am Twistesee 4|34454||22p|1yc|mo
+40|ch|||Feriendorf am Twistesee 40|34454||22e|1yp|mo
+41|ch|||Feriendorf am Twistesee 41|34454||22c|1yq|mo
+42|ch|||Feriendorf am Twistesee 42|34454||22b|1yq|mo
+43|ch|||Feriendorf am Twistesee 43|34454||22a|1yu|mo
+44|ch|||Feriendorf am Twistesee 44|34454||22c|1yw|mo
+45|ch|||Feriendorf am Twistesee 45|34454||22e|1yw|mo
+46|ch|||Feriendorf am Twistesee 46|34454||22g|1yw|mo
+47|ch|||Feriendorf am Twistesee 47|34454||22i|1z0|mo
+48|ch|||Feriendorf am Twistesee 48|34454||22j|1z1|mo
+49|ch|||Feriendorf am Twistesee 49|34454||22j|1z4|mo
+5|ch|||Feriendorf am Twistesee 5|34454||22o|1ye|mo
+50|ch|||Feriendorf am Twistesee 50|34454||22k|1z6|mo
+51|ch|||Feriendorf am Twistesee 51|34454||22k|1z8|mo
+52|ch|||Feriendorf am Twistesee 52|34454||22l|1yz|mo
+53|ch|||Feriendorf am Twistesee 53|34454||22m|1z0|mo
+54|ch|||Feriendorf am Twistesee 54|34454||22o|1z0|mo
+55|ch|||Feriendorf am Twistesee 55|34454||22p|1z0|mo
+56|ch|||Feriendorf am Twistesee 56|34454||22r|1z1|mo
+57|ch|||Feriendorf am Twistesee 57|34454||22i|1yu|mo
+58|ch|||Feriendorf am Twistesee 58|34454||22s|1z2|mo
+59|ch|||Feriendorf am Twistesee 59|34454||22m|1z3|mo
+60|ch|||Feriendorf am Twistesee 60|34454||22n|1z3|mo
+61|ch|||Feriendorf am Twistesee 61|34454||22p|1z4|mo
+62|ch|||Feriendorf am Twistesee 62|34454||22q|1z4|mo
+64|ch|||Feriendorf am Twistesee 64|34454||22r|1z8|mo
+65|ch|||Feriendorf am Twistesee 65|34454||22q|1z9|mo
+66|ch|||Feriendorf am Twistesee 66|34454||22p|1za|mo
+67|ch|||Feriendorf am Twistesee 67|34454||22n|1za|mo
+68|ch|||Feriendorf am Twistesee 68|34454||22l|1za|mo
+69|ch|||Feriendorf am Twistesee 69|34454||22j|1zb|mo
+70|ch|||Feriendorf am Twistesee 70|34454||22i|1zc|mo
+71|ch|||Feriendorf am Twistesee 71|34454||22g|1zd|mo
+72|ch|||Feriendorf am Twistesee 72|34454||22f|1ze|mo
+73 - Sammi|ch|||Feriendorf am Twistesee 73|34454||22d|1zf|mo
+74|ch|||Feriendorf am Twistesee 74|34454||22b|1zc|mo
+75|ch|||Feriendorf am Twistesee 75|34454||22b|1za|mo
+76|ch|||Feriendorf am Twistesee 76|34454||22c|1z8|mo
+77 - Haus Helsen|ch|||Feriendorf am Twistesee 77|34454||22d|1z7|mo
+78 - Haus Senhel|ch|||Feriendorf am Twistesee 78|34454||22f|1z8|mo
+79|ch|||Feriendorf am Twistesee 79|34454||22g|1z8|mo
+80|ch|||Feriendorf am Twistesee 80|34454||22h|1z4|mo
+81|ch|||Feriendorf am Twistesee 81|34454||22g|1z2|mo
+82|ch|||Feriendorf am Twistesee 82|34454||22e|1z1|mo
+83|ch|||Feriendorf am Twistesee 83|34454||22d|1z1|mo
+84 - Ferienhaus Madita|ch|||Feriendorf am Twistesee 84|34454||22c|1z1|mo
+85|ch|||Feriendorf am Twistesee 85|34454||22a|1z2|mo
+86 - Waldoase|ch|||Feriendorf am Twistesee 86|34454||228|1yz|mo
+87|ch|||Feriendorf am Twistesee 87|34454||227|1yy|mo
+88|ch|||Feriendorf am Twistesee 88|34454||225|1yy|mo
+89|ch|||Feriendorf am Twistesee 89|34454||224|1yy|mo
+90 - Waldkauz|ch|||Feriendorf am Twistesee 90|34454||222|1yy|mo
+91|ch|||Feriendorf am Twistesee 91|34454||221|1yz|mo
+92|ch|||Feriendorf am Twistesee 92|34454||220|1yz|mo
+93|ch|||Feriendorf am Twistesee 93|34454||21y|1z0|mo
+94|ch|||Feriendorf am Twistesee 94|34454||21x|1z2|mo
+95|ch|||Feriendorf am Twistesee 95|34454||21x|1z4|mo
+96|ch|||Feriendorf am Twistesee 96|34454||21x|1z7|mo
+97|ch|||Feriendorf am Twistesee 97|34454||21z|1z8|mo
+98|ch|||Feriendorf am Twistesee 98|34454||220|1z7|mo
+99|ch|||Feriendorf am Twistesee 99|34454||223|1zg|mo
+Chalet (nom non renseigné)|ch|||Feriendorf am Twistesee 111|34454||224|1zr|mo
+Chalet (nom non renseigné)|ch|||Feriendorf am Twistesee 16|34454||22u|1ya|mo
+Ferienhaus Geli|ch|||Feriendorf am Twistesee 156|34454||229|1yq|mo
+Ferienwohnung Behle|ap|||Kaulbachstraße 13|34454||25q|1op|mo
+Ferienwohnung Sändeken Köhler-Briehl|ap|||In der Hege 2|34454||25k|1ys|mo
+Ferienwohnungen Köhler-Briehl|ap|||Hoppenhof 5-7|34454||26w|20a|mo
+Fewo Graf Heinrich|ap||||||27l|20j|mo
+Fewo Hoppenhof|ap|||Hoppenhof 9|34454||270|20c|mo
+Fewo Südhang|ap||||||22z|1pd|mo
+Fewo-Wetterburg|ap||||||27l|20i|mo
+Hôtel (nom non renseigné)|h||||||1e6|2e6|mo
+Reload Apartments|ap||||||258|1vn|mo

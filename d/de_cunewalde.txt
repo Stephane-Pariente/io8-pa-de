@@ -1,0 +1,5 @@
+@de_cunewalde|50.9|14.3|de|Cunewalde
+Alter Weber|h||35|Oberlausitzer Straße 13|02733||1is|1dx|o
+Scheunen-Oase|mh|||Hauptstraße 254|02733||1hu|1uy|o
+Ferienhaus Oberlausitz|ch|||Hauptstraße 206|02733||1ik|1ro|mo
+Müller’s Ferienhaus|ch|||Klipphausen 5|02733||1l9|1qm|mo

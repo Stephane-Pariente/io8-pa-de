@@ -1,0 +1,15 @@
+@de_kochelamsee|47.5|11.2|de|Kochel am See
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Alpengasthof Rabenkopf|h|||Kocheler Straße 23|82431||1hs|1l7|o
+Grauer Bär|h|3||Mittenwalder Straße 82|82431||145|18p|o
+Hostel Bergblick|ah|||Badstraße 2|||17f|19c|o
+Hotel Alpenhof Postillion|h|||Kalmbachstraße 1|82431||17y|1av|o
+Hotel Gasthof zur Post|h|||Schmied-von-Kochel-Platz 6|82431||184|1al|o
+Hotel Sonnenspitz|h|||Herzogstandweg 23|||172|1a0|o
+Jodlhof|mh|||Orterer Straße 14|82431||1ca|1gb|o
+Landhotel Herzogstand|h|3||Herzogstandweg 3|||17k|1al|o
+Appartement touristique (nom non renseigné)|ap||||||156|19d|mo
+Ferienhof Anton Streidl|ch|||Kocheler Straße 15|82431||1i2|1l8|mo
+Hôtel (nom non renseigné)|h|||Von-Velsen-Straße 18|82431||1ip|1m5|mo
+Pasinger Bergbundhütte|ch||||||1fy|1oq|mo
+Seehaus am Kochelsee|x|||Mittenwalder Straße 90|82431||||m|1

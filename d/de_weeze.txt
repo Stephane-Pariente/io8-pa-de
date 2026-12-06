@@ -1,0 +1,16 @@
+@de_weeze|51.4|6.0|de|Weeze
+BEST DEAL Airporthotel Weeze|h||||||1hd|178|o
+Gästezimmer "B&B Derksen"|mh|||Alte Jülicher Straße 27|47652||1gd|1cj|o
+Hotel Alt Weeze|h|||Bahnstraße 27|47652||1qh|1jf|o
+Hotel Jägerhof|h|||Bahnstraße 7|47652||1qr|1j8|o
+Hotel Schloss Hertefeld|h||||||1rh|1jz|o
+Hotel Schloss Wissen|h|||Schloßallee 21|47652||1nr|1po|o
+Pension Heideweg Reception|mh|||Heideweg 46|47652||1r3|1i6|o
+Pension Rongen|mh|||Wasserstraße 12|47652||1r4|1jf|o
+Ferienhaus "Haus Bosse"|ap|||Hoolmannsweg 31a|47652||1mw|1br|mo
+Ferienhaus am Wildschweingatter|ch|||Laar 6|47652||1nm|1jj|mo
+Ferienwohnung "Am Kahlenberg"|ap|3||Feldstraße 18c|47652||1ge|1do|mo
+Ferienwohnung "Bioland-Hof-Neubauer"|ap|||Sandheider Weg 4|47652||1yn|1te|mo
+Ferienwohnungen Anlitzhof|ap|||Höst-Vornicker-Weg 8|47652||21m|1hw|mo
+Heeser Spargelhof - Appartments|ap|||Hees 18|47652||1gv|zm|mo
+Prinzessinnenturm Isabelle - Schloss Wissen|ap||||||1nw|1pf|mo

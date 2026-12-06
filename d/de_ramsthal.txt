@@ -1,0 +1,4 @@
+@de_ramsthal|50.0|9.9|de|Ramsthal
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Cafe und Gästehaus Ingrid|mh|||Im Schäffthal 1|97729||12u|1ab|o
+Wohnmobilstellplatz Ramsthal|x||||97729||||m|1

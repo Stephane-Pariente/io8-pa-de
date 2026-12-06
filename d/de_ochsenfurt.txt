@@ -1,0 +1,6 @@
+@de_ochsenfurt|49.5|9.9|de|Ochsenfurt
+Best Western Hotel Polisina|h|4||Marktbreiter Straße 265|97199||19u|1ie|o
+Hotel MEINTZ|h|||Floßhafenstraße 3-5|97199||1a7|18b|o
+Juttas Stüble|mh|||Zum Mühlberg 6|97199||1ll|1d9|o
+Pension Goldener Stern|h|||An der Schloßmauer 24|97199||1lk|1dr|o
+Zum Schmied|h||||97199||19q|19j|o

@@ -1,0 +1,5 @@
+@de_dettingenunterteck|48.4|9.3|de|Dettingen unter Teck
+Hotel Garni Rößle|h||||||1q0|161|o
+Hotel Teckblick|h|||Teckstraße 44|73265||1n5|17u|o
+Rössle (Gästehaus)|h||||||1oh|15u|o
+Freizeitheim vorm Eichholz|ch||||||1hx|10w|mo

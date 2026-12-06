@@ -1,0 +1,5 @@
+@de_hallschlag|50.2|6.3|de|Hallschlag
+Ferienwohnung Re-Kreation|ap||2|Aachener Straße 12|54611||177|109|mo
+Ferienhaus Eifel Ardennen "Altes Zollhaus"|ch||||||12l|ur|mo
+Ferienwohnung Eifel Ardennen "Alter Schafstall"|ap||||||13t|wp|mo
+Ferienwohnung Eifel Ardennen "Am Fuchsbau"|ap||||||13t|wr|mo

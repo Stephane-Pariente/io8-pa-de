@@ -1,0 +1,10 @@
+@de_ratekau|53.8|10.6|de|Ratekau
+Ferienhof Karin Schwarz|mh|||Grammersdorf 13|23626||15h|1g8|o
+Hotel zur Linde|h|||Hauptstraße 13|23626||15i|11p|o
+Landhaus Töpferhof|h|||Fuchsbergstraße 5|23626||1ac|1pg|o
+Lindenhof Warnsdorf|h|||Am Dorfplatz 2-4|23626||1al|1ph|o
+Motel am Grellberg|mo|||Zum Grellberg 3|23689||1h0|xb|o
+Ostsee-Lodge|mo||||||11r|1f0|o
+Pension Trave|mh||||||tv|1kg|o
+Waldhusen|h||||||w9|1hr|o
+Wohnen auf Zeit|mh||||||103|1dy|o

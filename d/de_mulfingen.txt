@@ -1,0 +1,5 @@
+@de_mulfingen|49.2|9.6|de|Mulfingen
+Altes Amtshaus|h||15|Kirchbergweg 3|74673||1c0|15q|o
+Böger|mh||||||ta|1lo|o
+Gasthaus zur Krone|h|||Poststraße 32|||12x|1jk|o
+Jagstmühle|h|||Jagstmühlenweg 10|74673||vm|1l7|o

@@ -1,0 +1,11 @@
+@de_neufahrnbeifreising|48.2|11.4|de|Neufahrn bei Freising
+Eriks Hotel|h|||Massenhauser Straße 1|85376||10i|1oq|o
+Gasthof Grill|h||||||y1|1k3|o
+Gasthof Hepting|h||||||15e|1t8|o
+Gumberger Gasthof|h|||Echinger Straße 1|85375||v9|219|o
+Hotel Neufahrn Pension|mh||||||vu|1z0|o
+Krone|h|||Echinger Straße 23|85375||ut|1zo|o
+Landgasthof Hofmeier|h|||Von-Reuental-Straße 22|85376||15m|1mc|o
+Metzgerwirt|h||||||19f|1wz|o
+Wirtsberg Pension & Cafe|mh||||||y3|1jy|o
+Haus Ampertal|ap||||||19m|1ex|mo

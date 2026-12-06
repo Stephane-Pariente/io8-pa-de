@@ -1,0 +1,8 @@
+@de_neuhausenspree|51.5|14.2|de|Neuhausen/Spree
+Don Bosco Haus (Neuhausen)|mh||||||1cu|1o8|o
+Ferien Hotel Spree-Neiße|h||||||1lf|21k|o
+Hotel Waldhütte|h|||Alte Poststraße 1|03058||14u|1es|o
+Landpension Germania|mh|||Bräsinchener Straße 14|03058||1d0|1o4|o
+Ferienanlage Seenland|ch|||Jugendherbergsstraße 3|03058||174|1ok|mo
+Ferienwohnung Peschke|ap|||Oßniger Dorfstraße 4|03058||1do|17z|mo
+Mams-Cottage|ap||||||1ey|12n|mo

@@ -1,0 +1,6 @@
+@de_heubach|48.6|9.8|de|Heubach
+Goldener Hirsch|h||10|Hauptstraße 86|73540||1fp|11y|o
+Deutscher Kaiser|h|||Hauptstraße 42|73540||1gf|11b|o
+Hotel & Gästehaus Rosenstein GbR|h|||Mögglinger Straße 54|73540||1in|129|o
+DAV Hütte|ch||||||1hc|16v|mo
+DPSG Heubach|ch||||||1hz|14l|mo

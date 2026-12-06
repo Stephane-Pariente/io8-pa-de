@@ -1,0 +1,12 @@
+@de_kottmar|50.8|14.5|de|Kottmar
+Pension Fadernaast|mh||6|Max-Klühs-Straße 6|02708||1r9|1cs|o
+Alte Rinnmühle|mh|||Hauptstraße 17|02708||1u3|1ab|o
+Beckenbergbaude|h|||Beckenbergstraße 5|02739||1et|1bn|o
+Haus Spinnwebe|mh||||||1il|13g|o
+Lerchenberghof|h|||Ebersbacher Weg 22|02739||1h9|14m|o
+Pension Alte Näherei|mh||||||1ii|11h|o
+Pension Grandel|mh||||||1j8|14c|o
+Pension Pufe|mh|||Lange Gasse 45|02739||1ji|14k|o
+Pension Röthemühle|mh|||Obercunnersdorfer Straße 14|02739||1jr|1bo|o
+Zum Hirsch|h|||Hauptstraße 118|02739||1fb|18n|o
+Ferienwohnung Israel|ap||||||1l3|1bv|mo

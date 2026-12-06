@@ -1,0 +1,9 @@
+@de_gerswalde|53.0|13.6|de|Gerswalde
+Herberge - Pension|mh||5|Groß Fredenwalde 13|17268||zz|1ik|o
+An der Wasserburg|mh|||Dorfmitte 17|17268||1b1|14w|o
+Dorfmitte|mh|||Dorfmitte 8|17268||1b6|15t|o
+Gastlichkeit Gans Anders|mh|||Ort Kaakstedt 19|17268||1c8|1cm|o
+Gut Fergitz|mh|||Ort Fergitz 1|17268||1ej|1wh|o
+Permakultur-Hof Stein-Häger|mh|||Querweg 2|17268||18q|14y|o
+Rote Scheune|mh|||Ort Fergitz 7|17268||1ei|1w5|o
+das schwarze Haus|mh|||Ort Pinnow 26a|17268||1oq|1ge|o

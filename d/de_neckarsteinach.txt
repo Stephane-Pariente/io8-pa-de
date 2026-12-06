@@ -1,0 +1,5 @@
+@de_neckarsteinach|49.3|8.7|de|Neckarsteinach
+Hotel Neckarblick garni|h|||Bahnhofstraße 27a|69239||te|12v|o
+Vierburgeneck|h|||Heiterswiesenweg 11|69239||ss|yq|o
+Traumwohnung Neckarblick|ap||3|Hauptstraße 16|69239||tw|124|mo
+Sonneneck|ap||||||vb|z6|mo

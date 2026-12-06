@@ -1,0 +1,60 @@
+@de_bayerischeisenstein|47.3|10.1|de|Bayerisch Eisenstein
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Am Brunnenhof|h||||||e2t|nvc|o
+Aparthotel Arberresidenz|h|||Anton-Pech-Weg 12|94252|||||1
+Arberresidenz Aparthotel|h|3||Anton-Pech-Weg 12|94252||e1n|nxl|o
+Das Waldkönig|h|||Hauptstraße 4|94252||e1c|nwa|o
+Eisensteiner Hof|h||||||e1i|nxs|o
+Gasthof Neuwaldhaus|h|||Hauptstraße 5|94252||e1e|nw2|o
+Gasthof Pension Bayerisch Häusl|mh|||Hafenbrädlallee 11|94252||e35|nvv|o
+Gästehaus Am Berg|mh|||Bayerwaldstraße 5|94252||e2f|nwd|o
+Hotel Grenzwald|h|||Hohenzollernstraße 4|94252||e1v|nxu|o
+Hotel Haus Anna|h|||Am Buchenacker 13|94252|||||1
+Hotel Hüttendorf 49 gradnord|h|||Dorfstraße 1|94252|||||1
+Maier Pension|mh|||Waldschmidtstraße 1+2|94252||e15|nvl|o
+Maiers Hotel-Resort|h|||Brennesstraße 23|94252||e37|ntz|o
+Pension 49 gradnord|pe|||Dorfstraße 1|94252|||||1
+Pension Arbersonne|h|||Brennesstraße 10|94252||e36|nvi|o
+Pension Bellevue|mh||||||e2a|nxf|o
+Pension Bergblick|mh||||||e2v|nvf|o
+Pension Eichhorn|mh|||Am Buchenacker 13|94252||e2y|nvk|o
+Pension Elan|pe|||Am Buchenacker 11|94252|||||1
+Pension Regina|mh|||Hafenbrädlallee 15|94252||e3a|nvh|o
+Pension Sonneneck|mh||||||e2t|nvk|o
+Pension Waldblick|mh|||Am Buchenacker 15|94252||e31|nvm|o
+Pension Wiesenau|mh|||Anton-Pech-Weg 23|94252||e1w|nyq|o
+Pension Šumaváček|h|||Sonnenhof 1|94252||e18|ntz|o
+Penzion Arberwald - Woodpecker House Restaurant|mh|||16|94252||e5h|nh5|o
+Penzion Sumavacek|pe|||Sonnenhof 1|94252|||||1
+Sportel|h|||Hafenbrädlallee 16|94252||e3a|nv7|o
+Villa Kunterbunt|mh|||Hohenzollernstraße 6|94252||e1t|nxv|o
+Waldhotel|h||||||dtk|nvx|o
+Wellness-Pension Sonneneck|pe|||Am Buchenacker 18|94252|||||1
+Wellnesshotel Brunnenhof|h|||Am Buchenacker 7|94252|||||1
+Apartment Arberblick|ap|||Hauptstr. 9|94252||||m|1
+Arber Ferienwohnungen Friedl|ap|||Sonnenstraße 12|94252||||m|1
+Arber Lofts|ap|||Dorfstr. 30|94252||dp8|ny7|m|1
+Bavarian Forest Holidays|ap|||Hans-Watzlik-Strasse 8|94252||||m|1
+Campingplatz Regenhütte|cp|||Arberseestraße 6|94252||||m|1
+Falkenhof Ferienwohnungen|ap||||||e2k|nw0|mo
+Ferienhaus Schachtenbach|ap|||Schachtenbachweg 1+ 9|94252||||m|1
+Ferienwohnung Bruni Huber|ap|||Bayerwaldstraße 14|94252||||m|1
+Ferienwohnung Christina|ap|||Neuhütte 1|94252||||m|1
+Ferienwohnung Koch|ap|||Hohenzollernstraße 16|94252||||m|1
+Ferienwohnung Liebau|ap|||Lindenweg 10|94252||||m|1
+Ferienwohnung Marketa|ap|||Bayerwaldstr. 4|94252||||m|1
+Ferienwohnung Pulz|ap|||Eichendorffstr. 4|94252||||m|1
+Ferienwohnung Schmidt|ap|||Am Tiefenbach 14|94252||||m|1
+Ferienwohnung Schwarz|ap|||Seebachschleife 6|94252||||m|1
+Ferienwohnung Waldfee|ap|||Deffernikweg 4|94252||||m|1
+Ferienwohnung Wittenzellner|ap||||||e31|nvy|mo
+Ferienwohnungen Da Börna|ap|||Bayerwaldstr. 35|94252||||m|1
+Ferienwohnungen Familie Gattermann|ap|||Ahornweg 1|94252||e2w|nuk|mo
+Gästehaus Seitz|ap|||Bahnhofstraße 11|94252||||m|1
+Hatzingerhof|ch|||Hatzingerhof 17|94252||e2f|nvl|mo
+Haus Kuchler|ap|||Am Tiefenbach 10|94252||||m|1
+Haus Treml|ap|||Hauptstraße 7|94252||||m|1
+Haus Vergissmeinnicht|ap|||Sonnenstr. 16|94252||||m|1
+Landhaus Panorama|ap|||Eichendorffstraße 1|94252||tt|18p|m|1
+Maier Chalet|ap|||Waldschmidtstr.1|94252||||m|1
+Wohnmobilstellplätze Fischerwirt- Hotel Grenzwald|cp|||Hohenzollernstr. 2+4|94252||||m|1

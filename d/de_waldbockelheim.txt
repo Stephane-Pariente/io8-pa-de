@@ -1,0 +1,6 @@
+@de_waldbockelheim|49.7|7.6|de|Waldböckelheim
+Weingut Funck-Schowalter|mh||4||||wl|x7|o
+Gästehaus Kohn|mh|||Bühlerhöhe 10a|55596||wq|yi|o
+Leos Ruh|h|||Haus vor Leos Ruh 1|55596||xo|th|o
+Ferienwohnung Kramm|ap|||Hauptstraße 43|55596||vr|vq|mo
+Gästewohnung Zeitz|ap|||Lindenstraße 9|55596||w0|wx|mo

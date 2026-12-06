@@ -1,0 +1,7 @@
+@de_ahlen|51.6|7.7|de|Ahlen
+Hotel Restaurant Witte|h|3|27|Hauptstraße 32|59227||1li|1w0|o
+Cityhotel Ahlen|h|3|25|Dolberger Straße 6|59229||184|1ht|o
+Art-Hotel|h|||Warendorfer Straße 26|59227||1as|1i7|o
+Haus Quante|h|||Walstedder Straße 176|59227||186|18t|o
+Jule Verne|h|||Hans-Sachs-Straße 8|59227||187|1g0|o
+Privatzimmer Sobotta|mh||||||12r|19y|o

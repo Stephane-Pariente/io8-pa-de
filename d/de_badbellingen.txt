@@ -1,0 +1,23 @@
+@de_badbellingen|47.6|7.4|de|Bad Bellingen
+Accommodation 9 nights|h||||||zu|186|o
+Golfhotel Hebelhof|h||||||y4|1e9|o
+Gästehaus Höferlin|mh|3||Im Kirschgarten 10|79415||wd|14m|o
+Haus Frieldin|h||||||10a|17e|o
+Haus Hugenschmidt|h||||||10f|17p|o
+Haus Kramer|h||||||10d|17x|o
+Hotel Eden Park|h||||||11m|16l|o
+Hotel Kaiserhof|h||||||11b|178|o
+Hotel Markgraf Garni|h||||||116|16h|o
+Hotel Römerhof|h||||||11o|176|o
+Hotel Schmid|h||||||z5|16o|o
+Hotel Sonja|h||||||ym|1gn|o
+Hotel Wintergarten|h||||||117|17g|o
+Hotel- Landgasthof Schwanen|h||||||10p|17n|o
+Krone|h|3|||||179|1cv|o
+Kurhotel Markushof|h|||Badstraße 6|79415||10n|16r|o
+Pappelhof|mh||||||11e|19y|o
+Ringhotel Aparthotel Badblick|h|3||Rheinstraße 4|79415||zt|174|o
+Storchen|mh||||||wi|15r|o
+Ferienwohnung Zwergenberg|ap||2|Bahnhofstraße 5|79415||104|17h|mo
+Haus Rheingold|ap|||Ebnetstraße 3a|79415||11i|178|mo
+Maison d'hôtes (nom non renseigné)|mh||||||wp|1f1|mo

@@ -1,0 +1,4 @@
+@de_dillingenanderdonau|48.4|10.4|de|Dillingen an der Donau
+Eichwaldstuben|mh||||||1az|s7|o
+Gasthaus Zum Zoll|mh|||Donaustraße 23|89407||1b7|s5|o
+Hotel zur Donau|h|||Donaustraße 7|89407||1c1|rx|o

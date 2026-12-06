@@ -1,0 +1,34 @@
+@de_ludwigshafenamrhein|49.3|8.2|de|Ludwigshafen am Rhein
+B&B Hotel Ludwigshafen|h|||Bahnhofstraße 1a|67059||1f4|1wx|o
+Best Western Leoso Hotel|h|||Pasadenaallee 4|67059||1do|1tg|o
+Bistro zum Leo|mh||||||1pd|1kl|o
+Cartiera|mh||||||1po|1kk|o
+ESV-Gaststätte|h|||Oskar-Vongerichten-Straße 7|67061||1c7|1sg|o
+Family and Friends|mh||||||1rr|1hi|o
+Gartenstadt Hotel|h|3||Maudacher Straße 188|67065||18n|1n3|o
+Haus Julius|mh||||||1hv|1mz|o
+Heinrich Pesch-Hotel|h||||||1fc|1mr|o
+Hotel Excelsior|h|||Lorientallee 16|67059||1dk|1tx|o
+Hotel Newton|h|||Kopernikusstraße 67|67063||1hf|1li|o
+Hotel Oggersheimer Hof|h|||Schillerstraße 75|67071||1fz|1ba|o
+Hotel Regina|h||||||1e7|1x5|o
+Hotel Victoria Oppau|h|||Edigheimer Straße 2|67069||1p3|1l5|o
+Hotel Weiherhof|h||||||1ie|1kw|o
+Hotel und Restaurant Knobelbecher|h|||Bürgermeister-Trupp-Straße 34|67069||1p6|1m3|o
+Iuventas|mh|||Luitpoldstraße 90|67063||1is|1lu|o
+Kardes Zimmervermietung|mh||||||1pb|1l1|o
+Katzenparadies Quadt|h|||Tullastraße 32|67069||1qn|1jn|o
+Moxy|h|||Im Zollhof 5|67061||1f6|1xa|o
+Pension Monteurzimmer Ludwigshafen|mh|||Notwendestraße 2|67071||1i8|1dn|o
+Pension Zur Sonne|mh||||||1p0|1la|o
+Pension am Park|mh||||||1pu|1j6|o
+Relax Hotel|h|||Wattstraße 126|67065||18x|1pc|o
+René Bohn|h|4||René-Bohn-Straße 4|67063||1h7|1qs|o
+RheinCity Hotel|h||||||1ex|1x7|o
+SVG Hotel Kalimera|h|||Mannheimer Straße 85|67071||1ge|1gm|o
+Stengelhof|mh||||||1bp|1mk|o
+Tulipinn|h||||||1f8|1wa|o
+Vesperecke|mh||||||1p0|1l8|o
+Hôtel (nom non renseigné)|h|||Mannheimer Straße 93|67071||1gb|1gw|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1o6|1m6|mo
+Maison d'hôtes (nom non renseigné)|mh|||Friedrichstraße 20|67069||1ov|1kq|mo

@@ -1,0 +1,11 @@
+@de_handewitt|54.6|9.2|de|Handewitt
+Ibis Budget|h|1|75|Scandinavian-Park 9|24983||1db|11k|o
+Ferienhof Budach|mh|||Wanraiweg 50|24976||zy|1rv|o
+Fischer Wohnung|mh||||||19a|yz|o
+Gasthof Handewitt|h|||Osterstraße 2|24983||19c|yu|o
+Haus Julius|mh||||||19a|yy|o
+Haus Marius|mh||||||19a|yl|o
+Haus Rikke|mh||||||19c|yy|o
+Hotel Süd|h||||||13f|1uh|o
+Landgasthof Hoffnung|mh|||Hoffnung 2|24983||wt|16s|o
+Tiney House Flensburg|ap||||||14d|1tt|mo

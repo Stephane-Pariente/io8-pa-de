@@ -1,0 +1,9 @@
+@de_kemberg|51.6|12.4|de|Kemberg
+Heidehotel Lubast|h|||An der Bundesstraße 1|06901||14y|1rt|o
+Landgut Ochsenkopf|h|||Ochsenkopf 56a|||yz|1a3|o
+Pension Hauck|mh|||Heidestraße 5|06901||16k|1hh|o
+Pension “Am Königsee”|mh|||Mark Nauendorf 60|06901||15z|1by|o
+Waldschenke|mh||||||z4|19m|o
+Zimmervermietung Apitzsch|mh|||Straße des Friedens 24 a|06901||16f|wu|o
+Bücherhäuschen am Bergwitzsee|ap||||||1hq|1iq|mo
+Ferienwohnung am Bergwitzsee|ap||||||1hi|1bw|mo

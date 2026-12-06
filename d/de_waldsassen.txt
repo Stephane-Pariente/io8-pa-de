@@ -1,0 +1,27 @@
+@de_waldsassen|49.5|6.4|de|Waldsassen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Kondrauer Hof|pe|||Alte Straße 1 · Kondrau|95652|||||1
+Gasthof Röckl|pe|||Kolpingstraße 19|95652|||||1
+Gasthof-Pension Sommer|pe|||Wirtsgasse 8|95652|||||1
+Gästehaus Sankt Joseph|mh|||Basilikaplatz 2|95652||3vu|19lb|o
+Gästehaus Schreyer|pe|||Münchenreuth 16|95652|||||1
+Gästehaus St. Joseph|h|||Basilikaplatz 2|95652|||||1
+Hotel Bayerischer Hof|h|||Bahnhofstraße 15|95652|||||1
+Hotel Zum ehem. Königlich Bayerischen Forsthaus|h|||Basilikaplatz 5|95652|||||1
+Zrenner Hotel garni|h|||Dr.-Otto-Seidl-Straße 13|95652||3vo|19kw||1
+Zum ehemals königlich bayerischen Forsthaus|h|||Basilikaplatz 5|95652||3w1|19l0|o
+Auszeit Zwanzig|ap|||Münchenreuther Straße 20|95652||||m|1
+Ferienhaus Arabella|ap|||Wiesenstraße 10|95652||||m|1
+Ferienhaus Zintl|ap|||Hatzenreuth 18|95652||3xz|1a4b|m|1
+Ferienwohnung Anna|ap|||Zinkenwehrstraße 7|95652||||m|1
+Ferienwohnung Bauer|ap|||In der Maierzelch 54|95652||||m|1
+Ferienwohnung Dotzauer|ap|||Finkenbühlstraße 9|95652||||m|1
+Ferienwohnung Döllingerhof|x|||Querenbach 4|95652||||m|1
+Ferienwohnung Fischer|ap|||Am Hamannsgarten 45|95652||||m|1
+Ferienwohnung Inge|ap|||Schulstraße 13|95652||||m|1
+Ferienwohnung Magnolia|ap|||Leuthner Straße 8|95652||yi|1ex|m|1
+Ferienwohnung Mühlbachgasse 9|ap|||Mühlbachgasse 9|95652||||m|1
+Ferienwohnung Waldstraße|ap|||Waldstraße 1|95652||||m|1
+Ferienwohnung am Egerländer Brunnen|ap|||Egerer Str. 31|95652||||m|1
+Ferienwohnungen Beim Bienagassl|ap|||Liststraße 15|95652||||m|1
+zeitlang by angelika kodewitz|ap|||Am Wirtsberg 36|95652||||m|1

@@ -1,0 +1,6 @@
+@de_borchen|51.5|8.6|de|Borchen
+Gasthof Rustemeier|h|||Im Winkel 11|33178||yo|195|o
+Pension Altenaublick|mh||||||zn|18c|o
+Pension Haus Roseneck|mh|||Wegelange 45|33178||1bk|108|o
+Pension Thiele|mh|||Westernstraße 12|33178||102|181|o
+Pfeffermühle|h|||Paderborner Straße 66|33178||1c3|yw|o

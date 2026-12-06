@@ -1,0 +1,16 @@
+@de_ehingendonau|48.1|9.4|de|Ehingen (Donau)
+BierKulturHotel Schwanen|h||50|Schwanengasse 18/20|89584||1ew|2j6|o
+Landgasthof & Land-gut-Hotel Zur Rose|h||33|Graf-Konrad-Straße 5|89584||19b|2kk|o
+Gasthof Knupfer|mh||11|Rottenacker Straße 15|||19k|2ib|o
+Adler|h|4||Hauptstraße 116|89584||1es|2hp|o
+Ehinger Hof|h|3||Lindenstraße 72|||1ed|2i4|o
+Ehinger Rose|h|||Hauptstraße 10|89584||1fh|2jn|o
+GH1 Aparthotel am Glockenplatz|h||||||1fi|2js|o
+Hotel zum Hirsch|h|||Osterstraße 3|89584||1c5|1rq|o
+Köhlers Krone|h||||||1mh|1nc|o
+Ochsen|h|||Schulgasse 3|89584||1eo|2ij|o
+Pension Gambrinus|mh|||Prof.-Josef-Schick-Straße 6|89584||1bc|3av|o
+Pension Glava|mh||||||1l1|1xc|o
+Evangelisches Freizeitheim Schlössle|ch|||15|89584||1d9|15n|mo
+Ferienwohnungen Alte Schmiede|ap|||Rißstraße 29|89584||1ar|3b9|mo
+Ferienwohnungen Obere Mühle|ap|||Brunnenstraße 43|89584||1ci|1rb|mo

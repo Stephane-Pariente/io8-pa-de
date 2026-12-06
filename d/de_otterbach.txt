@@ -1,0 +1,7 @@
+@de_otterbach|49.3|7.6|de|Otterbach
+Badstube|h||||||1m1|1c9|o
+Bahnhofhotel Müller|h|||Lauterstraße 26|67731||1f5|101|o
+Haus Schippke|h||||||1kx|1d0|o
+Hotel & Restaurant "Phartenon"|h||||||1f4|109|o
+Appartement touristique (nom non renseigné)|ap||||||1q2|wp|mo
+TLA Office|ap|||Kirchenstraße 5a|67731||1f2|111|mo

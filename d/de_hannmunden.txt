@@ -1,0 +1,39 @@
+@de_hannmunden|51.2|9.5|de|Hann. Münden
+Flux|h||35|Buschweg 40|34346||1k9|1ny|o
+Hotel Schlafschön|h||24|Letzter Heller 5|34346||1md|1lu|o
+Jagdhaus Heede|h||18|Hermannshäger Straße 81|34346||1r5|1fb|o
+Berghotel Eberburg|h||17|Tillyschanzenweg 14|34346||1ns|13q|o
+Gasthaus Zur Brücke|mh||16|An der Brückenecke 2|34346||1nz|1rl|o
+Alte Windmühle|h||10|Ziegelstraße 66|34346||1nq|15n|o
+Gästehaus Musmann|mh||10|Wilhelmstraße 14|34346||1no|16u|o
+Bremer Handelshaus|mh||5|Mühlenstraße 10|34346||1ok|15r|o
+Pension Liederhof|mh||5|Trift 24|34346||2bo|uo|o
+Alte Rathausschänke|h|||Ziegelstraße 12|34346||1oe|15w|o
+Alter Packhof|h|4||Bremer Schlagd 10-14|34346||1op|15o|o
+DJH Jugendherberge Hann. Münden|ah|||Professor-Oelkers-Straße 10|34346||1rq|120|o
+Die Reblaus|h|||Ziegelstraße 32|34346||1o4|15r|o
+Gasthaus Weserstein|mh|||Tanzwerder 5-7|34346||1oj|157|o
+Gästehaus Bonaforth|mh|||Bonaforther Straße 116|34346||1k3|z8|o
+Gästehaus am Weser-Radweg Hemeln|mh||||||2bk|tf|o
+Hotel Eisenbart|h|||Lange Straße 6-8|34346||1oq|169|o
+Hotel Garni Im Anker|h|||Bremer Schlagd 18|34346||1oq|15r|o
+Hotel Katzwinkel|h|||Leineweberstraße 26|34346||1wk|19g|o
+Hotel Münden|h|||Bahnhofstraße 41|34346||1nd|180|o
+Hotel Schlosschänke|h|||Vor der Burg 3-5|34346||1oj|16i|o
+Hotel Schmucker Jäger|h|3||Wilhelmshäuser Straße 45|34346||1mh|13u|o
+Hotel Ägidienhof|h|||Aegidiistraße 7-9|34346||1nu|168|o
+Jugendgästebereich im Geschwister-Scholl-Haus|ah||||||1of|16o|o
+Pension "Altes Haus"|mh||||||1k5|zb|o
+Pension-Bäckerei Röthig|mh|||Herrenbreite 46|34346||1u8|146|o
+Spiegelburg|h|||Zella 2|34346||1i3|1qg|o
+Trans World Hotel Auefeld|h|||Hallenbadstraße 33|34346||1sq|15k|o
+Werrablick|mh||||||1jn|1nq|o
+Weserhaus|mh|||Marienkirchstraße 6|||2bo|tb|o
+Zum Braunen Hirsch|h|||Laubacher Straße 39|34346||1j8|1mk|o
+Zur Fulda|h|||Ziegelstraße 62|34346||1ns|15n|o
+Drei Flüsse|ap||||||1oj|166|mo
+Ferienwohnung Am Feldrain|ap|||Zum Schorfhagen 36|34346||1zb|1if|mo
+Ferienwohnung Wesertraum|ap|||Trift 59|34346||2bh|vw|mo
+Gästehaus Tanzwerder|ap|||Tanzwerderstraße 15|34346||1o6|15j|mo
+Pension / Ferienwohnung Froschkönig|ap|||Berliner Straße 119|34346||1ut|132|mo
+Radbrunnenhaus|ch|||Radbrunnenstraße 12|34346||1nq|15s|mo

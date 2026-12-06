@@ -1,0 +1,4 @@
+@de_breidenbach|50.7|8.2|de|Breidenbach
+CVJM Heim|ah|||Neuer Weg 11|35236||1b7|1vv|o
+Pension Junker|mh|||Steinackerstraße 8|35236||1gx|1zz|o
+Waldhotel Gille Boxbach|h|||Im Boxbach 1|35236||1ez|1h6|o

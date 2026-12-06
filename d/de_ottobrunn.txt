@@ -1,0 +1,6 @@
+@de_ottobrunn|47.9|11.5|de|Ottobrunn
+Comfort Hotel Atlantic München Süd|h|3||Rosenheimer Landstraße 90|85521||188|19t|o
+Hotel Mader|h|||Putzbrunner Straße 28|85521||1ac|1a8|o
+Hotel Siegfried|h|||Eichendorffstraße 43|85521||19a|1cb|o
+Pension Arsan|mh|||Rosenheimer Landstraße 15|85521||1b8|17r|o
+Stay2Munich|h|3|||||13h|190|o

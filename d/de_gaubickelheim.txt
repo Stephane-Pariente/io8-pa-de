@@ -1,0 +1,9 @@
+@de_gaubickelheim|49.7|7.8|de|Gau-Bickelheim
+Hofgut Wißberg|h||||||15t|1rd|o
+Otto Erbenich|mh|||Wiesbachstraße 16|55599||12j|1nh|o
+Roatel Gau-Bickelheim|mo|||Rheinhessenblick 8|55599||11p|1iv|o
+Weingut Fuhr|mh|||Bahnhofstraße 3|55599||129|1p6|o
+Weingut Liebfrauenstiftshof|mh|||Bahnhofstraße 1|55599||127|1p7|o
+Weingut Thomas Haas - Gästehaus|mh|||Bahnhofstraße 29|||12q|1pk|o
+Winzerhof Alfons Schnabel - Gästehaus|mh|||Abel-Thivant-Straße 38|||12v|1pi|o
+Ferienwohnung|ap|||Breitgasse 22|55599||11z|1qm|mo

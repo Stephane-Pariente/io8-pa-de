@@ -1,0 +1,9 @@
+@de_schweich|49.7|6.6|de|Schweich
+Hotel Leinenhof|h||23|Leinenhof 5|54338||120|19p|o
+Weinatrium Wallerath|mh||3|Bahnhofstraße 25|54338||yl|15l|o
+Hotel Grefen|h|||Brückenstraße 31|54338||wz|16j|o
+Mittler's Restaurant - Hotel|h|||Brückenstraße 1|54338||w8|16i|o
+Weingut Thesen|mh|||Brückenstraße 52|54338||xp|16c|o
+Weingut-Pension Schiff|mh|||Schaumbach|54338||za|17s|o
+Zum Stern|h|||Brückenstraße 60|54338||xv|16i|o
+Pfadfinder-Hütte Don Bosco Föhren|ch||||||1cb|174|mo

@@ -1,0 +1,30 @@
+@de_dippoldiswalde|50.7|13.5|de|Dippoldiswalde
+Paulsdorfer Hof|h|3|13|Am Mühlfeld 1|01744||1ni|15x|o
+Am Heidepark|h||||||1lh|1co|o
+Anglerhotel|ch|||Talsperrenstraße 56|01744||1oj|159|o
+Bahnhotel|h|||Bahnhofstraße 17|01744||1hc|19n|o
+Gästehaus "Lerchenbergblick" Oelsa|mh|||Erich-Weinert-Straße 2|01734||1xr|18z|o
+Hotel am Schloss|h|||Rosengasse 12|01744||1il|1a8|o
+King's Quartier|h|||Lutherplatz 24|01744||12h|1c4|o
+Landhaus Heidehof|h|||Hohe Straße 2|01744||1mk|1d2|o
+Landhotel Paulsdorf|h||||||1of|14p|o
+Pension Anette|mh|||Dippoldiswalder Straße 75|01744||1ny|19t|o
+Samana-Seminar-Haus & Osho-Platz|mh|||Niederpöbel 27|01744||x7|19i|o
+Waldschulheim Wahlsmühle|ah|||Niederpöbel 37|01744||tb|180|o
+Winfriedhaus|ah|||Tal Naundorf 29|01744||14c|1ao|o
+Zimmervermietung Johanna Göhler|mh|||Glashütter Straße 3|01744||1ig|1bw|o
+Ferienwohnung Dippoldiswalde|ap||2|Bahnhofstraße 15|01744||1hj|19u|mo
+Apartment an der Malter|ap|||Neue Straße 1|01744||1tj|14a|mo
+Appartement touristique (nom non renseigné)|ap||||||1ki|15u|mo
+Chalet (nom non renseigné)|ch|||Dorfstraße 41A|01744||18n|16g|mo
+Chalet (nom non renseigné)|ch|||Talsperrenstraße 21|01744||1ns|15d|mo
+Energietanken vor den Toren Dresdens|ap|||Bergstraße 45|01744||1t2|13y|mo
+Ferienhaus Klemt|ch|||Brandweg 9a|01744||10y|1c6|mo
+Ferienhaus Kunze|ch|4|||||131|184|mo
+Ferienwohnung Dietrich|ap|||Bergstraße 21a|01744||1ty|14g|mo
+Ferienwohnung Wendt|ap|||Dresdner Landstraße 22|01744||1m3|1ip|mo
+Lämmergrund|ch|||Thomas-Müntzer-Straße 15|01744||1o0|141|mo
+Schneiders Hof|ch|3||Bergstraße 45|01744||1sp|12g|mo
+Scholz|ch|||Brandweg 5b|01744||112|1cc|mo
+Seeidyll|ch|||Krumme Lanke 5|01744||1o3|15m|mo
+Vogel|ch|||Lutherplatz 25|01744||124|1ck|mo

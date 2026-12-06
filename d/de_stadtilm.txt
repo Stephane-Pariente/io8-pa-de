@@ -1,0 +1,10 @@
+@de_stadtilm|50.6|10.9|de|Stadtilm
+Gasthaus & Pension "Kellner"|mh|||Döllstedt 11|99326||19z|1v3|o
+Gasthof und Pension Sonnenhof|mh|||Alte Hauptstraße 3|99326||1bx|vt|o
+Landgasthof Scheit|mh|||Am Denkmal 3|99326||1bu|11c|o
+Schulungsheim Dörnfeld a. d. Ilm|ah|||Ilmwerk 2|99326||y7|zb|o
+Schwarzburger Hof|mh|||Kleinhettstedt 65|99326||1gg|1vk|o
+Singer Hütte|mh|||Am Bach 3|99326||xy|14u|o
+Zum Ginkgobaum – Hotel Garni|h|||Bahnhofstraße 14|99326||1c5|1d9|o
+Appartement touristique (nom non renseigné)|ap|||Kleinhettstedt 44b|99326||1go|1v2|mo
+Ferienwohnung Schulze|ap||||||15y|uk|mo

@@ -1,0 +1,5 @@
+@de_weilar|50.6|10.0|de|Weilar
+Brückenmühle|mh||||||18r|16k|o
+Kellerhaus|h|||Dermbacher Straße 7|36457||18w|15w|o
+Chalet (nom non renseigné)|ch||||||16f|vq|mo
+Waldherberge am Baier|ch|||Am Baier 1|36457||16d|vk|mo

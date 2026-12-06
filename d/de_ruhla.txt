@@ -1,0 +1,19 @@
+@de_ruhla|50.7|10.2|de|Ruhla
+Rennsteighotel "Hubertushaus"|mh||16|Ascherbrück 1|99842||1i1|13g|o
+Restaurant & Pension Scharfenburg|h||11|Dorfstraße 7|99842||1n8|1i5|o
+Hotel Klosterschänke|h||4|Ruhlaer Straße 14|99842||1n4|1gj|o
+Arnstädter Hof|h|||Karolinenstraße 18|99842||1g3|1bd|o
+Gästehaus zum Landgrafen|h|||Köhlergasse 74|99842||1hz|1a0|o
+Hotel Thalfried|h|4|||||1o5|1hm|o
+Pension Jung|mh||||||1hj|1a1|o
+Schul Inn|mh|||Schulstraße 7|99842||1o8|1i1|o
+Thüringer Baude|h||||||1ex|1fe|o
+Villa Martha|mh|||Seebacher Straße 1|99842||1n8|1jo|o
+Waldhaus-Hutzelhöh|h|||Knaudtstraße 5|99842||1gl|1ak|o
+Wanderherberge Rennsteig|ah|||Aue 2|99842||1ot|1hf|o
+Chalet (nom non renseigné)|ch||||||1g1|1di|mo
+Ferienhaus Backhaus|ch|||Burgstraße 4|99842||1oc|1ih|mo
+Ferienhaus Lichtung|ch|||Altensteiner Straße 34|99842||1cw|1b2|mo
+Ferienhaus Wenzel|ch|||Ruhlaer Straße 2|99842||1np|1hh|mo
+Ferienhaus-T(h)alblick|ch|||Tropfsteinhöhlenweg 23|99842||1pe|1gz|mo
+Ferienwohnung von Dossow|ap|||Dorfstraße 42|99842||1nf|1i3|mo

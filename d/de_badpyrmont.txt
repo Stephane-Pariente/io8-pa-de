@@ -1,0 +1,24 @@
+@de_badpyrmont|51.8|9.1|de|Bad Pyrmont
+Goethe Hotel|h|3|19|Am Hylligen Born 6|31812||1fw|16l|o
+Gästehaus Wolkenhauer|h||10|Brunnenstraße 25|31812||1fc|18p|o
+Alte Villa Schlossblick|h||8|Kirchstraße 23|31812||1ew|16n|o
+Gästehaus Heidi|mh||7|Schulstraße 11|31812||1g9|13h|o
+An der Hauptallee|h|||Kaiserplatz 1|||1f6|16t|o
+Ferienwohnung wellcomm|mh|||Lauengasse 1|||1fp|18q|o
+Haus Steinmeyer|h|||Brunnenstraße 19|||1fi|18i|o
+Hotel Bad Pyrmonter Hof|h|||Brunnenstraße 32|31812||1ff|189|o
+Hotel Dirks am Schloss|h|||Schloßplatz 1|31812||1ep|15i|o
+Hotel Fürstenhof|h|3||Am Hylligen Born 3|31812||1fr|16n|o
+Hotel Heldt|h|||Severinstraße 9|31812||1es|183|o
+Hotel Schaumburg|h|||Annenstraße 1|31812||1f6|1bp|o
+Hotel-Pension Hönig|h|||Herminenstraße 3|31812||1f3|1be|o
+Parkhotel Pyrmont|h|3||Friedrichstraße 6|31812||1gj|16l|o
+Pension Blume|h||||||1fl|18h|o
+Pension Villa Irmengard|mh|||Bahnhofstraße 40|31812||1e8|18d|o
+Rein Klassik Hotel|h|||Altenauplatz 1|||1fe|176|o
+Steigenberger Hotel|h|5||Heiligenangerstraße 2-4|31812||1fl|16g|o
+Café Schneidewind|ap|||Kirchstraße 21|31812||1f8|16u|mo
+Haus Göhmann|ch|||Am Försterbrunnen 4|31812||1g1|19t|mo
+Landhaus Friedensthal|ch|||Im Friedensthal 49|31812||1gx|1ez|mo
+Langer Grund|ap|||Langer Grund 3|31812||1kc|1ay|mo
+Rosenhof|ap|||Am Rosenhof 1|31812||1ft|1et|mo

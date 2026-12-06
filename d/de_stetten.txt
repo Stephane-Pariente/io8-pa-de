@@ -1,0 +1,5 @@
+@de_stetten|47.5|9.1|de|Stetten
+Kam Hotel Stetten|h||21|Im Gewerbepark Unterallgäu 6|||44i|ab5|o
+Gasthof Grüner Baum|mh|||Hauptstraße 10|88719||1h3|1iw|o
+Gästehaus Rita|mh|||Grüner Weg 6|88719||1h1|1j3|o
+Rebstock|mh|||Hauptstraße 15|88719||1hb|1j6|o

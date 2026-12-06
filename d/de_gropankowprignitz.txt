@@ -1,0 +1,5 @@
+@de_gropankowprignitz|52.9|11.9|de|Groß Pankow (Prignitz)
+Hotel am Schloss Wolfshagen|h|||Pankower Weg 9a|16928||1wy|v7|o
+Landgasthaus Liebner|mh|||Steindamm 24|16928||1ov|16a|o
+Zur Hexe|mh|||Am Märchenwald 29|16928||1eq|1xp|o
+Ostblock Lindenberg|ap|||Lindenberg 70|16928||12f|1rt|mo

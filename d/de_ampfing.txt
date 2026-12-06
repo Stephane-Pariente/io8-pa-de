@@ -1,0 +1,4 @@
+@de_ampfing|48.1|12.2|de|Ampfing
+AMHotel|h|||Bussardstraße 4|84539||15a|1nz|o
+Hotel Fohlenhof|h|||Zangberger Straße 23|84539||17v|1oo|o
+Ferienwohnung Holzner|ap|||Münchner Straße 116|84539||16g|1ir|mo

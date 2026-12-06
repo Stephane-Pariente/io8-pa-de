@@ -1,0 +1,7 @@
+@de_bertsdorfhornitz|50.7|14.5|de|Bertsdorf-Hörnitz
+Gaststätte Pension "Jägerwäldchen"|mh|||Jägerwäldchen 1|02763||1bx|1fa|o
+Gästehaus am Oberlausitzer Dreieck|mh|||Jägerwäldchen 2|02763||1bz|1f1|o
+Koitsche|mh|3||Zittauer Straße 27|02763||1jz|1t1|o
+Schlosshotel Althörnitz|h||||||1jc|1yo|o
+Trixi-Park|mh||||||1di|1bm|o
+Retrohäusl im Zittauer Gebirge|ap||4|Obere Dorfstraße 18|02763||1cp|1mr|mo

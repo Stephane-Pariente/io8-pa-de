@@ -1,0 +1,5 @@
+@de_seeland|51.6|11.1|de|Seeland
+Hotel Pension Schäferberg|mh|||Schäferberg|06466||1rs|1hg|o
+Pension Robinienhof|mh|||Bauernstraße 11|06449||1tl|20o|o
+Zimmervermietung "Preussischer Hof"|mh||||||1u4|20n|o
+Zimmervermietung Loderstedt|mh|||Ascherslebener Straße 321|06464||1i0|26e|o

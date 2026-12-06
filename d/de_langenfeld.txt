@@ -1,0 +1,9 @@
+@de_langenfeld|50.2|6.8|de|Langenfeld
+Hotel Maxim|h||12|Düsseldorfer Straße 18a|40764||6yv|14e|o
+Hotel am Berliner Platz|h||||||6yf|14v|o
+Hotel-Restaurant Am Fuhrkamp|ah||||||73t|z2|o
+Landgasthof Zum Anker|h|||Mayener Straße 20|56729||1cv|29i|o
+Lohmann's Kapeller Hof|h|||Kapeller Weg 1|40764||749|1fk|o
+Miros Hotel|h|||Jahnstraße 9|40764||72g|159|o
+Ratskeller|h||||||6y7|14n|o
+Romantik Hotel Gravenberg|h|||Elberfelder Straße 45|40764||752|1hv|o

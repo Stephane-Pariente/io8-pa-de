@@ -1,0 +1,3 @@
+@de_weyherinderpfalz|49.1|7.9|de|Weyher in der Pfalz
+Gästehaus Herrmann|mh|||Oberdorf 42|76835||1bc|1f2|o
+Wohlfühlhotel Alte Rebschule|h|4||Theresienstraße 200|||1cf|1fg|o

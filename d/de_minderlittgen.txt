@@ -1,0 +1,5 @@
+@de_minderlittgen|49.8|6.7|de|Minderlittgen
+Appartement touristique (nom non renseigné)|ap|||Neustraße 4|54518||1l0|126|mo
+Chalet (nom non renseigné)|ch||||||1rp|121|mo
+Chalet (nom non renseigné)|ch||||||1hs|tg|mo
+Hôtel (nom non renseigné)|h||||||1in|11e|mo

@@ -1,0 +1,10 @@
+@de_badkonig|49.6|8.8|de|Bad König
+Landhotel Zur Post|h||9|Hauswiesenweg 14-16|64732||zf|1mj|o
+Gästehaus Anneliese|mh|||Darmstädter Straße 49|64732||170|1cm|o
+Hotel Büchner|h|||Frankfurter Straße 6|64732||13k|1kw|o
+Hotel Garni Waldfrieden|h|||Weyprechtstraße 55|64732||126|1lw|o
+Hotel Irene|h|||Philipp-Schmunck-Straße 1|||12i|1ks|o
+Hotel Schlößmann|h|||Philipp-Schmunck-Straße 9|64732||12g|1l0|o
+Pension Schloßmichel|mh|||Alexanderstraße 18|64732||13q|1ls|o
+Stadtschänke|h|||Elisabethenstraße 6|64732||13g|1l9|o
+Hainhof|ch|||Odenwaldbaumstraße 15|64732||zy|208|mo

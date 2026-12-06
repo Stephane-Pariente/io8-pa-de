@@ -1,0 +1,68 @@
+@de_zinnowitz|53.9|13.7|de|Zinnowitz
+Strandhotel garni Kormoran|h|2|31|Dünenstraße 14|17454||1e1|1ob|o
+Strandhotel Prinz von Preussen|h||29|Dünenstraße 9a|17454||1ee|1nb|o
+Pommerscher Hof|h||28|Kiefernweg 4|17454||1ee|1iv|o
+Strand- und Wellnesshotel Preussenhof|h|4|25|Dünenstraße 10|17454||1ec|1ni|o
+Kastanienhof|h||18|Ahlbecker Straße 14|17454||1ar|1kv|o
+Strandhotel Luise von Preussen|h||16|Dünenstraße 10a|17454||1e8|1ne|o
+Strandvilla Viktoria|h||9|Neue Strandstraße 29|17454||1e8|1nh|o
+Strandvillen Wald & See|h||9|Dünenstraße 26-27|17454||1dm|1pp|o
+Am Meer|mh|||Dünenstraße 22|17454||1dq|1p9|o
+Aparthotel Seeschlösschen|h|4||Dünenstraße 15|17454||1e0|1og|o
+Casa Familia|h|3||Dünenstraße 45|17454||1es|1lb|o
+Chalet Vineta|h|4||Vinetastraße 5|17454||1ef|1mj|o
+Ferienresidenz Berlin|h||||||1d7|1m4|o
+Gästehaus Grothe|h|||Neue Strandstraße 41a|17454||1dc|1mn|o
+Gästehaus Klein|mh|||Blumenstraße 28|17454||1e4|1iu|o
+Haus Kranich|h|||Heimweg 15|17454||1bx|1p2|o
+Haus Roland I|h||||||1bt|1p4|o
+Haus Roland II|h||||||1bs|1p9|o
+Haus Schwalbennest|h|||Dünenstraße 6|17454||1ei|1n1|o
+Haus Seeblick - Hotel Garni & Ferienwohnungen|h|3||Dünenstraße 13|17454||1e3|1o5|o
+Hotel & Restaurant Sonneneck|h|||Wilhelm-Potenberg-Straße 12|17454||1ct|1nq|o
+Hotel Asgard|h|3||Dünenstraße 20|17454||1du|1oz|o
+Hotel Asgard´s Meereswarte|h|3||Dünenstraße 19|17454||1dw|1os|o
+Hotel Baltic|h|3||Dünenstraße 2|17454||1ev|1lx|o
+Hotel Dünenschloß|h|3||Neue Strandstraße 27|17454||1e4|1ne|o
+Hotel Nordlicht|h|3||Dünenstraße 4|17454||1ej|1my|o
+Hotel Seestern|h|3||Dünenstraße 3|17454||1ek|1mv|o
+Hotel am Kurpark|h|||Dannweg 20|17454||1dv|1mt|o
+Kleine Strandburg Zinnowitz|h|4||Dünenstraße 11|17454||1e5|1ny|o
+Ostsee-Muschel|mh|||Alte Strandstraße 5|17454||1c6|1ki|o
+Parkhotel am Glienberg|h|||Glienbergweg 10|17454||1cv|1on|o
+Pension Admiral|mh||||||1e2|1ne|o
+Pension Barghus|h|3||Bergstraße 1|17454||1d3|1my|o
+Pension Lachmöwe|mh|||Waldstraße 2|17454||1dj|1ne|o
+Pension Lavida|mh|||Wilhelm-Potenberg-Straße 23-25|17454||1db|1nm|o
+Pension Moll|h||||||1da|1nk|o
+Residenz Vineta|h|4||Strandpromenade 1|17454||1eo|1mk|o
+Schlechter's Domizil|mh|||Neue Strandstraße 51|17454||1cv|1lq|o
+St. Otto - Familienferienstätte|h|||Dr.-Wachsmann-Straße 29|17454||1f0|1i2|o
+Villa Kaiserhof|h|||Wilhelm-Potenberg-Straße 11|17454||1cw|1nq|o
+Villa Roseneck|h|||Dünenstraße 17|17454||1dz|1om|o
+Haus Strandperle|ap||24|Neue Strandstraße 25|17454||1e0|1nb|mo
+Zinnowitzer Hof|ap||7|Dünenstraße 24|17454||1dn|1pi|mo
+An de See|ch|||Dr.-Wachsmann-Straße 22|17454||1ec|1jv|mo
+Appartement touristique (nom non renseigné)|ap|||Trassenheider Str. 2b|||1dl|1q0|mo
+Appartement touristique (nom non renseigné)|ap|||Blumenstraße 26|17454||1e2|1it|mo
+Appartement touristique (nom non renseigné)|ap|||Kiefernweg 1b|17454||1eo|1j2|mo
+Chalet (nom non renseigné)|ch||||||1d9|1nd|mo
+Ferienensemble "Lena-Mare"|ap|||Blumenstraße 13|17454||1dt|1ir|mo
+Ferienhaus Schlehenweg|ap|||Schlehenweg 24|17454||1dn|1lu|mo
+Ferienwohnugen Bäder-Tourist|ap|||Dünenstraße 10a|17454||1e8|1nd|mo
+Ferienwohnung "FürZwei"|ap|||Kiefernweg 5|17454||1eh|1is|mo
+Ferienwohnung Haus Sonnenblume|ap|||Glienbergweg 4|17454||1cu|1ml|mo
+Ferienwohnung Rosenfeld|ap||||||1by|1pi|mo
+Ferienwohnung Strandloper Zinnowitz|ap|||Kiefernweg 2a|17454||1ef|1j2|mo
+Finndorf|ch||||||1gh|1gm|mo
+Haus Bienchen|ch|||Asternweg 15|17454||1e6|1k5|mo
+Haus Biene|ch|||Dr.-Wachsmann-Straße 19|17454||1e8|1k8|mo
+Haus Schwan von Zinnowitz|ap||||||1bt|1jo|mo
+Haus Seeadler|ap|||Waldstraße 15|17454||1cw|1p2|mo
+Haus Sonnenblume|ch|||Glienbergweg 4|17454||1cs|1mk|mo
+Hôtel (nom non renseigné)|h||||||1dv|1mt|mo
+Kiefernidyll|ch|||Kiefernweg 6b|17454||1ec|1if|mo
+Küstenvilla Usedom|ch||||||1d0|1my|mo
+Schätzchen|ch|5||Dr.-Wachsmann-Straße 16|17454||1e6|1kh|mo
+Villa Achterblick|ch|||Am Achterwasser 21|17454||19a|1ld|mo
+Zwergenland|ap|||Trassenheider Straße 4|17454||1bt|1k2|mo

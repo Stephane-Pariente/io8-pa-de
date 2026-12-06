@@ -1,0 +1,7 @@
+@de_wadgassen|49.1|6.6|de|Wadgassen
+Fuchsbau|mh|||Forsthausstraße 95|66787||13q|12p|o
+Hotel Alte Abtei|h|||Lindenstraße 28|66787||1am|1h1|o
+Hotel Wadegotia|h|||Lindenstraße 30|66787||1ak|1hf|o
+Landhaus Warndtwald Dependance|mh|||Friedrichweilerstraße 50|66787||13c|1az|o
+FeWo Tholey|ap||5|Berliner Straße 4|66787||16u|1mv|mo
+Maison d'hôtes (nom non renseigné)|mh|||Dorfstraße 1|66787||130|16y|mo

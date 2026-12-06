@@ -1,0 +1,25 @@
+@de_konz|49.5|6.4|de|Konz
+Landhaus Euchariusberg|h|3|8|Am Großschock 7|54329||1h2|1u6|o
+Gasthaus Adams-Schmitz|mh||5|Konzer Straße 4|54329||18v|1sb|o
+Gästehaus Willems|mh||4|Am Großschock 6|54329||1gy|1u1|o
+Weingut König Johann|mh|3|4|Saartalstraße 9a|54329||1c9|19r|o
+Gasthaus an der Saarmündung|mh||3|Am Moselufer 1|54329||1ku|1cf|o
+Weingut Reverchon|mh||2|Saartalstraße 2|54329||1ci|19i|o
+Haus am Saarufer|mh||1|Saarstraße 12|54329||1ij|1be|o
+Gästehaus Cantzheim|mh||||||1as|1br|o
+Park Hotel|h||||||1j7|1br|o
+Ferienhaus "Zur alten Rebe"|ap|||Saartalstraße 23|||1c4|19b|mo
+Ferienwohnung Burg|ap||||||1e7|1kr|mo
+Ferienwohnung Hagen|ap||||||1bm|19a|mo
+Ferienwohnung Haus Wassermann|ap||||||1i5|1ba|mo
+Ferienwohnung Heidrich|ap||||||1ha|1bm|mo
+Ferienwohnung Henter|ap|||Schönbornstraße 3|54329||1eg|1ll|mo
+Ferienwohnung Hettinger|ap|||Auf Tommet 19|54329||1dw|168|mo
+Ferienwohnung Lambert|ap|||Schiffelsweg 1|54329||1ee|15y|mo
+Ferienwohnung Saar-Mosel|ap|||Reinigerstraße 11|54329||1ed|16u|mo
+Ferienwohnung Weidert|ap|||Am Rosenberg 25|54329||19d|1q9|mo
+Ferienwohnungen Lorenz|ap||||||193|1sg|mo
+Ferienwohnungen Schröder|ap||||||1ha|1ef|mo
+Ferienwohnungen Willems|ap||||||185|1qx|mo
+Landhaus Reverchon|ap|||Saartalstraße 2-3|54329||1ci|19m|mo
+Weingut Jungblut|ap|3||Scharzbergstraße 2|54329||18t|1s0|mo

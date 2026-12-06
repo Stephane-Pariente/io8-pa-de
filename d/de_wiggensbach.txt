@@ -1,0 +1,7 @@
+@de_wiggensbach|47.6|10.0|de|Wiggensbach
+Landgasthof Alte Säge|mh||4|Römerstraße 2|87487||z2|1xy|o
+Ferienhof Mader|mh||||||uu|1wq|o
+Gasthof zum Kapitel|mh|||Marktplatz 5|87487||14d|1s4|o
+Hofgut Kürnach|h|||Unterkürnach 2|87487||14b|19l|o
+Mäser´s Allgäuherz|h||||||148|1s9|o
+Zum Hirsch|mh|||Rohrachstraße 7|87487||14i|1rx|o

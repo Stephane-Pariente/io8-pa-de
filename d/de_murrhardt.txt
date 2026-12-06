@@ -1,0 +1,25 @@
+@de_murrhardt|48.8|9.4|de|Murrhardt
+Eugen-Nägele-Jugendherberge Murrhardt|ah|||Karnsberger Straße 1|71540||1fw|1g8|o
+Freizeit- und Gruppenhaus Fornsbach|ah|||Über dem Waldsee 13|71540||1di|219|o
+Heuhotel Murrquelle|h||||||16s|1fu|o
+Hotel Sonne-Post|h|||Walterichsweg 1|71540||1dz|1dg|o
+Philadelphia Freizeitzentrum|ah||||||1ci|1l6|o
+Wolkenhof|ah|||Wolkenhof 14|71540||1fp|1ct|o
+Ferienappartements am Bromersberg|ap|||Hauptstraße 7|71540||1e3|1du|mo
+Ferienwohnung Akazienweg|ap|||Akazienweg 20|71540||1ei|1uc|mo
+Ferienwohnung Balbach|ap|||Großgartenweg 22|71540||1dn|1b7|mo
+Ferienwohnung Borbély|ap|||Waltersberg 28|71540||1ad|18v|mo
+Ferienwohnung Braun|ap|||Krummenstraße 9|71540||1hc|1ho|mo
+Ferienwohnung Dietrich|ap|||Neuhauser Straße 10|71540||1dw|1yo|mo
+Ferienwohnung Holderweg|ap|||Holderweg 13|71540||1e6|1vd|mo
+Ferienwohnung Karin Wurst|ap||||||19y|1nt|mo
+Ferienwohnung Kinner|ap|||Bergstraße 2|71540||1e2|18z|mo
+Ferienwohnung Linderstblick|ap|||Brandenburger Straße 7|71540||1d1|1g6|mo
+Ferienwohnung Sibiller|ap|||Finkenweg 4|71540||1dq|1aj|mo
+Ferienwohnung Soldner|ap|||Mettelbach 4|71540||16v|1v7|mo
+Ferienwohnung Taubenhof|ap|||Taubenhof 4|71540||1mr|1f2|mo
+Ferienwohnung Tritschler|ap|||Almstraße 32|71540||1d7|1jm|mo
+Ferienwohnung am Dornhaldeweg|ap|||Dornhaldeweg 18|71540||1dx|1xe|mo
+Ferienwohnungen Böhm|ap||||||1me|1f0|mo
+Ferienwohnungen am Wacholderhof|ap|||Wacholderhof 17|71540||1pi|1dy|mo
+Ferienwohnungen im Neuhauser Tal|ap|||Neuhaus 1|71540||1gb|1wr|mo

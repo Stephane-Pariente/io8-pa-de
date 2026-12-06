@@ -1,0 +1,7 @@
+@de_kempen|51.2|6.3|de|Kempen
+Alt Kempen|h||||||19g|wv|o
+Harteshof|mh|||Steeg 14|47906||1g7|138|o
+Hotel Papillon|h|4|||||1ae|yk|o
+Ferienwohnung Burgblick|ap||||||1af|y4|mo
+Ferienwohnung Naturblick|ap|||Achterberg 18|47906||1m0|1qs|mo
+Ferienwohnung zum Kuhtor|ap||||||1bs|vo|mo

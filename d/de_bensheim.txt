@@ -1,0 +1,18 @@
+@de_bensheim|49.5|8.4|de|Bensheim
+Bacchus|h|||Rodensteinstraße 30|64625||1ef|1op|o
+Felix|h|||Dammstraße 46|64625||1dv|1o0|o
+Gästehaus Lenz|mh|||Philippshöhe 1|64625||1jw|1pj|o
+Parkhotel Krone|h|||Darmstädter Straße 168|64625||1jl|1pi|o
+Pension La Palma|mh|||Wormser Straße 66|64625||1cr|1mh|o
+Pension Schlossblick|mh|||Schloßstraße 19|64625||1kn|1po|o
+Poststuben|h|||Schloßstraße 28|64625||1kw|1pp|o
+Präsenzhof|h||||||1ea|1pi|o
+Seeblick|h|3||Berliner Ring 108|64625||1fv|1l5|o
+Timberjacks Motel|mo||||||1bk|1hv|o
+Tobbaccon|h|||Albert-Einstein-Allee 7|64625||1bk|1fs|o
+Apartmenthaus Horster|ap|||Lorscher Straße 14|64625||1cw|1m8|mo
+Ferienwohnung Strata Montana|ap||||||1eh|1nd|mo
+Ferienwohnungen bei Dächerts|ap|||Joseph-Heckler-Weg 11|64625||1df|1mr|mo
+Friedls Ferienwohnung|ap|||Hochzeitsweg 19|64625||1iz|1qu|mo
+Hahnmühle Ferienwohnungen|ap||||||1ci|1rr|mo
+Haus Angelika|ap|||Bachgasse 91|64625||1kd|1rb|mo

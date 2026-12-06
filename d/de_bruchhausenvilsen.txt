@@ -1,0 +1,10 @@
+@de_bruchhausenvilsen|52.6|8.7|de|Bruchhausen-Vilsen
+Gästehaus Klostermühle|h||10||||1l5|29y|o
+Forellenhof Weseloh|h||||||1lp|1jl|o
+Forsthaus Heiligenberg|h|4||Heiligenberg 3|27305||1ki|298|o
+Gästehaus Forellenhof|mh||||||1lo|1jh|o
+Hotel Landhaus Wachendorf|h|||Engeler Straße 30|27305||1hy|1od|o
+Thöles Hotel|h|||Am Dobben 13|27305||1pu|274|o
+Auberge de jeunesse (nom non renseigné)|ah|||Bornbusch 4|||1nf|2m1|mo
+Familie Michaelis|ch||||||1ff|1x4|mo
+Ferienwohnungen|ap||||||1ln|1jp|mo

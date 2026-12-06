@@ -1,0 +1,8 @@
+@de_pfinztal|48.8|8.4|de|Pfinztal
+Hotel Phoenix|h|2|12||||1k6|zs|o
+Hotel Zum Laub|h|||Karlsruher Straße 87|76327||1km|z8|o
+Hotel-Metzgerei Knopf|h|||Hauptstraße 74|76327||1fq|13c|o
+Kohler|mh|||Wesostraße 180|76327||1lo|184|o
+Villa Hammerschmiede|h|||Hauptstraße 162|76327||1b9|157|o
+Apartment Krug|ap||8|Wössinger Straße 3|76327||1jw|1al|mo
+Ferienwohnung Pia|ap||||||1mm|1lf|mo

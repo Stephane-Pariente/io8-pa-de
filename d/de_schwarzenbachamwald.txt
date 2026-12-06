@@ -1,0 +1,5 @@
+@de_schwarzenbachamwald|50.1|11.5|de|Schwarzenbach am Wald
+Gästehaus Gasthof Rodachtal|h||||||1c2|u4|o
+Hotel Döbraberg|h||||||1fs|zm|o
+Lang's Gaststätte|mh|||Kirchplatz 8|95131||1ei|18m|o
+Pensione Kunze|mh|||Schwarzenbacher Straße 6|95131||1eo|18s|o

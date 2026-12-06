@@ -1,0 +1,6 @@
+@de_hanerauhademarschen|54.0|9.2|de|Hanerau-Hademarschen
+Fahrradherberge Bornholt|mh||||||s2|11i|o
+Ferienhof Sievers|mh|||Wilhelmsburg 1|25557||y9|1fu|o
+Landgasthof Köhlbarg|h||||||y3|1n1|o
+Jugendgästehaus Osterlüchten|ch||19|Mannhardtstraße 80|25557||x3|1x4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||v4|22j|mo

@@ -1,0 +1,8 @@
+@de_steinfurt|52.0|7.2|de|Steinfurt
+3 Monkeys Hotel|h|||Ochtruper Straße 38|48565||168|119|o
+Hotel Lindenhof|h|||Dumter Straße 62|48565||y0|1fm|o
+Hotel-Restaurant Schünemann|h|4||Altenberger Straße 109|48565||v9|1jr|o
+Posthotel Monegro|h|3||Münsterstraße 8|48565||yp|1i4|o
+Waldhotel Lauf|h||||||1c4|ve|o
+An der Schlossgräfte|ap||2|Friedhof 25|48565||144|12x|mo
+Ferienwohnung Pape in Steinfurt|ap||||||13g|12n|mo

@@ -1,0 +1,17 @@
+@de_bonndorfimschwarzwald|47.6|8.1|de|Bonndorf im Schwarzwald
+Landhaus Waldheim|h||18|Tiroler Straße 14|79848||1wp|18a|o
+Höhenpension Glashütte|mh||7|Glashütte 3|79848||1s4|15f|o
+Gasthaus zum Hirschen|mh|||Bonndorfer Straße 40|79848||1vd|1h7|o
+Gasthaus zum Kranz|h|||Martinstraße 6|79848||1p0|1vn|o
+Gasthof Lindenbuck|h|||Am Lindenbuck 1|79848||1p7|1wy|o
+Gasthof Pension Krone|h|||Schulstraße 2|79848||1xf|1aa|o
+Gästehaus Steinabad|h|||Steinabad 1|79848||1ke|1p3|o
+Hotel B&B Steinasäge|h|||Steinasäge 2|79848||1lo|1ne|o
+Hotel Gasthof Sommerau|h|||Sommerau 1|79848||1o2|180|o
+Martin-Gerbert-Haus|ah|||Martin-Gerbert-Straße 15|79848||1hs|1l9|o
+Möhringer's Schwarzwald Hotel|h|4||Rothausstraße 7|79848||1o6|1td|o
+Pension Haus Schüler|mh|||Lindenstraße 9|79848||1p9|1w5|o
+Schullandheim Dobelmühle|ah|||Großer Wald 2|79848||1ck|1p2|o
+Schwarzwaldhof Nicklas|h|||Bonndorfer Straße 66|79848||1xi|1am|o
+Wirtshaus und Pension "Lamm"|mh|||Bonndorfer Straße 27|79848||1vn|1d3|o
+Haus Lichtstrahl|ap|||Martin-Gerbert-Straße 19b|79848||1i4|1kt|mo

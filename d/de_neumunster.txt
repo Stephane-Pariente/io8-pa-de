@@ -1,0 +1,13 @@
+@de_neumunster|53.9|9.8|de|Neumünster
+Altes Stahlwerk|h|||Rendsburger Straße 81|24537||1ew|1df|o
+Best Western Prisma|h|3||Max-Johannsen-Brücke 1|24537||1gp|1da|o
+Dunker Zimmer Vermietung Pension|ah|||Haberstraße 27|24537||1kw|1b5|o
+Einfelder Hof|h|1||Einfelder Schanze 2|24536||1rl|1in|o
+Firzlaff's Hotel|h|||Rendsburger Straße 183|24537||1gz|1ci|o
+Hildebrandts|h|||Plöner Straße 76|24534||1b7|1ij|o
+Hotel Friedrichs|h|||Rügenstraße 11|24539||192|1cb|o
+Hotel Kühl|h|||Segeberger Straße 74|24539||164|1pb|o
+Hotel Wittorf|h|||Havelstraße 5|24539||14r|1bp|o
+JGH Neumünster Kiek in|ah|||Gartenstraße 32|24534||1a5|1ed|o
+Jugendherberge|ah||||||1a8|1ek|o
+Hôtel (nom non renseigné)|h||||||1rk|1ip|mo

@@ -1,0 +1,6 @@
+@de_stadtallendorf|50.6|8.8|de|Stadtallendorf
+Hotel Bärenhof|h||||||1rp|1m4|o
+Hotel Germania|h||||||1hr|1ip|o
+Kahlsmühle|mh|||Kahlsmühle 1|35260||23f|1s9|o
+Milano|h|||Niederrheinische Straße 7|35260||1qz|1p2|o
+Ringhotel Parkhotel Stadtallendorf|h|||Schillerstraße 1|35260||1qi|1mw|o

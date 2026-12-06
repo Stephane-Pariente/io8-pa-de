@@ -1,0 +1,23 @@
+@de_hirschau|47.5|9.3|de|Hirschau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Blaue Traube|mh||||||fpv|juf|o
+Casa Constanza|mh|||Ailinger Straße 50|||18e|1eh|o
+Gasthof Weich|h|||Hauptstraße 64|92242||fs1|kez|o
+Goldener Hirsch|mh|||Hauptstraße 61|92242||frv|kez|o
+Schlosshotel Hirschau|h|||Hauptstraße 1|92242||frz|kfx|o
+Schloß-Hotel Hirschau|h|||Hauptstraße 1|92242|||||1
+Beethovens Bude|ap||||||196|1f8|mo
+Biehlers Ferienhaus|ch|||Am Kreuzweiher 23|92242||fq7|kap|mo
+Campingplatz Hirschau|cp|||Wolfgang-Droßbach-Straße 114|92242||||m|1
+Campingplatz Hirschau|cp|||Wolfgang-Droßbach-Straße 114|92242||||m|1
+City Penthouse|ap||||||18n|1fp|mo
+ClauDe|ap||||||18p|1el|mo
+Ferienhaus Anna|ap|||Koloniestraße 7a|92242||192|1et|m|1
+Ferienwohnung Am Riedlepark|ap||||||18c|1dj|mo
+Ferienwohnung Köppe|ap||||||19z|1dw|mo
+Ferienwohnung am Bodensee|ap||||||185|1fi|mo
+Ferienwohung Susanna|ap||||||191|1ey|mo
+Jollen Apartments|ap||||||18p|1fn|mo
+Schneider|ap||||||19g|1fk|mo
+Victorias Ferienwohnungen|ap|||Hirtengasse 10 und 12|92242||frq|keb|m|1
+bodenseelodge|ap||||||193|1e1|mo

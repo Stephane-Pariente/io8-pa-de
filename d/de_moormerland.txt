@@ -1,0 +1,12 @@
+@de_moormerland|53.1|7.2|de|Moormerland
+Alte Waage|ah||3|Emder Straße 3|26802||1r7|12r|o
+Landhaus Oltmanns|h|||Wankelstraße 2|26802||1ns|21o|o
+Veenhuser Hof|h|||Hauptstraße 13|26802||1fz|21y|o
+Chalet (nom non renseigné)|ch||||||1bf|1v8|mo
+FEWO keineschwellen|ap|||Zollhausstraße 18|26802||1q0|v4|mo
+Fehnhaus Ukena|ch|||Heseler Straße 1|26802||1k6|2nh|mo
+Ferienhaus Zur Alten Maar|ch|||Zur Alten Maar 9|26802||1r7|11x|mo
+Friedas Huuske|ch|4||Rudolfswieke 58A|26802||1oc|2jc|mo
+Gulfhof Neermoor|ap|||Norderstraße 87|26802||1nh|1sw|mo
+Monteurzimmer Ostfriesland|ap|||Koloniestraße 69|26802||1j3|28q|mo
+bei Cassi|ap|||Deichlandstraße 10|26802||1p8|16w|mo

@@ -1,0 +1,4 @@
+@de_bentwisch|54.0|12.1|de|Bentwisch
+An der Hasenheide|h|||An der Hasenheide 1|18182||wx|ui|o
+Land-gut-Hotel Hermann|h|||Albertsdorf 13|18182||vo|12b|o
+Pension Küstenkind|mh|||Marlower Straße 1|||wi|108|o

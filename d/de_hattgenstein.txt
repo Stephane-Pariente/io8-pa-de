@@ -1,0 +1,4 @@
+@de_hattgenstein|49.5|7.0|de|Hattgenstein
+Freizeitheim Heiligenbösch|mh||||55767||1nw|1ex|o
+Gasthaus Hochwald|mh|||Hauptstraße 25|55767||1ix|17w|o
+FeWo Adlerhorst|ap|||Zur Zimmerei 3|55767||1k1|1b0|mo

@@ -1,0 +1,5 @@
+@de_schaftlarn|47.8|11.3|de|Schäftlarn
+Atlas|h|||Münchner Straße 56|82069||1h3|188|o
+Hotel Gut Schwaige|h|||Rodelweg 7|82067||1dt|183|o
+Hotel Hubertus|h||||||1dl|173|o
+Hotel Schlee|h|||Bahnhofstraße 5|82069||1h4|17i|o

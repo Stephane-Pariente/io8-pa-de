@@ -1,0 +1,4 @@
+@de_groumstadt|49.7|8.8|de|Groß-Umstadt
+Hotel Jakob|h|3|40|Zimmerstraße 43|64823||1a3|135|o
+Farmerhaus Lodge|h|||Carlo-Mierendorff-Straße 5|64823||1ah|yw|o
+Hotel Hax|h|||Georg-August-Zinn-Straße 32|64823||1ah|zi|o

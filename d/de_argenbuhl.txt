@@ -1,0 +1,26 @@
+@de_argenbuhl|47.5|9.8|de|Argenbühl
+Ellgass Allgäu Hotel|h|||Dorfplatz 10|88260||191|108|o
+Familienferiendorf Eglofs|mh||||||193|11v|o
+Ferien- und Reiterhof Bareth|mh||||||1sw|1d5|o
+Ferienhof Neidhart|mh||||||193|wi|o
+Hotel-Gasthof zur Rose|h|||Dorfplatz 7|88260||18x|105|o
+Alte Käserei|ap||||||1qq|15i|mo
+Altes Schulhaus|ap||||||1r7|14l|mo
+Bauernhof Dorn|ap||||||1rx|17h|mo
+Briegelhof|ap||||||1ep|v8|mo
+Ferienhof Briegel|ap||||||19e|15s|mo
+Ferienhof Rummel|ap||||||1hb|16j|mo
+Ferienhof Schönberger|ap|||12|||1ly|17x|mo
+Ferienhof Walker|ap||||||1t7|188|mo
+Ferienwohnung Dorn|ap||||||1fy|16t|mo
+Ferienwohnung Familie Cramer|ap||||||19p|zs|mo
+Ferienwohnung Familie Kleinert|ap||||||19p|11d|mo
+Ferienwohnung Familie Thoma|ap||||||1jt|15x|mo
+Ferienwohnung Gebhart|ap|||Am St. Annabach 8|88260||1fu|18b|mo
+Ferienwohnung Haus Erlenweg|ap||||||1qa|190|mo
+Ferienwohnung Lackhoff|ap|||Brunnenweg 22|88260||1fw|181|mo
+Ferienwohnung Rupp|ap||||||1rc|113|mo
+Ferienwohnung Schele|ap||||||1bi|vc|mo
+Ferienwohnung Werner Karrer|ap||||||1q9|19n|mo
+Haus Sonnenwinkel|ap|||Panoramaweg 9|88260||1gc|19n|mo
+Mockenhof|ap|||1|88260||1ez|1ah|mo

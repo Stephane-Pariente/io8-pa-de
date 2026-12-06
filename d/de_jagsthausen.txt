@@ -1,0 +1,6 @@
+@de_jagsthausen|49.2|9.3|de|Jagsthausen
+Gästehaus in der Brückenstraße|h||9|Brückenstraße 1|74249||uj|1bb|o
+Ellis Vogelnest|mh|||Am Römerbrunnen 1|74249||uc|1az|o
+Haus Bircks|mh|||Hauptstraße 19|74249||uc|1ar|o
+Schlosshotel Götzenburg|h|||Schloßstraße 20|74249||v6|1b2|o
+Ferienwohnung Jagsthausen|ap|||Talstraße 31|74249||v5|146|mo

@@ -1,0 +1,30 @@
+@de_immenstaadambodensee|47.5|9.2|de|Immenstaad am Bodensee
+Gasthof Hecht|h||6|Hauptstraße 12|88090||19x|19q|o
+Adler|h|||Dr.-Zimmermann-Straße 2|88090||1a4|1an|o
+Aparthotel Rosengarten|h||||||1a7|19p|o
+Apfelhof Langenstein|mh|||Fritz-Kopp-Straße 14|88090||1az|1ai|o
+Appartement Hotel Seerose|h||||||19i|17s|o
+Gäschte-Nescht|mh||||||1c6|1eg|o
+Gästehaus Am Bodensee|mh||||||192|18x|o
+Haus Birnengarten|mh|||Fritz-Kopp-Straße 16|88090||1az|1af|o
+Heinzler am See|h|4||Strandbadstraße 3|88090||18r|174|o
+Hotel-Gasthaus Krone|h|||Wattgraben 3|88090||19q|19n|o
+Landhaus Müller|mh||||||1ah|19j|o
+Landhotel Elfenhof|h||||||1cd|15n|o
+Seehof Hotel|h|||Bachstraße 15|88090||19k|1ah|o
+Sommerhof Rauber|h||||||19i|19s|o
+Strandhaus Eberle|h|||Seestraße West 15|88090||19b|19i|o
+Weingut und Appartementhotel Röhrenbach|h||||||19c|14r|o
+Ferienwohnungen Dürr|ap||4|Kapellenweg 27a|88090||19f|18a|mo
+Apfelhof Bodensee|ch||||||1bw|15w|mo
+Ferienhof Ragg|ch||||||1cc|15p|mo
+Ferienhof Raither|ap||||||1ci|13z|mo
+Ferienwohnpark Immenstaad - Verwaltung|ap|||Gehrenbergstraße 50|88090||1bo|1e1|mo
+Ferienwohnung Haus Wieland|ap||||||1hd|1iz|mo
+Ferienwohnung Rauber|ap||||||19z|1a2|mo
+Gertrud und Erich Opalka|ap||||||19m|18o|mo
+Gästehaus Heberle|ap||||||19i|19q|mo
+Haus Wölki|ap|||Seestraße West 11a|88090||19f|19o|mo
+Lehle|ap||||||1ao|19g|mo
+Obst- und Ferienhof Eberle|ap|||Altenbergstraße 9|88090||1bn|15n|mo
+see.raum|ap||||||1a5|19j|mo

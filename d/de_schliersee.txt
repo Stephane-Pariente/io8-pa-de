@@ -1,0 +1,74 @@
+@de_schliersee|47.5|11.7|de|Schliersee
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+4 Gästehaus A|mh||||||1h2|1gh|o
+5 Gästehaus B|mh||||||1h2|1gc|o
+6 Klausurhaus|mh||||||1h0|1gb|o
+Alte Wurzhütte|h|||Roßkopfweg 1|83727||18o|1fl|o
+Anderlbauer|mh||||||1mj|19z|o
+Arabella Alpenhotel|h|||Seeweg 7|83727||195|1g5|o
+BLSV Haus Bergsee|mh||||||1a2|1d7|o
+Berghaus Spitzingsee|h|||Kratzerweg 4|83727||1ak|1b9|o
+DAV-Haus Spitzingsee|mh||||||1b8|1ev|o
+Ehard-Hof|mh|||Fischhauser Straße 11|83727||1lq|19t|o
+Ferienhaus "Beim Kurti"|mh||||||1hy|1g6|o
+Ferienhaus Tina am See|mh||||||1so|19y|o
+Ferienwohnung Rauscher|mh||||||1uc|16e|o
+Gundl Alm|h|||Spitzingstraße 8|83727||196|1gh|o
+Gästehaus Edeltraud am See|mh|||Kurweg 9|83727||1sx|17j|o
+Gästehaus Hubertus|h|||Bayrischzeller Straße 8|83727||1kc|1f3|o
+Gästehaus Maier-Schmotz|mh|||Bodenschneidstraße 2|83727||1k6|1ar|o
+Gästehaus Maria Theresia|mh|||Waldschmidtstraße 21|83727||1j3|1d4|o
+Gästehaus Rißeck|mh||||||1u2|18u|o
+Gästehaus Sigrid|mh|||Breitenbachstraße 10|83727||1tq|166|o
+Gästehaus Sollinger|mh||||||1ty|199|o
+Gästehaus Stöger|mh|||Maxlrainerweg 3|83727||1mv|1bo|o
+Gästehaus Weindl|mh|||Seestraße 24a|83727||1ry|1az|o
+Gästehaus am Kurpark|mh||||||1tb|181|o
+Haus Seegarten|mh|||Fischhauser Straße 4b|83727||1mm|1aa|o
+Haus Sonnblick|mh||||||1rs|1c5|o
+Hotel Gasthof Terofal|h|||Xaver-Terofal-Platz 2|83727||1ss|1a6|o
+Hotel Schliersbergalm|h||||||1uz|1cc|o
+Huber am See|mh||||||1sk|1a7|o
+Jugendhaus Josefstal|ah|||Grünseestraße 1|83727||1jw|1dd|o
+Jugendherberge Schliersee-Josefsthal|ah|||Josefstaler Straße 19|83727||1hl|1f9|o
+Kaiser's Landhaus|mh||||||1k4|1bc|o
+Karma Bavaria|h|||Kirchbichlweg 18|83727||1ur|17d|o
+Landhotel Das Maximilian|h||||||1rq|1b5|o
+Pension Schönblick|mh|||Bammerweg 4|83727||1uf|187|o
+Seehotel Schlierseer Hof|h|4||Seestr. 21|83727||1sb|1al||1
+Sissi|mh||||||1tc|19r|o
+Spitzing Lodge|mh|||Roßkopfweg 20|83727||184|1e8|o
+Studienzentrum für evangelische Jugendarbeit Josefstal|ah|||Aurachstraße 5|83727||1h9|1ge|o
+Zum Griechen|h||||||1xk|12v|o
+s'Quartier|mh|||Fischhauser Straße 1a|83727||1mo|1at|o
+Apartmenthaus Schirsner|ap||||||1t2|17q|mo
+Appartement touristique (nom non renseigné)|ap|||Maxlrainerweg 14|83727||1ms|1c1|mo
+Appartement touristique (nom non renseigné)|ap||||||1m3|1ad|mo
+Appartement touristique (nom non renseigné)|ap|||Attenberg 18|83727||1xn|18b|mo
+Asenbauer-Hof|ap|||Fischhauser Straße 6|83727||1mg|1a3|mo
+Biohof Sonnenstatter|ap|||Schießstättstraße 7|83727||1tl|1a4|mo
+Die Kratzerhütte|ap|||Kratzerweg 6|83727||1aj|1az|mo
+Die Kuh am See|x|||Fischhauser Str. 4A|83727||1mp|1ac|m|1
+Elisabeth|ap||||||1tg|1a5|mo
+Ferienhaus Hinterseer|ch|||Bayrischzeller Straße 30|83727||1k6|1id|mo
+Forelle|ap||||||1re|1as|mo
+Gästehaus Huber am See Schliersee|x|||Seestraße 10|83727||||m|1
+Gästehaus Schmetterer am See|ap||||||1sk|1a4|mo
+Gästehaus am Strandbad|ap||||||1r7|1b5|mo
+Haus Reiter|ap||||||1u7|191|mo
+Haus Seeblick|ap||||||1rr|1av|mo
+Haus Seefried am See|ap||||||1so|19w|mo
+Haus Seegarten, Schliersee|x|||Fischhauser Str. 4b|83727||||m|1
+Haus Sonnbichl|ap||||||1rs|1b4|mo
+Hennerer Hof|ap|||Hennererstraße 36|83727||1pr|zs|mo
+Johanneshof|ap||||||1rq|1b0|mo
+Landhaus Igler|ap||||||1ug|16j|mo
+Langerbauer-Hof|ap|||Fischhauser Straße 10|83727||1lw|1as|mo
+Lechner am See|ap||||||1r1|1aw|mo
+Leitner am Kreit|ap|||Kreit|||1ug|19n|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1io|1do|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1h4|1fl|mo
+Schlierseehaus|ch||||||1me|18n|mo
+Seeheimat|ap||||||1sj|1ac|mo
+Sonnenschein|ap||||||1r2|1be|mo
+Traumferienwohnung-Schliersee|ap|||Perfallstraße 1 c|83727||1t5|191|mo

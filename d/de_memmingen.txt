@@ -1,0 +1,22 @@
+@de_memmingen|47.8|10.0|de|Memmingen
+Hotel Hiemer|h|3|35||||1k2|1dy|o
+A2 Boarding house|h|||Dr.-Berndl-Platz 2|87700||1gf|1br|o
+Apartment Storchenfärbe|mh|||Kuttelgasse 2|87700||1f8|1er|o
+B&B Memmingen|h|||Haußmannstraße 7|87700||1e0|1hb|o
+City-Hotel|h||||||1f7|1dp|o
+Drexel's Parkhotel|h|4||Ulmer Straße 7|87700||1g0|1e2|o
+Engelkeller|h|4||Königsgraben 9|87700||1fk|1cx|o
+Gasthof Schwabenhof|h|||Illerstraße 42|87700||1gl|1c9|o
+Gästehaus Sankt Ulrich|mh||||||1kp|1db|o
+Gästehaus Schmid|mh|||Unter der Halden 6|87700||167|v6|o
+Hotel Falken|h|4||Roßmarkt 3-5|87700||1f7|1e1|o
+Hotel am Schrannenplatz|h||||||1es|1el|o
+JG Hotel Memmingen|h|||Antoniergasse 7|||1g8|1i6|o
+JOESEPP'S HOTEL am Hallhof|h|||Hallhof 9|87700||1fi|1f0|o
+Joesepp's Hotel|h||||||1f7|1dk|o
+Pension Erb|mh||||||1g5|1el|o
+Weißes Ross|h|||Salzstraße 12|87700||1fs|1f7|o
+Zum Schwanen|h|||Kalchstraße 27|87700||1fw|1f4|o
+Appartement touristique (nom non renseigné)|ap|||Hühnerbergstraße 11|87700||1e6|199|mo
+Appartement touristique (nom non renseigné)|ap|||Im Oberdorf 4f|87700||175|w9|mo
+Küchlinhaus|ap|||Zwinggasse 2|87700||1fx|1e0|mo

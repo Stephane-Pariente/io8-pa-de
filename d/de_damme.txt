@@ -1,0 +1,11 @@
+@de_damme|52.4|8.0|de|Damme
+DJH Jugendherberge Damme|ah||60|Neuer Jugendherbergsweg 2|49401||119|1ju|o
+Gasthaus Pellenwessel|mh|||Vördener Straße 29|49401||tr|1a3|o
+Hotel Tepe|h|||Osterdammer Straße 51|49401||x9|1ls|o
+Hotel-Restaurant Waldhotel zum Bergsee|h|3||Wellenweg 6|49401||10e|1kf|o
+Jugend- und Freizeitzentrum Dümmer|ah|||Dümmerstraße 42|49401||zl|2e1|o
+Pellenwesel|mh||||||to|1aa|o
+Appartement touristique (nom non renseigné)|ap|||Mühlenberg 22a|49401||xz|24m|mo
+Chalet (nom non renseigné)|ch||||||12u|1lm|mo
+Ferienwohnung Kramer|ap|||Lehmdener Straße 21|49401||17e|27q|mo
+Maison d'hôtes (nom non renseigné)|mh||||||xc|21u|mo

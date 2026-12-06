@@ -1,0 +1,4 @@
+@de_elpersbuttel|53.9|8.9|de|Elpersbüttel
+Haus Dithmarschen|mh|||Hauptstraße 12|25704||1bw|14l|o
+Landgasthof Zur Jägersburg|h|||Elpersbüttelerdonn 6|25704||1ai|1c0|o
+Zum Waldblick|mh|||Elpersbüttelerdonn 30|25704||14s|1el|o

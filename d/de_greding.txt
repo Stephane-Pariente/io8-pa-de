@@ -1,0 +1,8 @@
+@de_greding|48.9|11.2|de|Greding
+Schuster|h||120|Marktplatz 23-25|91171||14k|16u|o
+Hotel & Restaurant Bauer Keller|h|||Kraftsbucher Straße 1|91171||131|15w|o
+Hotel Astay|h|3||Industriestraße 40|91171||15j|11y|o
+Hotel Bayernhof|h|||Nürnberger Straße 15|91171||14k|15r|o
+Hotel Krone|h|||Marktplatz 1|91171||14e|166|o
+Hotel am Markt|h|3|||||14d|16a|o
+Appartement touristique (nom non renseigné)|ap|||Talblick 2|91171||1dn|1bq|mo

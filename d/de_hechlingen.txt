@@ -1,0 +1,6 @@
+@de_hechlingen|48.8|10.6|de|Hechlingen
+Forellenhof|h|||Unterhoferstraße 20|91719||1e8|10f|o
+Pensioni Meier|mh||||||1c7|10e|o
+Schullandheim Heidenheim|ah|||Schullandheim 1|||1lh|175|o
+Appartement touristique (nom non renseigné)|ap||||||1o7|140|mo
+FeWo Bühler|ap||||||1e2|10i|mo

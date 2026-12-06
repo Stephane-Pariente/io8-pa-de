@@ -1,0 +1,8 @@
+@de_landauadisar|48.5|12.5|de|Landau a. d. Isar
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Schachtner|pe|||Dingolfingerstraße 58|94405||15b|19a||1
+Hotel - Löhr|pe|||Hochstr. 55|94405||18s|1kr||1
+Landgasthof Hotel Vilstaler Hof|h|||Andreasstraße 2|94405|||||1
+Ferienhaus Landau|ap|||Weiherbrünnl 20|94405||||m|1
+Ferienwohnung "Blick in's Isartal"|ap|||Hauptstr. 35|94405||||m|1
+Haus Plager|ap|||Spitalplatz 12|94405||||m|1

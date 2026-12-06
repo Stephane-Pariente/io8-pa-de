@@ -1,0 +1,4 @@
+@de_heitersheim|47.7|7.5|de|Heitersheim
+Gasthof Löwen|mh|||Hauptstraße 3|79423||1bs|18r|o
+Hotel Ox|h|||Im Stühlinger 10|79423||1c2|18b|o
+Landhotel Krone|h|4||Hauptstraße 12|79423||1bq|18x|o

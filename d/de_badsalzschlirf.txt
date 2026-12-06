@@ -1,0 +1,17 @@
+@de_badsalzschlirf|50.4|9.3|de|Bad Salzschlirf
+Enjoy Wellnesshotel AquaLux|h|4|127|Ahornstraße 7|36364||1of|1l2|o
+Badehof|h||90|Lindenstraße 2|36364||1pq|1kw|o
+Haus der Standesbeamten|h||43|Bahnhofstraße 10|36364||1qt|1l4|o
+Haus Maria|mh||15|An der Altefeld 3|36364||1qv|1kp|o
+Gästehaus Anita Voit|mh||5|An der Hofstadt 5|||1r3|1l8|o
+Aparthotel Paradies|h|||Bahnhofstraße 30|36364||1r1|1jx|o
+Haus Marianne|mh|||Schumannstraße 2a|36364||1qm|1lp|o
+Hotel Lavanda|h|||Schlitzer Straße 4|36364||1qq|1lm|o
+Hotel-Pension Eldorado|h|||Bahnhofstraße 32|36364||1r2|1ju|o
+Hotel-Pension Haus Hessenland|h|||Hermann-Vollrath-Straße 12|36364||1pu|1ln|o
+Kreisjugendheim|ah||||||1ji|1c2|o
+Kur- und Gästehaus St. Bonifatius|ah|||St.-Vinzenz-Allee 1|36364||1r1|1ko|o
+Pension Harmonie|mh|||Riedstraße 26|36364||1pk|1l7|o
+Pension Klaus|mh|||Schlitzer Straße 46|36364||1sb|1m3|o
+Pension Sonnenblick|mh|||Angersbacher Weg 5|36364||1rh|1jj|o
+Gästehaus Schuster|ch|||Untere Gern 3|36364||1qk|1m4|mo

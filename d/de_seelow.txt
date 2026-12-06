@@ -1,0 +1,4 @@
+@de_seelow|52.4|14.2|de|Seelow
+Pension Oderblick|h||3|Straße der Jugend 30|15306||10l|1g7|o
+Brandenburger Hof|h|||Apfelstraße 1|15306||10b|1bu|o
+Pension Antje zur Straussenfarm|mh|||Birnenstraße 9|15306||z7|1bi|o

@@ -1,0 +1,5 @@
+@de_radibor|51.1|14.3|de|Radibor
+Ferienwohnung "Schlossblick"|ap|||Schloßstraße|02627||1je|18x|mo
+Ferienwohnung Lomske|ap|||Lomske 10c|02627||1c8|10s|mo
+Ferienwohnung zum Grossteich|ap|||Siedlungsweg 10|02627||1ii|18n|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1c0|yo|mo

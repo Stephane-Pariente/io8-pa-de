@@ -1,0 +1,7 @@
+@de_kreuzau|50.6|6.3|de|Kreuzau
+Gästehaus Schnitzler|mh|||Seestraße 10|52372||wj|14f|o
+Hotel Burgholz|h|||Am Burgholz 27|52372||195|1oj|o
+Hotel Christophorus|h||||||15s|1fx|o
+Hotel am See|h|||Seestraße 2|52372||wm|14p|o
+NFH Ferien-Wanderheim Obermaubach|ah|||Bergsteiner Straße 58|52372||us|11j|o
+Seeblick|h|||Seestraße 12|52372||wi|14d|o

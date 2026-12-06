@@ -1,0 +1,3 @@
+@de_blankenhof|53.4|13.0|de|Blankenhof
+Gutshaus Gevezin|h||4|Hofstraße 9|17039||19c|uy|o
+Steffenshof|mh||||||1fb|td|o

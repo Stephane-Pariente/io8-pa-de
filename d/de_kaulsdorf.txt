@@ -1,0 +1,4 @@
+@de_kaulsdorf|50.5|11.3|de|Kaulsdorf
+Gasthaus und Pension "Zur Linde"|mh|||28|07338||wj|u7|o
+Gasthaus+Pension "Zur grünen Eiche"|h|||Am Anger 12|07338||v7|11u|o
+Gasthof & Pension "Zur Linde"|mh|||Straße des Aufbaus 15|07338||ur|10x|o

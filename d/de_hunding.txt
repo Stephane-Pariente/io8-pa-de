@@ -1,0 +1,5 @@
+@de_hunding|0|0|de|Hunding
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienbauernhof Sieglinde|ap|||Obstgartenstraße 13|94551||||m|1
+Ferienhaus Geißdörfer|ap|||Finkenstraße 2a|94551||||m|1
+Ferienwohnung Krallinger|ap|||Büchelsteiner Weg 20|94551||||m|1

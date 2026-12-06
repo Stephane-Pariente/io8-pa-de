@@ -1,0 +1,19 @@
+@de_feldbergschwarzwald|47.7|7.9|de|Feldberg (Schwarzwald)
+Ferienhaus Zur alten Schmiede|mh|||Talstraße 15|79868||1cb|1jd|o
+Gästehaus Behabühl|mh|||Talstraße 10|79868||1cc|1jp|o
+Hotel Adler Bärental|h|3||Feldbergstraße 4|79868||1bc|1hs|o
+Hotel Diana|h|3||Panoramaweg 11|79868||1b5|1ga|o
+Hotel Tannhof|h|3||Im Dobel 1|79868||1aj|1hh|o
+RotmeerHaus|mh|||Schrofenweg 7|79868||18m|1j3|o
+Schwarzwald Chalet|h|||Schrofenweg 4|79868||1b0|1hm|o
+Appartmenthaus Hubertus|ch|||Panoramaweg 9|79868||1b5|1gi|mo
+Haus Carola|ch|||Schrofenweg 2a|79868||1b3|1hn|mo
+Haus Faller|ch|||Panoramaweg 3|79868||1b4|1hc|mo
+Haus Frisch|ch|||Panoramaweg 7|79868||1b5|1h2|mo
+Haus Gnad|ch|||Panoramaweg 5|79868||1b5|1h6|mo
+Haus Schönblick|ch|||Zweiseenblickweg 2|79868||1b4|1gn|mo
+Haus Seeblick|ch|||Panoramaweg 10|79868||1b8|1h6|mo
+Haus Tatzenmatte|ch|||Wiesenweg 4|79868||1bw|1gv|mo
+Haus Wochner|ch|||Panoramaweg 20|79868||1b8|1gh|mo
+Hercynen-Berghaus|ch|||Zweiseenblickweg 19|79868||19m|1gh|mo
+Skihütte SC Bärental|ch|||Zweiseenblickweg 8|79868||1a5|1gi|mo

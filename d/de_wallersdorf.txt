@@ -1,0 +1,6 @@
+@de_wallersdorf|0|0|de|Wallersdorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Eco Motel|h|||Moosfürther Str. 22|94522|||||1
+Pension Jederzeit|pe|||Moosfürther Straße 66|94522|||||1
+Eco Motel|x|||Moosfürther Str. 22|94552||||m|1
+Tiny Village|ap|||Moosfürther Str. 66|94522||||m|1

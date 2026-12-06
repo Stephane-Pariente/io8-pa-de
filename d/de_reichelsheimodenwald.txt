@@ -1,0 +1,15 @@
+@de_reichelsheimodenwald|49.5|8.7|de|Reichelsheim (Odenwald)
+Gasthof-Hotel Lärmfeuer|h|||Im Oberdorf 40|64385||1cu|1gn|o
+Gaststätte Forsthaus|mh|||Forststraße 14|64385||1cm|1ae|o
+Hotel Berghof|h|||Forststraße 44|64385||1c3|1ac|o
+Landhotel Lortz|h|3||Eberbach 3a|64385||1qh|10j|o
+Sonnenhof|mh|||Kirchstraße 41|64385||1o6|1c4|o
+Zum Hasenbuckel|mh|||Hasenbuckelweg 20|64385||1pw|188|o
+Zum Hohenstein|h|||Talstraße 65|64385||1qu|1jf|o
+Chalet (nom non renseigné)|ch|||Formbachstraße 339|64385||1iy|1ci|mo
+Chalet (nom non renseigné)|ch|||Formbachstraße 257|64385||1iu|1bx|mo
+Chalet (nom non renseigné)|ch|||Formbachstraße 249|64385||1is|1bc|mo
+Chalet (nom non renseigné)|ch|||Formbachstraße 241|64385||1iz|1ac|mo
+Chalet (nom non renseigné)|ch|||Formbachstraße 325|64385||1ik|1cl|mo
+Ferienhof Dingeldey|ap|||Mergbachstraße 73|64385||1ju|ww|mo
+Röders Hütte|ch||||||1rn|y3|mo

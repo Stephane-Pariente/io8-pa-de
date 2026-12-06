@@ -1,0 +1,4 @@
+@de_seehausenastaffelsee|47.5|11.0|de|Seehausen a.Staffelsee
+Naturfreundehaus Georg-Rauch-Haus|ah||||||1dc|18u|o
+Zum Stern|h|||Dorfstraße 2|82418||1gj|1f9|o
+Zur alten Schmiede|mh||||||1gh|1f4|o

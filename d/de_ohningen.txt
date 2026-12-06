@@ -1,0 +1,9 @@
+@de_ohningen|47.5|8.7|de|Öhningen
+Sternen|h||15||||1ox|1ic|o
+Gästehaus Stöhr|mh|||Uferweg 1|78337||17b|1mh|o
+Haus "Margot"|mh|||Schulstraße 26|78337||1fs|1il|o
+Residenz am See|h||||||18b|1rr|o
+Waldheim|mh||||||1ir|17c|o
+Ferienhäuschen Hermann Maier|ap|||Hof Bühlarz 23|||1j5|1ej|mo
+Schloß Kappele / Ferienhaus St. Michael|ap|||Am Käppeleberg 3|78337||1g4|1k2|mo
+Sozialwerk der BFV|ap|||Zur Halde 22|78337||18p|1qb|mo

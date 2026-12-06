@@ -1,0 +1,35 @@
+@de_borgerenderethwisch|54.0|11.7|de|Börgerende-Rethwisch
+Ostsee-Strand|mh||6||||14r|1je|o
+Aparthotel Waterkant Suites|h|||An der Waterkant 9|18211||15w|1hk|o
+Büdnerei 20|mh|||Nienhäger Straße 13a|18211||16h|1w5|o
+Ferienhaus Mumme|mh|||Fischerweg 9|18211||15g|1hr|o
+Fewo Strandkrabbe|mh|||Parkstraße 13|18211||15k|1ik|o
+Gasthof Kiebitz|h|||Nienhäger Straße 1|18211||12y|1tn|o
+Küsten Liebe|mh||||||157|1h8|o
+Ostseeperle|h|||Börgerender Straße 18|18211||13q|1o9|o
+Pension Franziska|mh|||Seestraße 69a|18211||14w|1hp|o
+Strandschloss Arielle|mh|||Seestraße 83|18211||15o|1ga|o
+Strandvilla Börgerende|h|||Parkstraße 1|18211||15x|1i6|o
+Villa Strandnah / Fewo Koje 5|mh|||Parkstraße 32|18211||15n|1ip|o
+Wiesenpension|mh|||Kiebitzweg 16|18211||zo|1w4|o
+Villa "Namenlos"|ap||10|Parkstraße 25|18211||15y|1in|mo
+Villa Insel|ap||4|Parkstraße 35|18211||15v|1ip|mo
+PENTHOUSE-SUITE meerZEIT|ap||3|An der Waterkant 7|18211||15t|1hb|mo
+Chalet (nom non renseigné)|ch||||||14t|1iy|mo
+Chalet (nom non renseigné)|ch|||Strandweg 92|18211||160|1ja|mo
+Fachwerk|ap|||Seestraße 38|18211||15h|1h0|mo
+Ferien am Leuchtfeuer|ap|||An den Weiden 2b|18211||145|1kz|mo
+Ferienhaus "Ankerplatz"|ch|||Seestraße 23b|18211||13w|1ly|mo
+Ferienhaus Nordwind linke Doppelhaushälfte|ch|||Strandweg 78|18211||15i|1iu|mo
+Ferienhaus Nordwind rechte Doppelhaushälfte|ch|||Strandweg 78a|18211||15j|1iv|mo
+Ferienhaus Seepferdchen|ch|||Strandweg 2|18211||15p|1j9|mo
+Ferienpark Arielle|ch|||Sonnensteg 27|18211||15e|1jh|mo
+Ferienwohnung|ap|||Börgerender Straße 8|18211||13j|1rp|mo
+Ferienwohnung "Ankerplatz 1"|ap|||Parkstraße 21|18211||15s|1ia|mo
+La Mer|ap|||An der Waterkant 5|18211||15t|1h1|mo
+Residenz Sonnenschein|ap||||18211||15c|1h1|mo
+Strandappartment|ch||||||15n|1i3|mo
+Villa Calmsailing|ch|||Parkstraße 24|18211||15y|1ib|mo
+Villa Zeitlos|ap|||Seestraße 56c|18211||15s|1gx|mo
+Waterkant|ch||||||15n|1i2|mo
+Wohnung 3|ch||||||15n|1i3|mo

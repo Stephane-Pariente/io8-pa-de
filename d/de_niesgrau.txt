@@ -1,0 +1,5 @@
+@de_niesgrau|54.6|9.7|de|Niesgrau
+Hotel Fähr-Cafe Bonsberg|h|||Hunhoi 5|24395||16f|17p|o
+Ferienhaus "Fam. Bendixen"|ch|||Atzbüll 20|||zr|rv|mo
+Landhaus Schnogholm|ap|||Schnogholm 2|24395||16n|xb|mo
+Schnogholmer Hof|ap|||Schnogholm 7|24395||16n|z7|mo

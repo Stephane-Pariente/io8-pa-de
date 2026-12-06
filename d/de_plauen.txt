@@ -1,0 +1,51 @@
+@de_plauen|50.3|11.9|de|Plauen
+Hotel  Am Straßberger Tor|h|4|62||||1hj|1sk|o
+Parkhotel Plauen|h|4|18|Rädelstraße 18|08523||1in|1uf|o
+Hotel Heinz|h||12|Jößnitzer Straße 112|08525||1mw|1wf|o
+Pension Valeria|mh||3||||1ig|1sl|o
+Am Klostermarkt|h|||Klostermarkt 4|08523||1i5|1tu|o
+Auerbachs Keller|mh||||||1ih|1si|o
+City Hotel Plauen|h|||Neundorfer Straße 23|08523||1i9|1ra|o
+Deutsches Jugendherbergswerk|ah|||Neundorfer Straße 3|08523||1i3|1st|o
+Dormero|h|4||Theaterstraße 7|08523||1iq|1sv|o
+FeWo Düntsch|mo|||Schloßstraße 1|08547||1vz|1tt|o
+Gasthof Altensalz|mh|||Dorfstraße 7|||1oo|2h7|o
+Gaststätte Pfaffenmühle|mh|||Pfaffenmühlenweg 18|08547||1ub|1z1|o
+Heubnerstraße 9|ah|||Heubnerstraße 9|08523||1ju|1wp|o
+Hotel & Restaurant Feustel|h|||Dr.-Christoph-Hufeland-Straße 75|08529||1jr|227|o
+Hotel Alexandra|h||||||1j7|1tm|o
+Landhotel Zwoschwitz|h|||Talstraße 1|08525||1mx|1h6|o
+Lernhotel|h||||||1i2|1vr|o
+Lindengarten|mh|||Möschwitzer Straße 88|08529||1ms|21u|o
+Pension Antje Polster|mh|||Stresemannstraße 13|08523||1j6|1u9|o
+Pension Arietta|mh|||Jößnitzer Straße 106|08525||1me|1wb|o
+Pension Buechold|mh|||Um die Teiche 17|08527||1az|1kt|o
+Pension Feistel|mh|||An den Thößehäusern 10a|08525||1qa|1ya|o
+Pension Fischer|mh||||||1d8|1mq|o
+Pension Pfaffenmühle|mh|||Pfaffenmühlenweg 18|08547||1ub|1z0|o
+Pension Pöhlblick|ah|||Gansgrüner Straße 1|08543||1rn|27k|o
+Pension Sabine|mh||||||1bb|1ku|o
+Pension Vogtland mit Herz|mh|||Grüne Gasse 4|08547||1w3|1tz|o
+Pension Vogtländer|mh||||||1n8|1pb|o
+Pension Zum Steinbruch|mh|||Kobitzschwalder Straße 55a|08527||1gv|1er|o
+Pension am Kirchberg|mh||||||1dt|15m|o
+Romantica Hotel|h|||Pfarrweg 19|08547||1uu|1wj|o
+Umwelt- und Naturschutzzentrum Pfaffengut|ah|||Pfaffengutstraße 16|08525||1t6|20n|o
+Appartement touristique (nom non renseigné)|ap||||||1hy|1y3|mo
+Chalet (nom non renseigné)|ch||||||1tj|28d|mo
+Deutscher Hof|ap||||||1j0|1ue|mo
+Ferienwohnung Alte Schule|ap|||Hauptstraße 39|08527||1cy|1fl|mo
+Ferienwohnung Hochmuth|ap||||||1h2|1wo|mo
+Ferienwohnung Martin|ap||||||1kg|1vb|mo
+Ferienwohnung Mäding|ap||||||1nt|1sa|mo
+Ferienwohnung Pawlowski|ap|||Bismarckstraße 3|08527||1gs|1vx|mo
+Ferienwohnung Plauen Sattler|ap|||Schulze-Delitzsch-Straße 26|08527||1gg|1wo|mo
+Ferienwohnung Schäfer|ap|||Annenstraße 6|08523||1jk|1u0|mo
+Ferienwohnung Strupp|ap|||Morgenbergstraße 69|08525||1nw|1ry|mo
+Ferienwohnung am Stadtwald Plauen|ap|||Nach dem Stadion 5|08525||1pj|1s4|mo
+Ferienwohnungen Graf|ap||||||1fw|1xe|mo
+Frohnatur|ch||||||1nt|20h|mo
+H&K Zimmervermietung|ap||||||1ip|1vj|mo
+Hôtel (nom non renseigné)|h||||||1in|1uf|mo
+Wieko-Ferienwohnungen|ap|||Hegelstraße 55|08527||1dk|1u9|mo
+Zimmervermietung „Karola“|ap||||||1hx|1qo|mo

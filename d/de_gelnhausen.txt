@@ -1,0 +1,12 @@
+@de_gelnhausen|50.0|9.0|de|Gelnhausen
+Burgmühle|h||40|Burgstraße 2|63571||1ja|1ie|o
+Grimmelshausen Hotel|h||22||||1jx|1hh|o
+Hotel am Palais|h||17|Hanauer Landstraße 26-32|63571||1fd|13m|o
+Altstadt-Hotel|h||14|Untermarkt 17|63571||1k3|1h6|o
+Hotel Parqéo|h||||||1gb|1cc|o
+Hotel Zum Löwen|h|||Langgasse 28|63571||1ka|1gi|o
+Pension Pfeiffer|mh|||Schönauer Weg 50|63571||1jx|1qu|o
+Ziegelei19|mh|||Ziegelei 19|63571||1ej|13s|o
+Herzbergblick|ap||2|Oberstraße 10|63571||1m9|184|mo
+Kinzig-Lounge|ch||||||1je|1dy|mo
+Villa Godobertus|ch|||Godobertusweg 7|63571||1l5|1h6|mo

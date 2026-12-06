@@ -1,0 +1,12 @@
+@de_garding|54.2|8.6|de|Garding
+Bett & Breakfast|h|||Gartenstraße 21|25836||104|1er|o
+Ferienwohnung Rüm Hart 1|mh|||Tatinger Straße 7|25836||zd|1cm|o
+Gardinger Hof|h||||||zl|1ea|o
+Chalet (nom non renseigné)|ch||||||10j|1av|mo
+De Schlopstuv|ap|||Norderweg 10|25836||10j|1au|mo
+Ferienhaus Garding|ch|||Hindenburgring 40a|25836||100|1cg|mo
+Kardamomhaus|ap||||||104|1dl|mo
+MeerLiebe|ch|||Norderring 32a|25836||10p|1ev|mo
+Reetdachhaus Friesentraum|ch|||Norderring 30|25836||10m|1ev|mo
+Reetdachhaus Nordstern|ch|||Norderring 32|25836||10o|1ev|mo
+Reetdachhaus Seestern|ch||||||10m|1eu|mo

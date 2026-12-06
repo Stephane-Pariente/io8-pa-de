@@ -1,0 +1,4 @@
+@de_zierenberg|51.2|9.1|de|Zierenberg
+Pension Erpetal|mh||8|Wenigenhasunger Weg 2|34289||vv|190|o
+Landhotel Schwalbennest|h||5|Wenigenhasunger Weg 1|34289||vw|18v|o
+Hotel Kasseler-Hof|h|||Marktplatz 2|34289||1ay|1k0|o

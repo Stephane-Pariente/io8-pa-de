@@ -1,0 +1,15 @@
+@de_gaggenau|48.6|8.2|de|Gaggenau
+Park-Apartments|mh||11|Badstraße 15|76571||1lr|sk|o
+Eventhof Platzhirsch|h|||Herrenalber Straße 17|76571||1tw|1g8|o
+GAG Hotel|h|||Max-Roth-Straße 10|76571||1g7|12o|o
+Gasthof Bernstein|h|||Feuerwehrstraße 1|76571||1oc|16x|o
+Gästehaus Wilhelm|mh||||||1mf|u3|o
+Landgasthaus Kreuz|mh|||Moosbronner Straße 9|76571||1or|15o|o
+Mönchhof|h|||Mönchskopfweg 2|76571||1tj|1gc|o
+Naturfreundehaus Großer Wald|ah|||Rotenfelser Straße 24|76571||1oj|14k|o
+Naturfreundehaus-Vereinsheim Hörden|ah|||Hotterer Grund|76571||1f5|175|o
+Sepp-Klumpp-Haus|ah||||||1wi|1ei|o
+Zur Linde|h||||||1se|1hm|o
+Chalet (nom non renseigné)|ch||||||1iu|1ch|mo
+Gästehaus zum Murgtal|ap||||||1mk|ue|mo
+Naturfreundehaus Moosbronn|ch|||Moosalbtalstraße 3|76571||1tg|1hh|mo

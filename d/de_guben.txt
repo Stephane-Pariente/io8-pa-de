@@ -1,0 +1,19 @@
+@de_guben|51.8|14.5|de|Guben
+Berghotel|h|||Neuzeller Straße 10|03172||1jk|1h4|o
+Biber & Bike|mh||||||1a6|1l9|o
+GBV Guben|mh||||||15o|1j8|o
+Hermann`s Stilhotel|h|||Frankfurter Straße 34|03172||160|1ot|o
+Hostel Guben|ah||||||18d|1lt|o
+Hotel Pension Klinger|h||||||11q|1hz|o
+Landgasthof Hotel Waldow|h||||||1h9|1gf|o
+Landpension Patig|mh||||||13s|15h|o
+Pension Enno-E. Hirte|mh|||Kupferhammerstraße 17|03172||197|1k9|o
+Pension Hoeber|mh||||||18s|1fo|o
+Pension I. Hirthe|mh|||Kupferhammerstraße 84|03172||18j|1k5|o
+Pension Siewert|mh|||Pestalozzistraße 14|03172||150|1l2|o
+Pension Ursula Pusch|mh|||Gartenstraße 8|03172||14d|1md|o
+Pension Zur Neiße|mh|||Alte Poststraße 55|03172||16y|1og|o
+Zimmervermietung Guben|mh||||||18h|1er|o
+Ferienwohnung Fuhrmann|ap|||Rosa-Luxemburg-Straße 17|03172||147|1l9|mo
+Ferienwohnung Kulke|ap|||Lindenstraße 16|03172||18u|1ei|mo
+Hôtel (nom non renseigné)|h||||||1hc|1gd|mo

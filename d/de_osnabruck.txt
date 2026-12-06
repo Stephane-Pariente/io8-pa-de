@@ -1,0 +1,36 @@
+@de_osnabruck|52.1|7.8|de|Osnabrück
+Holiday Inn Osnabrück|h|4|185|Niedersachsenstraße 5|49074||1bh|1z7|o
+Hotel Remarque|h|4|156|Natruper-Tor-Wall 1|49076||1dp|1tw|o
+Ibis Budget|h||148|Möserstraße 51|49074||1c3|1zt|o
+Cross Inn|h||108|Neuer Graben 39|49074||1bs|1v4|o
+Best Western Hotel Hohenzollern|h|4|107|Theodor-Heuss-Platz 5|49074||1by|1zt|o
+B&B Osnabrück|h||100|Hamburger Straße 10|49084||1c8|214|o
+Stayery Osnabrück|h||100|Johannisstraße 41-42|49074||1bl|1xn|o
+Garner Hotel Osnabrück|h||96|Blumenhaller Weg 152|49078||19z|1ly|o
+Manfred-Horstmann-Haus der Internationalen Begegnung|mh||9|Lürmannstraße 33|49076||1dt|1tj|o
+Adelhoff|h|||An der Petersburg 2|49082||1ac|1zs|o
+Apart-Hotel|mh|||Kirchstraße 50|49090||1im|1jf|o
+Bergmann Boardinghouse|h|||Lotter Straße 9|49078||1cm|1tm|o
+Bergmann Boardinghouse|h||||||1cy|1w3|o
+Boardinghouse Villa Il Paradiso|h|||Klusstraße 10|49074||1cm|1y1|o
+DJH Jugendherberge Osnabrück|ah|||Iburger Straße 183a|49082||16d|21b|o
+Dom-Hotel|h||||||1d5|1w9|o
+Farmhouse № 50|h|||Lengericher Landstraße 50|49078||16a|1fe|o
+Gasthof Sieme|h|2||Meller Straße 113|49084||18w|218|o
+Gretescher Hof|h||||||1ax|2fs|o
+Grillstation/Pension Sonnenblume|h|||Knollstraße 155|49088||1hn|211|o
+Haus Rahenkamp|h|||Meller Landstraße 106|49086||152|2fs|o
+Haus auf dem Klushügel|mh||||||1dh|20j|o
+Hotel Café Waldesruh|h|||Zur Waldesruh 30|||126|27i|o
+Hotel Neustadt|h|2||Miquelstraße 34|49082||18s|20b|o
+Hotel Restaurant Am Wulfter Turm|h|||Am Wulfter Turm 6|||13h|1u1|o
+Hotel Voxtrup|h||||||16u|2af|o
+Hotel Westermann|h|||Koksche Straße 1|49080||19x|1xk|o
+Landhaus Osterhaus|h|||Bramstraße 109A|49090||1l9|1xd|o
+Mey Hotel|h|||Am Wulfter Turm 15|49082||13v|1um|o
+Prize by Radisson Osnabrück|h|||Johannisstraße 41-44|49074||1bn|1xq|o
+Romantikhotel Walhalla|h|||Bierstraße 24|49074||1d8|1uv|o
+Westerkamp|h||||||1ft|26g|o
+CSF Meyer|ap|||Johannisstraße 58/59|49074||1bw|1xb|mo
+Chalet (nom non renseigné)|ch|||Petersheide 7a|49078||15b|1b6|mo
+Yellow House|ap|||Berghoffstraße 25|||1gj|1qf|mo

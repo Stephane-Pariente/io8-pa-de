@@ -1,0 +1,18 @@
+@de_netphen|50.7|7.9|de|Netphen
+Hotel fünf10|h||48|Nauholzer Weg 19a|57250||1g5|1wh|o
+Forsthaus Lahnquelle|h||24|Lahnhof 1|57250||1hi|2mw|o
+Ewerts Hotel|h|3|18|Albert-Irle-Straße 5|57250||1ee|1vt|o
+Pension Otto|mh||13|In der Trubach 1|57250||1nc|1sc|o
+Gasthof Jokebes|mh|3|9|Glockenstraße 11|57250||17e|2ak|o
+Pension Kühn|mh||8|Waldenburger Straße 3|57250||1n3|1pe|o
+Pension Klein|mh||5|Oranienstraße 11|57250||1n9|1j7|o
+BK-Jugendfreizeitheim|mh|||Theodor-Noa-Straße 1|57250||1kf|1w9|o
+Gasthof Ley|mh|3||Glockenstraße 9|57250||17d|2ao|o
+Gasthof Weber|mh|||Berleburger Straße 15|57250||1rv|1q7|o
+Hotel Asador|h|||Bittenbach 1|57250||1n8|1dk|o
+Pension Meier|mh|||Lahnstraße 32|57250||1n6|1k0|o
+Pension am Rotharrsteig|mh|||Simmelsbach 7|57250||1a4|20m|o
+Zum Lahnhof|mh|||Lahnhof 3|57250||1h3|2n0|o
+Appartement touristique (nom non renseigné)|ap||||||1qg|1fs|mo
+Ferienwohnung Jonszies|ap|||Mittelweg 6|57250||1oh|1sm|mo
+Pension Moos|ap|||Obere Industriestraße 18|57250||1mj|1gh|mo

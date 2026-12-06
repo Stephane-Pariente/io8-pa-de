@@ -1,0 +1,20 @@
+@de_velbert|51.2|6.9|de|Velbert
+Jugend-Gästehaus Velbert|ah||57||||145|zs|o
+Bürgerstube|h||8||||13c|146|o
+Haus am Park|h||8||||128|11k|o
+Haus Rohleder Gästehaus|mh||7||||13g|132|o
+Alte Vogteier Stube|h||||||169|1o4|o
+Best Western Parkhotel|h|4||Günther-Weisenborn-Straße 7|42549||12i|11n|o
+Carpe Diem|h||||||16k|1pz|o
+Garni Hotel Zur Traube|mh|3|||||11o|15y|o
+Gästehaus am Offerbusch|h||||||128|129|o
+Hof Fahrenscheidt|ah|||Fahrenscheidt 1|42555||10q|1rz|o
+Hotel Bergische Schweiz|h||||||12p|1tt|o
+Hotel Kimmeskamp|h||||||vb|1gc|o
+Hotel an der Lantert|h||||||13p|1ag|o
+Hotel-Garni Rosenhaus|h|||Hauptstraße 43|42555||163|1ph|o
+Naturfreundehaus Tönisheide|ah|||Kuhlendahler Straße 129|42553||xp|1ca|o
+Stüttgens Hotel|h|3|||||12y|14d|o
+Windrather Hof|h||||||v1|1wy|o
+Zum Deutschen Eck|h|3||Voßkuhlstraße 105|42555||18n|1pp|o
+Apartment/Boardinghouse "Zur Sonnenblume"|ap||2||||10c|wr|mo

@@ -1,0 +1,4 @@
+@de_aufse|49.7|11.1|de|Aufseß
+Brauereigasthof Rothenbach|h||18|Im Tal 70|91347||1f3|zu|o
+Gasthaus-Pension Mühlengrund|h|||Mühlengrundstraße 49|91347||1kg|xx|o
+Christophorus-Haus|ch||9|41|91347||1f1|1bk|mo

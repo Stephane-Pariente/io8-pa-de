@@ -1,0 +1,4 @@
+@de_grobenzell|48.0|11.2|de|Gröbenzell
+Hotel am Gröbenbach|h|3|10|Kirchenstraße 15|82194||1hv|1c0|o
+Schäfer Boardinghouse|h|||Liegnitzer Straße 12|82194||1f9|1h3|o
+Stockwerk|h||||||1g0|1ez|o

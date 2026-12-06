@@ -1,0 +1,5 @@
+@de_weibersbrunn|49.7|9.2|de|Weibersbrunn
+Serways Hotel Spessart Süd|h||67|An der A3|63879||1i8|1i0|o
+Brunnenhof|h|3||Hauptstraße 231|63879||1t3|16r|o
+Jägerhof|h|||Hauptstraße 223|63879||1t6|177|o
+Pension Diana|mh|||Hauptstraße 13|63879||1rc|1c7|o

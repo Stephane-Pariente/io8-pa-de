@@ -1,0 +1,5 @@
+@de_ritterhude|53.0|8.6|de|Ritterhude
+Hotel-Restaurant Jägerstuben|h|||Struckbergstraße 23|27721||1e5|11n|o
+Ritterhuder Landhaus|h||||||1dc|15p|o
+Zur Nordseite|h|||Nordseite 1|||19v|16m|o
+Hof Hoppe|ch|||Wasserhorst 5|||19l|12q|mo

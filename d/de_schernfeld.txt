@@ -1,0 +1,3 @@
+@de_schernfeld|48.8|11.0|de|Schernfeld
+Cafe Spitzelberg|mh|||Wehrstraße 10|85132||rw|sk|o
+Schernfelder Hof|h|||Eichstätter Straße 20|85132||t3|tp|o

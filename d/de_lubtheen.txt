@@ -1,0 +1,4 @@
+@de_lubtheen|53.1|10.9|de|Lübtheen
+Hotel Behrend|h|||Salzstraße 8|19249||1jt|1f6|o
+Vielanker Brauhaus|h||||||11i|1uh|o
+Gutshaus Volzrade|ap|||Gutshausallee 14|19249||18g|1kr|mo

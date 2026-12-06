@@ -1,0 +1,83 @@
+@de_timmendorferstrand|53.8|10.6|de|Timmendorfer Strand
+2. Haus Villa Gropius|h||||||1kf|1ct|o
+77 Beach Hotel|h|||Poststraße 77|23669||1h0|1hp|o
+Ancora|h|||Strandallee 58|23669||1k8|1d4|o
+Aura-Hotel|h|||Strandallee 196|23669||1gz|1iz|o
+Becker|h|3|||||1hw|1o6|o
+Bellevue|h|||Strandallee 139a|23669||1hy|1he|o
+Country Inn Suites|h|||Strandallee 136-140|23669||1i3|1gj|o
+Fuchsbau|h|||Dorfstraße 11|23669||1g5|156|o
+Gorch Fock Hotel|h|||Strandallee 152|23669||1hu|1h3|o
+Grand Hotel Seeschlösschen Sea Retreat & SPA|h|5||Strandallee 141|23669||1hx|1hj|o
+Haus Dittmer|mh|||Stettiner Straße 13|23669||1gc|1a5|o
+Haus Irene|mh|||Stettiner Straße 3|23669||1gn|1ac|o
+Haus Waldschmidt|mh|||Strandallee 52A|23669||1kd|1cx|o
+Haus Wendt|mh|||Steenkamp 9|23669||1i5|1bh|o
+Holsteiner Hof|h|||Strandallee 92|23669||1iu|1eq|o
+Hotel Brigitte|h|||Poststraße 91|23669||1gw|1ie|o
+Hotel Leuchtturm|h|||Strandallee 204|23669||1gt|1jo|o
+Hotel Sand|h|||Strandallee 168|23669||1hj|1hs|o
+Hotel Strandgrün Golf & Spa Resort|h|||Am Golfplatz 3|23669||1ji|16q|o
+Hotel Strandgrün Golf & Spa Resort|h||||||1jt|177|o
+Hotel Yachtclub|h|4||Strandstraße 94|23669||1hn|1po|o
+Kleines Strandhotel|h||||||1hx|1ob|o
+Landhaus Carstens|h|||Strandallee 73|23669||1k5|1dk|o
+Maritim Seehotel|h|||Strandallee 73|23669||1ju|1e0|o
+Mein Strandhaus|h|||Strandstraße 65-67|23669||1hv|1pa|o
+PLAZA Premium Timmendorfer Strand|h|||An der Waldkapelle 26|23669||1l5|1bd|o
+Park-Hotel|h|||Am Kurpark 4|23669||1jr|1dh|o
+Parkfrieden|h|||Kurpromenade 4|23669||1jg|1dy|o
+Pension Sacharow|mh|||Poststraße 79|23669||1gz|1hs|o
+Pension Walburg|mh|||Birkenhain 2a|23669||1hp|1g2|o
+Romantik Hotel Fuchsbau|h|4||Dorfstraße|||1g6|158|o
+Rosenhain 8|mh|||Rosenhain 8|23669||1j9|1be|o
+Royal|h|4||Kurpromenade 2|23669||1ji|1du|o
+Seaside-Strandhotel|h|||Gartenweg 1|23669||1hv|1nq|o
+Seehuus|h||||||1hv|1pg|o
+Smukhus|mh|||Birkenallee 9|23669||1hr|1gj|o
+Stadt Hamburg|h|3|||||1hf|1rg|o
+Strandhotel|h||||||1hh|1ro|o
+Strandhotel Fontana|h||||||1kv|1ct|o
+Strandhotel LUV|h||||||1hf|1ru|o
+Strandhotel Miramar|h|4|||||1hx|1p0|o
+Techt's Hotel Stadt Lübeck|ah||||||1ih|1fb|o
+The Cozy Hotel|h|||Schmilinskystraße 2|23669||1jk|1d1|o
+The Flamingo|h||||||1k4|1d4|o
+Villa Gropius|h|||Strandallee 50|23669||1ki|1cu|o
+Villa Luisa|mh|||Gorch-Fock-Straße 27a|23669||1hd|1hv|o
+Villa Möwenstein|h|||Friedrich-August-Straße 6|23669||1ju|1d6|o
+Villa Röhl|h|||Strandallee 52|23669||1kg|1cx|o
+Appartement Haus Müller|ap|||Strandstraße 38|23669||1h4|1mp|mo
+Appartement touristique (nom non renseigné)|ap|||Strandallee 200|23669||1gw|1ji|mo
+Atlanta|ap|||Strandstraße 80|23669||1ho|1ox|mo
+Chalet (nom non renseigné)|ch|||Wohldkamp 15|23669||1j0|1ao|mo
+Die Insel|ch||||||1k6|1cw|mo
+FeWo ToSi|ap|||Ostseeallee 33|23669||1gx|1u8|mo
+Ferienwohnung ANKERPLATZ Timmendorfer Strand|ap|||Strandallee 176|23669||1he|1i5|mo
+Ferienwohnung Julchen|ap|||Ostseeallee 8|23669||1gs|1uf|mo
+Ferienwohnung Kleine Briese|ap||||||1gs|1ug|mo
+Ferienwohnung Penthouse Mare|ap|||An der Waldkapelle 18|23669||1ke|1cs|mo
+Ferienwohnung Sunny|ap||||||1gt|1tz|mo
+Fewo-Vermittlung myOSTSEE.de|ap||||||1gl|1u4|mo
+Forsthaus Wendt|ap|||Oeverdieker Weg 1|23669||1ka|170|mo
+Haus Anholt|ap|||Strandallee 158|23669||1hr|1he|mo
+Haus Eva Mar am Meer|ap|||Strandallee 69|23669||1k9|1de|mo
+Haus Kiek Ut|ap|||Strandallee 125|23669||1ib|1gg|mo
+Haus Midsommer|ap|||Strandallee 160|23669||1hp|1hf|mo
+Haus Niedersachsen|ap|||Strandallee 123|23669||1ic|1ge|mo
+Haus SeeZeit|ap||||||1hu|1g9|mo
+Haus Seepferdchen am Meer|ap|||Strandallee 59|23669||1ki|1d6|mo
+Hofmeister|ch||||||1h8|1wi|mo
+Landhaus Christiansen 7|ch||||||1ki|1cl|mo
+Machedanz|ap|||Poststraße 87|23669||1gx|1i8|mo
+Meeresblick|ch||||||1hv|1po|mo
+Ostsee-Appartements Heike Wongel|ap||||||1it|1cc|mo
+Ostseehaus Dreesen|ap|||Strandallee 97|23669||1ip|1fi|mo
+Strandhus|ch|||Strandallee 53|23669||1ko|1d0|mo
+Techts Apartmenthaus|ch|||Poststraße 24|23669||1io|1eh|mo
+Timm Tours|ap|||Strandallee 13|23669||1lp|1bz|mo
+Unser Sommerhaus|ap|||Strandallee 158|23669||1hq|1hd|mo
+Villa Hansa|ap|||Strandstraße 97|23669||1hq|1qi|mo
+Villa Imme|ap|||Strandallee 156|23669||1hr|1hc|mo
+Villa Somersby|ap|||Paduaweg 8|23669||1h5|1sj|mo
+Villa Svanen|ap|||Strandallee 147|23669||1hp|1hy|mo

@@ -1,0 +1,4 @@
+@de_langweidamlech|48.3|10.7|de|Langweid am Lech
+Landhaus-Sonnenhof|mh||19|Augsburger Straße 33|86462||1gk|189|o
+Hotel Schlemmerhütte|h|||Dillinger Straße 26|86462||1hx|16r|o
+Ferienwohnung Dirr|ap|||Dillinger Straße 7|86462||1hr|16t|mo

@@ -1,0 +1,6 @@
+@de_schonauakonigssee|47.5|12.8|de|Schönau a. Königssee
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Alm- & Wellnesshotel Alpenhof|h|4||Richard-Voss-Str. 30|83471|||||1
+Hotel Georgenhof|h|||Modereggweg 21|83471||x3|1g0|o
+Stolls Alpina|h|4||Ulmenweg 14|||wn|1fz|o
+Gästehaus Moderegglehen|ap||6||||wx|1gd|mo

@@ -1,0 +1,3 @@
+@de_waldbreitbach|50.4|7.3|de|Waldbreitbach
+Hotel zur Post|h|||Neuwieder Straße 44|56588||168|wu|o
+Rosa-Flesch-Tagungszentrum B&B|mh|||Margaretha-Flesch-Straße 12|56588||147|wn|o

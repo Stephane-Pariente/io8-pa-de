@@ -1,0 +1,4 @@
+@de_irschenberg|47.7|11.7|de|Irschenberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Landgasthof Auerschmiede|h|||Auerschmied 2|83737||yt|1en|o
+Kornhuber Hof Irschenberg|x|||Kornhub 1|83737||||m|1

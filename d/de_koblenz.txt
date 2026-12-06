@@ -1,0 +1,59 @@
+@de_koblenz|50.1|7.4|de|Koblenz
+CONTEL Hotel|h||185|Pastor-Klein-Straße 19|56073||21y|1d6|o
+B&B Hotel Koblenz|h||100|Bardelebenstraße 6|56073||1zu|1g4|o
+Cityhotel Kurfürst Balduin|h|3|100|Hohenfelder Straße 12|56068||20i|1hj|o
+Hotel Hohenstaufen|h||49|Emil-Schüller-Straße 41|56068||1xx|1h1|o
+Zur Kripp|h||37|Brunnenstraße 23|56075||1i6|1ju|o
+Hotel Kleiner Riesen|h||24|Januarius-Zick-Straße 11|56068||1x7|1j5|o
+Sessellift|h||16|Obertal 22|56077||20g|1nn|o
+Altstadt Hotel|h||14|Jesuitenplatz 1-3|56068||20e|1j0|o
+Hommen|h|3|10|Wallersheimer Weg 40|56070||23e|1iz|o
+Anker|h||||56073||1pw|135|o
+Apart Hotel|h||||||20s|1i2|o
+DJH Jugendherberge Festung Ehrenbreitstein|ah||||56077||215|1n8|o
+Diehls Hotel|h|4||Rheinsteigufer 1|56077||1zj|1mc|o
+Four Points Flex by Sheraton|h|||Neversstraße 15|56068||1xb|1gu|o
+Fährhaus am Stausee|h|||An der Fähre 3|56072||1zq|18g|o
+Gasthaus Zum Rebstock|h||||56072||1w5|158|o
+Grebel|h|||Planstraße 7-9|56072||1vt|154|o
+Gästehaus Mosel|mh||||||1y5|1nv|o
+Gästehaus Rhein|mh||||||1y1|1ns|o
+Gülser Weinstube|h|||Moselweinstraße 3|56072||1wa|163|o
+Haus Providentia|ah||||56072||20x|145|o
+Haus Simonis|h|||Mauritiusstraße 1|||234|wv|o
+Hotel & Weinhaus Zum Schwarzen Bären|h|||Koblenzer Straße 35|56073||1y1|18d|o
+Hotel Brenner|h|||Rizzastraße 20|56068||1yi|1i2|o
+Hotel Continental|h|||Bahnhofplatz 1|56068||1xw|1gq|o
+Hotel Garni Reinhard|h|||Bahnhofstraße 60|56068||1xy|1gr|o
+Hotel Hamm|h|||St.-Josef-Straße 32|56068||1wn|1go|o
+Hotel Kreuter|h||||56072||1w7|163|o
+Hotel Marilyn|h|||Hofstraße 281|56077||201|1mh|o
+Hotel Morjan|h|||Rheinzollstraße 14|||20f|1kr|o
+Hotel National|h|||Roonstraße 47|56068||1y9|1h2|o
+Hotel Oronto|h|||Ferdinand-Sauerbruch-Straße 27|56073||1za|1be|o
+Hotel Scholz|h||||||1zk|1ck|o
+Hotel Stein|h||||56070||22v|1ef|o
+Hotel und Gasthaus Berghof|h|||Lehrhohl 38|56077||1wm|1n3|o
+Hotel, früher Ibis Koblenz City|h|||Rizzastraße 42|56068||1yp|1h3|o
+Hotel-Restaurant Rheinkrone|h|||Rudolf-Breitscheid-Straße 23|56077||1xs|1mn|o
+Jan van Werth|h|||Von-Werth-Straße 9|56068||1yr|1hj|o
+Kornpforte|h||||||20m|1iy|o
+Mercure Hotel|h||||56068||1ye|1jr|o
+Motel One|h|||Löhrstraße 28|56068||203|1hr|o
+Premier Inn Koblenz City|h|||Clemensstraße 32|56068||201|1ii|o
+Top Hotel Krämer|h||||||1yq|1g3|o
+Trierer Hof|h|||Clemensstraße 1|56068||1zs|1je|o
+Weinlaube|h|||Haukertsweg 9|56076||1qs|1k8|o
+WohnGut Koblenz|h|4||Wolfskaulstraße 94|56072||1vi|12r|o
+sander Hotel|h|||Casinostraße 17|||1zr|1iv|o
+Präsenzhof Lay|ap||3||||1pk|135|mo
+Appartement touristique (nom non renseigné)|ap||1|Pionierhöhe 39|56075||1ui|1c6|mo
+Appartement touristique (nom non renseigné)|ap|||Mühlental 73|56077||201|1se|mo
+Appartement touristique (nom non renseigné)|ap|||Mühlental 82|56077||1zs|1ty|mo
+Appartement touristique (nom non renseigné)|ap|||Brunnenstraße 28|||1i4|1jz|mo
+Exklusiv-Ferienwohnung Immendorf|ap|||Ringstraße 117|56077||24x|20o|mo
+Hozo 1 - Exklusivapartment der Roze Living|ap|||Hohenzollernstraße 52|56068||1x9|1h4|mo
+Hozo 10 - Exklusivapartment der Roze Living|ap||||||1x9|1h4|mo
+Hozo 2 - Exklusivapartment der Roze Living|ap|||Hohenzollernstraße 52|||1x9|1h4|mo
+Hôtel (nom non renseigné)|h|||Mayener Straße 47|||22e|1gz|mo
+Moselkind|ap|||Hospitalstraße 15a|||1wc|155|mo

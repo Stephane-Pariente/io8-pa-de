@@ -1,0 +1,4 @@
+@de_nordheim|49.0|9.0|de|Nordheim
+Müllers Weingut|mh|||Im Auerberg 3|74226||si|12h|o
+Ochsen|mh|||Bahnhofstraße 62|74226||u1|134|o
+Naturfreundehaus Nordheim|ch|||Lauffener Straße 51|74226||t2|11t|mo

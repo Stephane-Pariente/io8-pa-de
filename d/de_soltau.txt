@@ -1,0 +1,34 @@
+@de_soltau|52.8|9.6|de|Soltau
+Hotel Park Soltau|h|3|191|Winsener Straße 111|29614||1jv|203|o
+Abenteuerhotel Heidepark|h|||Heide-Park 1|29614||1ql|24d|o
+Bei Ulbrichs|h||||||12d|1yk|o
+Dat greune Eck|h||||||1gp|1v0|o
+Drewes-Hof|mh|||Im Dorfe 6|29614||1bw|1vu|o
+Ferienhof Springhorn|h||||||1fo|za|o
+Gasthaus Heidehof|mh|3|||||11e|1yj|o
+Gasthaus Pension Im Rehwinkel|mh|||Woltem 2|29614||18k|v9|o
+Grand Hotel|h||||||1fw|1xa|o
+Heidehotel Anna|h||||||1h2|1rp|o
+Heidehotel Soltauer Hof|h|4|||||1jk|1zl|o
+Heidelux|h||||||1fy|1w0|o
+Hotel DEA|h|4||Lüneburger Straße 146|29614||1fx|232|o
+Hotel Heideparadies|h|3||Lüneburger Straße 6|29614||1fw|1we|o
+Hotel Meyn|h||||||1g9|1tq|o
+Hotel Mylord|h|3|||||1h0|1uw|o
+Hotel Utspann|h||||||1ft|20i|o
+Hotel am Böhmepark|h|3|||||1gj|1vu|o
+Landhaus Eden|h|||An der Bundesstraße 4|29614||1h6|2db|o
+Menkenhof|mh||||29614||1kf|1kd|o
+Neumann's Waldschänke|h|3||Lüneburger Straße 187|29614||1g1|24p|o
+Pension Luisenhof|mh|||In der Heide 9|29614||1vo|1v9|o
+Rosenhof|h|||3|29614||1uo|1yq|o
+Thomashof|mh|||Im Dorfe 4|29614||1be|1vo|o
+Wolterdinger Hof|h|||In der Reith 5|29614||1sw|1sl|o
+Zum Postillion|h|||Bergstraße 10|29614||1g9|1sx|o
+Annas Grund|ap||||||1g8|1z5|mo
+Appartement touristique (nom non renseigné)|ap||||||1ol|1w6|mo
+Chalet (nom non renseigné)|ch||||||1r4|1go|mo
+Hôtel (nom non renseigné)|h||||||1fy|2e8|mo
+Lenns Garten|ap||||||1g8|1yt|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1fp|1y1|mo
+Villa Zwoelf|ap||||||1gt|1vm|mo

@@ -1,0 +1,6 @@
+@de_pullenreuth|49.8|8.9|de|Pullenreuth
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Fam. Meyerhöfer|h||||||yk|nxr|o
+Ferienhof Kösseineblick|ap|||Leimgruben 1|95704||16j|o2z|m|1
+Ferienwohnung Burgerhof|ap|||Haid 5|95704||||m|1
+Ferienwohnung Lippert|ap|||Schindellohe 6|95704||52r|174|m|1

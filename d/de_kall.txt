@@ -1,0 +1,15 @@
+@de_kall|50.3|6.4|de|Kall
+Eifelpension Kall|mh|||Hüttenstraße 63a|53925||1wb|1c0|o
+Jugendferienhaus Krekel|mh|||Barbarastraße 21|53925||1bg|11c|o
+Jugendgästehaus Haus Dalbenden|ah|||Urfttalstraße 2a|53925||1n5|1e7|o
+Jugendwaldheim|ah|||Zum Eichtal 5|53925||1mg|1ex|o
+Meurerhof|mh|||Meurerhof 1|53925||1tq|1iv|o
+Appartement touristique (nom non renseigné)|ap||||||1pg|1pr|mo
+Appartement touristique (nom non renseigné)|ap||||||21b|1gp|mo
+Chalet (nom non renseigné)|ch|||Ringstraße 55|53925||21a|1gp|mo
+Chalet (nom non renseigné)|ch||||||1qy|1d0|mo
+Eifelglück|ap|||Ringstraße 59|53925||21e|1gr|mo
+Ferienhaus in den Wiesen|ch|||Urfttalstraße 78|53925||1ly|1c5|mo
+Günztalerhof|ap||||||1pv|1kq|mo
+Hubertushof Ferfer|ap|||1|53925||1qy|1d4|mo
+Sötenicher Mühle|ch|||Rinner Straße 3|53925||1q8|17c|mo

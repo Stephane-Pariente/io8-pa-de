@@ -1,0 +1,5 @@
+@de_winnerath|50.3|6.7|de|Winnerath
+Dreimäderlhaus|h|||Hauptstraße 3|53520||105|1co|o
+Eifel Holiday|mh||||||zw|1db|o
+Eifelpension Brückenschenke|h||||||100|160|o
+Jugend Gästehaus Winnerath|ah||||||zu|1dc|o

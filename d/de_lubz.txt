@@ -1,0 +1,19 @@
+@de_lubz|53.3|11.9|de|Lübz
+Die Aula|mh|||Parchimer Straße 34|19386||196|yt|o
+Gästehaus Bobziner Schleuse|mh|||Schleuse 2|19386||1hh|1bo|o
+Hotel Am Wormsberg|h||||||1ai|1ld|o
+Hotel Christine|h||||||19h|yx|o
+Pension Kutscherhof|mh|||Lübzer Chaussee 4|19386||1a6|1mk|o
+Reiterhof Botschatzke|mh||||||19f|1an|o
+Reiterhof Wulf|h||||||1n3|1ex|o
+Zum Lindeneck|mh|||Eisenbeissstraße 29|19386||18x|wn|o
+Zur Eldenburg|h|||Am Markt 13|19386||18w|105|o
+Bootszeit|ap||||||18i|z1|mo
+Karens Zimmervermietung|ap||||||19z|1m7|mo
+Lübzer Häuschen|ch|||Werderstraße 5|19386||1b9|xv|mo
+Lübzer Kunstspeicher|ap|||Ziegenmarkt 7|19386||18t|10f|mo
+Pension Stahlberg|ap||||||19q|12y|mo
+Stellmacherei|ap||||||1oh|118|mo
+Vielseitenhof Witt|ap||||||1jp|us|mo
+Waterkant|ap||||||18z|z6|mo
+Wohnung Canzler|ap||||||182|13x|mo

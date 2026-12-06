@@ -1,0 +1,15 @@
+@de_strausberg|52.4|13.7|de|Strausberg
+Burghotel Lakeside|h|||Gielsdorfer Chaussee 6|15344||1ig|1hi|o
+Gasthof Strausberg Nord|h|3||Prötzeler Chaussee 8a|15344||1h2|1m0|o
+Gasthof Strausberg Nord Gästehaus|mh|3||Am Biotop 2|15344||1g5|1mi|o
+Gästehaus Strausberg|mh|||Kastanienallee 34B|15344||1et|1i4|o
+Hotel Annablick|h|||Ernst-Thälmann-Straße 82a|15344||143|17y|o
+Jenseits des Sees|mh|||Seepromenade 8|15344||1fh|1b9|o
+Landhaus am See|h|||Fichteplatz 1|15344||1cu|1do|o
+Pension zur alten Stadtmauer|mh||||||1ei|1fc|o
+Pilotenhotel "Fliegerhorst"|mh|||Flugplatzstraße F1 17|15344||1ft|1ob|o
+Zum Annatal|mh|||Ernst-Thälmann-Straße 57|15344||13u|17e|o
+Gästehaus 10|ap|||Sport- und Erholungspark 10|15344||13j|125|mo
+Gästehaus 11|ap|||Sport- und Erholungspark 11|15344||13n|125|mo
+Gästehaus 12|ap|||Sport- und Erholungspark 12|15344||13q|120|mo
+Gästehaus 13|ap|||Sport- und Erholungspark 13|15344||13u|121|mo

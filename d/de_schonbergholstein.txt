@@ -1,0 +1,27 @@
+@de_schonbergholstein|54.2|10.2|de|Schönberg (Holstein)
+Strandvilla Seelust|h||12|Promenade 8|24217||1mw|1on|o
+Anno 1779|h|||Holm 1|24217||1o5|1c2|o
+Beach Hotel California|h|||Deichweg 3|24217||1r2|1cn|o
+Eichenhof|mh|||Apfelgarten 10|24217||1hx|1cl|o
+Haus Felsenburg|h|||Zur Felsenburg 3|24217||1ml|1p0|o
+Hof Holm|h|||Holm 1|24217||1o7|1c2|o
+Jugendhof Schönberg|mh|||Linauweg 2|24217||1qt|1ba|o
+Naturfreundehaus Kalifornien|ah|||Deichweg 1|24217||1qx|1cq|o
+Ruser's Hotel|h|||Albert-Koch-Straße 4|24217||1hw|1c1|o
+Strandräuber|h|||Deichweg 4|24217||1r3|1ck|o
+Villa Tripaldi|h|||Knüll 2|24217||1hk|1bv|o
+Strandvilla 1|ap||3|Promenade 22|24217||1na|1nk|mo
+Strandvilla 2|ap||3|Promenade 22|24217||1na|1nl|mo
+Appartement touristique (nom non renseigné)|ap||||||1mw|145|mo
+Appartement touristique (nom non renseigné)|ap|||Deichweg 37|24217||1rl|19p|mo
+Caspar|ch||||||1ms|1oo|mo
+Chalet (nom non renseigné)|ch|||Stakendorfer Weg 6|24217||1hg|1f8|mo
+Chalet (nom non renseigné)|ch||||||1n1|19n|mo
+Ferienwohnung „Treibholz“|ap|||Promenade 17|24217||1n6|1o5|mo
+Haus der Winde|ch||||||1qu|1bz|mo
+Mommsen|ch|||Salzwiesenweg 6|24217||1l2|1i2|mo
+Onkel Willi|ch||||||1mq|1oo|mo
+Ostsee-Ferienpark-Holm|ap|||Osterwisch 2|24217||1px|1b3|mo
+Steppke|ch||||||1mr|1oo|mo
+Strandoase|ap||||||1o1|1ky|mo
+Ströper|ch||||||1mp|1oo|mo

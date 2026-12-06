@@ -1,0 +1,7 @@
+@de_hosbach|49.8|9.0|de|Hösbach
+Hotel Gerber|h|||Aschaffenburger Straße 12-14|63768||1jd|1rf|o
+Landhotel Klingerhof|h|3||Am Hügel 7|63768||1b4|1ru|o
+Schlosshotel Weyberhöfe|h||||||1kz|1vl|o
+Zum Engel|mh|||Schimborner Straße 15|63768||1uh|1nz|o
+Zum Ochsen|mh||||||1qv|1i9|o
+Wohnen im Landhausstil|ap|||Beim Schaffeld 4|63768||1ue|1t8|mo

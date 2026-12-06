@@ -1,0 +1,72 @@
+@de_ruhpolding|47.6|12.4|de|Ruhpolding
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+The Townhouse Ruhpolding|h||32|Hauptstraße 48|83324||194|1wc|o
+Blickner Alm|h||9|Bacherwinkl 10|83324||1a5|1jh|o
+Appartements am Taubensee|h|||11|83324||12a|222|o
+Boider-Hof|mh|||1|83324||12y|1z0|o
+Brandstätter Hof|mh||||||16h|1ut|o
+Ferienhaus Pointner|mh|||2a|83324||15k|1us|o
+Fischerwirt|h|||Rauschbergstraße 1|83324||16f|219|o
+Garni Hotel Haus Alpine|mh|||Brandstätter Straße 38|83324||17z|1vn|o
+Gasthof Neue Post|mh|||Bahnhofstraße 4|83324||191|1wy|o
+Gästehaus|mh|||Im Speck 7|83324||1bv|1xp|o
+Gästehaus|mh||||||1b9|1yq|o
+Gästehaus Menkenbauer|mh||||||16y|1z2|o
+Helds Vital Hotel|h|||Hauptstraße 70|83324||18j|1x7|o
+Hotel Alp Inn|h|||Niederfeldstraße 11|83324||19b|1xq|o
+Hotel Bellevue|h|||Von-Hertling-Straße 1a|83324||17r|1vk|o
+Hotel Garni Gästehaus Zeranka|h|||7|83324||1bp|1uc|o
+Hotel garni Alte Säge|h|||Miesenbacher Straße 8|83324||19t|1yv|o
+Hotel – Pension   Heidelberg|h|||Von-Brettreich-Weg 4|83324||18p|1vx|o
+Huber Hof|mh|3||Grashofstraße 19|83324||15x|20v|o
+Huberhof inkl. Chiemgaukarte|pe|||Grashofstraße 19|83324|||||1
+Landhotel Maiergschwendt|h|||1|83324||16x|1sa|o
+Parkhotel Ruhpolding|h|||Kurhausstraße 8|83324||18e|1w8|o
+Ruhpoldinger Hof|h|4||Hauptstraße 30|83324||19h|1w3|o
+Steinbach Hotel|h|||Maiergschwendter Straße 8,10a|83324||19s|1uk|o
+Traunbachhäusl|mh|||Schwimmbadstraße 29|||1bj|1vb|o
+Unternberghof|h||||||12z|1s3|o
+Weingarten|h|||1|83324||134|1u9|o
+Wohlfühlhotel Ortnerhof|h|||6|83324||13o|215|o
+Zeller-Hof|mh|||5|83324||15a|1uq|o
+Zum Hirschhaus|h||||||182|1vo|o
+aja Ruhpolding|h|||Zell 2|83324||172|21r||1
+Ferienwohnung Am Wundergraben|ap||3|Am Wundergraben 7|83324||1az|1uy|mo
+Ferienwohnungen Hollweger|ap||3|Gstatt 4|83324||15d|1ub|mo
+Am Wasen|ap||||||163|1xa|mo
+Appartement touristique (nom non renseigné)|ap||||||1a5|1va|mo
+Appartement touristique (nom non renseigné)|ap||||||195|1sx|mo
+Appartement touristique (nom non renseigné)|ap||||||17g|1qn|mo
+Appartement touristique (nom non renseigné)|ap|||Am Wundergraben 20|83324||1ak|1v4|mo
+Appartement touristique (nom non renseigné)|ap|||12a|83324||1cf|1ue|mo
+Baumgartner|ap||||||18t|1yc|mo
+Birnbacher|ap||||||16b|1xg|mo
+Carina|ap||||||1ap|1wi|mo
+Chalets & Apartments Beim Waicher|ch|||Waich 10|83324||10j|20i|mo
+Dammerer Hof|ap|||6|83324||18x|1st|mo
+Dandl Hof|ap|||1|83324||197|1t2|mo
+FeWo Am Hadermarkt|ap|||2|83324||18t|1zh|mo
+FeWo Beim Wiesenhansen|ap|||7|83324||1ap|1w5|mo
+FeWo Hallweger|ap||||||18e|1yw|mo
+FeWo Reiter|ap||||||18d|1yz|mo
+Ferienwohnung Ferstl|ap|||Eisenberg 3|83324||13p|1sa|mo
+Ferienwohnung Grabenhäusl|ap|||5|83324||186|1py|mo
+Ferienwohnung Hocheder|ap|||38|83324||16o|233|mo
+Ferienwohnung am Dorfbrunnen|ap|||Hauptstraße 34|83324||19d|1w5|mo
+Ferienwohnungen "Am Zellerberg"|ap|||Am Zellerberg 10|||17m|226|mo
+Ferienwohnungen Plenk|ap||||||181|1zx|mo
+Ferienwohnungen am Schloss|ap|||Schloßstraße 3|83324||19s|1w3|mo
+Ferienwohung Langrehr|ap|||Wiesenstraße 35|83324||1as|1wk|mo
+Gastager Hof|ap|||Seehauser Straße 60|83324||13r|1z5|mo
+Gästehaus Berger|ap|||Zeller Straße 17|83324||18l|1yg|mo
+Gästehaus Wolfgang|ap|||Brandstätter Straße 13|83324||18i|1w3|mo
+Haus Jäger|ap||||||164|1xl|mo
+Haus Kecht|ap|||7|83324||18v|1sm|mo
+Haus Sonnleit'n|ap||||||1aj|1vc|mo
+Haus Waidmannsruh|ap|||Zeller Straße 11|83324||18k|1y6|mo
+Maiergschwendter Hof|ap|||2|83324||16q|1s7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||156|1ys|mo
+Obersteinberg Hof|ap|||1|83324||18l|1qz|mo
+Posthof|ap||||||19k|1w1|mo
+Rosengarten|ap||||||180|1w5|mo
+Steinberger Hof|ap|||2|83324||18f|1r0|mo

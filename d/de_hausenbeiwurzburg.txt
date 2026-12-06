@@ -1,0 +1,4 @@
+@de_hausenbeiwurzburg|49.7|9.9|de|Hausen bei Würzburg
+Am Wiesenweg|h|||Am Wiesenweg 9|97262||1mt|sf|o
+Gasthof Bötsch "Zum Goldenen Hirschen"|h||||||1a6|145|o
+Riedener Wald Ost|mo||||97262||1vq|xm|o

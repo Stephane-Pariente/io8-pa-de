@@ -1,0 +1,5 @@
+@de_oberscheinfeld|49.6|10.3|de|Oberscheinfeld
+Gerhard-Löffler Freizeitheim|mh|||Herper Straße 1|91483||z6|v1|o
+Appartement touristique (nom non renseigné)|ap|||1|91483||yo|sl|mo
+Ferienhaus Ziegelmühle|ch|||Ziegelmühle 1|91483||st|11u|mo
+Refugium 1744 Ferienwohnungen|ch|||Langgasse 5|||uo|10r|mo

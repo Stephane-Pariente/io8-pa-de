@@ -1,0 +1,19 @@
+@de_grainet|47.5|12.9|de|Grainet
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienwohnung Christa Grabmeier|mh||3|Hobelsberg 20|94143||9z1|5wz|o
+Bergdorf Hüttenhof - Luxus-Chalets|h|||Hobelsberg 23|94143|||||1
+Hüttenhof ****S - Wellnesshotel|h|||Hobelsberg 23|94143|||||1
+Pension Koller - Familie Agnes & Johann Koller|pe|||Obere Hauptstraße 3|94143|||||1
+Wander- & Wellness Hotel Hüttenhof|h|||23|94143||9zi|5x9|o
+Ferienwohnung Grabmeier|ap|||Hobelsberg 20|94143||||m|1
+Ferienwohnung Grainet - Unterseilberg|ap|||Unterseilberg 6|94143||||m|1
+Ferienwohnung Karl|ap|||Unterseilberg 32|94143||||m|1
+Ferienwohnung Lenz|ap|||Unterseilberg 22|94143||||m|1
+Ferienwohnung Neiß|ap|||Dorfstraße 14|94143||||m|1
+Ferienwohnung Stadler|ap|||Exenbach 16|94143||a6k|5e3|m|1
+Ferienwohnungen Kurz|ap|||Vorderfreundorfer Straße 7|94143||14c|1cg|m|1
+Forsthaus Hubertus|x|||Gschwendet 15|94143||||m|1
+Glaserhof|ap|||Unterseilberg 4|94143||||m|1
+Gästehaus Wurm|ap|||Untere Hauptstraße 13|94143||||m|1
+Göttlhof|ap|||Unterseilberg 21|94143||||m|1
+Stoahauer-Hof|ap|||Kienzlberg 7|94143||||m|1

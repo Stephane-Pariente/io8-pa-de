@@ -1,0 +1,14 @@
+@de_grodubrau|51.1|14.3|de|Großdubrau
+Adolfshütte|mh|||Adolfshütter Straße 64|02694||1ao|13t|o
+Ferienhaus Klee|h|||Wiesengrund 4|02694||1d5|1os|o
+Kastanienhof|mh|||Ernst-Thälmann-Straße 5|02694||16z|197|o
+Schusters Lindenhof|mh|||Jeschützer Straße 34|02694||112|15s|o
+Zur alten Böttgerei|mh|||Jeschützer Straße 20|02694||10x|15s|o
+Chalet (nom non renseigné)|ch|||Am Bahndamm 13|02694||1a6|1hs|mo
+Chalet (nom non renseigné)|ch|||Malschwitzer Straße 6|02694||179|1sa|mo
+Chalet (nom non renseigné)|ch||||||1ad|160|mo
+Ferienhof|ch|||Kastanienallee 21|02694||1h5|1jg|mo
+Ferienwohnung Sonnenhut|ap|||Am Flugplatz 12|02694||1db|1nf|mo
+Ferienwohnungen im Spreehof Göbeln|ap|||Am Spreewehr 14|02694||1fg|1qj|mo
+Heides Bauernstübel|ap|||Lindenstraße 12|02694||1de|1ta|mo
+Maison d'hôtes (nom non renseigné)|mh||||||19f|1qm|mo

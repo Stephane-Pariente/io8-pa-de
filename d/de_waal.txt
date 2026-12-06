@@ -1,0 +1,4 @@
+@de_waal|47.8|10.6|de|Waal
+Gasthaus zur Post|h||13|Ritter-von-Herkomer-Straße 40|86875||1ig|1cz|o
+Deutsches Haus|mh|||Ritter-von-Herkomer-Straße 31|86875||1ie|1d9|o
+Gasthaus zum Adler|h|||Singoldstraße 4|||1i9|1ct|o

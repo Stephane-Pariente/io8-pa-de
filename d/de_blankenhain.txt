@@ -1,0 +1,8 @@
+@de_blankenhain|50.7|11.2|de|Blankenhain
+Parkhotel|mh||11|Marktstraße 6|99444||197|130|o
+Pension|h||||||12y|1k7|o
+Pension Idyll|mh|||Teichstraße 20|99444||193|13i|o
+Pension Zum Kesselberg|mh|||Kesselstraße 6|99444||12k|1ob|o
+Spa & GolfResort Weimarer Land|h|||Lindenallee 1|99444||1co|13m|o
+Zur Holzbergschenke|mh|||Am Holzberg 7|99444||1ef|1kf|o
+Ferienwohnung Juretzko|ap|||Siedlung 5|99444||1ar|12u|mo

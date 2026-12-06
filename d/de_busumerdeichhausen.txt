@@ -1,0 +1,10 @@
+@de_busumerdeichhausen|54.0|8.7|de|Büsumer Deichhausen
+Landhaus Dykhusen|h|||To Wurth 1|25761||11u|1g0|o
+Appartments Morgensünn|ap|||To Wurth 4|25761||11p|1g2|mo
+Die Deichbude|ap|||Büsumer Straße 2|25761||11r|1f4|mo
+Ferienhaus Herz|ch|||Achtern Diek 17|||11j|1gb|mo
+Ferienwohnungen Schwalbennest|ap|||Wasserholm 17|25761||11x|1gl|mo
+Haus To Wurth|ap|||To Wurth 7a|25761||11r|1ge|mo
+Hus Süderwarft|ap|||Süderwarft 8|25761||11e|1hd|mo
+Hus op de Wurth|ap|||Schulsteig 1|25761||11h|1h2|mo
+Seeschlößchen|ap|||Achtern Diek 35|25761||11d|1h1|mo

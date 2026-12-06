@@ -1,0 +1,29 @@
+@de_rohaupten|47.5|10.5|de|Roßhaupten
+Forggenhof - Freizeithaus|mh||28|Ussenburg 73|87672||120|1ky|o
+Beim Lipp|h|||Hauptstraße 15|87672||16j|1on|o
+Berghof Kinker|mh|||77|87672||11v|1mr|o
+Gästehaus Böck|mh|||Seeger Straße 42|87672||160|1mc|o
+Hotel Kaufmann|h|||Füssener Straße 44|87672||15a|1qw|o
+Landhotel Haflingerhof|h|||1|87672||17p|1b6|o
+Ristorante - Pizzeria - Pension Taormina|h|||Füssener Straße 6|87672||164|1oy|o
+Allgäu Ferienhaus Strobel|ap|||Füssener Straße 32|87672||15m|1q4|mo
+Alpenland-Ferienwohnung|ap||||||163|1m8|mo
+Bauernhof Hummel|ap||||||180|1mh|mo
+Berghof Eberle|ap||||||13c|1hw|mo
+Ferienhaus Christian Mair|ap||||||174|1si|mo
+Ferienhaus Walk|ap|||Weberweg 9|87672||17c|1p5|mo
+Ferienhof Bayrhof|ap||||||1bg|1rq|mo
+Ferienhof Greis|ap||||||18v|1q5|mo
+Ferienhof Kink|ap||||||18g|20j|mo
+Ferienhof Krißmer|ap||||||1do|1uq|mo
+Ferienhof Schwarzenbach|ap||||||165|1ni|mo
+Ferienwohnung Alpina|ap|||Gampelweg 4|87672||15y|1p6|mo
+Ferienwohnung Pauly|ap||||||15u|1pd|mo
+Ferienwohnungen am Kurpark|ap|||Am Kurpark 7|87672||15h|1o4|mo
+Greinwaldhof|ap||||||120|1kl|mo
+Haus Bergkristall|ap|||Am Kurpark 18|87672||15a|1o5|mo
+Haus Citris|ap|||Am Kurpark 20|87672||159|1o8|mo
+Haus Dolomit|ap|||Am Kurpark 21|87672||158|1oc|mo
+Maison d'hôtes (nom non renseigné)|mh|||Seeger Straße 23|87672||160|1ni|mo
+Villa Diamant|ap|||Am Kurpark 16|87672||15b|1o1|mo
+Villa im Wald|ap|||Füssener Straße 60|87672||14g|1qw|mo

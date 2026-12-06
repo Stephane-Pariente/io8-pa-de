@@ -1,0 +1,10 @@
+@de_reinbek|53.4|10.1|de|Reinbek
+Kleiner Rasthof|mh|||Dorfstraße 36|21465||10c|164|o
+Niemann's Gasthof|h|||5|21465||100|1dl|o
+Pension Fenster zum Rosenplatz|mh|||Am Rosenplatz 9|21465||v6|15v|o
+Pension Haidhus|mh|||Möllner Landstraße 10-12|21465||16b|15o|o
+Pension Haidhus, Neubau|mh||||||166|15o|o
+Sachsenwald Hotel Reinbek|h|4||Hamburger Straße 4-8|21465||ut|15t|o
+Waldhaus Reinbek|h|||Loddenallee 2|21465||u0|125|o
+Zum Bornbruch|h||||||v9|1gj|o
+Motel (nom non renseigné)|mo||||||10f|165|mo

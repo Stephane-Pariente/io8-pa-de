@@ -1,0 +1,10 @@
+@de_johstadt|50.4|12.9|de|Jöhstadt
+Drei Kronen|mh||||||v1|1i2|o
+Gästehaus Altes Brauhaus|mh|||Turnhallenberg 2|09477||172|20s|o
+Hotel & Restaurant Heilbrunnen|h|||Jöhstädter Straße 17|09477||115|1it|o
+JH Raummühle Grumbach|ah|||Jöhstädter Straße 19|09477||ze|1j4|o
+Naturherberge Schmalzgrube|ah|||Am Hammerwerk 6|09477||yl|1t0|o
+Schlösselmühle|mh||||||wr|1kl|o
+Schullandheim|ah|||Annaberger Straße 228|09477||ya|1co|o
+Schützenhof Preßnitztal|mh|||Talstraße 2|09477||1b6|1wb|o
+Kleines Haus am Wald|ch|||Schulberg 9|09477||106|1sk|mo

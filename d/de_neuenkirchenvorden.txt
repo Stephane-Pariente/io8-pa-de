@@ -1,0 +1,8 @@
+@de_neuenkirchenvorden|52.3|7.9|de|Neuenkirchen-Vörden
+Fehrenkamp|h|||Fehrenkamp 1|49434||1iz|1bu|o
+Hotel Kruse zum Hollotal|h|||Am Hollo 20|49434||1p7|1gv|o
+Pension Dalinghaus|mh|||Osnabrücker Straße 9|||1dq|1in|o
+Wahlde|h|||4|49434||1m5|1kr|o
+Zum Schwazen Roß|h|||Holdorfer Straße 3|49434||1n5|1at|o
+Blockhaus|ch||||||1mr|1qt|mo
+Chalet|ch||||||1mv|1qu|mo

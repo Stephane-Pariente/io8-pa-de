@@ -1,0 +1,8 @@
+@de_brake|53.2|8.3|de|Brake
+Ambiente|h|||Hinrich-Schnitger-Straße 6|26919||yb|1fm|o
+Fischer Café - Landhotel|h|||Am Stadion 4 - 6|26919||107|18a|o
+Harrier Hof|h|||Harrier Straße 12|26919||xe|1f2|o
+WeserPension|h|||Kirchenstraße 90|26919||wh|1ee|o
+Wiechmanns Weserhotel|h|||Mitteldeichstraße 51|26919||z7|1fp|o
+Zum Harrierschart|mh|||Harrier Straße 7|26919||xb|1f7|o
+Zum König von Griechenland|h||||||13j|xt|o

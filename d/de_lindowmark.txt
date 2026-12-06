@@ -1,0 +1,7 @@
+@de_lindowmark|52.8|12.8|de|Lindow (Mark)
+Pension Kantorhaus|mh||5|Mittelstraße 34|16835||1ay|1fi|o
+Hotel Krone|h|2||Straße des Friedens 11|16835||1b6|1fy|o
+Hotel am Wutzsee|h|||Straße des Friedens 33|16835||1bu|1gc|o
+Klosterblick|h||||||1bi|1gz|o
+Ratskeller|h||||||1bg|1ga|o
+Schönberger Jagdschlößchen|ch|||Schönberger Dorfstraße 68|16835||124|18x|mo

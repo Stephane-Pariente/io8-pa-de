@@ -1,0 +1,5 @@
+@de_kluis|54.3|13.1|de|Kluis
+Hof Kranichstein|h|||Silenz 9|18569||1fn|1ib|o
+Kranichblick|mh|||Dorfstraße 13|18569||1af|1j0|o
+,der Holzschuh,|ap|||Pansevitz 4|18569||16v|1mm|mo
+Ferienhaus Eichenkaten|ch|||8|18569||16e|1mu|mo

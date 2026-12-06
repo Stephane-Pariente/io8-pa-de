@@ -1,0 +1,50 @@
+@de_marienberg|50.4|13.0|de|Marienberg
+Waldeck|mh||6|Ratsseite-Rathausstraße 36|09496||1vn|1mx|o
+Gasthaus Rübenau|mh||5|Einsiedler Straße 38|09496||1hy|2de|o
+Berghotel Drei-Brüder-Höhe|h|||Drei-Brüder-Höhe 1|09496||1zb|yg|o
+Bergschänke|mh|||Bergweg 3|09496||1il|2bh|o
+Feriendorf Schwarzwassertal|ah|||Amtsseite-Hinterer Grund 17b|09496||1vk|1sx|o
+Ferienhaus Familie Werner Wappler|ah||||||1wj|1zf|o
+Ferienhaus Reinsch, Beate|ah||||||1zm|1tv|o
+Friesenhof Herrmann|mh|||Sorgauer Dorfstraße 19|09496||261|1ww|o
+Frühstückspension|mh|||Satzunger Hauptstraße 67|09496||z6|1id|o
+Gasthof & Pension Erbgericht|mh|||Satzunger Hauptstraße 85|09496||z8|1hh|o
+Gaststätte "Schwarzwassertal"|mh|||Am Schwarzwasser 6|09496||1i2|1xn|o
+Hirtsteinbaude|mh|||Am Hirtstein 3|09496||11r|1hn|o
+Hirtsteinbungalow|mh|||Am Hirtstein 4|09496||11m|1ho|o
+Hotel und Gaststätte "Landhotel Seifert"|h|||Schützenstraße 44|09496||1yn|1oy|o
+Hotel und Gaststätte Schwarzbeerschänke|h|||Amtsseite-Hinterer Grund 2|09496||1vs|1t4|o
+Hotel und Restaurant Zum Schwarzen Bären|h|||Am Marktplatz 78|09496||1zs|1sb|o
+Lenes Gasthof|mh|||Äußere Wolkensteiner Straße 25|09496||1xk|15s|o
+Pension Am Goldkindstein|mo|||Am Goldkindstein 12|09496||1wx|1an|o
+Pension Bergblick|mh|||Amtsseite-Bergstraße 50a|09496||1s8|1n7|o
+Pension Merkel|mh|||Amtsseite-Brettmühlenstraße 3|09496||1r3|1lk|o
+Pension Reitzenhain|mh||||||18k|1ow|o
+Pension Silbererz|mh|||Am Kuhweg 7|09496||1zu|1kn|o
+Pferdehof "Zur Annahöhe"|ah|||Vorwerk 209|||22s|1ua|o
+Rätzens Brettmühle|mh|||Brettmühlenweg 8|09496||1on|1i2|o
+Weiberwirtschaft|mh|||Ratsseite-Dorfstraße 34|09496||1vy|1n1|o
+Weißes Roß|h|||Annaberger Straße 12|09496||1x6|18w|o
+Feriendomizil Erzgebirge|ch||4|Mitteldorfstraße 20|09496||1fr|1vo|mo
+Am Hengstfelsen|ap|||Olbernhauer Straße 50|09496||1j5|2g3|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Hüttstattweg 5|09496||1u1|1x6|mo
+Baldauf|ap|||Kriegwaldweg 3|09496||1i6|26z|mo
+Chalet (nom non renseigné)|ch|||Zöblitzer Straße 6|09496||1jc|2c8|mo
+Chalet (nom non renseigné)|ch|||Amtsseite-Bergstraße 41|09496||1sl|1o0|mo
+Christliches Freizeitzentrum Hüttstattmühle|ch|||Hüttstattweg 7|09496||1te|1xg|mo
+Ferienhaus "Am Wolfstein"|ch||||||1tn|21r|mo
+Ferienhaus Huthaus "Roter Mann"|ch|||Amtsseite-Hinterer Grund 8|09496||1v1|1tx|mo
+Ferienhaus Köhler|ch|||Bahnhofstraße 4a|09496||1zv|1s1|mo
+Ferienhaus Rosemarie|ap|||Olbernhauer Straße 68|09496||1lj|2i5|mo
+Ferienhaus Seifert, Wolfgang|ch||||||20j|1rz|mo
+Ferienhäuser "Waldhorn" und "Sonne"|ch||||||1th|22i|mo
+Ferienwohnung Haustein|ap|||Satzunger Birkenweg 10|09496||yq|1jc|mo
+Ferienwohnung Reinsch|ap|||Heideweg 4|09496||1zr|20t|mo
+Ferienwohnung Sophie|ap|||Amtsstraße 9|09496||1xx|18q|mo
+Ferienwohnung Steinert|ap|||Sorgauer Straße 22|09496||20d|1up|mo
+Ferienwohnungen Barthmann|ap|||Gerbergasse 141|||1zi|1to|mo
+Ferienwohnungen Reinsch|ap|||Angergasse 182|09496||1zn|1tx|mo
+Freier|ch|||Neunhäuserweg 13|09496||1k3|2ad|mo
+Hofmann|ap|||Niederdorf 64|09496||25i|1gy|mo
+Landurlaub|ap|||Kuhbergweg 10|09496||1il|2cw|mo
+Lindenhäuschen|ap|||Bergstraße 14|||1y7|19t|mo

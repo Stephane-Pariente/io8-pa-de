@@ -1,0 +1,4 @@
+@de_urbach|50.4|7.4|de|Urbach
+Jugendheim Silvanus|ah|||Hauptstraße 41|56317||19o|1ev|o
+Waldhotel Kalkhütte|h|||Heideweg 1|99765||8ki|r1u|o
+Maison d'hôtes (nom non renseigné)|mh|||Hauptstraße 26|56317||19d|1ft|mo

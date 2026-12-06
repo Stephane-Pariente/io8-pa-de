@@ -1,0 +1,6 @@
+@de_lehesten|50.3|11.3|de|Lehesten
+Gästehaus|mh||||||19f|12c|o
+Hotel "Remise"|h|||Staatsbruch 1|07349||196|129|o
+Hotel "Zur Kaue"|h|||Staatsbruch 1|07349||198|12e|o
+Rennsteig- und Bürgerhaus|mh|||Brennersgrün 55|07349||126|1b6|o
+Sentiero|mh|||Brennersgrün 4|07349||120|1b7|o

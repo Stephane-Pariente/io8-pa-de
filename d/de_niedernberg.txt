@@ -1,0 +1,6 @@
+@de_niedernberg|49.8|8.9|de|Niedernberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Boardinghouse Niedernberg|h||||||vm|1ru|o
+Kern Hotel Garni|h||||||xp|1ce|o
+Seehotel|h|||Leerweg|63843||sd|1u4|o
+Seehotel Niedernberg|h|4||Leerweg|63843|||||1

@@ -1,0 +1,4 @@
+@de_gottmadingen|47.6|8.6|de|Gottmadingen
+Hotel/Bistro Heilsberg|h|||Heilsbergweg 2|78244||12l|1dp|o
+Hotel/Gasthaus Kranz|h|||Hauptstraße 37|78244||11j|1co|o
+Sonne|h|||Hauptstraße 59-61|78244||119|1de|o

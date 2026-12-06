@@ -1,0 +1,20 @@
+@de_ebermannstadt|49.6|11.0|de|Ebermannstadt
+Gasthof Wolf|mh||6|21|91320||1dj|27y|o
+Bettenhaus Resengörg|h||||||1dw|1g0|o
+FeWo Agnes Herlitz***|mh|||Hauptstraße 33|91320||1e8|1gb|o
+Gästehaus Schwanen|h||||||1f2|1du|o
+Haus Rühl|mh|||Wehräcker 5|91320||1c6|181|o
+Hotel Gasthof Resengörg|h|||Hauptstraße 36|91320||1dy|1fw|o
+Hotel Resengörg|h|||Zum Breitenbach 12|91320||1ee|1ft|o
+Jugendhaus Burg Feuerstein|ah|||2|91320||1fi|194|o
+Pfadfinderhaus Lindersberg|ah||||||1jb|18c|o
+Schwanenbräu|h|||Am Marktplatz 2|91320||1dz|1fy|o
+Sonne 29|h|||Hauptstraße 29|91320||1e1|1ft|o
+ehem. Landgasthof Bieger|h|||Rothenbühl 3|91320||1h0|1l7|o
+Appartement touristique (nom non renseigné)|ap|||Sollerin 14|91320||1fs|1g6|mo
+Ferienhof Stephanus|ap|||Stephanusstraße 3|91320||1ar|20u|mo
+Ferienwohnung "An der Wiesent"|ap|||Zum Breitenbach 7|91320||1e9|1fp|mo
+Ferienwohnung Dormann|ap|||Windischgaillenreuth 71|91320||1cj|24j|mo
+Ferienwohnung Haus Ronja|ap|||Königsberger Straße|91320||1cg|1c1|mo
+Villa Franconia|ap|||Milchhofstraße 23|91320||1d4|1c6|mo
+schnuggeliges Ferienhaus|ap|||4|91320||1cr|24o|mo

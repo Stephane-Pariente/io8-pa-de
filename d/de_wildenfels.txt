@@ -1,0 +1,4 @@
+@de_wildenfels|50.5|12.4|de|Wildenfels
+Lok Hotel V 180|h|||Bahnstraße 2|08134||16m|19u|o
+Pension Heindel|mh||||||19y|1lt|o
+Hôtel (nom non renseigné)|h|||Muldenweg 9|08134||16u|1c9|mo

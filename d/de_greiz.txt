@@ -1,0 +1,11 @@
+@de_greiz|50.5|12.0|de|Greiz
+Am Wald|h|||Untergrochlitzer Straße 8|07973||15w|1c0|o
+Bauchs Gut|mh||||||14l|1oj|o
+Gasthaus & Pension "Zur Wildsau"|mh|||Amselstieg 12|07973||13y|1hj|o
+Gästehaus Schlossblick|mh|||Am Markt 9|07973||17p|1jr|o
+Hotel Friedensbrücke|h|||Carolinenstraße 1|07973||171|1j0|o
+Pension Wolf|mh|||Silberloch 5|07973||191|18g|o
+Ratskeller|mh|||Am Anger 14|07973||v9|11o|o
+Schlossberghotel|h|||Marienstraße 1-5|07973||17v|1iz|o
+Töpferhof|mh|||Buckestraße 2|07973||138|15l|o
+Ferienwohnung Prüfer|ap|||Birkenacker 2b|07973||15b|1ow|mo

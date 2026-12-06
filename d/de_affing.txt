@@ -1,0 +1,7 @@
+@de_affing|48.3|10.8|de|Affing
+Beim Stazer|mh|||Derchinger Straße 1|86444||12n|14g|o
+Gasthof zum Bachwirt|h|||Aichacher Straße 2|86444||17l|1kv|o
+Gästehaus Winter|mh|||Affinger Straße 29|86444||190|19f|o
+Hotel Ludwigshof am See|h||||||10k|ye|o
+Appartement touristique (nom non renseigné)|ap||||||127|101|mo
+Chalet (nom non renseigné)|ch||||||11t|zo|mo

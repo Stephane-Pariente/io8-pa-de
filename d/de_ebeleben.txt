@@ -1,0 +1,4 @@
+@de_ebeleben|51.1|10.6|de|Ebeleben
+Pension Linsel|mh|||Mühlhäuser Straße 6|||1ek|zz|o
+Thüringer Hof|h|||Wilhelm-Klemm-Straße 35|99713||1eq|115|o
+Thüringer Landhaus|mh||||||11k|10w|o

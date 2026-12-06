@@ -1,0 +1,28 @@
+@de_altotting|48.1|12.5|de|Altötting
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Altstadthotel Schex|h|||Kapuzinerstraße 11|84503||zi|1cv|o
+Altöttinger Hof|h|||Mühldorfer Straße 1|84503||z2|1ck|o
+Caritas St. Elisabeth|h|||Raitenharter Straße 18|84503||zv|1ba|o
+Franziskushaus|mh|||Neuöttinger Straße 53|84503||10t|1ej|o
+Gasthof Zwölf Apostel|h|||Kapuzinerstraße 3|84503||zc|1cn|o
+Gockerlwirt|h|||Tillyplatz 3-5|84503||yt|1d5|o
+Graminger Weissbräu|mh|||79|84503||uu|1ad|o
+Hotel Bavaria Lifestyle|h|||Schlotthamer Straße 3|84503||yg|1dc|o
+Hotel Münchner Hof|h|||Kapellplatz 12|84503|||||1
+Hotel Münchner Hof Altötting|h|||Kapellplatz 12|84503|||||1
+Hotel Plankl|h|4||Schlotthamerstraße 4|84503||yg|1d8||1
+Jugendübernachtungshaus St.Magdalena|ah|||Kreszentiaheimstraße 11|84503||yw|1dj|o
+König Ludwig|h|||Schlotthamer Straße 6|84503||yd|1d9|o
+Mühldorfer Hof|h|||Mühldorfer Straße 11|84503||z3|1cb|o
+Reiterhof|mh||||||z6|v6|o
+Scharnagl|h|||Neuöttinger Straße 2|84503||z6|1dc|o
+Stadthaus Valentin|h|||Marienstraße 1|84503||yt|1cq|o
+Zur Post|h|4||Kapellplatz 2|84503||z6|1d9|o
+Werners Ponyhof|ap||4|20|84503||13t|yc|mo
+Caritashaus "St. Elisabeth"|x|||Raitenharter Str. 18|84503||||m|1
+Ferienhaus Poolbar|ch|||23|84503||13y|ya|mo
+Ferienwohnung Schuster|x|||Kreszentiaheimstr. 24a|84503||||m|1
+Haus Moser|x|||Pater-Josef-Anton-Str. 6|84503||||m|1
+Stadel-Hof Altötting|x|||Stadel 58|84503||||m|1
+Werners -Ponyhof - Urlaubs UG|ch|||Oberholzhausen 20|84503||13r|y7|mo
+Wohnmobil-Stellplätze Altötting|cp|||Vinzenz-von-Paul-Str. 1|84503||||m|1

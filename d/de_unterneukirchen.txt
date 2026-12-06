@@ -1,0 +1,7 @@
+@de_unterneukirchen|48.0|12.5|de|Unterneukirchen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Traumschmiede|h|||Tüßlinger Straße 2|||1a0|ww|o
+Raspl’s Hotel Traumschmiede|h|||Tüßlinger Straße 1|84579|||||1
+Fürtnerhof|x|||Fürtner 1|84579||1e9|ud|m|1
+Holzwies Chalets|cp|||Holzwies 2|84579||||m|1
+Sonne in Gasteig|x|||Kieferinger Straße 1|84579||||m|1

@@ -1,0 +1,14 @@
+@de_aspach|48.8|9.2|de|Aspach
+Erlebnishotel Sonnenhof|h|||Sonnenhof 1|71546||1hx|17u|o
+Gasthof Traube|mh||||||1a5|1jn|o
+Höhengasthof Sinzenburg|mh|||Sinzenburg 17|71546||1je|14q|o
+Landhaus am Sonnenhof|h|||Sonnenhof 5|||1if|17j|o
+Lodge Montana|h||||||1hz|17n|o
+Chalet (nom non renseigné)|ch|||Am Dörfle 11|71546||1il|17q|mo
+Ferienwohnung Beerwart|ap|||August-Lämmle-Straße 19|71546||1g2|1lm|mo
+Ferienwohnung Biermann|ap|||Kirchstraße 20|71546||1h8|193|mo
+Ferienwohnung Richter|ap|||Lembergerstraße 39|71546||1hr|1it|mo
+Ferienwohnung Scheib|ap|||Im Brühle 4|71546||1a5|1ja|mo
+Ferienwohnung Schäffler|ap|||Fasanenweg 5|71546||1fw|1kx|mo
+Ferienwohnung Stark|ap|||Lembergerstraße 35|71546||1ho|1iv|mo
+Ferienwohnung Wurst|ap|||Bergstraße 6/1|71546||1nj|1b7|mo

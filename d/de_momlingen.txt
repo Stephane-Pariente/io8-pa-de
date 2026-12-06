@@ -1,0 +1,9 @@
+@de_momlingen|49.7|8.9|de|Mömlingen
+Ferienwohnung "Altes Kino"|ap|||Pflaumheimer Gässchen 1|63853||17y|1e8|mo
+Ferienwohnung "Im Paradies"|ap||||||19h|1e1|mo
+Ferienwohnung Odenwaldblick|ap|||Sudetenstraße 20|63853||161|1fb|mo
+Ferienwohnung Specht|ap|||Hauptstraße 91|63853||18p|1e5|mo
+Gästehaus Königswald|ap|||Königswaldstraße 6|63853||172|1ge|mo
+Gästehaus Natterer|ap|||Bergstraße 24|63853||17r|1cx|mo
+Haus Ellbogen|ap|||Am Ellbogen 15|63853||18t|1fz|mo
+Im Paradieschen|ap||||||18v|1eo|mo

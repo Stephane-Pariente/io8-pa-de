@@ -1,0 +1,50 @@
+@de_pottenstein|49.6|11.2|de|Pottenstein
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Jugendherberge Pottenstein|ah||38|Jugendherbergsstraße 20|||1dl|1jh|o
+Landhotel Bauernschmitt|h|3|28|St.-Johannes-Straße 25|91278||13t|1jy|o
+Pottensteiner Stuben|h||12|Hauptstraße 44|91278||1bj|1ml|o
+Goldene Krone|mh||7||||1bl|1m3|o
+Gasthof Mager|mh||3||||1bi|1lv|o
+Bruckmayers Gästehaus|mh||||||1bf|1le|o
+Ferienhaus "Wüst-Ritter"|mh|||Mariental 29|91278||1cp|1n8|o
+Forellenhof|mh|||Am Kurzentrum 3|91278||1bs|1l1|o
+Gasthaus Pension Persau|mh|||Püttlach 24|91278||1kf|22z|o
+Gasthaus-Pension Haberberger|mh||||||1c3|1n7|o
+Griechisches Restaurant JAMAS|mh|||Schüttersmühle 4|91278||15o|1ra|o
+Gästehaus Berner-Hof|mh|||Prüllsbirkig 1|91278||1ds|1w2|o
+Gästehaus Poßer|mh|||Alter Burgweg 2|91278||1bl|1mx|o
+Haus Sophia|mh|||Mariental 25|91278||1cn|1n3|o
+Hotel Schwan|h|||Am Kurzentrum 6|91278||1br|1lc|o
+Hotel Steigmühle|mh|||Franz-Wittmann-Gasse 24|91278||1bt|1li|o
+Landgasthaus Schatz'n Hof|mh|||Haselbrunn 9|91278||1g1|1pe|o
+Natur-Aktiv-Hof Thiem|mh|||Haselbrunn 8|91278||1g4|1pn|o
+Pension Erika Wolf|mh|||Kohlsteiner Straße 16-18|91278||1fx|173|o
+Pension Mariental|mh|||Mariental 21|91278||1ch|1n1|o
+Pension Schmidt|mh|||Am Haag 16|91278||14i|1l4|o
+Pension Zur Fränkischen Schweiz|mh||||||1f8|18g|o
+Püttlachtal|mh|||Am Lindsbach 1|91278||1fb|18h|o
+Schullandheim|ah|||Finkenleite 1|91278||19z|1nl|o
+Zur Jägerlust|mh|||Stieglitzenhöhe 9|91278||13n|1jl|o
+Minderleins Apart|ap||9|Franz-Wittmann-Gasse 30|91278||1bw|1m0|mo
+Pottenstein Burgblick Appartments|ap||3|Teubnerstraße 4|91278||1c9|1l0|mo
+Appartement touristique (nom non renseigné)|ap||||||1f5|1ul|mo
+Die Intensivstation|ch|||Im Tal 20|91278||1fc|17w|mo
+Ferienhaus Brütting|ch|||12|91278||15e|1k9|mo
+Ferienwohnung "Wast'l-Hof"|ap||||||166|1kf|mo
+Ferienwohnung Eckert|ap|||Jugendherbergsstraße 25|91278||1da|1jw|mo
+Ferienwohnung Grellner|ap|||Püttlach 51|91278||1jt|22s|mo
+Ferienwohnung Haus Goldfuß|ap|||Haselbrunn 12|91278||1fz|1ow|mo
+Ferienwohnung Herzing|ap|||3|91278||1jj|1dv|mo
+Ferienwohnung Schmitt|ap|||Püttlach 7|91278||1kt|238|mo
+Ferienwohnungen "Hummelshof"|ap|||19|91278||15u|1k3|mo
+Ferienwohnungen Bauernhof Böhmer|ap|||Haselbrunn 2|91278||1fo|1ou|mo
+Ferienwohnungen Forsterhof|ap||||||1fs|1oz|mo
+Ferienwohnungen Gmelch|ap||||||167|1jz|mo
+Ferienwohnungen Macht|ap||||||12q|1pt|mo
+Ferienwohnungen Müller|ap|||8|91278||u4|1bw|mo
+Fewo Wölfel|ap||||||13m|1cb|mo
+Fewos Endreß|ap||||||1bq|1ms|mo
+Fewos Gerda Popp|ap||||||1cf|1mf|mo
+Hüttendorf Fränkische Schweiz|x|||Püttlach 13|91278||1k9|232|m|1
+Landurlaub Neuner|ch||||||161|1jx|mo
+Urlaubshof Rodler|ch|||4|91278||15y|1k2|mo

@@ -1,0 +1,5 @@
+@de_lauchheim|48.7|10.1|de|Lauchheim
+Business Homes|mh|||Härtsfeldstraße 31|73466||18p|yl|o
+Landgasthof Sonne|mh|||Kapellenweg 8|73466||1ew|1hh|o
+Roter Ochsen|h|||Hauptstraße 24|73466||1bq|14i|o
+Walter|h||||||1jd|16m|o

@@ -1,0 +1,5 @@
+@de_satteldorf|49.0|10.0|de|Satteldorf
+Gasthaus Adler|mh|||Ellrichshäuser Hauptstraße 14|||1de|143|o
+Gasthaus und Pension Roseneck|mh|||Beeghöfer Ortsstraße|74589||1fi|17q|o
+Landhaus Nadler|mh|||Im Beegfeld 11|74589||1ec|17q|o
+Chalet (nom non renseigné)|ch||||||1i3|126|mo

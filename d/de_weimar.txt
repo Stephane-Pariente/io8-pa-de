@@ -1,0 +1,67 @@
+@de_weimar|50.8|11.1|de|Weimar
+Leonardo Hotel|h|4|294|Belvederer Allee 25|99425||1ai|1tj|o
+stattHotel|h||15|Amalienstraße 19|99423||1ch|1r6|o
+36 Phô Cô - Hotel & Suites|mh||13|Kaufstraße 3|99423||1dz|1rq|o
+Pension Scharfer Kessel|mh||5|Taubacher Straße 1|99425||1a1|1wa|o
+Alt-Weimar|h|3||Prellerstraße 2|99423||1df|1py|o
+Am Kirschberg|mh|||Am Kirschberg 27|99423||1fx|1ss|o
+Amalienhof|h||||||1d2|1r4|o
+Anna Amalia|h|3||Geleitstraße 8-12|99423||1ea|1qu|o
+Apart-Hotel|h||||||18g|1oa|o
+Apart-Hotel Weimar|h|||Berkaer Straße 75|99425||18d|1o5|o
+Art Hotel Weimar|h||||||1bf|1rw|o
+B&B Hotel|h|||Rießnerstraße 23b|99427||1ho|1qu|o
+Congress Hotel Weimar by Mercure|h|||Kastanienallee 1|99428||116|1gc|o
+DJH Jugendherberge Germania|ah|||Carl-August-Allee 13|99423||1go|1qt|o
+DJH Jugendherberge Weimar - Am Poseckschen Garten|ah|||Humboldtstraße 17|99423||1cl|1qb|o
+Das kleine Hotel|h|3||Jahnstraße 18|99423||1dl|1np|o
+Dorint Am Goethepark Weimar|h|4||Beethovenplatz 1|99423||1d3|1rp|o
+Dorotheenhof|h|4||Dorotheenhof 1|99427||1lt|1uz|o
+Elephant|h|5||Markt 18;19|99423||1dn|1rx|o
+Erbenhof Hotel|h|||Brauhausgasse 10|99423||1di|1rc|o
+Familienhotel Weimar|h|4|||||1dc|1rs|o
+Ferienhaus am Horn|mh|||Carl-Ferdinand-Streichhan-Straße 13|||1dc|1ux|o
+Fürstenhof am Bauhaus|h|||Rudolf-Breitscheid-Straße 2|99423||1cc|1r4|o
+Gasthof Luise|mh|||Wielandplatz 3|99423||1d5|1r4|o
+Glockenhof|mh|||Edith-Stein-Straße 1|99427||1nb|1uu|o
+Grande Albergo Giancarlo|h|||Puschkinstraße 1|99423||1dl|1rr|o
+Gute Nacht Bahnhof|mh|||Erfurter Straße 51|99423||1e8|1ne|o
+Gästehaus "Villa Werther"|h|||Hummelstraße 4|99423||1ds|1qn|o
+Hotel Herrenhaus Rittergut Weimar|h||||||1af|1wh|o
+Hotel Hollerbusch|h|||Humboldtstraße 22b|99423||1cl|1q2|o
+Hotel Schillerhof|h|||Schützengasse 1|99423||1dq|1r0|o
+Hotel Schwartze|h||||||15o|1j6|o
+HotelPension am Goethehaus|mh|||Frauentorstraße 13|99423||1di|1ro|o
+Hummel Hostel|ah|||Steubenstraße 19a|99423||1dd|1q8|o
+Höhe 304|mh||||||1e2|1ga|o
+Im Kleinen Gütchen|mh|||Hauptstraße 2a|99425||1hl|21w|o
+Jugendherberge Am Ettersberg|ah|||Ettersburger Straße 300|99427||1pl|1m5|o
+Jugendherberge Weimar "Maxim Gorki"|ah|||Zum Wilden Graben 12|99425||1am|1qt|o
+Kaiserin Augusta|h|3||Carl-August-Allee 17|99423||1gv|1qr|o
+Kipperquelle|h|||Kippergasse 20|99425||18f|1xh|o
+La Casa dei Colori|h|||Eisfeld 1a|99423||1ea|1r8|o
+Labyrinth Hostel|ah|||Goetheplatz 6a|99423||1eh|1qg|o
+Liszt|h|3||Lisztstraße 1|99423||1dg|1pm|o
+Pension "á la Kleinert"|mh||||99423||1gp|1ns|o
+Pension Altstadt|mh|||Graben 8|99423||1em|1rq|o
+Pension Am Theater|h|||Erfurter Straße 10|99423||1e1|1po|o
+Pension Clajus|mh||||||1qd|1ko|o
+Pension Mariposa|mh||||||1dz|1s1|o
+Pension Refugium überm Schwansee|mh|||Herbststraße 7|99423||1fl|1o8|o
+Pension Villa Gisela|mh||||||1bn|1p7|o
+Russischer Hof|h|||Goetheplatz 2|99423||1ed|1qe|o
+Soibelmanns Hotel Weimar|h|||Ernst-Busse-Straße 4|||1ml|1sc|o
+Villa Hentzel|h|||Bauhausstraße 12|99423||1bx|1rj|o
+a&o Weimar|ah|||Buttelstedter Straße 27c|99427||1iw|1sg|o
+Apartments Röhrstraße|ap|||Röhrstraße 20|99423||1g8|1pc|mo
+Appartement touristique (nom non renseigné)|ap||||||1ey|1gj|mo
+Appartementhaus Savina|ap|||Meyerstraße 60|99423||1gn|1ql|mo
+Ferienwohnung am Goetheplatz|ap|||Gerhart-Hauptmann-Straße 7|99423||1ed|1q2|mo
+Ferienwohnungen in der Notenbank|ap|||Steubenstraße 15|99423||1da|1qk|mo
+Gästewohnung Tina|ap|||Schustergasse 9|||164|1k2|mo
+Haus Constantin|ap||||||1hk|21o|mo
+Hôtel (nom non renseigné)|h||||||15e|1jk|mo
+Hôtel (nom non renseigné)|h||||||1sl|1cb|mo
+Hôtel (nom non renseigné)|h||||||1ah|1tj|mo
+Maison d'hôtes (nom non renseigné)|mh|||Am Brückenberg 13|99425||16e|273|mo
+die Sonne|ap||||||1eq|1qz|mo

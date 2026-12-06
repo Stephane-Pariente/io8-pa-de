@@ -1,0 +1,4 @@
+@de_krauschwitz|51.3|14.5|de|Krauschwitz
+Gasthaus zur Linde|h|||Bautzener Straße 26|02957||1qr|1g9|o
+Pension Winkelhof|mh|||Winkelstraße 7|02957||1m7|1z7|o
+Pension Zum alten Gasthaus Hänsel|mh|||Podroscher Straße 8|02957||16w|3iv|o

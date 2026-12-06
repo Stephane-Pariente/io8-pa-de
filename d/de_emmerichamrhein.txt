@@ -1,0 +1,48 @@
+@de_emmerichamrhein|51.7|6.0|de|Emmerich am Rhein
+Hotel am Pan|h||18|Baustraße 50|46446||117|1vj|o
+Bed & Breakfest Herenhuis Elten|mh||7|Wasserstraße 1|46446||1c4|18v|o
+B&B Hotel|h|||Georg-Elser-Straße 3|46446||155|1tu|o
+Bed & Breakfast "Haus unter den Linden"|mh|||Chamaverstraße 1|46446||15b|1ym|o
+Bed & Breakfast Le Pinson|mh|||Liemersweg 4|46446||1aa|18q|o
+Bed&Breakfast Hoch Elten|mh|||Am Englischen Hügel 1|46446||1a5|19y|o
+Hotel Klosterberg|h|||'s-Heerenberger Straße 121|46446||14g|1v8|o
+Hotel Restaurant Klosterberg|h|||'s-Heerenberger Straße 121|46446||14g|1v8|o
+Hotel Rheinpromenade 8|h|||Hinter der Alten Kirche 15|46446||zz|1w2|o
+Hotel Societät|h|||Kleiner Wall 4|46446||10u|1tn|o
+Hotel Stadt Emmerich|h|||Bahnhofstraße 24-28|46446||111|1ye|o
+Hotel Wanders|h|||Eltener Markt 2|46446||1bp|18b|o
+Hotel-Restaurant Vink|mh|||Lobither Straße 14|46446||1cf|172|o
+Pilgerherberge Arche Willibrord|ah|||Rheinpromenade 32|46446||106|1us|o
+Privatzimmer "Kunz"|mh|||Zum Beerenboom 9|46446||12v|21l|o
+Restaurant Split|h|||Bahnhofstraße 24-28|46446||111|1yf|o
+St. Martinus-Stift Elten Leben und Wohnen im Alter|h|||Martinusstraße 5|46446||1bp|18x|o
+Am Ahornweg|ap|||Ahornweg 16|46446||14u|1x3|mo
+Am Rheinpark-DG|ap|4||Parkring 19|46446||10t|1x0|mo
+Am Weiherweg|ap|||Weiherweg 20|46446||1cs|18h|mo
+Auf dem Eltenberg|ap|||Luitgardisstraße 8|46446||1ag|1ch|mo
+Auf dem Spilling|ap|3||Auf dem Spilling 6|46446||132|218|mo
+Auszeit|ap|||Hauberg 2|46446||1cf|14v|mo
+Beumer|ap|||Leegmeerweg 2|46446||11u|1zf|mo
+Borghees|ap|||Amselweg 29|46446||16z|1r7|mo
+Braam|ap|2||Wallstraße 50|46446||118|1un|mo
+Camping Brahmberg|ch|||Brahmberg 3|46446||19h|1f6|mo
+Chalet (nom non renseigné)|ch||||||1ak|1ch|mo
+City Apartments Will|ap|||Steinstraße 16|46446||10a|1uw|mo
+Embrica Decora|ap|||Reeser Straße 102|46446||10d|23m|mo
+Eulennest|ap|||Liemersweg 20|46446||1ao|192|mo
+Ferienhaus "EMBRICANA"|ch|4||Karl-Modic-Straße 19|46446||13p|1td|mo
+Ferienhaus "Haus Johanna"|ch|4||Verborgstraße 1a|46446||159|1py|mo
+Ferienhaus "Heidehof"|ch|3||Zevenaarer Straße 200|46446||1gm|15r|mo
+Ferienhaus "Praest"|ch|4||Schwester-Bertranda-Straße 14|46446||ym|2n6|mo
+Ferienhaus "Ville de Gabrielle"|ch|||Groendahlscher Weg 47|46446||11t|231|mo
+Ferienwohnung "Sonnenseite"|ap|4||von-der-Recke-Straße 44|46446||z5|2la|mo
+Fortuna|ap|||Zevenaarer Straße 15|46446||1ct|17b|mo
+Hülkenberg|ap|||Grollscher Weg 5|46446||11p|1ul|mo
+Intermezzo Emmerich|ap|4||Borgheeser Weg 26|46446||13n|1ru|mo
+Kellewald|ap|||Langgattweg 15|46446||13o|1q2|mo
+Meisenweg|ap|||Meisenweg 11|46446||17b|1uh|mo
+Privatzimmer "Corsten"|ap|||Eltener Straße 502|46446||15u|1k0|mo
+Rheinloft 3|ap|4||Rheinpromenade 3|46446||zz|1wa|mo
+Sorgenpause|ap|||Speelberger Straße 216|46446||15h|1zh|mo
+Sternstraße|ap|||Sternstraße 5|46446||134|206|mo
+Storchennest|ap|||Uferhofstraße 51|46446||14v|1ez|mo

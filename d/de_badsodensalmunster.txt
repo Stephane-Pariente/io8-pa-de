@@ -1,0 +1,10 @@
+@de_badsodensalmunster|50.1|9.2|de|Bad Soden-Salmünster
+Trip Inn|h|3|65|Brüder-Grimm-Straße 21|63628||1et|17u|o
+Gartenhotel LandArt|h||17|Frowin-von-Hutten-Straße 19|63628||1fz|17g|o
+Landgasthaus Bayrischer Hof|h||10||||1oz|1o3|o
+Arauka|h|||Frowin-von-Hutten-Straße 24|63628||1g7|17f|o
+Blockhaus Ahl|ah|||Marienstraße|63628||1hd|1j0|o
+Hotel-Restaurant Birkenhof|h|||König-Heinrich-Weg 1|63628||1fb|17t|o
+KIS Hotel am Kurpark|h|||Parkstraße 8|63628||1fv|185|o
+Kress Hotel|h|||Sprudelallee 26|63628||1gv|196|o
+Zum Spessarttor|h|||Spessartstraße 44|63628||1bg|1e0|o

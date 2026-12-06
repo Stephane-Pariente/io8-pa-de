@@ -1,0 +1,57 @@
+@de_erlangen|49.4|10.8|de|Erlangen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Garner Hotel Erlangen Süd by IHG|h|4|126|Wetterkreuz 7|91058||13x|1rk|o
+Landgasthof Popp|mh||24|Hüttendorfer Straße 1a|91056||13a|18j|o
+The Kepos|h||19|Östliche Stadtmauerstraße 7|91054||1iv|1n4|o
+Gasthaus Haber|mh||15|Egidienplatz 1|91058||16l|1gk|o
+A. B. Hotel|h|||Harfenstraße 1c|91054||1jy|1l8|o
+Altmann's Stube Hotel und Restaurant|h|||Theaterplatz 9|91054||1jp|1la|o
+Art Hotel|h|||Äußere Brucker Straße 90|91052||1fq|1i4|o
+B&B Hotel Erlangen-Tennenlohe|h|||Am Weichselgarten 24a|91058||13c|1q1|o
+B&B Hôtel Erlangen-Süd|h|2||Wetterkreuz 33|91058||13p|1pc|o
+Best Western Hotel Erlangen|h|||Bayreuther Straße 53|91054||1ll|1k7|o
+Eco Smart Appartments|h|||Am Erlanger Weg 36|91052||1g9|1hh|o
+First Appart|mh|||Carl-Thiersch-Straße 2d|91052||1i6|1qu|o
+Fränkischer Gasthof Mayd|h|||Brühl 25|91056||1rl|12t|o
+Gasthof "Zur Einkehr"|h|||Dorfstraße 14|91056||1gt|19k|o
+Gasthof Schwarzer Bär|mh|||Innere Brucker Straße 19|91054||1i5|1ka|o
+Grauer Wolf|h|||Hauptstraße 80|91054||1jt|1kd|o
+Gäste- und Boardinghaus Klara Birnbaum|mh|||Bayernstraße 14|91052||1g7|1g6|o
+Gästehaus Schmitt|mh|||Forchheimer Straße 8|91056||1h3|19g|o
+Gästehaus am Heuss-Platz|mh|||Karlsbader Straße 3|91058||1dd|1po|o
+Historic Apart|h|||Carl-Thiersch-Straße 2c|91052||1i2|1qy|o
+Holiday Inn Express|h|||Güterbahnhofstraße 9|91052||1gt|1kb|o
+Hotel Alpha / Wohnen-auf-Zeit|h|||Loewenichstraße 33|91054||1iw|1oo|o
+Hotel Bayerischer Hof|h|||Schuhstraße 31|91052||1hs|1m1|o
+Hotel Central Erlangen|h|||Westliche Stadtmauerstraße 12|91054||1ia|1k7|o
+Hotel Gasthof Rangau|h|||Röttenbacher Straße 9|91056||1rq|12i|o
+Hotel Grille|h|||Bunsenstraße 35|91058||1az|1ji|o
+Hotel Luise|h|3||Sophienstraße 10|91052||1gp|1nm||1
+Hotel Mirabell|h|||Henkestraße 64|91052||1hx|1nv|o
+Hotel Rokokohaus|h|3||Theaterplatz 13|91054||1jt|1l9|o
+Hotel Rotes Ross|h||||||16s|1gp|o
+Hotel Smart-Inn|h|||Fürther Straße 5|91058||1cr|1fo|o
+Hotel Stadthaus|h|||Henkestraße 4|91054||1ht|1l7|o
+Hotelchen am Theater|h|||Theaterstraße 10|91054||1jj|1ky|o
+Kral|h|||Luitpoldstraße 77|91052||1il|1pu|o
+König Humbert|h|||Schuhstraße 21|91052||1hu|1lv|o
+Lachnerhof|h|||Märterleinsweg 2|91058||15y|1qx|o
+Landgasthof Krone|h|||Talblick 5|||134|191|o
+NH Hotel|h|4||Beethovenstraße 3|91052||1gt|1lk|o
+Naturfreundehaus|ah|||Wöhrmühle 6|91056||1iv|1ii|o
+Novotel|h|||Hofmannstraße 34|91052||1hk|1n8|o
+Pension Sendner|mh|||Bischofsweiherstraße 12b|91056||1s0|12q|o
+Schwarzer Adler|h|||Herdegenplatz 1|91056||1an|18c|o
+Seebach Stuben|h|||Weisendorfer Straße 8|91056||1qu|12q|o
+Servento|h|||Gebbertstraße 125c|91058||1dr|1oc|o
+Tennenloher Hof|h|||Wetterkreuz 32|91058||14b|1pp|o
+Villa Erlen|h|||Östliche Stadtmauerstraße 4|91054||1iu|1n7|o
+Villa Glas|h|||Wilhelmstraße 23|91054||1j2|1q7|o
+Weißes Lamm|h|||Fürther Straße 41|91058||1bx|1fm|o
+Zeitwohnhaus|h|||Luitpoldstraße 10|91054||1io|1no|o
+Zeitwohnhaus, Building B|h|||Luitpoldstraße 12|91054||1ip|1nq|o
+the niu Cure|h|||Paul-Gossen-Straße 75|91052||1dj|1ki|o
+Book-it east appart|ap|||Allee am Röthelheimpark 49|91052||1hc|1sk|mo
+Ferienwohnung Moorbachweg Georg Heinle|ap|||Moorbachweg 14|91056||1rw|117|mo
+Hôtel (nom non renseigné)|h|||Theaterplatz 9|91054||1jq|1ld|mo
+Studio Apartments am Burgberg|ap|||Jägerstraße 2|91054||1ld|1kv|mo

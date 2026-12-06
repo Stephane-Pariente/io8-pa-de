@@ -1,0 +1,6 @@
+@de_roxheim|49.7|7.7|de|Roxheim
+Hörning|mh||5|Hauptstraße 27|||19n|v1|o
+Gästehaus Merz|mh||3|Kreuznacher Weg 1a|55595||19a|uj|o
+Weingut Hartmann|mh|||Obere Kirchgasse 8|||19x|uo|o
+Weinsheimer Weinhaus|mh|||Rüdesheimer Straße|||19d|ue|o
+Ferienwohnung Wissberg|ap|||Zum Wißberg 23|55595||194|vx|mo

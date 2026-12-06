@@ -1,0 +1,9 @@
+@de_burgbergiallgau|47.4|10.1|de|Burgberg i.Allgäu
+Birkenhof|mh|||10|87545||15x|1dw|o
+Der Löwe|h|||Grüntenstraße 1|87545||12m|1fo|o
+Gasthof Alpenblick|mh|||Auf dem Ried 1|87545||11x|1me|o
+Zum Grüntenblick|h|||8|87545||15z|1ds|o
+Alpzitt|ch||||||12v|1f0|mo
+Gastehaus Siegel|ap||||87545||12m|1gm|mo
+Haus Sonnenhalde|ap|||Am Sonnenhang 18|87545||11y|1gh|mo
+Hütte Bergfrieden (West) , Knusperhütte (Ost)|ch|||Auf dem Ried 2|87545||11t|1m9|mo

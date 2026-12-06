@@ -1,0 +1,4 @@
+@de_ladenburg|49.3|8.4|de|Ladenburg
+Cronbergerhof|h||||||1bz|1m0|o
+Hotel im Lustgarten|h|||Kirchenstraße 6|68526||1bf|1m4|o
+Leonardo Hotel|h|||Benzstraße 21|68526||1dp|1iw|o

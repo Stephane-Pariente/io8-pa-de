@@ -1,0 +1,4 @@
+@de_weihenzell|49.2|10.5|de|Weihenzell
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension Auerochs|mh|||9|91629||193|xa|o
+Landhaus Schöne Loh|x|||Beutellohe 11|91629||||m|1

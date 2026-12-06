@@ -1,0 +1,3 @@
+@de_korbuen|50.7|12.0|de|Korbußen
+Pension "Zum Kuhstall"|mh||6|Korbußen 69|07554||1h5|1b4|o
+Pension "Kutscherstube"|mh|||Korbußen 73|07554||1hs|1b5|o

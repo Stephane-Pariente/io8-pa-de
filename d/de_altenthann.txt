@@ -1,0 +1,6 @@
+@de_altenthann|49.5|11.7|de|Altenthann
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienhaus Hamperl|ap|||Hochweg 4|93177||||m|1
+Ferienwohnung Ernst|ap|||Vorwaldstraße 2|93177||vd|sb|m|1
+Ferienwohnung Liane und Hans Karl|ap|||Gartenstrasse 12|93177||||m|1
+Gästehaus Forstmühle|x|||Hauptstraße 4|93177||||m|1

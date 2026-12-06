@@ -1,0 +1,34 @@
+@de_worms|49.5|8.1|de|Worms
+Pension Altes Ruderhaus|h||24||||zy|253|o
+Weingut Cleres|h||4|Wonnegaustraße 59|67550||1d4|1fu|o
+Am Schlosspark|h||||||184|1rf|o
+Asgard Hotel|h|||Gutleutstraße 4|67547||yc|1z9|o
+CHM Boarding|mh|||Weinsheimer Straße 96|67547||u4|1u9|o
+Central Hotel|h|||Kämmererstraße 5|67547||10b|20p|o
+Dom Hotel|h|||Obermarkt 10|67547||10m|20i|o
+Dormero Hotel Worms|h||||||12s|209|o
+Elleberger Gästehaus|mh|||Weschnitzstraße 36|67550||1on|2al|o
+Heppenheimer Hof|h|||Im Gehrchen 8|67551||u4|1cg|o
+Hotel Boos|h|||Mainzer Straße 5|67547||11p|21g|o
+Hotel Faber|h|||Martinspforte 7|67547||11a|21i|o
+Hotel Faber-Haag|h|||Martinspforte 7|67547||115|21k|o
+Hotel Hüttl|h|||Petersstraße 5-7|67547||10a|20y|o
+Hotel Kalisch|h|||Neumarkt 9|67547||zy|20b|o
+Hotel Kriemhilde|h|||Hofgasse 2|67547||109|20i|o
+Jugendherberge Worms|ah|||Dechaneigasse 1|67547||zs|1zw|o
+Marilena I|h|||Luisenstraße 1|67547||10u|1zp|o
+Marilena II|h|||Horchheimer Straße 2|67547||xp|1y8|o
+Montenegro|h||||||11i|218|o
+Schloesser|h||||||11o|1zv|o
+Weingut Sandwiese|h|||Fahrweg 19|67550||17r|1th|o
+Weingut und Gästehaus Schmitt|mh|||Richard-Knies-Straße 87|67550||16a|1o2|o
+Winzerhotel zum Saalbau|h||||||196|17z|o
+Zur Traube|mh|||Paternusstraße 13|67551||11w|1dj|o
+Ferienwohnung Sunee & Ban Thai|ap||8|Oppenheimer Straße 2|67547||12m|207|mo
+Appartement touristique (nom non renseigné)|ap||||||18c|2bu|mo
+Appartement touristique (nom non renseigné)|ap||||||zo|20w|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Am Rhein 1|67549||10d|254|mo
+Hôtel (nom non renseigné)|h||||||10f|214|mo
+Landhaus Apartments|ap||||||1fi|2e1|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1fn|2oi|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1cv|1d8|mo

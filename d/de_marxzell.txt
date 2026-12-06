@@ -1,0 +1,5 @@
+@de_marxzell|48.7|8.3|de|Marxzell
+Blume|h||||||18p|18f|o
+Gästehaus Wiesenhof|mh|||Wiesenhof 1|76359||19m|z0|o
+Landgasthof König von Preussen|h|||Klosterstraße 8|76359||11g|133|o
+Ferienwohnung Murmeltier|ap||2|Am Südhang 22a|76359||1bk|13s|mo

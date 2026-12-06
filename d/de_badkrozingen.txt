@@ -1,0 +1,20 @@
+@de_badkrozingen|47.8|7.5|de|Bad Krozingen
+monteur.One|h||16|Hofstraße 17|79189||vx|1k2|o
+Adler|h||||||u0|1mq|o
+Akzent Hotel Atrium Baden|h|4||Blauenstraße 6|79189||vk|1k4|o
+Alla-Fonte Hotel & Tagungshaus|h|3|||||xv|1gf|o
+Appartement Hotel Kaufmann|h|3|||||x8|1g9|o
+Appartements Biedermeier|h|3|||||ug|1ln|o
+Appartements am Park|h|3|||||xa|1go|o
+Eden Hotel an den Thermen|h|||Thürachstraße 1|79189||x5|1gt|o
+Gasthaus Adler|h||||||11a|1mz|o
+Gästehaus Meng|mh|||Hansjakobstraße 5|79189||wm|1ii|o
+Gästehaus Sparenberg|h|||Blauenstraße 9|79189||vp|1k1|o
+Hotel Bären|h||||||uf|1lg|o
+Hotel Einstein|h|||Falkensteinerstraße 36|79189||17l|1az|o
+Hotel Hofmann zur Mühle|h|||Litschgistraße 6|79189||w8|1ki|o
+Hotel Ott|h|3|||||x0|1gl|o
+Hotel Rössle|h||||||w4|1ji|o
+Nouri|h|||Herbert-Hellmann-Allee 14|79189||x7|1h4|o
+Zum roten Lamm|h||||||wi|1jf|o
+Regenbogen Appartement|ap||||||xn|1gb|mo

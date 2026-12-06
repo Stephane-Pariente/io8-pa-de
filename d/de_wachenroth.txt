@@ -1,0 +1,6 @@
+@de_wachenroth|49.6|10.6|de|Wachenroth
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Erich Weichlein|pe|||Weingartsgreuth 20|96193|||||1
+Gasthof Weichlein|h|||Weingartsgreuth 20|||12c|11b|o
+Hotel Steigerwald|mo|||Weingartsgreuth 105|96193||108|z8|o
+Pension Manfred Klaus|mh||||||126|11p|o

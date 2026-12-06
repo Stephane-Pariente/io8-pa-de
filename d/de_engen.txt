@@ -1,0 +1,14 @@
+@de_engen|47.7|8.6|de|Engen
+Hotel Engener Höhe|h||31|Zur Engener Höhe 10|78234||18q|1fd|o
+Bed & Breakfast Engen|mh||2|Im Weihergrund 18|78234||16d|1d8|o
+Kreuz|mh|||Eichenbergstraße 3|78234||1c6|wf|o
+Pension Adler|h|||Dorfstraße 39|78234||xy|17o|o
+Raststätte Im Hegau|h||||||19w|1fe|o
+Restaurant Hegaustern|h|||4|78234||1eg|z5|o
+FeWo Altdorfblick|ap|3||Im Glockenziel 6e|78234||18g|19y|mo
+FeWo Baier|ch|||Hermann-Ambrosius-Straße 2|78234||181|18f|mo
+Ferienhaus Maria|ch|||Hermann-Löns-Straße 52|78234||17c|19b|mo
+Ferienwohnung Apartment Tanja|ap|4||Hewenstraße 30|78234||16s|1a2|mo
+Hewen Apartments|ap|4|||||18w|1bp|mo
+Hewen Apartments & Personal Training|ap|4||Schwarzwaldstraße 11|78234||18x|1bp|mo
+Maison d'hôtes (nom non renseigné)|mh||||||180|1fo|mo

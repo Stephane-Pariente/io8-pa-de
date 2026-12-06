@@ -1,0 +1,17 @@
+@de_hitzackerelbe|53.0|10.8|de|Hitzacker (Elbe)
+DJH Jugendherberge Hitzacker|ah|||An der Wolfsschlucht 2|29456||186|1pu|o
+Hotel Bürgerstube|h||||||164|1ww|o
+Hotel Hafen Hitzacker (Elbe)|h|4||Am Weinberg 2|29456||16g|1w2|o
+Hotel Scholz|h|||Professor-Borchling-Straße 2|29456||17m|1so|o
+Hotel zur Linde|h|||Drawehnertorstraße 22-24|29456||15c|1vt|o
+Landhotel Hitzacker|h||||||1ex|109|o
+Parkhotel Hitzacker|h|||Am Kurpark 3|29456||17l|1t0|o
+Pension Kiek Inn|mh|||Tießauer Straße 32|29456||1dz|1f3|o
+Privelacker Paradiesgarten|mh||||||1jx|1ed|o
+Schillers Gästehaus|mh|||Drawehnertorstraße 14|29456||15j|1vz|o
+Villa Romantika|mh||||||169|1wl|o
+Waldfrieden|h|||Weinbergsweg 25|29456||16y|1uw|o
+destinature Dorf Hitzacker|h|||Elbuferstraße 4|29456||14x|1w8|o
+Ferienwohnung Harms|ap||||||16e|1s5|mo
+Hof Schütte|ap|||Rieselweg 11|29456||14l|1ud|mo
+Villa Weinberg|ap|||Weinbergsweg 15|29456||16e|1vr|mo

@@ -1,0 +1,7 @@
+@de_bockhorn|48.1|7.9|de|Bockhorn
+Bauer|mh||15||||1gk|vmo|o
+Ferienhof Scharl|mh|4||35|85461||1jr|vte|o
+Hotel Friesische Wehde|h|3||Steinhauser Straße 6|26345||14ur|vh|o
+Hotel Hornbüssel|h|||Grabsteder Straße 7|26345||14ts|vd|o
+Ferienwohnung an der Urwaldstraße|ap||||||14uk|v1|mo
+Hôtel (nom non renseigné)|h|||Steinhauser Straße 51|26345||14w5|wy|mo

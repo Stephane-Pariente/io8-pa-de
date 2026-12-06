@@ -1,0 +1,16 @@
+@de_marsberg|51.2|8.6|de|Marsberg
+Agatha Kleffner|mh|||Hauptstraße 64|34431||1zk|1zp|o
+Hotel Haus Nolte|h|||Mester-Everts-Weg 6|34431||1pj|1ct|o
+Hotel-Café Beverungen|h|||Hauptstraße 43|34431||1zv|1zf|o
+Landgasthof "Bei Steggers"|mh|||Kohlbettstraße 3|34431||1x7|1yf|o
+Landgasthof Mücke|h|||Stobkeweg 8|34431||23c|1zt|o
+Landhaus Diemelsee|mh|||Briloner Straße 11|34431||1f0|zo|o
+Lichten Eichen|mh|||Lichten Eichen 8|34431||1qy|1ep|o
+Pension Klippenstein|mh|||Sauerlandstraße 28|34431||1n7|1a4|o
+Pension und Gruppenhaus Diemelkroon|mh|||Am See 7|34431||1cx|y9|o
+Sauerland-Hotel|h|||Fürstenberger Straße 35|34431||269|1sh|o
+Sonnengruß|mh|||Am See 5|34431||1da|yp|o
+Zeitlers Hotel u. Apartements|h|3||Trift 1|34431||20m|1xk|o
+Zum Burghof|h|||Diemelseestraße 11|34431||1kr|19k|o
+Zum Diemeltal|mh|||Am Weiher 6|34431||1er|108|o
+Am See|ap|||Am See 10|34431||1c8|y2|mo

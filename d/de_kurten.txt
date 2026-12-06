@@ -1,0 +1,10 @@
+@de_kurten|50.9|7.1|de|Kürten
+Dürscheider Hof|h|||Wipperfürther Straße 111|51515||uh|wr|o
+Gut Hungenbach|h|||Hungenbach 12|51515||112|19p|o
+Hotel Meyer|h|||Kölner Straße 229|51515||15v|10q|o
+Im Eselsdorf|mh|||Kölner Straße 383b|51515||12q|up|o
+Landgut Breibach|mh|||Breibacher Weg 56|51515||11b|14m|o
+Restaurant Hotel Zur Post|h||||||x9|146|o
+Zur Linde|mh||||||13g|v1|o
+Ferienwohnung Berghaus|ap|||Hägen 5|51515||14h|1aw|mo
+Hôtel (nom non renseigné)|h||||||12y|uc|mo

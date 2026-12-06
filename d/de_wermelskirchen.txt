@@ -1,0 +1,10 @@
+@de_wermelskirchen|50.9|7.0|de|Wermelskirchen
+Evangelisches Jugend- und Schullandheim Neuemühle|ah||11|Neuemühle 2|42929||1nj|1mv|o
+Zu den Drei Linden|h||10|Staelsmühler Straße 1|42929||1m5|1zo|o
+Jugendgästehaus Große Ledder|ah||6|3b|42929||1kg|1qg|o
+Ferienhaus Felder|mh|||Friedenberg 17|42929||1l3|295|o
+Kurt-Hensche-Haus|mh|||Osminghausen 40|42929||1li|1uo|o
+Seminar + Freizeithotel Große Ledder|h||||||1jq|1pk|o
+Zum Schwanen|h|||Schwanen 1|42929||1ti|1lz|o
+Ferienwohnung Anna|ap||2|Höferhof 49|42929||1hs|1jb|mo
+Ferienwohnung der Familie Platte|ap||||||1v3|1mm|mo

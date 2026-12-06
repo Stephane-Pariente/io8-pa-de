@@ -1,0 +1,18 @@
+@de_briedel|49.9|7.0|de|Briedel
+Keglerstübchen|mh||8|Hauptstraße 58|56867||xp|15q|o
+Briedeler Haus|h|||Hauptstraße 8|56867||x2|164|o
+Elfriede Reis|mh|||Hauptstraße 131|56867||yn|156|o
+Gästehaus Karl-Heinz Diederich|mh|||Gartenstraße 34|56867||zh|153|o
+Gästehaus Reis-Kroth|mh|||Im Weingarten 19|56867||10o|14c|o
+Hotel & Restaurant Anker|h|||Moselstraße 27|56867||y4|15t|o
+Hotel Briedeler Herzchen|h|||Moselstraße 8|56867||xe|162|o
+Pension Gibbert-Pohl|mh|4||Moselstraße 4|56867||x9|164|o
+Sonnenblick|mh|||Hauptstraße 174|56867||zc|14v|o
+Weingut - Gästehaus Nalbach|mh|||Im Wallgraben 1|56867||xt|15o|o
+Weingut Erich Goldschmidt|mh|||Im Weingarten 22|56867||10i|14l|o
+Weingut Markus Hensler|mh|||Hauptstraße 151|56867||yv|151|o
+Weingut Rosenbaum|mh|||Im Weingarten 5|56867||104|14n|o
+Zum Musikalischen Wirt|mh|||Hauptstraße 97|56867||y5|15d|o
+Domizil am Weingarten|ap|||Hauptstraße 190|56867||zr|14p|mo
+Landhaus Goeres|ap|||Im Weingarten 17|56867||10l|14e|mo
+Weincafé Korkenzieher|ap|||Hauptstraße 86|56867||y6|15g|mo

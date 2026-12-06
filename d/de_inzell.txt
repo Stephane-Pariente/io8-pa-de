@@ -1,0 +1,32 @@
+@de_inzell|47.6|12.6|de|Inzell
+Aktivhotel & Gasthof Schmelz|h|||Schmelzer Straße 132|83334||156|zv|o
+Alpenliebe Design Hotel|h|||Fritz-Gastager-Straße 10|83334||190|155|o
+Alpinhotel INzeller|h||||||17l|13q|o
+Aparthotel Chiemgaufuchs|h|||Lärchenstraße 17|83334||1at|15p|o
+Chiemgau Appartements|mh|||Lärchenstraße 7|83334||1ak|15k|o
+Das Bergmayr|h|||Lärchenstraße 10|83334||1aq|15x|o
+Das Wiesgauer|h|||Lärchenstraße 5|83334||1ab|15i|o
+Gasthof Postillion im Postferiendorf|h|||Mitterweg 35|83334||1du|zj|o
+Inzeller Hof|h|||Bauhofstraße 7|83334||19w|14b|o
+Reiter am See|mh|||Lärchenstraße 2|83334||1aa|15u|o
+Tagungshotel Heißenhof|h|||10|83334||1d8|z1|o
+Wallnerhof|mh|||4|83334||1c2|yv|o
+Wimmerhof Inzell|h||||||1ea|10b|o
+Apartmenthaus Sonnenschein|ap|||Lärchenstraße 13|83334||1aq|15p|mo
+Appartement touristique (nom non renseigné)|ap||||||18k|15s|mo
+Appartement touristique (nom non renseigné)|ap||||||18f|zm|mo
+Appartement touristique (nom non renseigné)|ap||||||18e|vd|mo
+Ferienresort Inzell|ch|||Kreuzfeldstraße 46|83334||1ap|16k|mo
+Ferienwohnung am Römerweg Wald|ap||||||178|16w|mo
+Ferienwohnungen Auszeit|ap||||||171|15w|mo
+Ferienwohnungen J. Mayer S. Sachsenhauser|ap|||Kreuzbaumstraße 44|83334||1b7|14d|mo
+Gästehaus InzellBlick|ch|||Windgrat 19|83334||1dc|z6|mo
+Haus Elisabeth|ch|||Obereck 4a|83334||19x|18v|mo
+Holzner|ap||||||1ek|yz|mo
+Hôtel (nom non renseigné)|h||||||1jz|t2|mo
+Kohlgrubhof|ch|||2|83334||170|z2|mo
+Lindenhof|ap|||Lärchenstraße 11|83334||1aq|15i|mo
+Louisenhof|ch|||21|83334||1da|z5|mo
+Matheishof|ap||||||1et|yr|mo
+Staufenblick|ch|||Obereck 3|83334||19z|18s|mo
+Sternenvilla|ch|||Prälat-Michael-Höck-Straße 6|83334||18y|13s|mo

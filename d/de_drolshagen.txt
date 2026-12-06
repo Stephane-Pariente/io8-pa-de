@@ -1,0 +1,7 @@
+@de_drolshagen|50.8|7.6|de|Drolshagen
+Buddes Wirtshaus|mh|||Kölner Straße 4|57489||1vz|138|o
+Haus Dumicketal|h|||Dumicker Straße 11|57489||208|1pm|o
+Landhotel Halbfas-Alterauge|h|||2|57489||1so|1fe|o
+Zur alten Quelle|h|3||Hagener Straße 40|57489||1qa|1d1|o
+Bauernhof Ochler|ap|||Zur Silberkuhle 22|57489||1hl|174|mo
+Ferienwohnung Bock Feldmannshof|ap|||Zum Buchenwald 7|57489||1rg|132|mo

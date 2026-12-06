@@ -1,0 +1,5 @@
+@de_parkstein|49.6|11.9|de|Parkstein
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Bergstüberl|mh|||Basaltstraße 16|92711||10i|1bg|o
+Parksteiner Hof|h|||Basaltstraße 10|92711||10q|1bm||1
+Ferienwohnungen Moierbinnerhof|ap|||Neustädter Straße 1|92711||||m|1

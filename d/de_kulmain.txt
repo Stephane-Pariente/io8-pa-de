@@ -1,0 +1,5 @@
+@de_kulmain|49.7|11.7|de|Kulmain
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Zur schönen Aussicht / Ferienwohnungen Scherm|pe|||Ölbrunn 7|95508|||||1
+Hotel Wiesend|h||||||1hs|1j0|o
+Ferienwohnungen Most|ap|||Wunsiedeler Straße 34|95508||1ka|1jk|mo

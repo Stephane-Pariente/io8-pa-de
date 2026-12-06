@@ -1,0 +1,4 @@
+@de_zollnitz|50.7|11.5|de|Zöllnitz
+Fair Resort|h|||Ilmnitzer Landstraße 3|07751||1dg|13d|o
+Infinity Appartments|ap||2|Im Unterdorf 13|07751||1ax|146|mo
+Ferienwohnung Riedel|ap|||Im Unterdorf 41|07751||1b2|12j|mo

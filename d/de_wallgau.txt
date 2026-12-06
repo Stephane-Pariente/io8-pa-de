@@ -1,0 +1,17 @@
+@de_wallgau|47.4|11.1|de|Wallgau
+Parkhotel Wallgau|h||45|Barmseestraße 1|82499||xk|1ec|o
+Gasthof und Hotel Zur Post|h|||Dorfplatz 6|82499||xu|1eg|o
+Gästehaus Christina|mh|||Kalkbrennerstraße 1a|82499||ye|1g8|o
+Gästehaus Helene|mh||||||x9|1dy|o
+Haus Alpenkranz|mh|||Barmseestraße 11|82499||x0|1dj|o
+Hotel Alpenhof|h|||Mittenwalder Straße 28|82499||wa|1ei|o
+Hotel Pension PAX|h||||||yw|1fc|o
+Panoramahotel Karwendelhof|h|||Walchenseestraße 18|82499||yy|1fn|o
+Pension Schöffmann|mh||||||wv|1e4|o
+Zunterer|h||||||xi|1em|o
+Apartment Sonnenhang|ap|||Sonnleiten 11a|82499||xm|1dv|mo
+Ferienwohnung Alpenwelt|ap|||Zugspitzstraße 5|82499||wv|1dv|mo
+Haus Anneliese|ap||||||x6|1ec|mo
+Kramerhof|ap|||Otenwanger Weg 2|82499||v1|1ba|mo
+Landhaus Sabine|ap|5||Walchenseestraße 28|82499||zk|1fa|mo
+Wallgauer Hof|ch||||||wv|1g9|mo

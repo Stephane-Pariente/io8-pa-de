@@ -1,0 +1,40 @@
+@de_rieden|49.2|7.0|de|Rieden
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gut Matheshof - Gutshof|h||||||ut|120o|o
+Gut Matheshof / Waldhotel|h|||Hans-Nowak-Ring 1|92286||tb|123p|o
+Hotel Gut Matheshof|h|||Hans-Nowak-Ring 1|92286|||||1
+Hotel Gut Matheshof|ah|||Hans-Nowak-Ring 1|92286|||||1
+Landgasthof "Zum Bärenwirt"|pe|||Hauptstraße 9|92286|||||1
+Landgasthof "Zum Bärenwirt"|h|||Hauptstraße 9|92286|||||1
+Leich|mh||||||97t|1cm|o
+Pension Rundblick|pe|||Taubenbacher Straße 40|92286||xg|122s||1
+Waldhotel|h|||Hans-Nowak-Ring 1|92286||tb|123m|o
+Zum Hirschen|mh|||St.-Georgs-Platz 4|92286||yo|125z|o
+Appartement touristique (nom non renseigné)|ap|||Waldseestraße 8|56745||96c|19i|mo
+Camping Cubes Rieden|cp|||Vilshofener Straße 25|92286||||m|1
+Chalet (nom non renseigné)|ch|||Seeterrasse 11|56745||969|19y|mo
+Chalet (nom non renseigné)|ch|||Waldterrasse 7|56745||95w|1an|mo
+Chalet (nom non renseigné)|ch|||Eifelterrasse 12|56745||95t|19t|mo
+Chalet (nom non renseigné)|ch||||||97v|1bs|mo
+Das Seehaus|ch|||Waldseestraße 1|56745||969|19s|mo
+Ferienhaus Adriana|ch|||Eifelterrasse 2|56745||95y|1a0|mo
+Ferienhaus Anne|ch|||Waldterrasse 5|56745||960|1al|mo
+Ferienhaus Eifel 7|ch|||Eifelterrasse 7|56745||95t|19z|mo
+Ferienhaus Elli|ch|||Panoramaterrasse 15|56745||968|1ac|mo
+Ferienhaus Leoni|ch|||Waldseestraße 3|56745||967|19u|mo
+Ferienhaus Mara|ch|||Panoramaterrasse 13|56745||967|1ac|mo
+Ferienhaus Maria|ch|||Uferterrasse 14|56745||96i|19x|mo
+Ferienhaus Maya|ch|||Panoramaterrasse 19|56745||96b|1ad|mo
+Ferienhaus Merlin|ch|||Waldterrasse 1|56745||95x|1aj|mo
+Ferienhaus Monika|ch|||Panoramaterrasse 11|56745||965|1ab|mo
+Ferienhaus Ritter|ch|||Panoramaterrasse 17|56745||96a|1ac|mo
+Ferienhaus Tausendblatt 5|ch|||Panoramaterrasse 5|56745||962|1a8|mo
+Ferienhaus Taussendblatt 7|ch|||Panoramaterrasse 7|56745||963|1a9|mo
+Ferienhaus/Ferienwohnung Kraus|ap|||Vilshofener Str. 8|92286||||m|1
+Ferienhaus/Ferienwohnung Kraus|ap|||Vilshofener Str. 8|92286||||m|1
+Haus Seeblick|ch|||Waldseestraße 10|56745||96c|19l|mo
+Heides Hütte|ch|||Seeterrasse 3|56745||967|19x|mo
+Julinda|ch|||Seeterasse 5|56745||968|19v|mo
+Traumhaus am See (groß)|ch|||Uferterrasse 3|56745||96h|19t|mo
+Traumhaus am See (klein)|ch|||Uferterrasse 10|56745||96g|19w|mo
+Wacholder|ch|||Seeterrasse 1|56745||966|19w|mo

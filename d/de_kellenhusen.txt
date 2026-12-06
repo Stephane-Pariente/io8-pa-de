@@ -1,0 +1,13 @@
+@de_kellenhusen|54.0|10.9|de|Kellenhusen
+Haus Miramar|mh|||Birkenweg 3|23746||1ga|186|o
+Haus Westfalen|mh|||Waldstraße 14|23746||1ha|17y|o
+Kiek mol in|mh||||||1iw|xk|o
+Kur-Hotel Steenbock|h|||Schützenweg 2|23746||1he|19n|o
+Ostseegarten Kellenhusen|mh|||Heisterbusch 1|23746||1hn|18n|o
+Pension Walmeer|h|3||Hamburger Straße 8|23746||1g6|17c|o
+Vier Linden|h|3||Lindenstraße 4|23746||1gn|17q|o
+Friese Ferienhäuser Spitzer|ch|||Lindenbuschen 21|23746||1gw|184|mo
+Haus Beberniss|ap|||Am Ring 16|23746||1gr|18k|mo
+Hof Bokhorst|ap|||Bokhorst 11|23746||1j8|1bf|mo
+Landhaus Ferienhäuser Spitzer|ch|||Lindenbuschen 21|23746||1gw|183|mo
+Waldhus am Meer|ch|||Rittbruchweg 1a|23746||1g4|12h|mo

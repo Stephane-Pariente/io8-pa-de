@@ -1,0 +1,4 @@
+@de_neuburgamrhein|48.8|8.1|de|Neuburg am Rhein
+Gasthaus zum Sternen|h|||Rheinstraße 7|76776||1fl|15x|o
+Gästehaus im Vogelsang|mh||||||1g4|17b|o
+Zur Linde|mh|||Bahnhofstraße 4|76776||1hg|13m|o

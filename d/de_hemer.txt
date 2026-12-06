@@ -1,0 +1,5 @@
+@de_hemer|51.2|7.6|de|Hemer
+DVG - Hotel Garni "Sauerland"|mh|||Ennertsweg 51|58675||1et|1d8|o
+Gästehaus Sassenscheidt|mh||||||1db|1im|o
+Haus von der Heyde|h|||Lohstraße 6|58675||1cs|17b|o
+Appartement touristique (nom non renseigné)|ap||||||1c0|15e|mo

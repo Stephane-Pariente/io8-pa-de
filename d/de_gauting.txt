@@ -1,0 +1,6 @@
+@de_gauting|47.9|11.2|de|Gauting
+Hotel Alpenhof|h|||Unterbrunner Straße 9|82131||1br|1bl|o
+Hotel Gautinger Hof|h|||Pippinstraße 1|82131||1bz|1cc|o
+Hotel Mülthaler|h|||Forstkastenstraße 24|82131||1gm|1mk|o
+Landgasthof Haller|mh|||Neurieder Straße 9|82131||180|1k9|o
+Türmer|h||||||18f|1kn|o

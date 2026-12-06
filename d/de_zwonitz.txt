@@ -1,0 +1,21 @@
+@de_zwonitz|50.5|12.7|de|Zwönitz
+Hotel Stadt Zwönitz|h||39|Am Mühlgraben 10|08297||10k|uz|o
+Hotel Roß|h||22|Markt 1|08297||105|va|o
+Evangelisches Freizeitheim Geschwister-Scholl-Haus|mh||15|Kirchweg 2|08297||1bx|1es|o
+Pension Gerberstübl|mh||14|Untere Annaberger Straße 27|08297||zy|wi|o
+Pension "Grüner Garten"|mh||6|Thomas-Müntzer-Straße 13|08297||wk|s6|o
+Am Reiterhof|mh|||Thomas-Müntzer-Straße 31|08297||vq|s2|o
+Bergmeisterhaus|mh||||||13u|ye|o
+Jugendherberge Hormersdorf|ah|||Zur Jugendherberge 1|08297||163|1j3|o
+Jugendherberge Hormersdorf "Am Greifenbachstauweiher"|ah||||||163|1iy|o
+Pension "Teichschänke"|mh|||Dittersdorfer Straße 8|08297||yh|sh|o
+Pension Eichhörnchen|mh|||Obere Dorfstraße 3B|08297||1b3|1f3|o
+Pension Niederzwönitz|mh|||Niederzwönitzer Straße 102|08297||13k|xh|o
+Rüstzeitheim Bethlehemstift|ah|||Elterleiner Straße 21|08297||vf|12m|o
+Ferienhaus "Relax"|ch|||Am Schieferbruch 4A|08297||1er|1dm|mo
+Ferienwohnung Gerlach|ap|||Auf den Wiesen 2|08297||19z|18x|mo
+Ferienwohnung Leonhardt|ap|||Hangweg 20|08297||1dl|1do|mo
+Ferienwohnung Stollenklause|ap|||Obere Dorfstraße 14A|08297||1b4|1ek|mo
+Ferienwohnung Wimmer|ap|||An den drei Teichen 14|08297||1bi|1hd|mo
+Ferienwohnung am Kieferberg|ap|||Am Kieferberg 11|08297||1da|1e5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||zi|w0|mo

@@ -1,0 +1,98 @@
+@de_munster|51.7|7.4|de|Münster
+Hotel Atlantic|h|4|224|Engelstraße 39|48143||1z8|1sf|o
+Prize by Radisson, Münster City|h||195|Bremer Platz 54|48155||1z6|1tw|o
+Factory Hotel|h||144|An der Germania Brauerei 5|48159||251|1mk|o
+Hotel Münster Kongresscenter Affiliated by Meliá|h|3|131|Albersloher Weg 28|48155||1x9|1u2|o
+Kaiserhof|h|4|100|Bahnhofstraße 14|48143||1zo|1t2|o
+Parkhotel Schloß Hohenfeld|h||83|Dingbängerweg 400|48161||1x9|18k|o
+B&B Hotel Münster Hafen|h||80|Albersloher Weg 7-13|48155||1y0|1to|o
+Hotel Krautkrämer|h||75|Zum Hiltruper See 173|48165||1gd|1yo|o
+Trip Inn Münster City|h||75|Berliner Platz 24|48143||1z7|1sq|o
+Hotel Europa|h|4|61|Kaiser-Wilhelm-Ring 26|48145||21v|1wj|o
+Tagungshotel Dunant|h||56|Sperlichstraße 27|48151||1wk|1ml|o
+Bildungshaus Mariengrund|h||54|Nünningweg 133|48161||230|17n|o
+Mauritzhof|h|4|52|Eisenbahnstraße 15|48143||20l|1ta|o
+Hotel am Wasserturm|h||47|Alexianerweg 9|48163||1de|19c|o
+Residenzia Hotel Grenadier|h|3|28|Rehrhofer Weg 121|29633||a01|kxq|o
+Agora|h||25|Bismarckallee 5|48151||1z1|1og|o
+Ambiente|h|3|21|Marktallee 44|48165||1ko|1vw|o
+Haus Hüerländer|h||21|Twerenfeldweg 4|48161||26k|15i|o
+Landgasthof Pleister Mühle|h||12|Pleistermühlenweg 196|48157||21c|2bu|o
+Das Landhotel Zur Mühle|h||6|Wolbecker Windmühle 15b|48167||1r9|2gh|o
+Pension Haselmann|h||5|Flaßkamp 41|48163||1ri|1bu|o
+Gasthaus Oertzewinkel|mh||3|Kreutzen 20|29633||9em|l1s|o
+Münster Apartment|mh||2|Warendorfer Straße 82|48145||21f|1x9|o
+Adler Hotel & Spa|h|||Johann-Krane-Weg 24|48149||24r|1j4|o
+Apothekerhaus|h|||Bismarckallee 25|48151||1yo|1no|o
+Bakenhof|h||||||1zs|1c6|o
+Bunte Villa Münster|h|||Hohe Geest 129|48165||1o1|1t8|o
+Central Hotel|h|||Aegidiistraße 1|48143||20c|1qa|o
+Cityhotel Münster|h|||Friedrich-Ebert-Straße 63|48153||1xe|1sh|o
+DJH Jugendherberge Jugendgästehaus Aasee|ah|||Bismarckallee 31|48151||1yk|1ne|o
+DJK Zentrum|h||||||25g|1mc|o
+Feldmann|h|||An der Clemenskirche 14|48143||20i|1s8|o
+Flowers|h|||Wolbecker Straße 16a|||1zu|1tz|o
+Gästehaus Asche|mh|||Westfalenstraße 144|48165||1l6|1tb|o
+H4 Hotel|h|||Stubengasse 33|48143||202|1ro|o
+Haus Niemann|h|||Bentelerstraße 4|48149||23s|1ho|o
+Hiltruper Hof|h|2||Westfalenstraße 148|48165||1l1|1tg|o
+Hof zur Linde|h|||Handorfer Werseufer 1|48157||28s|2b4|o
+Hotel Brintrup|h|||Roxeler Straße 579|48161||1yp|11d|o
+Hotel Busche|h||||||21b|1qw|o
+Hotel Conti|h|||Berliner Platz 2|48143||1ze|1sx|o
+Hotel Deutsches Haus|h|||Friedrich-Heinrich-Platz 1|29633||9wz|kr6|o
+Hotel International am Theater|h|3||Neubrückenstraße 12-14|48143||21q|1rg|o
+Hotel Münnich|h|3||Heeremansweg 13|48167||1r9|1zk|o
+Hotel Stadt Munster|h|||Wilhelm-Bockelmann-Straße 2|29633||9x3|kr0|o
+Hotel Stadt Munster - Gästehaus|h||||||9x3|kqt|o
+Hotel Windthorst|h|||Windthorststraße 19|48143||1zg|1sf|o
+Hubert|ah|||Hubertistraße 14|48155||1yh|1xd|o
+Ibis|h|||Engelstraße 53|48143||1yy|1s6|o
+Jellentrup|h|||Hüfferstraße 50|48149||20h|1l2|o
+Johanniter-Gästehaus und Akademie|ah||||||1ux|1p3|o
+Kinder Heu-und-Stroh Hotel|mh|||Davertstraße 276|48163||15d|1ng|o
+Klostermann|h|||Münsterstraße 25|48167||1oj|2j2|o
+Landhotel Heidkrug|h||||||a3x|ka7|o
+Marco Polo|h|||Bremer Platz 36|48155||1zn|1tw|o
+Martinihof|h|||Hörsterstraße 25|48143||21n|1sj|o
+Mövenpick Hotel Münster|h|4||Kardinal-von-Galen-Ring 65|48149||1z0|1l1|o
+Nordstern|ah|||Hoyastraße 3|48147||234|1pv|o
+Novotel|h|||Herwarthstraße|48143||1z0|1sh|o
+Oase - Zum Oertzetal|h|||Danziger Straße 74-76|||9yf|kof|o
+Oase Haus Schlichterheide|h||||||99t|lex|o
+Park Lodge|h|||Am Rohrbusch 77|48161||1xj|171|o
+Pensioni|mh||||||1tt|1oz|o
+Restaurant Münnich|h|3||Heeremansweg 11|48167||1rd|1zi|o
+Ringhotel Landhaus Eggert|h|||Zur Haskenau 81|48157||2fu|28l|o
+Rossi´s Bed & Breakfast|mh||||||1y8|1p0|o
+Schlafwaggon|ah||||||1we|28u|o
+Schloß Wilkinghege|h|||Steinfurter Straße 374|48159||27z|1fm|o
+Seezeit|h|3||Bismarckallee 47|48151||1y9|1ml|o
+Sleep Station|ah|||Wolbecker Straße 1|48155||204|1tj|o
+Stadthotel Münster|h|||Aegidiistraße 21|48143||1zx|1pv|o
+Tom & Polly|ah|||Hammer Straße 67|48153||1xb|1qg|o
+Tropicana Lüneburger Hof|h|||Friedrich-Heinrich-Platz 32|29633||9wl|kr7|o
+Wienburg|h|2||Kanalstraße 237|48147||274|1qh|o
+Zur Davert|h||||||1f4|1l0|o
+das OX|h|||Roxeler Straße 349|48161||1zu|1d2|o
+ibis budget|h|||Herwarthstraße 8|48143||1z0|1sf|o
+limehome|h|||Von-Steuben-Straße 15|48143||1yt|1sk|o
+stories by Grimm's|ah|||Verspoel 1|48143||1zm|1rb|o
+1|ch||||||1wq|29o|mo
+2|ch||||||1wr|29o|mo
+3|ch||||||1ws|29o|mo
+Appartement touristique (nom non renseigné)|ap|||Coerdestraße 36|||237|1qo|mo
+Appartement touristique (nom non renseigné)|ap||||||1wh|290|mo
+Blockhütte 1|ap||||||1wq|29o|mo
+Blockhütte 2|ap||||||1wr|29o|mo
+Blockhütte 3|ap||||||1ws|29o|mo
+Boardinghouse Münster|ap||||||21f|1st|mo
+Ferienwohnung|ap||||||1wh|290|mo
+Ferienwohnung Flaßkamp|ap|||Auf der Laer 62|48157||1vt|2dc|mo
+Ferienwohnung Liebermann|ap|||Schleienweg 8|29633||9zv|ku0|mo
+Ferienwohnung Mienert|ap||||||a0b|ku6|mo
+Hof Holtmann|ch|||Auf der Laer 50|48157||1vr|2cg|mo
+Im grünen Gremmendorf|ap|||Anton-Knubel-Weg 62|48167||1sc|24f|mo
+Kronsbeere|ap||||||9zs|kx1|mo
+gemütliches Wohnzimmer|ap||||||1wk|290|mo
+youpartments|ap|||Scharnhorststraße 64|||1y2|1mu|mo

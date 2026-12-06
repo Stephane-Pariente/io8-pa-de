@@ -1,0 +1,13 @@
+@de_trendelburg|51.4|9.3|de|Trendelburg
+Burghotel Trendelburg|h||22|Steinweg 1|34388||1cd|ya|o
+Hotel Gasthaus Brandner|h||12|Am Rathaus 5|34388||1cd|xg|o
+Landgasthof Textor;Restaurant Landgasthof Textor|h||11|Friedrichsfelder Straße 1|34388||1cv|10c|o
+Gast- und Pensionshaus Pilgereck|mh||3|Am Kirchhof 11|34388||1dj|1jz|o
+Dörnröschenblick|ah||||||14n|1ug|o
+Ferienhof Romberg|mh|||Reinhardswaldstraße 2|34388||1cb|183|o
+Zum Anker|mh|||Hofgeismarer Straße 21|34388||1dr|1il|o
+Appartement touristique (nom non renseigné)|ap|||Zur Alten Mühle 10|34388||1by|yf|mo
+Fachwerk & Mehr|ch|||Sababurger Straße 1|34388||1df|1k0|mo
+Ferienwohnung am Reinhardswald - Eichenlaub|ap||||||1cc|197|mo
+Karl-Henze-Freizeitanlage für Behinderte|ch|||Beckerseite 99a|34388||19p|1jo|mo
+Maison d'hôtes (nom non renseigné)|mh|||Altes Tor 8|34388||1c2|x8|mo

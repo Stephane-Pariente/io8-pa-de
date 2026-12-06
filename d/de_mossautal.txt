@@ -1,0 +1,32 @@
+@de_mossautal|49.5|8.7|de|Mossautal
+Hotel Garni-Haus Schönblick|h||3|Hüttenthaler Straße 33|64756||vm|1mu|o
+Deha Gastronomie|h|3|||||vq|1mr|o
+Haus Michaelis|ah|||Hauptstraße 117|64756||19y|1q4|o
+Hotelgasthof Schmucker|h|||Hauptstraße 91|64756||1c8|1q6|o
+Am Dalles|ch||||||vz|1mw|mo
+Berghof|ch||||||x8|1tc|mo
+Brack|ch||||||1d9|1se|mo
+Bärenhof|ch|||In der großen Harras 11|64756||uh|1mm|mo
+Chalet (nom non renseigné)|ch||||||x5|1wa|mo
+Chalet (nom non renseigné)|ch||||||xz|1wq|mo
+Daumsmühle|ch||||||15m|1s5|mo
+Dorfschänke|ch||||||xj|1rn|mo
+Dörflinger|ch||||||123|1mb|mo
+Ferienhof Christmann|ch||||||vt|1mx|mo
+Ferienhof Kredel|ch||||||1d1|1po|mo
+Hanst|ch||||||13d|1se|mo
+Haus Odenwald|ch||||||y0|1w4|mo
+Horn|ch||||||xl|1r3|mo
+Hoschbachhof|ch||||||1dk|1pl|mo
+Katzer|ch||||||xn|1t2|mo
+Krämer|ch||||||w2|1nn|mo
+Odenwälder Fachwerkhaus|ch||||||18q|1qb|mo
+Pöhland|ch||||||xz|1wq|mo
+Siefert|ch||||||xv|1tb|mo
+Siefertshof|ch||||||1hl|1ok|mo
+Talhof|ch||||||xn|1vp|mo
+Ursula|ch||||||143|1s0|mo
+Waldhubenhof|ch||||||x1|1w8|mo
+Zentlinde|ch||||||w3|1mw|mo
+Zum Roß|ch||||||1ch|1qs|mo
+Zur Mühle|ch||||||12o|1j8|mo

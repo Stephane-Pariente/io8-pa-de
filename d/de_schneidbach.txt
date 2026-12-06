@@ -1,0 +1,6 @@
+@de_schneidbach|47.5|10.3|de|Schneidbach
+Hotel Löwen|h||||||10r|1om|o
+Ferienwohnung Bayrhof|ap|||31|||10z|1m8|mo
+Ferienwohnung im grünen Allgäu|ap||||||12i|1ji|mo
+Haus Bergblick|ap||||||125|1j4|mo
+Haus Megele|ap||||||12d|1j1|mo

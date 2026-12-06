@@ -1,0 +1,11 @@
+@de_farchant|47.4|11.0|de|Farchant
+Explorer Hotel Garmisch|h|||Frickenstraße 22|82490||10o|xi|o
+Ferienwohnungen Alpenstern|mh|||Partnachstraße 3|82490||zl|v5|o
+Föhrenhof|h|||Frickenstraße 2|82490||104|wr|o
+Hotel Alter Wirt|h||||||106|vc|o
+Hotel Garni Zugspitz|h|||Mühldörflstraße 4|82490||zw|w1|o
+Kirchmayer|h|||Hauptstraße 14|82490||108|v3|o
+Beim Kramer|ap|||Gernweg 6|82490||109|v0|mo
+Farchanter Alm|ap|||Esterbergstraße 37|82490||z6|x9|mo
+Haus Bergwelt|ap|||Hauptstraße 12a|82490||10b|v5|mo
+Mountain Spirit|ap||||||115|up|mo

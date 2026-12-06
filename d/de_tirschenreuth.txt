@@ -1,0 +1,28 @@
+@de_tirschenreuth|48.9|7.0|de|Tirschenreuth
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+8Rooms-Altstadthotel|h|||Hospitalstraße 7|95643|||||1
+Ferienhof Schabner|mh|||Rothenbürg 2|95643||7d2|14t6|o
+Hotel Seenario|h|||Platz am See 1|95643||7jt|1576|o
+Pension Kistenpfennig|pe|||Dammstraße 8|95643||7k9|1577||1
+Privatpension Brigitte|pe|||Mitterteicher Straße 38|95643|||||1
+Privatpension Eckert-Schuller|pe|||Kornbühlstraße 7|95643|||||1
+Seenario Stadthotel und Restaurant am See|h|||Platz am See 1 + 2|95643|||||1
+Zur Alm|mh||||||7ki|151i|o
+Bärenhof|ap|||Rothenbürg 2 + 4|95643||||m|1
+Erlebnisbauernhof Kraus|ap|||Gründlbach 2|95643||||m|1
+Ferienhof Bauer|ap|||Kleinkonreuth 13|95643||sd|1c9i|m|1
+Ferienhof Hamann|ap|||Pilmersreuther Straße 17|95643||||m|1
+Ferienhof Hendlmühle|ch|||Hendlmühle 1|95643||7vb|15g6|mo
+Ferienwohnanlage Zur Himmelsleiter|ap|||Kornbühlstr. 55|95643||||m|1
+Ferienwohnung Altstadtherz|ap|||Dammstraße 12|95643||||m|1
+Ferienwohnung Beer|ap|||Schützenstr. 11|95643||||m|1
+Ferienwohnung Gleißner|ap|||Kanonikus-Mehler-Straße 4|95643||||m|1
+Ferienwohnung Mia|ap|||Tuchmacherstr. 18|95643||kf6|11x|m|1
+Ferienwohnung Zur alten Freibank|ap|||Hochwartstraße 17|95643||||m|1
+Gowerlhof|ap|||Rothenbürg 1|95643||7cu|14ti|m|1
+Grillmeierhof Hatlmichl|ap|||Gründlbach 5|95643||||m|1
+Haus Elfi|x|||Theresienstraße 23|95643||||m|1
+Hendlmühle|ap|||Hendlmühle 1|95643||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||772|154d|mo
+Meuerhof|ap|||Brunn 5|95643||||m|1
+Privatpension Luft|x|||Ringstraße 10|95643||||m|1

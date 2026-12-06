@@ -1,0 +1,13 @@
+@de_bergheim|50.8|6.5|de|Bergheim
+Brauhaus zur Krone|h|||Hauptstraße 78|50126||16k|124|o
+Gertruden-Eck|mh||||||1lx|1fo|o
+Hotel Bergheim an der Erft|h|||Zum Biotop 7|50127||139|165|o
+Hotel Meyer|h|||Beisselstraße 3|50126||16s|12t|o
+Hotel Restaurant im Dreieck|h||||||133|1dy|o
+Hotel52 Bergheim|h|||Kirchstraße|50126||17g|12i|o
+Joos-Hotel|h|||Walter-Gropius-Straße 12|50126||17r|sp|o
+Loher Eck|mh|||Zievericher Straße 21|50126||12t|zk|o
+Parkhotel Bergheim|h|||Kirchstraße 12|50126||170|131|o
+Petershof|mh|||Ohmstraße 19|50129||1hc|1ew|o
+Ferienwohnung Leyendecker|ap|||Jennerstraße 26c|50129||1h4|1tz|mo
+Haus am See -Zimmervermietung|ap|||Römerstraße 57a|50189||11s|ss|mo

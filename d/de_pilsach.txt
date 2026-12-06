@@ -1,0 +1,8 @@
+@de_pilsach|49.1|11.3|de|Pilsach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+hotelNEUMARKT|h||14||||1nd|1co|o
+Boaderwirt|mh||||||1gd|2fl|o
+Hotel Gasthof am Schloß|h|||Litzloher Straße 8|92367||1pt|1km|o
+Landgasthof Meier|h|||18|92367||1k0|2a3|o
+MEIER Hilzhof|h|||Hilzhofen 18|92367|||||1
+Hollweck´s Landoase|ap|||Unterried 3|92367||||m|1

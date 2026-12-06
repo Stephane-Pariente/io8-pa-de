@@ -1,0 +1,2 @@
+@de_oetzen|52.9|10.5|de|Oetzen
+Lindenzimmer Stöcken|mh||4|Hauptstraße 7|29588||tc|1d8|o

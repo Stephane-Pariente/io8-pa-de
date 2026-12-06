@@ -1,0 +1,5 @@
+@de_horstmar|51.9|7.1|de|Horstmar
+Holskenbänd|h||12|Schulstraße 12-14|48612||1e2|1m9|o
+Da Amici|h|||Schöppinger Straße 6|48612||1e6|1k6|o
+Smeddinck|h||||||17k|21f|o
+Ferienhof Reining|ap||||||1cn|1db|mo

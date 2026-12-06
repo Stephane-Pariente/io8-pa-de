@@ -1,0 +1,20 @@
+@de_hilpoltstein|49.0|11.0|de|Hilpoltstein
+Ferienwohnung & Gästezimmer Rixner|mh||5|Jahrsdorf A 19|91161||1bh|1wc|o
+Burgblick|mh|||Heuberg C C1|91161||1ld|1hd|o
+Faberhof Hip|mh|||Bahnhofstraße 58|91161||1gc|1cc|o
+Fuchsmühle|mh||||||1be|187|o
+Garni|h|||Christoph-Sturm-Straße 39|91161||1g2|1hk|o
+Gasthof Bögl|mh|||Zwingerstraße 12|91161||1gx|1gu|o
+Gutmann zur Post|h|3||Marktstraße 8|91161||1gl|1h5|o
+Johanns|h||||||1g8|1hf|o
+Qualitel|h|3||An der Autobahn O 4|91161||18o|206|o
+Sindersdorfer Hof|h|3||26|91161||19k|231|o
+Zum Schwarzen Roß|h|3||Marktstraße 10|91161||1gj|1h2|o
+Appartement touristique (nom non renseigné)|ap||||||1g7|1go|mo
+Appartement touristique (nom non renseigné)|ap||||||1fa|1gl|mo
+Appartement touristique (nom non renseigné)|ap||||||199|246|mo
+Chalet (nom non renseigné)|ch|4||Zell A A4|91161||12l|1ge|mo
+Ferienwohnung E. Schroll|ap|3|||||1g3|1ex|mo
+Ferienwohnung Familie Schüssler|ap|3||Höhenweg 6|91161||1iy|1hs|mo
+Gästehaus Baumann|ch|||28|91161||19m|238|mo
+Maison d'hôtes (nom non renseigné)|mh|3||Sperlingsgasse 2|91161||1h7|1gv|mo

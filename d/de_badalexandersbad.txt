@@ -1,0 +1,11 @@
+@de_badalexandersbad|49.9|11.8|de|Bad Alexandersbad
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Am Forst|mh|||Zum Nagelbrunnen 18|95680||w7|1ll|o
+Das Logierhaus|mh|||Markgrafenstraße 3|95680||xj|1p3|o
+Landhaus Am Forst|pe|||Zum Nagelbrunnen 18|95680|||||1
+Landhotel Riedelbauch|mh||||||ry|1o9|o
+Pension Schweizerhaus|mh|||Quellenweg 1|95680||we|1ol|o
+Roglermühle|mh|||Mühlenweg 4|95680||xk|1p9|o
+Soibelsmanns Hotel Alexandersbad|h|||Markgrafenstraße 24|95680||wn|1o1|o
+Tannenreuth|mh|||Zum Nagelbrunnen 14|95680||wa|1lq|o
+Villa Kunterbunt|h||||||vs|1hx|o

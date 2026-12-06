@@ -1,0 +1,5 @@
+@de_neuhausenerzgebirge|50.5|13.3|de|Neuhausen/Erzgebirge
+Hotel Jägerklause|h|||Rauschenbach 6|||1he|1iw|o
+Alte Schule|ch||||||1jg|1pp|mo
+Ferienwohnung Peter Müller|ap|||Hauptstraße 121|||1ke|1gy|mo
+Villa Hainberg|ap|||Hauptstraße 152|09544||1i1|1fy|mo

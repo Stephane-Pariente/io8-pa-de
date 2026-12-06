@@ -1,0 +1,9 @@
+@de_badiburg|52.0|7.9|de|Bad Iburg
+Altes Gasthaus Fischer - Eymann|h|||Schloßstraße 1|49186||17v|14r|o
+Am Urberg|mh|||Amtsweg 19|49186||1bs|wm|o
+Felsenkeller|h||||||17m|12r|o
+Gasthof Uthmann|h|||Bielefelder Straße 27|49186||14g|18o|o
+Haus Gladbeck|mh|||Tegelerweg 5|49186||18s|16b|o
+Hotel Im Park|h|||Am Kurgarten 30|49186||18z|12l|o
+Pension Otte|mh|||Robert-Hülsemann-Straße 38|49186||1a3|10j|o
+Hôtel (nom non renseigné)|h|||Zum Freden 41|49186||18i|18g|mo

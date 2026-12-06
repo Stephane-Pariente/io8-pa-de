@@ -1,0 +1,9 @@
+@de_zeilammain|49.9|10.4|de|Zeil am Main
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Kolb|h|||Krumer Straße 1|97475||v9|1ht|o
+Zeiler Esszimmer|mh|||Bahnhofstraße 2|||tj|1jg|o
+Ferienwohnung Christina|ap||3|Grabengärten 45|97475||uc|1h0|mo
+Appartement touristique (nom non renseigné)|ap||||||sh|1mc|mo
+Ferienwohnung "Zu den Weinbergen"|x|||Schmachtenberg 10|97475||||m|1
+Naturfreundehaus Warme Sonne|ch|||Warme Sonne 1|97475||vk|1lu|mo
+Wohnmobilstellplatz Zeil am Main|cp|||Parkplatz Tuchanger und Altstadtparkplatz|97475||||m|1

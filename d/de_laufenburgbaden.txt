@@ -1,0 +1,5 @@
+@de_laufenburgbaden|47.4|7.9|de|Laufenburg (Baden)
+Gasthaus Engel|mh|||Luttinger Straße 34|79725||1bw|1j5|o
+Hotel Gasthof Kranz|mh|||Luttinger Straße 22|79725||1ci|1jh|o
+Hotel Magnolie|h|||Wührestraße 5|79725||1bm|161|o
+Hotel Rebstock|h|||Hauptstraße 28|79725||19m|19b|o

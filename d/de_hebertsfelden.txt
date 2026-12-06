@@ -1,0 +1,6 @@
+@de_hebertsfelden|48.3|12.7|de|Hebertsfelden
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ponzaunerhof|pe|||Ponzaun 2|84332|||||1
+Ferienhaus Sonnenschein|ap|||Holzhamm 23|84332||182|yy|m|1
+Ferienhaus Sonnenschein|ap|||Holzhamm 23|84332||182|yy|m|1
+Ferienhof March|ap|||March 2|84332||||m|1

@@ -1,0 +1,6 @@
+@de_oberschona|50.7|13.1|de|Oberschöna
+Hotel-Pension Sonnenschein|h||9|Dorfstraße 94|09600||1go|1c1|o
+Oelmühle|mh||3|Dorfstraße 101|09600||1ft|1dt|o
+Landhotel "Zur Kutsche"|h|||An der Hauptstraße 28|09600||1jx|14j|o
+Landhotel Kleinschirma|h|||Freiberger Straße 65|09600||1lf|1gp|o
+Ferienwohnung am Rittergut|ap|||Am Geyersberg 3A|09600||1if|16h|mo

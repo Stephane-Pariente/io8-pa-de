@@ -1,0 +1,15 @@
+@de_butzbach|50.2|8.4|de|Butzbach
+Wilhelmshöhe Restaurant & Eventlocation|mh||11|Kleeberger Straße 51|35510||1t5|1yt|o
+Deutsches Haus|h|||Bahnhofsplatz 9|35510||1sd|22y|o
+Hotel Hessischer Hof|h|3||Weiseler Straße 43|35510||1s8|238|o
+Hotel Römer|h|3||Jakob-Rumpf-Straße 2|35510||1sj|232|o
+Johanniter-Hotel|h|||Hoch-Weiseler Weg 1|35510||1nb|25q|o
+Villa Gernsheim|h||||||1ta|24e|o
+Zur Friedenslinde|h||||||1ur|2d9|o
+Appartement touristique (nom non renseigné)|ap||||||1u6|22m|mo
+Chalet (nom non renseigné)|ch|||Höhenweg 21|35510||1eb|1ng|mo
+Ferienwohnung Isselquelle|ap|||Backgasse 13|35510||1gm|1od|mo
+Ferienwohnung Schlösser|ap|||Höhenweg 31|35510||1ef|1mz|mo
+Gästehaus am alten Amtsgericht|ap||||||1sg|23o|mo
+Hôtel (nom non renseigné)|h||||||1st|23u|mo
+Zum Felsenkeller|ap|||Untergasse 11A|35510||1k0|17a|mo

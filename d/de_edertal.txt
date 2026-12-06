@@ -1,0 +1,30 @@
+@de_edertal|51.0|8.8|de|Edertal
+Waldhotel Dornröschenshöh|h||34|Bringhäuser Straße 76|34549||1di|1tt|o
+Ferienanlage Edertaler Hof|mh||14|Hemfurther Straße 21|34549||1aq|25q|o
+Pension Haus Talblick|mh||10|Zur Sperrmauer 45|34549||1dl|1z9|o
+Gasthaus "Zum Wesetal"|mh||8|Wesetalstraße 8|34549||13j|218|o
+Gasthaus Zorn|mh||8|Edertalstraße 7|34549||13u|2wf|o
+Pension Zur Bathildisquelle|mh||3|Wesetalstraße 4|34549||13l|21j|o
+Haus Schönblick|mh||2|Emdenau 3|34549||11r|1r0|o
+Edersee Terrassenhotel|h|||Randstraße 4|34549||1fy|1zz|o
+Fünfseeblick|h|||Kurstraße 6|34549||1b8|1ih|o
+Hotel Floren|h|||Zur Sperrmauer 59|34549||1e3|1zd|o
+Landgasthof Ederwellen|h|||Edertalstraße 4|34549||13v|2wo|o
+Reiterparadies Talhof|mh|||Obere Stiegel 9|34549||14x|2v6|o
+Seminarzentrum fünfseenblick|mh||||||1bb|1id|o
+Terassenhotel Seepromenade|h|||Randstraße 4|34549||1fy|1zx|o
+Zündstoff-City Western-Motel|mo|||Am Weiher 1|34549||1ay|1ye|o
+Edersee Auszeit|ap||12||||1g6|1s3|mo
+Apartmenthaus "Am Gersthof"|ap||5|Am Gersthof 5|34549||zm|1ni|mo
+Appartement touristique (nom non renseigné)|ap||||||1bu|1xb|mo
+Chalet (nom non renseigné)|ch||||||1cz|1yg|mo
+Ferienresort Edersee|ch||||||1cu|1yf|mo
+Ferienwohnung "Am Edersee"|ap|||Daudenbergstraße 5a|34549||1bn|1iy|mo
+Ferienwohnung "Schöne Aussicht"|ap|||Auf dem Kleinen Felde 2|34549||141|1zv|mo
+Ferienwohnung Beate Engelhardt|ap|||Heimbachstraße 37|34549||141|20e|mo
+Ferienwohnung Sölzer|ch|4||Fünfseenblickstraße 1|34549||1bi|1in|mo
+Haus Ronja|ch|||Ferienstraße 1|34549||1dn|205|mo
+Haus im Glück|ch|||Ederstraße 41|34549||1ds|20p|mo
+Naturlodges Edersee|ch|||Talstraße 11|34549||1dk|20i|mo
+Puckels Pension|ap|||Bergheimer Straße 18|||19h|2lx|mo
+Zur Sperrmauer|ch|||Südstraße 14|34549||1e1|1ys|mo

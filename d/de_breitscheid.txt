@@ -1,0 +1,12 @@
+@de_breitscheid|50.4|7.3|de|Breitscheid
+Boarding House Breitscheid|h||10|Auf der Hub 4|35767||25v|6qd|o
+Villa Jani Bed & Breakfast|mh||5|Kirchstraße 30|35767||27a|6u3|o
+Breitscheider Stube|mh|||Schönbacher Straße 34|35767||262|6wv|o
+Gästehaus Klös|mh|||Tiergartenstraße 4|35767||27g|6u9|o
+Hotel Ströhmann|h|||Gusternhainer Straße 11|35767||21q|6rz|o
+Landgasthaus Ströhmann|h|||Gusternhainer Straße 11|35767||21p|6ry|o
+Paganetti's Gasthof "Zur Erholung"|h|||Waldbreitbacher Straße 15|53547||17q|14v|o
+Pension Lehr|mh|||Tannenweg 7|35767||26i|6t5|o
+Ferienwohnung Moos|ap|||Zillertal 6|35767||222|6sf|mo
+Ferienwohnung Zum Barstein|ap|||Sachsenstraße 14|35767||222|6qo|mo
+Paganettis Chalet|ch|||Waldbreitbacher Straße 5|53547||17i|14e|mo

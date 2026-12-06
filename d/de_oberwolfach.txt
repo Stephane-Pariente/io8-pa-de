@@ -1,0 +1,5 @@
+@de_oberwolfach|48.2|8.1|de|Oberwolfach
+3 Könige|h|||Wolftalstraße 28|77709||ww|w3|o
+Hotel-Café Schacher|h|||Alte Straße 2a|77709||vw|wd|o
+Landhotel Hirschen|h|3||Schwarzwaldstraße 2|77709||145|z4|o
+Zum Walkenstein|h|||Burgfelsen 2|77709||13o|ys|o

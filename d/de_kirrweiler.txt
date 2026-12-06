@@ -1,0 +1,6 @@
+@de_kirrweiler|49.1|8.0|de|Kirrweiler
+Gästehaus Schreieck|mh|||Marktstraße 59|67489||1j8|1ac|o
+Hotel Garni Sebastian|h||||||1kc|183|o
+Wein- und Gästehaus J. u. A. Spieß|mh||||||1jw|198|o
+WeinQuartier Minges|h|||Hauptstraße 3|67489||1k4|1a0|o
+Weingut Roth|mh||||||1j2|1ae|o

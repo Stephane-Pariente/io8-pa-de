@@ -1,0 +1,5 @@
+@de_bockenheim|49.5|8.0|de|Bockenheim
+Pension Petry|mh||12||||si|1en|o
+Gästehaus Brehm|mh|||Ballheimer Weg 3|67278||ry|1e8|o
+Wein & Gästehaus Brand|mh|||Weinstraße 7|67278||s5|1eb|o
+Ferienwohnung Benss|ap|||Oberer Graben 6b|||sk|1e5|mo

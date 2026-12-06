@@ -1,0 +1,10 @@
+@de_zwenkau|51.0|12.1|de|Zwenkau
+Pension Schmidt|mh||3|Coburger Straße 9|04442||1ip|1od|o
+Ferienhof Nerlich|mh|||Kurze Straße 3|04442||1oz|1a8|o
+Hotel Seehof|h|||Zur Harth 1|04442||1o1|1ux|o
+Landpension Zwenkau|mh|||Am Amselweg 8|04442||1lc|1bh|o
+Pension Floßmann|mh|||Schulstraße 1|04442||1mh|1qu|o
+Pension Rüssen|mh|||Otto-Rudolph-Straße 2|04442||1fs|1ln|o
+Pension am Wasserturm|h|||Arthur-Mahler-Straße 18|04442||1ow|1sa|o
+Pension am Wasserturm Haus 2|h|||Weberstraße 8|04442||1ou|1s7|o
+Groh (Ferienwohnungen)|ap|||Seepromenade 5|04442||1sz|1sr|mo

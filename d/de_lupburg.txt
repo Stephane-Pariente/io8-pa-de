@@ -1,0 +1,5 @@
+@de_lupburg|0|0|de|Lupburg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus Wagner|pe|||Seibertshofen 9|92331|||||1
+Pension Georg Walter|pe|||Degerndorf A1|92331|||||1
+Pension Maria|pe|||Hohenfelser Straße 11|92331|||||1

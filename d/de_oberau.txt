@@ -1,0 +1,6 @@
+@de_oberau|47.4|11.0|de|Oberau
+Edelweiß|mh||||||192|106|o
+Gästehaus Mack|mh||||||18v|10a|o
+Hotel Alpenhof|h|||Münchner Straße 11|82496||1a3|130|o
+Hotel Forsthaus|h|||Hauptstraße 1|82496||18e|12b|o
+Ferienwohnung Gabriele|ap|||Höfelestraße 23a|82496||18w|zh|mo

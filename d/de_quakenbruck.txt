@@ -1,0 +1,7 @@
+@de_quakenbruck|52.5|7.8|de|Quakenbrück
+Bahnhofs Hotel|h||||||1cd|15k|o
+Hagspihl|h|||Lange Straße 66|49610||1de|17x|o
+Hotel Niedersachsen|h|||Sankt Antoniort 2|49610||1cb|17c|o
+Hotel Oldenburger Hof|h|||Wilhelmstraße 27|49610||1cw|15c|o
+Hotel VELO|h|3||Artlandstraße 55|49610||1be|z8|o
+Menke|ch|||Wohldstraße 5c|49610||1e8|191|mo

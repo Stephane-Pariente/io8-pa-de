@@ -1,0 +1,11 @@
+@de_wunsiedel|49.9|11.8|de|Wunsiedel
+Goldener Löwe|ah|||Egerstraße 45|95632||12x|1m0|o
+Jugendherberge Wunsiedel|ah|||Am Katharinenberg 4|95632||10r|1ls|o
+Molo Rouge|h|||An der Zollbrücke 2|95632||11e|1kt|o
+Wunsiedler Hof|h||||||12j|1l3|o
+Ferienhaus Herrmann|ap|||Zur Aacherwiese 19|95632||yr|19y|mo
+Ferienhof Lang|ap|||Burgstraße 7|95632||za|1aw|mo
+Ferienwohnung Sebastian|ap|||Oberer Stollenmühlweg 6|95632||z2|1bo|mo
+Haus Krauß|ap|||Binger Weg 13|95632||yo|19r|mo
+Naturfreundehaus Röhrberghaus|ch|||Hofer Straße 50|95632||14s|1gz|mo
+Stollenmühle|ch||||||y8|1ch|mo

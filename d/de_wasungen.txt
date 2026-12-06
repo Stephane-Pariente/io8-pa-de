@@ -1,0 +1,12 @@
+@de_wasungen|50.5|10.1|de|Wasungen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension Zum Paradies|mh||7|Bahnhofstraße 5|98634||18z|21a|o
+Burg Maienluft|h||||||1a6|23g|o
+Gaststätte zur Post|mo|||Dorfstraße 3|98634||1a5|10n|o
+Jugendherberge Hümpfershausen "Schloss Sinnershausen"|ah|||Sinnershäuserstraße 42|98634||1ba|yq|o
+Oberwallbachsmühle|mh||||||17l|2fl|o
+Pension Rosenbusch|mo|||Sinnershäuser Straße 2|98634||1am|10d|o
+RhönRanch|mh|||Dörrensolz 9|98634||t0|17a|o
+Zur Glocke|mh||||||zt|zc|o
+Ferienwohnung Schamberger|ap|||Mehmelser Straße 2|98634||18h|219|mo
+RadlerEck Wasungen|x|||Zur Peterskirche 1|98634||||m|1

@@ -1,0 +1,9 @@
+@de_germersheim|49.0|8.2|de|Germersheim
+Germania|mh|||Klosterstraße 9|76726||1p0|1b9|o
+Germersheimer Hof|h|||Josef-Probst-Straße 15a|76726||1oj|19p|o
+Hotel Kleine Festung|h|||Hauptstraße 18|76726||1p0|1c6|o
+Hotel Quartier 8|h|||Sandstraße 8|76726||1ot|1bl|o
+Kurfürst|h|||Oberamtsstraße 1|76726||1or|1b5|o
+Ferienwohnung "Orchidee"|ch|||Langgewannstraße 30|76726||1ip|180|mo
+Ferienwohnung Haus "Jäger"|ch|||Ulmenstraße 17|76726||1j5|16b|mo
+Ferienwohnung Heinrich|ch|||Rosenstraße 3|76726||1j4|173|mo

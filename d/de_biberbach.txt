@@ -1,0 +1,5 @@
+@de_biberbach|48.4|10.7|de|Biberbach
+Gasthof Magg|mh|||Hauptstraße 8|86485||ww|uu|o
+Gästehaus Sankt Gregor|mh||||||55s|5tf|o
+Huckerwirt|mh|||Am Kirchberg 18|86485||w5|vm|o
+Schmidtner|mh|||30|||52m|5sw|o

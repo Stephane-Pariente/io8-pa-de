@@ -1,0 +1,4 @@
+@de_harmsdorf|54.1|10.7|de|Harmsdorf
+Kavaliershaus|ch|||Gut Güldenstein|23738||x4|11v|mo
+Kayhof|ch||||||10q|ug|mo
+Marstall|ch|||Gut Güldenstein|23738||x4|11l|mo

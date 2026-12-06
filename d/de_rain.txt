@@ -1,0 +1,3 @@
+@de_rain|48.5|10.8|de|Rain
+Lutz|h|||Hauptstraße 52|86641||1gv|w4|o
+Living Rain|ap|||Unterer Kirschbaumweg 1-3|86641||1gq|11d|mo

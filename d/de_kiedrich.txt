@@ -1,0 +1,5 @@
+@de_kiedrich|49.9|7.9|de|Kiedrich
+Klostermühle|h|||An der Klostermühle 3|65399||10p|1ln|o
+Nassauer Hof|h|||Bingerpfortenstraße 17|65399||133|1dy|o
+Wald.Weit|h|||Am Hahnwald 1|||15d|1b9|o
+Hôtel (nom non renseigné)|h||||||15b|1b1|mo

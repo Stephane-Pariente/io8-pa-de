@@ -1,0 +1,8 @@
+@de_lauterhofen|49.2|11.3|de|Lauterhofen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Dekanatsjugendhaus Grafenbuch|ah|||1|92283||1le|1o2|o
+Pension Poppel|h||||||1eu|169|o
+Pension Poppel, Mitterrohrenstadt|mh||||||1et|169|o
+Birkenhäusle|ap|||Am Birkenholz 7|92283||||m|1
+Chalet (nom non renseigné)|ch||||||1b1|1lb|mo
+Haisl am Berg|ch|||2|92283||1d9|2hk|mo

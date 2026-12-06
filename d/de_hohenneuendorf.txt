@@ -1,0 +1,8 @@
+@de_hohenneuendorf|52.5|13.1|de|Hohen Neuendorf
+Alte Schäferei|mh|||Dorfstraße 3|||1bz|1p3|o
+BioHotel am Lunik Park|h|||Stolper Straße 8|16540||198|1ep|o
+Dewalds Kaffeehaus|mh||||||191|1fm|o
+Gasthaus-Pension Strammer Max|mh||||||1b2|1fv|o
+Hotel Bergfelde|h|||Birkenwerderstraße 14|16562||1ct|1ne|o
+Knüppel Privatzimmer|h|||Friedrich-Naumann-Straße|16540||1bz|18h|o
+Zum grünen Turm|h|||Oranienburger Straße 58|16540||1by|1dw|o

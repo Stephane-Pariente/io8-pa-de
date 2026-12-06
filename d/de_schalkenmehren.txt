@@ -1,0 +1,14 @@
+@de_schalkenmehren|50.0|6.7|de|Schalkenmehren
+Hotel Michels|h||51||||19x|18w|o
+Café Maarblick|h|||Maarstraße 16|54552||1a7|17w|o
+Café del Maar|mh|||Maarstraße 9|54552||1a1|17s|o
+Hotel Schneider am Maar|h|4||Maarstraße 22|54552||1a5|17m|o
+Hotel-Pension Maarblick|h||||||1a8|17t|o
+Ferienhaus Gisela|ch||2|Maarstraße 26a|54552||1a6|17d|mo
+Alter Bahnhof|ap||||||1au|1b4|mo
+Casa Schalkenmehren Grande|ap||||||19p|18x|mo
+Ferienwohnung Dietrich|ap||||||19u|172|mo
+Ferienwohnung Schäfer|ap|||Zur Sternwarte 13|54552||19k|180|mo
+Haus Hinneres|ap||||||1a1|17z|mo
+Marberg Resort|ap|||Höhenweg 1|54552||19j|17h|mo
+Zauberhaft|ap||||||19s|195|mo

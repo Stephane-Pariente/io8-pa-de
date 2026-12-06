@@ -1,0 +1,6 @@
+@de_grunstadt|49.4|8.0|de|Grünstadt
+Hotel Jakobslust|h|||Jakobstraße 15|67269||1aj|19c|o
+Hotel Villa Brenner (vormals Roos)|h||||||1a0|19y|o
+Pension Haardtblick|mh|||In der Haarschnur 5|67269||197|1bw|o
+Pfalzhotel Asselheim|h|||Holzweg 6-8|67269||1dc|18z|o
+Stadt-Cafe-Pension|mh||||||19n|19x|o

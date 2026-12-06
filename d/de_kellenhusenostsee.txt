@@ -1,0 +1,10 @@
+@de_kellenhusenostsee|54.0|10.9|de|Kellenhusen (Ostsee)
+Hotel Erholung|h|||Am Ring 31|23746||1gi|18e|o
+Appartement touristique (nom non renseigné)|ap|||Am Ring 11|23746||1gr|18w|mo
+Ferienwohnungen Gaebert|ap|||Seestraße 2a,4|23746||1h2|190|mo
+Haus Holgünt|ap|||Seestraße 6|23746||1h1|193|mo
+Haus Ilse|ap|||Am Ring 10|23746||1gu|18t|mo
+Haus Meerfried|ap|||Seestraße 8|23746||1h1|198|mo
+Haus am Meer|ap|||Am Ring 8|23746||1gw|18r|mo
+Leuchtturmheimat|ap|||Leuchtturmweg 3|23746||1hl|19p|mo
+Seerose|ap|||Am Ring 5|23746||1gz|18t|mo

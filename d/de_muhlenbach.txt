@@ -1,0 +1,8 @@
+@de_muhlenbach|48.1|7.9|de|Mühlenbach
+Cafe-Pension Pfaus|mh|||Pfauß 2|77796||xg|1g4|o
+Gasthaus zum Ochsen|h|||Hauptstraße 27|77796||16f|1mr|o
+Roter Bühl|h|||Pfauß 4|77796||y0|1gh|o
+Blockhaus Paepke|ch||2|Hagsbach 19|||13u|1ep|mo
+Adler-Pelzmühle|ap||||||s5|1ed|mo
+Appartement touristique (nom non renseigné)|ap||||||10m|1p3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||s6|1el|mo

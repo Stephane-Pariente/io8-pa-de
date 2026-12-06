@@ -1,0 +1,7 @@
+@de_wutach|47.7|8.2|de|Wutach
+Pension Hirschen|mh||9|Hauptstraße 44|79879||12l|1w4|o
+Gasthaus "Zum Frieden"|mh|||Bonndorfer Straße 15|79879||ym|1hs|o
+Gasthof "Zum Kranz"|mh|||Im Winkel 7|79879||yz|1io|o
+Hotel Gasthof zur Burg|h|||Hauptstraße 31|79879||129|1vs|o
+Ferienwohnung Holzhaus Wutach|ap||5|Liebhaldenweg 20|79879||zc|1js|mo
+Schwarzwaldbauernhaus|ch||5|Dillendorfer Straße 1|79879||ss|1rw|mo

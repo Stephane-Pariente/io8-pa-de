@@ -1,0 +1,6 @@
+@de_kupferzell|49.0|9.5|de|Kupferzell
+Hohenlohehaus|h|||Bahnhofstraße 2|74635||1qy|1g9|o
+Landhotel Beck|h|||Goldbacher Straße 11|74635||1d4|1eg|o
+Landhotel Gasthof Krone|h|||Hauptstraße 40|74635||1kd|1v4|o
+Landhotel Günzburg|h|||Hauptstraße 1|74635||1kl|1u5|o
+Moxy Kupferzell Hohenlohe|h|||Günther-Ziehl-Straße 3|74635||1kw|1ee|o

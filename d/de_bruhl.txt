@@ -1,0 +1,32 @@
+@de_bruhl|49.3|6.7|de|Brühl
+Sunday Hotel Köln Brühl|h|3|157|Römerstraße 1|50321||bq2|1hh|o
+Atrium Apart|h||66|Kurfürstenstraße 39b|50321||bvd|1k3|o
+Bonprix|h|2|34|Hamburger Straße 18|50321||bxj|1n3|o
+Brühler Hof|h|3||Brühler Straße 47-49|68782||u2|e2x|o
+Charles Lindbergh|h||||||bkl|1dm|o
+Hotel Trafohaus am Kaiserbahnhof|h|||Kierberger Straße 158b|50321||bve|1gj|o
+Hotel am Stern|h|3|||||brs|1jv|o
+Jägerhof|h|||Euskirchener Straße 130|50321||bob|1fz|o
+Ling Bao|h|4||Berggeiststraße 31-41|50321||bka|1f7|o
+Matamba|h|||Berggeiststraße 103|50321||bk7|1eb|o
+RNK Hotel Brühl|h|||An den Werften 9|68782||ul|e68|o
+RS Hotel|h|||Uhlstraße 118|50321||brl|1jk|o
+SIX! Boutique Hotel|h||||||bsj|1kx|o
+Ferienhaus Dall-Wilhelms|ch||2||||bo4|1fz|mo
+Appartement touristique (nom non renseigné)|ap|||Auf den Steinen 17|50321||bmf|1hu|mo
+Appartement touristique (nom non renseigné)|ap|||Am Hülderberg 6D|||bn7|1f9|mo
+Appartement touristique (nom non renseigné)|ap|||Euskirchener Straße 218|||bnb|1el|mo
+Appartement touristique (nom non renseigné)|ap|||Flechtenweg 16A|50321||bl1|1o6|mo
+Appartement touristique (nom non renseigné)|ap|||Oberstraße 30|50321||blh|1nu|mo
+Appartement touristique (nom non renseigné)|ap|||Pützgasse 36|||bmm|1gr|mo
+Appartement touristique (nom non renseigné)|ap|||Kurfürstenstraße 6c|||bub|1kq|mo
+Appartement touristique (nom non renseigné)|ap|||Ginsterhang 2D|||bs8|1bu|mo
+Appartement touristique (nom non renseigné)|ap|||Parkstraße 15A|||bsf|1nw|mo
+Appartement touristique (nom non renseigné)|ap|||Pehler Hülle 16|||bo4|1i6|mo
+Appartement touristique (nom non renseigné)|ap|||Ulmenweg 48|||ble|1dh|mo
+Appartement touristique (nom non renseigné)|ap|||Hauptstraße 79A|50321||bwy|1h4|mo
+Appartement touristique (nom non renseigné)|ap|||Hermannstraße 2|||bt1|1k3|mo
+Appartement touristique (nom non renseigné)|ap|||Heinestraße 3|50321||bra|1ic|mo
+Appartement touristique (nom non renseigné)|ap|||Burgpfad 1|50321||bp3|1gn|mo
+Ferienwohnung Dom|ap|||Steingasse 114|||bmo|1gy|mo
+Phantasialand Appartement|ap||||||bn1|1fz|mo

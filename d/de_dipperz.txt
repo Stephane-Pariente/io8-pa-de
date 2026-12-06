@@ -1,0 +1,6 @@
+@de_dipperz|50.4|9.6|de|Dipperz
+Rhön Residence|h||109|Knesheckenweg 2|36160||wo|1nq|o
+Biohotel LindenGut|h||10|Kohlgrunder Weg 1|36160||xc|1h7|o
+Alte Scheune|mh|||Küppelweg 1|36160||11p|1dc|o
+Haflinger Hof|ah|||An der Kirche 2|36160||ym|1ra|o
+Ferienwohnung "Rhön Antik"|ap|||Knesheckenweg 1a|36160||wp|1ny|mo

@@ -1,0 +1,12 @@
+@de_balve|51.2|7.6|de|Balve
+Hotel Antoniushütte|h|4|50|Eisborner Dorfstraße 10|58802||1fn|26v|o
+Haus Recke|h|3|14|Binolen 1|58802||1ba|20g|o
+Haus Felsenruh|h|||Am Pickhammer 8|58802||y0|1vg|o
+Hotel Zur Post|h|3||Eisborner Dorfstraße 3|58802||1fq|26y|o
+Hotel garni Zum Drosten|h|2||Mühlenweg 4|58802||10h|21p|o
+Hotel-Restaurant Haus Padberg|h|||Hönnetalstraße 2|58802||10o|21c|o
+Pension Waltermann|mh|||Sankt Johannesstraße 10|58802||zk|21f|o
+Schultenhof|mh|||Leveringhausen 1|58802||wq|1er|o
+Waldgasthaus-Pension Klingelborn|mh||||||13g|20i|o
+Ferienwohnung Mammut|ap|||Alte Gerichtsstraße 10|58802||106|211|mo
+Jugendgästehaus Bahnhof Garbeck|ch|||Am Pickhammer 1|58802||xp|1uk|mo

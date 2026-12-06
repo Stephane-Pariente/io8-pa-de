@@ -1,0 +1,6 @@
+@de_donzdorf|48.5|9.6|de|Donzdorf
+Becher|h||||||1fj|1mw|o
+Gästehaus am Reiterhof Mutschler|mh|||Hagenbucher Mühle 3/1|73072||1j8|1pr|o
+Hotel Spielerparadies Chris|h||||||182|1d7|o
+Kuchalber Hof|h|3||Kuchalb 10|73072||189|1oz|o
+Stern|mh|||Hauptstraße 66|73072||1fw|1mp|o

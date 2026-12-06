@@ -1,0 +1,3 @@
+@de_bocka|50.7|11.8|de|Bocka
+Hotel "Hohe Reuth"|h|||Kleinbocka 22|07589||t1|1br|o
+Hotel Am Eichberg|h||||||yi|12b|o

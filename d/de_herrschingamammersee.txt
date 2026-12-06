@@ -1,0 +1,14 @@
+@de_herrschingamammersee|47.8|11.0|de|Herrsching am Ammersee
+Ammerseehotel|h|3|||||1hb|1bh|o
+Andechser Hof|h|3||Zum Landungssteg 1|82211||1it|1bi|o
+Chalet Kiental|h|||Andechsstraße 4|82211||1iy|1dh|o
+Gasthof Hotel DIE POST|h|||Andechsstraße 1|82211||1j3|1dc|o
+Haus Angelika|h||||||tr|1d1|o
+SVG Gästehaus Hotel Garni|mh||||||1gw|1bh|o
+Schullandheim Bildungsstätte Begegnungsstätte Wartaweil|ah|||Wartaweil 45|82211||1c5|16b|o
+Seehof|h|3||Seestraße 58|82211||1i7|1b0|o
+Ferienwohnung AMMERSEE.HOLIDAY|ap||4|Summerstraße 8|82211||1i0|1b5|mo
+Appartement touristique (nom non renseigné)|ap||||||1h7|1ca|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Wartaweil 76/77|82211||18q|15w|mo
+Ferienwohnung Schreiber|ap|||Mühlfelder Straße 43|82211||1hq|1c9|mo
+Gästehaus Jäger|ch|||1|82211||1mx|187|mo

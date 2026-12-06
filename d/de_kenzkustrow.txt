@@ -1,0 +1,4 @@
+@de_kenzkustrow|54.2|12.6|de|Kenz-Küstrow
+Appartement touristique (nom non renseigné)|ap||||||181|1jb|mo
+Ferienwohnung Alte Schmiede|ap|||Hauptstraße 6|18314||13r|1dg|mo
+Ritter Zipke|ap|||Hofstraße 19|18314||139|1d0|mo

@@ -1,0 +1,137 @@
+@de_hannover|52.2|9.5|de|Hannover
+Four Points Flex by Sheraton Hannover|h||329|Lathusenstraße 35|30625||1dr|2a0|o
+Wyndham Hannover Atrium|h|4|222|Karl-Wiechert-Allee 68|30625||1hp|2a4|o
+Leonardo Hotel Hannover City Center|h|4|220|Andreas-Hermes-Platz 1|30161||1du|1w4|o
+Leonardo Hotel Hannover Medical Park|h|3|208||||1g9|2d0|o
+DoubleTree by Hilton Hannover Schweizerhof|h||200|Hinüberstraße 6|30175||1d1|1wo|o
+H+ Hotel Hannover|h|4|179||||12d|2k3|o
+Leonardo Hotel Hannover|h|4|178|Tiergartenstraße 117|30559||194|2kj|o
+Me and All Hotel Hanover|h|4|165|Aegidientorplatz 3|30159||1aw|1vt|o
+Designhotel + CongressCentrum Wienecke XI.|h|4|140|Hildesheimer Straße 380|30519||zd|250|o
+Yors|h||140|Fernroder Straße 9|30161||1dl|1vz|o
+ibis Hannover City|h|2|125|Vahrenwalder Straße 113|30165||1ig|1tc|o
+Vienna House Easy by Wyndham|h||72|Weidendamm 2|30167||1f4|1s8|o
+City Hotel Hannover|h||48|Limburgstraße 3|30159||1cd|1te|o
+Hotel Savoy|h|4|22|Schloßwender Straße 10|30159||1e2|1qr|o
+Hotel Reverey|h||15|Aegidiendamm 8|30169||1af|1vl|o
+A&C Hotel|h|3||Hamburger Allee 55|30161||1ey|1tn|o
+Alexander Business Hotel|h|||Goethestraße 2|30169||1co|1s4|o
+Appartementhaus Herrenhäuser Gärten|h||||||1hb|1ma|o
+Avalon Bed & Breakfast|h|||Ferdinand-Wallbrecht-Straße 10|||1gq|1xd|o
+B&B Hotel|h|||Philipsbornstraße 2|30165||1ga|1sv|o
+B&B Hotel Hannover-Lahe|h|||Rendsburger Straße 8|30659||1p9|2kl|o
+B&B Hotel Hannover-Nord|h|||Rendsburger Straße 7|30659||1p1|2k3|o
+B&D Hotel|h|||Lützowstraße 1|30159||1cn|1ry|o
+Bed'n Budget Hostel|ah||||||zk|250|o
+Bei Hölzchen|h|||Peiner Straße 87|30519||134|26p|o
+Best Western Hotel Der Föhrenhof|h|||Kirchhorster Straße 22|30659||1nb|2if|o
+Best Western Premier Parkhotel Kronsberg|h||||||yd|2fj|o
+BoxHotel|ah|||Herschelstraße 19|30159||1eh|1sv|o
+Brauereigaststätte Wienecke XI.|h|||Hildesheimer Straße 380|30519||zg|257|o
+Central-Hotel KAISERHOF|h|||Ernst-August-Platz 4|30159||1d0|1uf|o
+Centrum Hotel Mitte|h||||||1bn|1ud|o
+Charlton|h|||Gustav-Adolf-Straße 6|30167||1ek|1qz|o
+City Panorama|h|||Münzstraße 5|30159||1cs|1s8|o
+Cityhotel Thüringer Hof|h||||||1bi|1ub|o
+Concorde Hotel Am Leineschloss|h|||Am Markte 12|30159||1bl|1ta|o
+Congress Hotel am Stadtpark|h|4||Clausewitzstraße 6|30175||1cn|23a|o
+Courtyard by Marriott|h|||Arthur-Menge-Ufer 3|||18z|1tc|o
+DJH Jugendherberge Hannover International|ah|||Ferdinand-Wilhelm-Fricke-Weg 1|30169||16x|1s0|o
+DORMERO Hotel Hannover|h|||Hildesheimer Straße 34-38|30169||19n|1wm|o
+Design Hotel Wiegand|h|||Lange Laube 20|||1d5|1rk|o
+Fora Hotel Hannover|h||||||1li|1u3|o
+Gasthaus Hannover|h|||Bockmerholzstraße 4|30539||100|2or|o
+Gaststätte Kaiser|mh||||||1gc|1o5|o
+Grand Hotel Mussmann|h||||||1cq|1uw|o
+Grand Palace Hotel|h|4||Lavesstraße 77|||1cd|1wg|o
+Gästehaus "Meersmannufer"|h|||Meersmannufer 13|30655||1kp|2cv|o
+Gästehaus am Bockmerholz|mh|||Bockmerholzstraße 36a|30539||yv|2ox|o
+Gästehaus am Herrenhäuser Garten|h||||||1hb|1m8|o
+Gästeresidenz PelikanViertel|mh|||Pelikanstraße 11|30177||1jf|23c|o
+Gästezimmer|ah|||Ferdinand-Wilhelm-Fricke-Weg 10|||17w|1s5|o
+Hannover-City-Pension|mh|||Ludwigstraße 28|30161||1e9|1ty|o
+Hanns-Lilje-Haus|h|||Knochenhauerstraße 33|30159||1bs|1t3|o
+Haus Martens|h|||Waldstraße 38A|30163||1hb|1yf|o
+Haus Sparkuhl Hotel Garni|h|3||Hischestraße 4|30165||1gk|1sw|o
+Hotel & Gastronomie Bischofshol|h|||Bemeroder Straße 2|30559||18b|27e|o
+Hotel Aden|h|||Büttnerstraße 19|30165||1l3|1s0|o
+Hotel Ahrberg Viertel|h|||Ilse-ter-Meer-Weg 7|30449||18v|1ob|o
+Hotel Alpha|h|||Friesenstraße 19|30161||1ec|1wp|o
+Hotel Am Schloss|h|||Alte Herrenhäuser Straße 36|30419||1hb|1gk|o
+Hotel Amadeus|h|||Fössestraße 83|30451||1b0|1kh|o
+Hotel Atlanta|h|||Hinüberstraße 1|30175||1ck|1x4|o
+Hotel Central|h||||||1bw|1tl|o
+Hotel Eilenriede|h|||Guerickestraße 32|30655||1jl|29a|o
+Hotel Elisabetha|h|||Loebensteinstraße 16|30175||1de|1zh|o
+Hotel Flora|h||||||1ds|1yg|o
+Hotel Garni Kraushaar|h||||||wa|25g|o
+Hotel Hubertus|h|3||Adolf-Ey-Straße 11|30519||15k|22u|o
+Hotel Kastanienhof|h|||Hauptstraße 66|30457||zx|1hd|o
+Hotel Klappenburg garni|h|||Alte Stöckener Straße 67|30419||1n8|166|o
+Hotel Königshof Am Funkturm|h|||Friesenstraße 65|30161||1e5|1v9|o
+Hotel Leisewitz|h|||Leisewitzstraße 11|30175||1ci|200|o
+Hotel Mercure|h||||||1o6|2iv|o
+Hotel Münkel|h|||Alter Damm 13|30419||1rd|15n|o
+Hotel Pension Schwab|h||||||1ed|1wv|o
+Hotel Waldersee Garni|h|||Walderseestraße 39|30177||1i3|22n|o
+Hotel Waldschlößchen|h|||Mühlenholzweg 72|30459||10s|1p1|o
+Hotel Wiehberg|h|||Wiehbergstraße 55A|30519||zs|24n|o
+Hotel am Lindenhof|h|||An der Feldmark 5|30453||15f|1g4|o
+Hotel am Thielenplatz|h|||Thielenplatz 2|||1ce|1vy|o
+Hotel an der Marktkirche|h||||||1bu|1to|o
+Hotel elaya|h||||||1ar|1ui|o
+Hotel in Herrenhausen|h|||Markgrafstraße 5|30419||1hq|1er|o
+INA Boutique|h||||||18f|1n6|o
+Ibis Budget|h||||||1ds|1ut|o
+Intercity Hotel|h|||Rosenstraße 1|30159||1d0|1u4|o
+Jugendgästehaus|ah|||Wilkenburger Straße 40|30519||xg|226|o
+June Six Hotel|h|||Kurt-Schumacher-Straße 14-16|30159||1d5|1tj|o
+Kastens Hotel Luisenhof|h|||Luisenstraße 1-3|30159||1cg|1uw|o
+Kischers Landhaus|h|||Lenther Straße 18;20|30455||17a|1ah|o
+Kleefelder Hof|h|||Kleestraße 3a|30625||1c0|26s|o
+Kronsberg Residence|h||||||ym|2fb|o
+Landhaus Ammann|h|||Hildesheimer Straße 185|30173||155|20l|o
+Lindenkrug|h||||||1db|1f0|o
+MSR Hotel|mo|||Baumschulenallee 6|||1er|2es|o
+Mardino Zimmervermietung|h||||||1jl|2hx|o
+Median Hotel|h||||||zf|28s|o
+Mercure Hannover City|h|4|||||1ac|1uq|o
+Mercure Hotel Hannover Mitte|h|4||Postkamp 10|30159||1e2|1s0|o
+Mercure Hotel am Entenfang|h||||||1ld|1e4|o
+Motel 24h|h|||Rendsburger Straße 28A|30659||1pt|2jm|o
+Motel One|h|||Georgsplatz 52|||1bo|1uv|o
+NH Hannover|h||||||1ed|1rc|o
+Naturfreundehaus Hannover|ah|||Hermann-Bahlsen-Allee 8|30655||1ii|27i|o
+Naturfreundehaus Misburg|ah|||Am Fahrhorstfelde 50|30629||1kb|2p6|o
+Novotel|h|||Podbielskistraße 21,23|30163||1gv|1yb|o
+Novotel Suitehotel Hannover|h|||Rundestraße 9|30161||1dq|1uy|o
+Pension Bilic|mh|||Sutelstraße 62|30659||1m6|2b3|o
+Plaza Inn|h||||||1ka|1tc|o
+Premier Inn|h||||||1e2|1vb|o
+Premier Inn Hannover City University Hotel|h|||Hamburger Allee 65|30161||1f5|1t5|o
+Prize by Radisson, Hannover City|h|||Hamburger Allee 50|30161||1ey|1tw|o
+Radisson Blu Hotel Hannover|h|||Expo Plaza 5|30539||xy|2fc|o
+Ruhiges Apartment mit Terrasse|mh|||Altes Dorf 21|||1a2|1bd|o
+Römerkrug|h|||Am Schafbrinke 60|30519||14q|267|o
+Schwarzer Bär|h|||Falkenstraße 2|30449||1aj|1ow|o
+Sheraton Hannover Pelikan Hotel|h|||Pelikanplatz 31|30177||1j9|236|o
+Sofi Living Apartments|h|||Im Heidkampe 55|30659||1nq|2d3|o
+SÖS Pension|mh||||||1ek|1s4|o
+Tyros|h|||Weidendamm 37;35|30167||1fy|1r5|o
+VEK Business Hotel|h|||Nikolaistraße 12|30159||1eb|1ss|o
+Viu2|h|||Bergstraße 9|30539||11y|2jc|o
+Werkhof Hotel|h|||Kniestraße 33|30167||1gh|1ov|o
+World Wide Home|h|||Küsterstraße 2|30519||134|1zz|o
+Yors Boutique Hotel|h|||Ludwigstraße 25-26|30161||1eb|1u3|o
+Zentrum Hotel|h|||Odeonstraße 18|30159||1d7|1t2|o
+hanova Kundencenter|mh|||Otto-Brenner-Straße 4|30159||1dn|1s1|o
+limehome|h|||Bleichenstraße 5|||1ac|1v7|o
+loftstyle Hotel Hannover|h|||Gradestraße 22|30163||1lc|1us|o
+Apart Hannover|ap|||Charlottenstraße 53|||18k|1oo|mo
+Chalet (nom non renseigné)|ch||||||1kt|2uz|mo
+English Romance|ap||||||183|1p2|mo
+English Romance|ap||||||1gn|2qc|mo
+Hôtel (nom non renseigné)|h|||Grabenweg 52|30539||11u|2h2|mo
+Leonhardts Haus & Hof|ap||||||12a|227|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1gh|1pw|mo
+Stressvry|ap|||Sallstraße 4|30171||1b0|1yd|mo

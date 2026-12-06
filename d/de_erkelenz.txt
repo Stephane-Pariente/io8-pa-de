@@ -1,0 +1,12 @@
+@de_erkelenz|50.9|6.1|de|Erkelenz
+Heinrichs Hof|mh|||In Geneiken 26|41812||1mk|18e|o
+Hotel Lindenhof|h|||Konrad-Adenauer-Platz 1|41812||1d2|1pg|o
+Hotel Rheinischer Hof|h|||Kölner Straße 18|41812||1di|1op|o
+Hotel am Weiher|h|||Nordpromenade 7|41812||1eq|1nv|o
+Hotel-Restaurant Zum Schwanenhof|h|||Am Kapellchen 9|41812||19r|1qz|o
+Landhaus Göddertzhof|mh|||Kleinbouslar 11|41812||za|1vq|o
+Tin Inn|h|||Gewerbestraße Süd 8B|41812||1ax|1kj|o
+Ferienwohnung "Irmgard"|ap|||Genenderstraße 56|41812||1hz|w0|mo
+Ferienwohnung Haus Horrichs|ap|||Homek 19|41812||1de|1f9|mo
+Ferienwohnung Lentholt|ap|||In Lentholt 36a|41812||1ik|1b0|mo
+Ferienwohnung Mackfeld|ap|||Beecker Straße 39|41812||1gs|1ni|mo

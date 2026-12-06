@@ -1,0 +1,11 @@
+@de_aichach|48.3|11.0|de|Aichach
+Schloss Blumenthal|h||40|Blumenthal 1|86551||xf|14z|o
+Hotel Gasthof Specht|h||37|Stadtplatz 43|86551||17u|108|o
+Hotel Wagner|h||30|Harthofstraße 38|86551||17k|16j|o
+Maiwirt|mh||2||||104|168|o
+Bauerntanz|h|||Stadtplatz 18|86551||18d|10f|o
+Drei Bären Inn|mh|||Hans-Böckler-Straße 8|86551||13s|y8|o
+Naturhotel Wittelsbach|h|||Staufenstraße 4|86551||1ad|1c4|o
+Friedenseiche|ap|||Martinstraße 31|86551||17m|zy|mo
+Gästehaus Schäffer|ap||||||14u|zq|mo
+Jugendhaus Emmaus|ch|||Am Burgplatz 4|86551||1at|1d8|mo

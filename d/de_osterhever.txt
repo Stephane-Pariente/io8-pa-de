@@ -1,0 +1,7 @@
+@de_osterhever|54.2|8.6|de|Osterhever
+Bauernhof am Wattenmeer|ap|||Norderheverkoogstraße 25|25836||1ke|1h6|mo
+Ferienhaus Linde|ch|||Pilkenkrüz 6|25836||1h6|1lu|mo
+Ferienhof Gertz|ch|||Norderheverkoogstraße 15|25836||1k1|1d7|mo
+Ferienhof Land-Idyll|ap|||Kömdiek 10|25836||1hs|v6|mo
+Haus Hinrichs|ap||||||1er|18o|mo
+Volkertshof|ap|||Volkertsweg 2|25836||1dz|1fz|mo

@@ -1,0 +1,7 @@
+@de_heilsbronn|49.2|10.6|de|Heilsbronn
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Schönau|h|||Neuendettelsauer Straße 38|91560||10y|1he|o
+Goldner Stern|h|||Ansbacher Straße 3|91560||11x|1g9|o
+Gästehaus Elfi|mh||||||19y|111|o
+Pension Lutz|mh|||Bürgleiner Straße 23|91560||18j|1gl|o
+Religionspädagogisches Zentrum|x|||Abteigasse 7|91560||||m|1

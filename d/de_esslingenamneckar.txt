@@ -1,0 +1,21 @@
+@de_esslingenamneckar|48.6|9.1|de|Esslingen am Neckar
+GINN Apartments Stuttgart-Esslingen|h||132|Martinstraße 23|73728||134|1jt|o
+Hotel am Charlottenplatz|h||35|Plochinger Straße 1|73730||123|1o3|o
+Berkheimer Hof|h|3||Kastellstraße 1|73734||x9|1mk|o
+Ecoinn|h|||Kanalstraße 16|73728||12d|1mf|o
+Evangelisches Waldheim Esslingen|ah|||Römerstraße 1|73732||15p|1xb|o
+Gästehaus Galant|mh|||Kronenstraße 24|73734||x2|1pd|o
+Hotel Kelter|h|||Kelterstraße 104|73733||164|1g3|o
+Hotel Kernen|h|||Kernenweg 150|73732||199|1n5|o
+Hotel Ri|h||||||10t|1r4|o
+Hotel am Berg|h|||Im Gehren 4-6|73732||14u|1ud|o
+Hotel am Buchwald|h||||||w8|1s1|o
+Hotel am Schelztor|h|3||Schelztorstraße 5|73728||13a|1ke|o
+Hotel am Schillerpark|h|||Neckarstraße 60|73728||11x|1ne|o
+Jägerhaus|h|3||Römerstraße 7|73732||169|1x8|o
+Leonardo Hotel Esslingen|h|||Grabbrunnenstraße 19|73728||13d|1nf|o
+Linde|h|4|||73734||x2|1of|o
+M Pensionen|mh||||||x9|1yc|o
+Zeller Zehnt|h|||Hauptstraße 95|73730||yr|203|o
+the niu Timber|h|||Otto-Bayer-Straße 8|73730||112|1pu|o
+Büroma-Apart Suites Esslingen|ap||||||13j|1k9|mo

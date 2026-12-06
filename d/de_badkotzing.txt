@@ -1,0 +1,53 @@
+@de_badkotzing|49.0|12.7|de|Bad Kötzing
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+B&B am Steinbachtal - Natur und Wandern|pe|||Steinbach 2|93444|||||1
+Cafe-Pension Kauer|mh||||||1dl|1aw|o
+Gasthof-Pension Fechter|pe|||Pfingstreiter Straße 93|93444|||||1
+Gasthof-Pension Zellertalblick|pe|||Höfing 11|93444|||||1
+Gasthof-Pension d'Reim Gregori|pe|||Wölkersdorf 4|93444|||||1
+Gästehaus Am Ludwigsberg|pe|||Weißenregener Straße 15|93444|||||1
+Hotel-Gasthof-Brauerei Zur Post|h|||Herrenstraße 10|93444|||||1
+Hotel-Pension-Restaurant-Cafe Kauer|h|||Lamer Straße 29|93444|||||1
+Jugend-, Sport- und Tagungszentrum|pe|||Zeltendorfer Weg 32|93444|||||1
+Pension Steidl|pe|||Zellertal 11|93444||1ck|1ai||1
+Steinbühler Hof - Stressfrei am Lande|pe|||Steinbühl 14|93444|||||1
+Waldpension Ludwigsberg|pe|||Am Ludwigsberg 25|93444|||||1
+Wellness-Hotel Bayerwaldhof|h|||Liebenstein 25|93444|||||1
+Adventure Camp Bad Kötzting|cp|||Jahnstraße 42|93444||1du|19m|m|1
+Altmann Stefan|ap|||Am Roten Steg 10|93444||||m|1
+Bielmeier Gunda|ap|||Reitensteiner Weg 28|93444||||m|1
+Blockhäuser & Chalets Bayerischer Wald|ap|||Kieslau 60|93444||||m|1
+Breu Adolf|ap|||Kreuzberg 11|93444||||m|1
+Bummer Anneliese|ap|||Reitensteiner Weg 32|93444||||m|1
+Burgstallhof|ap|||Burgstall 5|93444||||m|1
+Campingurlaub auf dem Bauernhof|cp|||Jahnstraße 41|93444||1dv|197|m|1
+Familie Meimer|ap|||Höfing 20|93444||||m|1
+Ferienhaus Kaitersberg|ap|||Kieslau 58|93444||||m|1
+Ferienhaus Kammern|ap|||Kammern 15 + 16|93444||||m|1
+Ferienhaus Kathrin|ap|||Liebenstein 10|93444||||m|1
+Ferienhaus Kollmer|ap|||Gehstorfer Berg 18|93444||||m|1
+Ferienhaus Liebenstein|ap|||Liebenstein 101|93444||||m|1
+Ferienresidenz Am Weißen Regen|ap|||Am Regen 2-4|93444||1cs|183|m|1
+Ferienwohnung Franziska Halles|ap|||Mittagsteinstraße 8|93444||||m|1
+Ferienwohnung M. Fischer|ap|||Weißenregen 64|93444||||m|1
+Ferienwohnung d´Reim Gregori|ap|||Wölkersdorf 2|93444||||m|1
+Fischer Willi|ap|||Schloßwiese 5|93444||||m|1
+Graf Marianne|ap|||Plattenweg 26|93444||||m|1
+Graßl-Hof|ap|||Bonried 5|93444||||m|1
+Gästehaus Meier|ap|||Weißenregen 17|93444||||m|1
+Haus am Wald|ap|||Regenstein 9|93444||||m|1
+Hauszeit Paula|ap|||Plattenweg 19|93444||||m|1
+Irrgang Marianne|ap|||Bachhäuser 33 - Zeltendorf|93444||||m|1
+Mühlbauer Christine|ap|||Arndorf 36|93444||||m|1
+Mühlbauer Josef|ap|||Arndorf 46|93444||||m|1
+Mühlenhäuschen|ap|||Am Sollerbach 5|93444||||m|1
+Neppl Maria|ap|||Hauser Straße 33|93444||||m|1
+Neuberger Andreas|ap|||An der Schmidmarter 22|93444||||m|1
+Plötz Erwin|ap|||Am Ludwigsberg 23|93444||||m|1
+Sonnemann-Hofmann Karin|ap|||Voggendorfer Weg 23|93444||||m|1
+Späth Martina|x|||Gehstorfer Berg 35|93444||||m|1
+Weber Rosa|ap|||Weißenregen 33|93444||||m|1
+Wohnmobilstellplatz Alte Kaserne|cp|||Zeltendorfer Weg 28|93444||||m|1
+Wohnmobilstellplatz bei der AQACUR Badewelt|cp|||Bgm.-Seidl-Platz 1|93444||||m|1
+Zitzelsberger Gerda|x|||Egern 3|93444||||m|1
+s'Heisl em Woid|ap|||Blaibacher Straße 14|93444||||m|1

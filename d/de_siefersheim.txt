@@ -1,0 +1,4 @@
+@de_siefersheim|49.6|7.8|de|Siefersheim
+Gästehaus Pfarrwinkel|mh||6|Pfarrgasse 4|55599||1im|17y|o
+Hotel Klosterhof|h|3|||||1id|1ei|o
+Alte Bank Ferienwohnungen|ap||||||1nc|18f|mo

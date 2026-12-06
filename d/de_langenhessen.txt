@@ -1,0 +1,9 @@
+@de_langenhessen|49.8|8.5|de|Langen (Hessen)
+Frankfurt Airport Langen|h||205|Robert-Bosch-Straße 26|63225||1kj|17d|o
+Coffee Fellows Hotel Frankfurt Airport-Langen|h|||Robert-Bosch-Straße 58|63225||1ll|17j|o
+Hotel Dreieich|h|||Frankfurter Straße 49|63225||1i0|1e8|o
+Waldhaus Hotz|mh|||Koberstädter Straße 210|63225||1gt|1jx|o
+Appartementhaus Am Kirchplatz|ap||||||1go|1e9|mo
+Frankfurt Airport - home for times|ap||||||1gf|1d1|mo
+Naturfreundehaus Langen|ch|||Oberer Steinberg 94|63225||1el|1hg|mo
+UZURI Serviced Apartment|ap|||Weserstraße 5A|63225||1im|182|mo

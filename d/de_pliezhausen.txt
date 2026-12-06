@@ -1,0 +1,3 @@
+@de_pliezhausen|48.4|9.0|de|Pliezhausen
+Hotel Schönbuch|h|4|45|Lichtensteinstraße 45|72124||18y|1j1|o
+Landhotel Waldheim|h|||Rübgartener Straße 1|72124||1a0|1cg|o

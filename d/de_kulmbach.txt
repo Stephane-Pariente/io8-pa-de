@@ -1,0 +1,19 @@
+@de_kulmbach|49.9|11.3|de|Kulmbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+TASTE Kulmbach|h||103||||1kf|14d|o
+Ertl|h|3|22|Hardenbergstraße 3|95326||1l4|154|o
+Hotel Weißes Roß|h||17||||1lh|17u|o
+Da Matteo|h||||||1me|191|o
+Ferienwohnung Eichmüller|mh||||||1kz|15x|o
+Gasthaus Schramm|mh|||Forstlahmer Straße 31|95326||1dk|1a7|o
+Gasthaus-Pension Hubertushöhe|mh||||||1b9|1d5|o
+Gasthof Förster|mh|||6|95326||1b4|1ch|o
+Hotel "An der Eiche"|h||||||1nw|17j|o
+Hotel Aacherla|h||||||1nu|17m|o
+Hotel Christl|h|3|||||1iu|14g|o
+Hotel Dobrachtal|h||||||1sz|10a|o
+Hotel Kronprinz|h|3|||||1m1|185|o
+Hotel Purucker|h|||Melkendorfer Straße 4|95326||1jl|13s||1
+KU Hotel|h|||Dorfberg 7|95326||1lu|wa|o
+Appartement touristique (nom non renseigné)|ap|||Am Gründlein 5|95326||1oy|12a|mo
+Urlaub auf dem Maierhof|ap||||||1gk|1jc|mo

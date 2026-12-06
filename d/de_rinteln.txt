@@ -1,0 +1,13 @@
+@de_rinteln|52.0|8.9|de|Rinteln
+Schaumburger Ritter|h||25|Burgstraße 2-4|31737||1k5|2bz|o
+Altstadtquartier-Rinteln|h|||Brennerstraße 20|31737||1fy|1ep|o
+Brückentor-Hotel|h|||Pferdemarkt 14|31737||1gq|1dy|o
+Hotel & Café Waltraut|h|||Zum Waldwinkel 7|31737||1ns|157|o
+Hotel Gasthaus Zur Linde|h|||Hauptstraße 30|31737||1my|15o|o
+Hotel Restaurant Altes Zollhaus|h|||Hauptstraße 5|31737||1lx|182|o
+Hotel Stadt Kassel|h|||Klosterstraße 42|31737||1fx|1e0|o
+Hotel am Kloster Möllenbeck|h|||Am Kloster 1|31737||1aj|11b|o
+Waldkater|h|||Waldkaterallee 27|31737||1m7|1en|o
+Zum Pfingsttor|h|||Pfingsttorstraße 24|31737||120|1xu|o
+Chalet (nom non renseigné)|ch||||||1k3|2bs|mo
+Ferienwohnung Ahlswede|ap|||Dingelstedtwall 50|31737||1fy|1fe|mo

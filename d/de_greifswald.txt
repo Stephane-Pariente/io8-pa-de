@@ -1,0 +1,32 @@
+@de_greifswald|53.9|13.2|de|Greifswald
+Mercure Hotel|h|4|113|Am Gorzberg 15|17489||1cj|1hn|o
+Olive|h||8||||1i5|1ef|o
+Pension Augenblick|mh||5|Anklamer Straße 84|17489||1ha|1hw|o
+Alte Schmiede|mh|||Wolgaster Landstraße 42|17493||1g5|1yp|o
+Alter Speicher|h|||Roßmühlenstraße 25|17489||1j4|1du|o
+Barbara Hinze|mh|||Dorfstraße 48|17493||1j4|1xa|o
+DJH Jugendherberge Greifswald|ah|2||Pestalozzistraße 11,12|17489||1g1|1ez|o
+Das Sofa|mh|||Brüggstraße 29|17489||1id|1f0|o
+Ferienwohnung|mh||||||1fz|1xp|o
+Hotel Adler|h|||Hans-Fallada-Straße 4|17489||1il|1am|o
+Hotel Galerie|h|||Mühlenstraße 10|||1ib|1er|o
+Hotel Utkiek|h||||||1it|1z0|o
+Hotel am Dom|h|3||Lange Straße 44|17489||1ih|1cu|o
+IPP Guest house|mh|||Gutsweg 8|17491||1dg|1qj|o
+Kronprinz|h|3||Lange Straße 22|17489||1ig|1c9|o
+Maria|h||||||1ix|1xb|o
+Maritimes Jugenddorf Wieck (Majuwi)|ah|||Yachtweg 3|17493||1hw|1y4|o
+Pension Heinrich "Im Herzen der Stadt"|h|||Friedrich-Loeffler-Straße 21|17489||1iv|1d0|o
+Pension Runde Wiese|mh|||Runde Wiese 2b|17491||1cz|1og|o
+Pension Vitrine|mh||||||1ik|1wz|o
+Pension da Luigi|mh|||Friedrich-Loeffler-Straße 19|||1iv|1d3|o
+Ryck Hotel|h|||Rosenstraße 17|17493||1ig|1ws|o
+Schipp in|mh|||Am Hafen 3|17493||1i8|1xo|o
+Schwedenschanze|mh|||Hauptstraße 16|||167|1m2|o
+VCH-Hotel Greifswald|h|3||Wilhelm-Holtz-Straße 5-8|17489||1dt|1d4|o
+Vario Gästehaus|mh|||Mendelejewweg 16|17491||1dm|1on|o
+Zur Brücke|h||||||1hi|1wr|o
+Zur Fähre|mh|||Fährweg 2|17493||1ht|1wt|o
+da Vito|mh|||Lange Reihe 60|||1gw|1fa|o
+Kleine Auszeit|ch|||Friedrichshäger Straße 24|17493||1cc|29h|mo
+slube am Yachthafen Greifswald|ap|||Salinenstraße 22|||1jm|1gz|mo

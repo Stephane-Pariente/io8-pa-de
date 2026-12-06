@@ -1,0 +1,5 @@
+@de_innernzell|0|0|de|Innernzell
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienwohnung Fredl|ap|||Ort 22|94548||||m|1
+Haus Schmid|ap|||Klausenweg 3|94548||||m|1
+Hüttenglück|ap|||Unteröd 23|94548||||m|1

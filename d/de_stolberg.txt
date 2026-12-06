@@ -1,0 +1,7 @@
+@de_stolberg|50.6|6.1|de|Stolberg
+Fremdenzimmer Yavuz|mo|||Nideggener Straße 88|52224||19g|1re|o
+Vichter Landhaus|h|||Münsterau 140|52224||10k|1al|o
+WaldBach.House|ap||5|Frackersberg 9|52224||ws|16n|mo
+Waldblick Zweifall|ap||3|Am Brändchen 3|52224||wr|18q|mo
+Ferienwohnung Helenasruh|ap|||Nideggener Straße 99|52224||18r|1s5|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rittergasse 3|06536||7ie|11gd|mo

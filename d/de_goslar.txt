@@ -1,0 +1,114 @@
+@de_goslar|51.7|10.2|de|Goslar
+Hotel Mein Bergblick|h|3|23|Steigerstieg 1|38644||14w|117|o
+Hotel Brusttuch|h|3|13|Hoher Weg 1|38640||1l1|1r4|o
+Alte Färberei|h|||Bäckerstraße 105|38640||1lm|1r5|o
+Alte Zollstation|h||||||1yh|2sn|o
+Altstadthotel Gosequell|h|||An der Gose 23|38640||1kg|1pz|o
+Auf der Alm|mh|||Parkstraße 5|38644||18n|12a|o
+BLACKCOMS's Erika|ah|||Parkstraße 12|38644||182|12r|o
+Berghotel|h|||An der Buchwiese 1|38644||19p|134|o
+Bergkristall|mh|||Höhenweg 4|38644||19f|12a|o
+Carea Residenz Hotel Harzhöhe|h||||||1ap|12f|o
+Central|h|||Petersilienstraße 35|||1lz|1r8|o
+City - Appartements am Wall|h||||||1mb|1s2|o
+Cäcilie|mh|||Langeliethstraße 2|38644||198|13e|o
+DJH Jugendherberge Goslar|ah|||Rammelsberger Straße 25|38644||1ja|1ov|o
+DJH Jugendherberge Hahnenklee|ah|||Hahnenkleer Straße 11|38644||14w|10p|o
+Der Achtermann|h|4||Rosentorstraße 20|38640||1ma|1qt|o
+Die Tanne|h|3||Bäringerstraße|38640||1lf|1pm|o
+Enjoyhotel Harz|h|||Wiesenstraße 12|38644||15u|11g|o
+Frauenpension Arleta|mh|||Am Nordberg 7|38644||1mx|1kk|o
+Goldene Krone|h||||||1m4|1tq|o
+Goldener Stern|h|||Bäringerstraße 6|38640||1lb|1pt|o
+Granetal.Quartier|h|||Granetalweg 1-3|38644||18z|13d|o
+Gästehaus|h||||||1kr|1my|o
+Gästehaus Epping|mh|||Bergdorfstraße 14|38640||1jo|1rl|o
+Gästehaus Frohne|mh|||Am Kantorbrink 4|||18n|12t|o
+Gästehaus Graul|mh|||Bergdorfstraße 2|38640||1jt|1s5|o
+Gästehaus Willis|mh||||||1xh|2nl|o
+Gästehaus zum Georgenberg|mh|||Klosterstraße 6|38640||1n4|1rr|o
+Hahnenkleer Hof|h|||Parkstraße 24a|38644||18x|12m|o
+Haus Waldwiese|mh|||Hedwigstraße 16|38644||191|11v|o
+Haus am Hochwald|h|3||Langeliethstraße 14c|38644||19p|13y|o
+Henne Pension|mh|||Rathausstraße 14|38644||18k|135|o
+Hostel Goslar|ah|||Wislicenusstraße 15|38640||1lz|1od|o
+Hotel Café Steffens|mh|||Kurhausweg 6|||18l|12q|o
+Hotel Harzlodge|h|||Clausthaler Straße 50|38644||1ic|1mp|o
+Hotel alte Münze|h|||Münzstraße 10-11|38640||1ld|1r1|o
+Hotel opdenSteinen|mh|||Rathausstraße 5|||184|12y|o
+Hubertus Hof|h|||Wallstraße 1|38640||1k6|1rp|o
+Jagdhof|h|||Parkstraße 4-6|38644||17r|12n|o
+Jugendherberge Hahnenklee-Bockswiese|ah|||Hahnenkleer Straße 11|38644||14y|10n|o
+Kaiser Hof|h|||Bäringerstraße|38640||1ld|1pl|o
+Klosterhotel Wöltingerode|h|||Wöltingerode 3|||1zy|2m9|o
+Königreich Romkerhall|h|||Okertal 24|38644||18a|23a|o
+LIONO Boutique Hotel|h||||||1mj|1ny|o
+Lieselotte|mh|||Triftstraße 10|38644||19a|13a|o
+Macke|mh||||||192|13a|o
+Niedersächsischer Hof|h|4||Klubgartenstraße 1-2|38640||1mf|1q8|o
+Njord|h|||Parkstraße 2|38644||17q|12g|o
+PLAZA INN Goslar|h|||Krugwiese 11A|38640||1od|1t2|o
+Pension Evergreens|mh|||Rathausstraße 1|38644||17t|12y|o
+Pension Zur Tränke|mh||||||1xx|2p2|o
+Reinecke|mh||||||15n|10t|o
+Schiefer|h||||||1l8|1rr|o
+Seerose|h|||Parkstraße 4-6|38644||17u|12j|o
+Verhoeven|mh||||||1kk|1rc|o
+Villa Saxer|h|4||Mauerstraße 24|38640||1md|1s7|o
+Waldhaus im Okertal|h|||Okertal 13a|38644||1fg|23l|o
+Waldlandhaus|mh|||Höhenweg 16|38644||19a|11o|o
+Waldrausch|h|||Höhenweg 2|38644||19h|12d|o
+Walpurgishof|h|4||Am Bocksberg 1|38644||17u|135|o
+Zur Börse|h||||||1ks|1q7|o
+sunotel Kreuzeck|h|||Kreuzeck 1-3|38644||14p|166|o
+Harzfewo / Köhnke 7|ap||3|Rathausstraße 3B|38644||180|12y|mo
+Harzfewo / Köhnke 1|ap||2|Rathausstraße 3B|38644||180|12z|mo
+Harzfewo / Köhnke 2|ap||2|Rathausstraße 3A|38644||17z|12y|mo
+Harzfewo / Köhnke 3|ap||2|Rathausstraße 3A|38644||17z|12z|mo
+Harzfewo / Köhnke 5|ap||2|Rathausstraße 20|38644||18r|13b|mo
+Harzfewo / Köhnke 4|ap||1|Rathausstraße 20|38644||18q|13b|mo
+Harzfewo / Köhnke 6|ap||1|Lautenthaler Straße 17A|38644||185|111|mo
+Altes Rathaus|ap|||Rathausstraße 16|38644||18n|139|mo
+Am kleinen Kurpark|ch||||||18h|137|mo
+Appartement touristique (nom non renseigné)|ap||||||1kd|1rq|mo
+Blume|ch|||Brünneleweg 12|38644||19e|145|mo
+Bockberg Blick|ap||||||199|147|mo
+Buchwiese|ch|||Langeliethstraße 18|38644||19w|13o|mo
+Chalet Apartment|ap|||Emmas-Ruh-Weg 5|38644||183|13g|mo
+Chalet Patronus|ch|||Bockswieser Straße 1|38644||17p|12s|mo
+Comfort Hütte|ch||||||19h|13t|mo
+Ferienapartment Hahnenklee|ap|||Emmas-Ruh-Weg 4|||184|13g|mo
+Ferienhaus MAUKA|ap|||Wiesenstraße 7|38644||15x|11u|mo
+Ferienhaus Sequoia|ch|||Hindenburgplatz 5|38644||18n|126|mo
+Ferienwohnung AussichtsReich|ap|||Am Bocksberg 7|38644||17u|13j|mo
+Ferienwohnung Forsthaus|ap|||Zur Granetalsperre 10|||1n3|1c1|mo
+Ferienwohnungen Köhnke|ap|||Hedwigstraße 8|38644||199|12m|mo
+Ferienwohnungen an der Kaiserpfalz|ap||||||1kl|1rc|mo
+Fewo Kranich|ap||||||1ak|122|mo
+Fewo-Nordharz|ap|||Wülperoder Straße 23|38690||214|2y8|mo
+Hahn im Klee|ap|||Parkstraße 18|38644||18e|12l|mo
+Harz-Blockhaus|ch|||Hühnertalweg 3|38644||19i|13v|mo
+Harzherz|ch|||Prof.-Mohrmann-Weg 4|||17j|12o|mo
+Haus Golfwiese|ap|||Hedwigstraße 15|38644||18w|11t|mo
+Haus Jakobi|ap||||||1lo|1qo|mo
+Haus Sarah|ch|||Am Kantorbrink 4|||18o|12u|mo
+Haus am Karpfenteich|ap|||Lautenthaler Straße 18a|38644||18g|11p|mo
+Haus am Kurpark Hahnenklee|ap|||Kurhausweg 14|38644||18j|11z|mo
+Haus der Elemente|ap|||Schieferweg 30|||1mx|1mq|mo
+HiLaGo 11|ap||||||18d|10g|mo
+HiLaGo 14|ap||||||185|111|mo
+HiLaGo 23|ap||||||186|111|mo
+Hôtel (nom non renseigné)|h||||||14j|15w|mo
+Kuschel Hütte|ch||||||19i|13u|mo
+Maison d'hôtes (nom non renseigné)|mh|||Clausthaler Straße 19|||1ib|1kx|mo
+Panorama Hütte|ch||||||19i|13x|mo
+Pension Alscher Garni|ch|||Klosterstraße 9a|38640||1n8|1rs|mo
+Relax Hütte|ch||||||19h|13w|mo
+Romantik Hütte|ch||||||19j|13u|mo
+Siesta|ch|||An den Teichwiesen 2|||18g|13d|mo
+Waldesruh|ch|||Jägerstieg 2a|38644||16j|11k|mo
+Waldhaus|ch|||Birkenweg 1|38644||16d|11d|mo
+Wellness Hütte|ch||||||19g|13w|mo
+Wiesenbllick|ap||||||163|111|mo
+Zwinger|ap||||38640||1kd|1so|mo
+elbhütte|ap|||Kurhausweg 2|||18k|12w|mo

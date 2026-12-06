@@ -1,0 +1,8 @@
+@de_badbramstedt|53.7|9.7|de|Bad Bramstedt
+Ferienhof Möller|mh|3|||||1d8|1ev|o
+Hotel Bramstedter Wappen|h|||Bleeck 9|24576||1on|1et|o
+Hotel Happy|h|||Bleeck 7|24576||1oo|1es|o
+Hotel Moin Moin|h|||Maienbeeck 23|24576||1pk|1dn|o
+Hotel Tanneneck|h||||||1jf|1hh|o
+Pension Zur Kurquelle|h||||||1mp|1gl|o
+Barheine|ap||||||1bd|1e4|mo

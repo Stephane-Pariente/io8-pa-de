@@ -1,0 +1,33 @@
+@de_neuss|51.0|6.5|de|Neuss
+Crowne Plaza Hotel Düsseldorf - Neuss|h|4|246|Rheinallee 1|41460||1ju|1q3|o
+Holiday Inn Düsseldorf - Neuss|h|4|220|Anton-Kux-Straße 1|41460||1hl|1n3|o
+Dorint Kongresshotel Düsseldorf/Neuss|h|4|209|Selikumer Straße 25|41460||1hg|1j4|o
+B&B Hotel Neuss|h||100|Düsseldorfer Straße 246|41460||1qf|1iy|o
+Hotel Fire & Ice|h|4|79|An der Skihalle 1|41472||1bj|15i|o
+Parkhotel Viktoria|h|3|75|Kaiser-Friedrich-Straße 2|41460||1ic|1e7|o
+City Partner City Hotel Amadeo|h||50|Adolf-Flecken-Straße 18-20|41460||1k2|1fe|o
+Ibis Styles Hotel|h||50|Hellersbergstraße 16|41460||1hn|1l7|o
+DJH Jugendherberge Neuss-Uedesheim|ah||32|Macherscheider Straße 109|41468||18x|28e|o
+Best Western|h|||Hammer Landstraße 89|41460||1kj|1mt|o
+Fewo-Neuss Grefrath|mh||||||1cc|10h|o
+Gästezimmer Schwarz|mh|||Weißenberger Weg 179|41462||1no|1cl|o
+Hamtorhotel|h|3||Hamtorwall 17-19|41460||1j9|1ga|o
+Hansa-Hotel|h|||Krefelder Straße 22|41460||1ke|1fc|o
+Haus Stüttgen|h|||Koblenzer Straße 63|41468||16v|26s|o
+Hotel Marienhof|h|||Kölner Straße 187a|41468||1ft|1ns|o
+Hotel-Restaurant Elisabeth-Stube|h|||Asternstraße 14|41466||1aq|1dy|o
+Kolossos|h|||Kölner Straße 454|41468||1ei|1r6|o
+Landhaus Hotel|h|3||Hüsenstraße 17|41468||1dl|1v2|o
+Martin-Luther Haus|mh|||Drususallee 63|41460||1il|1fb|o
+Mercure Hotel Duesseldorf Neuss|h|||Am Derikumer Hof 1|41469||1ak|1s0|o
+Pension Neuss Nord|mh|||Kaarster Straße 160|41462||1qg|16l|o
+Proventhotel Mirage|h|||Krefelder Straße 1|41460||1kc|1f1|o
+Trip Inn|h||||||1hg|1mq|o
+Baumchalet|ch||||||1bv|15b|mo
+Chalet (nom non renseigné)|ch||||||1bv|158|mo
+Hôtel (nom non renseigné)|h||||||1ai|205|mo
+Hôtel (nom non renseigné)|h||||||1i0|1lj|mo
+Jade & Jabo|ap||||||1k8|1pg|mo
+Luftschloss|ch||||||1c0|157|mo
+Traumzeit|ch||||||1c4|152|mo
+mo.living|ap|||Görlitzer Straße 5a|41460||1ka|1pn|mo

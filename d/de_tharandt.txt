@@ -1,0 +1,15 @@
+@de_tharandt|50.8|13.3|de|Tharandt
+Parkhotel Forsthaus|h|4|35|Am Kurplatz 13|01737||1dy|1vk|o
+Hotel & Pension Sumpfmühle|h||27||||1b0|175|o
+Altes Wirtshaus|h|||Tharandter Straße 9|01737||1ib|1vc|o
+Burgkeller|h||||||1ev|26d|o
+Herberge "Am Tharandter Wald"|ah|||Pienner Straße 55|01737||17j|260|o
+Hotel Kirchner|h|||Talmühlenstraße 14|01737||1ej|1wp|o
+Hütte Hartha|ah|||Am Hartheberg 26,28|01737||1fd|1us|o
+Jugendfreizeithof|ah|||Seerenteichstraße 11|01737||168|1mf|o
+Klippermühle|h|||Wilsdruffer Straße 25|01737||1ii|23y|o
+Pension Röhringer|mh|||Roßmäßlerstraße 14|01737||1fc|261|o
+Ferienwohnung Richter|ap|||Talmühlenstraße 88|01737||1go|23m|mo
+Ferienwohnung am Wald|ap|||Grunder Weg 2|01737||16m|1l6|mo
+Maison d'hôtes (nom non renseigné)|mh|||Erbgerichtsgasse 5|01737||1es|1xu|mo
+Pension am Tharandter Wald|ap|||Hauptstraße 8|01737||16w|1lz|mo

@@ -1,0 +1,356 @@
+@de_heringsdorf|53.8|10.9|de|Heringsdorf
+Hotel zur Post|h||170|Seestraße 5|17429||1bg|p0y|o
+Strandhotel Heringsdorf|h|4|89|Liehrstraße 10|17424||15v|p9p|o
+Jugendherberge Heringsdorf|ah||60|Puschkinstraße 7-9|17424||14z|pas|o
+Ahlbecker Hof|h|5||Dünenstraße 47|17419||13m|pdi|o
+Auf der Düne|mh|||Maxim-Gorki-Straße 50|17424||19r|p4e|o
+Bergmühle|h|||Benzer Chaussee 5|17429||176|ovd|o
+Boje 06|h|||Kulmstraße 6|17424||17u|p6w|o
+Das Ahlbeck|h|4||Dünenstraße 48|17419||13s|pd2|o
+Dünendomizil|mh|||Maxim-Gorki-Straße 47c|17424||19w|p40|o
+Dünenschloss|h|||Strandpromenade 32|17429||1cj|p0k|o
+Dünenweg 16|h|||Dünenweg 16|17424||18h|p3z|o
+Ferienhotel Ahlbeck BSW|h|||Heimstraße 12|17419||11l|ph5|o
+Forsthaus Bansin|h|||Ahlbecker Chaussee 12|17429||1a7|owj|o
+Forsthaus Langenberg|h|||Strandpromenade 46|17429||1es|ows|o
+Germania|h|||Strandpromenade 25|17429||1c5|p0y|o
+Gästehaus Hotel Eden|mh||||||136|pci|o
+Gästehaus Linde|h|||Triftstraße 7b|17424||18n|p3q|o
+Haus 1|ah|||Puschkinstraße 7|17424||153|pay|o
+Haus 2|ah|||Puschkinstraße 8|17424||150|pb1|o
+Haus Else|h|||Dünenstraße 10|17419||122|pfe|o
+Haus Seeblick|h|||Dünenstraße 49 - 50|17419||13w|pcz|o
+Haus Zander|mh|||Delbrückstraße 47|17424||15j|p9e|o
+Haus am Meer|h|||Dünenstraße 42|17419||13d|pdz|o
+Hotel Bansiner Hof|h|3||Strandpromenade 27|17429||1ca|p0v|o
+Hotel Buchenpark|h||||||1br|p0x|o
+Hotel Dünenschloß|h|||Strandpromenade 35|17429||1cs|p0a|o
+Hotel Garni ARTE VITA|h|||Badstraße 1|17424||18g|p5o|o
+Hotel Garni Eden|h||||||13o|pcs|o
+Hotel Garni Fortuna|h|||Kulmstraße 8|17424||17x|p6u|o
+Hotel Karolin|h|||Bülowstraße 10|17424||16k|p6x|o
+Hotel Ostende|h|||Dünenstraße 24|17419||12g|pft|o
+Hotel Residenz|h|||Kanalstraße 1|17424||186|p1z|o
+Hotel Schloonsee|h|||Badstraße 2|17429||1bh|p1j|o
+Hotel Sonne|h|||Ritterstraße 6|17419||13o|pcj|o
+Hotel Villa Esplanade|h|||Seestraße 5|17424||17h|p72|o
+Hotel Wald und See|h|3||Rudolf-Breitscheid-Straße 8|17424||17n|p6k|o
+Hotel am Fischerstrand|h|3||Bergstraße 33|17429||1cq|p0c|o
+Hotel am Gothensee|h|||Am Gothensee 2|17424||17g|p10|o
+Jugendferienpark Ahlbeck|ah|||Dünenstraße 2|17419||116|pi3|o
+Kaiserhof|h|||Kulmstraße 33|17424||17n|p7k|o
+Kaiserstrand Beachhotel|h|||Strandpromenade 21|17429||1bt|p1h|o
+Kastell Hotel|h|||Dünenstraße 3|17419||11m|php|o
+Kurhotel zu Heringsdorf|h||||||179|p7s|o
+Meereseck|h|||Bergstraße 7|17429||1bq|p1b|o
+Meereswelle|h|||Seestraße 11|17419||13e|pd3|o
+Ostseehotel Ahlbeck|h|4||Dünenstraße 41|17419||13b|pe2|o
+Ostseehotel Villen im Park Usedom, Rezeption|h|4||Seestraße 55-59|17429||1an|oyv|o
+Ostseeresidenz Ahlbeck|h|4||Dünenstraße 40|17419||139|pe8|o
+Ostseeresidenz Bansin|mh|||Strandpromenade 33|17429||1cm|p0g|o
+Ostseeresidenz Heringsdorf|h|||Seestraße 41|17424||17a|p78|o
+Pension Antje|mh|||Schulzenstraße 25|17419||127|peq|o
+Pension Ariane|mh|||Bülowstraße 13|17424||16b|p79|o
+Pension Elsbeth|mh|||Waldstraße 31|||1bk|p12|o
+Pension Erdmann|mh|||Rudolf-Breitscheid-Straße 7|17424||17r|p6j|o
+Pension Feldmann|mh|||Dünenstraße 56|17419||148|pce|o
+Pension Haus Pommern|h|||Dünenstraße 29|17419||12q|pf8|o
+Pension Seeperle|mh|||Dünenstraße 38|17419||135|pef|o
+Pension Sengbusch|mh||||||17d|owf|o
+Pension Will|mh|||Gothenweg 14d|17419||13f|paw|o
+Pineblue Villas|h|5||Puschkinstraße 10|17424||14x|pb6|o
+Pommerscher Hof|h|3||Seestraße 41|17424||17f|p78|o
+Promenadenhotel Admiral|h|4||Strandpromenade 36/37|17429||1cv|p06|o
+Residenz Ahlbecker Hof|h|||Seestraße 12|17419||13m|pd6|o
+Residenz Waldoase|h|||Waldoase 1|17419||10w|piq|o
+See-Eck|h|||Seestraße 1|17424||17n|p7f|o
+Steigenberger Grandhotel and Spa Heringsdorf|h|5||Liehrstraße 11|17424||15w|p9g|o
+Strandhotel Atlantic|h|||Strandpromenade 18|17429||1bo|p1m|o
+Strandhotel Möwe|h|||Strandpromenade 29|17429||1ce|p0s|o
+Strandhotel Ostseeblick|h|4||Kulmstraße 28|17424||17w|p75|o
+Strandhotel Ahlbeck|h|||Dünenstraße 19 - 21|17419||12a|pg4|o
+Strandhus|h||||||12n|pem|o
+Strandidyll Heringsdorf|h|4||Delbrückstraße 10|17424||16l|p8a|o
+Strandvilla Imperator|mh|||Bergstraße 12|17429||1c1|p0x|o
+Strandvillen Bethanienruh|h|||Badstraße 11|17424||18w|p5o|o
+Upstalsboom Hotel Ostseestrand|h|4||Eichenweg 4 - 5|17424||15h|pa8|o
+Villa Auguste Viktoria|h|||Bismarckstraße 1 - 2|17419||141|pcf|o
+Villa Auszeit|h|3||Bergstraße 25 - 26|17429||1cr|p03|o
+Villa Hintze|mh|||Delbrückstraße 43 - 44|17424||15c|p9m|o
+Villa Limora|mh|||Delbrückstraße 17a|17424||162|p90|o
+Villa Luna|h|||Dünenstraße 55|17419||147|pcg|o
+Villa Möve|h|||Kirchenstraße 9|17419||135|pe8|o
+Villa Neptun|h||||||19d|p4r|o
+Villa Regina|h|||Goethestraße 7|17419||13q|pcn|o
+Villa Seeschlößchen|h|3||Dünenstraße 17|17419||127|pge|o
+Villa Strandrose|h|||Dünenstraße 18|17419||128|pgb|o
+Villa Strandschloss|h|||Kurstraße 4|17419||136|pe4|o
+Villa Transvaal|mh||||||139|pch|o
+Villa Waldesruh|h|4||Delbrückstraße 40|17424||154|pa2|o
+Weißes Schloß|h|||Rudolf-Breitscheid-Straße 3|17424||185|p62|o
+aja Strandhotel Bansin|h|4||Bergstraße 30|17429||1d2|ozv|o
+djo-Jugenddorf Ahlbeck|ah|||Jägersberg 20a|17419||13w|p9r|o
+the breeze|h|||Rathenaustraße 3|17419||14h|pbr|o
+Quartier Schneespecht Westendpalais|ap||3|Rathenaustraße 6|17419||14e|pbv|mo
+Villa Belvedere "Unterm Dach"|ap||3|Bergstraße 18|17429||1cb|p0k|mo
+Ferienwohnungen Steinke|ap||2|Bergstraße 11|17419||120|pfd|mo
+Ahlbecker Höhe|ap|||Bergstraße 5|17419||12a|pfd|mo
+Alt Ahlbeck|ap|||Strandstraße 8|17419||12f|pfc|mo
+Alte Schule|ap|||An den Krebsseen 30|17429||18b|ort|mo
+Am Sonnenblick|ap|||Im Mühlenkamp 17|17424||18j|p31|mo
+Antjes Ferienwohnungen|ap|||Bergstraße 27|17429||1cu|ozz|mo
+Apartment Anna Ostsee|ap|||Dünenstraße 36|17419||12z|pes|mo
+Appartement touristique (nom non renseigné)|ap||||||11r|pei|mo
+Appartement touristique (nom non renseigné)|ap|||Kieferngrund 13|17419||124|pft|mo
+Appartement touristique (nom non renseigné)|ap||||||12m|peq|mo
+Appartement touristique (nom non renseigné)|ap|||Pommern Straße 3|17419||11m|pfp|mo
+Appartement touristique (nom non renseigné)|ap||||||13s|pcn|mo
+Appartement touristique (nom non renseigné)|ap|||Seestraße 6a|||136|pcw|mo
+Appartement touristique (nom non renseigné)|ap||||||1et|owy|mo
+Appartementanlage Buchenhof|ap|||Bergstraße 24|17429||1co|p07|mo
+Appartmenthaus Alinga|ap|||Heimstraße 5|17419||126|pg5|mo
+AufNachUsedom|ap||||||13n|pcx|mo
+Aurum|ap||||||12i|pf6|mo
+Autoren-Haus|ap|||Neue Dünenstraße 4|17419||12m|pf7|mo
+Baltisches Haus|ap|||Seestraße 26|17424||16s|p6y|mo
+Beach House|ch|||Puschkinstraße 10|17424||14v|pbc|mo
+Bernstein-Villa|ap|||Im Mühlenkamp 16|17424||18k|p2z|mo
+Bismarckshöhe|ap|||Bismarckstraße 3|17419||13v|pc6|mo
+Chalet (nom non renseigné)|ch|||Alt-Sallenthin 10c|17429||15n|otu|mo
+Chalet (nom non renseigné)|ch|||Ritterstraße 10|17419||13f|pcd|mo
+Christina Beyer|ap||||||121|pfr|mo
+Clemens|ap|||Schulzenstraße 14a|17419||12t|pem|mo
+Coach House|ch|||Puschkinstraße 10|17424||14u|pay|mo
+Crown Villa|ch|||Puschkinstraße 10|17424||14r|pb4|mo
+Das Inselparadies - die 3 Villen am Meer|ap|||Dünenstraße 46|17419||13i|pdq|mo
+Die Bleibe|ap|||Gothenweg 3a|17419||13d|pb0|mo
+Erika|ap||||||120|peg|mo
+FEWO am Wald|ap|||Fischerweg 7b|17429||1ch|ozs|mo
+FeWo Kempe|ap|||Am Kanal 5|17424||188|p1i|mo
+Ferienhaus "Hütte"|ch|||Goethestraße 15|17429||1bb|ozr|mo
+Ferienhaus Bansin|ch|||Benzer Chaussee 10|17429||16z|ovg|mo
+Ferienhaus Christine|ch|||Dreherstraße 7a|17419||13n|pbo|mo
+Ferienhaus Diana|ch|||Dorf Bansin 38|17429||180|owx|mo
+Ferienhaus Gothen|ch|||Dorfstraße 28|17424||142|ozw|mo
+Ferienhaus Gothenweg|ch|||Gothenweg 9b|17419||13i|pa1|mo
+Ferienhaus Hardtke|ap|||Friedrichstraße 6|17419||13i|pcr|mo
+Ferienhaus Inselblume|ap|||Dorf Bansin 31|17429||17t|ox0|mo
+Ferienhaus Martins Jolle|ch|||Am Gothensee 25|17424||18g|oyj|mo
+Ferienhaus Pank|ch|||Strandstraße 14|17424||18l|p5b|mo
+Ferienhaus Pension Feldmann|ch||||||147|pca|mo
+Ferienhaus Seerose|ch|||Eichenweg 9|17424||15b|pab|mo
+Ferienhaus Thalia|ap||||||146|pbu|mo
+Ferienhaus USE 1441|ch|||Am Wiesengarten 4|17419||12u|pbr|mo
+Ferienhof Schulz|ch|||Gothenweg 8e-g|17419||13e|p9d|mo
+Ferienhäuser Süssauer Strand|ch|||Seepark|23777||3ps|1e6|mo
+Ferienhäuser und Wohnungen an den beiden Krebsseen|ap|||Bergmühlenweg 21|17429||17r|otl|mo
+Ferienidyll "Wald am Meer"|ap|||Fischerweg 6|17429||1cr|ozs|mo
+Ferienresidenz am Buchenpark|ap|||Delbrückstraße 55|17424||167|p8j|mo
+Ferienwohnung|ap|||Bergstraße 15|17419||122|pf1|mo
+Ferienwohnung Barde|ap|||Fischerweg 7|17429||1ch|ozm|mo
+Ferienwohnung Benisch|ap|||Delbrückstraße 33|17424||14w|pag|mo
+Ferienwohnung Bergstraße|ap|||Bergstraße 13a|17429||1c2|p0s|mo
+Ferienwohnung Düppe|ap||||||1cg|ozs|mo
+Ferienwohnung Familie Herzberg-Lembke|ap|||Waldstraße 2|17419||127|pd3|mo
+Ferienwohnung Familie Kulz|ap|||Kanalstraße 13|17424||17q|p1d|mo
+Ferienwohnung Fuchs - Der kleine Fuchsbau|ap|||Badstraße 4|17424||18l|p5v|mo
+Ferienwohnung Gothen|ap|||Dorfstraße 1d|17424||13s|p09|mo
+Ferienwohnung Gürgens|ap|||Dorf Bansin 13|17429||18c|owr|mo
+Ferienwohnung Krebsseeblick|ap|||An den Krebsseen 42|17429||188|ou4|mo
+Ferienwohnung Krentz|ap|||Benzer Chaussee 10|17429||170|ovg|mo
+Ferienwohnung Labahn|ap|||Dorf Bansin 29|17429||17r|owz|mo
+Ferienwohnung Lipka|ap|||Delbrückstraße 18|17424||160|p96|mo
+Ferienwohnung Meeresrauschen|ap|||Bergstraße 15a|17429||1c5|p0p|mo
+Ferienwohnung Seebad Heringsdorf|ap|||Wilhelm-Arndt-Weg 5|17424||16m|p2w|mo
+Ferienwohnung Stark|ap|||Seestraße 47a|17429||19x|oxt|mo
+Ferienwohnung Villa Aida|ap|||Schulstraße 4|17419||12h|pdl|mo
+Ferienwohnung Weihs Haus Teresa|ap|||Bansiner Landweg 4|17424||163|p4i|mo
+Ferienwohnungen Andrea Naumann|ap|||Bergstraße 11|17429||1bz|p0z|mo
+Ferienwohnungen Büge|ap|||Dünenstraße 22|17419||12d|pfx|mo
+Ferienwohnungen Fam. Zeschke|ap|||Bergstraße 11|17429||1by|p0y|mo
+Ferienwohnungen Familie Watzke|ap|||Dorf Bansin 4b|17429||194|ox4|mo
+Ferienwohnungen Hamann|ap|||Alter Sportplatz 3|17419||11q|pey|mo
+Ferienwohnungen Runne|ch|||Gothenweg 7a|17429||18i|oyi|mo
+Ferienwohnungen „Am Mühlenkamp“|ap|||Triftstraße 5|17424||18d|p3i|mo
+Ferienzimmer Wießmann|ap|||August-Bebel-Straße 12|17424||16r|p6e|mo
+Forum Marinar|ap|||Maxim-Gorki-Straße 37|17424||1ag|p37|mo
+Glückspilz|ap||||||12k|pes|mo
+Gästehaus Fröhling|ap|||Gartenstraße 5|17424||18q|p3a|mo
+Gästehaus LaVita|ap|||Seestraße 48|17429||19v|oy6|mo
+Gästehaus Ohlemann|ch|||Dorfstraße 25|17424||14b|oys|mo
+Haus "Albatros"|ap|||Im Mühlenkamp 7|17424||18m|p33|mo
+Haus Anna|ap|||Kaiserstraße 43|17419||136|pd8|mo
+Haus Barnheide|ap|||Seestraße 81|||1bn|p0t|mo
+Haus Dorena|ap|||Kaiserstraße 11|17419||13c|pcs|mo
+Haus Elke|ch|||Gothenweg 10|17419||13i|pa7|mo
+Haus Idyll|ap|||Vinetastraße 4|17419||12p|pes|mo
+Haus Inga & Anne|ch|||Dreherstraße 2|17419||13g|pc2|mo
+Haus Jenny|ch|||Im Seefeld 57|17424||17j|p1q|mo
+Haus Karin|ap|||Strandpromenade 46|17429||1eu|owy|mo
+Haus Lebensart|ap|||Benzer Chaussee 16|17429||17f|ovn|mo
+Haus Melanie|ap|||Beeckstraße 4|17419||130|pbc|mo
+Haus Ostpreußen|ap|||Neue Dünenstraße 9|17419||12o|pew|mo
+Haus Sonnenschein|ch|||Dreherstraße 16|17419||13o|pbx|mo
+Haus Strandsegler|ap|||Talstraße 8|17419||126|pfb|mo
+Haus Südow|ap|||Neue Dünenstraße 7|17419||12j|pf4|mo
+Haus Wanda|ap|||Dünenstraße 16|17419||126|pgh|mo
+Haus Zornow|ch|||Dreherstraße 3|17419||13h|pbz|mo
+Haus am Kliff|ap|||Badstraße 13|17424||18p|p60|mo
+Haus am Wald|ap|||Korswandter Weg 10|17419||10u|pce|mo
+Haus im Grünen|ap|||Dorfstraße 24|17424||14b|oyp|mo
+Hideaway|ch|||Puschkinstraße 10|17424||14t|pb9|mo
+Hohe Düne|ap|||Puschkinstraße 19|17424||157|paa|mo
+Hus Betty|ch|||Dorf Bansin 23a|17429||17m|ox6|mo
+Hus Günter|ap|||Johann-Koch-Straße 4|17419||13y|pby|mo
+Hôtel (nom non renseigné)|h||||||13a|pe2|mo
+Hôtel (nom non renseigné)|h||||||1bg|p0y|mo
+Ingeborg|ch||||||13l|pbx|mo
+Inselhaus Heringsdorf|ch|||Dünenweg 6|17424||18n|p45|mo
+Jungbrunnen|ap|||Kaiserstraße 9|17419||133|pd6|mo
+Kaiservillen - Delbrück-Villen|ap|||Delbrückstraße 7|17424||16s|p89|mo
+Kleines Palais|ch|||Delbrückstraße 4a|17424||172|p7x|mo
+Krebssee Idyll|ap|||An den Krebsseen 8|17429||189|otw|mo
+Landgut Gothen|ap|||Dorfstraße 13a|17424||13k|owo|mo
+Lütt Muschel|ap|||Beeckstraße 4|17419||132|pbc|mo
+Meer|ch|||Alt-Sallenthin 10|17429||15m|otn|mo
+Min krup unna|ap|||Sellin 34|17429||17w|on4|mo
+OSTKÜSTE Apartments / Kaiser Karl|ap|||Karlstraße 8|17419||136|pdd|mo
+OSTKÜSTE Apartments / Nadler Hof|ap|||Kirchenstraße 7|17419||134|pe2|mo
+OSTKÜSTE Apartments / Villa Albatros|ap|||Kirchenstraße 3|17419||12w|pdr|mo
+OSTKÜSTE Apartments / Villa Groth|ap|||Eichenweg 10|17424||159|pa8|mo
+OSTKÜSTE Apartments / Villa Staudt|ap|||Delbrückstraße 6|17424||16x|p87|mo
+OSTKÜSTE Apartments / Villa Steigel|ap|||Karlstraße 2|17419||13e|pdk|mo
+Obermeier|ap|||Labahnstraße 8|17424||18f|p4p|mo
+Quartier Arinja|ch|||Schulzstraße 1|17424||18l|p5r|mo
+Quartier Frohsinn|ap|||Kaiserstraße 49|||12y|pdm|mo
+Residenz Bleichröder|ap|||Delbrückstraße 14|17424||168|p8t|mo
+Sand|ch|||Alt-Sallenthin 10a|17429||15m|otq|mo
+See-Garten|ch||||||18b|os7|mo
+Seeadler 1|ch|||Seepark|23777||3px|1e9|mo
+Seeadler 2|ch|||Seepark|23777||3px|1ea|mo
+Seeadler 3|ch|||Seepark|23777||3px|1eb|mo
+Seeadler 4|ch|||Seepark|23777||3px|1ec|mo
+Seeadler 5|ch|||Seepark|23777||3pw|1ed|mo
+Seeadler 6|ch|||Seepark|23777||3pw|1ee|mo
+Seebrise 13|ch|||Seepark|23777||3po|1ea|mo
+Seebrise 15|ch|||Seepark|23777||3pp|1ed|mo
+Seebrise 17|ch|||Seepark|23777||3pq|1eg|mo
+Seebrise 19|ch|||Seepark|23777||3ps|1ef|mo
+Seebrise 21|ch|||Seepark|23777||3pr|1ec|mo
+Seebrise 58|ch|||Seepark|23777||3pt|1eg|mo
+Seebrise 60|ch|||Seepark|23777||3pu|1ed|mo
+Seebrise 62|ch|||Seepark|23777||3pv|1eb|mo
+Seehund 1|ch|||Seepark|23777||3pv|1e4|mo
+Seehund 2|ch|||Seepark|23777||3pv|1e6|mo
+Seehund 3|ch|||Seepark|23777||3pv|1e8|mo
+Seehund 4|ch|||Seepark|23777||3pm|1e3|mo
+Seehund 5|ch|||Seepark|23777||3pu|1e6|mo
+Seehund 6|ch|||Seepark|23777||3pl|1e2|mo
+Seeigel 30|ch|||Seepark|23777||3pr|1dz|mo
+Seeigel 32|ch|||Seepark|23777||3ps|1dz|mo
+Seeigel 34|ch|||Seepark|23777||3pt|1dz|mo
+Seeigel 36|ch|||Seepark|23777||3pt|1dz|mo
+Seeigel 38|ch|||Seepark|23777||3pu|1e0|mo
+Seeigel 40|ch|||Seepark|23777||3pv|1e1|mo
+Seeigel 42|ch|||Seepark|23777||3pw|1e1|mo
+Seeigel 44|ch|||Seepark|23777||3pw|1e1|mo
+Seeliebe 1|ch|||Seepark|23777||3pi|1e2|mo
+Seeliebe 2|ch|||Seepark|23777||3pq|1e8|mo
+Seeliebe 3|ch|||Seepark|23777||3ph|1e1|mo
+Seeliebe 4|ch|||Seepark|23777||3pf|1e0|mo
+Seelöwe 22|ch|||Seepark|23777||3pp|1dx|mo
+Seelöwe 24|ch|||Seepark|23777||3pp|1dx|mo
+Seelöwe 26|ch|||Seepark|23777||3pq|1dy|mo
+Seelöwe 28|ch|||Seepark|23777||3pq|1dy|mo
+Seemöwe 1|ch|||Seepark 44|23777||3py|1e6|mo
+Seemöwe 2|ch|||Seepark 44|23777||3px|1e7|mo
+Seerose 2|ch|||Seepark|23777||3pn|1e3|mo
+Seerose 3|ch|||Seepark|23777||3pp|1e6|mo
+Seerose 4|ch|||Seepark|23777||3pu|1e4|mo
+Seerose 5|ch|||Seepark|23777||3pp|1e5|mo
+Seerose 6|ch|||Seepark|23777||3pu|1e8|mo
+Seerose 7|ch|||Seepark|23777||3pt|1e4|mo
+Seerose 8|ch|||Seepark|23777||3ps|1e4|mo
+Seerose 9|ch|||Seepark|23777||3pr|1ea|mo
+Seeschwalbe 11|ch|||Seepark|23777||3pm|1e0|mo
+Seeschwalbe 13|ch|||Seepark|23777||3po|1e1|mo
+Seeschwalbe 15|ch|||Seepark|23777||3pq|1e2|mo
+Seeschwalbe 17|ch|||Seepark|23777||3pr|1e3|mo
+Seeschwalbe 9|ch|||Seepark|23777||3pk|1e0|mo
+Seestern A1|ch|||Seepark|23777||3pw|1ef|mo
+Seestern A2|ch|||Seepark|23777||3pw|1eg|mo
+Seeteufel 1|ch|||Seepark|23777||3pn|1e9|mo
+Seeteufel 2|ch|||Seepark|23777||3pm|1e8|mo
+Seeteufel 3|ch|||Seepark|23777||3pl|1e7|mo
+Seeteufel 4|ch|||Seepark|23777||3pk|1e5|mo
+Seeteufel 5|ch|||Seepark|23777||3pk|1e4|mo
+Seeteufel 6|ch|||Seepark|23777||3pj|1e3|mo
+Sonne|ch|||Alt-Sallenthin 10b|17429||15m|ots|mo
+Sonnenhof Bansin|ap|||Schillerstraße 2/3|17429||1bd|p07|mo
+Stelkens Ferienwohnungen|ap|||Bergstraße 20|17429||1cf|p0g|mo
+Strand Park|ap|||Maxim-Gorki-Straße 42|17424||1a9|p3n|mo
+Strandresidenz Haus Else Marie|ap||||||11u|ph8|mo
+Susanne|ap|||Neue Dünenstraße 3|17419||12n|pf3|mo
+Tags|ap|||Bülowstraße 4|17424||163|p71|mo
+Trautes Heim|ap|||Vinetastraße 1|17419||12s|per|mo
+Tropenhaus Apartments|ap|||Kirchstraße 10|17429||1b5|ozo|mo
+Turm Hus|ch|||Dorf Bansin 25a|17429||17j|ox5|mo
+Upstalsboom Ferienwohnungen Inselstrand|ap|||Grenzstraße 2 - 3|17419||14m|pbb|mo
+Usedomer Ferienhaus Vermietung|ch|||Am Schloonsee 1|17429||1a8|ozb|mo
+Villa 1a|ap|||Dorfstraße 1a|17424||13s|ozy|mo
+Villa Adler|ap|||Dünenstraße 9|17419||11w|ph2|mo
+Villa Aegir|ch|||Puschkinstraße 18|17424||156|pai|mo
+Villa Ahlbeck|ap|||Stresemannstraße 1|17419||149|pc3|mo
+Villa Ahlbeck II|ap|||Stresemannstraße 3|17419||14b|pc1|mo
+Villa Albus|ap|||Kaiserstraße 37|17419||13k|pcj|mo
+Villa Am Ostseestrand|ap|||Eichenweg 3|17424||15e|pa8|mo
+Villa Amelia|ap|||Delbrückstraße 41|17424||156|p9z|mo
+Villa Amelia Cottage|ch|||Delbrückstraße 41|17424||154|p9x|mo
+Villa Amor.|ap|||Kaiserstraße 10|17419||13b|pcu|mo
+Villa Anna|ap|||Dünenstraße 36|17419||130|per|mo
+Villa Anneliese|ap|||Dünenstraße 10|17419||11y|ph0|mo
+Villa Aquamarina|ap|||Dünenstraße 54|17419||144|pci|mo
+Villa Arcadia|ap|||Delbrückstraße 25|17424||15o|p9h|mo
+Villa Artemis|ap|||Bergstraße 22|17429||1ck|p0c|mo
+Villa Astrid|ap|||Bergstraße 22|17429||1cm|p08|mo
+Villa Auf der Düne|ap|||Dünenstraße 33|17419||12w|pey|mo
+Villa Beek|ap|||Neue Dünenstraße 8|17419||12l|pf0|mo
+Villa Bella|ap|||Dünenstraße 52|17419||141|pcp|mo
+Villa Bellevue|ap||||||132|pda|mo
+Villa Carmen|ap||||||13p|pcz|mo
+Villa Charlotte|ap|||Delbrückstraße 58|17424||16d|p8b|mo
+Villa Christiane|ap|||Delbrückstraße 59|17424||16d|p86|mo
+Villa Cremona|ap|||Heinrich-Heine-Straße 5|17429||1bg|ozu|mo
+Villa Elisabeth|ap|||Eichenweg 2|17424||15c|pa5|mo
+Villa Europa|ap|||Im Seefeld 33|17424||17p|p1r|mo
+Villa Germania|ap|||Dünenstraße 22|17419||12d|pfy|mo
+Villa Germania|ap|||Dünenstraße 53|17419||143|pcn|mo
+Villa Gertraud|ap|||Kaiserstraße 12|17419||13e|pco|mo
+Villa Groth|ch|||Eichenweg 10|17424||159|pa7|mo
+Villa Harmonie|ap|||Dünenstraße 6|17419||11s|phe|mo
+Villa Helene|ap|||Dünenstraße 15|17419||124|pgk|mo
+Villa Henriette|ap|||Dünenstraße 34|17419||12x|pew|mo
+Villa Jasmin|ap|||Badstraße 15|17424||18j|p5x|mo
+Villa Lebensart|ap|||Dünenstraße 5|17419||11r|phg|mo
+Villa Linquenda|ap|||Goethestraße 32|17419||13u|pcr|mo
+Villa Louise|ap|||Dünenstraße 35|17419||12y|peu|mo
+Villa Luise|ap|||Lindenstraße 9|17424||16e|p7m|mo
+Villa Malve|ap|||Waldstraße 32|||1bj|p17|mo
+Villa Margot|ap|||Bergstraße 29|17429||1cz|ozr|mo
+Villa Meeresblick|ap|||Bergstraße 13|17429||1c2|p0v|mo
+Villa Minheim|ap|||Delbrückstraße 50|17424||15o|p97|mo
+Villa Monico|ap|||Klenzestraße 16|17424||17q|p71|mo
+Villa Ostseewarte|ap|||Goethestraße 9|17419||140|pc6|mo
+Villa Pippingsburg|ap|||Stresemannstraße 3|17419||145|pc4|mo
+Villa Ruthenberg|ap|||Brunnenstraße 9|17424||16o|p71|mo
+Villa Seeblick|ap|||Dünenstraße 27|17419||12m|pfg|mo
+Villa Seeblick|ap|||Strandpromenade 26|17429||1c8|p0y|mo
+Villa Sommerfreude|ap|||Bergstraße 21|17429||1ch|p0e|mo
+Villa Ursula|ap|||Schulzenstraße 15|17419||12r|pep|mo
+Villa Usedom|ap|||Klenzestraße 8|17424||17f|p6h|mo
+Villa Vineta|ap|||Vinetastraße 3|17419||12r|pey|mo
+Villa Westend|ap|||Dünenstraße 59|17419||14f|pc3|mo
+Villa am Strand|ap|||Dünenstraße 57, 57a|17419||14a|pca|mo
+Weiße Düne|ap|||Vinetastraße 2|17419||12t|pev|mo
+Zur Sonneninsel|ap|||Folgaria Straße 6-8|17424||18c|p33|mo
+uns lütt Huus|ap|||Bismarckstraße 7|17419||141|pck|mo

@@ -1,0 +1,3 @@
+@de_hatzenreuth|49.9|12.2|de|Hatzenreuth
+Ferienwohnung Gmeiner|ap|||23|95652||ut|1ci|mo
+Ferienwohnung Rustler|ap|||11|95652||ua|1dr|mo

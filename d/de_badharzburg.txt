@@ -1,0 +1,94 @@
+@de_badharzburg|51.7|10.4|de|Bad Harzburg
+Pension Haus Trautheim|mh||11|Am Stadtpark 12|38667||1dg|17p|o
+Best Harz Inn|h|||Am Kurpark 2a|38667||1c7|188|o
+Harz Hotel & Spa Seela|h|4||Nordhäuser Straße 5|38667||1ak|181|o
+Haus Florian|mh|||Kleine Krodostraße 5|38667||1db|1bc|o
+Haus in der Sonne|h|||Amsbergstraße 31|38667||1ci|180|o
+Hotel Braunschweiger Hof|h|4||Herzog-Wilhelm-Straße 54|38667||1em|189|o
+Hotel Fernblick|h|2||Golfstraße 5|38667||1dt|174|o
+Hotel Flora|h|3||Bismarckstraße 39|38667||1ej|17i|o
+Hotel Garni Rosenau|mh|3||Goslarsche Straße 9|38667||1dm|17a|o
+Hotel Kammerkrug|h||||||1fe|18j|o
+Hotel Restaurant Am Eichenberg|h|3||Fritz-König-Straße 17|38667||1ep|1cr|o
+Hotel Richthofen|h||||||1cc|188|o
+Hotel Victoria|h|3||Herzog-Wilhelm-Straße 74|38667||1dy|18e|o
+Hotel Winterberg|h|||Nordhäuser Straße 8|38667||1b9|18c|o
+Naturfreundehaus Bündheim|ah|||Waldstraße 5|38667||1cy|12i|o
+Park Hotel|h|||Hindenburgring 12a|38667||1da|16n|o
+Pension Harzblick|mh|||Bohlweg 12|38667||1i0|xk|o
+Pension Haus Roswita|mh|3||Am Vorwerk 7a|38667||1e3|1az|o
+Pension Villa Irene|h|3||Am Kurpark 2|38667||1c9|185|o
+Pension Waldhaus Anita|mh|3||Waldstraße 18|38667||1d8|13m|o
+Plumbohms|h|||Herzog-Wilhelm-Straße 97|38667||1cn|18u|o
+Regiohotel Germania|h|||Berliner Platz 2|38667||1c8|18m|o
+Santorini|mh||||||16k|14w|o
+Solehotel Tannenhof|h|3||Nordhäuser Straße 6|38667||1bc|18c|o
+Stadtparkhotel Alexandra|mh|||Am Stadtpark 43|38667||1cm|18f|o
+Villa Charlotte|mh|||Rudolf-Huch-Straße 10|38667||1dm|18r|o
+Villa Feise|h|||Rudolf-Huch-Straße 20|38667||1dd|18t|o
+FeWo Tor zum Harz|ap||2|Kurhausstraße 4a|38667||1ca|189|mo
+Harzburger Ferienwohnung I. Valentin|ap||2|Herzog-Wilhelm-Straße 114|38667||1cm|18l|mo
+Am Langenberg|ap|||Hansaweg 5|38667||1j1|wb|mo
+Am Naturschutzgebiet|ch|||Hansaweg 17|38667||1iy|x8|mo
+Am Wäldchen|ap|||Hansaweg 7|38667||1j0|wh|mo
+Appartement touristique (nom non renseigné)|ap||||||1dq|18v|mo
+Aussichtsreich|ch||||||1bn|1ah|mo
+Breustedt-FeWo-Vermietung (Vermittlung)|ap|||Rudolf-Huch-Straße 2|38667||1dx|18q|mo
+Calle Sotavento|ch|||Pastor-Eyme-Straße 16|38667||1ej|1br|mo
+Chalet (nom non renseigné)|ch|||Friederikenstraße 4|38667||1ek|17p|mo
+Chalet (nom non renseigné)|ch|||Landstraße 80|38667||1lc|vr|mo
+Chalet Goldberg|ch|||Am Stadtstieg 12A|38667||1h8|wx|mo
+Eiben Haus|ch|||Hindenburgring 42|38667||1dn|16r|mo
+FeWo Haupt|ch|||Herzog-Julius-Straße 37|38667||1f1|18w|mo
+Ferien-Blockhaus Gärtner|ch|4||Lärchenweg 3|38667||1df|12i|mo
+Ferienhaus Etzel|ch|3||Obere Krodostraße 8|38667||1dd|1aq|mo
+Ferienvilla Ambiente|ch|4||Amsbergstraße 17|38667||1d2|17m|mo
+Ferienwohnung Burgstr. 4|ap||||||1dq|1a0|mo
+Ferienwohnung Forsthaus Goldberg|ap|||Am Stadtstieg 12|38667||1h2|wq|mo
+Ferienwohnung Nikolaus, Residenz am Badepark|ap|3|||||1dq|18v|mo
+Ferienwohnung Nowak|ch|||Brandweg 24|38667||1i9|wy|mo
+Ferienwohnung Pöttner|ap|2|||||1fg|1b1|mo
+Ferienwohnung Riefenbach|ap|3||Kurhausstraße 18|38667||1bs|16t|mo
+Ferienwohnung bei der Purpurbuche|ap||||||1j9|198|mo
+Ferienwohnungen Valentin|ap|3|||||1ca|18a|mo
+Fewo Braunweiger Hof|ap|4||Rosenstraße 8|38667||1ec|17w|mo
+Fewo Brüggemann "Am Golfplatz"|ap|4||Hindenburgring 20|38667||1dq|16v|mo
+Fewo Elly Slowik|ap|3||Sophienring 11|38667||1fs|143|mo
+Fewo Frehse|ap|3|||||1ca|18b|mo
+Fewo Gusmag|ap|3||Jägerstieg 6|38667||1fs|19o|mo
+Fewo Haase am Kurpark|ap|3|||||1c9|18b|mo
+Fewo Hagedorn|ap|3||Am Breitenberg 72|38667||1db|14p|mo
+Fewo Haus Matschek|ap|3||Sophienring 9|38667||1fr|141|mo
+Fewo Kasan|ap|3||Unter den Linden 26|38667||1fk|160|mo
+Fewo Kern-Stielau|ap|3|||||1cy|18e|mo
+Fewo Krapohl|ap|4||Eichendorffstraße 52|38667||1f7|1fk|mo
+Fewo Martin|ap|3|||||1cr|18g|mo
+Fewo Mühlenhaus|ap|4||Mühlenstraße 2c|38667||1he|155|mo
+Fewo Petra Wuntke|ap|2||Obere Krodostraße 12|38667||1d8|1av|mo
+Fewo Rehblick|ap||||||1f3|141|mo
+Fewo Resi|ap|3||Waldstraße 7|38667||1d4|12n|mo
+Fewo Residenz Rosenstr.|ap|3||Rosenstraße 16|38667||1e4|180|mo
+Fewo Roth|ap|3|||||1d0|18z|mo
+Fewo Roth|ap|3||Rosenstraße 16|38667||1e5|180|mo
+Fewo Schacht im Fürstenhof|ap|3||Herzog-Julius-Straße 63c|38667||1ef|19e|mo
+Fewo Schromek|ap|3||Herzog-Wilhelm-Straße 112|38667||1cp|18l|mo
+Fewo Siewers|ap|3||Bodestraße 16|38667||1es|1ep|mo
+Fewo Sonnenstübchen|ch|||Eichendorffstraße 36|38667||1fc|1et|mo
+Fewo Teetzen-Reurink|ap|3|||||1cx|18e|mo
+Fewo an den Wolfsklippen|ap|3||An den Wolfsklippen 9|38667||1eu|1gy|mo
+Fewo im Wald|ap|||Ottenhai 2|38667||1fk|1hp|mo
+Fewos Am Tor z. Nationalpark Harz|ap|4||Luchsweg 21|38667||1f1|1hh|mo
+Fewos Am Wildpark 18|ap|4||Am Wildpark 18|38667||1fd|143|mo
+Fewos Ferienhaus im Garten|ap|4||Grubenweg 20b|38667||1f4|14z|mo
+Fewos Haus Herfurth|ap|2||Unter den Linden 43|38667||1fh|167|mo
+Fewos Hermannsburg|ap|2||Amsbergstraße 21|38667||1cz|17p|mo
+Fewos Ingeborg Valentin|ap|3||Am Kurpark 1-2|38667||1c9|18a|mo
+Fewos am Elfenstein|ap|4||Am Elfenstein 12|38667||1do|11o|mo
+Harzfire|ch|||Harzstraße 23|38667||1ii|w0|mo
+Haus Erika|ap||||||1h9|159|mo
+Haus Hanseatic FeWo`s|ch|||Fritz-König-Straße 18|38667||1et|1cl|mo
+Hirsch Stadt-Apartments|ap||||||1ch|18o|mo
+Hof Breustedt|ap|||Krugstraße 1|38667||1km|189|mo
+Sennhütte|ap|||Kalte-Tal-Straße|38667||19w|1bb|mo
+Weitsicht|ap|||Kreisstraße 4|38667||1j4|vp|mo
+Zaunkönig|ap|||Mittelstraße 2|38667||1hu|ws|mo

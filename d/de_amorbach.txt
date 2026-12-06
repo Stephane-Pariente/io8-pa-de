@@ -1,0 +1,10 @@
+@de_amorbach|49.5|9.0|de|Amorbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Emich's Hotel|h|4||Schmiedsgasse 2|||142|1os|o
+Gästehaus Wolkmannsruh|mh||||||13j|1oa|o
+Pension Ballmann|mh|||Mühlrain 40|63916||13o|1nu|o
+Schenk's Landgasthof|mh||||63916||16b|211|o
+Schenks Landgasthof|h|||Neudorf 7|63916|||||1
+Ferienwohnung Am Eck|ap||||||15k|1l4|mo
+Ferienwohnung Watterbach|ap||||||10m|10v|mo
+St. Josefshaus|ch|||5|63916||19y|us|mo

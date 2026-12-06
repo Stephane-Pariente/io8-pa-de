@@ -1,0 +1,4 @@
+@de_nentershausen|50.9|9.8|de|Nentershausen
+Johanneshof|h|||Kupferstraße 24|36214||12d|110|o
+Tannenhof|h|||Eisenacher Straße 2|36214||vg|12y|o
+Feriendorf am Burgensteig|ch||||||us|14u|mo

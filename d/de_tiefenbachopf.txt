@@ -1,0 +1,17 @@
+@de_tiefenbachopf|49.3|7.5|de|Tiefenbach/OPf.
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Emmer|mh||||||xt|13gv|o
+Gasthof Russenbräu|pe|||Irlacher Straße 2|93464||129|137z||1
+Gasthof Zum Deutschen Eck|pe|||Steinlohe 92|93464|||||1
+Katharinenhof|h||||||10t|13rt|o
+Landgasthof Alte Post|pe|||Hauptstraße 15|93464||wrd|u4||1
+Pension Meierhofer|pe|||Stein 12|93464|||||1
+Steiner Wirt|pe|||Stein 40|93464||sl|138w||1
+Ferienhaus Hammerl|ap|||Hoffelder Straße 22|93464||||m|1
+Ferienhaus-Steinlohe Braun|ap|||Steinlohe 17|93464||||m|1
+Ferienwohnung Herzmensch|ap|||Stein 31|93464||||m|1
+Ferienwohnung Spörl|ap|||Waldbadstraße 34|93464||||m|1
+Ferienwohnungen Reitinger|ap|||Breitenrieder Straße 8|93464||||m|1
+Ferienwohnungen Zur 1000-jähr. Linde|ap|||Hoffeld 16|93464||||m|1
+Haus Ruhland|ap|||Waldbadstraße 37|93464||||m|1
+Hôtel (nom non renseigné)|h||||||10q|13rt|mo

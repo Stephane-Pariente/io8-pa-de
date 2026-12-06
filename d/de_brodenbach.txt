@@ -1,0 +1,7 @@
+@de_brodenbach|50.1|7.3|de|Brodenbach
+Hotel Anker|h||138|Moselufer 15|56332||zl|14m|o
+Hotel Ehrenburg|h|3||Ehrenburg 1|56332||ur|174|o
+Mühle Vogelsang|mh||||||xp|14f|o
+Peifer’s Moselhotel|h|||Moselufer 43|56332||yt|z0|o
+Pension am Yachthafen|mh|||Moselufer 28a|56332||yt|13l|o
+Romantisches Hotel zur Post|h|||Rhein-Mosel-Straße 21|56332||zf|14l|o

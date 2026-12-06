@@ -1,0 +1,4 @@
+@de_bienstadt|50.9|10.7|de|Bienstädt
+Landhotel Bienstädt|h|||Obertor 1|99100||wd|14z|o
+Pension Weißbachtal|mh||||||tu|1fa|o
+Zimmervermietung Schumann|mh|||Obergasse 16|99100||wm|150|o

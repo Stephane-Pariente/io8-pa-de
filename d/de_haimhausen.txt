@@ -1,0 +1,3 @@
+@de_haimhausen|48.2|11.4|de|Haimhausen
+Haimhausers Hotel Garni|h||10|Grundfeld 57|85778||uv|18k|o
+Gasthof zur Post|h|||Amperpettenbacher Straße 1|85778||wc|16b|o

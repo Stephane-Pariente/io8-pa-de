@@ -1,0 +1,12 @@
+@de_forchheim|49.6|10.9|de|Forchheim
+Zu den Linden|mh||15|4|91301||11g|1i5|o
+Aparthotel Avangard Living|h|||Daimlerstraße 8|91301||ss|18z|o
+Arivo Aparthotel|h|||Bayreuther Straße 1|91301||wu|1bd|o
+Hotel Franken|h|||Ziegeleistraße 17|91301||w1|1fe|o
+Hotel Gasthof Schweizer Grom|h|||Röthenstraße 5|91301||x4|139|o
+Plaza|h|||Nürnberger Straße 13|91301||w7|18o|o
+Stadt Villa|h|||Löschwöhrdstraße 7a|91301||wc|17n|o
+the niu Hop|h|||Bahnhofsplatz 8|91301||wc|1as|o
+Apartments an der Kaiserpfalz|ap|||Sattlertorstraße 34|91301||xi|17a|mo
+Ferienwohnung Haus Jägersburg|ap||||||157|1f5|mo
+Stadtlandfluss Zollhaus Apartments|ap||||||xp|182|mo

@@ -1,0 +1,6 @@
+@de_waabs|54.3|9.8|de|Waabs
+ADS Schullandheim Uwe-Jens-Lornsen|ah|||Ostseestraße 29|24369||1o7|1g0|o
+Waabs Mühle|mh|||Mühlenstraße 26|24369||1sn|1dp|o
+Chalet (nom non renseigné)|ch|||Hyeholz 42|24369||1j3|11k|mo
+Ferienwohnung Rothensande|ap|||Rothensande 1|24369||1ub|150|mo
+Haus Küstenblick|ap|||Lehmberger Straße 5|24369||1o7|1bo|mo

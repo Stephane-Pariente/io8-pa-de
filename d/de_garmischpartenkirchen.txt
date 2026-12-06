@@ -1,0 +1,202 @@
+@de_garmischpartenkirchen|47.3|10.9|de|Garmisch-Partenkirchen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Grand Hotel Sonnenbichl|h|4|93|Burgstraße 97|82467||1ln|1g6|o
+Atlas Grandhotel Garmisch-Partenkirchen|h||56|Ludwigstraße 49|82467||1hu|1mj|o
+Schatten|h||22||||1i6|1n0|o
+quartier|h||19|Sankt-Martin-Straße 26|82467||1gu|1gh|o
+Berggasthof Panorama|h||14|Sankt Anton 3|82467||1ji|1mf|o
+Olympiahaus|h||5|Karl-und-Martin-Neuner-Platz 1|82467||1el|1o8|o
+Haus Geyer|mh||4|Mohrenplatz 5|82467||1hv|1g1|o
+Gästehaus Im Winkel|pe||3|Burgstraße 7|82467||1iu|1g7||1
+Almenrausch und Edelweiß|h|||Kreuzstraße 7|82467||1h5|1fj|o
+Alpengasthof Zum Schweizerbartl|h|||Kaltenbrunn 19|82467||1gh|24v|o
+Alpenhof Garnihotel|h|||Ehrwalder Straße 7|82467||1ff|1es|o
+Alpspitzchalet|mh|||Alpspitzstraße 32|82467||1fy|1gj|o
+Apartment on.Zugspitzstraße|mh||||||1fk|1ah|o
+Atlas Sport Hotel|h||||||1gi|1nq|o
+Bichlerhof|mh|||Hausberg 10|82467||1e4|1iu|o
+Biohotel Garmischer Hof|h|3||Chamonixstraße 10|82467||1i0|1hw|o
+DAS GRASECK mountain hideway & health care|h|4||Graseck 4|82467|||||1
+Das Graseck|h|||Graseck 4|82467||1ab|1pp|o
+Das Nordberg Guesthouse|h|||Hindenburgstraße 20|82467||1ir|1kg|o
+Die Werdenfelserei|h|||Alleestraße 28|82467||1in|1gp|o
+Dorint Sporthotel Garmisch-Partenkirchen|h|||Mittenwalder Straße 59|82467||1fc|1pi|o
+Drei Mohren|h|||Ludwigstraße 65|82467||1i2|1m9|o
+Fantastic Mountain App|mh||||||1h0|1dq|o
+FeWo-Alpenstern|mh||||82467||1gd|1ge|o
+Ferienwohnung-Alpenstoana|mh||||82467||1fl|1as|o
+Ferienwohnung-Kaisersberg|mh||||||1fk|1cf|o
+Ferienwohnung-Lanz|mh|||Törlenstraße 31|82467||1fo|1c1|o
+Ferienwohnungen-Katharinenhof|mh||||||1g6|1bh|o
+Fiakerhof|h|||Badgasse 15|82467||1ha|1md|o
+Gasthof Fraundorfer|h|||Ludwigstraße 24|82467||1hj|1n3|o
+Gasthof Fraundorfer GmbH|h|||Ludwigstraße 24|82467||1hk|1n4|o
+Georg Bader|mh||||||1fn|1bq|o
+Gästehaus Alpenglühen|mh|||Zugspitzstraße 58|82467||1gn|1cc|o
+Gästehaus Alpenkranz|mh|||Angerstraße 7|82467||1hi|1jl|o
+Gästehaus Angela|mh|||Griesstraße 20|82467||1hd|1ex|o
+Gästehaus Antonia|mh||||82467||1fx|1gq|o
+Gästehaus Bader|mh|||Hausbergstraße 1|82467||1h3|1fe|o
+Gästehaus Brandnerhof|mh|||40|82467||1fy|25n|o
+Gästehaus Brigitte|mh|||Sankt-Martin-Straße 40|82467||1gl|1fv|o
+Gästehaus Buchwieser|mh|||Olympiastraße 17|82467||1hj|1hz|o
+Gästehaus Maria|mh|||Zoeppritzstraße 20|82467||1hu|1e2|o
+Gästehaus Maria Anna|mh|||Zoeppritzstraße 4|82467||1i2|1ej|o
+Gästehaus Nicole|mh|||Loisachstraße 33|82467||1i3|1f5|o
+Gästehaus Pfeuffer|mh||||||1h4|1fh|o
+Gästehaus Quirin|mh|||Klarweinstraße 25|82467||1g8|1dv|o
+Gästehaus Riesch|mh|||Kreuzstraße 14a|82467||1h6|1f5|o
+Gästehaus Royal|mh||||||1h8|1ho|o
+Gästehaus Schwaiger|mh||||||1fc|1dy|o
+Gästehaus Sissi|mh|||Achenfeldstraße 31|82467||1gx|1hy|o
+Gästehaus Sonnewinkel|mh||||||1i4|1ki|o
+Gästehaus Zufriedenheit|mh|||Professor-Wackerle-Straße 8|82467||1h1|1ly|o
+Gästehaus-Lautenbacher|mh||||||1gu|1lp|o
+Gästezimmer Reindl|mh|||Klammstraße 13|82467||1he|1gv|o
+Haus Hohenzollern|h||||||1h2|1fv|o
+Haus Höllental|mh|||Höllentalstraße 39|82467||1gn|1f4|o
+Haus der Athleten|ah|||Wildenauer Straße 15|82467||1ev|1om|o
+Hausberg Sports Lodge|h||||||1eh|1he|o
+Henri Hotel|h|||Bahnhofstraße 15|82467||1hc|1ju|o
+Herzog|mh|||Kochelbergstraße 1 a|82467||1g5|1ks|o
+Hotel Alpengruß|h|||Gehfeldstraße 10|82467||1gi|1jz|o
+Hotel Aschenbrenner|h|||Loisachstraße 46|82467||1ic|1fo|o
+Hotel Bavaria|h|3||Partnachstraße 51|82467||1i7|1j1|o
+Hotel Edelweiss Garni|h|4|||||1it|1hl|o
+Hotel Garni Brunnthaler|h|3||Klammstraße 31|82467||1gy|1hd|o
+Hotel Hilleprandt|h|||Riffelstraße 17|82467||1go|1hj|o
+Hotel Königshof|h|||Sankt-Martin-Straße 4|82467||1hi|1ja|o
+Hotel Maier garni|h|||Ludwigstraße 83|82467||1i5|1lw|o
+Hotel Obermühle|h|||Mühlstraße 22|82467||1h8|1dd|o
+Hotel Rheinischer Hof|h|||Zugspitzstraße 76|82467||1gc|1bp|o
+Hotel Roter-Hahn|h|||Bahnhofstraße 44|82467||1hz|1ij|o
+Hotel Vier Jahreszeiten|h|||Bahnhofstraße 23|82467||1h5|1j8|o
+Hotel Weidegg|h|||Triftstraße 4|82467||1g0|1ky|o
+Hotel Zugspitze|h|||Klammstraße 19|82467||1ha|1h0|o
+Hotel-Atlas|h||||82467||1ho|1fe|o
+Hyperion Hotel Alpina|h|||Alpspitzstraße 12|82467||1gp|1fz|o
+Jugendherberge Garmisch-Partenkirchen|ah|||Jochstraße 10|82467||1or|1jw|o
+Landhaus Alpelglühen|mh||||||1gy|1fl|o
+Landhaus Küchler|mh|||Parkstraße 14|82467||1it|1ha|o
+Landhaus zum Hoaringer|mh||||||1gv|1dp|o
+Landhaus-Pitzner|mh||||||1im|1ng|o
+Leiners|h|||Wildenauer Straße 20|82467||1f2|1ol|o
+Ludwigshof|h|||Ludwigstraße 88|82467||1i4|1lm|o
+Mercure Hotel Garmisch-Partenkirchen|h|||Mittenwalder Straße 2|82467||1h3|1mz|o
+Naturfreundehaus Garmisch-Partenkirchen|ah|||Schalmeiweg 21|82467||1hz|1ow|o
+Parahotel|ap|||Martinswinkelstraße 28|82467||1j1|1ha|o
+Riessersee Hotel|h|||Riess 5|82467||1dy|1e8||1
+Schachenhaus|ah|||Am Gern 1a|82467||x6|1n7|o
+Sport Hostel|ah|||Wildenauer Straße 21|82467||1e6|1o4|o
+Staudacherhof|h|4||Höllentalstraße 48|82467||1gr|1ez|o
+Werdenfelser Hof|h|||Ludwigstraße 58|82467||1hz|1mk|o
+Wittelsbacher Hof|h|||Von-Brug-Straße 24|82467||1ie|1ir|o
+Zum Lamm|mh||||||1hf|1ff|o
+Zum Rassen|h|||Ludwigstraße 45|82467||1hs|1mn|o
+Zur Schönen Aussicht Hotel garni|h|||Gsteigstraße 36|82467||1g2|1qs|o
+aja Hotel|h|||Olympiastraße 30|82467||1h4|1hx|o
+moun10|ah|||Lagerhausstraße 2|82467||1gx|1j8|o
+zum Hauterer Jörgl|mh|||Klammstraße 18|82467||1ha|1gs|o
+Freiraum|ap||4|Druckergasse 3|82467||1hv|1ge|mo
+Hausberg|ap||2|Lüßstraße 3|82467||1gp|1h4|mo
+Nowotschin|ap||2|Lüßstraße 3|82467||1gq|1h5|mo
+Alp11 Chalet|ch||||||1hm|1i7|mo
+Alpen Chalet|ch|||Mustersteinstraße 7|82467||1gt|1mg|mo
+Alpenflora|ap||||||1ga|1ea|mo
+Alpensteyn I|ap|||Lüßstraße 1|82467||1gq|1h8|mo
+Alpin FeWo Ganser|ap|||Schornstraße 4|82467||1he|1ly|mo
+Alpklang Ferienwohnungen|ap|||Rießackerstraße 54|82467||1eu|1ev|mo
+Am Eisstadion|ap||||||1gk|1hr|mo
+Am Kurpark|ap||||||1i1|1h5|mo
+Anneliese|ap||||||1g3|1db|mo
+Apartment-Alpspitz|ap||||||1fv|1fw|mo
+Apartmenthaus-Josef Ostler|ch||||||1h9|1dx|mo
+Apartments Zugspitzpanorama|ap||||||1hz|1ol|mo
+Appartement touristique (nom non renseigné)|ap|||Almhüttenweg 4|82467||1hn|1c3|mo
+Appartment Bergliebe|ap||||||1ge|23o|mo
+BSW- Ferienwohnung|ap||||||1gf|1ek|mo
+Bader Suites|ap||||||1gr|1g4|mo
+Bella / Diana|ap||||||1gt|1h2|mo
+Bella-Bavaria|ap||||||1gp|1e7|mo
+Bernrieder Hof|ch|||Von-Müller-Straße 12|82467||1hf|1ei|mo
+Butterfly|ch||||||1h6|1e8|mo
+Chalet Haus Hamburg|ch|||Klarweinstraße 18|82467||1gi|1e0|mo
+Diessener Hütte|ch||||||1r5|1d3|mo
+Familienapartments Ohlsenhof|ap|||Von-Brug-Straße 16|82467||1ia|1id|mo
+FeWo Baudrexel|ap||||||1e0|1nk|mo
+FeWo Biersack|ap||||82467||1gw|1h0|mo
+FeWo Haus Anna-Lina|ch||||||1gh|1k5|mo
+FeWo Hofheinz|ap||||||1m2|1ld|mo
+FeWo Rosenmarie Anzenberger|ap||||82467||1m5|1ll|mo
+FeWo Sonnenschaukel|ap||||||1g2|1ml|mo
+FeWo Steinberg|ap||||||1hl|1e8|mo
+FeWo Theresa Müller-Eichler und Thomas Müller|ap||||||1g6|1p6|mo
+FeWo Waxenstein im Haus Birkenhof|ap||||||1f3|1b9|mo
+FeWo Zum Draxla|ap||||||1id|1mv|mo
+FeWo-Alpina|ap||||||1g2|1gm|mo
+FeWo-Am Hausberg|ap||||||1fp|1gz|mo
+FeWo-Gapartments|ap||||||1hf|1hu|mo
+FeWo-Haus Barbara|ap||||||1i8|1ny|mo
+FeWo-Lipf|ap||||82467||1gw|1gv|mo
+FeWo-Ruf|ap||||||1h0|1ec|mo
+FeWo-im Blauen Haus|ap||||||1gb|1nm|mo
+Ferienhaus Adelheid|ch|||Ackerlebrandstraße 10|82467||1ft|19g|mo
+Ferienhaus Aladdin|ap|||Höllentalstraße 6|82467||1hd|1gk|mo
+Ferienhaus Fritz Müller|ch|||Fritz-Müller-Straße 22|82467||1g7|1m3|mo
+Ferienhaus Gabi|ap|||Schönbergstraße 12|82467||1fb|1ob|mo
+Ferienhaus Leismüller|ch||||||1f9|1bk|mo
+Ferienhaus Nelkenhaus|ch|||Burgstraße 43|82467||1k2|1g0|mo
+Ferienhaus an der Loisach|ch||||||1hy|1es|mo
+Ferienwohnung Ariane|ap|||Von-Defregger-Straße 6|82467||1g6|1g1|mo
+Ferienwohnung Bräu|ap|||Brunntalstraße 9|82467||1ey|1nm|mo
+Ferienwohnung Christine Hohenleitner|x|||Hölzlweg 6|82467||||m|1
+Ferienwohnung Monika|ch|||Wildenauer Straße 28|82467||1e6|1nj|mo
+Ferienwohnung Reindl Kaltenbrunn|ap||||||1gl|25f|mo
+Ferienwohnung f9|ap||||||1i6|1ew|mo
+Ferienwohnungen Barbara Scheck|ap||||||1gw|1hk|mo
+Ferienwohnungen Gabi|ap|||Schönbergstraße 14|82467||1fc|1o8|mo
+Ferienwohnungen Grasegger|ap|||Alpenstraße 5|82467||1fk|1o6|mo
+Ferienwohnungen Hümmer|ap|||Grainauer Weg 5|82467||1fh|1ch|mo
+Ferienwohnungen Monika Pritzl|ap|||Wehrstraße 37|82467||1gc|1ah|mo
+Ferienwohnungen Regina König|ap|||Äußere Maximilianstraße 31|82467||1fp|19s|mo
+Ferienwohnungen Rotgerberplatz|ap||||||1h5|1me|mo
+Ferienwohnungen am Kramer|ap||||||1i5|1ea|mo
+Ferienwohung Fritz Müller|ap|||Fritz-Müller-Straße 3|82467||1gv|1ln|mo
+Fewo Bertignol|ap||||||1ff|1cz|mo
+Gästehaus Debicher Wastl|ap|||Kohlstattstraße 6|82467||1ge|1kg|mo
+Gästehaus-Arkadia|ch||||||1hq|1jk|mo
+Haus Alpenparadies|ch||||||1gi|1ws|mo
+Haus Anton|ap||||82467||1fp|1gr|mo
+Haus Betz|ch||||||1gf|246|mo
+Haus Erika 1911|ap||||||1h7|1ks|mo
+Haus Klarwein|ch|||Klarweinstraße 6|82467||1gu|1eb|mo
+Haus Lindebner|ch|||Blumenstraße 13|82467||1g9|1mf|mo
+Haus Susanne|ap|||Fritz-Müller-Straße 4|82467||1gr|1lk|mo
+Haus Wieseck|ch|||Fritz-Müller-Straße 8|82467||1gm|1lm|mo
+Haus Zugspitzblick|ch||||||1gm|1ya|mo
+Haus am Silberacker|ch|||Silberackerstraße 11|82467||1fw|1mb|mo
+Heinrich Oliver|ap||||||1h4|1ft|mo
+Herzog-Ludwig-Suit|ap||||||1fm|1cb|mo
+Josef A.Leismüller|ap||||||1gk|1n6|mo
+Kandahar Lodge|ap||||||1go|1e5|mo
+Kanker Suites|ap||||||1g3|1ou|mo
+Katharinenhof|ch|||Kohlstattstraße 1|82467||1g8|1ko|mo
+Kramerblick|ap|||Wildenauer Straße 25|82467||1dz|1nx|mo
+Kreuzjochhaus|ch|||Kreuzeck 4|82467||164|1c6|mo
+Landhaus Anton Maria|ch|||Samweberstraße 14|82467||1gl|1m6|mo
+Landhaus Glässel|ch|||Von-Müller-Straße 13|82467||1hc|1ej|mo
+Landhaus Postillon Ferienwohnungen|ap|||Lagerhausstraße 14|82467||1gn|1jp|mo
+Landhaus-Lenz|ap||||||1gt|1mu|mo
+LivAlpin-PremiumApartments|ch||||||1if|1ih|mo
+Livalpin-Premiumapartments|ch|||Hauptstraße 85|82467||1h8|1m1|mo
+Mahr's FeWo-Vermittlung|ap||||||1kw|1j2|mo
+Maier's Ferienwohnungen|ap||||||1ga|23y|mo
+Maison d'hôtes (nom non renseigné)|mh|||Zoeppritzstraße 13|82467||1hp|1e6|mo
+Regina|ap|||Riffelstraße 4|82467||1gw|1i3|mo
+Rosenchalet|ap||||||1gu|1fj|mo
+Schnitzschulhütte|ch||||||1ch|1i9|mo
+Sun-Alpin|ap||||||1gv|1fo|mo
+Waxenstein|ch||||||1gh|1e5|mo
+Yeti-Apartments|ap||||||1ha|1dm|mo
+Zur Wally|ap|||Klammstraße 27|82467||1h4|1h6|mo
+staygood Ferienwohnungen|ap|||Alpspitzstraße 30|||1g0|1gh|mo

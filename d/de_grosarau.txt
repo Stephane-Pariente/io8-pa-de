@@ -1,0 +1,5 @@
+@de_grosarau|53.6|10.6|de|Groß Sarau
+Radlerlodge|mh||1|Bavernsee 11|23627||1bo|12t|o
+Nobis-Krug|mh|||Tüschenbeker Weg 1a|23627||1br|11w|o
+Wakenitzhaus|mh|||Rothenhusener Weg 2|23627||1el|1a6|o
+Appartement touristique (nom non renseigné)|ap||||||1by|11u|mo

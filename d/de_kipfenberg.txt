@@ -1,0 +1,22 @@
+@de_kipfenberg|48.8|11.2|de|Kipfenberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Landhotel Römer-Castell|h||27|Wirtsstraße 9|85110||14n|1a0|o
+Pension Engel|h|2|26|Frankenring 4|85110||15m|1hz|o
+Hotel Alter Peter|mh||23|Marktplatz 16|85110||15f|1i5|o
+Gasthof Zum Blauen Hecht|h||12|Irlahüller Weg 2|85110||18i|1jx|o
+Bauer|mh||||||15i|1i5|o
+Der Postwirt|h|||Marktplatz 1|85110||15g|1i3|o
+Ferienwohnung Schneider|mh|||Am Brühl 17|85110||14d|1bf|o
+Geyer|h|4||Alte Hauptstraße 10|85110||18d|10t|o
+Hotel & Gasthof Zur Linde|pe|3||Bachweg 2|85110||te|1ab||1
+Oberer Wirt|h|||Erlenstraße 8a|85110||1c6|1p9|o
+Pension FeWo Johann und Liselotte Kerl|mh|||Schlesienstraße 1|85110||16b|1fs|o
+Pension garni|mh|||Schlesienstraße 20|85110||161|1fb|o
+Rothmühle|mh|||Bachweg 3|85110||t9|1a6|o
+Schloß Arnsberg|h|||1|85110||zb|1du|o
+FeWo Schoder|ap|||Sudetenstraße 20|85110||16h|1gq|mo
+Ferienhaus Schermer|ap||||||14i|1ad|mo
+Göbel|ch|||Altmühlring 13|85110||zo|1cv|mo
+Hoppe-Dietl|ap|||Erlenstraße 11|85110||1bx|1p9|mo
+Landhaus Rabe|x|||Schloßleite 1|85110||106|1d5|m|1
+Privatpension Vogel|ap|||Castellstraße 1|85110||14b|199|mo

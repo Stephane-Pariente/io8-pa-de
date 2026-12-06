@@ -1,0 +1,88 @@
+@de_bamberg|49.7|10.7|de|Bamberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ibis Budget|h||120|Ludwigstraße 20|96052||1k6|1io|o
+Romantik Hotel Restaurant Weinhaus Messerschmitt|h|4|67|Lange Straße 41|96047||1hd|1hb|o
+Hotel Bamberger Hof Bellevue|h|4|50|Schönleinsplatz 4|96047||1h5|1hb|o
+Hotel Garni Berliner Ring|h|3|40|Pödeldorfer Straße 146|96050||1jx|1pe|o
+Hotel Villa Geyerswörth|h|4|40|Geyerswörthstraße 15|96047||1gs|1gk|o
+Hotel Nepomuk|h|4|24|Obere Mühlbrücke 5|96049||1gk|1g3|o
+Gästehaus am Hainpark|mh||13||||1ep|1jh|o
+Alt Bamberg|h|||Habergasse 11|96047||1h9|1gm|o
+Alt Ringlein|h|||Dominikanerstraße 9|96049||1h6|1fc|o
+Alt Wunderburg|mh|||Kapellenstraße 26|96050||1gr|1mf|o
+Altstadt Hotel Weierich|h|3||Lugbank 5|96049||1gy|1fk|o
+Altstadthotel Molitor|h|3|||||1gj|1g1|o
+Am Blumenhaus|h||||||1go|1hz|o
+Am Brauereidreieck|h|||Holzgartenstraße 12|96050||1h4|1lo|o
+Apart Hotel Gartenstadt|h|||Stauffenbergstraße 86|96052||1m7|1pw|o
+B&B Hotel Bamberg|h|||Hartmannstraße 9|96050||1jk|1ni|o
+Bamberger Kaiserdom|h|||Gaustadter Hauptstraße 26|96049||1l0|172|o
+Best Western Bamberg|h||||||1ik|1ht|o
+Boutique Hotel Villa Katharina|h|||Panzerleite 37|96049||1fo|1ds|o
+Brauerei Fässla|h||||||1ir|1hj|o
+Brauerei Spezial|h||||||1ip|1hj|o
+Buger Hof|h|||Am Regnitzufer 1|96049||1ak|1lk|o
+Center Hotel MainFranken|h|3|||||1n2|1my|o
+City Hotel|h|||Willy-Lessing-Straße 20|96047||1hy|1ht|o
+Domherrenhof|h||||||1h2|1fa|o
+Graupner|h|||Lange Straße 5|96047||1hh|1gk|o
+Gästehaus Graupner|mh||||||1gt|1mb|o
+Gästehaus Hölle 13|mh|||Hölle 13|96049||1gg|1fa|o
+Gästehaus Steidle|mh||||||1ic|1gk|o
+Hopfenhotel|h||||||1ik|1ic|o
+Hotel Am Dom|h||||||1h4|1f7|o
+Hotel Andres|h|3|||||1jb|1ib|o
+Hotel Bergschlösschen|h|||Am Bundleshof 2|96049||1gp|1am|o
+Hotel Casa Italia|h||||||1h7|1fn|o
+Hotel Central|h|||Promenadestraße 3|96047||1hk|1ha|o
+Hotel Europa|h|3||Untere Königstraße 6-8|||1it|1h4|o
+Hotel Gaststätte Bruckertshof|h|||Messerschmittstraße 17|96052||1px|1lo|o
+Hotel Le Baldinger|h|||Lange Straße 22|96047||1he|1gt|o
+Hotel Lieb|h||||||1bg|1kp|o
+Hotel Martin am Dom|h|||Vorderer Bach 4|96049||1gu|1f7|o
+Hotel Palais Schrottenberg|h|||Kasernstraße 1|96049||1hd|1f9|o
+Hotel Residenzschloß|h|||Untere Sandstraße 32|96049||1i9|1dt|o
+Hoy Bamberg Boutique Hotel|h|||Schranne 1|||1h1|1fu|o
+Ibis|h|2||Theatergassen 10|96047||1h2|1gy|o
+Ibis Styles Bamberg|h||||||1he|1h3|o
+Jugendgästehaus am Kaulberg|ah|||Unterer Kaulberg 30|96049||1gi|1et|o
+Little Venezia|h||||||1h6|1fg|o
+National|h|3||Luitpoldstraße 37|96052||1j9|1ic|o
+Pension General 1|mh||||||1hc|1gp|o
+Sleepy Owl|ah|||Heiliggrabstraße 2|96052||1jb|1ie|o
+Tandem-Hotel & Café|h|||Untere Sandstraße 20|96049||1hv|1eg|o
+Très Schick|ah|||Heiliggrabstraße 4|96052||1je|1if|o
+Volkspark|h|||Pödeldorfer Straße 180|96050||1k1|1ra|o
+Welcome Hotel Bamberg Kongreßhotel an der Konzerthalle|h|3|||||1iu|1da|o
+Welcome Hotel Residenzschloss Bamberg|h|||Untere Sandstraße 32|96049|||||1
+Welcome Kongresshotel|h|||Mußstraße 7|96047||1iu|1d8|o
+Welcome Kongresshotel Bamberg|h|||Mußstraße 7|96047|||||1
+Wilde Rose|h|3||Keßlerstraße 7|96047||1hm|1gl|o
+Zum Goldenen Anker|h|||Untere Sandstraße 73|96049||1ij|1d2|o
+Zum alten Häusla|mh||||||1hc|1da|o
+das HOB|h|3||Panzerleite 59|96049||1f2|1e9|o
+wohnbar|h|||Stangsstraße 3|96047||1i0|1fo|o
+Alles zu Fuß|ap||||||1j5|1f0|mo
+Am Ufer der Regnitz|ap||||||1bd|1ks|mo
+Appartement touristique (nom non renseigné)|ap||||||1fc|1el|mo
+Casa dei Fiori|ap||||||1iy|1hl|mo
+FeWo Kersten|ap||||||1ib|1ij|mo
+Ferienhaus Kleine Villa|ap||||||1ij|1jl|mo
+Ferienwohnung Am Rosenbaum|ap||||||1n9|1qu|mo
+Ferienwohnung An der Regnitz|ap|3|||||1bc|1kt|mo
+Ferienwohnung Bamberg|ap||||||1n9|1r2|mo
+Ferienwohnung Bamberg Ambiente Klein Venedig|ap|||Fischerei 27|96047||1ht|1f3|mo
+Ferienwohnung Romantica|ap||||||1ix|1gn|mo
+Ferienwohnung Wunderschön|ap||||||1h8|1l3|mo
+Ferienwohnung an der Wachsbleiche|ap||||||1j1|1hj|mo
+Ferienwohnungen Neumann|ap|||Luitpoldstraße 32|96052||1j3|1ic|mo
+Ferienwohnungen am Griesgarten|ap||||||1ho|1ei|mo
+Gästehaus Alter Graben|ap||||||1fx|1g9|mo
+Gästehaus Alter Graben 8|ap||||||1fx|1g6|mo
+Gästehaus Hölle 12|ap||||||1gd|1fa|mo
+Lifework Monteurswohnungen|ap||||||1ig|1jm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ke|1so|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1kw|1t3|mo
+Monello Apartments|ap|||Luitpoldstraße 34|96052||1j5|1if|mo
+Romeo und Julia|ap||||||1jh|1gi|mo
+Zum Schwarzen Stiefel|ap||||||1hb|1f3|mo

@@ -1,0 +1,5 @@
+@de_liebstadt|50.7|13.7|de|Liebstadt
+Gästehaus Stadtschänke|mh|||Pirnaer Straße 7|01825||19k|17m|o
+Obere Trebnitzmühle|mh|||Döbraer Straße 55|01825||zz|zp|o
+Schneckenmühle|ah|||Großröhrsdorfer Straße 95|01825||1er|17n|o
+Lindenhof Michaelis|ap||3|Döbraer Straße 53|01825||zf|11q|mo

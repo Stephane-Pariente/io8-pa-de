@@ -1,0 +1,12 @@
+@de_kirchheimanderweinstrae|49.4|8.0|de|Kirchheim an der Weinstraße
+Gästehaus Mühlmichel|mh|||Weinstraße Nord 39|67281||130|1es|o
+Gästehaus W-41|mh|||Weinstraße Nord 41|67281||130|1eu|o
+Casa Schreiber|ap|||Silvanerweg 15|67281||11y|1f9|mo
+Ferienappartements Kohl-Spiess|ap|||Kleinkarlbacher Straße 12|67281||12b|1d1|mo
+Ferienwohnung Annemarie Gansert|ap|||Rückgasse 1|67281||13e|1f9|mo
+Ferienwohnung Familie Klomann|ap|||Rückgasse 1 A|67281||13d|1f7|mo
+Ferienwohnung Müller & Pazmandy|ap|||Bissersheimer Straße 2 A|67281||129|1ej|mo
+Gästehaus Backhausgraben|ap|||Weinstraße Nord 30 A|67281||12w|1es|mo
+Gästehaus Schlosshof|ap|||In den Schlossäckern 2|67281||149|1ft|mo
+Weingut Hammel|ap|||Weinstraße Süd 4|67281||124|1e2|mo
+Weingut u. Gästehaus Ellbrück|ap|||Bruchmühle 1|67281||132|1hp|mo

@@ -1,0 +1,5 @@
+@de_osterronfeld|54.1|9.5|de|Osterrönfeld
+Hotel Ofelder|mh|||Dorfstraße 10|24783||1g0|1g2|o
+Hotel-Restaurant Ofelder|h|||Dorfstraße 10|24783||1g5|1g4|o
+Familie Hansen|ap|||Auredder 33|24783||1gi|1gg|mo
+Kanal-Haus|ap|||Am Kamp-Kanal 1|24783||1gx|1bs|mo

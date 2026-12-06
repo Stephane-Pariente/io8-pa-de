@@ -1,0 +1,4 @@
+@de_lenting|48.7|11.3|de|Lenting
+B&B HOTEL Ingolstadt-Lenting|h|||Hepberger Weg 6|85101||uh|1bi|o
+Hofmark|h|||Hofmark 1|85101||ti|18i|o
+Hotel Günter|h|3||Am Pfannenstiel 14-18|85101||wa|18j|o

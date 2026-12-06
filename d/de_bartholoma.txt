@@ -1,0 +1,5 @@
+@de_bartholoma|48.6|9.8|de|Bartholomä
+Freizeitheim Rötenbach|ah|||Rötenbach 2|73566||12f|190|o
+Pension Haus Gabriele|mh||||||1et|1de|o
+Sport & Bildungszentrum|h|3||Zum Turnerheim 27|73566||180|1f6|o
+Kühholzhütte|ch||||||15q|15x|mo

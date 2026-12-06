@@ -1,0 +1,9 @@
+@de_ulrichstein|50.4|9.0|de|Ulrichstein
+Landgasthof Groh|h|3|13|Hauptstraße 1|35327||1d5|1hd|o
+Ätna|h|2|11|Marktstraße 1|35327||1d0|1hd|o
+Pension Schleuning|mh||4|Vogelsbergstraße 48|35327||1l3|1r1|o
+Meiches-Pfadfinderhütte|mh||||||1sl|1v0|o
+Fläche|ch||||||1jy|25b|mo
+Haus Rabicho|ch|||Am Weipertsacker 1|35327||1bu|1uz|mo
+Landhaus Vogelsberg|ap|||Vor dem Wald 5|35327||1bx|15p|mo
+Vogelsberg Ferienhaus Kölzenhain|ch|||Zum Petersberg 20|35327||17i|19n|mo

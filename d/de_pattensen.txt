@@ -1,0 +1,7 @@
+@de_pattensen|52.1|9.6|de|Pattensen
+Calenberger Hof|h|||Göttinger Straße 26|30982||18v|19h|o
+Hellas|h|||Rethener Straße 5|30982||1cl|1i6|o
+Landgasthaus Jeinsen|h|||Calenberger Straße 7|30982||wj|1i1|o
+Leine Hotel|h|||Schöneberger Straße 43|30982||1b2|19n|o
+Zur Linde|h|||Göttinger Straße 14|30982||19r|19m|o
+zeitlos - Hotel & Restaurant am Fuchsbach|h|||Göttinger Straße 37|30982||1a2|19o|o

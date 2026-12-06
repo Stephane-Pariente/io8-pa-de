@@ -1,0 +1,9 @@
+@de_ohrenbach|49.3|10.0|de|Ohrenbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus zum Falk|mh||||||1ie|1e8|o
+FeWo Schmitt|ap||||||1ie|1cr|mo
+Ferienhof Zink|ch||||||1g0|1fi|mo
+Gasthof Zur frohen Einkehr|x|||Reichardsroth 17|91620||1fl|1fm|m|1
+Gasthof Zur frohen Einkehr|x|||Reichardsroth 17|91620||1fl|1fm|m|1
+Landurlaub Jung|ch|||1|91620||1fx|1fj|mo
+Landurlaub Jung - Ferienwohnungen|x|||Reichardsroth 1|91620||||m|1

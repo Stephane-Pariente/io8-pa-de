@@ -1,0 +1,4 @@
+@de_steina|51.0|13.9|de|Steina
+Bergrestaurant Schwedenstein|h|||Am Schwedenstein 19|01920||1hi|17d|o
+Hotel Schwedenstein|h|||Am Schwedenstein 19|01920||1hh|17h|o
+Pension Günther|mh|||Hauptstraße 103|01920||1mk|12c|o

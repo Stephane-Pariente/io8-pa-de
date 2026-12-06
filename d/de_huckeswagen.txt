@@ -1,0 +1,5 @@
+@de_huckeswagen|51.0|7.1|de|Hückeswagen
+Haus Hammerstein|h|||Hammerstein 2|42499||1d6|1of|o
+Hotel Restaurant Kniep|h||||||15t|1va|o
+Landhaus Dreibäumen|h|||Stoote 1|42499||11d|1d0|o
+FeWo-Hückeswagen|ap|||16|42499||14v|20f|mo

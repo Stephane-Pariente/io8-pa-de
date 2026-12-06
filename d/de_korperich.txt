@@ -1,0 +1,4 @@
+@de_korperich|49.8|6.1|de|Körperich
+Schullandheim Schloss Bouvier|ah|||Schloßstraße 12|54675||u6|1bw|o
+Ferienwohnungen Mertz|ap|||Schloßstraße 8|54675||tv|1bz|mo
+Hinkelshof|ap|||Hauptstraße 14|54675||wi|18z|mo

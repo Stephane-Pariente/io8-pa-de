@@ -1,0 +1,5 @@
+@de_pettendorf|48.9|11.9|de|Pettendorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Krieger|h|||Heerbergstraße 3|93186||wt|zt||1
+Ferienwohnung "Zur grünen Aussicht"|ap|||Hinterberg 7|93186||||m|1
+Ferienwohnung Obermeier|ap|||Hauptstraße 26|93186||||m|1

@@ -1,0 +1,14 @@
+@de_oberuckersee|53.0|13.7|de|Oberuckersee
+Bäumi-Hof (Haus 1)|h|||Dorfstraße 16|17291||1os|1d9|o
+Bäumi-Hof (Haus 3)|h|||Dorfstraße 17|17291||1os|1dc|o
+Fachwerkhaus am Karpfenteich|h|||Seehausener Chaussee 91|17291||1o4|149|o
+Panorama Hotel am Oberuckersee|h|||Quastweg 2|17291||1j4|1et|o
+Pension Uckermark|mh|||Berghausen 7|17291||1u3|1i1|o
+Seehotel Huberhof|h|||Dorfstraße 49|17291||1nd|1dn|o
+Ferienbungalow Anna|ch||3|Unterquast 41|17291||1l7|1fo|mo
+Alte Schule (Huberhof)|ap||||||1nm|1dn|mo
+Bäumi-Hof (Haus 2)|ap||||||1op|1df|mo
+Bäumi-Hof (Haus 4)|ap||||||1ox|1d9|mo
+Ferienhäuser Huberhof|ch||||||1no|1cx|mo
+Ferienwohnung Brüssow|ap|||Lindenallee 30|17291||1eo|1cv|mo
+Ferienwohnung Rust|ap|||Warnitzer Straße 9|17291||1ih|1ii|mo

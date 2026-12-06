@@ -1,0 +1,8 @@
+@de_schrobenhausen|48.4|11.1|de|Schrobenhausen
+Pension Streber-Kraus|mh||5|Adalbert-Stifter-Straße 23|86529||19m|1dm|o
+Altstadthotel Bauern Bräu|h||||||18k|1aa|o
+Eder|mh|||Bernbacher Straße 3|86529||151|tm|o
+Forster's Bed & Breakfast|mh|||Waldeckstraße 4|86529||19s|17l|o
+Hotel Sonderborg bed & breakfast|mh|||Pettenkoferstraße 27|86529||18t|18a|o
+Hotel Zur Post|h|3||Alte Schulgasse 3a|86529||18r|1a7|o
+Stork's Nest|h|||Lenbachstraße 35|86529||18f|19u|o

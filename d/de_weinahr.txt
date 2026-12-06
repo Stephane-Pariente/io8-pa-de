@@ -1,0 +1,4 @@
+@de_weinahr|50.2|7.7|de|Weinähr
+Landhotel Weinhaus Treis|h|||Hauptstraße 1-3|56379||xk|12o|o
+Ferienwohnung Fritsche|ap|||Hauptstraße 49|56379||x3|14e|mo
+Gästehaus Dorothea|ap|||Hammerweg 9|56379||xq|14w|mo

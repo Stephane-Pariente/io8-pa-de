@@ -1,0 +1,14 @@
+@de_lutherstadteisleben|51.3|11.3|de|Lutherstadt Eisleben
+Athos|h|||Hallesche Straße 33|06295||1qq|1ye|o
+Gasthaus Zur Scheune|mh|||Allstedter Straße 4|06295||16s|1l2|o
+Graf von Mansfeld|h|3||Markt 56|06295||1rc|1wd|o
+Gästehaus Kloster Helfta|h|||Lindenstraße 36|06295||1lw|25a|o
+Hotel am Katharinenstift|h|||Sangerhäuser Straße 12/13|06295||1rg|1vd|o
+Hotel an der Klosterpforte|h|||Lindenstraße 34|06295||1m0|25r|o
+IKURA Hotel|h|||Friedensstraße 2|06295||1p9|1wu|o
+Landhotel Stadt Nürnberg|mh||||||1vx|1b7|o
+Parkhotel|h||||||1q2|1yb|o
+Pension Hoffmann|mh||||||1uj|1dg|o
+Stadt Nürnberg|h||||||1vw|1b7|o
+Chalet (nom non renseigné)|ch||||||1rr|1b7|mo
+Hôtel (nom non renseigné)|h||||||1m1|25m|mo

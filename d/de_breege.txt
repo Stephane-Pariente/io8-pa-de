@@ -1,0 +1,62 @@
+@de_breege|54.4|13.2|de|Breege
+AQUAMARIS Strandresidenz Rügen|h|||Wittower Straße 4|18556||1ny|1dq|o
+Am Wasser|h|||Dorfstraße 79|18556||1nm|1a5|o
+Apartmenthaus Marlene|mh|||Ringstraße 17a|18556||1pu|1cr|o
+Dünenhaus|h|||Am Waldwinkel 4|18556||1pe|1dg|o
+Ferienhaus Meeresbrise|mh||||||1nh|17l|o
+Ferienhaus Richter|mh|||Dorfstraße 65|||1ng|18w|o
+Ferienhaus Steinkoppel|mh|||Lobkevitz 28|||1iu|10c|o
+Ferienwohnungen Arkonablick|h||||||1pr|1d5|o
+Hotel & Gasthof Breeger Bodden|h|||Dorfstraße 55|18556||1nl|18c|o
+Hotel Windflüchter|h|3||Dorfstraße 112|18556||1oo|1br|o
+Hotel-Pension Svantevit|h|||Wittower Straße 9-10|18556||1pi|1cq|o
+Kapitäns Häuser Breege|h|||Hochzeitsberg 16|18556||1mv|16r|o
+Klaar Kiming Ferien Bungalow|ah|||Dorfstraße 103|18556||1o7|1ay|o
+Pension Am Strand|mh|||Wittower Straße 20|18556||1q1|1ck|o
+Pension Zum Meer|mh|||Parkweg 1|18556||1o8|1a6|o
+Pension hinter der Düne|mh|||Ringstraße 17|18556||1pu|1cu|o
+Strandhotel & Appartmenthäuser Villa Louisa|h|||Ringstraße 3|18556||1pi|1cz|o
+Windland|mh|||Waldweg 18|18556||1nr|1cm|o
+Appartement touristique (nom non renseigné)|ap|||Parkweg 7b|18556||1oj|1aj|mo
+Appartement touristique (nom non renseigné)|ap||||||1nw|1dy|mo
+Appartement touristique (nom non renseigné)|ap||||||1ob|1dl|mo
+Captain Carl|ch|||Am Kurpark 25|18556||1p0|1bh|mo
+Chalet (nom non renseigné)|ch|||Waldweg 15a|18556||1o4|1cm|mo
+Chalet (nom non renseigné)|ch|||Deichallee 13|18556||1nk|1c8|mo
+Chalet (nom non renseigné)|ch|||Am Kurpark 13|18556||1p1|1bu|mo
+Chalet (nom non renseigné)|ch|||Deichallee 1g|18556||1nw|1by|mo
+Deich Alma|ch|||Deichallee 1c|18556||1ny|1c1|mo
+Deich Frans|ch|||Deichallee 1a|18556||1nw|1c4|mo
+Deich Frieda|ch|||Deichallee 1|18556||1nw|1c4|mo
+Deich Michel|ch|||Deichallee 1b|18556||1nx|1c2|mo
+Ferienanlage Tromper Wiek|ch|||Wittower Straße 1|18556||1ma|1dr|mo
+Ferienhaus Am Wald|ch|||Waldweg 15g|18556||1o2|1ch|mo
+Ferienhaus Waldpilz|ch|||Waldweg 15h|18556||1o1|1ch|mo
+Ferienwohnung Familie Didjurgies|ap|||Hochzeitsberg 25|18556||1nd|16x|mo
+Ferienwohnungen|ap|||Dorfstraße 23b|||1n6|16r|mo
+Ferienwohnungen Familie Bunge|ap|||Hochzeitsberg 19|18556||1mz|16t|mo
+Haus Alessia|ch|||Bernsteinpark 18|18556||1o2|1ce|mo
+Haus Am Findling|ch|||Bernsteinpark 13|18556||1nz|1ce|mo
+Haus Bernstein|ch|||Bernsteinpark 10|18556||1ny|1ci|mo
+Haus Boddenblick|ch|||Bernsteinpark 6|18556||1nx|1cf|mo
+Haus Boddenidyll|ch|||Bernsteinpark 9|18556||1ny|1cj|mo
+Haus Cumulus|ch|||Bernsteinpark 15|18556||1o0|1cf|mo
+Haus Goodewind|ch|||Deichallee 14|18556||1nh|1cc|mo
+Haus Irmgard|ch|||Bernsteinpark 14|18556||1nz|1cd|mo
+Haus Karhunmökki|ch|||Bernsteinpark 5|18556||1nx|1cg|mo
+Haus Lee|ch|||Bernsteinpark 19|18556||1o4|1cd|mo
+Haus Lillehuus|ch|||Bernsteinpark 7|18556||1nw|1cl|mo
+Haus Luv|ch|||Bernsteinpark 20|18556||1o4|1cd|mo
+Haus Strandjen|ch|||Bernsteinpark 8|18556||1nw|1cl|mo
+Haus Strandläufer|ch|||Bernsteinpark 12|18556||1nx|1cc|mo
+Haus Wassermann|ch|||Bernsteinpark 17|18556||1o2|1cf|mo
+Historisches Kapitänshaus|ch|||Dorfstraße 31|18556||1nh|179|mo
+Ida|ch|||Deichallee 1f|18556||1nw|1bz|mo
+Kornblume|ch|||Deichallee 1e|18556||1nv|1c1|mo
+Lillebror|ch|||Am Kurpark 3|18556||1oy|1bq|mo
+Lillesol|ch|||Am Kurpark 21|18556||1p2|1bk|mo
+Max Sin Piratenhus|ch|||Bernsteinpark 1|18556||1nv|1ci|mo
+Seeräuber|ch|||Am Kurpark 23|18556||1p2|1bh|mo
+Seestern|ch|||Dorfstraße 119|18556||1ox|1bw|mo
+Sternblick|ch|||Deichallee 1d|18556||1nu|1c2|mo
+Strandresidenz Juliusruh|ap|||Wittower Straße 15|18556||1pq|1cn|mo

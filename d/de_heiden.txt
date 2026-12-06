@@ -1,0 +1,5 @@
+@de_heiden|51.7|6.8|de|Heiden
+Landhotel Beckmann|h||13|Borkener Straße 7a|46359||yx|109|o
+Grunewald|h||3|Borkener Straße 33|46359||zm|s0|o
+Dunckhöfner|h|||Rekener Straße 2|46359||yy|10x|o
+Höings-Hof|ah||||||wo|1cu|o

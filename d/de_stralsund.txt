@@ -1,0 +1,52 @@
+@de_stralsund|54.1|12.9|de|Stralsund
+Hotel Hafenresidenz|h||42|Seestraße 10|18439||1on|1hu|o
+Schweriner Hof|h|3|36|Neuer Markt 1|18439||1mh|1g1|o
+Haus Wullfcrona|h||15|Heilgeiststraße 30|18439||1nf|1h7|o
+Amber|h||12|Heilgeiststraße 50|18439||1nf|1ia|o
+Pension "Zur Fährbrücke"|mh||9||18439||1o1|1hx|o
+Pension Regenbogen|mh||8|Richtenberger Chaussee 2a|18437||1la|1a8|o
+Alter Hafenspeicher|h|||Am Querkanal 3a|18439||1nj|1j8|o
+Aparthotel|mh|||Rostocker Chaussee 28a|18437||1kt|17v|o
+Aparthotel Markt Fuffzehn|h|||Alter Markt 15|18439||1o1|1h5|o
+Aparthotel an St. Marien|h|||Bleistraße 10|18439||1mc|1fu|o
+B&B Hotels|h|||Neue Ziegelstraße 5|18439||1lp|1lf|o
+DJH Jugendherberge Stralsund|ah|3||Strandstraße 21|18439||1aj|1va|o
+DORMERO Aparthotel|h||||||1mn|1fu|o
+Gästehaus|ah|||Hochschulallee|||1uu|1bi|o
+Gästehaus Rosenkranz|mh||||||19z|1ux|o
+Hiddenseer Hotel|h|3||Hafenstraße 12|18439||1nr|1j1|o
+Hostel Stralsund|ah|||Reiferbahn 11|18439||1m0|1k8|o
+Hotel Baltic Stralsund|h|||Frankendamm 22|18439||1ma|1j1|o
+Hotel Dänholm|h|||Am Alten Marinehafen 16|18439||1kz|1qi|o
+Hotel Hanseat|h|||Knieperdamm 18|18435||1px|1dt|o
+Hotel Kontorhaus Stralsund|h|||Am Querkanal 1|18439||1ni|1j2|o
+Hotel Rügenblick|h|||Große Parower Straße 133|18435||1t8|1cz|o
+Hotel Scheelehof|h||||||1o8|1hp|o
+Hotel Stralsund|h|||Tribseer Damm 4|18437||1m8|1da|o
+Hotel am Jungfernstieg|h|||Jungfernstieg 1b|18437||1mb|1dh|o
+Hotel am Jungfernstieg|h|3||Jungfernstieg 3c|18437||1mp|1dk|o
+Hotel am Stadtwald Stralsund|h|||An den Bleichen 45b|18435||1ov|1cc|o
+Hotel an den Bleichen|h|||An den Bleichen 45|18435||1ov|1cf|o
+Intercity Hotel|h|||Tribseer Damm 76|18437||1m0|1dt|o
+Kurhaus Devin|h|||Deviner Park 1|18439||1a9|1tv|o
+Lindenhotel|h||||||1ly|124|o
+Norddeutscher Hof|h|||Neuer Markt 22|18439||1mi|1gh|o
+Peiß|mh|3|||||1mh|1fr|o
+Pension|mh||||||1nx|1ge|o
+Pension Am Hafen|mh|||Seestraße 5|18439||1of|1hy|o
+Pension Am Ozeaneum|mh|||Am Fischmarkt 1b|18439||1nu|1id|o
+Pension Hafenblick|mh||||||1nx|1ht|o
+Pension Klabautermann|mh|||Am Querkanal 2|18439||1nj|1j4|o
+Pension Villa Beer|mh|||Carl-Heydemann-Ring 27|18437||1nm|1cz|o
+Pension zum Brauhaus|mh|||Greifswalder Chaussee 45|18439||1gy|1hv|o
+Wyndham|h|||Grünhufer Bogen 18-20|||1p3|148|o
+Younior-Hotel|ah|||Tribseer Damm 78|18439||1m2|1ew|o
+my-bed.eu|mh|||Ziegelstraße 4|18439||1lg|1le|o
+FeWo-Yacht Explorer|ap||6||||1or|1jp|mo
+Altstadtstudio-Fährstraße|ap||||||1o5|1h6|mo
+Apartmenthaus Smiterlowstraße 25|ch|||Smiterlowstraße 25|18439||1lb|1ii|mo
+Ferienhaus Rügenblick|ch|||Strandstraße 2|18439||1ar|1uk|mo
+Ferienwohnungen Gohr|ap|||Langenstraße 41|18439||1nb|1il|mo
+Ferienwohnungen und Ferienzimmer|ap|||Gartenstraße 15|18439||1l9|1ks|mo
+Grahlerfähre|ap||||||1ny|1vu|mo
+Sundpaddeln|ch||||||1n4|1ny|mo

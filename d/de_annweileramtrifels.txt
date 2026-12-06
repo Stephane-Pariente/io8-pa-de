@@ -1,0 +1,21 @@
+@de_annweileramtrifels|49.0|7.7|de|Annweiler am Trifels
+Turnerjugendheim Annweiler|ah||32|Turnerweg 60|||1lx|20m|o
+Pension Bergterrasse|h||28|Trifelsstraße 8|76855||1jk|1y1|o
+Schwarzer Fuchs|mh||9|1|76855||20y|1bc|o
+Naturfreundehaus Annweiler|ah||7|Viktor-von-Scheffel-Straße 18|76855||1k0|23s|o
+Jung-Pfalz-Hütte|ah||2||||1p7|1wg|o
+Barbarossa|h||||||1hx|25x|o
+Escher's Eiswerk|mh|||Meßplatz 10|76855||1kn|21c|o
+Jugendstilhotel Trifels|h|||Kurhausstraße 25|76855||1hb|23p|o
+Richard Löwenherz|h|||Burgstraße 23|76855||1jo|22l|o
+Villa Waldfrieden|h|||Waldfriedenstraße 8|76855||1jv|232|o
+Zum alten Wasserrad|h|||Am Storchentor 8|||1kl|20a|o
+Ferienwohnung Lallmann|ap||2|Landeckstraße 10|76855||1kx|25e|mo
+Baumwipfelhaus|ch||||||1ho|235|mo
+Chalet (nom non renseigné)|ch|||Burgenring 54|||1l2|26g|mo
+Escher`s Apparts|ap||||76855||1kd|21p|mo
+Ferien in Annweiler|ap|||Prangertshof 11|||1kl|20k|mo
+Ferienwohnung Pietsch|ap||||||1gr|252|mo
+Ferienwohnung Sabine Heim|ap|||Spitalstraße 2|||1kd|20g|mo
+Ferienwohnung Waldfrieden|ap|||Waldfriedenstraße 6|76855||1ju|230|mo
+Stelzenhaus|ch||||||1hl|23b|mo

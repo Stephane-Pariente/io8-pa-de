@@ -1,0 +1,31 @@
+@de_rust|48.1|7.6|de|Rust
+Colosseo|h||350|Europa-Park-Straße 4+6|77977||18c|yc|o
+Krønasår – The Museum-Hotel|h||315|Roland-Mack-Ring 3|77977||18x|12s|o
+Hotel Bell Rock|h||225|Peter-Thumb-Straße 6|77977||18j|yu|o
+El Andaluz|h|4|192|Europa-Park-Straße 4-6|77977||18o|xz|o
+Castillo Alcazar|h|4|120|Europa-Park-Straße 4|77977||18q|xt|o
+Tipi Town|h||119|Rheinweg 5|77977||1bl|wd|o
+Santa Isabel|h||66|Europa-Park-Straße|77977||18k|xo|o
+Arndt Hotel Garni|h|3|11|Karl-Friedrich-Straße 12|77977||1b4|z8|o
+Altes Rathaus|h||||||1b5|yy|o
+Busfahrerruheraum|ah||||||1ar|y6|o
+Gästehaus Mama|mh|||Ludwigstraße 34|77977||1bd|102|o
+Gästehaus Pension Schmidt|h|||Austraße 25|77977||1ba|yo|o
+Hayat Sky Hotel Rust|h|||Tullastraße 8|77977||18d|za|o
+Hotel Andante|h|||Peter-Thumb-Straße 2|77977||18t|yv|o
+Hotel Apollon|h|||Draisstraße 5|77977||18u|ys|o
+Hotel Casa Rustica|h|||Fischerstraße 44|77977||1am|z0|o
+Hotel Rebstock|h|||Klarastraße 14|77977||1ai|ze|o
+Hotel The Park|h||||||1ak|yt|o
+Hotel am Park|h|||Austraße 1|77977||1b3|y6|o
+Moxy Rust|h|||Jakob-Schneider-Straße 2|||18l|ze|o
+Mythos|h|3||Hausener Straße 1|77977||19n|yv|o
+Pension A`MiRo|mo|||Franz-Sales-Straße 27|77977||18i|zx|o
+Pension Jäger|mh|3||Fischerstraße 33|77977||1aa|yp|o
+Pension Yvonne – SUPERIOR|mh|||Hinter den Gärten 14|77977||1be|107|o
+Riverside Western Lodge|h|||Rheinweg 5|77977||1bv|wd|o
+Sunnegässle|h|3||Sonnenstraße 3|77977||1an|zw|o
+Ferienwohnung Punkt|ap|||Fischerstraße 35|77977||1ac|yp|mo
+Ferienwohnungen Bali|ap||||||1ae|yt|mo
+Gästehaus Hauser|ap|||Anton-Uhrenbacher-Straße 15|77977||1ba|115|mo
+Haus Melanie|ch|||Fischerstraße 44a|77977||1aq|yz|mo

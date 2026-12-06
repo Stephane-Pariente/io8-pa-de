@@ -1,0 +1,178 @@
+@de_busum|54.0|8.7|de|Büsum
+Hotel Pension Achtern Diek|mh||12|Regenpfeiferweg 8|25761||10k|157|o
+50`s Seaside Motel|h|||Strandstraße 14|25761||10h|16p|o
+Aparthotel Bernstein|h|4||Strandstraße 23|25761||10h|16l|o
+Astra Maris|h|||Tertius-Törn 28|25761||115|15d|o
+Bernstein Suite&Breakfast|h|||Hafenstraße 21|25761||zl|18f|o
+Bootshaus|h|||Hafenstraße 10|25761||zt|18i|o
+Bretterbude|h|||Dithmarscher Straße 29|25761||11l|14e|o
+Das Frühstückshotel|h|||Blauort 16-18|25761||11o|15p|o
+Dorfkrug Büsum|h|||Alte Dorfstraße 7|25761||10n|182|o
+Frühstückspension Erika|mh|||Strandstraße 21|25761||10f|16k|o
+Haus am Meer|h|||Hummergrund 10|25761||10s|141|o
+Heimathafen|mh|||Holstenstraße 8|25761||10t|18a|o
+Hotel Alter Muschelsaal|h|3||Hafenstraße 25-27|25761||zi|18d|o
+Hotel Dorn|h|||Deichstraße 15|25761||10c|19f|o
+Hotel Friesenhof|h|||Nordseestraße 66|25761||11f|14m|o
+Hotel Garni Seeluft|h|||Krabbengrund 6|25761||10t|14b|o
+Hotel Hafen Büsum|h|||Germaniastraße 16|25761||100|19g|o
+Hotel Insel Büsum|h|||Große Tiefe 32|25761||12f|144|o
+Hotel Jess am Meer|h|||Dithmarscher Straße 28|25761||11j|15n|o
+Hotel Morgensonne|h|||Johannsenallee 31-33|25761||10m|1ag|o
+Hotel Windjammer|h|3||Dithmarscher Straße 17|25761||11e|15i|o
+Jugendherberge Büsum|ah|||Doktor-Martin-Bahr-Straße 1|25761||106|1an|o
+Küstenperle|h|||Dithmarscher Straße 39|25761||11v|140|o
+Küstenzimmer|h|||Möwenweg 14|25761||10d|15k|o
+Lighthouse|h|||Am Museumshafen 11|25761||ze|17r|o
+Nautimar|h|||Hafenstraße 6|25761||zw|18h|o
+Nis Puk|mh|||Gartenstraße 1|25761||116|18d|o
+Nordlicht|h|||Friedrich-Paulsen-Straße 44|25761||11y|17x|o
+Pension Haus Kaiser|mh|||Regenpfeiferweg 6|25761||10m|158|o
+Pension Haus Nordseeschatz|mh|||Regenpfeiferweg 1|25761||10o|15g|o
+Pension Haus Schatz am Meer|mh|||Regenpfeiferweg 4|25761||10n|15a|o
+Pension Seestern|h|||Am Hafen 6|25761||zk|184|o
+Pension Sellhorn|mh|||Neuer Weg 17|25761||115|192|o
+Pension Zur Brandung|mh|||Friedrich-Paulsen-Straße 14|25761||11n|186|o
+Sankt-Andreas-Haus|ah|||An der Mühle 60|25761||11s|19e|o
+Schelf|h|||Hohenzollernstraße 22|25761||100|178|o
+Strandhotel Salty|h|||Strandstraße 2|25761||105|16l|o
+Tum Stüürmann|h|||Hafenstraße 11-17|25761||zr|18k|o
+Zur Alten Post|h|||Hafenstraße 2|25761||zw|18r|o
+Haus Südwind|ap||8|Lärchenweg 8|25761||10x|1bd|mo
+Haus Alina|ap||5|Deichhausener Straße 14|25761||10u|1b5|mo
+Aalreuse 1|ap|||Tertius-Törn 9|25761||10y|16e|mo
+Ameren Bor|ap|||Amrumer Straße 19|25761||12o|14c|mo
+Appartement touristique (nom non renseigné)|ap|||Strandstraße 8|25761||10c|16n|mo
+Appartement touristique (nom non renseigné)|ap|||Friedrichstraße 1a|25761||106|17m|mo
+Appartement-Haus "Am Ankerplatz"|ap|||Hafenstraße 29|25761||zg|18b|mo
+Appartementhaus Achtern Strand|ap|||Nordseestraße 8|25761||10q|163|mo
+Appartementhaus Alt Büsum|ap|||Wilhelm-Külper-Straße 38|25761||10c|19k|mo
+Appartementhaus Holländerei|ap|||Schweinedeich 25|25761||129|15d|mo
+BERNstein Mare Luxor Ferienwohnungen|ap|||Strandstraße 7|25761||108|16g|mo
+Beach Apartments|ap||||||11q|148|mo
+Bernstein Mare Comfort|ap|||Strandstraße 15|25761||10c|16i|mo
+Bernstein Mare Supreme|ap|||Strandstraße 17|25761||10d|16i|mo
+Bernstein Mare classic|ap|||Strandstraße 19|25761||10e|16j|mo
+Bernstein Serviced Appartments "Kattegat"|ap|||Hafenstraße 16/18|25761||zm|188|mo
+Black Pearl|ap|||Perlebucht 2|25761||12d|12a|mo
+Boardinghouse|ap|||Johannsenallee 6|25761||106|19z|mo
+Büsumer Bude|ap|||Große Tiefe 27|25761||12c|14b|mo
+Büsumer Reethus|ap||||||10k|16y|mo
+Chalet (nom non renseigné)|ch||||||12m|11f|mo
+Deichblick|ap|||Perlebucht 2|25761||12d|12c|mo
+Deichoase|ap|||Am Ostdeich 14|25761||zm|18o|mo
+Die Deichbuden-Cityhouse|ap|||Bahnhofstraße 29|25761||10h|191|mo
+Die Deichbuden-Deichboxen|ap|||Schweinedeich 5|25761||11s|14l|mo
+Die Deichbuden-Deichbutzen|ap|||Tertius-Törn 40|25761||11f|14u|mo
+Die Deichbuden-Heider Straße|ap|||Heider Straße 17|25761||119|1a2|mo
+Die Deichbuden-Living Hus|ap|||Föhrer Weg 18|25761||122|14e|mo
+Die Deichbuden-Salzblütenbuden|ap|||An der Mühle 2|25761||11l|1ac|mo
+Diekhuus Büsum|ap|||Seeschwalbenweg 13|25761||10i|14w|mo
+Drei Mädel Haus|ap|||Bielshövensand 40|25761||111|16b|mo
+Ferienhaus "Alte Klempnerei"|ch|||Hafenstraße 9|25761||zs|18p|mo
+Ferienhaus Jukka|ch|||Hans-Böckler-Straße 27|25761||114|18t|mo
+Ferienhaus Karolin|ch|||Schleusengrund 4|25761||11p|1f2|mo
+Ferienhaus Klabautermann|ap|||Friedrich-Paulsen-Straße 6-8|25761||11e|18f|mo
+Ferienhaus Meereskönig|ap|||Friedrich-Paulsen-Straße 6a|25761||11g|18i|mo
+Ferienwohnung Mallorca|ap|||Landweg 40|25761||12a|192|mo
+Ferienwohnung Niklas|ap|||Viktoriastraße 7|25761||10b|17v|mo
+Ferienwohnung Provence|ap|||Landweg 40|25761||12a|191|mo
+Ferienwohnungen Reimann|ap|||Moltkestraße 6|25761||102|17u|mo
+Ferienwohnungen Springer|ap|||Vereinsallee 2|25761||10l|18w|mo
+Fischer´s Hus|ap|||Große Tiefe 4|25761||12b|15a|mo
+Friesenkind|ap|||An de Noordkant 37a|25761||133|15l|mo
+Fritörn|ap|||Bielshövensand 33|25761||114|16b|mo
+Gezeiten Suites|ap|||Friedrichstraße 11|25761||zz|17g|mo
+Grethof|ch|||Heider Straße 2|25761||13n|1en|mo
+Gästehaus Am Oland 10|ap|||Am Oland 10|25761||10q|17u|mo
+Gästehaus Am Oland 12|ap|||Am Oland 12|25761||10r|17v|mo
+Gästehaus Am Oland 6|ap|||Am Oland 6|25761||10o|17u|mo
+Gästehaus Am Oland 8|ap|||Am Oland 8|25761||10p|17u|mo
+Gästehaus Kröger|ap|||Zeppelinstraße 5-7|25761||zt|18b|mo
+Göbel|ch|4|||||12m|126|mo
+Hafenblick|ap|||Johannsenallee 2-4|25761||104|19y|mo
+Haus Am Anker|ap|||Friedrichstraße 4|25761||10a|17g|mo
+Haus An de Warft|ap|||Theodor-Storm-Straße 2|25761||106|17a|mo
+Haus Ankerlicht|ap|||Am Ostdeich 8|25761||zp|18t|mo
+Haus Austernfischer|ap|||Westerstraße 4|25761||10b|18b|mo
+Haus Blinkfüer|ap|||Friesenstraße 2|25761||10x|15g|mo
+Haus Britta|ap|||Föhrer Weg 22|25761||11y|14g|mo
+Haus Büsum|ap|||Bahnhofstraße 23|25761||10p|19h|mo
+Haus Dithmarschen|ap|||Dithmarscher Straße 32|25761||11i|15e|mo
+Haus Eggert|ap|||Nordseestraße 5|25761||10k|160|mo
+Haus Feuerland|ap|||Österstraße 9|25761||zw|199|mo
+Haus Godewind|ap|||Landweg 36|25761||127|190|mo
+Haus Große Tiefe|ap|||Große Tiefe 33|25761||12b|147|mo
+Haus Hafenresidenz|ap|||Germaniastraße 18|25761||101|19m|mo
+Haus Isabel|ap|||Tertius-Törn 35|25761||117|14u|mo
+Haus Jasmin|ap|||Föhrer Weg 9|25761||126|14u|mo
+Haus Jollenkreuzer|ap|||Friedrichstraße 2b|25761||10b|17h|mo
+Haus Kähler|ap|||Moltkestraße 12|25761||104|17l|mo
+Haus Lee|ap|||Nordseestraße 60|25761||112|147|mo
+Haus Luv|ap|||Nordseestraße 58|25761||110|148|mo
+Haus Möwenweg|ap|||Möwenweg 10|25761||10h|15m|mo
+Haus Nordlicht|ap|||Nordseestraße 14|25761||10r|15w|mo
+Haus Nordlicht II|ap|||Föhrer Weg 21|25761||11y|14o|mo
+Haus Nordseeblick|ap|||Möwenweg 1|25761||10f|15x|mo
+Haus Padua|ap|||Große Tiefe 3|25761||126|156|mo
+Haus Pe-Mo|ch|||Hans-Reiher-Straße 7|25761||10y|17g|mo
+Haus Priwall|ap|||Nordseestraße 70|25761||11h|14g|mo
+Haus Rainer|ap|||Nordseestraße 5|25761||10j|16a|mo
+Haus Rungholt|ap|||Amrumer Straße 2|25761||12h|14x|mo
+Haus Sailor|ap|||Österstraße 7a|25761||zx|195|mo
+Haus Sarah|ap|||Große Tiefe 9|25761||12d|14v|mo
+Haus Seehafen|ap|||Am Ostdeich 6|25761||zq|18y|mo
+Haus Seepferdchen|ap|||Trischenweg 1|25761||117|14c|mo
+Haus Sommerwind|ap|||Dithmarscher Straße 24|25761||11i|161|mo
+Haus Stüven|ap|||Deichstraße 10|25761||106|19g|mo
+Haus Treibholz|ap|||Friedrichstraße 1|25761||10a|17n|mo
+Haus Wattenmeer|ap|||Große Tiefe 22|25761||12h|14f|mo
+Haus Wattwurm|ap|||Hafenstraße 4|25761||zw|18m|mo
+Haus Wildrose|ap|||Große Tiefe 24|25761||12h|14b|mo
+Haus Windrose|ap|||Dithmarscher Straße 15|25761||11f|15n|mo
+Haus am Deich|ap|||Möwenweg 20|25761||10a|15y|mo
+Haus am Strand|ap|||Krabbengrund 8|25761||10q|14a|mo
+Haye Haus 1|ch|4|||||12h|124|mo
+Haye Haus 2|ch|4|||||12r|129|mo
+Heimathafen|ap|||Perlebucht 2|25761||12d|12c|mo
+Hoch am Wind|ap|3||Föhrer Weg 17|25761||123|14n|mo
+Hochhaus Büsum|ap|||Am Kurpark 1|25761||10l|142|mo
+Kleine Brise|ap|||Bielshövensand 17|25761||119|15q|mo
+Kleine Krabbe|ap|||Perlebucht 2|25761||12d|12c|mo
+Kleine Perle|ap|||Perlebucht 2|25761||12d|12a|mo
+KüstenKlaus|ap|||Große Tiefe 6|25761||12e|157|mo
+Lagune No. 1|ap|||Hummergrund 6|25761||10u|143|mo
+Lilo Sattler Ferienwohnungen|ap|||Bahnhofstraße 14|25761||10r|19b|mo
+Luina Beach|ap|||Seeschwalbenweg 1|25761||10r|153|mo
+Meereslicht|ch|||Friedrich-Paulsen-Straße 39|25761||12a|179|mo
+Neptun|ap|||Tertius-Törn 4|25761||118|16j|mo
+Noch ne Brise|ap|||Bielshövensand 18|25761||11c|15m|mo
+Nordseebrise Büsum|ch|||An de Noordkant 30|25761||12z|15c|mo
+Op de Westerwarft|ap|||Westerstraße 18|25761||10d|17u|mo
+Perlekieker 1|ap|||Perlebucht 2|25761||12e|12a|mo
+Perlekieker 2|ap|||Perlebucht 2|25761||12e|12a|mo
+Piratennest|ch|||Bäckergang 2|25761||zx|18j|mo
+Quartier No. 6|ap|||Norderpiep 6|25761||11k|16k|mo
+Residenz Rosengrund|ap||||||11o|172|mo
+STRANDpalais|ap|||Moltkestraße 14|25761||104|17i|mo
+Sand am Meer|ap|||Theodor-Storm-Straße 1a|25761||103|17c|mo
+Schloss am Meer|ap|||Am Ostdeich 4|25761||zs|193|mo
+Sea Captain|ap|||Moltkestraße 13|25761||100|17n|mo
+Seegarten Appartments Altbau|ap|||Strandstraße 3|25761||107|168|mo
+Seegarten Appartments Neubau|ap|||Strandstraße 1|25761||105|16f|mo
+Seequartier|ap|||Bielshövensand 11|25761||118|160|mo
+Seeteufel Büsum|ap|||Große Tiefe 25|25761||12d|14d|mo
+Seewärts Wohnen|ap|||Möwenweg 22|25761||108|163|mo
+Segelmacherhuus|ap|||Moltkestraße 9|25761||zz|17q|mo
+Stadtvilla|ap|||Bahnhofstraße 16|25761||10q|199|mo
+Standhütte|ap|||Perlebucht 2|25761||12d|12b|mo
+StormHus|ap|||Friedrichstraße 10|25761||105|17d|mo
+Strandbude|ap|||Perlebucht 2|25761||12d|12c|mo
+Stranddomicil Steiner|ap|||Hohenzollernstraße 26|25761||102|16z|mo
+Strandläufer|ap|||Möwenweg 3|25761||10e|169|mo
+Strandnest|ap|||Blauort 1|25761||11n|14t|mo
+Süderpiep|ap|||An de Noordkant 37b|25761||133|15l|mo
+Tweete Heimaat|ch|||An de Noordkant 24|25761||12x|158|mo
+Vier Jahreszeiten Appartements|ap|||Nordseestraße 10|25761||10s|163|mo
+Villa Heimfried|ap|||Österstraße 8|25761||zw|193|mo
+wellen und meer|ap|||Deichstraße 17|25761||109|19i|mo

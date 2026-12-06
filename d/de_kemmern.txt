@@ -1,0 +1,4 @@
+@de_kemmern|49.8|10.7|de|Kemmern
+Landgasthof Leicht|mh|||Mittelstraße 2|96164||16g|1c7|o
+Mainsommer|mh|||Hauptstraße 10|96164||16m|1cs|o
+bambergerhotels|h|3||Hauptstraße 68|96164||176|1et|o

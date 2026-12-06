@@ -1,0 +1,7 @@
+@de_neutraubling|48.8|12.0|de|Neutraubling
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Boardinghouse Neutraubling|mh|||Am Karlsfeld 2|93073||1hr|1hh|o
+Hotel 7 Continents|h|4||An der Kreuzbreite 38|93073||1du|1ln|o
+Hotel am Gärtnerplatz|h|||Gärtnerplatz 12|93073||1j1|1gi|o
+Hotel am See|h|||Teichstraße 6|93073||1gz|1he||1
+Pension am Pfarrsaal|mh|||Schlesische Straße 2|93073||1gf|1i3|o

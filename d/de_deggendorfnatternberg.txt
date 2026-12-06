@@ -1,0 +1,4 @@
+@de_deggendorfnatternberg|48.7|12.8|de|Deggendorf-Natternberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gästehaus am Burgweg|mh|||Burgweg 6|||yh|v2|o
+Hotel Burgwirt|h|3||Deggendorfer Str. 7|94469||yc|v7||1

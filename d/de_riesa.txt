@@ -1,0 +1,12 @@
+@de_riesa|51.1|13.1|de|Riesa
+Pension Bootshaus|mh||4||||1l5|1ma|o
+"Linde"|h|||Bauernring 1|01594||1ec|z0|o
+"Zum Lindengarten"|mh|||Heidebergstraße 2|01587||1j6|15z|o
+"Zur Mühle"|h|||Alexander-Puschkin-Platz 7|01587||1la|1jo|o
+Eulenspiegel|h|||Bahnhofstraße 41|01587||1mc|1h8|o
+Golden Village|h||||||1gi|1gi|o
+Hotel Moritz an der Elbe|h||||||1ml|1ug|o
+Pension Große|mh|||Altmarkt 3|01589||1ju|1oq|o
+Pension zur Metzgerei|mh||||||1js|1m1|o
+Sachsenhof|h||||||1kn|1l5|o
+Wettiner Hof|h|||Hohe Straße 4|01587||1k4|1kj|o

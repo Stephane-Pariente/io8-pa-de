@@ -1,0 +1,11 @@
+@de_ascheberg|51.6|7.4|de|Ascheberg
+Hotel Zum Wolfsjäger|h||17|Südstraße 36|59387||12l|211|o
+Clemens-August|h|3||Burgstraße 54|59387||1or|1hj|o
+Gasthof Brüggemann|mh|||Steinfurter Straße 64|59387||1jc|1wn|o
+Goldener Stern|h|2|||||1gr|1oz|o
+Landhotel Jagdschlösschen|h|||Himmelstraße 2|||1gc|1ol|o
+Restaurant Elvering|h|||Burgstraße 62|59387||1oz|1hb|o
+Seehotel Dreiklang|h|4||Plöner Chaussee 21|24326||jot|msp|o
+Gästehaus Alte Schmiede|ch||||||12f|21h|mo
+Hôtel (nom non renseigné)|h|||Plöner Chaussee 21|24326||jot|msp|mo
+Siesmanns Hof|ap|||Westerhoven 18|59387||1as|1cu|mo

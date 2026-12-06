@@ -1,0 +1,5 @@
+@de_rothenbuch|49.8|9.2|de|Rothenbuch
+Hotel Spechtshaardt|h|||Rolandstraße 34|63860||18r|1h1|o
+Schlosshotel Rothenbuch|h||||||1ak|1iu|o
+Zum Löwen|h|||Schloßstraße 5|63860||1an|1j4|o
+Ferienhaus Spessarträuber|ch|||Schulstraße 15|||1am|1ii|mo

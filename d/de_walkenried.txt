@@ -1,0 +1,19 @@
+@de_walkenried|51.4|10.4|de|Walkenried
+"Zur Post"|h|||Bohlweg 9|37445||1sd|1f1|o
+Altes Forsthaus|mh|||Im Förstergarten 12|37445||1v3|1vh|o
+Ferienhaus Kunzental|mh||||||1v5|1vp|o
+Haus Walther Freist, erlebnistage Harz|mh||||||1rb|1rh|o
+Hotel Bergschlößchen|h||||||1su|1t7|o
+Jagdschloss|h|||Schloßstraße 15|37445||1ee|1oh|o
+Kleine Kommode|h|||Taubentalstraße 16|37445||1sn|1t5|o
+Klosterhotel Walkenried|h|||Bahnhofstraße 1|37445||1fb|1oh|o
+Landhotel Kunzental|h||||||1v2|1vw|o
+Vor lauter Bäumen B&B|mh|||Im Förstergarten 5|37445||1v1|1vo|o
+Appartement touristique (nom non renseigné)|ap||||||1ny|1pr|mo
+Appartement touristique (nom non renseigné)|ap|||Kastental 25|||1uc|1gz|mo
+Ferienhaus Zorge|ch|||Taubentalstraße 33|37445||1sx|1tb|mo
+Ferienwohnung Wolf mit Kaminofen|ap||||||1nv|1po|mo
+Haus am Wolfsbach|ap|||Hohegeißer Straße 25|37445||1uo|1u4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1fm|1n2|mo
+Torbogen Walkenried - Ferienwohnungen im Harz|ap|||Pfarrplatz 2|37445||1fb|1ok|mo
+Villa Brodthage|ap|||Karl-Genzel-Straße 41|37445||1gq|1mv|mo

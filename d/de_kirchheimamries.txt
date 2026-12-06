@@ -1,0 +1,3 @@
+@de_kirchheimamries|48.7|10.2|de|Kirchheim am Ries
+Landhotel Garni Engelhard|h|4||Schulgasse 1|73467||1dg|1j0|o
+Landhotel Oßwald|h|||Badgasse 8|73467||1dt|1ig|o

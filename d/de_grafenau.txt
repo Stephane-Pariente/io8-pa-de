@@ -1,0 +1,68 @@
+@de_grafenau|48.7|8.7|de|Grafenau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Appartementhaus Beck|h|||Klosterweg 8|94481||1bp|10eg|o
+Das Reiners|h|3||20|94481||1ad|106j|o
+Einkehr zur Kleblmühle|h|||Kleblmühle 1 - 3|94481|||||1
+Gasthaus Zum Stausee|pe|||Gladiolenweg 10|94481||ngm|h4k||1
+Gasthof Wirth|pe|||Neudorf 6|94481|||||1
+Gasthof-Pension Schmugglerhof|pe|||Harschetsreuth 18|94481||yp|105c||1
+Hotel "Zum Kellermann"|h|||Stadtplatz 8|94481|||||1
+Hotel Gasthaus Zum Kellermann|pe|||Stadtplatz 8|94481|||||1
+Hotel Gasthof Metzgerei Zum Jägerstöckl|h|||Hofmark 3|94481||so|108v|o
+Hotel Sonnenhof Grafenau|h|||Sonnenstraße 12|94481||15o|10ar|o
+Landgasthof Lusenblick|h|||Grüb 17|94481|||||1
+Landhotel Postwirt|h|3||Rosenau 48|94481||1br|10dr||1
+Landhotel Postwirt|h|3||Rosenau 48|94481||1br|10dr||1
+Landhotel Zum Jägerstöckl|h|||Hofmark 3|94481|||||1
+Landpension Waldesruh|pe|||Ebenacker 5|94481|||||1
+Pension Stöckholz|h||||||xe|103n|o
+Pension Tauscher|pe|||Stifterstr. 22|94481||17f|10a6||1
+Pension Zum Hofgarten|pe|||Schärdinger Str. 20-22|94481||15c|107i||1
+Privatpension Mathias Beck|pe|||Klosterweg 4|94481|||||1
+Apartment Seeblick|ap|||Buchdruckergasse 6|94481||||m|1
+Appartement Sandsteig 1|ap|||Sandsteig 1|94481||||m|1
+Augustin Panoramablick|ap|||Oberhüttensölden 21|94481||||m|1
+Ferienapp. Zottel Ranch|ap|||Grotting 1|94481||||m|1
+Ferienhaus Die Schmugglerhütte|ap|||Vogelthenne 48|94481||||m|1
+Ferienhaus Friedl|ap|||Heinrichsreit 36|94481||||m|1
+Ferienhaus Karin|ap|||Vogelthenne 3A|94481||||m|1
+Ferienhaus Nienaber|ap|||Vogelthenne 42|94481||||m|1
+Ferienhaus Rötzer Maria|ap|||Neudorf 29a|94481||||m|1
+Ferienhaus Schmalzbauer|ap|||Schildertschlag 8|94481||||m|1
+Ferienhaus Summerer|ap|||Vogelthenne 29A|94481||||m|1
+Ferienhaus Waldhaus|ap|||Vogelthenne 44b|94481||yob|14k|m|1
+Ferienhof Aiginger|ap|||Nendlnach 29|94481||||m|1
+Ferienwohnung Brunner|ap|||Birkenweg 13, Bärnstein|94481||||m|1
+Ferienwohnung Brunner Stefanie|ap|||Elmberg 65|94481||||m|1
+Ferienwohnung Dichtl|ap|||Oberhüttensölden 34|94481||||m|1
+Ferienwohnung Eiler Cornelia|ap|||Moosham 12|94481||||m|1
+Ferienwohnung Einberger-Schinabeck|ap|||Rainacker 1|94481||||m|1
+Ferienwohnung Frisch Eduard|ap|||Siedlungsstr. 33|94481||||m|1
+Ferienwohnung Graf Konrad|ap|||Klosterweg 14|94481||||m|1
+Ferienwohnung Hartl|ap|||Schwedensteig 20|94481||||m|1
+Ferienwohnung Hatzinger Inge|ap|||Spitzbergweg 6|94481||||m|1
+Ferienwohnung Lichtgrün|ap||||||yof|14m|mo
+Ferienwohnung Mies|ap|||Elmberg 43|94481||||m|1
+Ferienwohnung Quednau|ap|||Zum Brudersbrunn 25|94481||||m|1
+Ferienwohnung Weitblick|ap||||||yof|14n|mo
+Ferienwohnung Zucker|ap|||Graben 16|94481||||m|1
+Ferienwohnung am Altenstein|ap|||Altenstein 2|94481||||m|1
+Ferienwohnungen Sachsenblick|ap|||Gunterstraße 7|94481||||m|1
+Ferienwohnungen Schrank Christa|ap|||Furth 67|94481||||m|1
+Ferienwohnungen Wittensöllner|ap|||Seiboldenreuth 9|94481||||m|1
+Haus Bärnstein|ap|||Beerenweg 2|94481||||m|1
+Haus Grafenhütt|ap|||Grafenhütter Weg 85|94481||||m|1
+Haus am Waldrand - Ferienwohnung Augustin|ap|||Unterhüttensölden 51|94481||||m|1
+Landhaus Laih|ap|||Garbenbinderweg 20|94481||||m|1
+Lehner-Hof|ap|||Schlag 37|94481||15g|1090|m|1
+Mattheishof|ap|||Schlag 33|94481||15d|108t|m|1
+Moosham 13|ch|||13|94481||10l|10dp|mo
+Moosham 13 Ferienwohnungen|ap|||Moosham 13|94481||||m|1
+Nickis Gleis|ap|||Bahnhofplatz 14|94481||||m|1
+Parkside Appartement|ap|||Rathausgasse 5|94481||||m|1
+Pension Thea|ap|||Einberg 52|94481||||m|1
+Place 4you|ap|||Perlesreuter Str 7|94481||||m|1
+Place2be|ap|||Vogelthenne 2b|94481||||m|1
+Romantischer Zirkuswagen|ch||||||yob|14n|mo
+Villa Grafenau|ap|||Sachsenring 37|94481||||m|1
+Wohnmobilstellplatz am KurErlebnispark BÄREAL|cp|||Freyunger Straße, Einfahrt P9 Großparkplatz|94481||||m|1

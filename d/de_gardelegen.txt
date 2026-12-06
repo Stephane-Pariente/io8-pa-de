@@ -1,0 +1,15 @@
+@de_gardelegen|52.3|11.0|de|Gardelegen
+Hotel Reutterhaus|h|3|23|Sandstraße 80-82|||1r9|308|o
+Burg Pension|mh||7|Marienkirchplatz 5|||1qj|31u|o
+Das Rothe Haus|mh||||||y9|1hh|o
+Ferienpark Zichtau|ah|||Zum Tempelberg 5|39638||2ch|2b6|o
+GDL Hotel by WMM Hotels|mo|||Am Fliegerhorst 2|39638||1rv|3e7|o
+Hotel zur Heide|h|||Magdeburger Straße 7|39638||14k|3r4|o
+Landgasthof Berge|mh|||Berger Dorfstraße|||1y8|2sh|o
+Offroad Hotel|h|||Waldsiedlung 1|39649||1os|1cu|o
+Schlosshotel Letzlingen|h||||||14l|3pp|o
+Schmidt Am Holzmarkt|h||||||1ra|30h|o
+Schwarzer Reiter|mh||||||1qq|30j|o
+Waldgasthof Lindenthal|h|||Lerchenweg 1|39638||1lf|357|o
+Zur Schmiede|mh|||Brandstraße 3|39649||18h|13o|o
+Ferienwohnung Geilfuß|ap||||||19n|109|mo

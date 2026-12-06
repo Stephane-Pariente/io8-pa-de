@@ -1,0 +1,3 @@
+@de_reichenberg|49.6|9.8|de|Reichenberg
+Apartment Herget|mh|||Winterleite 3|97234||10v|tu|o
+Pension am Schlossberg|mh|||Kirchgasse 4|97234||10i|we|o

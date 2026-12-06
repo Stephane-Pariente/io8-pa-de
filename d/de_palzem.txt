@@ -1,0 +1,9 @@
+@de_palzem|49.4|6.2|de|Palzem
+Rebenhof|h||8|Obermoselstraße 9|54439||1ai|1d1|o
+SAUERWEINs Weingut|mh|||Römerstraße 2|54439||1a0|1da|o
+Zeit bei Sauerweins|h|||Römerstraße 2|54439||1a0|1da|o
+Zur Moselterrasse|h|||Bahnhofstraße 3|54439||19x|1bx|o
+Ferienwohnung Weingut Boesen|ap|||Auerstraße 2|54439||1a7|1cn|mo
+Ferienwohnung Winzerhof Linster|ap||||||19q|1dk|mo
+Weingut & Ferienwohnungen Carlshof|ap|||Obermoselstraße 3|54439||19k|1cs|mo
+Weingut Edwin Petry|ap|||Obermoselstraße 5|54439||19o|1co|mo

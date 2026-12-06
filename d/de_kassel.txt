@@ -1,0 +1,84 @@
+@de_kassel|51.1|9.2|de|Kassel
+Sunday Hotel Kassel (ehem. H4 Hotel)|h|4|169|Baumbachstraße 2|34119||1oa|207|o
+B&B Hotels|h||147|Wilhelmshöher Allee 241|34121||1n4|1x2|o
+Schlosshotel Bad Wilhelmshöhe|h||130|Schlosspark 8|34131||1og|1nx|o
+Hotel Gude|h||89|Frankfurter Straße 299|34134||1es|22k|o
+EE Hotel|h||86|Vor dem Osterholz 7|34123||1mc|2p6|o
+Hotel Parklon|h||80||||1hp|25q|o
+B&B Hotel Kassel-Süd|h||74|Rudolf-Diesel-Straße 5|34123||1bs|2h2|o
+TRYP Hotel|h|3|56|Erzbergerstraße 1-5|34117||1ot|29c|o
+Renthof Kassel|h||55|Renthof 3|||1no|2ck|o
+Adesso|h||51|Friedrich-Ebert-Straße 135|34119||1o0|22f|o
+Hotel Hessenland|h||48|Obere Königsstraße 2|34117||1mr|28y|o
+Chassalla|h|3|44|Wilhelmshöher Allee 99|34121||1mx|231|o
+Kurfürst Wilhelm I.|h|4|43|Wilhelmshöher Allee 257|34131||1n9|1w4|o
+Biohotel Wilhelmshöher Tor|h|3|34|Heinrich-Schütz-Allee 24|34131||1kf|1qy|o
+Hotel am Bergpark|h||26|Im Druseltal 42|34131||1l4|1kh|o
+Tiffany|h||24|Erzbergerstraße 7|34117||1ov|29c|o
+Hotel Celina|h||23|Frankfurter Straße 194|34134||1h1|23t|o
+Schillerquartier|mh||21|Erzbergerstraße 53|34117||1pu|29q|o
+Hotel Palmenbad|h||15|Kurhausstraße 25|34131||1m1|1q5|o
+SOVA Hotel|h||12|Frankfurter Straße 176|34134||1hi|24c|o
+Alt Wehlheiden|h|||Kohlenstraße 15|34121||1m2|225|o
+Andante|mh|||Konrad-Adenauer-Straße 11|34131||1ju|1oa|o
+Arosa Hotel|h|3||Wilhelmshöher Allee 38|34119||1mx|25j|o
+B&B Hotel Kassel-City|h|||Waldauer Fußweg 3|34123||1mn|2e9|o
+B&B Hotel Kassel-Industriepark|h|||Heinrich-Hertz-Straße 3|34123||1eb|2fy|o
+Bed & Breakfast|mh|||Zeche-Marie-Weg 7|34132||1if|1m4|o
+Berghof|h|||Ihringshäuser Straße 204|||1uq|2gg|o
+CVJM-Tagungshaus|h|||Hugo-Preuß-Straße 40a|||1kh|1nh|o
+City Hotel|h|3||Wilhelmshöher Allee 38-42|34119||1my|25f|o
+DJH Jugendherberge Kassel|ah|2||Schenkendorfstraße 18|34119||1oy|24m|o
+Deutscher Hof|h|3||Lutherstraße 3-5|34117||1ov|2ai|o
+Düsseldorfer Hof|h|||Zwehrener Weg 8|34121||1l6|22o|o
+Eichholz|h|3||Oberzwehrener Straße 49|34132||1bw|1y7|o
+Elfbuchen|h||||34131||1rw|1hm|o
+Excelsior|h|||Erzbergerstraße 2|34117||1or|29i|o
+FensterZumHof|h|||Erzbergerstraße 55-57|34117||1pw|29p|o
+Foto-Motel|h|||Wolfhager Straße 53|||1py|29o|o
+Hessischer Hof|h|||Kasseler Straße 4|34123||1g9|2ge|o
+Hotel Burgfeld|h|||Burgfeldstraße 2|34131||1n1|1pw|o
+Hotel Credé Garni|h|||Knorrstraße 13|34134||1gk|23w|o
+Hotel Froschkönig|h|||Nürnberger Straße 106|34123||1hz|2em|o
+Hotel Genius|mh||||||1l7|1vj|o
+Hotel Reiss|h|4||Werner-Hilpert-Straße 24|34117||1oo|295|o
+Hotel Roter Kater|h|||Fuldatalstraße 362|34125||1w7|2s6|o
+Hotel Teatro|mh||||||1nq|2b3|o
+Hotel am Herkules|h|3||Hüttenbergstraße 14-16|34131||1mb|1gp|o
+Hotel am Rathaus|h|2||Wilhelmsstraße 29|34117||1n2|29k|o
+Hotel und Café am Eichwald|h|||Bunte Berna 6|||1ld|2on|o
+Hotel und Restaurant Roter Kater & Graue Katze|h|||Fuldatalstraße 364|34125||1wb|2s2|o
+Jägerhof|h|||Nürnberger Straße 142|34123||1h3|2f2|o
+KSL Hotel by WMM Hotels|h|||Hamburger Straße 26|34134||1b3|23d|o
+Kurparkhotel|h|4||Wilhelmshöher Allee 336|34131||1nk|1ss|o
+La Strada|h|||Raiffeisenstraße 10|34121||1ht|25n|o
+MountainPark|h||||||1lj|1ig|o
+Neu Holland|mh|||Hüttenbergstraße 6|34131||1m4|1gz|o
+Neue Mühle|mh|||Neue Mühle 4|34134||1d0|28e|o
+Papen Änne|h|||Wolfhager Straße 425|34128||1tz|1sv|o
+Pension Forstfeld|h|||Forstfeldstraße 8|34123||1ip|2lv|o
+Pentahotel Kassel|h|||Bertha-von-Suttner-Straße 15|34131||1mp|1w7|o
+PreMotel|h|||Raiffeisenstraße 8|34121||1i0|25f|o
+Schneider|mh|||Forstbachweg 59|34123||1h1|2m8|o
+Schweizer Hof|h|||Wilhelmshöher Allee 288|34131||1ng|1us|o
+Stadthotel|h|3||Wolfsschlucht 21|34117||1nt|29p|o
+Steinernes Schweinchen|h|||Konrad-Adenauer-Straße 117|34132||1fn|1ls|o
+Wyndham Garden Kassel|h|4||Heiligenröder Straße 61|34123||1lr|2or|o
+Zum Berggarten|h|||Zentgrafenstraße 178|||1q0|1w5|o
+Zwehrener Hof|h|||Frankfurter Straße 232|34134||1gd|239|o
+mulang no.6|mh|||Mulangstraße 6|34131||1mk|1nz|o
+novostar|h|2||Holländische Straße 27|34127||1pv|2bp|o
+WELL Pretty Places|ap||5||||1my|28m|mo
+Apartmenthaus Wesertor|ap|||Schützenstraße 23|34125||1os|2ex|mo
+Appartement touristique (nom non renseigné)|ap||||||1gn|2g4|mo
+Ferienwohnung Opferhof|ap|||Am Opferhof 3|34130||1pq|1xj|mo
+Ferienwohnung an der Teichstraße|ap|||Teichstraße 41|34130||1pi|1xf|mo
+Kleine Waldvilla|ch|||Im Druseltal 111|34131||1ll|1h1|mo
+Limehome|ap|||Motzstraße 13|||1nh|260|mo
+Sarah house|ap||||||1tb|284|mo
+Vermietung Marx|ap|||Schillstraße 17|34125||1nl|2f8|mo
+Westendpark|ap||||||1o0|25z|mo
+Wohnen am Bergpark|ap|||Lindenstraße 9|34131||1md|1p5|mo
+Wohnen am Bergpark|ap|||Brabanter Straße 35|34131||1lv|1oy|mo
+Wohnen am Bergpark|ap|||Steinäcker 6|34130||1qq|1zs|mo
+kassel flats|ap||||||1pm|2bn|mo

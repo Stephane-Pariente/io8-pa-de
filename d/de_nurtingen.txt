@@ -1,0 +1,16 @@
+@de_nurtingen|48.5|9.2|de|Nürtingen
+Hotel am Schloßberg|h||163|Europastraße 13|72622||zl|12f|o
+Hotel Garni Kiefer|h||20|Neckartailfinger Straße 26/1|72622||wn|t2|o
+Pension Gino|h||5|Eberhardstraße 18|72622||yf|118|o
+BELSERS Hotel|h|||Neckarstraße 9|72622||||o
+Boardinghouse N22|mh||||||14x|19w|o
+Das Hölderlin Altstadthotel|h||||||zd|11c|o
+Hotel Garni, Siedlerstube|h|||Neuffener Straße 67|72622||wz|149|o
+Hotel Pflum|h|||Steinengrabenstraße 6|72622||yo|12f|o
+Hotel Vetter|h|||Marienstraße 59|72622||z8|14y|o
+Linde|h|||Reuderner Straße 45|72622||zv|1f3|o
+Pension Europa|mh||||||zk|11w|o
+Ü-Motel Nürtingen|mo||||||122|11s|o
+Ferienwohnung Haussmann|ap||2||||z8|130|mo
+Ferienwohnung Henzler|ap|||Bismarckstraße 45|72622||10p|11j|mo
+Ferienwohnung Schlafsüß|ap||||||z8|11j|mo

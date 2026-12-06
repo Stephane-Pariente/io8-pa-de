@@ -1,0 +1,4 @@
+@de_teublitz|0|0|de|Teublitz
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension Koiserhof|pe|||Kuntsdorf 2|93158|||||1
+Haus Gisela|ap|||Brunnenstraße 26|93158||||m|1

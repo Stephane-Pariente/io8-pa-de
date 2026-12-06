@@ -1,0 +1,22 @@
+@de_friedrichsdorf|50.1|8.5|de|Friedrichsdorf
+TaunusTagungsHotel|h||82|Lochmühlenweg 3|61381||1ac|102|o
+Arkadia|h||70|Am Houiller Platz 2|61381||16t|14g|o
+Niebuhrs Hotel|h||28|Dreieichstraße 22b|61381||1ck|14s|o
+AS-SALAM ApartHotel Garni|h|||Hugenottenstraße 8|61381||16o|11a|o
+Hotel Drei Höfe|h||||||179|12s|o
+Hotel See|h|||Mühlstraße 3|61381||1cv|15n|o
+Hugenottengarten|h|||Wilhelmstraße 1|61381||16j|11n|o
+Metzgerei See|mh|||Mühlstraße 1|61381||1cu|15o|o
+Pension "Igelklause"|mh||||||1br|151|o
+Pension Wall|mh|||Benzstraße 11|61381||15n|1e4|o
+Appartement touristique (nom non renseigné)|ap|||Dreieichstraße 19|61381||1cg|14u|mo
+Ferienappartement Pataky|ap|||Pommernstraße 10|61381||14n|13f|mo
+Ferienwohnung Gärtner|ap|||Philipp-Reis-Straße 1b|61381||16g|13c|mo
+Ferienwohnung Herzog|ap|||An den 30 Morgen 29|61381||194|zv|mo
+Ferienwohnung Koch Koch|ap|||Breslauer Ring 21|61381||157|11p|mo
+Ferienwohnung Löbig|ap|||Am Salzpfad 10|61381||18w|1cv|mo
+Ferienwohnung Sigrid Pawlowski|ap|||Ratsweg 12|61381||1bm|16l|mo
+Ferienwohunung Dittrich|ap|||Industriestraße 9|61381||162|12n|mo
+Gästeappartement Freund|ap|||Schlesierstraße 1|61381||14c|13n|mo
+Gästeappartment Kleinert|ap|||Talmühle 36|61381||188|1cg|mo
+Hofmann Appartement|ap|||Taunusstraße 77|61381||18c|12c|mo

@@ -1,0 +1,117 @@
+@de_kuhlungsborn|54.0|11.6|de|Kühlungsborn
+IV Jahreszeiten Haus Strandperle|h||24|Ostseeallee 4|18225||16n|17x|o
+Hubertusburg Kühlungsborn (Hotel Standperle)|h||12|Ostseeallee 3|18225||16m|181|o
+Pension Lotte|mh||10|Friedrich-Borgward-Straße 12|18225||15c|zq|o
+2H Hotel Horizon|h|||Dünenstraße 9a|18225||15r|17f|o
+Alte Büdnerei|mh|||Doberaner Landweg 8|18225||10h|1c0|o
+Aparthotel Am Weststrand|h|||Ostseeallee 38|18225||16a|128|o
+Aparthotel Kühlungsborn|ap|||Ostseeallee 11|18225||16i|16t|o
+Aparthotel Rosenhof|h|||Poststraße 18|18225||15x|zo|o
+Aparthotel Yachthafenresidenz|h||||||15x|19y|o
+Apartmenthaus Atlantik|h|||Zur Seebrücke 2|18225||16l|18v|o
+Apartresidenzen|h||||||165|127|o
+Appartementhaus Zum Strandkorb|h||||||15f|10r|o
+Aquamarin|h|||Hermannstraße 33|18225||165|11d|o
+Awo Sano|ah||||||15n|113|o
+Corso|mh||||||16f|10p|o
+Edison Ferien und Tagungshotel|h|||Dünenstraße 15|18225||15p|16z|o
+Europa Hotel Kühlungsborn|h|||Ostseeallee 8|18225||16k|17a|o
+Feels Beach Club Hotel|h||||||16f|yc|o
+Ferien-Apartments “Das Wünsch Ich Mir“|mh||||||15e|1a8|o
+Ferienhof Ostseeblick|h|||Wittenbecker Landweg 73|18225||11l|1cs|o
+HOTEL am STRAND|h|||Ostseeallee 16|18225||16g|15y|o
+Haus Blinkfüer|h|||Hermannstraße 31|18225||164|119|o
+Haus Ingeborg|h||||||15z|18b|o
+Heuherberge|mh||||||13g|18h|o
+Hote von Jutrzenka|h||||||15k|17w|o
+Hotel Esplanade|h|||Hermann-Häcker-Straße 44|18225||16f|z0|o
+Hotel Haus am Meer|h|||Ostseeallee 5|18225||16n|17r|o
+Hotel Morada Resort|h|||Hafenstraße 2|18225||165|19y|o
+Hotel Poseidon|h|||Hermannstraße 6|18225||159|10e|o
+Hotel Westfalia|h|||Ostseeallee 17|18225||16e|15r|o
+IV Jahreszeiten|ah|||Ostseeallee 12|18225||16h|16n|o
+JGH Kühlungsborn|ah|||Dünenstraße 4|18225||15i|17i|o
+Kühlungsblick|mh|||Grüner Weg 1|18225||12z|12u|o
+Kühlungsborner Braumanufaktur|h||||||15v|18a|o
+Max am Meer|h|||Dünenstraße 13|18225||15o|175|o
+Morada Hotel Arendsee|h|||Ostseeallee 30|18225||16b|13m|o
+Morada Strandhotel Kühlungsborn|h|||Rudolf-Breitscheid-Straße 19|18225||16c|19e|o
+Mutti's gute Stube|mh||||||12u|15v|o
+Neptun Hotel|h||||||15p|183|o
+Nordischer Hof|h|3|||||16d|14b|o
+Ostseebadferien.de|mh||||||166|yl|o
+Ostseestern|h|||Ostseeallee 9|18225||16i|16h|o
+Palais am Park|h||||||15q|16f|o
+Pension Christine|mh|||Ostseeallee 1a|18225||16i|188|o
+Pension Jasmin|h|||Ostseeallee 1|18225||16k|18c|o
+Polarstern|h||||||16d|14e|o
+Residenz Waldkrone|h||||||16a|yh|o
+Ringhotel Strandblick|h||||||16n|17n|o
+Schweriner Hof|h|3||Ostseeallee 46|18225||16f|zk|o
+Seeblick|h|||Ostseeallee 31|18225||16b|13f|o
+Sonnenburg|h||||||16h|162|o
+Sonnenresidenz I|h||||||165|11i|o
+Sonnenresidenz II|h||||||161|11h|o
+Strandpalais|h||||||16b|yn|o
+Travel Charme|h||||||16q|18j|o
+Upstalsboom Hotelresidenz & SPA Kühlungsborn|h|||Ostseeallee 21|18225||16d|14y|o
+Vier Jahreszeiten|h|4||Ostseeallee 10-12|18225||16j|16x|o
+Villa Astoria-Suiten am Meer|h|||Ostseeallee 2|18225||16m|186|o
+Villa Josephine|h|||Waldstraße 4|18225||15x|xr|o
+Villa Kaiser|h|||Strandstraße 22|18225||15e|17s|o
+Villa Ludwigsburg|h||||||15a|178|o
+Villa Verdi|h||||||16d|144|o
+Wotan|mh||||18225||16b|10u|o
+Zur Traube|h|||Strandstraße 49|18225||16a|18k|o
+meergut HOTELS|h|||Tannenstraße 8|18225||16j|yw|o
+Apartment-Residenz Ostseestrand|ap||||||16d|z5|mo
+Apartmentresidenz Ostseestrand|ap|||Hermann-Häcker-Straße 42|18225||169|z7|mo
+Appartement touristique (nom non renseigné)|ap||||||149|18a|mo
+Appartement touristique (nom non renseigné)|ap||||||160|1a9|mo
+Appartement touristique (nom non renseigné)|ap|||Cubanzestraße 43|18225||14s|19k|mo
+Appartementanlage Strandjuwel|ch||||||16d|18p|mo
+Büro Kriesen Ferienwohnungen|ap||||||15y|xp|mo
+Casa Nova|ap|||Hermannstraße 27|18225||15z|118|mo
+Chalet (nom non renseigné)|ch||||||15w|yo|mo
+Cuba 3.6|ap||||||13w|184|mo
+Dünenschloss|ap|||Ostseeallee 36|18225||169|12j|mo
+FeWo Herbert|ap|||Cubanzestraße 9 b|18225||13l|17j|mo
+FeWo Witthus|ap|||Cubanzestraße 65|18225||15n|1ah|mo
+FeWo im Grünen|ap|||Cubanzestraße 49|18225||150|19z|mo
+Ferienanlage Dröse|ap||||||14r|19v|mo
+Feriendomizil Dünengarten|ch||||||168|uq|mo
+Haus Finja|ap|||Hermannstraße 10|18225||15e|10k|mo
+Haus Godewind|ch||||||15s|11c|mo
+Haus Kühlung|ap|||Friedrich-Borgward-Straße 29|18225||15o|106|mo
+Haus Metropol|ch||||||15t|115|mo
+Haus Ostseetraum|ap||||||14h|195|mo
+Haus am Meer|ch||||||16d|10n|mo
+Haus am Park|ap|||Unter den Kolonnaden 3|18225||169|zk|mo
+Kleckerburg|ap||||||13t|sp|mo
+Meeresblick|ap|||Ostseeallee 45|18225||16e|zs|mo
+Miramare|ch|||Ostseeallee 39|18225||169|11y|mo
+Molli-West, Wohnung 1|ap||||||14r|zg|mo
+Möwe|ch|||Tannenstraße 2|18225||167|yf|mo
+Ostseeallee 32b|ap|||Ostseeallee 32b|18225||168|138|mo
+Ostseewelle|ap|||Ostseeallee 32|18225||16b|138|mo
+Pier K'born|ap|||Ostseeallee 3a|18225||16l|180|mo
+Residenz Seestern|ch|||Hermann-Häcker-Straße 36|18225||162|z7|mo
+Residenz am Yachthafen|ap|||Hafenpromenade 66|18225||166|1ae|mo
+Schaumburg|ap|||Tannenstraße 5b|18225||164|yk|mo
+Schwalbenhof|ch|||Riedenweg 21|18225||15d|ta|mo
+Strandresidenz|ch|||Cubanzestraße 66 A|18225||16a|1ac|mo
+Strandresidenz Dünenperle|ap|||Waldstraße 49|18225||168|ug|mo
+Strandschlößchen|ap|||Hermannstraße 13|18225||15i|10v|mo
+Strandstr. 16|ap|||Strandstraße 16|18225||13e|15o|mo
+Strandstraße|ap|||Neue Reihe 32|18225||13n|14f|mo
+Strandvilla Suite's Belvedere|ch|4||Ostseeallee 14|18225||16g|16a|mo
+Ulmenschlösschen|ap|||Ulmenstraße 4|18225||14i|17p|mo
+Urlaubsräume am Meer|ap|||Hafenstraße 12|18225||15x|1ar|mo
+Villa Anika|ap|||Hermannstraße 16a|18225||15o|10u|mo
+Villa Borwin|ap||||||16d|187|mo
+Villa Kaethe|ch||||||14j|17j|mo
+Villa Katherina|ap|||Hermannstraße 8|18225||15c|10i|mo
+Villa Löwenstein|ap|||Ostseeallee 27|18225||16c|140|mo
+Villa Minerva|ap|||Fischersteig 1|18225||153|176|mo
+Villa Rheingold|ch|||Tannenstraße 7|18225||16g|yr|mo
+Villa Seelust|ap|||Hermann-Häcker-Straße 34|18225||15y|z8|mo

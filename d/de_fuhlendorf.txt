@@ -1,0 +1,9 @@
+@de_fuhlendorf|54.2|12.4|de|Fuhlendorf
+Pension Seebär|mh|||Dorfstraße 36|18356||1au|1m2|o
+Baltic Lagoon Resort|ap||||||1bb|1na|mo
+Boddener Ferienpark|ch|||Dorfstraße 129|18356||16w|1i4|mo
+Ferienhaus Waldblick|ap|||Klosterstraße 17a|18356||184|1kv|mo
+Ferienwohnung Boddenblick|ap||||||19j|1ld|mo
+Ferienwohnung Boddenkieker|ap||||||18p|1ko|mo
+Leuchtturm|ch|||Boddenblick 1|18356||1b3|1lg|mo
+Segelboot|ch|||Boddenblick 7|18356||1b1|1l2|mo

@@ -1,0 +1,6 @@
+@de_colbitz|52.2|11.4|de|Colbitz
+Christliches Freizeitzentrum „Morgenstern“|ah|||Am Wasserwerk 10|39326||xa|1an|o
+Haus Hubertus|mh|||1|39326||10d|1gm|o
+Pension Zum Lindenwald|mh|||August-Bebel-Straße 24|39326||wr|1jc|o
+Zum Alten Bahnhof|mh|||Bahnhofstraße 17|39326||x8|1n9|o
+Ferienwohnung Colbitz|ap|||Gardelegener Straße 2|39326||wn|1ly|mo

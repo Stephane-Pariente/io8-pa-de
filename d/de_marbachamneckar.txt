@@ -1,0 +1,6 @@
+@de_marbachamneckar|48.8|9.1|de|Marbach am Neckar
+Zum Bären|mh||13|Marktstraße 21|71672||12y|17m|o
+Schillerhof|ah||11|Marktstraße 19|71672||12y|17o|o
+CriSo / Das Häusle|mh||2|Ulrichstraße 53|71672||138|1bp|o
+Art Hotel|h||||||12t|18h|o
+Parkhotel Schillerhöhe|h|||Schillerhöhe 14|71672||119|17l|o

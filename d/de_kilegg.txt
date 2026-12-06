@@ -1,0 +1,9 @@
+@de_kilegg|47.6|9.7|de|Kißlegg
+Hofgut Farny|h|||1|88353||103|1e2|o
+Hotel-Gasthof Ochsen|h|||Herrenstraße 21|88353||1g6|1er|o
+Landhotel Zerlaut|h|||Haslach 1|88353||1k4|1qs|o
+Landhotel-Gasthof "Zum Neubau"|mh|||Leutkircher Straße 31|88353||17p|1n5|o
+Seminarzentrum Sonnenstrahl|h||||||1ep|1ds|o
+Ferienwohnungen Hofer|ap||||||yb|1i9|mo
+Haus Sonnentau|ap|||4/1|88353||1qv|1ed|mo
+Holstein-Höfle|ap||||||14k|1q7|mo

@@ -1,0 +1,39 @@
+@de_sulzbachrosenberg|49.3|11.5|de|Sulzbach-Rosenberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel-Gasthof Am Forsthof|h||16|Forsthof 8|92237||1vl|1oy|o
+Brauereigasthof Sperber-Bräu|h|||Rosenberger Straße 14|92237||1kr|1uy|o
+Ferienhaus Ertl|ah|||Stephansricht Nr. 18|92237||1l8|1gc||1
+Gasthof Ritter|h||||||1t2|2ch|o
+Gästehaus Europa (Wyrobisch)|mh|||Neustadt 10|92237||1l6|1uv|o
+Gästehaus Sandra|h|||Rosenbachstr. 10|92237||1gq|23l||1
+Homerie - Haus für Gäste|h|||Hennebergstraße 1|92237|||||1
+Hotel-Gasthof "Zum Bartl"|h|||Glückaufstraße 2|92237|||||1
+Hotel-Gasthof-Metzgerei "zum Bartl"|h|||Glückaufstraße 2|92237||1o5|1wp|o
+Hotelgasthof Bayerischer Hof|h|||Luitpoldplatz 15 und 17|92237||1kz|1ty||1
+Wohnen im Turm|ah|||Obere Bachgasse 35 a|92237||1kp|1td||1
+Zur Schmiede|mh|||Rosenberger Straße 25|92237||1kq|1vc|o
+Haus Elias - Victorias Ferienwohnungen|ap||5|Mittelweg 6|92237||1gw|230|mo
+Apartments Familie Zinger|ap||4|Zum Sportpark 15|92237||1mt|1vj|mo
+Appartement Konhäuser|ap|||Zum Sportpark 19|92237||1mt|1vq|mo
+Falkner Turm|ap|||Lange Gasse 11|92237||||m|1
+Ferienhaus Ertl|ap|||Stephansricht Nr. 18|92237||1l8|1gc|m|1
+Ferienwohnung Falkner Turm|ap|||Lange Gasse 11|92237||1lb|1uy|mo
+Ferienwohnung Familie Götz|ap|||Wilhelm-Busch-Straße 39|92237||1i2|1tt|mo
+Ferienwohnung Götz|ap|||Wilhelm-Busch-Straße 39|92237||||m|1
+Ferienwohnung Götz|ap|||Wilhelm-Busch-Straße 39|92237||||m|1
+Ferienwohnung Lommer|ap|||Luitpoldplatz 6|92237||1kz|1u9|mo
+Ferienwohnung Meidenbauer|ap|||Dr.-Martin-Luther-Straße 18|92237||1jo|1z9|mo
+Ferienwohnung Scharping|ap|||Hugo-Geiger-Straße 55 a|92237||1hn|21s|mo
+Ferienwohnung Schwunk|ap|||Am Spittlberg 53|92237||1kk|1rf|mo
+Ferienwohnung Seidl|ap|||Am Schützenheim 2|92237||1kn|1yh|mo
+Ferienwohnung Weitzer|ap|||Am Feuerhof 16|92237||1p2|1wk|mo
+Ferienwohnungen am Rennerhof Siebeneichen|ap|||Siebeneichen 19|92237||1ck|22j|mo
+Gästehaus Sandra|x|||Rosenbachstr. 10|92237||1gq|23l|m|1
+Haus Blumenau|ap|||Sandbühl 12|92237||1jk|1sj|mo
+Haus Ronja - Victorias Ferienwohnungen|ap|||Lange Gasse 23|92237||1l8|1vg|mo
+Rennerhof-Siebeneichen|ap|||Siebeneichen 19|92237||||m|1
+Rennerhof-Siebeneichen|ap|||Siebeneichen 19|92237||||m|1
+Roomerie Ferienwohnung|ch|||Hennebergstraße 1|92237||1gz|225|mo
+TINOsHome Ferienwohnung|ap|||Schlesierstraße 9|92237||1hu|21t|mo
+Wohnen beim Löwenbrunnen|ap|||Luitpoldplatz 8|92237||||m|1
+Wohnen im Turm|ap|||Obere Bachgasse 35 a|92237||1kp|1td|m|1

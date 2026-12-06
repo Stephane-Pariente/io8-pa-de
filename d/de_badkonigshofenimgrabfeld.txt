@@ -1,0 +1,8 @@
+@de_badkonigshofenimgrabfeld|50.1|10.3|de|Bad Königshofen im Grabfeld
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Abschter Kanapee|mh||||||1sd|117|o
+Heintz Ferienwohnungen|mh|||Marktplatz 27|97631||1jg|1al|o
+Landhotel Vier Jahreszeiten|h|3||Bamberger Straße 18|97631||1ie|1ba|o
+Pension Bianca|mh||||||1jg|1ah|o
+Lissy's Ferienwohnung|ap|||Raiffeisenstraße 35|97631||1kj|17z|mo
+Wohnmobilstellplatz Sambachshof|cp|||Sambachshof 3|97631||||m|1

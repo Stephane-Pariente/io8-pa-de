@@ -1,0 +1,9 @@
+@de_werrasuhltal|50.8|9.9|de|Werra-Suhl-Tal
+Hotel Waldschlösschen|h||14|Waldstraße 31|99837||yy|tw|o
+Zur Post|mh||10|Lutherstraße 46|99837||12m|1az|o
+Freizeitcamp|mh|||Hinter der Stadt 2|99837||12h|1bd|o
+Gasthaus zum Adler|h||||||y7|w9|o
+Pension Erna|mh|||Lutherstraße 43|99837||12r|1b5|o
+Pension im Bürgerhaus|ah||||||yh|wh|o
+Pilgerhostel Wünschensuhl|ah|||Zum Rehlos 2|99837||zo|1yz|o
+Chalet (nom non renseigné)|ch|||Mühlweg|99837||12n|19h|mo

@@ -1,0 +1,5 @@
+@de_behrenlubchin|53.8|12.6|de|Behren-Lübchin
+Jugendgästehaus Graureiher|ah||||||1im|1st|o
+NudelOper|h||||||1c1|tg|o
+Appartement touristique (nom non renseigné)|ap||||||1i2|20e|mo
+Ferienwohnung "Altes Pfarrhaus Wasdow"|ap|||Wasdow 44|17179||1iq|1an|mo

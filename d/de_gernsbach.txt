@@ -1,0 +1,21 @@
+@de_gernsbach|48.6|8.1|de|Gernsbach
+Hotel Schloss Eberstein|h|4|16||76593||15k|1vh|o
+Hotel Wanderlust|h||10|3|76593||14y|1k3|o
+Gästehaus Luft|mh|||Am Schloßberg 7a|76593||14p|1vz|o
+Hotel & Mühlenapartments|h||||||19o|1ra|o
+Hotel Restaurant Syrtaki|h|||Bleichstraße 38|76593||1a0|1tm|o
+Hotel Sarbacher|h|3||Kaltenbronner Straße 598|76593||tk|2k7|o
+Jockers|mh|||Schloßstraße 4|76593||194|1to|o
+Nachtigall|mh|||1|76593||14v|1k1|o
+Romantiklandhaus Hazienda|mh|||Pflasteräcker 26|76593||1be|1sj|o
+Sonne|h|||Lautenfelsenstraße 23|76593||17e|238|o
+Stadt Gernsbach|h|||Hebelstraße 2|76593||19s|1u8|o
+Sternen|h|3||Staufenberger Straße 111|76593||1a4|1jk|o
+Ferienwohnung Schwarz|ap||3|Hans-Thoma-Straße 4|76593||1ay|1ru|mo
+Ferienwohnung Frida Kahlo|ap||2|Grünlingstraße 14|76593||14x|1vn|mo
+Ferienwohnung Döll|ap||1|Schloßwiesenstraße 16|76593||162|1xk|mo
+Ferienwohnung Gernsbach|ap|||Marktstraße 16|76593||1a9|1km|mo
+Ferienwohnung Kleeblatt|ap||||76593||19v|1ka|mo
+Ferienwohnung Machauer|ap|||Rosenstraße 28|76593||19u|1kc|mo
+Naturfreundehaus Weise Stein|ch||||||18b|1jg|mo
+Orgelfelsenhaus|ch||||||12d|2dg|mo

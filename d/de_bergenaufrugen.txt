@@ -1,0 +1,21 @@
+@de_bergenaufrugen|54.2|13.2|de|Bergen auf Rügen
+Rugard Hotel|h||21|Rugardweg 10|18528||1pj|1vu|o
+Hotel Gesellschaftshaus|h|||Arndtstraße 10|18528||1pa|1qi|o
+Märchen- und Sagenhotel Rügen|h|3||Markt 28|18528||1oh|1sb|o
+Parkhotel Rügen|h|||Stralsunder Chaussee 1|18528||1n1|1qq|o
+Pension Bergen|mh|||Tilzower Weg 3|18528||1mm|1ry|o
+Romantikhotel Kaufmannshof|h||||18528||1og|1rn|o
+Appartement touristique (nom non renseigné)|ap|||3|18528||1kd|2cb|mo
+Ferienbauernhof "Zum alten Obstgarten"|ap|||11a|18528||1p2|2o6|mo
+Ferienhaus Smerzinski|ch|||Tilzower Dorfstraße 13|18528||1gk|1n8|mo
+Ferienunterkünfte Familie Odebrecht|ch|||Lubkow 4|18528||1o0|2n9|mo
+Ferienwohnung "Gode Tied"|ap|||Am Tannengrund 18|18528||1o0|1vq|mo
+Ferienwohnung & Ferienappartment Tilzow|ap|||Tilzower Dorfstraße 21|18528||1gm|1o3|mo
+Ferienwohnung Familie Prey|ap|||Panoramablick 8|18528||1o2|1v9|mo
+Ferienwohnung Monima|ap|||Dammstraße 3|18528||1o7|1rt|mo
+Ferienwohnung Schmidt|ap|||Tilzower Dorfstraße 9|18528||1gp|1o7|mo
+Ferienwohnungen Familie Konopka|ap|||Ringstraße 18a|18528||1po|1qe|mo
+Landhauswohnungen - Mitten auf Rügen|ap|||Zehlen 6|18528||1x2|1fx|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1p1|1tn|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ne|1rd|mo
+Reetdachhaus "Landhaus Ulrich"|ch|||Lubkow 6|18528||1o4|2n5|mo

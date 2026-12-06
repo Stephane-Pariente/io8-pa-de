@@ -1,0 +1,5 @@
+@de_weinbach|50.3|8.1|de|Weinbach
+Campingplatz Gräveneck|mh|||In der Aue 1|35796||16q|15t|o
+Landgasthof "Zum Lahnfelsen"|mh|||Lahnstraße 38a|35796||14s|174|o
+Ferienhaus Lahnhöhe|ap|||Fasanenstraße 8|35796||100|17g|mo
+Landferienhof Thomé|ap|||1|35796||145|14z|mo

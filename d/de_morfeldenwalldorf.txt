@@ -1,0 +1,14 @@
+@de_morfeldenwalldorf|49.8|8.4|de|Mörfelden-Walldorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Best Western Conference & Airport Hotel Frankfurt-Mörfelden|h||299|Hessenring 9|64546|||||1
+Holiday Inn Express Frankfurt Airport|h||186|Langener Straße 200|64546||1ek|1ho|o
+Airport Hotel Walldorf|h|||Nordendstraße 42|64546||1o5|1ex|o
+Anor Hotel & Conference Center Frankfurt Airport|h|||An der Brücke 8-10|64546||1nf|1g0|o
+Appartementhotel Zum Grünen Haag|h|||Rüsselsheimer Straße 60|64546||1c1|16o|o
+Comfort Hotel Frankfurt Airport|h|||Am Zollstock 10|64546||1nf|1ez|o
+Galeria Airport Hotel|h|||Nordendstraße 12|64546||1ni|1ea|o
+Hotel zum Löwen|h|4||Langstraße 68|64546||1jw|1cp|o
+Landgasthof Naturfreundehaus|mh||||||1e1|1i7|o
+Landhotel Mönchbruch Mühle|h|||1|64546||1d5|tx|o
+Olive Inn|h|||Nordendstraße 14a|64546||1ni|1e4|o
+Sleep Bee One|ah|||Hessenring 9|64546||1fa|1fk|o

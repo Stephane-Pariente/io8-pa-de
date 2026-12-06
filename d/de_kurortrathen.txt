@@ -1,0 +1,41 @@
+@de_kurortrathen|50.8|13.9|de|Kurort Rathen
+Hotel Zeitgeist|h|4|70|Kottesteig 5|01824||17h|1eu|o
+Amselgrundschlößchen|h||38|Amselgrund 3|01824||188|1eq|o
+Haus Felsengrund|mh||38||||17e|1cc|o
+Hotel Rathener Hof|h||30|Wehlener Weg 1|01824||17y|1e8|o
+Ettrich's Hotel und Restaurant|h||18|Elbweg 2|01824||17h|1d5|o
+Pension & Gaststube Panorama|mh||12|Zur Kleinen Bastei 4|01824||180|1f0|o
+Rosengarten|mh||11|Kottesteig 1|01824||17s|1eg|o
+Pension Lug ins Land|mh||10|Waltersdorfer Berg 11|01824||17y|1gm|o
+Margaretenhöhe|mh||9|Waltersdorfer Berg 5|01824||17o|1gz|o
+Hinterland Hostel|ah||7|Elbweg 33|01824||15f|1ex|o
+Pension Felsenblick|mh||6|Waltersdorfer Berg 12|01824||17x|1gp|o
+Villa Zeissig|mh||5|Zum Grünbach 3|01824||17y|1fu|o
+Eisenbahnwelten in Kurort Rathen|mh|||Elbweg 10|01824||179|1dk|o
+Erbgericht Rathen|h||||||17z|1e9|o
+Friedensburg|mh|||Pötzschaer Weg 7|01824||17i|1c3|o
+Friedenshöhe|mh|||Rauensteinweg 1|||17c|1by|o
+Haus Laasenstein|mh|||Rauensteinweg 8|01824||172|1ay|o
+Pension & Restaurant Rosengarten|mh|||Kottesteig 1|01824||17t|1ee|o
+Sonnenheim|mh|||Wehlener Weg 7|01824||187|1do|o
+Zum Talwächter|mh|||Waltersdorfer Berg 17|01824||181|1gb|o
+Haus Elbtalblick|ap||3|Kottesteig 2|01824||17p|1ej|mo
+Waldhaus Rathen|ap||1|Waltersdorfer Berg 18|01824||17v|1g9|mo
+Bellavista|ch|||Zum Grünbach 1|01824||17t|1g4|mo
+Bergfried|ch|||Waltersdorfer Berg 16|01824||17y|1gd|mo
+Biergarten Am Bach|ap|||Am Grünbach 4|01824||182|1et|mo
+Café am Hirschgrund|ap|||Wehlener Weg 12|01824||18m|1bt|mo
+Destillerie "Geist von Rathen"|ap|||Kottesteig 3|01824||17n|1en|mo
+ElbChalet|ch|||Wehlener Weg 4|01824||181|1dy|mo
+Ferienhaus Kleine-Bastei|ch|||Zur Kleinen Bastei 10|01824||17n|1ff|mo
+Ferienwohnung Elbjuwel|ap||||||17m|1eo|mo
+Gästehaus Annelies Müller|ch|||Trebenweg 2|01824||181|1ev|mo
+Haus "Gansblick"|ap|||Mühlenweg 5|01824||18h|1eq|mo
+Haus "Maja"|ch|||Zum Grünbach 15|01824||186|1ex|mo
+Haus "Mühlgründel"|ch|||Mühlenweg 3|01824||18l|1eq|mo
+Haus Daheim|ap|||Am Grünbach 1|01824||183|1ew|mo
+Haus Landeck|ap||||||17d|1co|mo
+Haus Luise|ap|||Rauensteinweg 1|01824||17d|1bt|mo
+Heidi|ch|||Wehlener Weg 8|01824||188|1dm|mo
+Villa Richter|ap|||Zur Kleinen Bastei 6|01824||17x|1ez|mo
+Zum Grünbach 13|ch|||Zum Grünbach 13|01824||186|1f2|mo

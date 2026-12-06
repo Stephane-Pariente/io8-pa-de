@@ -1,0 +1,7 @@
+@de_herrnhut|50.8|14.6|de|Herrnhut
+Begegnungszentrum im Dreieck|ah||||||1e3|1f1|o
+Jesus-Haus|mh|||August-Bebel-Straße 13|02747||1od|13w|o
+Landhotel Eulkretscham|h|||Am Stausee 4|02747||1jy|19v|o
+Pension Alt-Herrnhuter Haus|mh|||Comeniusstraße 4|02747||1o6|14n|o
+Chalet (nom non renseigné)|ch|||Hauptstraße 22|02747||1qy|15z|mo
+Ferienhof Renger|ch|||Untere Dorfstraße 33|02747||1k6|10x|mo

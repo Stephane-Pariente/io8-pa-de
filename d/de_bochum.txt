@@ -1,0 +1,52 @@
+@de_bochum|51.3|7.0|de|Bochum
+B&B HOTEL Bochum Hbf-Süd|h||170|Universitätsstraße 3|44789||1db|1q3|o
+Holiday Inn Express|h||170|Viktoriastraße 14b|44787||1e5|1nn|o
+Best Western Hotel Bochum|h|4|119|Stadionring 22|44791||1ha|1sw|o
+B&B HOTEL Bochum-Hbf Nord|h||82|Kurt-Schumacher-Platz 13-15|44787||1dt|1q4|o
+DJH Jugendherberge Bochum|ah||69|Humboldtstraße 59-63|44787||1d0|1ni|o
+Apart Hotel „An‘ne 40“|h||19|Freudenbergstraße 6|44809||1in|1gy|o
+Achat-Premiumhotel Bochum|h|4||Kohlleppelsweg 45|44791||1hl|25l|o
+Art Hotel Tucholsky|h|||Viktoriastraße 73|44787||1cz|1ny|o
+B&B-Hotel|h||||||1ed|1mm|o
+Beckmannshof|h|||Berliner Straße 39|44866||1df|zt|o
+Bogata|mh|||Schleipweg 20|44805||1kc|232|o
+Bola Kulturhostel Ruhr|ah|||Herbergsweg 1|44879||107|15l|o
+Charlottenhof|h|||Alte Wittener Straße 37|44803||1ax|23a|o
+City Max|h||||||1e2|11k|o
+Four Points Flex|h|||Alleestraße 140|44793||1dn|1jl|o
+Garner Hotel Bochum|h|||Nordring 44|44787||1fs|1o2|o
+Glück Auf!|mh||||||zw|1bf|o
+Gästehaus Am Waldring|mh|||Querenburger Straße 24|44789||1bb|1rf|o
+Haven Hotels|h|||Drusenbergstraße 164|44789||189|1nf|o
+Hotel Aleo|h|||Nordring 30|44787||1g3|1nn|o
+Hotel Antoni|h|||Flurstraße 1|44791||1f4|1t3|o
+Hotel Bochum Wattenscheid Affiliated By Meliá|h|3||Josef-Haumann-Straße 1|44866||1em|ze|o
+Hotel Claudius|h|||Claudius-Höfe 10|44789||1d3|1qw|o
+Hotel Fey|h||||||1gj|1mf|o
+Hotel Haus Vocke|h|||Wiemelhauser Straße 214|44799||197|1r6|o
+Hotel Kolpinghaus|h|||Maximilian-Kolbe-Straße 14-18|44793||1de|1n0|o
+Hotel Schmerkötter|h|||Auf dem Aspei 70|44801||16q|22c|o
+Hotel Wiesmann|h|||Castroper Straße 191|44791||1h3|1v3|o
+Mercure Hotel Bochum City|h|4||Massenbergstraße 19-21|44787||1e4|1q3|o
+Moxy Bochum|h|||Stadionring 18|44791||1gt|1sz|o
+Nena Apparments Bochum City|h|||Alleestraße 32|44793||1eb|1mh|o
+Ostmeier|h|||Westring 35|44787||1eo|1mv|o
+Pension Düchting|mh|||Harenburg 48|44869||1ai|18u|o
+Pension Holzapfel|mh|||Ruhrstraße 179|44869||14m|1a9|o
+Pension Kardinahl|mh|||Vormholzstraße 54|44801||15q|1zt|o
+Petul Apart Hotel Am Ruhrbogen|h|||Dr.-C.-Otto-Straße 141|44879||za|13f|o
+Plaza|h|||Hellweg 20|44787||1dr|1p5|o
+Rittergut Haus Laer|h|||Höfestraße 45|44803||19d|23k|o
+Stayery Bochum|h||||||1br|1mp|o
+Uli & Mieke|mh||||||1nn|1wm|o
+Wald- und Golfhotel Lottental|h|||Grimbergstraße 52a|44797||12n|1xq|o
+Welcome Parkhotel Bochum|h|||Klinikstraße 43-45|44791||1gm|1r4|o
+Zum Neuling|h|3||Neulingstraße 42|44795||12v|1kx|o
+bon marché hôtel Bochum|h|||Cruismannstraße 39|44807||1nj|1oq|o
+limehome Bochum Kortumstraße|h|||Kortumstraße 46-48|44787||1do|1ob|o
+Haus Oveney|ap||2|Oveneystraße 65|44797||xm|1ys|mo
+Appartement touristique (nom non renseigné)|ap||||||1gy|1ok|mo
+Hôtel (nom non renseigné)|h||||||1ks|27z|mo
+La Residenza|ap|||Ruhrstraße 195|44869||14i|19r|mo
+White House Bochum|ap|||Dibergstraße 50|44789||1bg|1mb|mo
+www.4bettfewo.de|ch|||Mozartstraße 31|44789||19d|1no|mo

@@ -1,0 +1,4 @@
+@de_untergruppenbach|48.9|9.1|de|Untergruppenbach
+Hotel Hartwig|mh|||Happenbacher Straße 88|74199||1fq|1fn|o
+Ferienhof Lutz|ch|||Tränke 1|74199||1eu|1ak|mo
+Hôtel (nom non renseigné)|h|||Happenbacher Straße 54|74199||1fr|1e4|mo

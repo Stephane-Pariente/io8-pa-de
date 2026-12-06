@@ -1,0 +1,6 @@
+@de_kleineswiesental|47.6|7.6|de|Kleines Wiesental
+Gasthaus Adler|h|||Ried 1|79692||16v|1lg|o
+Gasthof Hotel Hirschen|h|||Wieser Straße 7|79692||yg|1bl|o
+Haldenhof|h|||Haldenhof 1|79692||1kg|1hh|o
+Sennhütte|h|||Schwand 14|79692||124|1hf|o
+Ferienwohnung "Schneider Hof"|ap|||Ried 4|79692||172|1lc|mo

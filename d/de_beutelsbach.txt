@@ -1,0 +1,7 @@
+@de_beutelsbach|47.7|10.4|de|Beutelsbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Allgäuer Taucherhof|mh||||||wz|11g|o
+Pension Adler|mh||||||wo|114|o
+Ferienhof Merk|ap||||||zn|113|mo
+Ferienwohnung Probst|ap|||Dorfplatz 2|94501||xu|115|m|1
+Landhaus Plank|ap||||||xq|12z|mo

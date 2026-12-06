@@ -1,0 +1,4 @@
+@de_ebelsbach|49.8|10.5|de|Ebelsbach
+Alte Rose Gasthaus|h|3|17|Dorfstraße 1|97500||1ha|14h|o
+Hotel Pension Maintal|h|2|6||||1ex|1cf|o
+Frühstückspension Klosterhof|mh|||Georg-Schäfer-Straße 11|97500||1f1|1ca|o

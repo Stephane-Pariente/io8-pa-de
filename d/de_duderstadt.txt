@@ -1,0 +1,26 @@
+@de_duderstadt|51.3|10.0|de|Duderstadt
+DUD Hotel|h||32|Gewerbepark Euzenberg 2a|37115||1mt|1uk|o
+Landgasthaus Rhode|h||6|Nesselröder Straße 29|37115||1ho|1ep|o
+Ferienparadies Pferdeberg|ah|||Bischof-Janssen-Straße 1|37115||1i5|1xq|o
+Gästehaus Zur Endstation|h|3||Deichstraße 1|37115||1yr|2sk|o
+Haus am Leeren|mh|||An der Leerenschen Rinne 6|37115||1ob|21s|o
+Hotel Kurmainzer Eck|h|||Am Sulberg 2-6|37115||1of|1xo|o
+Hotel Zum Halben Mond|h|||Haberstraße 17|37115||1mo|1zn|o
+Hotel Zum Kronprinzen|h|||Fuhrbacher Straße 31-33|37115||1ro|2m8|o
+Hotel Zum Löwen|h|||Marktstraße 30|37115||1mx|1zw|o
+Hotel-Restaurant "Prinz im Holztal"|h|||Im Holztal 6|37115||1zi|2em|o
+Hotel-Restaurant Budapest|h|||Marktstraße 99|37115||1n6|21a|o
+Hotel-Restaurant Hahletal|h|||Teistunger Straße 43|37115||1gg|21i|o
+Hotel-Restaurant Zur Erholung|h|||Brochthäuser Straße 65|37115||1x2|2s5|o
+Jugendgästehaus und Europadorf|ah|||Adenauerring 23|37115||1m3|23t|o
+Rosenthaler Hof|h|||Rosenthaler Straße 31|37115||1nl|1mr|o
+Apartmenthaus Duderstadt|ap|||Haberstraße 38|37115||1mn|1zq|mo
+Bernhard's Ferienwohnung|ap|||Kanonikus-Wolf-Straße 8|37115||1ne|21h|mo
+Ferienwohnung Drachenhaus & Diamondhaus|ap|||Haberstraße 50+52|37115||1mn|1zz|mo
+Ferienwohnung Kolpingstraße|ap|||Kolpingstraße 7|37115||1mw|1xf|mo
+Ferienwohnung am Obertor|ap|||Obertorstraße 27|37115||1nb|21w|mo
+Ferienwohnung am Sulbig|ap|||Kurmainzer Straße 45A|37115||1oa|1z4|mo
+Ferienwohnungen Obermühle|ap|||Nordhäuser Straße 40|37115||1n3|24y|mo
+Fewo Mitschke|ap|||Marktstraße 73|37115||1n1|20l|mo
+Haus am Grün|ch|||Rothenbergerhaus 8|37115||23k|2vz|mo
+Iflands Hof|ap|||Hauptstraße 105|||1hq|2q5|mo

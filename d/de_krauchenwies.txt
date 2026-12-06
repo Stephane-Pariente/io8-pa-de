@@ -1,0 +1,5 @@
+@de_krauchenwies|47.9|9.0|de|Krauchenwies
+Gasthaus Krone|mh|||Schmiedegasse 3|||ws|1xe|o
+Linde|mh|||Meßkircher Straße 23|72505||sw|1i8|o
+Schwarzer Adler|h|||Hauptstraße 5|72505||wv|1xk|o
+Chalet (nom non renseigné)|ch||||||10b|27y|mo

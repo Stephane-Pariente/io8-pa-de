@@ -1,0 +1,5 @@
+@de_zschepplin|51.3|12.4|de|Zschepplin
+Hotel Zur Linde|h|||Am Dorfplatz 4|04838||1kp|z8|o
+Pension "Muldenaue"|mh|||Zur Muldenaue 1|04838||1pw|1m3|o
+Pension Rosita|mh|||Eilenburger Landstraße 10|04838||1s1|1ir|o
+Sambale - Wohnungen|ap|||Hauptstraße 55|04838||1gk|13g|mo

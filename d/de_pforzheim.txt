@@ -1,0 +1,27 @@
+@de_pforzheim|48.7|8.5|de|Pforzheim
+Minihotel Büchenbronn|h||2|Siedlungstraße 20|75180||17d|17w|o
+City Hotel garni|h|3||Bahnhofstraße 8|75172||1hc|1jj|o
+Friedrichshof|mh||||||1lg|1ux|o
+Gasthaus zum Erzkopf|mh||||||18i|1hq|o
+Gasthof Linde|h||||||1id|1oj|o
+Gaststätte Sonnenberg|mh|||Julius-Naeher-Straße 41|75180||1cl|19y|o
+Gute Hoffnung|h|||Dillsteiner Straße 9-11|75173||1gb|1is|o
+Hohenwart Forum|h|||Schönbornstraße 25|75181||11y|1rb|o
+Hotel Europa|h|3||Kronprinzenstraße 1|75177||1i9|1kf|o
+Hotel Flößerstube|h|||Holzgartenstraße 22|75175||1g3|1l9|o
+Hotel Hasenmayer|h|||Heinrich-Wieland-Allee 105|75177||1km|1mx|o
+Hotel Montana|h|||Zerrennerstraße 6|||1gv|1jd|o
+Hotel Restaurant Herrmannsee|h||||||14v|172|o
+Hotel am Theater|h||||||1gu|1jt|o
+Hotel-12-Apostel|h|||Karolingerstraße 40|75177||1jb|1kn|o
+Ibis Styles|h|||Bleichstraße 17|75173||1g6|1iy|o
+Jugendherberge Burg Rabeneck Pforzheim|ah|||Kräheneckstraße 4|75180||1ay|1em|o
+Kurhotel 19hundert|h|||Hirsauer Straße 11|75180||1cx|1et|o
+Mercure Hotel Pforzheim|h|||Stuttgarter Straße 55|75179||1kj|177|o
+Naturfreundehaus Lettenbrunnenhütte|ah|||Tiefenbronner Straße 221|75175||1ac|1yb|o
+Novum Hotel Ruf|h|||Bahnhofplatz 5|75175||1ho|1kf|o
+Parkhotel Pforzheim|h|||Deimlingstraße 32-36|75175||1gh|1kd|o
+Pension Flößerstube|mh|||Baumgärtnerstraße 8|75175||1ga|1mc|o
+Pension Morlock|h|||Rudolfstraße 11|75177||1i7|1jb|o
+Chalet (nom non renseigné)|ch||||||172|1bz|mo
+Ferienwohnung Büchenbronn|ap|||Lange Straße 23|75180||16n|1a7|mo

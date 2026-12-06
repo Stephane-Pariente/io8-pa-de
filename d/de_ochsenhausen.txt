@@ -1,0 +1,4 @@
+@de_ochsenhausen|47.9|9.7|de|Ochsenhausen
+Bohrturm|h||||||1bs|1xv|o
+Oxtown City Apartment|mh|||Poststraße 58|88416||1c2|1xp|o
+Mayerhof|ap|||Dietenwenger Straße 17-19|88416||13y|1e5|mo

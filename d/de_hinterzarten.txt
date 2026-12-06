@@ -1,0 +1,49 @@
+@de_hinterzarten|47.7|7.9|de|Hinterzarten
+Hotel Silberdistel|h||16|Freiburger Straße 27|79856||1m1|1jr|o
+Gästehaus Schwarzwaldhüsle|mh||6|Sickinger Straße 34|79856||1j0|1lg|o
+Alemannenhof|h|4||Bruderhalde 21|79856||1hk|1ua|o
+DJH Jugendherberge Hinterzarten/Titisee Veltishof|ah|||Bruderhalde 27|79856||1gf|1s1|o
+Erfurths Bergfried|h|||Sickinger Straße 28|79856||1j7|1lk|o
+Erfurth’s Bergfried Ferien & Wellness Hotel|h|||Sickinger Straße 28a|79856||1j6|1lj|o
+Feuerwehrhotel St.Florian|h|||Bruderhalde 30|79856||1gn|1rb|o
+Gasthaus Klingele|mh|||Zartenbachweg 8|79856||1l9|1jt|o
+Gästehaus Wiesler|mh|||Bruderhalde 8|79856||1ik|1vc|o
+Haus am Kirchwald|mh|||Windeckweg 21|79856||1kf|1jm|o
+Hotel Imbery|h|||Rathausstraße 14|79856||1kh|1l4|o
+Hotel Kesslermühle|h|4||Erlenbrucker Straße 45|79856||1ip|1ke|o
+Hotel Naturion|h|||Sonnenbühlweg 6|||1m3|1jg|o
+Hotel Reppert|h|||Adlerweg 23|79856||1kk|1ln|o
+Hotel Zartenbach|h|||Freiburger Straße 17|79856||1lt|1jz|o
+Hotel am Adlerweg 9|h|||Adlerweg 9|79856||1kw|1li|o
+Hotel am Bach|h|||Windeckweg 9|79856||1kj|1kl|o
+Parkhotel Adler|h||||||1k9|1lp|o
+Schwarzwaldhof|h|||Freiburger Straße 2|79856||1l7|1l5|o
+Sonne|h|3||Rathausstraße 5|79856||1kv|1l6|o
+Sonnenberg|h|||Am Kesslerberg 9|79856||1ip|1jp|o
+Thomahof|h|4||Erlenbrucker Straße 16|79856||1jo|1l4|o
+Thome|h|||Am Kesslerberg 6|79856||1iw|1k3|o
+Waldhotel Fehrenbach|h|3||Alpersbach 9|79856||1m1|16l|o
+Zum Engel|h|||Alpersbach 14|79856||1m3|15e|o
+Ferienhaus Speth|ap||8|Rappeneckweg 6|79856||1lp|1j3|mo
+Gästehaus Zepf|ap||4|Klaus-Hofstetter-Weg 5|79856||1l0|1kt|mo
+Altenvogtshütte|ch|||Stucken 3|79856||1fi|1dv|mo
+Appartement touristique (nom non renseigné)|ap|||Rinkenstraße 9|79856||1fs|z8|mo
+Appartement touristique (nom non renseigné)|ap|||Rathausstraße 3|79856||1ky|1l6|mo
+Dinglingerhaus|ch|||Hanselehofweg 17|79856||1mu|141|mo
+Familie Drescher|ap|||Hanselehofweg 24|79856||1ni|13n|mo
+Ferienhaus Böhringer|ap|||Windeckweg 6|79856||1ko|1km|mo
+Ferienhaus Carola|ap|||Windeckweg 17|79856||1ke|1jz|mo
+Ferienhaus Simpfendörfer|ch|||4|79856||1lw|1d9|mo
+Ferienwohnungen auf dem Urbanshof|ap|||Alpersbach 11a|79856||1mb|15z|mo
+Geiserhof|ap||||||1l5|1hf|mo
+Hôtel (nom non renseigné)|h||||||1iq|1jr|mo
+Hôtel (nom non renseigné)|h|||Windeckweg 11|79856||1kh|1kk|mo
+Linnemannhäusle|ch||||||1hj|19g|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bruderhalde 22|79856||1hq|1sm|mo
+Oskar‘s Chalets Hinterzarten|ap|||Freiburger Straße 22|79856||1lw|1k1|mo
+Pfadfinderhütte am Mathisleweiher|ch|||Stucken 1|79856||1fm|1eb|mo
+Ramselehof|ap|||Am Feldberg 1|79856||1e3|1bw|mo
+Seminar- und Feriendomizil der Energieversorgung Baden-Württemberg (EnBW)|ch|||Bruderhalde 23|79856||1he|1tq|mo
+Waldfunkeln Lodge|ap|||Adlerweg 17|79856||1kr|1ll|mo
+Wohnpark Weiherhof|ch|||Bruderhalde 26|79856||1hb|1sv|mo
+Wunderlehof|ch||||||1eq|19g|mo

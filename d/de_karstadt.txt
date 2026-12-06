@@ -1,0 +1,7 @@
+@de_karstadt|53.0|11.5|de|Karstädt
+Burg Stavenow|mh||||||141|1km|o
+Pension Jüch|mh|||Hauptstraße 1|19357||1iy|22y|o
+Der ehemalige Stall|ch||||||13s|1kz|mo
+Ferienwohnung I|ap||||||13r|1ky|mo
+Ferienwohnung II|ap||||||13q|1kz|mo
+Maison d'hôtes (nom non renseigné)|mh|||Mankmußer Dorfstraße 1|19357||114|1b5|mo

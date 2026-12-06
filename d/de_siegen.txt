@@ -1,0 +1,28 @@
+@de_siegen|50.6|7.8|de|Siegen
+AMEDIA Hotel Siegen|h|||Koblenzer Straße 135|57072||22m|1mw|o
+Concorde Hotel|h|||Kampenstraße 83|57072||262|1rr|o
+Dorint Hotel (Haus Kreuztal)|h||||||2hr|1hz|o
+Dorint Hotel (Haus Siegen)|h|||Patmosweg 20|57078||2hh|1if|o
+Dorint Parkhotel Siegen (Haupthaus)|h|||Patmosweg 60|57078||2hp|1i4|o
+Garni-Tell|h|||Olper Straße 38|57078||2f9|1av|o
+Gasthof Mester|mh|||Eiserntalstraße 334|57080||1sb|1pm|o
+Gasthof Zur Post|mh|||Eiserfelder Straße 399|57080||1ui|1ga|o
+Holiday Inn Express|h|||Koblenzer Straße 114|57072||231|1n3|o
+Hotel Bürger|h|3||Marienborner Straße 134|57074||24g|1tk|o
+Hotel Gasthof Lange|h|||Gosenbacher Hütte 57|57080||1ye|18n|o
+Hotel Jakob garni|mh|||Tiergartenstraße 61|57072||25p|1p0|o
+Hotel Kümmel|h|||Gutenbergstraße 7|57078||2iu|1is|o
+Hotel Restaurant Schäfer|h|||Rosterstraße 111|57074||219|1o6|o
+Hotel Restaurant Siegboot|h|||Eiserfelder Straße 230|57080||1xl|1im|o
+Hotel Römer|h|||Rijnsburger Straße 4|57078||2fa|1mp|o
+Hotel-Gasthof Meier|mh|||Sankt-Johann-Straße 3|57074||23a|1oa|o
+Naturfreundehaus Eisenwaldhütte|ah|||Am Hamerich 5|57074||1y4|1xp|o
+Pfeffermühle|h|||Frankfurter Straße 261|57074||22o|1w6|o
+Raststätte Siegerland-Ost|mo|||Oberschelder Straße 200|||257|14p|o
+Timberjacks|mo|||Freudenberger Straße 81|57072||269|1kw|o
+Villa Trallala|mh|||Albertus-Magnus-Straße 14|57072||25x|1ro|o
+Zum Alten Bahnhof|mh||||||1wh|1g1|o
+Zum Storch|h||||||1w0|1ba|o
+Appartement touristique (nom non renseigné)|ap||||||2hh|1ic|mo
+Ferienwohnung Altes Dorf|ap||||||1ic|1mc|mo
+Maison d'hôtes (nom non renseigné)|mh|||Eiserntalstraße 237|57080||1ra|1mr|mo

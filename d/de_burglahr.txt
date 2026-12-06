@@ -1,0 +1,6 @@
+@de_burglahr|50.5|7.3|de|Burglahr
+Die Blaue Mühle|h|||Burgstraße 8|57632||wy|1in|o
+Haus Niedermühlen|ah|||Niedermühlen|||186|1dq|o
+Heinrichshof|mh|||Baumgarten 10|57632||ws|1jl|o
+Seminarhaus Op de Hardt|h||||||16i|1kg|o
+Peterslahrer Auenhütte|ch||||||vw|1du|mo

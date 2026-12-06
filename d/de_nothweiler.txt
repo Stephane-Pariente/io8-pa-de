@@ -1,0 +1,5 @@
+@de_nothweiler|48.9|7.6|de|Nothweiler
+Hotel Zur Wegelnburg|h|3|12|Hauptstraße 15|76891||1ax|1jc|o
+Gästehaus Gudrun|mh|||Graf-Zeppelin-Straße 7|76891||1ay|1iu|o
+Pension Christa Müller|mh||||||1af|1iz|o
+Pension Kraft|mh|||Schützenstraße 1|76891||1an|1jm|o

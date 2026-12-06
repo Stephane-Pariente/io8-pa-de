@@ -1,0 +1,11 @@
+@de_garchingbeimunchen|48.1|11.5|de|Garching bei München
+Ibis München Garching|h||105|Daimlerstraße 5|85748||152|109|o
+Ibis Budget München Garching|h|1|85|Daimlerstraße 3|85748||155|10a|o
+Coro|h|||Heideweg 1|85748||15q|13m|o
+Dorint Hotel München/Garching|h|||Parkring 51-53|85748||15o|10q|o
+Hoyacker Hof|h|||Freisinger Landstraße 9a|85748||15v|16b|o
+Jägerhof|h|||Schleißheimer Straße 83|85748||15g|102|o
+König Ludwig II.|h|||Bürgerplatz 3|85748||15k|15z|o
+Marias Inn|h|3||Neufahrner Straße 5|85748||173|16f|o
+Motel One|h|||Daimlerstraße 5a|85748||14y|108|o
+limehome|ap|||Bürgermeister-Amon-Straße 2|85748||15e|16i|mo

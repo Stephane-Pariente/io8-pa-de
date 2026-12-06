@@ -1,0 +1,9 @@
+@de_essing|48.8|11.6|de|Essing
+Gasthof-Pension Ehrl|h||15|Schellnecker Straße 29|93343||z1|1k4|o
+Bierhotel Schneider|h|3|14|Unterer Markt 8|93343||11m|1gg|o
+Landhotel Schneider|h|3|10|Unterer Markt 6|93343||11o|1ge|o
+Pension Holzapfel|mh||8|Marktplatz 5|93343||11x|1g8|o
+Felsenwastlwirt|mh|||Unterer Markt 19|93343||11j|1gm|o
+Gästehaus Regenbogen|mh|||Eisenbrünnerl 7|93343||12i|1fe|o
+Pension Felsenhäusl|mh|||Felsenhäusl 1|93343||13c|1b3|o
+Ritterschänke Burg Randeck|h|||Randeck 9|93343||127|1h3|o

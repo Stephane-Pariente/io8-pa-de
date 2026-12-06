@@ -1,0 +1,3 @@
+@de_pfakofen|0|0|de|Pfakofen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension Grünbeck|pe|||Gartenstraße 26|93101|||||1

@@ -1,0 +1,4 @@
+@de_jacobsdorf|52.2|14.2|de|Jacobsdorf
+Gutshaus Sieversdorf|mh|||Gutshaus Sieversdorf 1|15236||1dk|1bj|o
+Pension an der Orgelwerkstatt|mh|||Alte Petershagener Straße 4|15236||1dn|1bm|o
+Pilgerherberge "Orgelwerkstatt"|ah|||Alte Petershagener Straße 4|15236||1dn|1bm|o

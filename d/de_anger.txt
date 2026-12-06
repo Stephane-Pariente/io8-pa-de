@@ -1,0 +1,8 @@
+@de_anger|47.6|12.7|de|Anger
+Landhotel Prinz|h|4|30|Dorfstraße 5|83454||1f8|1b2|o
+Fürberger Hof|mh|||Dorfstraße 7|83454||1f5|1b1|o
+Haus am See|mh|||Mooshäuslweg 4|83454||1oa|14u|o
+Anneliese Eckhart|ap|||Hochkreuzstraße 13|83454||1ln|15x|mo
+Ferienhaus “Hölbinger Alm”|ch||||||1dz|1a3|mo
+Hainbuchhof|ap|||Höglstraße 38|83454||1j8|1ir|mo
+Reinbrechthof|ap|||Höglstraße 34|83454||1jb|1h3|mo

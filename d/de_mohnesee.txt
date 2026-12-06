@@ -1,0 +1,17 @@
+@de_mohnesee|51.3|7.9|de|Möhnesee
+Bed & Breakfast Büecke|mh||||||1pt|1l7|o
+DJH Jugendherberge Möhnesee|ah|||Südufer 20|59519||1es|1rd|o
+Haus Griese|h|||Seestraße 5|59519||1hs|1qi|o
+Heinrich-Lübke-Haus|h|||Zur Hude 9|59519||1gd|15s|o
+Hotel Haus Delecke|h|||Linkstraße 12|59519||1gj|1c7|o
+JGH Möhnesee|ah||||||1ey|1pf|o
+Jugendherberge Möhnesee Joseph-Joos-Haus|ah||||||1ej|1qm|o
+Pension Schulte|h||||||1m0|1aq|o
+Pension Strandhof Möhnesee|h|||Bahnhofstraße 26|59519||1f4|24n|o
+Schullandheim Aldegrever-Gymnasium|ah|||Aldegreverweg 1|59519||1ep|1qs|o
+Thiele|mh||||||1j6|15r|o
+Torhaus|h|||Arnsberger Straße 4|59519||1bm|1j6|o
+Villa Regina|h|||Am Daiwesweg 1|59519||1iw|1rb|o
+ADAC Ferienwohnungen|ap|||Brückenstraße 20|59519||1gx|1pi|mo
+Erholungspark Wilhelmsruh|ch||||||190|1uo|mo
+Ferienwohnung Schladör|ap|||Am Mühlenberg 1a|59519||1g1|1ie|mo

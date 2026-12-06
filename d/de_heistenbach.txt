@@ -1,0 +1,3 @@
+@de_heistenbach|50.2|7.8|de|Heistenbach
+Appartement touristique (nom non renseigné)|ap|||Rosenstraße 2|||1d6|1h0|mo
+Ferienwohnung Lehmann|ap|||Im Hofgraben 4|65558||1eu|1fa|mo

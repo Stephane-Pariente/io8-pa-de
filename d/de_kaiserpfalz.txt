@@ -1,0 +1,4 @@
+@de_kaiserpfalz|51.1|11.3|de|Kaiserpfalz
+Zur Kaiserpfalz|h||33||||154|18e|o
+Circuswagenhotel|h|||Mönchsweg 1|06642||19o|1hq|o
+Pension & Cafe Am Kloster|h|||Thomas-Müntzer-Straße 55|06642||1a1|1is|o

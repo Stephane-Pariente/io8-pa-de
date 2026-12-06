@@ -1,0 +1,10 @@
+@de_lutow|53.9|13.7|de|Lütow
+Haus Sandra|mh|||Zum Möwenort 12a|17440||us|1cq|o
+Alte Stellmacherei|ch|||Lütower Weg 1|17440||10f|1gc|mo
+Chalet (nom non renseigné)|ch|||Neuendorfer Weg 7|17440||vi|1dw|mo
+Chalet (nom non renseigné)|ch|||Zinnowitzer Straße 6|17440||11e|1gj|mo
+Ferienresort Möwenort|ch|||Zum Möwenort 23|17440||u8|1bs|mo
+Gutshaus Neuendorf|ch|||Dorfstraße 1|17440||10n|1gk|mo
+Hôtel (nom non renseigné)|h|||Neuendorfer Weg 10a|17440||vt|1dl|mo
+Störtebeker-Camp|ch||||||u0|17e|mo
+Zum Neuendorfkrug|ap||||||10u|1gp|mo

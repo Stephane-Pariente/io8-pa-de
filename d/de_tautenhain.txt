@@ -1,0 +1,4 @@
+@de_tautenhain|50.8|11.8|de|Tautenhain
+Hotel "Zur Kanone"|h|3|29|Dorfstraße 3|07639||xy|vw|o
+Ferienwohnung Herzig/Kalecinski|ap|||Neue Straße 1|07639||xo|x3|mo
+Ferienwohnung Riedel|ap|||Ahornweg 21|07639||y7|ux|mo

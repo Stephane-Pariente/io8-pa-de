@@ -1,0 +1,5 @@
+@de_biebertal|50.5|8.4|de|Biebertal
+Freizeitheim|mh||||||13b|19y|o
+Hotel Garni Biebertal|h|||Karlstraße 26a|35444||ve|1mu|o
+Landgasthof zum Dünsberg beim Paul|mh|||Helenenstraße 14|35444||131|1iy|o
+Ferienwohnung Gießen Biebertal|ap|||Am Fortberg 1|35444||vn|1n6|mo

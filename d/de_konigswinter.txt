@@ -1,0 +1,17 @@
+@de_konigswinter|50.5|7.0|de|Königswinter
+Haus Dr. Rizk|h|||Hauptstraße 345|53639||1d8|1h5|o
+Haus Marienhof|h|||Königswinterer Straße 414|||1di|1xz|o
+Haus Neuglück|mh||||||1lo|2i5|o
+Haus Schlesien|h|||Dollendorfer Straße 412|53639||1ik|1s5|o
+Hotel Bergischer Hof|h|||Drachenfelsstraße 33|53639||1cg|1ia|o
+Hotel Krone|h|||Hauptstraße 374|53639||1cq|1hm|o
+Hotel Oelberg garni|h|||Gustav-Freytag-Straße 1|53639||1ld|230|o
+Hotel-Restaurant "Gasthaus Otto"|h|||Steinringer Straße 5|53639||1io|1x1|o
+Ibis Budget|h|2||Gräfenhohner Straße 6|53639||1f2|24e|o
+Im Hagen Margarethenhöhe|h|||Oelbergringweg 45|53639||1en|1zp|o
+JUFA Hotel|h|||Bergstraße 115|53639||1gh|1i0|o
+Maritim Hotel Königswinter|h|||Rheinallee 3|53639||1bm|1i0|o
+Pension Ley|mh||||||1ja|1h0|o
+Steigenberger Grandhotel & Spa Petersberg|h|||Petersberg|53639||1fo|1ln|o
+Villa First im Sophienhof|h|||Löwenburger Straße 1|53639||1cq|1xn|o
+dbb forum siebengebirge|h|||An der Herrenwiese 14|53639||1h6|1u0|o

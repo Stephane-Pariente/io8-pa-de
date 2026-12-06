@@ -1,0 +1,4 @@
+@de_bahlingenamkaiserstuhl|48.0|7.6|de|Bahlingen am Kaiserstuhl
+Landgasthof zum Lamm|h|||Hauptstraße 49|79353||ye|12n|o
+Zum Hecht|h|||Hauptstraße 59|79353||yh|12f|o
+Winzerhof Boos|ap|||Bühlstraße 13|79353||xe|128|mo

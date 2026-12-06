@@ -1,0 +1,4 @@
+@de_kernenimremstal|48.6|9.2|de|Kernen im Remstal
+Hirsch|h||14||||1g3|130|o
+Gästehaus Schlegel|mh|||Tannäckerstraße 13|71394||1hz|13h|o
+Hotel Gasthof Traube|h|||Hauptstraße 35/37|71394||1l3|xo|o

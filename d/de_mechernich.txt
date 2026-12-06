@@ -1,0 +1,15 @@
+@de_mechernich|50.4|6.5|de|Mechernich
+Haus Kronenberg|mh|||Eulenbergweg 11|53894||15h|14k|o
+Hotel Eifeltor|h|||Zur Sommerrodelbahn|53894||1jj|zm|o
+KOMM' IN Hotel|h|||Kölner Straße 108a|53894||1oc|17m|o
+Mongolischer Hof|h|||Mechernicher Straße 27|53894||1en|1c3|o
+Pension Fahl|mh||||||14m|1p1|o
+Pension Piqué|h||||53894||1gj|18r|o
+Stollen|h|||Kölner Straße 58|53894||1n6|15a|o
+Alte Schmiede Holzheim|ch|||Schmiedegasse 2|53894||1ai|1io|mo
+Chalet (nom non renseigné)|ch||||||13w|192|mo
+Ferienhaus Panter|ch|||Ringstraße 4|53894||175|x8|mo
+Ferienwohnung Pütz|ap|||Im Pesch 4|53894||17b|xb|mo
+Kallmuth Cottage|ch|||Quellenstraße 9|53894||17f|xa|mo
+Margarethenhof|ap|||Virnicher Straße 3|53894||1s0|1gl|mo
+Neue Scheune Holzheim|ch|||Weingartskamp|53894||1aj|1iq|mo

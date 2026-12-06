@@ -1,0 +1,5 @@
+@de_grevesmuhlen|53.7|11.0|de|Grevesmühlen
+Hotel am See|h|||Klützer Straße 17a|23936||1at|1eg|o
+Hotel bei der Malzfabrik|h|||Lübecker Straße 20|23936||19c|1d7|o
+Pension Seba|h||||||1a7|1g3|o
+Hôtel (nom non renseigné)|h|||Schweriner Landstraße 6a|23936||17k|1ii|mo

@@ -1,0 +1,5 @@
+@de_rasdorf|50.5|9.7|de|Rasdorf
+Landgasthof Zum Adler|mh||20||||1o7|1j1|o
+Pension Flach|mh||7|Am Wasser 2|36169||1p8|1id|o
+Monteur - und Ferienwohnung Wingenfeld|ap||3|Wiesenfelder Straße 15|36169||1hh|1m6|mo
+Ferienhaus Ritz|ch|||Wiesenfelder Straße 19|36169||1hg|1me|mo

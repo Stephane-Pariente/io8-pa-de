@@ -1,0 +1,22 @@
+@de_weilamrhein|47.4|7.4|de|Weil am Rhein
+B&B Hotel|h||90|Zollstraße 14|79576||1go|1hv|o
+Best Western Hotel Dreiländerbrücke|h|4|80|Hauptstraße 435|79576||1gz|1hm|o
+Axion|h|3|28|Freiburger Straße 46|79576||1mj|1nn|o
+Victoria|h||15|Elsässer Straße 21|79576||1gp|1ih|o
+Pension Lefebvre|mh||8|Eisenbahnstraße 11|79576||1gz|1t5|o
+Fritz Hotel|h|||Steinackerstraße 22|79576||1ik|1j0|o
+Gasthaus zur Krone|h|||Hauptstraße 58|79576||1hl|1tg|o
+Go2bed Hotel|h||||||1h8|1rq|o
+Gästehaus "Chläbi"|mh|||Eisenbahnstraße 9|79576||1h3|1t9|o
+Gästehaus Eridor|mh|||Freiburger Straße 24|79576||1lz|1oi|o
+Hotel & Gasthaus Schwanen|h|||Hauptstraße 121|79576||1hv|1sf|o
+Hotel Adler|h|||Hauptstraße 139|||1hy|1s5|o
+Maximilian|mo|3||Hauptstraße 435|79576||1gz|1hq|o
+Ott's Hotel Leopoldshöhe|h|3||Müllheimer Straße 4|79576||1hr|1me|o
+Ott's Restaurant Leopoldshöhe|h|||Müllheimer Straße 4|79576||1hs|1me|o
+Pension Ziegler|mh|||Hauptstraße 60|79576||1hl|1tj|o
+Pension Zur Rose|mh|||Römerstraße 48|79576||1ir|1r4|o
+Rebstock|mh|||Große Gaß 30|79576||1nl|1oz|o
+carathotel Basel|h|||Alte Straße 58|79576||1jp|1jd|o
+Beletage Weil am Rhein|ap||2|Gustave-Fecht-Straße 6|79576||1is|1pf|mo
+Hôtel (nom non renseigné)|h||||||1hj|1tg|mo

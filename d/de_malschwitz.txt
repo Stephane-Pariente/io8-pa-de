@@ -1,0 +1,30 @@
+@de_malschwitz|51.1|14.3|de|Malschwitz
+Alpaka- und Känguru-Hof Thürmer|mh||3||||196|2nn|o
+Fremdenzimmer|mh|||Guttauer Hauptstraße 11|02694||18b|205|o
+Gasthof Guttau|h|||Guttauer Hauptstraße 11|02694||18a|205|o
+Gasthof Olbasee|h|||Bautzener Straße 21|02694||19p|2ay|o
+Gasthof Zum Eisvogel|mh|||Warthaer Dorfstraße 25|02694||1ca|266|o
+Pension Jokusch|mh|||Zum Wasserturm 8|02694||1db|28x|o
+Waldschulheim Halbendorf|ah|||Am Waldschulheim 1|02694||1j1|1z8|o
+Zur Einkehr|mh|||An der Brücke 6|02694||189|1yl|o
+Apfelscheune|ch|||Zum Mühlteich 3a|02694||ta|23s|mo
+Chalet (nom non renseigné)|ch|||Ringweg 9a|02694||u2|22v|mo
+FeWo und Seminarzentrum Birkenhof|ap|||Pließkowitzer Dorfstraße 3|02694||zp|1l4|mo
+Ferienappartements Landromantik|ch|||Im Rittergut 9|02694||z8|1du|mo
+Ferienhaus Oberlausitz|ch|||Schulstraße 6|02694||18k|20d|mo
+Ferienhof Olbasee|ap|||Am Olbastrand 6|02694||1ci|2b7|mo
+Ferienwohnung Am Kirschbaum|ap|||Dorfplatz 14|02694||12h|1pd|mo
+Ferienwohnung Am Wasserturm|ap|||Am Wasserturm 1|02694||yt|29e|mo
+Ferienwohnung Kieschnick|ap|||Zur Sandgrube 3|02694||19t|2cs|mo
+Ferienwohnung Kranz|ap|||Guttauer Hauptstraße 42|02694||17r|21o|mo
+Ferienwohnung König|ap|||Am Staudamm 4|02694||xy|1ci|mo
+Ferienwohnung Lusatia|ap|||Lusatia 1|02694||1a7|2g7|mo
+Ferienwohnung Schneider|ap|||Guttauer Hauptstraße 15|02694||188|20b|mo
+Ferienwohnung Stecher|ap|||Wiesenweg 2|02694||1co|27b|mo
+Ferienwohnung Waldidylle|ap|||Weigersdorfer Straße 5|02694||14j|2f7|mo
+Ferienwohnung Winter|ap|||Dorfplatz 16|02694||12n|1pb|mo
+Ferienwohnung Zur Rieseneiche|ap|||Jeschützer Straße 7|02694||zv|1cs|mo
+Ferienwohnung am Olbasee|ap|||Warthaer Dorfstraße 19|02694||1cc|26n|mo
+Ferienwohnung-Lisbeth.de|ap|||Lindenweg 16a|02694||z9|1kr|mo
+Ferienwohnungen Kadner|ap|||Zur Sandgrube 5|02694||19s|2cz|mo
+Ferienwohnungen „Alte Baggerschmiede“|ap|||Olbaweg 1|02694||1ax|2at|mo

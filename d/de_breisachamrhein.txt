@@ -1,0 +1,23 @@
+@de_breisachamrhein|47.8|7.4|de|Breisach am Rhein
+Gasthof Löwen|h|3|18|Bundesstraße 17|79206||1db|213|o
+Schlüssel|h||9|Neutorstraße 17|79206||1rh|1f5|o
+Breisacher Hof Garni|h|||Neutorplatz 16|79206||1qx|1fz|o
+Elsässer Hof|h|||Gutgesellentorplatz 6|79206||1rm|1eo|o
+Gästehaus Schillinger|mh|||Harelungenweg 3|79206||1qv|1g1|o
+Haus Ulmann|mh||||||1t3|1cf|o
+Hotel Bayrischer Hof|h|||Neutorstraße 25|79206||1rg|1fa|o
+Hotel Landgasthof Zum Adler|h|||Hochstetter Straße 11|||1ou|1m0|o
+Hotel Mama|mh|||Münsterbergstraße 22|79206||1rl|1e6|o
+Hotel Stadt Breisach|h|||Münsterbergstraße 23|79206||1rs|1dm|o
+Hunn|mh|||Rheintorstraße 45|79206||1sr|1co|o
+Jugendherberge Breisach|ah|||Rheinuferstraße 12|79206||1pc|1fx|o
+Kaiserstühler Hof|h|||Richard-Müller-Straße 2|79206||1rl|1es|o
+Kapuzinergarten|h|||Kapuzinergasse 26|79206||1sj|1dk|o
+Radlernest|mh||||||1rx|1fa|o
+Schiff|h|||Marktplatz 2|79206||1rf|1er|o
+Schloßberg|mh||||||1sk|1df|o
+Thoma|mh|||Richard-Müller-Straße 11a|79206||1rl|1fk|o
+Zum Hofgarten|h||||||1rj|1er|o
+Breisach City-Appartements|ap|||Richard-Müller-Straße 3c|79206||1rl|1f7|mo
+Caleo Guesthouse|ap|||Rheinuferstraße 10|79206||1pr|1fc|mo
+Ferienhaus Familie Kriha|ap|||Bundesstraße 25|79206||1df|20y|mo

@@ -1,0 +1,4 @@
+@de_altschonau|48.8|13.3|de|Altschönau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Landhotel Moorhof|h|||Schönauer Straße 42|94556||tq|16n|o
+Pension Wiesengrund|pe|||Tempelweg 2|94556|||||1

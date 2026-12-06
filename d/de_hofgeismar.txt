@@ -1,0 +1,13 @@
+@de_hofgeismar|51.3|9.2|de|Hofgeismar
+Hans im Glück|h|||Vor dem Schöneberger Tor 12|34369||1j6|1en|o
+Landheim Pfadfinderbund "Großer Jäger"|ah|||Niedermeiser Landstraße 36|34369||1fb|1bc|o
+Viktorosa|h|||Erlenweg 2|34369||1jl|1go|o
+Zum Alten Brauhaus|h|||Marktstraße 12|34369||1i6|1dy|o
+Zum Stern|h|||Hauptstraße 46|34369||1vu|1lw|o
+Alte Papiermühle|ch|||Papiermühle 1|34369||1jk|1nu|mo
+Appartement touristique (nom non renseigné)|ap|||Große Pfarrgasse 6|34369||1io|1di|mo
+Ferien-/ Monteurswohnung|ap|||Dorfstraße 19|||1gp|102|mo
+Ferienwohnung Morell|ap|||Bremer Straße 29|34369||1ob|1om|mo
+Ferienwohnung Schauer|ap|||Hermann-Löns-Straße 13|34369||1nc|1pj|mo
+Soodehof Eins|ap|||Soodehöfe 3|34369||1g9|246|mo
+Zum Jean Bonnet|ap|||Hugenottenstraße 6|34369||19p|1bp|mo

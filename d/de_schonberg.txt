@@ -1,0 +1,30 @@
+@de_schonberg|48.7|10.8|de|Schönberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Familotel Schreinerhof|h|4|67|Schreinerhof 1|94513||12g|joc|o
+Hotel Antoniushof|h|3|51|Unterer Marktplatz 12|94513||12e|jlj|o
+Pension Köthel|mh||5|Hauptstraße 61|08393||gt0|cz3|o
+Haus am Kadernberg|mh||||||13h|jje|o
+Haus am Wiesenhang|pe|||Weberreuth 6|94513|||||1
+Kinderparadies + Bio-Bauernhof|pe|||Habernberg 1|94513|||||1
+Landhaus zur Ohe|h|3||Maukenreuth 1|94513||yc|jm8|o
+Landhaus zur Ohe GmbH|h|||Maukenreuth 1|94513|||||1
+Pension Hoisl|pe|||Rammelsberger Str. 22|94513||12h|jgz||1
+Pension Meindl|mh|||Annaplatz 30|94513||116|jj4|o
+Pension Paetau|h|||Am Markt 14|||13pc|110|o
+Pension Schultz|mh||||||13z|jlm|o
+Pension Schwammerl|mh||||||14b|jjk|o
+Pension am Wiesenhang|mh|||Weberreuth 2|94513||1ai|jiw|o
+Schreinerhof|h|||Schreinerhof 1|94513|||||1
+Kinderparadies Höcker|ap||10|Habernberg 1|94513||1c7|jie|mo
+Camping im Kinderparadies Höcker|cp|||Habernberg 1|94513||||m|1
+FeWo Degner|ap||||||141|jlv|mo
+Ferienwohnung Familie Eder|ap|||Xaver-Loibl-Straße 23|94513||||m|1
+Ferienwohnung Frisch|ap|||Pfarrgasse 11|94513||||m|1
+Ferienwohnung Gmiatliche Auszeit|ap|||Buchenweg 1|94513||||m|1
+Ferienwohnung Kuss|ap|||Waldstraße 5|94513||||m|1
+Ferienwohnung Schreib|ap|||Kasberg 4|94513||||m|1
+Ferienwohnung im alten Feuerwehrhaus|ap|||Kirchberg 70|94513||||m|1
+Ferienwohnungen Fam.Grill|ap|||Bonhoeffer Straße 1|94513||||m|1
+Ferienwohnungen Weitblick|ch|||Bonhoefferstraße|94513||13r|jgr|mo
+Malzower Reethuus Ferienwohnungen|ap|||Malzower Maurinetal 4|23923||13xn|1a1|mo
+Maurinenhof Mozar|ap||||||13vb|1a2|mo

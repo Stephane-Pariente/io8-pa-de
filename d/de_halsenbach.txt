@@ -1,0 +1,4 @@
+@de_halsenbach|50.0|7.4|de|Halsenbach
+Feinheit Hotel & Restaurant|h||15|Auf der Katz 6|56283||1e0|1az|o
+Alter Posthof|h||||||1d5|1af|o
+Ferienwohnung Scherf|ap|5|||||1c3|16h|mo

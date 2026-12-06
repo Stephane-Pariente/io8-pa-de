@@ -1,0 +1,4 @@
+@de_marienmunster|51.7|9.0|de|Marienmünster
+Germanenhof|h|||Heideweg 26|37696||tl|1fo|o
+Pension Ridder|h|3||Brinkstraße 9|37696||16p|1vg|o
+Ferienpark Am Hungerberg|ch||||||zb|1rn|mo

@@ -1,0 +1,4 @@
+@de_essel|52.6|9.5|de|Essel
+Hotel Heide Kröpke|h||60|Esseler Damm 1|29690||10v|1i7|o
+Idylla|ch||||||10p|1iv|mo
+Moorkate|ch||||||10p|1ir|mo

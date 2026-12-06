@@ -1,0 +1,11 @@
+@de_badliebenstein|50.7|10.2|de|Bad Liebenstein
+Felsenkeller|mh|||Herzog-Georg-Straße 43|36448||vk|184|o
+Fröbelhof|h|3|||||uy|16p|o
+Haus Walburga|mh|||Profischer Straße 16|36448||ye|10c|o
+Hotel Herzog Georg|h|4||Herzog-Georg-Straße 36|36448||vz|16m|o
+Hotel Kapelle|h|||Wiserweg 3|36448||wk|16k|o
+Kulturhotel Kaiserhof|h|4||Esplanade 9|36448||vs|180|o
+Pension Lea|mh|||Rohstraße 15|36448||wm|14z|o
+Pension und Café Olga|h|||Esplanade 3|36448||wa|171|o
+Villa 39|mh|||Herzog-Georg-Straße 39|36448||vs|17n|o
+Villa Rossek|mh||||||wp|167|o

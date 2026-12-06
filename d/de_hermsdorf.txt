@@ -1,0 +1,26 @@
+@de_hermsdorf|50.6|11.7|de|Hermsdorf
+Altes Zollhaus|h|4|41|Altenberger Straße 7|01776||11p|f3a|o
+SWF Sporthotel-Restaurant|h||34|Bahnhofstraße 7|01776||10r|f5c|o
+Pension & Gaststätte Bierkeller|mh||6|Hauptstraße 15|01776||19r|evi|o
+Gasthaus Neumann|mh|||Hauptstraße 47|01776||17n|ewy|o
+Haus Hilde|mh|||Bergstraße 30|07629||2aj|18q|o
+Kammbaude|mh|4||Altenberger Straße 13|01776||11r|f3z|o
+Landhotel Wettin|h|3||Altenberger Straße 24|01776||11l|f4q|o
+Pension Löwe|mh|||Seydner Berg 19|01776||1a7|f4z|o
+Zum Schwarzen Bär|h|||Alte Regensburger Straße 2|07629||29z|18b|o
+Blockhaus Seyde|ch||5|Rosentalstraße 62a|01776||197|f22|mo
+Alte Tischlerei|ap||||||1a9|eu5|mo
+Appartement touristique (nom non renseigné)|ap|||Gimmlitztalweg 3|01776||17j|ess|mo
+Appartement touristique (nom non renseigné)|ap|||Frauensteiner Straße 6|01776||1bs|es2|mo
+Berghaus25|ch|||Bergstraße 25|01776||15m|ez1|mo
+Bretschneider|ap|||Waldeck 3|01776||1c2|eqa|mo
+Ferienwohnung Ralph Preussler|ap|||Hauptstraße 8a|01776||1a5|euz|mo
+Ferienwohnung im Wiesenblick|ap|||Altenberger Straße 20|01776||11o|f4b|mo
+Fewo Brix|ap|||Hauptstraße 44|01776||17p|ewv|mo
+Fewo Nikulski|ap|||Bergstraße 31|01776||15b|eyz|mo
+Haus Hellmann|ap|||Bergstraße 21|01776||15r|eym|mo
+Haus Waldeck|ch|4||Altenberger Straße 21|01776||11i|f49|mo
+Meusel Häusel|ch|3||Altenberger Straße 15|01776||11o|f44|mo
+Oleschinsky|ap|||Altenberger Straße 10a|01776||11m|f3u|mo
+Schneestern Neuhermsdorf|ch|||Altenberger Straße 11|01776||11q|f3t|mo
+Urselhof|ap|||Bergstraße 32|01776||154|ezc|mo

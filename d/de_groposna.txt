@@ -1,0 +1,14 @@
+@de_groposna|51.1|12.3|de|Großpösna
+Ferienresort Lagovida|h|||Hafenstraße 1|04463||z6|15l|o
+Pension LPG-Hof|h|||LPG-Hof 3|04463||14j|1ce|o
+Chalet (nom non renseigné)|ch|||Grunaer Bogen 1,3,5,7|04463||yw|162|mo
+Chalet (nom non renseigné)|ch|||Grunaer Bogen 41,43,45|04463||yh|168|mo
+Ferienwohnung Muckern|ap||||||wd|19z|mo
+Hafenhaus 10, 12|ch|||Hafenblick 10,12|04463||yy|154|mo
+Hafenhaus 14, 16|ch|||Hafenblick 14,16|04463||yx|152|mo
+Hafenhaus 18, 20|ch|||Hafenblick 18,20|04463||yx|150|mo
+Hafenhaus 2,4|ch|||Hafenblick 2,4|04463||yz|158|mo
+Hafenhaus 22, 24|ch|||Hafenblick 22,24|04463||yw|14y|mo
+Hafenhaus 26,28|ch|||Hafenblick 26,28|04463||yw|14w|mo
+Hafenhaus 6,8|ch|||Hafenblick 6,8|04463||yy|156|mo
+Seydel|ap||||||w1|19k|mo

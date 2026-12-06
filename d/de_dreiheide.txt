@@ -1,0 +1,6 @@
+@de_dreiheide|51.4|12.7|de|Dreiheide
+Pension Kristen|mh|||Denkmalsweg 17|04860||1bi|1n7|o
+Pension Spelunke|mh|||Mühlenweg 33|04860||1b9|1mq|o
+Pensionsgasthof Heideschlößchen|mh|||Thomas-Müntzer-Straße 1|04860||1ah|15i|o
+Ferienwohnung Niejaki|ch|||Breite Stücken 8|04860||19z|1h3|mo
+Wildhoiz Sachsen|ch|||Gräfendorfer Straße 1|04860||19c|174|mo

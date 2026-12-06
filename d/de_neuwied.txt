@@ -1,0 +1,22 @@
+@de_neuwied|50.3|7.3|de|Neuwied
+City Hotel Neuwied|h||||||101|197|o
+Drei Schweizer Hotel|h|||Schloßstraße 40|56564||103|18b|o
+Euro-Hotel|h|3||Werner-Egk-Straße 2|56566||10k|1w8|o
+Hotel Restaurant Germania|h||||||104|1cb|o
+Imota|h|||Wilhelm-Leuschner-Straße 12|56564||10i|1ak|o
+La Dolce Vita Pension|mh||||||w3|1os|o
+Lindenhof|h|||Sayner Straße 34|56566||145|1xf|o
+Pension Blümchen|mh||||||ze|18n|o
+Pension am Goldberg|mh|||Am Goldberg 8|56567||1ev|1bv|o
+Residenz Schloß Enger (Unterkunft Landesmusikschule)|mh|||Alte Schloßstraße 2|56566||y8|1vu|o
+Schloss Schenke|h|||Alte Schloßstraße 5|56566||y9|1vo|o
+Stadthotel Garni|h||||||yy|17q|o
+Tagungsvilla Weisser Berg|h|4||Weißer Berg 5|56567||17u|1bl|o
+Zum Annemie|h|||Sandgasse 3|56566||18t|1oz|o
+Zum Schwanenteich|h|||Zum Aubachtal 99|56566||1ef|1n4|o
+Zur Römerbrücke|h|||Alte Schloßstraße 27|56566||yj|1vt|o
+food hotel Neuwied|h|||Langendorfer Straße 155|56564||z5|199|o
+Ferienwohnung Gut Wollendorf|ap|||Gebranntehof 1|56567||1am|v5|mo
+Ferienwohnungen Roswitha|ap||||||yk|1w4|mo
+Gasthaus Engerser Hof|ap|||Bendorfer Straße 94|56566||yk|1w6|mo
+Hôtel (nom non renseigné)|h|||Langendorfer Straße 157|56564||z4|19d|mo

@@ -1,0 +1,18 @@
+@de_hauzenberg|47.5|10.4|de|Hauzenberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Der Seehof|h||||||8yi|ozc|o
+Ferienhof Hirsch|pe|||Angerstr. 20|94051||1cm|176||1
+Hotel Sonnenalm|h|||Geiersberg 8|94051||92v|p68|o
+Landhotel Hauzenberger Hof|h|3||Penzenstadl 31|94051||903|p8q|o
+Natur-Hotel Gidibauer-Hof|h|||Grub 7|94051||8tx|ove|o
+Wellness Ressort Romantika|h|||Penzenstadl 41|94051||8zu|p85|o
+Haus am Wald|ap||4|Geiersberg 10|94051||94d|p7j|mo
+Am Sonnenhang|ap|||Steinäcker 27|94051||90c|p20|mo
+Bauernhof Hipp|ap||||||1dc|1ay|mo
+Ferienbauernhof Kimminger|ch||||||8lr|ord|mo
+Feriendorf Adalbert Stifter|ch|||Am Waldeck 1-10|94051||90y|p07|mo
+Ferienwohnung Hartmann|ap||||||1gb|116|mo
+Ferienwohnung Mooser|ap|||Ringstraße 21|94051||8ts|oye|mo
+Haus Ingrid|ch|||Geiersberg 10|94051||94b|p7r|mo
+Michelerhof|ap||||||1ga|11j|mo
+Waldhof|ap||||||1fg|11m|mo

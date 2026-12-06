@@ -1,0 +1,3 @@
+@de_dipperzotkohlgrund|0|0|de|Dipperz OT Kohlgrund
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+LindenGut Biohotel & Bio Herberge|x|||Kohlgrunder Weg 1|36160|||||1

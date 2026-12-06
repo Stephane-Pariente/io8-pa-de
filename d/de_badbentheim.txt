@@ -1,0 +1,18 @@
+@de_badbentheim|52.1|6.9|de|Bad Bentheim
+Villa Eltins|mh||4||||1ig|1r5|o
+Altes Wasserwerk|mh|||Möllenkamp 2|48455||1j9|216|o
+Bentheimer Hof|h|3|||48455||1mi|20c|o
+Berkemeyer|h|2||Gildehauser Straße 18|48455||1k2|1x7|o
+DJH Jugendherberge Bad Bentheim|ah|||Am Wasserturm 34|48455||1k4|21z|o
+Hennekens Hof|mh||||||1ju|1y7|o
+Hotel Am Berghang|h|||Am Kathagen 68|48455||1k1|23t|o
+Hotel Diana|h|||An der Diana 15|48455||1ln|1zz|o
+Hotel Grossfeld|h|||Schloßstraße 6|48455||1k0|205|o
+Hotel Ristorante Tonino|h|||Gildehauser Straße 27|48455||1k5|1ws|o
+Kurhaus-Hotel|h||||||1oc|21e|o
+Landhotel Waldseiter Hof|h|4|||||1pp|1m5|o
+Niedersächsischer Hof|h||||||1i0|1hm|o
+dS Hotel Bad Bentheim|h||||||1jo|21x|o
+Chalet (nom non renseigné)|ch||||||1uo|186|mo
+Höötmann & Luksherm|ap||||||1im|1j1|mo
+Jenny's v Klop House|ap||||||1jc|1zb|mo

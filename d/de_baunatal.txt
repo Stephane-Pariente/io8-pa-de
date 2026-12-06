@@ -1,0 +1,14 @@
+@de_baunatal|51.1|9.2|de|Baunatal
+GenoHotel|h|3|153|Schulze-Delitzsch-Straße 2|34225||17j|1i6|o
+Hotel Stadt Baunatal|h||56|Wilhelmshöher Straße 5|34225||18u|1j7|o
+Baunataler Hof|h||18|Altenritter Straße 8-10|34225||17z|1oh|o
+Gasthof Ludwig|mh||17|Großenritter Straße 22|34225||zr|1ol|o
+Gästehaus Siegerland|mh||8|Aueweg 2|34225||17p|1oz|o
+Pension Jutta|mh||7|Altenritter Straße 23|34225||17z|1nh|o
+Gaststätte Wicke|mh|||Guntershäuser Straße 13|34225||17e|1yc|o
+Hotel Ambassador International|h|||Friedrich-Ebert-Allee 1|34225||16y|1mu|o
+Landgasthaus Hotel Bonn|h|3||Guntershäuser Straße 4-6|34225||17n|1y5|o
+Scirocco Hotel & Service|h|3||Kirchbaunaer Straße 1|34225||178|1oc|o
+Pension Baunaeck|ap||3|An der Kirche 14|34225||13z|1q7|mo
+Borg, Cassel, Åmål|ap|||Am Berge 3|34225||140|1qv|mo
+Umeå & Skurup|ap|||Am Berge 6|34225||13x|1qy|mo

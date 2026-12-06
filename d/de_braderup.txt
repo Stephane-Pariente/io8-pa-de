@@ -1,0 +1,6 @@
+@de_braderup|54.7|8.8|de|Braderup
+Campingfass|ch||||||14y|12l|mo
+Haus "Bi uns"|ch|||Ochsenweg 3|25923||14y|12n|mo
+Haus "Land-Liebe"|ch|||Ochsenweg 3|25923||150|12x|mo
+Haus "Maria"|ch|||Ochsenweg 3|25923||14v|12o|mo
+Haus "Stella|ch|||Ochsenweg 3|25923||14w|12s|mo

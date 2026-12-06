@@ -1,0 +1,14 @@
+@de_moers|51.3|6.5|de|Moers
+Hotel Schwarzer Adler|h||38|Düsseldorfer Straße 309|47447||xr|171|o
+Hotel Garni|h||20|Vinzenzstraße 7|47441||15v|12u|o
+Hotel Seerose|h||10|Waldstraße 130|47447||10f|163|o
+Am Kamin|h|||Xantener Straße 11|47441||15b|12l|o
+Asberger Hof|mo|||Asberger Straße 199|47441||12a|18f|o
+Hotel Jeong|h|||Westerbruchstraße 27|47443||17s|17i|o
+Hotel Moers van der Valk|mo|||Krefelder Straße 169|47447||134|ux|o
+Hotel Omega|h|||Rheinberger Straße 497|47445||1km|y1|o
+Kleiner Reichstag|h|||Uerdinger Straße 64|47441||14v|118|o
+Moerser Hof|h|||Römerstraße 464|47441||146|18n|o
+Zur Linde|h|||An der Linde 2|47445||1gd|u6|o
+easy & cosy-Hotel|h|||Rheinberger Straße 93a|47441||187|106|o
+Naturfreundehaus Moers »Wolfgang-Moos-Haus«|ch|||Südstraße 30|47441||12f|139|mo

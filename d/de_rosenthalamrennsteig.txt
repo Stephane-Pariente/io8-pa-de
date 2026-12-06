@@ -1,0 +1,8 @@
+@de_rosenthalamrennsteig|50.3|11.4|de|Rosenthal am Rennsteig
+Cafe und Pension "Am Rennsteig"|mh|||Am Rennsteig 3|07366||s2|2ad|o
+Gasthof Blankenberg|h|||Schloßberg 9|07366||sg|2fd|o
+Gasthof Rüdiger|mh|||Sparnberger Straße 4a|07366||vg|2my|o
+Pension Hartenstein|mh|||Bayrische Straße 53|07366||121|1j3|o
+Zum Alten Schulmeister|mh|||Schulmeisterstraße 8|07366||wz|25x|o
+Straubels Gästepension|ap||1|Schulstraße 13|07366||s7|2a3|mo
+Ferienwohnung Aumühle|ap|||Sparnberger Straße 13|07366||va|2oc|mo

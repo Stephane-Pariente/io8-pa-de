@@ -1,0 +1,24 @@
+@de_villingenschwenningen|47.9|8.2|de|Villingen-Schwenningen
+Holiday Inn Villingen-Schwenningen|h|4|167|Klinikstraße 3/1|78052||198|2bg|o
+B&B Hotel|h||103|Oberdorfstraße 42|78054||19b|2iz|o
+Central-Hotel|h|4|60|Alte Herdstraße 12|78054||197|2lr|o
+Schlenker's Hotel Ochsen|h||30|Bürkstraße 59|78054||19n|2ja|o
+City Apartments|h|||Pforzheimer Platz 3|78048||1a5|20e|o
+Diegner|h|||Vöhrenbacher Straße 9/1|78050||17u|1yr|o
+Dormero Hotel|h|4||Rietstraße 27-31|78050||18a|1zf|o
+Garland|h|||Farnweg 10|78048||1bz|1sh|o
+Hotel Allee|h|||Alleenstraße 28/2|||187|2j1|o
+Hotel Brigach|h|||Brigachstraße 8|78048||17u|219|o
+Hotel Bären|h|3||Bärengasse 2|78050||18f|20j|o
+Hotel Romäus|h|||Warenburgstraße 4|78050||171|209|o
+Hotel Royal|h|2||August-Reitz-Straße 27|78054||18m|2kf|o
+Hotel am Kurpark|h|||Oberförster-Ganter-Straße 9|78048||1br|1t5|o
+Hotel im Klosterring|h|||Klosterring 3|78050||18j|20y|o
+Landgasthof Ritter|mh|||Glaserstraße 2|||yx|1bt|o
+Pension im Neubrunnenring|mh|||Neubrunnenring 1|78052||11w|1n7|o
+Romantik Hotel Rindenmühle|h|||Am Kneippbad 9|78052||1am|1tk|o
+Sombea|h|4||Reutestraße 127-129|78056||174|2lg|o
+Villa8|h||||||17h|21o|o
+Appartement touristique (nom non renseigné)|ap||||||190|2ih|mo
+CVJM-Heim "Hüttle"|ch|||Weilersbacher Straße 155|78054||1dr|2hb|mo
+Schwenningen|ap||||||1ao|2l6|mo

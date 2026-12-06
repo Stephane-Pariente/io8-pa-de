@@ -1,0 +1,7 @@
+@de_nordstemmen|52.0|9.6|de|Nordstemmen
+Burgstemmer Hof|mh||12|Sackstraße 6|31171||13i|1ch|o
+Gasthof Deutsches Haus|h|||Hauptstraße 114|31171||1a6|1gq|o
+Hotel Landhaus Adensen|h|||Am Pfarrkamp 13a|31171||1dk|ze|o
+Hotel Zur Tenne|h||||||188|1dy|o
+Landhaus Akazienhof|h|||Akazienstraße 7|31171||18f|1tr|o
+Nobiskrug|h|||Stöckumer Straße 1|31171||183|1wh|o

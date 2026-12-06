@@ -1,0 +1,6 @@
+@de_wassertrudingen|48.9|10.4|de|Wassertrüdingen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Die Ente von Wassertrüdingen|h|||Dinkelsbühler Straße 1|91717||135|1ip|o
+Radlhotel|h||||||12v|1iz|o
+Zum Ochsen|mh|||Marktstraße 7|91717||12z|1ix|o
+Camping- und Zeltplatz Knausenberger|cp|||Oberaumühle|91717||||m|1

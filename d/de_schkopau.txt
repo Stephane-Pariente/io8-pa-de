@@ -1,0 +1,8 @@
+@de_schkopau|51.2|11.8|de|Schkopau
+Gasthof "Bad"|mh|||Elstergasse 4a|06258||1lq|1qu|o
+Gästehaus "Hotel Garni"|mh|||Dörstewitzer Straße 4|06258||1hy|1do|o
+Pension Lindenhof|mh|||Hauptstraße 2|06258||1j9|1xn|o
+Pension Schneller|mh|||Kirchwinkel 5|06258||1im|1xl|o
+Schlosshotel Schkopau|h|4||Am Schloß|06258||1hp|1fc|o
+Zimmervermietung|mh||||||1hj|2ej|o
+Ferienwohnung Kormann|ap|||Hauptstraße 49|06258||1i9|20t|mo

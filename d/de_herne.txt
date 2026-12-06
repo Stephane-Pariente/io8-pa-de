@@ -1,0 +1,13 @@
+@de_herne|51.4|7.0|de|Herne
+Annette Ohlsen|h|||Sedanstraße 3|44629||143|1lj|o
+B&B Hotel|h|||Regenkamp 14|44625||10l|1mz|o
+Herne City Lodge|h||||||12g|1rl|o
+Hotel Jägerhof|h|||Vinckestraße 1|44623||13r|1ph|o
+Hotel Sicking|h|||Bahnhofstraße 26|44623||12k|1qf|o
+Mein kleines Hotel|h|||Paulstraße 61|44653||12k|146|o
+Meistertrunk|h|||Eickeler Markt 19|44651||vv|1di|o
+Parkhotel|h||||||143|1u2|o
+Pension Sendis|h|||Grenzweg 63|44623||11z|1lr|o
+RuhrstadtARENA Hotel|h|||Sodinger Straße 561a|44628||182|207|o
+Zur Post|h|||Poststraße 9|44629||12w|1oq|o
+Hôtel (nom non renseigné)|h|||Bahnhofstraße 160|44629||157|1ny|mo

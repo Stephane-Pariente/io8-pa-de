@@ -1,0 +1,63 @@
+@de_furthimwald|49.1|12.6|de|Furth im Wald
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension Eichertstüberl|pe||6|Eichertweg 36c|93437||1o5|1q3|o
+Beim Hansodl|h||||||1n5|1q1|o
+Ferienhaus Kolmer|h||||||1oa|1st|o
+Gasthof Postgarten|pe|||Postgartenweg 4|93437||1m1|1uz||1
+Gäsethaus Kellner|h||||||1o2|27d|o
+Gästehaus Hohenbogenblick|h||||||1ou|266|o
+Gästehaus Lindner|h||||||1jj|1dr|o
+Haus Drachensee|h||||||1nn|29t|o
+Hotel Gasthof Mühlberger|h||||||1ln|1vh|o
+Hotel Habersaign|h|||Haberseigen 1|93437|||||1
+Hotel-Gasthof Am Steinbruchsee|pe|||Steinbruchweg 10|93437|||||1
+Hotel-Gasthof-Cafe Mühlberger|h|||Lorenz-Zierl-Straße 8|93437|||||1
+Hotel-Gasthof-Fellner|h|||Glaserstraße 8|93437||1ml|1tm||1
+Hotel/Gasthof Steinbruchsee|h|||Steinbruchweg 10|93437||1d8|21m|o
+Jugendherberge Furth im Wald|ah|||Daberger Str. 50|93437||1mg|20m||1
+Landhotel Waldesruh|h|||Kühberg 14|93437|||||1
+Pension Zur Rast|pe|||Grub 2|93437||1g0|1v9||1
+Sportgaststätte Bayerwald|h||||||1rf|296|o
+Manfred Rackl|ap||5|Oberrappendorf 45|93437||1g4|23c|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1li|1yu|mo
+Bergbauer Hildegard|ap|||Lerchenstraße 35|93437||||m|1
+Blasihäusl am Voithenberg mit Zeltplatz|cp|||Voithenberg 9|93437||||m|1
+Campingplatz Einberg|cp|||Daberger Straße 33|93437||1mq|1zy|m|1
+Ferienhaus "NaturKraftEnergie"|ap|||Sengenbühl 13|93437||||m|1
+Ferienhaus Baumann|ap|||Waldschmidtstraße 25|93437||15k|3fo|m|1
+Ferienhaus am Eichert|ap|||Eichertweg 26a|93437||||m|1
+Ferienhaus an der Stadtmauer|ap|||Grabenstraße 13|93437||||m|1
+Ferienhof Feiner|ap|||Gschwand 17|93437||1mx|17v|m|1
+Ferienwohnung Baumann Alois|ap|||Daberg 46a|93437||||m|1
+Ferienwohnung Bergbauer|ap||||||1m2|20a|mo
+Ferienwohnung Bethke|ap|||Blumenstraße 4|93437||1i1|1im|m|1
+Ferienwohnung Familie Augustin|ap|||Glaserstraße 73|93437||||m|1
+Ferienwohnung Felix|ap|||Lerchenstraße 28|93437||||m|1
+Ferienwohnung Fischer|ap||||||1g4|1zy|mo
+Ferienwohnung Hans Gerhard|ap||||||1bx|22a|mo
+Ferienwohnung Jelinek Alfred|ap||||||1pp|27o|mo
+Ferienwohnung Kraus|ap||||||1mv|229|mo
+Ferienwohnung Krebs|ap||||||1kx|1zv|mo
+Ferienwohnung Kreuzer Lydia|ap|||Kreuzäckerweg 3|93437||1hs|1hy|m|1
+Ferienwohnung Macht|ap|||Daberger Str. 19|93437||||m|1
+Ferienwohnung Maier|ap||||||1g1|23o|mo
+Ferienwohnung Masuhr|ap||||||1o9|1sm|mo
+Ferienwohnung Nagler|ap||||||1fu|22l|mo
+Ferienwohnung Reimer|ap|||Dorfgasse 7|93437||||m|1
+Ferienwohnung Spitzenberger|ap|||Tradtstraße 20|93437||||m|1
+Ferienwohnung Zur Ochsenweid|ap|||Daberg 46 b|93437||||m|1
+Ferienwohnung am Schloßbrunnen|ap|||Schloßplatz 3|93437||||m|1
+Ferienwohnung unterm Äpflet|ap|||Eschenweg 12|93437||||m|1
+Ferienwohnungen "Beim Müllner"|ap||||||1bg|215|mo
+Ferienwohnungen Altmann|ap||||||1g2|208|mo
+Ferienwohnungen Anna Altmann|ap|||Unterrappendorf 11|93437||||m|1
+Ferienwohnungen Ertl|ap||||||1m1|19r|mo
+Ferienwohnungen Grub|ap|||Grub 4|93437||||m|1
+Gästehaus Brunner|ap|||Eichertweg 26b|93437||||m|1
+Gästehaus Göttlinger|x|||Wasserstraße 24|93437||1ls|1wq|m|1
+Gästehaus Plötz - Schafberg|x|||Schafberg 24|93437||||m|1
+Gästehaus Seidl|x|||Adlerweg 28|93437||||m|1
+Hotel - Pension Waldesruh|cp|||Kühberg 14|93437||||m|1
+Kolmer Klaus|ap|||Äpflet 38|93437||||m|1
+Kraus Christine|ap|||Seuchau 1a|93437||||m|1
+Lindner Anneliese|x|||Kühberg 11|93437||||m|1

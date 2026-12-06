@@ -1,0 +1,20 @@
+@de_geratal|50.6|10.6|de|Geratal
+Ferienpark "Steintal Geraberg"|mh|||Steintal 1|99331||te|1pq|o
+Gasthof Am Gisselgrund|h|3|||||17t|1hf|o
+Gasthof und Pension Zur Erholung|mh|||Crawinkeler Straße 3|99330||1iz|1xi|o
+Jugendherberge Gräfenroda|ah|||Waldstraße 134|99330||10w|1gx|o
+Pension, Biker- und Sportlerherberge "Alte Lache"|mh|||Alte Lache 1|99330||137|1lg|o
+Schullandheim|ah|||Jüchnitz 1a|99331||s4|1od|o
+Waldhof|h||||||18f|1d6|o
+Zur Wegscheide|mh||||||131|12j|o
+Chalet (nom non renseigné)|ch||||||t9|1pv|mo
+Ferienhaus Krüger|ch|||Siedlung 17|99330||14s|1je|mo
+Ferienhaus Lütsche|ch|||Am Stausee 1|99330||122|1a1|mo
+Ferienhaus Saft|ch||||||um|1po|mo
+Ferienhaus Stojentin|ch|||Arnstädter Straße 49|99331||xo|1xf|mo
+Ferienwohnung Kathrin Lortsch|ap|||Waldstraße 77|99330||13f|1k7|mo
+Ferienwohnung Marion Köllmer|ap|||Waldstraße 132 A|99330||11u|1ib|mo
+Ferienwohnung Schneider|ap|||Roter Hügel 3a|99331||102|1ou|mo
+Ferienwohnungen "Zu den Kammerlöchern"|ap|||Arnstädter Straße 55|99331||xv|1xm|mo
+Ferienwohnungen "Zur Ulme"|ap|||Zum Bahnhof 23|99331||wt|1xo|mo
+Holidayhaus|ch|||Am Stausee 2|99330||11y|19e|mo

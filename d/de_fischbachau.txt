@@ -1,0 +1,17 @@
+@de_fischbachau|47.6|11.8|de|Fischbachau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Aurachhof|h||||||ty|10p|o
+Bucherhof|mh|||1|83730||12c|17v|o
+Gasthaus Marbach|mh||||||yt|167|o
+Gästehaus Anian|mh|||Miesbacher Straße 8|83730||1aw|ur|o
+Gästehaus Ferienglück|h|||Uferweg 1|83730||so|12v|o
+Jugendhaus Thalhäusl|ah|||1|83730||193|1gw|o
+Landgasthof Alte Bergmühle|mh|||Birkensteinstraße 60|83730||wa|182|o
+Gottenbichlhof|ap||||||z4|15b|mo
+Grünberghof Fischbachau|x|||Grünberg 2|83730||||m|1
+Haflingerzucht Obermaier - Ferienhof Stipfing|ch||||||1ak|1cx|mo
+Hof Hauserbichl|ap|||Am Hauserbichl 2|83730||16p|11v|mo
+Koanhof|ap||||||z8|15x|mo
+Landgasthof Alte Bergmühle Fischbachau|x|||Birkensteinstraße 60|83730||||m|1
+Naturama Glockenalm Fischbachau|x|||Glockenalm 1|83730||||m|1
+Wendelstein Lodge|ch|||Alpenstraße 6|83730||so|ya|mo

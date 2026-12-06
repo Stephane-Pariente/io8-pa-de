@@ -1,0 +1,8 @@
+@de_bevern|51.7|9.3|de|Bevern
+Eiscafe Bruno|mh|||Schloss 3|37639||17p|1i2|o
+Gasthaus Hesse|mh|||Forster Straße 6|37639||17u|1hr|o
+Gasthof zum Postillion|mh|||Dölmeweg 2|37639||1rk|1a0|o
+Henzehof|mh|||Lange Straße 10|37639||1ir|1av|o
+Hotel Garni Goldener Hirsch|h|||Kaspul 2|37639||17x|1iy|o
+Pension Schütte Steiner|mh||||||1eq|12o|o
+Domizil im Weserbergland|ap|||Rühler Straße 3|37639||1re|19o|mo

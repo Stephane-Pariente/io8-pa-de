@@ -1,0 +1,19 @@
+@de_xanten|51.5|6.2|de|Xanten
+DJH Jugendherberge Xanten - Südsee|ah||66|Bankscher Weg 4|46509||1e4|1v0|o
+Hotel van Bebber|h|4|35||||18z|1xs|o
+Landhaus Spickermann|mh||10||||1jm|1ne|o
+Pension & Landcafe Kerckenhof|mh||3||||1gc|1t6|o
+Burg Winnenthal|h||||||w0|26p|o
+DORMERO Hotel|h|||Markt 31-33|||18r|1yr|o
+Haus Nachtigall|h|3|||||1dq|11j|o
+Hotel An de Marspoort|h|||Marsstraße 78|46509||188|1zk|o
+Hotel Birten|h|||Birtener Ring 2|46509||ye|283|o
+Hotel Neumaier|h|||Orkstraße 19-21|46509||18j|1zu|o
+Hotel Nibelungen Hof|h|||Niederstraße 1|46509||18w|1z2|o
+Appartement touristique (nom non renseigné)|ap|||Auf der Alten Burg 3a|46509||1c0|1t3|mo
+Camping Xantener Nordsee|ch||||||1ht|1tt|mo
+Chalet (nom non renseigné)|ch|||Bislicher Insel 13|46509||13l|293|mo
+Ferienhaus Domus|ch|||Alt-Reeser-Weg 11a|46509||1n9|1jd|mo
+Haus Seeblick Xanten|ap|||Am Bruckend 11|46509||1fd|1rd|mo
+Herrenhaus Rheinblick|ap|||Beekscher Weg 66|46509||17u|249|mo
+Villa Ferialis|ap|||Milchstraße 43|46509||1it|1as|mo

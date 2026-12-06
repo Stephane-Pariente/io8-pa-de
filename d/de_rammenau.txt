@@ -1,0 +1,7 @@
+@de_rammenau|51.0|13.9|de|Rammenau
+Forsthaus Luchsenburg|h||||||1d6|1hq|o
+Chalet (nom non renseigné)|ch||||||17u|1sm|mo
+Ferienhaus am Oberteich|ch||||||188|1s6|mo
+Ferienwohnung|ap|||Oberrammenauer Straße 2|01877||18p|1pd|mo
+Fewo-Rammenau|ap|||Hauptstraße 17|01877||16q|1t9|mo
+Zur Waldscheibe|ap|4||An der Waldscheibe 3|01877||1aw|1pu|mo

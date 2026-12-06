@@ -1,0 +1,8 @@
+@de_wildsteig|47.6|10.8|de|Wildsteig
+Gasthof zum Strauß|h||||||sk|12k|o
+Landhotel Kirchberger|h|||Kirchbergstraße 43|82409||rz|11x|o
+Pension Oswald|mh|||Riedstraße 21|82409||sp|12j|o
+Pilgerhaus Wildsteig|ah|||Kirchbergstraße 25|82409||sb|11i|o
+FeWo Heiland|ch||4|15|82409||rv|18d|mo
+"Gänse-Blümchen" Zimmer|ap||||||102|19y|mo
+Ultra Alpes|ap||||||11v|19q|mo

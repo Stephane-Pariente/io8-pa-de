@@ -1,0 +1,10 @@
+@de_wilnsdorf|50.7|7.9|de|Wilnsdorf
+Gästehaus Engel|mh|||Am Hilchenbach 2|57234||uj|1de|o
+Gästehaus Wilgersdorf|h|||Kalkhain 23|57234||tn|1x2|o
+Heidehof Pistor|mh||||||uf|1v7|o
+Hotel Tannenhof|h|||Tannenhof 1,3|57234||10c|1z5|o
+Landhaus Krenzer|h||||||13o|1i2|o
+Qualitel Wilnsdorf|h|||Elkersberg 4|57234||wi|1fr|o
+Restaurant & Hotel Haus Rödgen|h|||Rödgener Straße 100|57234||14e|1cg|o
+Restaurant & Hotel Rödger Hof|h|||Rödgener Straße 102|57234||14h|1cj|o
+Wielandshof Wilnsdorf|mh||||||tr|1lq|o

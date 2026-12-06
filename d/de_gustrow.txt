@@ -1,0 +1,19 @@
+@de_gustrow|53.6|12.0|de|Güstrow
+Die Grenzburg|h||||||1bb|1mv|o
+Gästehaus Heß|mh|||Plauer Chaussee 20b|18273||1f5|1j7|o
+Hotel Altstadt|h|3||Baustraße 8-10|18273||1i2|1di|o
+Hotel Villa Camenz|h|||Lange Stege 13|18273||1iw|1f2|o
+Hotel Weinberg|h|||Bölkower Straße 8|18273||1fb|1f5|o
+Hotel am Schlosspark|h|||Neuwieder Weg 1|18273||1gi|1dt|o
+Hotel am Tierpark|h|3||Verbindungschaussee 7|18273||1hb|1nu|o
+Kurhaus am Inselsee|h|||Heidberg 1|18273||1dn|1mz|o
+Landhaus Inselsee|mh||||||1ae|1nm|o
+Lindenhof|h|||Ulrichstraße 10a|18273||1j2|193|o
+Pension Check In|mh|||Ulmenstraße 4|18273||1i1|19s|o
+Pension am Pferdemarkt|h|||Pferdemarkt 25|18273||1id|1c5|o
+Strandhaus am Inselsee|h|||Heidberg 5|18273||1d6|1mp|o
+Tagungs- und Gästehaus Haus der Kirche|mh|||Grüner Winkel 10|18273||1hl|1bv|o
+sweet dream Hostel & Pension|ah||||||1ht|1co|o
+Appartement touristique (nom non renseigné)|ap|||Heidberg 31|||1bp|1ms|mo
+Ferienhaus Stampe|ch|||Sandstraße 3|18273||1i1|1ca|mo
+Ferienwohnung Beynio|ap|||Plauer Chaussee 20a|18273||1f5|1je|mo

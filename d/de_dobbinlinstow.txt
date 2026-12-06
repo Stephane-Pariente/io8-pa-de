@@ -1,0 +1,5 @@
+@de_dobbinlinstow|53.4|12.2|de|Dobbin-Linstow
+Alte Poststation|mh|||Bornkrug 14|18292||1iw|1fz|o
+Gutshaus Linstow|mh||||||1ld|1f6|o
+Gutshaus Zietlitz|mh|||Serrahner Straße 2|18292||1s7|151|o
+VierbeinerLandgut|mh|||Neu Dobbin 4|18292||1u7|uq|o

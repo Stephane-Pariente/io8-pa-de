@@ -1,0 +1,5 @@
+@de_ubachpalenberg|50.8|5.9|de|Übach-Palenberg
+Hotel Weydenhof|h|||Kirchstraße 17|52531||yp|1jw|o
+Stadthotel|h||||||ws|1pz|o
+in2 the Boardinghouse|h|||An der Linde 6|52531||xh|1ox|o
+Ferienwohnung "Wurmtalblick"|ap|||Hanapfelstraße 31|52531||120|1hs|mo

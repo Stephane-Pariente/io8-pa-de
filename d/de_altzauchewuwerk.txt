@@ -1,0 +1,8 @@
+@de_altzauchewuwerk|51.8|13.9|de|Alt Zauche-Wußwerk
+Hotel Landhaus Brodack|h||9|Hauptstraße 33|15913||xa|vl|o
+Fam. Mahn|mh||||||wz|w2|o
+Pension Hahn|mh||||||w8|xo|o
+Spreewaldurlaub "Am alten Erlkönig"|mh|3||Mühlweg 11|15913||vm|yd|o
+Fam. Volkmar Baier|ch||||||wj|ty|mo
+Ferienhaus C+G. Gosdschick|ch|||Siedlungsstraße 10|15913||xc|u6|mo
+Pension Hempel|ch||||||wo|wp|mo

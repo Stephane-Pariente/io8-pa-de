@@ -1,0 +1,5 @@
+@de_schonecken|50.0|6.3|de|Schönecken
+Eifel Inn Heisdorf|h||||||11h|zd|o
+Moreno-Gästehaus|mh|||Von-Hersel-Straße 6|54614||186|197|o
+Vogtshof "Bei Jeatnisch "|h|||Nimstalstraße 1|54614||16n|19m|o
+Ferienwohnung Altburgtal|ap||||||1c6|1k4|mo

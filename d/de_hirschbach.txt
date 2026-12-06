@@ -1,0 +1,8 @@
+@de_hirschbach|49.4|11.4|de|Hirschbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Berg-Skiteam jura alpin|mh|||An der Hasenleite 5|92275||162|xk|o
+Landgasthof zum Elsabauern|pe|||Pruppach 3|92275||1gv|1q6||1
+Pension Frauenschuh|pe|||Alte Dorfstraße 8|92275||16z|12c||1
+Privatpension Ingrid Sperber|mh|||Alte Dorfstraße 14|92275||176|12d|o
+Ferienhaus Elise|ch|||Hirschbacher Dorfplatz 3|92275||17c|11m|mo
+Förster|ap|||Unterklausen 17|||1al|1a5|mo

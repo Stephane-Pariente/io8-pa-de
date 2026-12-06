@@ -1,0 +1,29 @@
+@de_wittenberg|51.7|12.4|de|Wittenberg
+Hotel Luther Birke|h||38|Am Teich 1|06889||1ma|1if|o
+Herberge im Gloecknerstift|ah||10|Fleischerstraße 17|06886||1a9|1x8|o
+Pension Heinrich Heine|h|3|10|Heinrich-Heine-Straße 15|06886||1aa|1hp|o
+Zur Elbe|mh||7||||19j|1ve|o
+Am Schwanenteich|h|3||Töpferstraße 1|06886||1aq|1wc|o
+An der Stadthalle|mh||||||1ci|1yg|o
+Best Western Soibelmanns (ehem. Stadtpalais Wittenberg)|h|||Collegienstraße 56/57|06886||19q|1xy|o
+Best Western Soibelmanns Lutherstadt Wittenberg|h|||Collegienstraße 56-57|06886||19o|1xw|o
+Brauhaus Wittenberg|h|||Markt 6|06886||1a1|1vp|o
+Brückenkopf-Hotel|h||||||172|1w9|o
+Casa Mia - Pension am Mailandsberg|mh|||Berliner Chaussee 45|06886||1jv|24l|o
+Colleg Wittenberg|ah|||Jüdenstraße 8|06886||1ag|1wa|o
+Cranach-Herberge|h|||Schlossstraße 1|06886||1a5|1vd|o
+DJH Jugendherberge Lutherstadt Wittenberg|ah|||Schlossstraße 14-15|06886||1a5|1uh|o
+Gasthaus Central|h|||Mittelstraße 20|06886||19z|1xa|o
+Gästehaus Lindemann|mh|||Friedrichstraße 73|06886||1cx|231|o
+HOTEL Wittenberg Hotel Garni|ah|||Kurfürstenring 32|06886||1a3|1t6|o
+Hotel "Am Alten Anker"|h|||Dessauer Straße 286|06886||1a4|1ru|o
+Hotel & Restaurant Hohe Mühle|h|||An der Hohen Mühle 10|06889||1h4|1lt|o
+Hotel & Restaurant Kajüte|h||||||1ak|1hq|o
+Hotel ACRON|h|||Am Hauptbahnhof 3|06886||19o|1ze|o
+Hotel Goldener Adler|h|||Markt 7|06886||1a2|1vs|o
+Hotel Tannenspitze|mh|||Mochauer Weg 41|06889||1m8|1pl|o
+Wittenberger Bierstube|mh||||||1af|1wq|o
+martas Hotel Lutherstadt Wittenberg|h|||Neustraße 7-10|06886||1ae|1ww|o
+Chalet (nom non renseigné)|ch||||||17c|1w4|mo
+Ferienhaus Köhler|ch||||||1cb|1vj|mo
+Ferienwohnung Göttert|ap|||Reinsdorfer Weg 38|06886||1el|1pu|mo

@@ -1,0 +1,11 @@
+@de_stollbergerzgebirge|50.5|12.6|de|Stollberg/Erzgebirge
+Pension "Hasenbude"|mh||5|Bahnhofstraße 22|09366||1kc|1ao|o
+Hotel "Grüner Baum"|h||||||1l3|1de|o
+Hotel "Zur grünen Laube"|h|||Hartensteiner Straße 59|09366||1go|16o|o
+Pension Colditz|mh|||Hartensteiner Straße 111|09366||1co|12e|o
+Pension Hannig|mh||||||1ow|1gm|o
+Pension Jähn|mh|||Karl-Claus-Straße 13|09366||1k3|1fn|o
+Zur guten Quelle|mh|||Postplatz 2|09366||1me|1ek|o
+Ferienhaus Schlossblick|ch|||Gießereistraße 5|09366||1lo|1ak|mo
+Ferienwohnung Pechstein|ap||||||1lq|1dk|mo
+Vom Goldenen Blick|ap|||Karl-Claus-Straße 23|09366||1jv|1fh|mo

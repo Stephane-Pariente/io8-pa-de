@@ -1,0 +1,8 @@
+@de_vierkirchen|48.2|11.3|de|Vierkirchen
+Hotel Paso|h||24|Schloßstraße 24|85256||18r|147|o
+Gasthof Langenegger|h||||||1i5|zm|o
+Landgasthof Brummer|h||||||127|z7|o
+Pension König Melaune|mh|||Neubausiedlung 2|02894||n35|qn2|o
+Familienferienhof Leubner|ch|||Buchholz 90|02894||n5c|q6e|mo
+Gutshof am Wasserschloss|ap|||Döbschütz 63a|02894||n2k|qom|mo
+Knoblochs Ferienhof|ch|||Buchholz 96|02894||n57|q5o|mo

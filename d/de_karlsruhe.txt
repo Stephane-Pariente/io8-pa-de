@@ -1,0 +1,88 @@
+@de_karlsruhe|48.8|8.2|de|Karlsruhe
+Novotel Karlsruhe City|h|4|246|Festplatz 2|76137||1ki|1k6|o
+The Q - Quadro City Hotel|h||215|Rüppurrer Straße 2|76137||1l1|1mc|o
+Premier Inn|h||208|Fautenbruchstraße 48|76137||1hp|1ld|o
+Leonardo Hotel Karlsruhe|h||147|Ettlinger Straße 23|76137||1jm|1kp|o
+GenoHotel Karlsruhe|h|3|143||||1ed|1ne|o
+Hotel Ibis Karlsruhe Hauptbahnhof|h|2|139|Poststraße 1|||1i5|1km|o
+Aviva hotels & living|h||116|Ohiostraße 15|76149||1sn|1hs|o
+Holiday Inn Express|h|3|115|Zimmerstraße 8|76137||1jt|1q7|o
+Hotel Rio Karlsruhe|h|4|104|Hans-Sachs-Straße 2|76133||1m9|1fq|o
+B&B Hotel Karlsruhe|h||99|Schwarzwaldstraße 92|||1ha|1kg|o
+Der Blaue Reiter|h||88|Amalienbadstraße 16|76227||1j2|21s|o
+PLAZA INN Karlsruhe Nord|h|3|83|An der Vogelhardt 10|76149||1vs|1ht|o
+Kaiserhof|h|4|54|Karl-Friedrich-Straße 12|76133||1lq|1kk|o
+Hotel Elite|h|3|43|Sachsenstraße 17-19|76137||1il|1h7|o
+Jugendherberge Karlsruhe|ah||42|Moltkestraße 24|76133||1nw|1hn|o
+133 Boutique Hotel Karlsruhe|h||36|Karlstraße 34|76133||1lg|1i1|o
+Beim Schupi|h|3|35|Durmersheimer Straße 6|76185||1ls|17c|o
+Hoepfner Burghof|h|3|32|Haid-und-Neu-Straße 18|76131||1n1|1r3|o
+Hotel Avisa|h|3|27|Am Stadtgarten 5|76137||1ii|1ki|o
+Auerhahn|h||12|Karlsruher Straße 29|76139||1rm|1zd|o
+Nashira Tower Suite|h||1|Hanne-Landgraf-Platz 1|76137||1ke|1om|o
+ALFA Hotel|h|3|||76133||1lx|1ik|o
+Allvitalis Traumhotel|h||||||1mw|1hv|o
+Apart Hotel|h|||Am Storrenacker 3/18|76139||1op|21o|o
+Aparthotel Aijana|h|||Ebertstraße 23|76135||1i2|1h8|o
+Arthotel ANA Eden|h|||Bahnhofstraße 15-19|76137||1jn|1ig|o
+B Fünf|h||||||1jr|1i4|o
+Behr|mh||||||151|26t|o
+BehrBnB|mh|||Im Brunnenfeld 20a|76228||152|26t|o
+CVJM Heim|ah||||||14g|2lk|o
+Cinema City Hotel Karlsruhe|h|||Kaiserstraße 152-154|76133||1me|1hx|o
+Deutscher Kaiser|mh|||Teutschneureuter Straße 30|76149||1yf|1f1|o
+Gasthaus Alte Münze|h||||||1li|1h5|o
+Gästehaus Kaiserpassage|mh|||Kaiserpassage 10|76133||1mk|1in|o
+Gästehaus Kübler|h|||Bismarckstraße 35|76133||1n5|1hu|o
+Holiday Inn - the niu Wave|h|||Ostring 6a|76131||1me|1uh|o
+Hotel Am Gottesauer Schloss|h|||Gottesauer Straße|||1l3|1q3|o
+Hotel Ambassador|h|3||Hirschstraße 34|76133||1ls|1h6|o
+Hotel Astoria|h|||Mathystraße 22|76133||1kb|1hv|o
+Hotel Barbarossa|h|3||Luisenstraße 36-38|||1jr|1lr|o
+Hotel Berliner Hof|h||||||1mn|1ht|o
+Hotel Erbprinzenhof|h|||Erbprinzenstraße 26|76133||1m2|1iu|o
+Hotel Garni Moser|h|||Grötzinger Straße 21|||1jn|25n|o
+Hotel Große Linde|h|||Killisfeldstraße 18|76227||1ip|1zr|o
+Hotel KÜBLER / ALLVITALIS Traumhotel|h|||Bismarckstraße 39|76133||1n4|1hp|o
+Hotel Maison Suisse|h|3||Hildebrandstraße 24|76227||1ie|203|o
+Hotel Markgräfler Hof|h|||Rudolfstraße 31|76131||1lv|1pr|o
+Hotel Maurer|h||||||1vv|1bz|o
+Hotel Royal|h|||Reinhold-Frank-Straße 46a|76133||1m9|1g5|o
+Hotel Santo|h|4||Karlstraße 67-69|76137||1jv|1i0|o
+Hotel Winterrot|h|4||Rudolf-Link-Straße 10|76228||148|288|o
+Hotel am Karlstor|h|3||Karlstraße 46b|76133||1kw|1hz|o
+Hotel am Markt|h||||||1ma|1km|o
+Hotel am Tiergarten|h|3||Bahnhofplatz 6|76137||1i5|1jn|o
+Ibis Budget|h|1||Ottostraße 1a|76227||1ib|1xe|o
+IntercityHotel Karlsruhe|h|||Victor-Gollancz-Straße 1|76137||1hq|1j5|o
+KUBUS Langzeit Apartments|h|||Amalienbadstraße 37|76227||1ir|21l|o
+MC Hotel|h|||Ebertstraße 17|76135||1i0|1hm|o
+Motel One Karlsruhe|h|||Kriegsstraße 23-25|76133||1l0|1jg|o
+Moxy|h|||Lorbeerweg 24|76149||1u0|1hs|o
+PLAZA Premium Karlsruhe|h|||Siemensallee 86|76187||1rn|15d|o
+Pension Anita|mh||||||1bd|1kz|o
+Pension Central|h||||||1lb|1hs|o
+Pension Gästehaus Kautz|h||||||1sh|16h|o
+Pension Meier|mh|||Ellmendinger Straße 74|76227||1ht|1xv|o
+Pension Schramm|mh||||||16m|237|o
+Pension Stadtmitte Garni|h|||Zähringerstraße 72|76133||1m0|1ly|o
+Schlosshotel|h|4||Bahnhofplatz 2|76137||1i8|1k7|o
+Seeger Living|h|||Karlstraße 42-44|76133||1l9|1i0|o
+Seeger Living Classic East|h|||Kriegsstraße 5|76137||1l4|1m6|o
+Seven Days Hotel|h|||Gerwigstraße 47|76131||1lx|1ry|o
+Sonne|h||||||16t|2dt|o
+Sonnenhof|h|||Alte Friedrichstraße 78|76149||1xm|1e9|o
+Space Hotel|h|||Kaiserstraße 170|76133||1mf|1hh|o
+Steuermann|h|||Hansastraße 13|76189||1m3|115|o
+Trip Inn Hotel Blankenburg|h|||Kriegsstraße 90|76133||1l7|1li|o
+Zi|h|||Karlstraße 46b|76133||1kw|1hz|o
+Zum Erwin|h|||Kelterstraße 10|76227||1j8|22k|o
+acora|h|3||Sophienstraße 69|76133||1lo|1fl|o
+bKarlsruhe|mh||||||1il|1hq|o
+the season|h|||Kaiserallee 91|76185||1ml|1bp|o
+Apartmenthaus 1463|ap|||Friedrichstraße 10-12|76229||1ly|2am|mo
+Appartementhaus Häffner|ap|||Rastatter Straße 23|76199||1do|1kp|mo
+Hôtel (nom non renseigné)|h|||Neufeldstraße 10a|76187||1sc|12s|mo
+Maison d'hôtes (nom non renseigné)|mh||||||153|26u|mo
+The KAlifornia Apartment|ap|||Neue-Anlage-Straße 32c|76135||1h6|1eh|mo
+limehome|ap||||||1lq|1di|mo

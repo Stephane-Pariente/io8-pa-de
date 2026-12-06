@@ -1,0 +1,29 @@
+@de_zempin|53.9|13.8|de|Zempin
+Hotel & Restaurant "Seeadler"|h|||Seestraße 7|||1ax|19d|o
+Hotel Wikinger|h|||Seestraße 6|17459||1av|18y|o
+Inselhof Vineta GmbH|h|4||Am Achterwasser 1|17459||18e|166|o
+Möwennest|mh|||Fischerstraße 10|17459||195|173|o
+Pension Dünenhaus|mh|||Oberförsterweg 16|||1ay|18m|o
+Pension Hubertus|mh|||Waldstraße 21|||1ap|16i|o
+Zempin|mh|||Hauptstraße 7c|17459||1ae|165|o
+Mien lüttes Glück|ap||4|Fischerstraße 3|17459||19p|178|mo
+Appartement touristique (nom non renseigné)|ap|||Strandstraße 7b|17459||19w|176|mo
+Appartement touristique (nom non renseigné)|ap|||Waldstraße 27|||1al|17g|mo
+Appartementhaus "Südwind"|ap|||Seestraße 1|17459||1ar|19q|mo
+Bernstein-Ferienwohnungen.de|ap||||||19e|171|mo
+Chalet (nom non renseigné)|ch||||||18k|165|mo
+Chalet (nom non renseigné)|ch||||||1b4|17s|mo
+FeWo Polina Engel|ap|||Hansestraße 36|17459||1ae|15p|mo
+Ferienanlage Strandidyll|ch|||Seestraße 8|||1b3|18w|mo
+Ferienhaus Bullerböe|ch||||||1ak|17m|mo
+Ferienhaus Familie Schmiedgen|ch||||||1ak|17k|mo
+Ferienhaus Klabautermann|ap|||Fischerstraße 7|||19g|175|mo
+Ferienresidenz Ostseepark Zempin|ap|||Oberförsterweg 12|||1at|18o|mo
+Ferienwohnungen Villa Waldblick|ap|||Waldstraße 10|17459||1at|15c|mo
+Haus Düneneck|ap|||Seestraße 9|||1b0|190|mo
+J. Reinecke|ap||||||198|175|mo
+Residenz Waldhaus|ap|||Hauptstraße 22a|17459||1an|16m|mo
+Strand und Gut|ap|||Seestraße 5|||1au|19e|mo
+Villa Else|ap|||Waldstraße 25|||1an|172|mo
+Villa Meeresrauschen|ap|||Waldstraße 20|||1ap|16e|mo
+Weisse Villa am Meer|ch||||||1ai|17n|mo

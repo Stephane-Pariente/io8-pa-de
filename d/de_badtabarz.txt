@@ -1,0 +1,38 @@
+@de_badtabarz|50.7|10.3|de|Bad Tabarz
+Aktivhotel Inselsberg|h|||Lauchagrundstraße 64|99891||1b1|1mi|o
+Felsenthal|mh|||Reinhardsbrunner Straße 12|99891||1dd|1n9|o
+Hotel "Zur Post"|h|||Lauchagrundstraße 16|99891||1co|1nb|o
+Hotel am Burgholz|h|||Am Burgholz 30|99891||1dk|1qz|o
+Landhaus Sonnenblick|mh|||Am Burgholz 31|99891||1e3|1qc|o
+Pension Haus Waldesrauschen|mh|||Max-Alvary-Straße|99891||1cp|1jr|o
+Pension Lauchagrund|mh|||Lauchagrundstraße 48|99891||1bl|1mq|o
+WAGNERS Hotel im Thüringer Wald|h|||Max-Alvary-Straße 9|99891||1cm|1jj|o
+Am Datenberg|ap||2|Datenbergstraße|99891||1cx|1js|mo
+Appartement touristique (nom non renseigné)|ap||||||1fn|1o2|mo
+Auberge Tabarz|ap|||Friedrichrodaer Straße 15|99891||1bh|1ow|mo
+Auszeit|ap|||Zimmerbergstraße 9|99891||1cj|1o1|mo
+Belina|ap|||Friedrichrodaer Straße 21|99891||1b9|1pl|mo
+Chalet (nom non renseigné)|ch||||||144|1ex|mo
+Chalet (nom non renseigné)|ch||||||1e5|1qb|mo
+Duft - Wabersich|ap|||Walther-Rathenau-Straße 55|99891||1dp|1ke|mo
+Ferienhaus Wiegand|ch|||Ackergasse 12|99891||1dn|1nw|mo
+Ferienhaus am Inselsberg|ch|||Inselsbergstraße 76|99891||1d6|1ix|mo
+Ferienwohnung "Am Park"|ap|||Mühlbachstraße|99891||1cv|1j8|mo
+Ferienwohnung Alms|ap|||Schwimmbadweg 5|99891||1ds|1p1|mo
+Ferienwohnung Frühauf|ap|||Karl-Kornhaß-Straße 19|99891||1d8|1ox|mo
+Ferienwohnung Haus am Kurpark „Winkelhof“|ap|||Mühlbachstraße|99891||1d5|1jg|mo
+Ferienwohnung Schmidt|ap|||Karl-Kornhaß-Straße 6|99891||1cy|1oo|mo
+Ferienwohnungen in der Spindler-Villa|ap|||Übelbergweg 1|99891||1a0|1mh|mo
+Haus Frölich|ap|||Friedrichrodaer Straße 24|99891||1b7|1pg|mo
+Haus Gudrun|ch|||Langenhainer Straße|99891||1fk|1o4|mo
+Haus Margrit|ch|||Ackergasse 10|99891||1dn|1nr|mo
+Haus Neuland|ap|4||Zimmerbergstraße 11|99891||1ch|1o0|mo
+Haus Zöllner|ap|||Zimmerbergstraße 6|99891||1co|1nx|mo
+Omenzetter|ap|||Am Burgholz 22|99891||1e1|1qn|mo
+Rennsteighütten|ch|||Inselsbergstraße 130|99891||145|1ex|mo
+Roseneck|ch||||||1eb|1nc|mo
+Schwedenhaus|ch|||Friedensweg 9b|99891||1bf|1o4|mo
+Tom´s Ferienappartements|ap|||Reinhardsbrunner Straße 28|99891||1d6|1nr|mo
+Urlaubspark Grimmenstein|ch|||Deysingslust 2|99891||1fd|1qj|mo
+Villa Tannenhof|ch|||Zimmerbergstraße 7|99891||1cl|1o2|mo
+Waldhaus|ap|||Reinhardsbrunner Straße 42|99891||1cp|1oj|mo

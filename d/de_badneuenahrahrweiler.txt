@@ -1,0 +1,52 @@
+@de_badneuenahrahrweiler|50.3|6.9|de|Bad Neuenahr-Ahrweiler
+Bethel Hotel zum Weinberg|h||72|Hauptstraße 62|53474||1wp|1vf|o
+Hotel Rodderhof|h|4|56|Oberhutstraße 48|53474||1us|1hd|o
+Hotel am weißen Turm|h||27|Altenbaustraße 3|53474||1v5|1hm|o
+Restaurant & Hotel Hohenzollern|h||27|Am Silberberg 50|53474||1tz|1er|o
+Hotel Ännchen|h||25|Niederhutstraße 11|53474||1vn|1j1|o
+Boutiquehotel Burg Adenbach & Alter Weinbau|h||21|Adenbachhutstraße 6|53474||1vj|1i5|o
+Hotel zum Stern|h||17|Marktplatz 9|53474||1v8|1i0|o
+Weinquartier Burggarten|h||14||||1xo|224|o
+Prümer Gang|h||11|Niederhutstraße 58|53474||1vg|1ii|o
+Gästehaus Küpper|mh||5|Plätzerstraße 31|||1va|1in|o
+AhrPart Hotel Central|h|||Lindenstraße 2|53474||1vk|1u3|o
+Ahrbella|h|||Hauptstraße 45-47|53474||1wl|1vw|o
+Aparthotel am Kurpark|h|||Willibrordusstraße 6|53474||1um|1tq|o
+Auszeit|mh|||Hans-Frick-Straße 9|53474||1vo|1ue|o
+DJH Ahrtal-Jugendherberge Bad Neuenahr-Ahrweiler|ah|||St.-Pius-Straße 7|53474||1v4|1nm|o
+Eifelstube|h||||||1v4|1ig|o
+Forsthaus Tannenberg|mh||||||19y|19r|o
+Försters Wein-Terrassen Ferienwohnung|mh|||Im Teufenbach 65|53474||1tp|1b1|o
+Garni Hotel Klaus Ernsing|h||||||1vn|1tn|o
+Gästehaus Esper|mh|||Mittelstraße 65|53474||1us|1vc|o
+Halfenhof|mh|||Forststraße 13|53474||1gi|1is|o
+Haus Ursula|mh|||Eifelstraße 64|53474||1tu|1k1|o
+Hotel Alex an der Therme|h|||Lindenstraße 8|53474||1vm|1ul|o
+Hotel Aurora|h|||Georg-Kreuzberg-Straße 9|53474||1vj|1t2|o
+Hotel Eckschänke|h|||Plätzerstraße 52|||1v8|1il|o
+Hotel Garni Lindenmühle|h|||Am Mühlenteich 7|53474||1vm|1k9|o
+Hotel Krupp|h|||Poststraße 4|||1w8|1tx|o
+Hotel Steinheuer Heppingen|h|||Landskroner Straße 110|53474||1xs|21d|o
+Hotel garni Schützenhof|h|||Schützenstraße 1|53474||1uv|1j0|o
+Hotel zum Stern|h|||Johannisstraße 15|53474||1vl|24u|o
+Hotel zur alten Post|h|||Landskroner Straße 95|53474||1xo|21e|o
+Metzler|h||||||1uw|1ty|o
+Mietz|h|||Hans-Frick-Straße 7|53474||1vp|1ue|o
+Steigenberger Hotel and Resort|h||||||1v4|1u3|o
+Weingut Peter Lingen|mh|||Teichstraße 7|53474||1vx|1qo|o
+Ahrvilla|ap|||Hauptstraße 43|53474||1wl|1vx|mo
+Am Steinfelder Hof|ap|5||Hostertsgasse 32-34|53474||1v6|1it|mo
+Apartment Körtgen|ap||||||1v1|1i0|mo
+Appartements am Winzerhof|ap|||Bodendorfer Straße 11|||1vx|29q|mo
+Auszeit im Ahrtal|ap||||||1uy|1iu|mo
+Ferienhaus Sanct Peter|ch|||Walporzheimer Straße 151|53474||1s5|1dk|mo
+Ferienwohnungen am Park|ap|||Antoniusstraße 15|53474||1vq|1ro|mo
+Gästehaus 1|ch||||||1rp|1ko|mo
+Gästehaus 2|ch||||||1rm|1kr|mo
+Gästehaus 3|ch||||||1rj|1kt|mo
+Gästehaus 4|ch||||||1rf|1km|mo
+Haus Teufenbach|ap|||Im Teufenbach 25|53474||1sr|1bf|mo
+Livona|ap|||Kreuzstraße 84|53474||1vx|1w7|mo
+Niederhut Residenz|ap||||||1vm|1j4|mo
+Schlafstübchen|ap||||||1v0|1hu|mo
+Schlott / Kiep / Rebenblick|ap|||Im Dellmich 19|53474||1xr|1rb|mo

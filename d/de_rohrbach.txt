@@ -1,0 +1,12 @@
+@de_rohrbach|49.0|7.1|de|Rohrbach
+Landhaus Sorbitzgrund|h||22|Ortsstraße 43|07429||cd3|vs9|o
+Gästezimmer Zum Bahnhof|h||4|Bahnhofstraße 61|76865||128|817|o
+Hotel zum Auerhahn|h|||Ortsstraße 10|07429||cd5|vsi|o
+Appartement touristique (nom non renseigné)|ap||||||ccs|vs4|mo
+Ferienhaus "Pape"|ch|||Ortsstraße 20 A|07429||ce4|vsp|mo
+Ferienwohnungen Rosi Müller|ap|||Ortsstraße 27|07429||cdu|vsh|mo
+Ferienwohnungen Schlossmühle|ap|||Mühlgasse 8|76865||11w|7wq|mo
+Gästehaus Hofmann|ch|||Ortsstraße 31|07429||cdm|vsi|mo
+Haus Jahn|ap||||||ccu|vs8|mo
+Pension "Haus Lilo"|ch|||Ortsstraße 56|07429||cck|vsb|mo
+Rosa|ap|||Heidestraße 18|55776||4ho|17h|mo

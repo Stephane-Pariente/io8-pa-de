@@ -1,0 +1,12 @@
+@de_buxtehude|53.3|9.5|de|Buxtehude
+Hotel An der Linah|h||30|Harburger Straße 44|21614||1cv|1mj|o
+Hanse Hotel Buxtehude|h|||Hamburger Chaussee 77|21614||165|1w8|o
+Haus Inter|h|||Cuxhavener Straße 12|21614||1c1|181|o
+Hotel Ovelgönner Hof|h|||Hamburger Chaussee 81|21614||162|1wo|o
+Hotel Stemmann|h|||Harburger Straße 110|21614||1ap|1p1|o
+Hotel Zur Eiche|h|||Harsefelder Straße 64|21614||1di|vq|o
+Hotel am Stadtpark|h|||Bahnhofstraße 1|21614||1cf|1il|o
+Hotel zu Mühle|h|||Ritterstraße 16|21614||1d0|1iy|o
+Jugendhof Estetal|mh|||Nindorfer Straße 100|21614||12r|17l|o
+Navigare|h|4||Harburger Straße 4|21614||1da|1ko|o
+Pension Christel|h|||Mühlenkampstraße 19|21614||1fv|y4|o

@@ -1,0 +1,40 @@
+@de_robelmuritz|53.2|12.4|de|Röbel/Müritz
+Seestern|h|3|25|Müritzpromenade 12|17207||1fi|1nb|o
+Seglerheim|h||8|Müritzpromenade 11|17207||1fl|1n1|o
+Engelscher Hof|ah|||Kleine Stavenstraße 9-11|17207||1d0|1m0|o
+Ferienresidenz MüritzPark|h|||Bahnhofstraße 13|17207||1ci|1ja|o
+Hotel am Markt|h||||||1d4|1l2|o
+Landhaus Müritzgarten|h||||||1iw|1pm|o
+Müritz-Strandhotel|h|||Seebadstraße 44|17207||1iu|1px|o
+Appartement touristique (nom non renseigné)|ap|||Seebadstraße 42|17207||1il|1q0|mo
+E1|ch|||Unter den Eichen E1|17207||1iv|1pe|mo
+E2|ch|||Unter den Eichen E2|17207||1iu|1pd|mo
+E3|ch|||Unter den Eichen E3|17207||1is|1pc|mo
+E4|ch|||Unter den Eichen E4|17207||1ir|1pb|mo
+E5|ch|||Unter den Eichen E5|17207||1is|1p6|mo
+E5 / Wiesengeflüster|ch|||Unter den Eichen 5|17207||1is|1p6|mo
+E6|ch|||Unter den Eichen E6|17207||1iu|1p8|mo
+E7|ch|||Unter den Eichen E7|17207||1iv|1p9|mo
+Ferienhaus E7 / Wiesengeflüster Röbel|ch|||Unter den Eichen 7|17207||1iv|1p9|mo
+Ferienhaus E8 / Wiesengeflüster Röbel|ch|||Unter den Eichen 8|17207||1ix|1pa|mo
+Ferienhaus Müritzufer|ch|||Uferpromenade 3|17207||1ip|1qa|mo
+Ferienhaus S1 / Wiesengeflüster Röbel|ch|||Seebadstraße 48a|17207||1ip|1pf|mo
+Ferienhaus S2 / Wiesengeflüster Röbel|ch|||Seebadstraße 48b|17207||1io|1pi|mo
+Ferienhaus S3 / Wiesengeflüster Röbel|ch|||Seebadstraße 48c|17207||1in|1pj|mo
+Ferienhaus S4 / Wiesengeflüster Röbel|ch|||Seebadstraße 48 d|17207||1il|1pl|mo
+Ferienhaus S5 / Wiesengeflüster Röbel|ch|||Seebadstraße 48e|17207||1ik|1pm|mo
+Ferienhaus Schöner Urlaub / Wiesengeflüster Röbel|ch|||Seebadstraße 43a|17207||1io|1pv|mo
+Ferienhäuser Wiesengeflüster in Röbel/Müritz|ch|||Seebadstraße 48|17207||1ij|1pp|mo
+Ferienwohnungen am Wasserturm|ap|||Warener Chaussee 2|17207||1f6|1ln|mo
+Ferrienhaus S3 / Wiesengeflüster Röbel|ch|||Seebadstraße 48 c|17207||1in|1pj|mo
+Maison d'hôtes (nom non renseigné)|mh|||Unter den Kiefern 106|17207||1j8|1p7|mo
+Maty's Landhausperle an der Müritz|ch|||Marienfelder Straße 57|17207||1kw|1ol|mo
+Reisen in MV Rezeption|ch|||Seebadstraße 45|17207||1iz|1pe|mo
+W10|ch|||Wiesenblick W10|17207||1iy|1p2|mo
+W3|ch||||||1iw|1p7|mo
+W4|ch||||||1iw|1p5|mo
+W5|ch|||Wiesenblick W5|17207||1iv|1p4|mo
+W6|ch|||Wiesenblick W6|17207||1it|1p3|mo
+W7|ch|||Wiesenblick W7|17207||1iu|1oz|mo
+W8|ch|||Wiesenblick W8|17207||1iv|1p0|mo
+W9|ch||||||1ix|1p1|mo

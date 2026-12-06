@@ -1,0 +1,5 @@
+@de_kissing|48.1|10.8|de|Kissing
+Landgasthof Alt-Kissing|mh||18|Bahnhofstraße 32|86438||1jp|1ft|o
+Hotel Hubertus|h|3||Gewerbering 5|86438||1i4|1a2|o
+awh-Gästezimmer|ap||4|Blumenstraße 10a|86438||1le|19t|mo
+Airbnbwohnung Asamhof|ap|||Hauptstraße 3|86438||1hq|1g6|mo

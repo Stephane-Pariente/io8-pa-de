@@ -1,0 +1,34 @@
+@de_friesoythe|52.8|7.6|de|Friesoythe
+City Hotel|h||19|Europastraße 1|26169||1qh|1yx|o
+Gasthof zur Linde - Hotel & Restaurant|h||6|Thüler Straße 52|26169||18w|2hz|o
+Burg Hotel|h||||||1pf|20d|o
+Freizeitheim Tannenheim|ah|||Mehrenkamper Straße 21|26169||1ve|1w4|o
+Haus Thoben|mh|||Mittelthüler Straße 14|26169||14c|1y9|o
+Hotel Seeblick|h|||Seeblickstraße 3|26169||114|2jy|o
+Kinder- und Jugendhaus Scharrel|ah|||Alter Scharreler Damm 12|26169||26d|1bd|o
+Soesteheim|ah|||Thüler Straße 34|26169||1k9|21z|o
+Stahltower|h|||Huntestraße 6|26169||1nn|1xj|o
+Waldgasthof Schöning|h|3||Zum Herrensand 2|26169||13k|29y|o
+Waldgasthof Schöning - Hotel und Restaurant|h|||Zum Herrensand 2|26169||13l|29z|o
+Meins|ap||2|Kanalstraße Nord 80|26169||28t|1hs|mo
+Bauernhofferien Gut Altenoythe|ch|||Vitusstraße 9|26169||1su|22r|mo
+Chalet (nom non renseigné)|ch|||Am Stausee 13|26169||12b|2i6|mo
+Chalet (nom non renseigné)|ch|||Huntestraße 7|26169||1nb|1xq|mo
+Ferienhaus Haus de hümmelske Bur|ch|||Am Stausee 9|26169||128|2ia|mo
+Ferienhaus Heidschnucke|ch|||Am Stausee 10|26169||128|2i8|mo
+Ferienhaus Seeheide|ch|||Am Stausee 18|26169||128|2i2|mo
+Ferienhaus Seeperle|ch|||Am Stausee 16|26169||127|2i5|mo
+Ferienhaus am Barenberg|ch|||Am Stausee 22|26169||12c|2i3|mo
+Ferienhaus am Stausee|ch||||||12b|2if|mo
+Ferienhof Wegmann|ch|||Raffeldweg 2|26169||17m|2n6|mo
+Ferienwohnung Luca|ap|||Hermannsweg 4|26169||uw|1to|mo
+Ferienwohnung Läken|ap|||Berberitzenweg 16|26169||1q2|1xy|mo
+Ferienwohnung Norenbrock|ap|||Knapper Weg 7a|26169||1t8|1tx|mo
+Ferienwohnung Seerose|ch|||Am Stausee 7|26169||129|2if|mo
+Ferienwohnung Uhlenbusch Paradise|ap|||Mühlenweg 11C|26169||1n8|17m|mo
+Ferienwohnung Zum Stadtpark|ap|||Tecklenburger Straße 23|26169||1oi|21t|mo
+Ferienwohnung am Wald|ap|||Osttangesdamm 3|26169||15a|1t8|mo
+Ferienwohnungen Tepe|ch|||Am Stausee 1|26169||12d|2i6|mo
+Gästehaus "Waldschlösschen"|ap|||Vitusstraße 9|26169||1sq|23k|mo
+Haus Birkengrün|ch|||Im Birkengrün 32|26169||17k|2j5|mo
+Hôtel (nom non renseigné)|h|||Seeblickstraße 3|26169||114|2jw|mo

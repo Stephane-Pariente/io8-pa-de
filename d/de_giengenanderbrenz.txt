@@ -1,0 +1,12 @@
+@de_giengenanderbrenz|48.4|10.1|de|Giengen an der Brenz
+Brauereigaststätte Schlüsselkeller|h|||Oggenhauser Straße 34|89537||1qu|13w|o
+GI Hotel|h|||Am Bühlfeld 11|89537||1o2|tb|o
+Hasenloch|ah|||Am Hasenloch 1|89537||1wa|xn|o
+Lobinger Parkhotel|h|||Steigstraße 110|89537||1nk|zn|o
+Stadthotel|h|||Richard-Wagner-Straße 5|89537||1q6|121|o
+Elfie Keck|ch|||Stettbergstraße 4/1|89537||1eb|10i|mo
+Ferienwohnung Schleimer|ap|||Wasserbergweg 8|89537||1e9|109|mo
+Ferienwohnung Weideblick|ap|||Hölzlesweg 29|89537||1jd|ru|mo
+Haus Hirsch|ch|||Delpweg 8|89537||1g3|10s|mo
+Homely|ap||||||23l|10v|mo
+Josef Schnalzger|ch|||Weilerstraße 16|89537||1e2|112|mo

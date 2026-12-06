@@ -1,0 +1,4 @@
+@de_landesbergen|52.4|9.1|de|Landesbergen
+Heuhotel|h||||||15y|un|o
+Brokeloher Moorhof|ap|||Brokeloher Bergstraße 22|31628||13t|st|mo
+Ferienwohnung Gehrke|ap||||||14u|tw|mo

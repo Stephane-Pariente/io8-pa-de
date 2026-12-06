@@ -1,0 +1,24 @@
+@de_garbsen|52.3|9.4|de|Garbsen
+Schmidt|mh||5|Hauptstraße 265|30826||18v|1fl|o
+Alt Garbsen|mh|||Hannoversche Straße 156|30823||vu|1g5|o
+B & B Hotel Hannover|h|||Rostocker Straße 8|30823||xy|1cw|o
+B&B Hotel Hannover-Garbsen|h|||Burgstraße 96|30823||xz|16l|o
+Gasthaus Schubert Hotellerie|h|||Im Dorfe 6|||zk|u0|o
+Globotel|h|||Porschestraße 8|30827||10m|1p2|o
+Gästehaus Garbsen|mh|||Baumarktstraße 12|30823||y5|1gg|o
+Handwerkerhotel Hannover|h|||Alte Ricklinger Straße 62;64|30823||x8|1ai|o
+Haus Pegasus|mh|||Bremer Straße 17a|30827||zy|1nv|o
+Havelser Hof|h|3||Hannoversche Straße 45|30823||td|1mi|o
+Hotel Café Galerie|h|||Erlenweg 22|30827||124|1hc|o
+Hotel Garni Zum Hahn|h|||Am Schwarzen Berge 4|30823||w4|1k2|o
+Hotel Garni im CCB|mh|||Bremer Straße 57|30827||11q|1iu|o
+Hotel-Restaurant Bullerdieck|h|||Bürgermeister-Wehrmann-Straße 21|30826||18s|zj|o
+Landhaus am See|h|||Seeweg 27|30827||115|1fx|o
+Löns Hotel|h|||Hermann-Löns-Straße 29|30827||11p|1l2|o
+Pension Garbsen|mh|||Seeweg 9|30827||11b|1hn|o
+Pension Werner|mh|||Siemensstraße 20|30827||151|1m4|o
+Stelinger Hof|h|||Engelbosteler Straße 51|30827||14t|1tc|o
+Tenniscenter Stelingen|h|||Dieselstraße 4|30827||15k|1l0|o
+Zur Hahnmühle|h|||Zur Hahnmühle 97|30827||160|1jp|o
+Auberge de jeunesse (nom non renseigné)|ah||||||12q|1g4|mo
+KriDa Apartment|ap|||Fliederstraße 31|30827||11g|1k8|mo

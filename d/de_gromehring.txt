@@ -1,0 +1,7 @@
+@de_gromehring|48.6|11.4|de|Großmehring
+Gasthaus Delagera|mh|||Nibelungenstraße 51|85098||18s|y0|o
+Gasthaus Mayer|mh||||||1im|13y|o
+Gasthaus Weigl|mh|||Nibelungenstraße 60|85098||18y|xb|o
+Gasthof Hotel Schäringer|h|||Prinz-Karl-Straße 10|85098||1h3|z9|o
+Heidi's Gästehaus|h||||||10y|1cj|o
+Hotel am Interpark|h|||Gutsweg 2|85098||1er|sm|o

@@ -1,0 +1,6 @@
+@de_windberg|48.8|12.6|de|Windberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Greindl|mh||||||w1|18v|o
+Landgasthof Irensfelden|pe|||Biehlerweg 1|94336|||||1
+Landgasthof Mühlbauer|mh|||Biehler Weg 1|94336||132|19w|o
+Ferienwohnung Schäfer|ap|||Steinhöhe 9|94336||||m|1

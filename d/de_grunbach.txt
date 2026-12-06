@@ -1,0 +1,12 @@
+@de_grunbach|50.3|12.2|de|Grünbach
+Bergschlößchen|h|||Schönecker Straße 22|08223||vt|1j3|o
+Blockhaus Grünbach|mh||||||12p|1ca|o
+Der Bayerische Hof|h|||Muldenberger Straße 19|08223||137|19p|o
+Ferienhaus Jacob|h|||Wendelsteinweg 3|08223||16a|18w|o
+Ferienhaus Schädlich|h|||Falkensteiner Straße 12|08223||160|19c|o
+Ferienhaus zur alten Weberei|h|||Bahnhofstraße 46a|08223||13e|1b1|o
+Haus Muldenberg|h|||Am Bahnhof 2|08223||yf|1is|o
+Hotel Berglandstübel|h||||||11a|1p1|o
+Nordic Camp|mh|||Hammerbrücker Straße 6|08223||131|1e0|o
+Prima Fewo|h|||Muldenberger Straße 9|08223||13n|19q|o
+Blockhütte Grünbach Nebenhütte|ch||||||12o|1c7|mo

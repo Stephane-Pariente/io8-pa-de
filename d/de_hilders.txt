@@ -1,0 +1,32 @@
+@de_hilders|50.4|9.8|de|Hilders
+Hotel Engel|h||31|Marktstraße 12|||1bs|1k5|o
+Pension Zum Rosenbachschen Löwen|mh||24|Hauptstraße 27|36115||1bt|176|o
+Pension-Rhön-Hotel Hilders|h||8|Battensteinstraße 17|36115||1bc|1m5|o
+Landgasthof "Ulsterblick"|mh||6|Stielerstraße 20|36115||1d3|1j6|o
+Gasthof-Pension Kühler Grund|mh||5|Hauptstraße 21|36115||1bq|17p|o
+Blockhaus Dietges|ah|||Wasserkuppenstraße 30|||ya|106|o
+FeWo Haus Klett|ah|||Am Ellerspfad 13|36115||1b3|1lq|o
+Ferienhaus Geier|ah|||In der Schwenk 5|36115||1bl|1lq|o
+Gästehaus Klein|ah|||Am Ellerspfad 4|36115||1b9|1lk|o
+Haus Am Kurpark|mh|||Oskar-Seifert-Straße 15|36115||1cz|1k7|o
+Haus Gutmann|mh|||Obertor 3|||1bz|1kr|o
+Haus Luise Weber|mh|||Am Winterberg 27|36115||1bz|1i5|o
+Haus Wingenfeld|mh|||Birkenweg 6|36115||1bc|1iu|o
+Hotel & Restaurant Deutsches Haus|h|||Marktstraße 21|36115||1bp|1jp|o
+Hotel & Restaurant Milseburg|h|3||Milseburg 8|36115||185|uc|o
+JGH Hilders|ah||||||1bq|1k6|o
+Jugendherberge Oberbernhards|ah|||Oberbernhards 5|36115||17e|sw|o
+Landhotel Hohmann|h|||Obertor 2|36115||1bz|1km|o
+Pension Stehling|mh|||Bischofsheimer Straße 2|36115||16t|1mf|o
+Haus am Battenstein|ch||2|Erlenweg 10|36115||17m|1mj|mo
+FeWo. Haus Trapp|ap|||Von-Guttenberg-Straße 24|36115||1b6|15w|mo
+Ferienhof Heckenmühle|ch|||Heckenmühle 1|36115||1ke|1t7|mo
+Ferienwohnung "Haus Bott"|ap|||Sandgasse 4|36115||1bz|1l1|mo
+Ferienwohnung Kirst|ap|||Im Raine 7|36115||1ai|1l6|mo
+Ferienwohnung Ortmann|ap|||Drei-Buchen-Weg 20|36115||1al|1lk|mo
+Haus Hartung|ap|||Am Pfarracker 8|36115||1da|1jf|mo
+Haus Winterberg|ap|||Am Mühlrain 2a|36115||1b5|1ih|mo
+Hilders Ortsmitte|ap|||Marktstraße 24|36115||1bo|1jr|mo
+Kinder- und Erlebnisbauernhof Spiegel|ch|||Hilderser Straße 11|36115||17l|1lq|mo
+Schiebelhut's Ferienhof|ap|||Wasserkuppenstraße 5|36115||zj|zz|mo
+Will|ch|||Von-Guttenberg-Straße 14|36115||1be|16a|mo

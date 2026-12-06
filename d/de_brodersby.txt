@@ -1,0 +1,9 @@
+@de_brodersby|54.5|9.8|de|Brodersby
+Ferienanlage der Hamburger Jugend|ah||||24398||10q|1qj|o
+Ferienanlage Spiller|ch|||Schloßstraße 4|||zz|1pa|mo
+Ferienhof Block|ch|||Drasberger Weg 8|24398||11b|1ep|mo
+Huus an de Küst|ch|||Günter-Remien-Ring 13|24398||11z|1po|mo
+Kiek in|ch|||Günter-Remien-Ring 84|||12g|1pj|mo
+Ostsee-Ferienhaus I|ch|||Nordhagener Straße 2c|||10l|1r0|mo
+Ostsee-Ferienhaus II|ch|||Nordhagener Straße 2b|||10l|1qt|mo
+Ostsee-Ferienhaus III|ch|||Nordhagener Straße 2a|||10l|1qr|mo

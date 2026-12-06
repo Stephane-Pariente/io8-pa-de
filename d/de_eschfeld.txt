@@ -1,0 +1,3 @@
+@de_eschfeld|50.0|6.0|de|Eschfeld
+Appartement touristique (nom non renseigné)|ap|||Dorfstraße 11|54619||v5|1j2|mo
+Das Blaue Haus|ch|||Dorfstraße 19|54619||uv|1ib|mo

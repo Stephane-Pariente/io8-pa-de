@@ -1,0 +1,10 @@
+@de_recklinghausen|51.4|7.0|de|Recklinghausen
+PLAZA Hotelgroup GmbH|h||102|Hellbachstraße 105|45661||19b|1jh|o
+Parkhotel Engelsburg|h|4|65|Augustinessenstraße 10|45657||1nx|1i3|o
+PLAZA INN Recklinghausen|h|4|37|Hochlarmarkstraße 66|45661||198|1ji|o
+Zum Grafenwall|h||20|Grafenwall 11|45657||1nx|1jt|o
+Hotel Albers|h|3|16|Markt 3|45657||1nk|1iv|o
+Gästehaus Alte Schule|mh||12|Bockholter Straße 385|45659||1su|17c|o
+Aspire Palais Recklinghausen|h|3||Löhrhofstraße 8|45657||1n7|1je|o
+Holiday Inn Express|h|||Herrenstraße 8|45657||1nf|1j7|o
+Hotel am Quellberg|h|||Holunderweg 3-9|45665||1ke|1ra|o

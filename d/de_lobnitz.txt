@@ -1,0 +1,11 @@
+@de_lobnitz|51.4|12.3|de|Löbnitz
+Pension Goldener Stern|mh||4|Dübener Straße 7|04509||1hh|19p|o
+Gasthof u. Pension Zum Eichenast|mh|||Delitzscher Straße 2|04509||1hc|198|o
+Hotel-Pension Keller|mh|||Dübener Straße 13|04509||1hh|19z|o
+Landgasthof Goldener Stern|mh|||Dübener Straße 7|04509||1hh|19o|o
+Schullandheim Reibitz|ah|||Am Schullandheim 1|04509||15w|1by|o
+Chalet (nom non renseigné)|ch||||||1fh|1b5|mo
+Ferienhaus am Park|ch|||Parkstraße 16|04509||1hq|199|mo
+Ferienwohnung an der Muldeaue|ap|||Siedlung 5|04509||1gw|1ge|mo
+Ferienwohnung zum Seelhausener See|ap|||Hauptstraße 32|04509||1cg|zw|mo
+Tiny House Hilde|ch|||Am Mühlfeldsee 4|||1fh|1b6|mo

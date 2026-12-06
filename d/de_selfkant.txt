@@ -1,0 +1,6 @@
+@de_selfkant|50.9|5.7|de|Selfkant
+Bauern Pension|mh|||Millener Weg 25|52538||w4|1hc|o
+Bed & Breakfast Millen|mh|||Von-Byland-Straße 40|52538||ys|1du|o
+Gasthof Peters|mh|||Heerstraße 1|52538||z0|1tp|o
+Ferienhaus "Im Höfchen"|ch|||Sittarder Straße 50|52538||vs|1kv|mo
+Ferienwohnung Timmermanns|ap|||Schulstraße 38|52538||15l|1j0|mo

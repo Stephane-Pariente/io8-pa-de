@@ -1,0 +1,5 @@
+@de_herdecke|51.2|7.3|de|Herdecke
+Zweibrücker Hof|h|4|117|Zweibrücker Hof 4|58313||1ik|10h|o
+Landhotel Bonsmann's Hof|h||16|Wittbräucker Straße 38|58313||1pz|18r|o
+Kötter Hof|h||8|Bilsteinstraße 8|58313||1ju|11a|o
+HeimatHerz|h|||Hauptstraße 50|58313||1jf|10u|o

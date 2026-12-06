@@ -1,0 +1,5 @@
+@de_hohenmolsen|51.0|11.9|de|Hohenmölsen
+Gambrinus|mh||||||1cj|1cr|o
+Hotel "Am Platz"|h|||Platz des Bergmanns 1|06679||16e|1jm|o
+Hotel und Gasthof Neumann|mh|||Oststraße 26|06679||189|1lr|o
+Maison d'hôtes (nom non renseigné)|mh||||||11j|1t0|mo

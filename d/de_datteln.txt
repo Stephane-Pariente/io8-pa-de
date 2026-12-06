@@ -1,0 +1,7 @@
+@de_datteln|51.5|7.1|de|Datteln
+Hotel Bittscheid|h|||Bülowstraße 99|45711||1a0|1wj|o
+Hotel-Restaurant Zum Ring|h|||Ostring 41|45711||18m|1xd|o
+Landhotel Jammertal|h|4||Redder Straße 421|45711||1fz|1as|o
+Pension Breuckmann|h|||Lippestraße 5|45711||1jr|1me|o
+Zur Schleuse|h|||Ostring 112|45711||1b3|1x9|o
+Freizeitpark Klaukenhof|ch|3|1|Pelkumer Weg 51|45711||1av|22h|mo

@@ -1,0 +1,6 @@
+@de_badbibra|51.0|11.4|de|Bad Bibra
+Waldhotel|h||13|Am Schwimmbad 1|06647||1na|1ja|o
+Hotel Bibermühle|h|||Lauchaer Straße 36|06647||1lx|1go|o
+Kreta|mh||||||1ha|1f2|o
+Pension zum Biber|mo|||Lauchaer Straße 38|06647||1lr|1h2|o
+Maison d'hôtes (nom non renseigné)|mh||||||1lr|1h2|mo

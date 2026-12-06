@@ -1,0 +1,12 @@
+@de_badlippspringe|51.6|8.7|de|Bad Lippspringe
+Best Western Premier Park Hotel & Spa|h|4|173|Peter-Hartmann-Allee 4|33175||1fk|v9|o
+Gästehaus Jöring|mh|||Antoniusstraße 13|33175||1eg|zg|o
+Gästehaus Karenfeld|mh|||Antoniusstraße 12a|33175||1ed|ze|o
+Haus Strate|mh|||Josefstraße 12|33175||1cc|wy|o
+Hotel Scherf|h|||Arminiusstraße 23|33175||1fa|w4|o
+Kurheim Ritter|mh|||Im Bruch 12|33175||1ed|ww|o
+Vital Hotel|h||||||1hg|yb|o
+Appartement touristique (nom non renseigné)|ap||||||1f3|x0|mo
+Ferienwohnung Tintelott|ap|||Antoniusstraße 2a|33175||1dz|yo|mo
+Schmidt|ap||||||1ff|wc|mo
+W. Thull|ap||||||1fk|z0|mo

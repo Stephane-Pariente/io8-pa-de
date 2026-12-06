@@ -1,0 +1,9 @@
+@de_schiffdorf|53.3|8.5|de|Schiffdorf
+Ingeborgs Pension|mh||||||24u|1e0|o
+Chalet (nom non renseigné)|ch||||||1ib|2dn|mo
+Chalet (nom non renseigné)|ch||||||1i6|2d0|mo
+Chalet (nom non renseigné)|ch||||||1hv|2ci|mo
+Chalet (nom non renseigné)|ch||||||1hl|2c4|mo
+Chalet (nom non renseigné)|ch||||||1gl|2eu|mo
+Chalet (nom non renseigné)|ch||||||1gg|2fg|mo
+Ferienhaus Öko-Haus Spaden|ch|||Blinkstraße 28a|27619||250|10o|mo

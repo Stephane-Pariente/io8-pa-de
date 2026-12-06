@@ -1,0 +1,3 @@
+@de_kakenstorf|53.2|9.6|de|Kakenstorf
+Landgasthaus Zum Estetal|mh|||Bergstraße 11|21255||uq|19p|o
+Schullandheim Estetal|ah|||Estetal 9|21255||ul|16f|o

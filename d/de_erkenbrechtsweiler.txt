@@ -1,0 +1,5 @@
+@de_erkenbrechtsweiler|48.4|9.3|de|Erkenbrechtsweiler
+Gästezimmer Dieterich|mh||||||15m|15b|o
+Ferienwohnung Alb-Traum|ap||2|Friedrich-Römer-Straße 3|73268||17y|zj|mo
+Ferienwohnung im Mostkrug|ap||||||17p|10d|mo
+Hüttenstube|ap||||||17p|10k|mo

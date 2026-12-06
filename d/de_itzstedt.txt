@@ -1,0 +1,3 @@
+@de_itzstedt|53.7|9.9|de|Itzstedt
+Gasthaus Mohr|h||||||13k|1cd|o
+Motel Zum Sandkrug|mo|||Segeberger Straße 2|23845||tl|1zb|o

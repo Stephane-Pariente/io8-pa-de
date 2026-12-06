@@ -1,0 +1,23 @@
+@de_olbernhau|50.5|13.2|de|Olbernhau
+Asylbeweberheim|mh|||Grünthaler Straße 115|09526||162|1al|o
+Fam Dang Hotel|h|||Grünthaler Straße 85|09526||16c|16e|o
+Familie Uhlig|mh|||Saydaer Straße 2|09526||18c|13f|o
+Gasthaus und Pension Pulvermühle|mh|||Rungstockstraße 85|09526||14k|we|o
+Gasthof Dittmannsdorf|mh|||Dresdner Straße 105|09526||1iq|1f1|o
+Gasthof „Drei Linden“|mh|||Kleinneuschönberger Straße 37|09526||1bh|wn|o
+Gaststätte und Hotel Carola|h|||Zollstraße 37|09526||153|1em|o
+Gästehaus Waldterrasse|mh|||Heuweg 23|09526||1bf|ys|o
+Hotel Bielatal|h|||Freiberger Straße 310|09526||1fi|wy|o
+Hotel Zum Popp´schen Gut|h|||Zum Poppschen Gut 5|09526||17b|17e|o
+K. Schulze|mh|||Grünthaler Straße 56|09526||17h|149|o
+Pension Berggasse|h|||Berggasse 2|09526||18l|132|o
+Pension Elisabeth Schierig|mh|||Grünthaler Straße 49|09526||17g|14h|o
+Piroska Pension|mh|||Töpfergasse 18|||194|12a|o
+Saigerhütte|h|3|||||15n|1ar|o
+Windmühlenhof Tanneberger|mh|||Dresdner Straße 146a|09526||1ix|1g6|o
+Zur Wartburg|mh|||Saydaer Straße 1|09526||18h|135|o
+7-Täler-Apartment|ap|||Tellweg 2a|09526||19w|11g|mo
+Chalet (nom non renseigné)|ch|||Viehweg 10|09526||1sj|vw|mo
+Ferienwohnung Herold|ap|||Tempelweg 43a|09526||17h|15j|mo
+Ferienwohnung Rabe|ap|||Dörnthal 76|09526||1t2|122|mo
+Zirkuswagen und Elfenhaus|ch||||||1jl|1hs|mo

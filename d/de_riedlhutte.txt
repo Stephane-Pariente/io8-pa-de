@@ -1,0 +1,19 @@
+@de_riedlhutte|48.7|13.2|de|Riedlhütte
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Der Wieshof|h|||Anton-Hilz-Str. 8|94566||1m9|1fm||1
+Gasthaus-Pension-Braumandl|pe|||Siedlerstraße 7|94566||1l8|1cy||1
+Gästehaus am Goldberg|pe|||Herzogstr. 85|94566||1j7|1gs||1
+Hanneshof|pe|||Anton-Hilz-Str. 14|94566|||||1
+Hotel zum Friedl|h|3||Kirchstr. 28|94566||1lq|1go||1
+Altes Forsthaus|ap|||Hammerberg 29|94566||||m|1
+Bio-Ferienhaus|ch||||||1ja|1ha|mo
+Ferienwohnung "Auszeit"|ap|||Siedlerstr. 19|94566||||m|1
+Ferienwohnung Gaby Familie Wichtl|ap|||Böhmerwaldgasse 8 & 10|94566||||m|1
+Ferienwohnung Haus Rita|ap|||Hans-Watzlik-Straße 20|94566||||m|1
+Ferienwohnung Jolie|ap|||Kühbergweg 7|94566||||m|1
+Ferienwohnung Winterstetter "Am Waldglasgarten"|ap|||Böhmerwaldgasse 1|94566||||m|1
+Haus Christine, Haus Johanna|ap|||Glasersteig 1 a|94566||||m|1
+Haus Sonntag|ap|||Glasersteig 2|94566||||m|1
+Landhaus Friedl|ap|||Ziegelhüttenweg 17|94566||1n2|1gd|m|1
+Lusenblick|ap|||Neuhüttenweg 16|94566||||m|1
+Manu´s Hoizhütterl|ap|||Ziegelhüttenweg 25|94566||||m|1

@@ -1,0 +1,6 @@
+@de_wildeshausen|52.7|8.3|de|Wildeshausen
+Fillerberger Hof|h|||Dr.-Klingenberg-Straße 15|27793||1kk|159|o
+Gut Altona Hotel Restaurant|h||||||1m6|12q|o
+Wildeshauser Bahnhof|h|||Bahnhofstraße 22|27793||1j1|10n|o
+Wildeshauser Hof|h|||Im Hagen 3|27793||1jz|13p|o
+Wildeshauser Speicher|mh|||Grüne Straße 4|27793||1iz|122|o

@@ -1,0 +1,5 @@
+@de_horrweiler|49.7|7.8|de|Horrweiler
+Appartement touristique (nom non renseigné)|ap|||Schulstraße 1|55457||1j1|1aa|mo
+Ferienwohnungen am Weinberg|ap|||Binger Straße 16|55457||1jh|19g|mo
+Little Rhoihesse|ap|||Gensinger Straße 4;6|55457||1iy|195|mo
+Weingut Hessert|ap|||Schmitt-Horr-Straße 3|55457||1je|1aa|mo

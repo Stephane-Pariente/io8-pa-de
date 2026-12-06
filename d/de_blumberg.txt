@@ -1,0 +1,15 @@
+@de_blumberg|47.7|8.3|de|Blumberg
+Haus Ursula|mh||4|Pestalozzistraße 18|78176||13q|1uo|o
+Pension Fries|mh||1|Vor Weiden 15|78176||140|1uy|o
+Gasthaus zum Kranz|mh||||||u3|1ru|o
+Haus Tibet|mh||||78176||11n|1kk|o
+Hotel-Gasthof Hirschen|h|||Hauptstraße 72|78176||12r|1ry|o
+Hotel-Gasthof Kranz|h|||Kardinal-Bea-Straße 13|78176||1b4|1tf|o
+Landgasthaus Scheffellinde|mh|||Lindenstraße 8|78176||125|1jj|o
+Landhotel Löwen|mh||||||x1|1yh|o
+Pension Gisela|mh|||Blumberger Straße 3|78176||11e|1l8|o
+Christas Gästezimmer und Ferienwohnung|ap||3|Hauptstraße 125|78176||12q|1q5|mo
+Ferienwohnung Schafran|ap||2||||13v|1qx|mo
+Schafen im Stroh|ap||1|Blumberger Straße 27|78176||124|1jy|mo
+Ferienwohnung Fluck|ap|3||Im Dorstel 9|78176||19a|23e|mo
+Ferienwohnung Merk|ap|||Stadtweg 18a|78176||wi|1ys|mo

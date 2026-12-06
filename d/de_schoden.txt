@@ -1,0 +1,11 @@
+@de_schoden|49.5|6.4|de|Schoden
+Gasthaus Bidinger|mh|||Klosterstraße 30|54441||12r|1d5|o
+Ferienhaus Fisch|ap|||Hauptstraße 69|54441||12c|1d1|mo
+Ferienwohnung Bach|ap|||Weinbergstraße 159|54441||11i|1ea|mo
+Ferienwohnung Carl|ap|||Weinbergstraße 152|54441||11n|1eo|mo
+Ferienwohnung Heinzelfrauchen|ap|||Klosterstraße 39|54441||12l|1d2|mo
+Ferienwohnung Kirchen|ap|||Weinbergstraße 148|54441||11q|1es|mo
+Ferienwohnung Loch|ap|||Trierer Straße 13|54441||12t|1e2|mo
+Ferienwohnung Saarleuchtturm|ap||||||12j|1bs|mo
+Ferienwohnung am Saarradweg|ap|||Steinrausch 9|54441||11t|1dd|mo
+Ferienwohnungen Zeimet|ap|||Herrenbergstraße 4|54441||11w|1ex|mo

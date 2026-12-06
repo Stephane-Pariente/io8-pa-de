@@ -1,0 +1,7 @@
+@de_taucha|51.2|12.3|de|Taucha
+Zimmervermietung|mh||6||||1dn|1gw|o
+Pension Zur Parthe|mh||4|Graßdorfer Straße 15|04425||1er|1hm|o
+Apart Hotel & Pension|h|||Weststraße 1|04425||1do|1fo|o
+Hotel Ibis Leipzig Nord-Ost|h|||Leipziger Straße 125|04425||1bx|1d4|o
+Pension zum Schloßberg|mh||||||1e6|1in|o
+Zur Pension|mh||||||1e3|1j1|o

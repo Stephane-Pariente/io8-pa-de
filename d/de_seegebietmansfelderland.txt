@@ -1,0 +1,10 @@
+@de_seegebietmansfelderland|51.3|11.5|de|Seegebiet Mansfelder Land
+Strandhotel Aseleben|h||23|Zum Süßen See 8a|06317||1gr|1br|o
+Zur Forelle|mh||7||||1ga|1ky|o
+Bauernhaus Pension|mh||||||1go|1b4|o
+Gasthof Zahn|h|||Ernst-Thälmann-Ring 29 a|06317||13h|1hy|o
+Haus Vogelsee|h||||||1g2|1c7|o
+Pension Papa Dicken|mh||||||1w0|1fy|o
+The Glass-House Of Spirits|h||||||12a|19n|o
+Ferienapartement Meiss|ap|||Ernst-Thälmann-Straße 30|06317||1cz|11r|mo
+Ferienhaus am Lutherweg|ch|||Am Parkplatz 14-16|06317||1id|1jh|mo

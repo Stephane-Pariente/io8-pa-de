@@ -1,0 +1,17 @@
+@de_lugde|51.7|9.0|de|Lügde
+Altes Brauhaus (Ausser Betrieb)|h||||||1z6|1w5|o
+Berghotel Köterberg|h|||Köterberg 17|32676||174|2i0|o
+DGH Wörderfeld|mh|||Wörderfeld 24|32676||1lu|2gz|o
+Hotel Kempenhof|h|||Am Golfplatz 1|32676||21h|1q9|o
+Hotel Sonnenhof|h|||Zum Golfplatz 3|32676||20p|1uh|o
+Hotel Stadt Lügde|h|||Vordere Straße 35|32676||1zm|1wl|o
+Lippische Rose|h|||Detmolder Straße 35|32676||1di|2k3|o
+Lippischer Hof|h|||Untere Dorfstraße 3|32676||1lp|1y3|o
+Schierbrucher Krug|h|||Schierbruch 8|32676||1ms|289|o
+Verein der Förderung zur Baptisten-Brüder Gemeinde Augustdorf e.V.|mh||||||1g1|24o|o
+Waldblick|mh|||Goethestraße 27|32676||20u|1xy|o
+Westfälischer Hof|h|||Bahnhofstraße 25|32676||208|1xl|o
+Ettas Landhaus|ch|||Am Harzberg 17|32676||1q7|1il|mo
+Ferienwohnung Amselnest|ap|||Obere Dorfstraße 53|32676||1k2|1zw|mo
+Hôtel (nom non renseigné)|h|||Untere Dorfstraße 3|32676||1lo|1y1|mo
+Lüttjett Huus|ch|||Kanalstraße 20|32676||1zp|1wv|mo

@@ -1,0 +1,6 @@
+@de_aldersbach|48.4|12.9|de|Aldersbach
+Gasthaus Zur Post|mh|||Hauptstraße 32|94501||1ib|sh|o
+Gästehaus Hötzl|mh||||||1mv|tz|o
+Pension Zur Miadl Baile|mh|||Untere Römerstraße 75a|||1rf|17r|o
+Schloß Walchsing|mh|||Hausergasse 5|94501||1lt|1f3|o
+Maison d'hôtes (nom non renseigné)|mh||||||1ar|1fw|mo

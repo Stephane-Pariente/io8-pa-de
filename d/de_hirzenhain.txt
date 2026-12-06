@@ -1,0 +1,3 @@
+@de_hirzenhain|50.2|9.0|de|Hirzenhain
+Stolberger Hof|mh|||Nidderstraße 14|63697||1hr|11k|o
+Ferienhof Weiss|ap|||Wilhelm-Leuschner-Straße 34|63697||1hb|138|mo

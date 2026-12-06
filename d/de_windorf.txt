@@ -1,0 +1,14 @@
+@de_windorf|48.5|13.1|de|Windorf
+Ferienhof Stadler|mh||||||zl|1cz|o
+Fischerstüberl|h|||Fischerstraße 5|94575||sw|1pz|o
+Franzlbauernhof|mh|||Stampfing 5|94575||wr|1i6|o
+Gasthaus Danzer|mh||||||tr|1jh|o
+Landgasthof Moser|h|||Marktplatz 40|94575||yf|xy|o
+Stadl-Kräuter-Hotel|h||||||sd|1w7|o
+Zum Goldenen Anker|h|||Marktplatz 42|94575||ye|y1|o
+Haus Aurelia|ch||4|Am Büchlberg 71|94575||18j|191|mo
+Haus Laura|ch||4|Am Büchlberg 69|94575||18j|194|mo
+Haus Rose|ch||4|Am Büchlberg 61|94575||18c|19f|mo
+Haus Viviane|ch||3|Am Büchlberg 52|94575||18h|18z|mo
+Schwarzkobel Privatlodge|ch|||3|94575||1ax|ys|mo
+Vogelnest|ap|||4|94575||1aw|yp|mo

@@ -1,0 +1,4 @@
+@de_offenberg|48.7|11.8|de|Offenberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Willi's Saustadl|mh|||Kleinschwarzach 1|94560||14d|86x|o
+Campingplatz Kapfelberg|cp|||Kapfelberg 2|94560||1s6|1g5|m|1

@@ -1,0 +1,43 @@
+@de_markdorf|47.5|9.2|de|Markdorf
+Hotel Adler|h||16|Meersburger Straße 2|88677||1jv|12m|o
+Hotel Krone Markdorf|h|||Hauptstraße 2|88677||1ph|1gk|o
+Landgasthof Linde|mh|||Teuringerstraße 1|88677||1p1|1sa|o
+Sonne|mh||||||1o4|206|o
+Wirthshof|h|4||Steibensteg 10|88677||1nt|1m5|o
+Kräuter-Chalet|ch||1||||1ju|13a|mo
+Appartement touristique (nom non renseigné)|ap||||||1kv|wq|mo
+Das Adler|ap||||||1p9|1hc|mo
+FeWo Familie Walther|ap||||||1qt|1h7|mo
+FeWo Markdorf 1 + 2|ap||||||1od|1j7|mo
+Ferienhof Gehrenberg|ap|||Im Gehrenberg 1|88677||1qr|1s6|mo
+Ferienwohnung Angelina|ap|||Ravensburger Straße 39/1|88677||1ov|1iq|mo
+Ferienwohnung Eure Auszeit|ap||||||1rc|1g2|mo
+Ferienwohnung Evita|ap||||||1po|1s4|mo
+Ferienwohnung Haus Angelika|ap||||||1q6|1f8|mo
+Ferienwohnung Lemkamp|ap||||||1ph|1gz|mo
+Ferienwohnung Weißenberger|ap||||||1nu|1f6|mo
+Ferienwohnung Wile Away Gerland|ap||||||1r1|1h1|mo
+Ferienwohnung Wohlfühlzeit|ap||||||1oo|1fm|mo
+Ferienwohnungen Steffelin|ap||||||1js|13e|mo
+Gästezimmer Bürgerstuben|ap||||||1od|1gk|mo
+Haus Apfelblüte|ap||||||1k4|125|mo
+Haus Bechinger|ap||||||1qi|1fm|mo
+Haus Brugger|ap||||||1na|1nl|mo
+Haus Dilpert City-Appartement|ap||||||1ph|1g8|mo
+Haus Dilpert Fewo Deluxe|ap||||||1pk|1hm|mo
+Haus Dilpert Fewo Familienhafen|ap||||||1pj|1ga|mo
+Haus Dilpert Fewo Schillerstraße|ap||||||1r0|1ga|mo
+Haus Hammer|ap||||||1os|1jt|mo
+Haus Klara Koch|ap||||||1o4|1nl|mo
+Haus Knödler|ap||||||1rs|1wi|mo
+Haus Marta|ap||||||1hi|1j0|mo
+Haus Raming|ap||||||1nt|1gz|mo
+Haus Rid|ap||||||1pn|1il|mo
+Haus Schick|ap||||||1ls|1e7|mo
+Haus Seeblick|ap||||||1sn|1g5|mo
+Haus Sprißler|ap||||||1ky|16x|mo
+Haus Würms|ap||||||1nf|1ow|mo
+Haus Zurell|ap||||||1p0|1g7|mo
+Hundweilerhof|ch|||3/1|88677||1hk|14k|mo
+Miller's Biohof|ap||||||1fu|159|mo
+Stüblehof|ap||||||1lp|1dv|mo

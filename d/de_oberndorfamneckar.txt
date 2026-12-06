@@ -1,0 +1,8 @@
+@de_oberndorfamneckar|48.1|8.4|de|Oberndorf am Neckar
+Gasthof-Hotel zum Wasserfall|h|3|40|Lindenstraße 60|78727||1go|18j|o
+Gasthof Krone|h|||Schramberger Straße 39|78727||1eb|12t|o
+Gasthof Traube|h|||Schramberger Straße 35|78727||1ea|133|o
+Gästehaus Dependance Zum Wasserfall|mh|||Wasserfallstraße 46|78727||1gm|18r|o
+Gästehaus Melber|mh|||Bismarckstraße 4|78727||1i7|1dk|o
+Mein Motel|h|||Von-Gunzert-Straße 2|78727||1hq|16k|o
+Pension Dölker|mh|||Hauptstraße 39|78727||1gy|1b0|o

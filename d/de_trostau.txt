@@ -1,0 +1,4 @@
+@de_trostau|49.9|11.8|de|Tröstau
+Golfhotel Fahrenbach|h|||1|95709||tg|17v|o
+Gästehaus Panzer|h||||||z0|115|o
+Hotel-Restaurant Bauer|h|||Kemnather Straße 22|95709||ui|14q|o

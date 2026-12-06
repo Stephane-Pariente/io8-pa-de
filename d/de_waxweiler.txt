@@ -1,0 +1,5 @@
+@de_waxweiler|49.9|6.2|de|Waxweiler
+Haus Irsfeld|h||||||1hi|19b|o
+Hotel Am Schwimmbad|h|||Bahnhofstraße 8|54649||1hn|18p|o
+Landhaus|ah|||Hardt 2|||1i8|1xw|o
+Pension Sanni|mh|||Trierer Straße 8|54649||1hj|1a7|o

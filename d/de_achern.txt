@@ -1,0 +1,6 @@
+@de_achern|48.5|7.9|de|Achern
+mightyTwice Hotel Achern|h||123|Illenauer Straße 49|77855||yq|1e3|o
+Hotel Sonne Eintracht|h||85|Hauptstraße 112|77855||zy|1d6|o
+RatsKeller|h||6|Ratskellerstraße 2|77855||zq|1c1|o
+Kininger's Hirsch|h||5|Oberacherner Straße 26|77855||wv|1f4|o
+Landhotel zum Wagen|h|||Kirchwegstraße 10|77855||17v|1ft|o

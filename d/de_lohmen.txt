@@ -1,0 +1,7 @@
+@de_lohmen|50.8|11.9|de|Lohmen
+Hotel Landhaus Nicolai|h||39|Basteistraße 122|01847||1g8|ge9|o
+Gasthof & Pension Uttewalde|mh||18|Grundstraße 6|01847||1cp|ggw|o
+Berghotel Bastei|h|4|||01847||19b|gqu|o
+Pension Weberhof|mh|||Grundstraße 13|01847||1ct|ggs|o
+Forsthaus Lähnwitz|ch|4||Garden 1|18276||mcw|12n|mo
+Gästezimmer Morgenstern|ap||||||1g4|g80|mo

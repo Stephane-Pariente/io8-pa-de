@@ -1,0 +1,18 @@
+@de_oyten|52.9|8.8|de|Oyten
+Aparthotel Höper|h|||Hauptstraße 62|28876||18j|1pc|o
+Avanos|h||||||180|144|o
+Die kleine Dorfpension|mh||||||10l|1rs|o
+Falk|h||||||180|147|o
+Hotel Am Steendamm|h|||Oyterdamm 29|28876||18b|1fy|o
+Hotel Garni Fehsenfeld|h|||Hauptstraße 50|28876||18m|1q1|o
+Hotel Garni Rennekamp|h|||Hauptstraße 68|28876||18n|1p2|o
+Hotel Im Forth|h|||Thünen 32|28876||15k|1q8|o
+Hotel Lindas Schank & Speiselokal|h|||Schulstraße 1|28876||183|1no|o
+Hotel am Markt|h|||Hauptstraße 85|28876||18d|1nv|o
+Hotel im Wiesengrund|h|||Oyterdamm 62|28876||17z|1cd|o
+Motel 24h|mo||||||17n|1an|o
+Pension Hotel Langhans|h|||Bachstraße 2|28876||182|1ls|o
+Pension im Heidor|mh|||Heidort 19|28876||18q|23w|o
+Roadrunner|h|||Achimer Straße 50|28876||15a|1t0|o
+Thünenhof|h|||Thünen 24|28876||15u|1q5|o
+Ferienwohnung Allertal|ap||||||12z|1r4|mo

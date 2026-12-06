@@ -1,0 +1,9 @@
+@de_butzow|53.7|11.8|de|Bützow
+Mühlenvilla am Bützower Hafen|mh||3|Bahnhofstraße 3|18246||14w|1g5|o
+Bützower Hof|h|||Langestraße 9|18246||14z|1fi|o
+Hotel am Markt|h|||Am Markt 11|18246||157|1ev|o
+Pension "Am Stadtpark"|mh|||Am Stadtpark 29|18246||13f|1i1|o
+Pension Seehof|mh||||||11h|175|o
+Stadtzentrum|mh|||Langestraße 31|18246||152|1ey|o
+Aeppelhof 🍎🏠 - Ferienwohnung|ap||||||1f5|16b|mo
+Appartement touristique (nom non renseigné)|ap|||An der Bleiche 3|||15r|1dy|mo

@@ -1,0 +1,5 @@
+@de_barkhagen|53.3|12.0|de|Barkhagen
+Gutshaus Barkow|h|||Heinrich-Zander-Straße 34|19395||19x|1dc|o
+Appartement touristique (nom non renseigné)|ap||||||1a3|1e8|mo
+Ferienwohnungen Steinhäuser|ap|||Heinrich-Zander-Straße 31|19395||19p|1dn|mo
+Gästehaus Bärenhof|ap|||Ausbau am See 4|19395||17h|13y|mo

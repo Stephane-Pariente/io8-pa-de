@@ -1,0 +1,4 @@
+@de_artern|51.2|11.1|de|Artern
+Hotel & Restaurant Weinberg|h|||Weinberg 1|06556||1am|1ik|o
+Pension & Gaststätte Friedchen|h|||Nordstraße 1|06556||194|1lp|o
+Ferienwohnung Schönfeld|ap|||Ringlebener Straße 55|06556||19p|19b|mo

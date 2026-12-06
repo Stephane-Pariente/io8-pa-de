@@ -1,0 +1,11 @@
+@de_heidenheimanderbrenz|48.5|10.0|de|Heidenheim an der Brenz
+Brenz Hotel|h||||||1dv|167|o
+ECOME Hotel|h|||Kanalstraße 2|89522||1dw|181|o
+Grüner Baum|h||||||122|16c|o
+Hotel Hirsch|h|||Buchhofsteige 3|89522||17p|16z|o
+Peerless Dine im Lamm|mh|||Carl-Schwenk-Straße 40|89522||17t|18k|o
+Schlosshotel Hellenstein|h|||Hugo-Rupf-Platz 2|89522||1c4|14z|o
+Sekra Stadthotel|h|||Schmittenstraße 4|89522||17w|17d|o
+The Taste|h|4|||||1ex|141|o
+Weiße Rose by Strada|h||||||1da|19m|o
+Hôtel (nom non renseigné)|h||||||1c3|15v|mo

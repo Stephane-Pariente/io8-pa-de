@@ -1,0 +1,9 @@
+@de_wintrich|49.7|6.8|de|Wintrich
+Brühler Hof|h||26|Im Brühl 1|54487||1ez|15m|o
+Weingutshotel St. Michael|h||19|Moselweinstraße 4|54487||1ds|15u|o
+Moselblick|h||12|Bergstraße 42|54487||1f2|176|o
+Gästehaus Lorenz|mh||5|Römerstraße 11a|54487||1ea|16h|o
+Ferienweingut Matthiashof|mh||||||1er|16j|o
+Martinerhof|mh||||||1fr|16k|o
+Moselhotel Weinhaus Simon|h|3||Am Martiner Garten 3|54487||1fo|167|o
+Haus Konni|ap||1|Weingartenstraße 19|54487||1eb|16i|mo

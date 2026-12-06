@@ -1,0 +1,14 @@
+@de_burg|52.1|11.6|de|Burg
+Hotel garni „Zum Hagen“|h||13|Unterm Hagen 68|39288||1ck|1zj|o
+Hotel "Pension Mühlenhof"|h||8|Berliner Chaussee 45|39288||1es|2l3|o
+Elbdomäne Niegripp|mh||7|Detershagener Weg 5B|39288||19t|19z|o
+Ferienwohnungen "Zum Zerbster Tor"|mh|||Zerbster Straße 31|39288||1b4|207|o
+Gasthaus “Zur Sonne”|mh|||Alte Bergstraße 5|39288||1hh|1i0|o
+Hotel Villa Wittstock|h|||Blumenthaler Landstraße 7|39288||1du|1x9|o
+Hotel „Carl von Clausewitz“|h|3||In der Alten Kaserne 35|39288||1ah|1ul|o
+Pension Briesemeister|h|||Alte Friedenstraße 6|39288||1h7|1gw|o
+Pension32|mh|||Magdeburger Straße 32|39288||1av|1xf|o
+REGIOHOTEL Wittekind|h|||An den Krähenbergen 2|39288||14e|26p|o
+Ferienwohnung Gröpler|ap||||||1am|22i|mo
+Fischmann|ap|||Magdeburger Chaussee 52|39288||19x|1wi|mo
+Zimmervermietung Hannelore Schmidt|ap|||Magdeburger Chaussee 50|39288||19y|1wj|mo

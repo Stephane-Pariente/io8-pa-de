@@ -1,0 +1,15 @@
+@de_leinefeldeworbis|51.2|10.1|de|Leinefelde-Worbis
+Pension Volgenandt|mh||8|Otto-Reutter-Straße 28|37327||1my|1pq|o
+Burghotel Scharfenstein|h|||Scharfenstein 1|37327||19c|1b1|o
+Gasthaus Zur Linde Wintzingerode|mh|||Am Mühlenberg 25|37339||1w2|1ta|o
+Gasthof Bodenstein|mh|||Burgstraße 6|37339||1yk|1w5|o
+Hotel "Drei Rosen"|h|||Braustraße 1 - 3|37339||1pb|20k|o
+Hotel Deutsches Haus|h|||Bahnhofstraße 16|37327||1g7|1q4|o
+Hotel und Gasthaus "Zur Leinequelle"|h|||Johann-Carl-Fuhlrott-Straße 50|37327||1ga|1ox|o
+Hotel und Restaurant 'Haus Eichsfeld'|h|||Birkunger Straße 25|37327||1fc|1rx|o
+Hotel und Restaurant Wiesengrund|h|||Am Wiesengrund 1|37339||1qx|1wy|o
+Hotel und Restaurant „Zur Wipper“|h|||Nordhäuser Straße 43|37339||1o8|22s|o
+Leinotel|h|||An der Schwellenbeize 6a|37327||1fy|1sp|o
+Pension Apel|mh||||||1h0|1q6|o
+Pension Kullmann|h|||Hauptstraße 67-69|37327||1fk|1zk|o
+Bonda Ranch Houses|ch||||||1on|1xx|mo

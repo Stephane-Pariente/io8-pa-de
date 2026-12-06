@@ -1,0 +1,8 @@
+@de_freibergamneckar|48.8|9.0|de|Freiberg am Neckar
+Gasthof Sammet|ah|||Bietigheimer Straße 10|71691||136|1f8|o
+Gästehaus Rössle|mh||||||12h|1kl|o
+Hotel Baumann|h||||||11i|1dl|o
+Hotel Rössle|h|3|||||12i|1kp|o
+Hotel Schober|h||||||10h|1k2|o
+Hotel am Wasen|h|3||Wasenstraße 7|71691||12n|1kh|o
+Rübli|h|||Bahnhofstraße 14|71691||108|1j6|o

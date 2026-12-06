@@ -1,0 +1,46 @@
+@de_jena|50.7|11.4|de|Jena
+Dorint Hotel Esplanade Jena|h|4|140|Carl-Zeiß-Platz 4|07743||1r7|1e9|o
+JNA-Hotel|h||26|Weimarische Straße 14|07751||1ze|tt|o
+Hotel Papiermühle|h||24|Erfurter Straße 102|07743||1tx|17w|o
+Scala Turm Hotel|h|4|18|Leutragraben 1|07743||1rl|1f6|o
+Ziegenhainer Tal|h|3|17|Ziegenhainer Straße 107|07749||1p7|1p3|o
+CityHotel Jena - Villa am Paradies|h|3|10|Knebelstraße 3|07743||1qn|1g8|o
+Pension Bertha|mh||5|Westbahnhofstraße 9|07745||1qb|1dk|o
+Ferienwohnung Kohlmann|mh||2|Jenaer Straße 9a|07751||1x8|182|o
+Pension Steffenhagen|mh||2|Mittelstraße 49|07745||1q3|1c2|o
+Adria-Grill|h|||Wenigenjenaer Ufer 15|07749||1ss|1ik|o
+Akademiehotel|h|||Am Stadion 1|07749||1nm|1gh|o
+Akademiehotel - Hotel am Stadion|h|||Am Stadion 1|07749||1nl|1gi|o
+B&B Hotel|h|||Am Anger 32|07743||1sv|1ha|o
+Best Western Hotel|h|4|||||1gq|1fc|o
+Fuchsturm Berggaststätte|mh|||Turmgasse 26|07749||1q3|1po|o
+Gästehaus Am Herrenberge 11|ah|||Am Herrenberge 11|07745||1nf|184|o
+Gästehaus Burgblick|h|||Alte Dorfstraße 16a|07751||1g2|1s7|o
+Gästewohnungen Weigand|mh|||Bachstraße 34|07743||1ru|1ei|o
+Haus Orchideental|h|||Alte Hauptstraße 32|07745||1db|1fn|o
+Hostel Jena|ah|||Lassallestraße 8|07743||1s3|1d2|o
+Hotel & Bowling Jembo-Park|h|3|||||1fo|1ge|o
+Hotel Eulensteins|h|||Oberlauengasse 26|07743||1r6|1gl|o
+Hotel Schwarzer Bär|h|||Lutherplatz 2|07743||1s0|1gv|o
+Hotel Vielharmonie|h|||Bachstraße 14|07743||1rs|1e9|o
+Internationales Jugendgästehaus|ah|||Am Herrenberge 3|07745||1ne|18q|o
+Maxx Hotel Jena|h|||Stauffenbergstraße 59|07747||1e2|1jm|o
+Neue Pension Stadtmitte|mh|||Neugasse 1|07745||1qu|1ff|o
+Pension Berghof|mh|||Schafberg 4|07751||1fv|1si|o
+Pension Irrgang|mh|||Alte Dorfstraße 35|07751||1gm|1sr|o
+Pension Leutratal|mh||||||1b3|19x|o
+Pension Panorama|mh|||Schafberg 22|07751||1fv|1tq|o
+Pension Wirtamberg|mh|||Alte Dorfstraße 20a|07751||1g7|1se|o
+Thüringer Hof|h|||Westbahnhofstraße 8|07745||1qe|1dq|o
+Zur Noll|h|||Oberlauengasse 19|07743||1rd|1gl|o
+Zur Schweiz|mh|||Quergasse 15|07743||1ru|1e4|o
+Zur Weintraube|h||||||1ha|1fb|o
+Chalet (nom non renseigné)|ch||||||28x|1j7|mo
+Ferienwohnung Cordelia Jeschag|ap|||Reinholdweg 6|07743||1v1|1f3|mo
+Ferienwohnung Saaletalblick|ap||||||23b|21n|mo
+Ferienwohnungen Zentrum|ap|||Lutherstraße 25|07743||1r9|1df|mo
+Feuer & Flamme|ch|||Lange Straße 16|07751||1yn|1tn|mo
+Limehome|ap|||Teichgraben 1|07743||1r1|1fd|mo
+Preiswerte Zimmervermietung|ch|||Großschwabhäuser Straße 11|07751||20c|vy|mo
+Villa Sonne|ap||||||1tq|1ba|mo
+„Alte Mühle“|ap|||Göschwitzer Straße 9c|||1id|1it|mo

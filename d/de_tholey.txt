@@ -1,0 +1,9 @@
+@de_tholey|49.3|6.9|de|Tholey
+DJH Schaumberg-Jugendherberge|ah|||Am Schaumberg|66636||1h2|123|o
+Gästehaus St. Lioba|h|||Im Kloster 3|66636||1ef|10n|o
+Hotel Hofgut Imsbach|h|||Hofgut Imsbach 1|66636||1no|wj|o
+Hubertus|h||||||1ej|10n|o
+Schauenburg|h|||Am Schaumberg 19|66636||1gc|123|o
+FeWo Imsbach|ap||||||1np|wt|mo
+Ferienwohnung Mauritius|ap||||||1e3|110|mo
+Klees|ch||||||1ek|zj|mo

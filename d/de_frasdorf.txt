@@ -1,0 +1,8 @@
+@de_frasdorf|47.6|12.1|de|Frasdorf
+Chiemsee Chalet|h|||2|83112||1ge|1ga|o
+Gasthof Hochries|h|||Hauptstraße 3|83112||1kd|1gk|o
+Goldener Pflug|h|||Humprehtstraße 1|83112||1ls|1p4|o
+Jugendhaus Haslau|ah|||2|83112||1h1|1h4|o
+Landgasthof Karner|h|||Nußbaumstraße 6|83112||1jm|1eo|o
+Stubn in der Frasdorfer Hütte|mh|||Zellboden 2|83112||1b0|1i8|o
+Hôtel (nom non renseigné)|h|||Hauptstraße 3|83112||1kc|1gk|mo

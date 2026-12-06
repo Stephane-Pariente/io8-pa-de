@@ -1,0 +1,12 @@
+@de_immenstadtiallgau|47.4|10.0|de|Immenstadt i.Allgäu
+Haxenwirt Hotel|h||25|6 1/2|87509||1ly|225|o
+Ferienhof Metzeler|mh||||||18w|11m|o
+Ferienhof Paintner|mh||||||193|111|o
+Hagenauer Hof|mh||||||198|11f|o
+Haus Bleichgut|mh|||12|87509||1a6|10d|o
+Landgasthaus Jägerhaus|h||||||18w|12w|o
+Reuterhof|mh||||||1b2|12f|o
+Risthof|mh||||||1ai|12v|o
+Bergstätter Hof|ap||||||1jy|1fx|mo
+Bio-Bergbauernhof Bentele|ap||||||1ax|11b|mo
+Ferienhof Felder|ap||||||1a0|108|mo

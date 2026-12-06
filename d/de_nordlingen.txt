@@ -1,0 +1,13 @@
+@de_nordlingen|48.7|10.3|de|Nördlingen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+2nd Home Hotel|h|||Luntenbuck 9|86720||17k|1i0||1
+Arthotel ANA Flair|h|||Bürgermeister-Reiger-Straße 14|86720||15s|1im|o
+Café Altreuter|h|||Marktplatz 11|86720||15x|1g9|o
+Gasthof Walfisch|mh|||Hallgasse 15|86720||15q|1g5|o
+Goldener Schlüssel|mh|||Augsburger Straße 24|86720||14q|1il|o
+Hey Lou Hotel Nördingen|h|||Maria-Penn-Straße 5|86720||14w|1j8|o
+Hotel Sonne|h|||Marktplatz 3|86720||162|1gd|o
+JUFA Nördlingen|h|||Bleichgraben 3a|86720||176|1h3|o
+NH Klösterle Nördlingen|h|4|||||16j|1g8|o
+Ferienwohnung Caramel|ap|||Wiesenstraße 19|86720||185|1dd|mo
+Haus Walkmuehle|ap||||||15w|1ey|mo

@@ -1,0 +1,8 @@
+@de_helmstedt|52.1|10.9|de|Helmstedt
+Best Western Hotel Helmstedt|h|4||Chardstraße 2|38350||111|xy|o
+Gaststätte & Hotel Goldener Stern|h|||Gröpern 48|38350||zu|tb|o
+Hotel "Der Quellenhof"|h|||Brunnenweg 19|38350||119|17r|o
+Hotel Knigge|h|||Leuckartstraße 54|38350||10i|t9|o
+Parkhotel|h|||Albrechtstraße 1|38350||108|tr|o
+Pension Schulz|mh|||Carlstraße 5|||110|t3|o
+Sonntags Hotel|h|||Holzberg 29|38350||z8|ui|o

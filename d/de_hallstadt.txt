@@ -1,0 +1,7 @@
+@de_hallstadt|49.8|10.7|de|Hallstadt
+Hotel Bamberg Inn|h||39|Bamberger Straße 76|96103||xz|1cd|o
+Feierabend Monteurzimmer Bamberg-Hallstadt|mh|||Lichtenfelser Straße 26|96103||108|1do|o
+Goldener Adler|h|4||Lichtenfelser Straße 33|96103||10b|1ds|o
+Pension Pfänder "Zum Florian"|mh||||||w8|1bz|o
+Ferienwohnung Hallstadt|ap||||||zv|1gm|mo
+Ferienwohnung Rustica|ap||||||zi|1cp|mo

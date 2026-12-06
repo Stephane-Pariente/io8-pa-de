@@ -1,0 +1,6 @@
+@de_burgwedel|52.3|9.7|de|Burgwedel
+Hotel Romantico|h|||Im Mitteldorf 17|30938||1h5|16n|o
+Hotel am Springhorstsee|h||||||1ko|121|o
+Kokenhof|h|||Isernhägener Straße 3|30938||1h3|13m|o
+Marktkieker|h|||Am Markt 7|30938||1hh|16x|o
+Hôtel (nom non renseigné)|h||||||1n3|1o1|mo

@@ -1,0 +1,5 @@
+@de_lauterecken|49.5|7.4|de|Lauterecken
+Haus Dora|mh||||||11s|1am|o
+Hotel Pfälzer Hof|h|3||Hauptstraße 12|67742||160|1gs|o
+Ferienhaus Nepomuk|ch|||Bergstraße 39|67742||15j|1hq|mo
+Ferienwohnung Wiesweiler|ap||||||12s|1ai|mo

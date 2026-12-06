@@ -1,0 +1,9 @@
+@de_lathen|52.7|7.1|de|Lathen
+Hotel Restaurant Lathener Marsch|h||19|Marschstraße 4|49762||181|1km|o
+Hotel Garni Forsthaus|mh||6|Niederlangener Straße 4|49762||1b2|1qd|o
+Hilter Mühle|mh||5|Hilter Berg 5|49762||z6|1mj|o
+B&B Kleinhuis|mh|||Wübbenkamp 11|49762||16i|1r2|o
+Freizeitheim Hof Beel|ah||||||13h|19y|o
+Auberge de jeunesse (nom non renseigné)|ah||||||17n|1fn|mo
+Ride & Bike|ch||||||10o|1df|mo
+Zur Hilter Schleuse|ap||||||10q|1dd|mo

@@ -1,0 +1,4 @@
+@de_dienheim|49.7|8.2|de|Dienheim
+Gästehaus Alte Küferei Dienheim|mh|||Berliner Straße 66|55276||12k|173|o
+Zum Deutschen Eck|mh|||Rheinstraße 35|||12f|15o|o
+Ferienwohnung Marianne|ap|||Am Ehrenmal 14|55276||12d|16x|mo

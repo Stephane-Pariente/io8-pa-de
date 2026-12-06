@@ -1,0 +1,5 @@
+@de_breitbrunnamchiemsee|47.7|12.2|de|Breitbrunn am Chiemsee
+Ferienhaus am Chiemsee|mh||||83254||1fh|1hm|o
+Gästehaus Danglhof|mh||||||1eo|1jb|o
+Gästehaus Wagnerhof|ap|||Seestraße 31|83254||1f2|1j1|mo
+Zuhäusl|ap|||Gstadter Straße 19|83254||1gf|1kb|mo

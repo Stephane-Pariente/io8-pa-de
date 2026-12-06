@@ -1,0 +1,8 @@
+@de_blekendorf|54.1|10.5|de|Blekendorf
+Belle Haven|mh|||Birkenweg 1|24327||1lu|163|o
+Elida|mh|||Lütjenburger Straße 1a|24327||1eb|1bo|o
+Ferienhaus Massmann|mh||||||1ee|1ed|o
+Bauernhof Familie Maßmann|ch|||Sandweg 8|24327||1ee|1e7|mo
+Ferienhof Wiesengrund|ap||||||18x|1lp|mo
+Ferienhof am Steincamp|ch|||Steinkamp 7|24327||1g6|12l|mo
+Fieravendhuus|ch|||Lindenstraße 24|24327||177|1d0|mo

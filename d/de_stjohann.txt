@@ -1,0 +1,6 @@
+@de_stjohann|48.3|9.2|de|St. Johann
+Albhotel Bauder|h|||Albstraße 4-6|72813||135|1b7|o
+Gasthof Landhotel Hirsch|h|||Hirschstraße 4|72813||16k|134|o
+Haus Rosa|mh||||||zy|1ee|o
+Landgasthof Hirsch|h||||||10i|1eb|o
+Ferienwohnung am Roßbrunnen|ap|||Roßbrunnenstraße 7/1|||12w|1bs|mo

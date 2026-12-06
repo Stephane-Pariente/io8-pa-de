@@ -1,0 +1,14 @@
+@de_bernburgsaale|51.6|11.6|de|Bernburg (Saale)
+Busse|mh||||||19o|1id|o
+Cityhotel Bernburg|h|||Lindenstraße 1c|06406||1hw|13x|o
+Florion|mh||||||1ea|15y|o
+Fürsteneck|h|||Große Einsiedelsgasse 2|||1in|12m|o
+Liebknecht|h|||Liebknechtstraße 13|||1i8|14n|o
+Pension Berlin|h|||Steinstraße 10|||1hj|14a|o
+Pension Yvonne Barth|mh||||||1i2|12z|o
+Pensionett|mh|||Friedensallee 38|||1it|154|o
+SL´otel|h|||Heinrich-Zille-Straße 2|06406||1hq|12z|o
+Zur Linde|mh|||Am Alten Turm 24|06406||15n|1wj|o
+City - Appartement 1 und 2|ap|||Lindenstraße 1c|06406||1hv|144|mo
+Maison d'hôtes (nom non renseigné)|mh||||||193|1ik|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kaiser-Otto-Straße 26|06406||15m|1wi|mo

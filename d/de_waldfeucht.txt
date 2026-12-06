@@ -1,0 +1,11 @@
+@de_waldfeucht|50.9|5.8|de|Waldfeucht
+Islandpferdereitschule Frilinghoven|mh|||Frilinghoven 33|52525||197|1jf|o
+Kutschen Schnitzler|mh|||Stiftsgasse 2|52525||19w|1gj|o
+Landgasthof "Haus Lutgen"|mh|||Paulisweg 40|52525||1fo|1pp|o
+Pension Haus Waldfeucht|mh|||Brabanter Straße 63|52525||1a1|1gi|o
+Ponyhof Wefel|mh|||Anton-Laumen-Straße 22|52525||16v|1pz|o
+Ferienwohnung "Die Kutschen-Oase"|ap|4||Hartweg 36|52525||16o|1in|mo
+Ferienwohnung Vidok|ap|||Am Driesch 32|52525||1ht|1vm|mo
+Ferienwohnung Wenrich|ap|||Brabanter Straße 4|52525||196|1i9|mo
+Ferienwohnungen "Altes Bürgermeisterhaus"|ap|||Brabanter Straße 88|52525||1ah|1ft|mo
+Pension am Haas|ch|||Am Haas 41|52525||1f0|1vi|mo

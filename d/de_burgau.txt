@@ -1,0 +1,10 @@
+@de_burgau|48.3|10.2|de|Burgau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Burgau-Hotel Sonnenhof***S|h|||Kapuzinerstr. 3|89331|||||1
+Gasthof Jehle|h||||||103|13m|o
+Pension Agnes|mh||||||10j|1k8|o
+Pension Futterknecht|mh||||||11k|1ll|o
+Pension Knochenmühle|mh|||Bahnhofweg 5|89331||zy|1ms|o
+Pension Theresia|mh||||||zk|1le|o
+l'appartements|ap||17|Pfarrer-Völk-Straße 8|89331||10l|13m|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12v|y1|mo

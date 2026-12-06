@@ -1,0 +1,9 @@
+@de_rochlitz|50.9|12.6|de|Rochlitz
+Pension Maria Rochlitz|mh||6|Rathausstraße 15|09306||14j|1jo|o
+Ferienwohnung "Murmelbau"|ap||1|Zaßnitzer Straße 19|09306||13t|1hy|mo
+Ferienhäusl Lange|ch|||Hauptstraße 14|09306||14h|1jt|mo
+Ferienwohnung "Am Storchennest"|ap|||Am Ring 11a|09306||1bb|1i7|mo
+Ferienwohnung "Betty's Home"|ap|||Gärtnerstraße 1|09306||14y|1ki|mo
+Ferienwohnung Wolf|ap|||Stöbniger Straße 4|09306||16x|1lo|mo
+Ferienwohnung am Schloss Rochlitz|ap|||Mühlplatz 4|09306||14e|1hv|mo
+Waldschlösschen|ap|||Rochlitzer Berg 1|||ym|1b9|mo

@@ -1,0 +1,4 @@
+@de_langenselbold|50.0|8.9|de|Langenselbold
+Konferenzhotel Ysenburger Hof|h||82|Gelnhäuser Straße 5|63505||1cr|13m|o
+Hotel Restaurant Dragonerbau|h|||Schloßpark 7|63505||1c2|12f|o
+Naturfreundehaus Wingertskippel|ch||||||1fc|19b|mo

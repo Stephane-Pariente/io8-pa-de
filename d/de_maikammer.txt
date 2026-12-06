@@ -1,0 +1,13 @@
+@de_maikammer|49.2|8.0|de|Maikammer
+Gasthaus zum Winzer|mh|||Weinstraße Süd 8|67487||sx|109|o
+Goldener Ochse|h|||Marktstraße 4|67487||t2|10f|o
+Gästehaus Mandelhöhe|h|||Maxburgstraße 9|67487||ul|zh|o
+Gästehaus Spatzennest|mh|||Weiherstraße 45|67487||ts|yz|o
+Hotel Immenhof|h|4||Immengartenstraße 26|67487||sn|112|o
+Hotel Restaurant La Corona|h|||Weinstraße Nord 21|67487||te|10f|o
+Waldhaus Wilhelm Hotel-Restaurant|h|||Kalmithöhenstraße 6|67487||v0|sd|o
+Weingut Heilweck|mh||||||sy|122|o
+Weingut Ullrichshof Faubel|mh|||Marktstraße 86|67487||sv|131|o
+Weinhaus Ludwig Wagner & Sohn|mh|||Weinstraße Süd 12|67487||sw|109|o
+Ferienwohnungen Rolf Wilhelm|ap||||||t1|123|mo
+Weingut Deck|ap||||||u1|yk|mo

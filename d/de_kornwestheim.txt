@@ -1,0 +1,9 @@
+@de_kornwestheim|48.7|9.0|de|Kornwestheim
+Altes Rathaus|h|||Lange Straße 47|70806||19z|1gn|o
+Campanile|h||||||19g|1ey|o
+Graf Zeppelin|mh|||Alexanderstraße 18|70806||18w|1fv|o
+Hasen|mh||||||1a4|1ej|o
+Hornbergstube|mh||||||16y|1fn|o
+Hotel Bäuerle|h|||Bahnhofstraße 80|70806||19b|1dt|o
+Hotel Domizil|h|||Stuttgarter Straße 1|70806||19t|1fn|o
+Stuttgarter Hof|h||||||178|1fa|o

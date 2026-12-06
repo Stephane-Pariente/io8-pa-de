@@ -1,0 +1,3 @@
+@de_glandorf|51.9|7.8|de|Glandorf
+Hotel Alex Herbermann|h||18|Münsterstraße 25|49219||1e1|1iu|o
+Gasthof Buller|h||10|Münsterstraße 41|49219||1dh|1hm|o

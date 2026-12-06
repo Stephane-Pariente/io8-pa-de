@@ -1,0 +1,9 @@
+@de_schwarzenbachandersaale|50.0|11.8|de|Schwarzenbach an der Saale
+Unterkuenfte Jedro|mh||3|Selkenreuther Straße 8|95126||1ly|u8|o
+Jean-Paul-Hotel|h|4|||||1ps|10l|o
+Pension Café Reingold|mh||||||1pc|12m|o
+Ferienhof Birkenbühl|ch||||||1g5|uf|mo
+Ferienhof Seeblick|ch||||||1ij|xl|mo
+Ferienwohnung Familie Waldhütter|ap|||Egerstraße 4|95126||1n3|uq|mo
+Ferienwohnung Hanke|ap||||||1o5|153|mo
+Petra und Robert Popp|ch||||||1i2|sa|mo

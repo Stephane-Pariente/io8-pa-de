@@ -1,0 +1,37 @@
+@de_loningen|52.5|7.5|de|Löningen
+Altes Gasthaus Stover|h|3||Böener Straße 2|49624||1sp|212|o
+Deutsches Haus|h|||Langenstraße 14|49624||1sv|1yz|o
+Franziskaner Am Markt|h|||Poststraße 10|49624||1t5|1zs|o
+Gasthaus Bunnen|mh|||Dorfstraße 1|49624||1tk|2qn|o
+Lodberger Scheunencafe - Gästezimmer|mh|||Dannekamp 1a|49624||1xg|2gg|o
+Motel Hasetal GmbH|mo|||Elbingstraße 14|49624||1vq|1y4|o
+Ponyhof Woltermann|mh|||Postdamm 32|49624||1nj|2eb|o
+Rüwe|h|||Parkstraße 10|49624||1sz|1zt|o
+Auf der Hilden|ap||||||1ou|231|mo
+Bischoff|ap|||Nordesch 1|49624||262|29p|mo
+City Ferienwohnungen Göhrs|ap|||Langenstraße 27|49624||1st|1zp|mo
+Das Backhaus|ch||||||1op|232|mo
+Das Hahnenstübchen|ap||||||1oq|22z|mo
+Das Hühnerhäuschen|ap||||||1os|231|mo
+Das Katzenkörbchen|ap||||||1oq|230|mo
+Das Kükennest|ap||||||1or|230|mo
+Das Naturhaus|ch||||||1oo|22r|mo
+Das Torfhaus|ch||||||1oy|22k|mo
+Der Kornboden|ap||||||1ot|233|mo
+Der Turm|ch||||||1or|22y|mo
+Ferienhaus Becksvoort-Noll|ch|||Zur Windmühle 1|49624||1mu|1rx|mo
+Ferienhaus Poppe|ch|||Zum Hauk 4b|49624||1v1|2n4|mo
+Ferienhof Behnen|ap|||Schützenstraße 6|49624||27t|1o0|mo
+Ferienwohnung Zinke|ap|||Lodberger Straße 56|49624||1ue|23s|mo
+Ferienwohnung am Adventsbrunnen|ap|||Langenstraße 25|49624||1st|1zn|mo
+Ferienwohnung im Hasetal|ap|||Gänhauk 16|49624||1ow|22h|mo
+Gutshof Winkum|ap|||Im Kamp 4|49624||1fu|1z7|mo
+Gästehaus Hof Klünner|ap|||Evenkamper Straße 1|49624||1qd|1gx|mo
+Gästehaus Lodberger Scheunencafe|ap|||Dannekamp 8|49624||1xc|2ga|mo
+Heuerhaus Ferienwohnung oben|ap||||||1oz|22i|mo
+Heuerhaus Ferienwohnung unten|ap||||||1oz|22i|mo
+Hof am Kolk|ap|4||Gänhauk 22|49624||1ou|22v|mo
+Landhaus Ehren|ap|||Ehrener Dorfstraße 17-19|49624||1iz|1hs|mo
+Landhaus Zur Windmühle|ch|||Zur Windmühle 6|49624||1m1|1tu|mo
+Landhaus am Zauberwald|ch|||Gänhauk 26|49624||1pc|238|mo
+Lodberger Scheunencafe - Ferienwohnung|ap|||Dannekamp 1a|49624||1xg|2gh|mo

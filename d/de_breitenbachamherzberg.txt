@@ -1,0 +1,7 @@
+@de_breitenbachamherzberg|50.6|9.3|de|Breitenbach am Herzberg
+Hotel Jossatal|h||27|Hersfelder Straße 10|36287||1cv|1wy|o
+Autobahnmotel Rimberg Nord|mo|||An der BAB 5|36287||1hm|1ca|o
+Pizzaria "Ararat"|h|||Hauptstraße 70|36287||1ca|1py|o
+Rasthaus Rimberg|mo|||An der BAB 5|36287||1hm|1cc|o
+Spatzennest Niederjossa|mh||||||1cj|20k|o
+Zum Jossatal|mh|||Hersfelder Straße 17|||1d0|1x0|o

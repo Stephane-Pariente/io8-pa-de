@@ -1,0 +1,4 @@
+@de_bergrheinfeld|49.9|10.0|de|Bergrheinfeld
+Astoria|h|||Schweinfurter Straße 117|97493||wc|1g4|o
+Gasthof Zum Weißen Roß|h|2||Hauptstraße 65|97493||tn|1e3|o
+Appartement touristique (nom non renseigné)|ap||||||tq|1eb|mo

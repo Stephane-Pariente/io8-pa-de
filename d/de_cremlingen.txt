@@ -1,0 +1,4 @@
+@de_cremlingen|52.1|10.5|de|Cremlingen
+Gästehaus My Home|mh|||Wohld-Schandelah 2|38162||1ik|1nt|o
+Hotel Zum Weinberg|h|||Helmstedter Straße 58|38162||16g|ui|o
+Weddeler Hof|h|||Dorfplatz 23|38162||1bl|y4|o

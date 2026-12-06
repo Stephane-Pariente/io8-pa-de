@@ -1,0 +1,5 @@
+@de_gerolzhofen|49.7|10.2|de|Gerolzhofen
+Tor zum Steigerwald|h|||Dingolshäuser Straße 1|97447||1jj|170|o
+Weinstube am Markt|h|||Marktplatz 5|97447||1jw|15j|o
+Ferienwohnung Scarlino|ch|||Scarlinoweg 3|97447||1i9|136|mo
+Ferienwohnungen zum Hörnauer See|ap|||Dreimühlenstraße 28|97447||1l2|137|mo

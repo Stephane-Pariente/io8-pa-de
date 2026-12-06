@@ -1,0 +1,7 @@
+@de_ballrechtendottingen|47.7|7.5|de|Ballrechten-Dottingen
+Gasthof zum Engel|mh||||||17p|1h2|o
+Landhaus 'Zur Badischen Weinstraße'|h|3||Neue Kirchstraße 26|79282||180|1if|o
+Ferienwohnung Regina|ap||||||1c8|1i4|mo
+Ferienwohnung Staufen|ap||||||1bw|1hq|mo
+Haus Wagenmann|ap||||||1c0|1he|mo
+Probsts Ferienwohnungen|ap||||||19m|1o7|mo

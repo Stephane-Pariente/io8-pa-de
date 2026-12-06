@@ -1,0 +1,4 @@
+@de_nickenich|50.3|7.1|de|Nickenich
+Hotel Burgklause|h|||Hauptstraße 78|56645||vf|1qv|o
+Appartement touristique (nom non renseigné)|ap|||Waldfrieden 2|56645||z1|1ca|mo
+FeWo Eppelsberg|ap|||Frankenstraße 13|56645||tv|1q5|mo

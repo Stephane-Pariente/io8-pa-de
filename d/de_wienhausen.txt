@@ -1,0 +1,6 @@
+@de_wienhausen|52.4|10.0|de|Wienhausen
+Hotel Am Kloster|h||24|Mühlenstraße 7|29342||1ea|1fy|o
+Gästehaus Bergemann|mh||||||1fw|1kh|o
+Landgasthof Allerparadies|h||||29364||1ag|1zy|o
+Seminarzentrum Oase|ah|||Waldweg 3|29342||1hg|1lf|o
+Appartements Ulrike Beinke|ap||||||1dz|1gu|mo

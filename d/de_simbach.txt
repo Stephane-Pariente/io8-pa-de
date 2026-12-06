@@ -1,0 +1,6 @@
+@de_simbach|48.4|12.6|de|Simbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus Wiese|pe|||Landauerstr. 29|94436|||||1
+Gasthof Wimmer Weissbräu|pe|||Schulgasse 6|84359|||||1
+Pension Ertl|mh|||Arnstorfer Straße 11|94436||1b0|124|o
+Ferienwohnung Schmidbauer|ap|||Derschlhof 4|84359||||m|1

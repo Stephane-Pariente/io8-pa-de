@@ -1,0 +1,7 @@
+@de_mestetten|48.0|8.7|de|Meßstetten
+Gasthaus Adler|mh||9||||18w|18v|o
+Haus Bittenhalde|h||||||1kd|1at|o
+Haus Kohlraisle|mh||||||1ku|1d4|o
+Hotel Schwane|h|||Hauptstraße 11|72469||1e1|20t|o
+Feriendorf Tieringen|ch|||Im Oberdorf 1|72469||1l0|1av|mo
+Ferienhaus Geyerbad|ch|||Geyerbad 29|72469||1du|1dn|mo

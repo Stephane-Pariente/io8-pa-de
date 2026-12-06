@@ -1,0 +1,4 @@
+@de_urbar|50.0|7.5|de|Urbar
+Beckmann's Winzerhaus|h|2|35|Rheingoldstraße 8|55430||10s|1ou|o
+Hotel Restaurant „Zur Pfanne“|h|||Hauptstr. 57|||2xl|xx|o
+Holderbergerhof Ferienwohnungen|ap|||Mallendarer Bachtal 14|56182||2xg|13z|mo

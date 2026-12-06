@@ -1,0 +1,7 @@
+@de_rehburgloccum|52.3|9.0|de|Rehburg-Loccum
+Parkhotel Bad Rehburg|h||28|Kreuzplatz 3|31547||12l|1nv|o
+Biohof Winzlar|mh|||Auf der Horst 22|31547||135|1xg|o
+Kanbach|mh||||||131|1g2|o
+Pilgerhaus|ah|||Im Kloster|31547||15v|154|o
+Rodes Hotel|h|||Marktstraße 22|31547||16e|148|o
+Welfenhof|h|||Alte Poststraße 35|31547||12m|1ox|o

@@ -1,0 +1,36 @@
+@de_volklingen|49.0|6.6|de|Völklingen
+Gästezimmer Bogosse|mh|||Schaffhauser Straße 21|66333||1wm|1tu|o
+Hotel Kurtz|h|||Kühlweinstraße 19|66333||1z1|1zc|o
+Hotel Warndtperle|h|||Völklinger Straße 120|66333||1pd|1lf|o
+Naturfreundehaus Ludweiler|mh|||Schulstraße 51|66333||1nx|1m7|o
+Naturfreundehaus Völklingen|mh|||Stadionstraße 10|66333||1zb|23h|o
+Wahlster|h||||||20u|2fn|o
+Zur Sonne|mh|||Hauptstraße 236|66333||1e9|12m|o
+ehem. Parkhotel|h|4|||||20r|1zc|o
+Ferienwohnungen Drei Birken|ap||2|Mörikestraße 8|66333||1q9|1kt|mo
+FeWo Adlerhorst|ap||1|Poststraße 76|66333||1yr|1yz|mo
+FeWo Chez Ester|ap||1|Schulstraße 6|66333||1ox|1lw|mo
+FeWo Maison Alice|ap||1|Völklinger Straße 38|66333||1q7|1mm|mo
+FeWo Völklingen|ap||1|Kühlweinstraße 39|66333||1ze|1zc|mo
+Pension Agneta|ch||1|Spatzenhübel 35|66333||1qx|1m6|mo
+Apartmentviertel|ap|||Kleine Bergstraße 42|66333||1xd|1rf|mo
+Ferienwohnung Am Weltkulturerbe|ap|||Moltkestraße 71|66333||1yh|1zc|mo
+Ferienwohnung Aubertin|ap|||Lauterbacher Straße 176|66333||1ms|1ic|mo
+Ferienwohnung Blatter|ap|||Hugenottenstraße 65|66333||1ok|1jh|mo
+Ferienwohnung Budinger|ap|||Hofstattstraße 213|66333||1zy|1vx|mo
+Ferienwohnung Charly|ap|||Louis-Röchling-Straße 8|66333||1zo|1wq|mo
+Ferienwohnung Gabriele|ap|||Pfählerstraße 35|66333||1yl|24n|mo
+Ferienwohnung Ingrid+Aaron|ap|||Karlsbrunner Straße 150|66333||1o1|1kh|mo
+Ferienwohnung Johänntgen|ap|||Lauterbacher Straße 159|66333||1n3|1iw|mo
+Ferienwohnung Kneip|ap|||Karl-Janssen-Straße 51|66333||1xl|20w|mo
+Ferienwohnung Köhler|ap|||Eberbachstraße 9|66333||1sh|1uq|mo
+Ferienwohnung Moreth|ap||||||1x0|2be|mo
+Ferienwohnung Ruppert|ap|||Karl-Janssen-Straße 40|66333||1xe|1zo|mo
+Ferienwohnung Sonnenhügel|ap|||Kopernikusstraße 55|66333||21t|22i|mo
+Ferienwohnung Stelmaszyk|ap|||Bouser Weg 1|66333||23l|1u9|mo
+Ferienwohnung Thome|ap|||Bismarckstraße 140|66333||1z0|1wu|mo
+Ferienwohnung Wehrdener Berg|ap|||Rittersbachstraße 19|66333||1wo|1p7|mo
+Ferienwohnung Wilhelm|ap|||Hofstattstraße 98|66333||1yq|1xi|mo
+Ferienwohnungen Gästehaus Samuel|ap|||Schaffhauser Straße 27|66333||1wp|1tp|mo
+Ferienwohnungen Ickes|ap|||Zum Rauenhübel 41|66333||1wg|1or|mo
+HLN Apartments|ap||||||1wo|1tx|mo

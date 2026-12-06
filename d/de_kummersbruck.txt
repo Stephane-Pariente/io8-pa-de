@@ -1,0 +1,7 @@
+@de_kummersbruck|49.3|11.7|de|Kümmersbruck
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Blaue Traube|h||||||x2|1do|o
+Hotel Gasthof zur Post|pe|||Vilstalstraße 82|92245||wy|1do||1
+Hotel garni Zur Blauen Traube|h|||Kirchensteig 2|92245|||||1
+Hotel-Restaurant "Zum Schloßwirt" Theuern|h|||Tuwernstraße 2|92245|||||1
+Hotel-Restaurant "Zum Schloßwirt" Theuern|h|||Tuwernstraße 2|92245|||||1

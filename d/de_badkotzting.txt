@@ -1,0 +1,10 @@
+@de_badkotzting|49.0|12.7|de|Bad Kötzting
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Amberger Hof|h|||Torstraße 2|93444||1db|16s|o
+Bayerwaldhof|h|||Liebenstein 25|93444||1nu|zw|o
+Hotel am Steinbachtal|h|3||Steinbach 2|93444||1c0|123|o
+Hotel zur Post|h|3||Herrenstraße 10|93444||1ck|17e|o
+Steinbühler Hof|h|||14|93444||16b|1se|o
+Appartement "Zur Platte"|ap|||Bgm.-Kroher-Str. 25|93444||||m|1
+Bayerwald Chalet Liebenstein|ch|||Liebenstein 103|93444||1nr|11p|mo
+Strobl-Hof|ap|||Weidenhof 3|||149|1o0|mo

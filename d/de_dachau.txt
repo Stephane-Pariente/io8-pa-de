@@ -1,0 +1,21 @@
+@de_dachau|48.1|11.3|de|Dachau
+PLAZA INN Dachau-München|h||120|Newtonstraße 8|85221||18k|1b9|o
+Jugendgästehaus Dachau|ah||40|Roßwachtstraße 15|85221||1au|164|o
+Abasto Hotel Dachau|h|||Emmy-Noether-Straße 4|85221||178|19q|o
+Amedia|h|||Siemensstraße 4|85221||17v|1be|o
+Bavaria Safari Hotel|h|||Rudolf-Diesel-Straße 16|85221||19i|1c9|o
+Burgmeier|h|||Hermannstraße 9|85221||1ax|13l|o
+DAH-Inn|h|||Karlsberg 18|85221||17m|11j|o
+Drei Löwen|h||||||18z|15b|o
+FreshSuites & Bar|h|||Karwendelstraße 16|85221||13y|16c|o
+Hotel Fischer|h||||||16t|13o|o
+Hotel Götz|h||||||17x|163|o
+Hotel MODI|h|||Schleißheimer Straße 168|85221||17d|1cl|o
+Hotel Pension Augustenfeld|h||||||17o|16x|o
+Hubertus|h||||||136|170|o
+Mantra|h|||Mittermayerstraße 15|85221||19c|117|o
+Naturfreunde Dachau Georg-Andorfer-Haus|ah|||Werkallee 8|||15s|sm|o
+Schwarzberghof|h|||Augsburger Straße 105|85221||1b8|xc|o
+Schäfer Bordinghouse|mo||||||18d|16b|o
+Stadthotel Dachau|h|||Mittermayerstraße 57|85221||19t|12b|o
+Limehome Dachau|ap||||||18h|11m|mo

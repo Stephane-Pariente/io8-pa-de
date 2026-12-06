@@ -1,0 +1,5 @@
+@de_riol|49.6|6.6|de|Riol
+Ferienweingut Johanneshof|mh||2|Hauptstraße 4|54340||1hr|1h7|o
+M13 Hotel|h|||Zur Talstation 1|54340||1go|1m7|o
+Chalet (nom non renseigné)|ch||||||1gr|1me|mo
+Gästehaus Dixius|ap||||||1jk|1k0|mo

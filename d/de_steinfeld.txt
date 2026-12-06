@@ -1,0 +1,6 @@
+@de_steinfeld|52.4|8.1|de|Steinfeld
+Gästehaus Christianenhof|mh|||Zum Weim 13|24888||gz5|cmg|o
+Hotel-Restaurant Stärk-Berding|h|||Diepholzer Straße 69|49439||1i2|162|o
+Landhotel Krogmann|h|||Dorfstraße|||1of|v5|o
+Schweizer Haus|mh|||Steinfelder Straße 75|||16t|tf|o
+Hôtel (nom non renseigné)|h|3|38|Zur Schemder Bergmark 20|49439||19p|10q|mo

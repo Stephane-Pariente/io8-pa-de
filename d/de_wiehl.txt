@@ -1,0 +1,9 @@
+@de_wiehl|50.8|7.3|de|Wiehl
+DJH Jugendherberge Wiehl - Wellness-Jugendherberge|ah||45|An der Krähenhardt 6|51674||146|1ym|o
+ArtFarm|h||||||145|16i|o
+Ferienhaus Immerkopf|mh|||Immerkopf 21|51674||175|19d|o
+Gasthof zum Löwen|mh|||Dorfplatz 1|51674||1dy|261|o
+Hotel zur Post|h|||Hauptstraße 8-10|51674||15e|1wf|o
+Stöltings Landhaus|h||||||174|17l|o
+Waldhotel Tropfsteinhöhle|h||||||12f|1x0|o
+Fewo "Alte Mühle"|ap||||||15c|1y7|mo

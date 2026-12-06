@@ -1,0 +1,6 @@
+@de_altdorfbnurnberg|49.2|11.2|de|Altdorf b.Nürnberg
+ABN Hotel|h|||An der Westtangente 12|||1ex|142|o
+Alte Nagelschmiede|h|||Oberer Markt 13|90518||1fi|176|o
+Nürnberger Hof|h|||Unterer Markt 6|90518||1fm|17n|o
+Zum Schrammel|mh|||Raiffeisenstraße 4|90518||1al|1df|o
+Hôtel (nom non renseigné)|h||||||1fo|13v|mo

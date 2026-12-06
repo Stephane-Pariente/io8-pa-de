@@ -1,0 +1,28 @@
+@de_braunfels|50.3|8.2|de|Braunfels
+Haus Höhenblick|mh||55|Friederike-Fliedner-Straße 9|35619||1pv|1et|o
+Schlosshotel Braunfels|h||30|Hubertusstraße 2|35619||1nl|1hm|o
+Pizzeria Germania|mh||6|Solmsbachstraße 1|35619||1j9|1qt|o
+Forsthaus Wolfsmühle|mh|||Mühlengrund 7|35619||1t3|19w|o
+Gasthaus Gombel|mh|||Braunfelser Straße 26|35619||1hb|1eb|o
+Haus Linsbauer|mh|||Egerländer Straße 11|35619||1np|1j0|o
+Heinz-Stossberg-Haus|mh|||Friederike-Fliedner-Straße 4|35619||1pt|1f1|o
+Hotel Brauhaus Obermühle|h|||Gebrüder-Wahl-Straße 17-19|35619||1o3|1ek|o
+Pension Medenbach|mh|||Solmsbachstraße 25|35619||1jz|1pg|o
+Privatzimmer Kraus|mh|||Sälzerweg 3|35619||1n7|1ig|o
+Schröders Guesthouse & Friseur im Alten Forstamt|mh|||Wetzlarer Straße 5|35619||1ot|1i8|o
+Zum Solmser Hof|h|||Marktplatz 1|35619||1ni|1go|o
+Chalet (nom non renseigné)|ch|||Auf der Höh 4|35619||1pf|1ge|mo
+Das kleine Gewandhaus|ap|||Borngasse 9|35619||1no|1h0|mo
+Ferien-Schlossblick|ap|||Burgweg 44|35619||1nn|1fv|mo
+Ferienhaus Martha|ch|||Gerichtsstraße 20|35619||1o6|1fy|mo
+Ferienwohnung & Zimmervermietung|ap|||Hans-Kudlich-Straße 1|35619||1nb|1ig|mo
+Ferienwohnung Elke Kowarsch|ap|||Nassauer Straße 7|35619||1mc|1gj|mo
+Ferienwohnung Krooß|ap|||Rosenstraße 27|35619||1ha|1c8|mo
+Ferienwohnung Kunst & Krempel|ap|||Nelkenweg 2|35619||1hg|1cx|mo
+Ferienwohnung Marlis Baumann|ap|||Königsberger Straße 14|35619||1ne|1je|mo
+Ferienwohnung Nass|ap|||Grabenstraße 16|35619||1nx|1ga|mo
+Fewo Braunfels|ap|||Finkenweg 11|35619||1r7|1dt|mo
+Gästehaus Hugo|ap|||Ginsterbergstraße 12|35619||1sr|125|mo
+Schlossblick|ap|4||Schöne Aussicht 2|35619||1p2|1g4|mo
+Villa am Park|ap|||Kirschenhohl 5|35619||1nc|1hp|mo
+Zimmervermietung Scupin|ap|||Hegebachweg 37|35619||1of|1k3|mo

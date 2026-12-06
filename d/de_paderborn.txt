@@ -1,0 +1,43 @@
+@de_paderborn|51.5|8.5|de|Paderborn
+Arosa|h|4|121|Westernmauer 38|33098||1oo|1wv|o
+Ibis|h|2|90|Paderwall 1-3|33102||1pg|1x5|o
+B&B Hôtel|h||85|Bahnhofstraße 31|33102||1mx|1tg|o
+INVIA Hotel|mh|3|64|Giersmauer 35|33098||1pn|1zu|o
+Aspethera|h||57|Am Busdorf 7|33098||1ow|20c|o
+IBB Blue Hotel|h||49|Angelnweg 2|33102||1wk|1wy|o
+Südhotel|h||36|Borchener Straße 23|33098||1n4|1we|o
+Jugendherberge Paderborn|ah||29|Meinwerkstraße 16|33098||1py|1z8|o
+Hotel Manu|h|3|20|Detmolder Straße 196|33100||1vp|23u|o
+Dominik Hotel & Eventsaal|h||17|Senefelderstraße 12c|33100||1sv|282|o
+Galerie-Hotel|h||11|Bachstraße 1|33098||1om|1xq|o
+Alt-Enginger Mühle|h|||Sander Straße 105|33106||1wk|1b5|o
+Apartmenthaus Riemeke|mh|||Schulstraße 27a|33102||1oc|1v5|o
+Arthotel Ana Fleur|h|||Hathumarstraße 22|33098||1pn|1yr|o
+Boardinghouse|ah|||Karl-Schurz-Straße 29|33100||1qm|2a7|o
+Campus Lounge Boarding House|mh|||Mersinweg 2|33100||1lb|22e|o
+Cherusker Hof|h|||Detmolder Straße 1|||1q1|1zt|o
+Good Night|h|||Detmolder Straße 186|33102||1vc|23n|o
+Gästehaus|mh|||Mühlengrund 29|33106||1v9|188|o
+Gästehaus Maahs|mh|||Wienekenweg 3|33106||1g3|1j1|o
+Gästehaus Witteborg|mh|||Warburger Straße 92|33098||1mq|23o|o
+Gästezimmer am Lippesee|mh|||Sander-Bruch-Straße 34|33106||208|18t|o
+Haus Paderborn|mh|||Kurt-Schumacher-Straße 10|33102||1pi|1r2|o
+Hotel Gasthof Kaiserpfalz|h|3||Von-Ketteler-Straße 20|33106||1t0|1gh|o
+Hotel Kaup|h|||Aldegreverstraße 29|33102||1ng|1t7|o
+Hotel Vivendi|h|4||Balhorner Feld 11|33106||1mm|1np|o
+Hotel am Schloß|h|||Neuhäuser Kirchstraße 19|33104||1ve|1mu|o
+Hubertushof|h|||Hubertusweg 51|33104||1ye|1mx|o
+Intercity Paderborn|h|||Bahnhofstraße 29|33102||1n9|1ur|o
+Irma|h|||Bachstraße 9|33098||1op|1xh|o
+Kunst- und Heimathaus Sande|mh|||Mühlengrund 27|33106||1v7|18d|o
+Meermeier|h|||Ostenländer Straße 5|33106||1zg|18t|o
+Motel Lutz|mh|||An der Talle 78a|33102||1xi|213|o
+Pader Motel|mo|||Holsteiner Weg 106|33102||1wf|1z9|o
+Pension Kiepe|mh|||Pankratiusstraße 7|33098||1li|1z9|o
+Roadhouse Hotel|h|||Borchener Straße 322|33106||1ew|1pw|o
+Waldhotel Nachtigall|h|4||Hatzfelder Straße 45|33104||1xp|1pw|o
+Welcome Hotel Paderborn|h|||Fürstenweg 13|33102||1q7|1vj|o
+Zur Mühle|h|||Mühlenstraße 2|33098||1p7|1y4|o
+im Süden|h|2||Borchener Straße 23|33098||1n3|1we|o
+Penthouse Paderborn|ap|||Schulstraße 20|33102||1oe|1v4|mo
+Staywell Apartments|ap|||Benediktinerstraße 78|33098||1kr|1tt|mo

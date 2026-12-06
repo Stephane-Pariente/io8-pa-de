@@ -1,0 +1,6 @@
+@de_niederau|51.0|13.4|de|Niederau
+Gästehaus Schirner|mh|||Mühlenweg 16|01689||1la|11p|o
+Heidler|h|||Meißner Straße 51b|01689||1cg|13y|o
+Rauschenbach|mh|||Rathenaustraße 11|01689||1bq|13c|o
+Ferienwohnung Fam. Michael Horn|ap|||Am Deutschen Haus 1|01689||1c8|12k|mo
+Ferienwohnung Familie Gulde|ap|||Meißner Straße 51b|01689||1ce|13v|mo

@@ -1,0 +1,16 @@
+@de_domitz|53.0|11.0|de|Dömitz
+Herberge "Alte Brauerei"|mh||3|Fritz-Reuter-Straße 20|19303||12x|1xc|o
+An der Gärtnerei|mh|||An der Gärtnerei 3|19303||1cq|1rx|o
+Familie Fähnrich|mh||||||12v|1xd|o
+Familie Großmann|mh|||Schwarzer Weg 1|19303||10q|26g|o
+Haus Elbblick|mh||||||12k|1wx|o
+Hotel Dömitzer Hafen|h||||||128|1zy|o
+Märchen-Pension|mh||||||12r|1wq|o
+Pension Bulleneck|mh||||||12j|20z|o
+Radlerpension Dömitz|mh|||Elbstraße 1|19303||12z|1wx|o
+Renate Freitag-Krökel|mh||||||12p|1xl|o
+Simone Schult|mh|||Roggenfelder Straße 16|19303||122|21p|o
+Veras Pension|mh||||||12p|1x5|o
+ma maison Boutique Hotel|h|||Friedrich-Franz-Straße 6|19303||138|1xn|o
+Barockbuche|ap||||||12q|1x0|mo
+Grenzwachturm|ch|||Friedhofsstraße 8|19303||15u|1f4|mo

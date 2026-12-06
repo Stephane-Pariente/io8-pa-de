@@ -1,0 +1,36 @@
+@de_badelster|50.1|12.1|de|Bad Elster
+Villa Merz|mh||4|Max-Höra-Straße 4|08645||1dh|115|o
+Augustenhof|mh|||Richard-Wagner-Straße 6|08645||1ei|11r|o
+Carola-Ruh|mh|||Am Bahnhof 1|08645||1ix|16i|o
+Central|h||||||1dw|127|o
+Goldener Anker|h|||Walther-Rathenau-Straße 9|08645||1db|11q|o
+Gästehaus Kramer|mh||||||1d6|1a5|o
+Haus Linde|mh|||Beuthstraße 1|08645||1f5|10a|o
+Hotel König Albert|h|||Carl-August-Klingner-Straße 1|08645||1fa|12s|o
+Hotel Vogtland|h|||Brambacher Straße 38|08645||1ed|1dz|o
+Hotel-Pension Haus Mozart|mh|||Johann-Christoph-Hilf-Straße 18|08645||1dv|11g|o
+Hotel-Pension Vier Jahreszeiten|h|||Badstraße 19|08645||1ej|12m|o
+Obere Mühle|h|||Johann-Christoph-Hilf-Straße 27|08645||1dn|10u|o
+Parkhotel Helene|h||||||1f2|10d|o
+Pension Fürstenhof|mh||||||1ej|11g|o
+Pension Heimburg|mh|||Kirchstraße 6|08645||1e1|120|o
+Pension Hygiea|mh|||Parkstraße 23|08645||1et|115|o
+Pension Lieselotte|mh|||Lindenstraße 16|08645||1em|11j|o
+Pension Marienbrunnen|mh|||Badstraße 17|08645||1eh|12n|o
+Pension Pax|mh|||Parkstraße 31|08645||1ex|10k|o
+Pensionen Sophie-Hedwig-Hoffmann|mh|||Prof.-Paul-Köhler-Straße 10|08645||1f6|11o|o
+Rheingold|mh||||||1du|11v|o
+Schloss Miramar|h|||Heißensteiner Weg 1|08645||1d8|11u|o
+Sonnenhof|h|||Endersstraße 2|08645||1d3|14k|o
+Vitalhotel Weiße Elster|h|||Endersstraße 3|08645||1dd|146|o
+Appartement touristique (nom non renseigné)|ap||2|Schwarzenbrunn 16|08645||1bv|1e1|mo
+Ferienwohnung "Haus Elsterveilchen"|ap|||Parkstraße 15|08645||1es|11j|mo
+Ferienwohnung "Vier Jahreszeiten"|ap|||Lindenstraße 1|08645||1ej|12l|mo
+Ferienwohnung Carmen & Anja|ap|||Parkstraße 17|08645||1et|119|mo
+Ferienwohnung Elsterblick|ap||||||1eg|101|mo
+Ferienwohnung Fürst Metternich|ap|||Beuthstraße 11|08645||1fj|10a|mo
+Ferienwohnung Haus Felix|ap|||Johann-Christoph-Hilf-Straße 23|08645||1ds|110|mo
+Ferienwohnungen Dr. Hofmann|ap|||Max-Höra-Straße 13a|08645||1d7|10d|mo
+Haus Asgard|ap|||Bahnhofstraße 23|08645||1ft|12l|mo
+Haus Waldeck|ap|||Max-Höra-Straße 11|08645||1d9|10l|mo
+Privatzimmer Schubert|ap||||||1eg|yy|mo

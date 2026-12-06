@@ -1,0 +1,5 @@
+@de_langenscheid|50.2|7.8|de|Langenscheid
+Hotel Lahnblick|h||9|Lahntalstraße 4|65558||147|1ag|o
+Bauersch Haus|mh|||Oberstraße 20|65558||178|15q|o
+Gülle-Mühle|ah|||Daubachtal 1|65558||18w|15g|o
+Ferienwohnung in Langenscheid|ap|||Luisenstraße 1|65558||17a|165|mo

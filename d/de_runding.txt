@@ -1,0 +1,6 @@
+@de_runding|49.1|12.6|de|Runding
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Burgpension Tausend|mh|||Burgweg 4|93486||wx|19h|o
+Familienhotel Reiterhof|h||||||w0|1ak|o
+Hotel Christiane|h||||||w3|19p|o
+Ferienwohnungen zur Burgruine|ap|||Pfarrer-Kiermeier-Straße 3|93486||||m|1

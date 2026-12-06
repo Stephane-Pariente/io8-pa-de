@@ -1,0 +1,11 @@
+@de_borna|51.0|12.3|de|Borna
+Pension Altstadt|mh||12|Altstädter Hauptstraße 45|04552||xo|1lc|o
+Hotel & Restaurant Bierstübl|h||7|Altenburger Straße 12|04552||xg|1ht|o
+Fremdenzimmer|mh|||Deutzener Straße 30|04552||ya|1fg|o
+Hotel & Restaurant „Drei Rosen“|h|||Bahnhofstraße 67|04552||xc|1gm|o
+Hotel „Drei Rosen“|h|||Bahnhofstraße 67|04552||xc|1gm|o
+Pension Borna|mh|||Grimmaer Straße 30|04552||z4|1kk|o
+Pension Malsch|mh|||Straße der Genossenschaft 40|04552||164|1pl|o
+Pension Oleanderhof|mh|||Straße der Genossenschaft 4|04552||15u|1ni|o
+Pension Sassmann|mh||||||19m|1x6|o
+Appartement touristique (nom non renseigné)|ap|||Eisenbahnstraße 1|04552||yk|1er|mo

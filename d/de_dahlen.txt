@@ -1,0 +1,10 @@
+@de_dahlen|51.2|12.8|de|Dahlen
+Evangelisches Rüst- und Freizeitheim|ah|||Torgauer Straße 20|04774||1ix|1f9|o
+Pension Dietze|mh|||Dr.-Alfred-Brehm-Straße 5a|04774||1j6|1fo|o
+Pension Heidehof|mh||||||1nr|16j|o
+Wiesenhof Schmannewitz|h|3||Schulstraße 8|04774||1iu|1g7|o
+FeWo "Haus Sonneneck"|ap|||Kreuzwinkel 9|04774||1hn|1j2|mo
+FeWo Deutschmann|ap|||Buchaer Straße 10|04774||1i6|1hp|mo
+FeWo Gentsch|ap|||Torgauer Straße 1|04774||1ht|1fg|mo
+FeWo Schuffenhauer|ap|||Torgauer Straße 4|04774||1i6|1fc|mo
+Ferienhaus Schmannewitz|ch|||Forsthaus 1a|04774||1kp|1er|mo

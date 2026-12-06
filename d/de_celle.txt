@@ -1,0 +1,35 @@
+@de_celle|52.4|9.9|de|Celle
+Hampton by Hilton Celle|h|3|141|77er Straße 1|29221||1oo|1f4|o
+IntercityHotel Celle|h|3|121|Nordwall 22|29221||1qo|1fp|o
+Hotel Celler Tor|h|4|73|Scheuener Straße 2|||1yi|19d|o
+Althoff Hotel Fürstenhof Celle|h|5|62|Hannoversche Straße 55/56|29221||1p9|1co|o
+Hotel Caroline Mathilde|h|4|54|Alter Bremer Weg 37|29223||1rk|1cu|o
+Hotel Celler Hof|h|3|45|Stechbahn 11|||1q6|1e5|o
+Hotel-Restaurant Schaperkrug|h||36|Braunschweiger Heerstraße 85|29227||1ix|1m8|o
+Hotel Blumlage|h|3|32|Blumlage 87|29221||1oz|1h4|o
+Hotel Restaurant Schapers|h||15|Heese 6/7|||1oh|18d|o
+Altstädter Tor|h||||||1q2|1fm|o
+Bed & Breakfast|mh||||||1qt|1g3|o
+Boarding House Inge|mh|||Pastor-Kittel-Straße 19|29221||1lq|1iz|o
+Borchers|h||||||1qk|1ei|o
+City Pension|mh||||||1qn|1f3|o
+Gasthaus zur Riete|mh|||Riete 1|29229||1xb|185|o
+Giltjes Hotel|h|||Hohe Wende 14|29223||1uh|1ep|o
+Hesse Hotel|h|||Fuhrberger Straße 6|29225||1of|15o|o
+Hotel Brauner Hirsch|h|||Münzstraße 9c|29223||1sg|1f8|o
+Hotel Heidekönig|h|||Bremer Weg 132A|29223||1su|197|o
+Hotel Village|h||||||1q2|1fm|o
+Hotel garni am Eckernweg|h|||Eckernweg 1|||1xz|19q|o
+Hotel zur Altstadt|h||||||1q2|1fj|o
+Köllner's Landhaus|h|||Im Dorfe 1|||1ud|za|o
+Leisewitz Garten|h||||||1r9|1h4|o
+Naturfreundehaus Waldschmiede|ah|||Fuchsberg 81|29225||1ix|v9|o
+Pension Charles|h||||||18o|1fg|o
+Pension Dreyer|mh|||Hannoversche Straße 20|29221||1o4|1de|o
+Reginas Pension|mh|||Königstraße 19|29229||1yo|1rp|o
+Rita's bed & breakfast|mh|||Bergstraße 25|||1q1|1fk|o
+Zur Glocke|h||||||1q8|1f3|o
+ADFC Bett+Bike|ap|||Apfelweg 2|29227||1lf|1ob|mo
+Apartment "Am Stadtpark"|ap|||Hostmannstraße 12|||1ou|1gt|mo
+FeWo Dogge|ap|||Hostmannstraße 27|29221||1of|1gn|mo
+Ferienwohnung Meinecke|ap|||Ohagenstraße 2|||1p1|1cf|mo

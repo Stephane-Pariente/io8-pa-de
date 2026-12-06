@@ -1,0 +1,26 @@
+@de_reichenau|47.5|8.9|de|Reichenau
+'s Hobelbänkle|mh|||Rosendornweg 5|78479||1i2|1am|o
+Familien Ferien Freiburg - Haus Insel Reichenau|h|||Markusstraße 15|78479||1go|18m|o
+Ganter Hotel & Restaurant Mohren|h|||Pirminstraße 141|78479||1ik|197|o
+Gästehaus Seeblick|mh|||Pirminstraße 124|78479||1i5|1b8|o
+Haus Fischle|mh|||Seestraße 28|78479||1iv|1bj|o
+Hotel & Restaurant Amelia|h|3||An der Schiffslände 8|78479||1gx|16y|o
+Hotel Restaurant Kreuz|h|||Zelleleweg 4|78479||1g9|1eb|o
+Insel-Hof|h|3||Pirminstraße 156|78479||1iu|195|o
+Pension Keller|mh|||Am Vögelisberg 13|78479||1i0|1ao|o
+Rheinseite - Bed & Breakfast|mh|||Maurershorn 10|78479||1fj|1bt|o
+Strandhotel Löchnerhaus|h|4||An der Schiffslände 12|78479||1h5|16k|o
+mein inselglück|h|||Abt-Berno-Straße 3|78479||1iz|189|o
+Appartement touristique (nom non renseigné)|ap||3|Burgstraße 1|78479||1j4|18q|mo
+Appartement touristique (nom non renseigné)|ap|||Untere Rheinstraße 4|78479||1ho|188|mo
+Appartement touristique (nom non renseigné)|ap|||Obere Ergat 1|78479||1ia|1a5|mo
+Appartement touristique (nom non renseigné)|ap|||Allenwinden 10a|78479||1ir|17w|mo
+Chalet (nom non renseigné)|ch|||Wittigowostraße 31|78479||1k5|18k|mo
+Ferienwohnung Münzer|ap|||Bradlengasse 6|78479||1ip|14t|mo
+Ferienwohnungen Ines Koch|ap||||||1gx|172|mo
+Haus Böhler|ap|||Seestraße 46a|78479||1j0|1au|mo
+Haus Seegarten|ap|||Seestraße 40|78479||1iz|1b0|mo
+Seeblick|ap|||Melcherleshorn 23|78479||1ib|13x|mo
+Seeträume Ferienappartements|ap|||Wittigowostraße 9|78479||1jg|17y|mo
+Talhof|ap|||Häfelishofstraße 19|78479||1in|17m|mo
+appartement-böhler|ap|||Fischergasse 13|78479||1lk|147|mo

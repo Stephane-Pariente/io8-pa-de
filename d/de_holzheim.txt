@@ -1,0 +1,4 @@
+@de_holzheim|48.3|7.9|de|Holzheim
+Wiesental|mh|||Dorfstraße 18a|89438||1jg|kj7|o
+Ferienwohnung "Burg Ardeck"|ap|||Feldstraße 15|65558||fum|15s|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ng|kaf|mo

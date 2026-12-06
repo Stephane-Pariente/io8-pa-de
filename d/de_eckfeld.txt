@@ -1,0 +1,9 @@
+@de_eckfeld|49.9|6.7|de|Eckfeld
+Am Wäldchenborn|h||||||1h6|127|o
+Bauernhofcafe Morgenfelderhof|mh||||||1mf|15g|o
+Casa Maare|mh||||||1mi|147|o
+Erhol-Bar|mh||||||1ms|14v|o
+Gasthaus Höfchen|mh|||Buchholzer Straße 26|54531||1kb|12z|o
+Haus Caspers|mh||||||1mf|155|o
+Haus Rosa|mh||||||1mf|137|o
+Maison d'hôtes (nom non renseigné)|mh||||||1om|150|mo

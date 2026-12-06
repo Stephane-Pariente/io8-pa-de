@@ -1,0 +1,13 @@
+@de_leisnig|51.0|12.7|de|Leisnig
+Gasthof Tautendorf|mh|||12|04703||130|1hw|o
+Gästehaus Am Markt|mh||||||18c|1r7|o
+Marschwitz|ah||||||1bc|1dx|o
+Pension Rauch|mh||||||176|1ra|o
+Pohl-Roux|mh|||Klosterbuch 24|04703||16i|27d|o
+Schützenhaus|mh||||||15f|1rl|o
+Wasserschloss Podelwitz|h||||||16j|115|o
+Zum Frohen Mönch|mh|||Klosterbuch 23|04703||16h|279|o
+Appartement touristique (nom non renseigné)|ap||5||||16f|27e|mo
+Gruppenherberge, Ferienwohnung|ap||||||1cl|1g1|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16k|26s|mo
+Wassermühle im wildromantischem Schanzenbachtal|ap|||Brösen 38a|04703||14s|1bz|mo

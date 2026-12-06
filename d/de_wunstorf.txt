@@ -1,0 +1,36 @@
+@de_wunstorf|52.2|9.2|de|Wunstorf
+Bölke NO.7|h|||Oswald-Boelcke-Straße 7|31515||1qi|1tq|o
+Cantera by Wiegand|h||||||1p5|1yl|o
+Deutsches Haus|h|||Brinkstraße 34|31515||1iq|16u|o
+Gasthaus Kehrwieder|mh|||Kamerun 15|31515||1zc|18i|o
+Gästehaus Schwarz|mh||||||20b|19y|o
+Haus Hoppe Gästezimmer|mh|||Schmiedestraße 4|31515||1yp|17g|o
+Haus am Meer|h|||Uferstraße 3|31515||20h|18t|o
+Haus im Naturpark|h||||||1y5|17a|o
+Hotel & Restaurant Hafenmeisterei|h|||Neuer Winkel 15|31515||1yz|16g|o
+Hotel & Restaurant Wehrmann-Blume|h|||Kolenfelder Straße 86|31515||1o4|1wm|o
+Hotel Ceteno|h|||Schaumburger Straße 2|31515||1ob|1d9|o
+Hotel Marin|h|||Deichstraße 2|31515||1yy|16x|o
+Hotel Pension Auf dem Langenhof|h|||Braustraße 8|31515||1y9|17w|o
+Hotel Steinhuder Hof|h|||Achternümme 2|31515||1yp|16v|o
+Hotel am Burgmannshof|h|||Mittelstraße 3|31515||1qm|1r7|o
+Kranenborgh Hotel & Biergarten|h|||Alter Winkel 8|31515||1ym|15x|o
+Landhotel Strandallee, Hotel Garni|h|||Strandallee 1a|31515||23l|1ez|o
+Landpension Atlantis|h|||Meerstraße 6|31515||1y3|15y|o
+Nanis|h|||Ottenlock 17|31515||1yv|17b|o
+Nella Parkhotel|h|||Am Knick 4|31515||1yf|16g|o
+Pension Fehrmann-Kauke|mh||||||1zk|1h9|o
+WTO Hotel|h|||Maria-Goeppert-Straße 18|31515||1lc|20s|o
+Appartement touristique (nom non renseigné)|ap|||Braustraße 17|31515||1y9|18d|mo
+Chalet (nom non renseigné)|ch||||||1zu|18s|mo
+Chalet (nom non renseigné)|ch|||Hermann-Löns-Weg 7a|31515||1zt|1ab|mo
+Connys Ferienwohnungen|ap|||Am Anger 7a|31515||1yy|179|mo
+Ferienappartements Bergen|ap|||Graf-Wilhelm-Straße 8a|31515||1yi|169|mo
+Ferienunterkünfte Boßmann|ap|||Bleichenstraße 41|31515||209|1al|mo
+Ferienwohnung Am Anger|ap|||Am Anger 7|31515||1z0|174|mo
+Ferienwohnung Lüerssen|ap|||Neuer Winkel|31515||1yt|165|mo
+Ferienwohnungen Meuter|ap|||Bleichenstraße 81c|31515||20x|1cg|mo
+Ferienwohnungen Schwiering|ap|||An der Schanze 32|31515||1yz|17t|mo
+Fewo am Wald|ap||||31515||20c|1jn|mo
+Hilln Hus|ap|||Braustraße 19|31515||1y7|18g|mo
+Hus Achterliek Ferienwohnungen|ap|||Schmiedestraße 1|31515||1yl|17j|mo

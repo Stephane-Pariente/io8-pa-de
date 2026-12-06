@@ -1,0 +1,4 @@
+@de_leichlingen|50.9|6.9|de|Leichlingen
+Hotel Smarty|h|||Brückenstraße 9|42799||1l0|vg|o
+Landhotel May-Hof|h||||||1go|14g|o
+Naturfreundehaus Neuenkamp|ch|||Neuenkamp 10|42799||1hd|zf|mo

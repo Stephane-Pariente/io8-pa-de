@@ -1,0 +1,4 @@
+@de_oberramstadt|49.7|8.6|de|Ober-Ramstadt
+Hessischer Hof|h|||Schulstraße 14|64372||zb|15n|o
+Naturfreundehaus Am Heidenacker|ah|||Außerhalb des Ortes 8|64372||wh|128|o
+Ferienwohnung Dörl|ap|||Weberstraße 10|64372||zo|11x|mo

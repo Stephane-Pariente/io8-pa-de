@@ -1,0 +1,4 @@
+@de_thalmassing|48.9|11.0|de|Thalmässing
+Gasthof Winkler|mh|||Alfershausen 187|91177||1ln|1ff|o
+Familie Leitner|ch|||Schulgasse 8|91177||1ga|1ou|mo
+Loy Ferienwohnung|ap|||Landersdorf 28|91177||19k|1wo|mo

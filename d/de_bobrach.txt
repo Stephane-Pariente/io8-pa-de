@@ -1,0 +1,33 @@
+@de_bobrach|48.9|12.9|de|Böbrach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Brauerei-Gasthof Eck|h|||Eck 1|94255||163|108||1
+Ferienhof Landhaus Michael|pe|||Maisried 5 + 8|94255||16q|141||1
+Haus der 5 Kontinente|pe|||Bärnerauweg 25|94255|||||1
+Landgasthof Bayerwald|pe|||Birkenweg 6|94255|||||1
+Landgasthof-Pension Muhr|pe|||Oberauerkiel 14|94255|||||1
+Landhaus Auhirsch|pe|||Oberauerkiel 4|94255|||||1
+Pension Weghof|pe|||Weghof 1|94255||12l|13l||1
+Sport- und Wellnesshotel Ödhof|h|||Oed 5|||15z|x7|o
+Familiennest|x|||Katzenbach 12|94255||||m|1
+Ferienhaus Schwinger|x|||Tannenweg 18|94255||||m|1
+Ferienhaus Zopfhäusl|ap|||Haidsberg 8|94255||||m|1
+Ferienhof Familie Hofmann|ap|||Unterauerkiel 1|94255||||m|1
+Ferienhof Grassl|ap|||Etzendorf 13|94255||||m|1
+Ferienhof Hofmann|ap|||Unterauerkiel 1|94255||||m|1
+Ferienhof Rosenlehner|ap|||Plattenweg 32|94255||||m|1
+Ferienhof Schmalzgrub|ap|||Schmalzgrub 1|94255||||m|1
+Ferienwohnung "Laura"|ap|||Wirtsweg 30|94255||||m|1
+Ferienwohnung Fischl Helga und Albert|x|||Tannenweg 12|94255||||m|1
+Ferienwohnung Gegenfurtner|ap|||Pfarräcker 13|94255||||m|1
+Ferienwohnung Hagengruber|ap|||Pfarräcker 14|94255||||m|1
+Ferienwohnung Irmgard und Helmut Muhr|ap|||Lindenweg 1|94255||||m|1
+Ferienwohnung Margrit Ebner|ap|||Pfarräcker 21|94255||||m|1
+Ferienwohnung Maria Süß|ap|||Pfarräcker 9|94255||||m|1
+Ferienwohnung Sonnenblick / Sonnenterrasse|ap|||Höhmannsbühl 2a|94255||||m|1
+Ferienwohnung Völkl|ap|||Pfarräcker 22|94255||||m|1
+Ferienwohnungen "Haus Kronhammer"|x|||Kronhammer 1|94255||||m|1
+Ferienwohnungen Bielmeier|ap|||Berghammerweg 12|94255||||m|1
+Ferienwohnungen Grill|ap|||Oberauerkiel 6|94255||||m|1
+Ferienwohnungen Süß|ap|||Tannenweg 19|94255||||m|1
+Urlaub auf dem Schrollhof|ap|||Schrollhof 1|94255||||m|1
+Woferlhof, Ferienhof Boxhorn|ap|||Stein 2|94255||||m|1

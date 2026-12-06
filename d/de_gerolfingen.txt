@@ -1,0 +1,10 @@
+@de_gerolfingen|48.9|10.4|de|Gerolfingen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension Inge Stocker|mh||4|Hesselbergstraße 14|91726||17f|sw|o
+Landgasthaus zum Roten Ochsen|mh|||Hauptstraße 50|91726||16y|t6|o
+Weißer Schimmel|mh|||74|91726||15e|s4|o
+Brauerei-Gasthof Rötter|x|||Hauptstraße 48|91776||16x|tb|m|1
+Brauerei-Gasthof Rötter - Gerolfingen|x|||Hauptstr. 48|91726||||m|1
+Evang. Bildungszentrum Hesselberg - Gerolfingen|x|||Hesselbergstraße 26|91726||||m|1
+Ferienwohnung Doreen Stocker|ap||||||16t|wd|mo
+Haus Handt|ap|||Aufkirchener Straße 2|91726||16x|sr|mo

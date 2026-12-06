@@ -1,0 +1,6 @@
+@de_rheinbach|50.5|6.8|de|Rheinbach
+Kutschenmuseum|mh||2||||yv|16w|o
+Sleeperoo (Schlafwürfel)|mh||1||||ww|117|o
+Hotel Nord|h|3||Boschstraße 6|53359||10y|18i|o
+Stadthotel Rheinbach - Haus Streng|h|||Martinstraße 14-18|53359||yv|14m|o
+Waldhotel|h|||Ölmühlenweg 99|53359||u1|146|o

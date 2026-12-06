@@ -1,0 +1,115 @@
+@de_suhl|50.4|10.5|de|Suhl
+Ringberg Hotel GmbH & Co. KG|h|4|290|Ringberg 10|98527||1oa|1q0|o
+HVD Grand Hotel Suhl|h||98|Bahnhofstraße 25|98527||1la|1f9|o
+Achat Hotel Suhl|h|4|||||1m3|1gs|o
+Alte Suhler Hütte|mh|||L1129|98859||1yo|22e|o
+Appartements Robert|mh|||Schleusinger Straße 63|98527||1jn|1i4|o
+Appartements Uli|mh|||Schleusinger Straße 61|98527||1jp|1i2|o
+Bornmüllerturm|mh||||||1m9|1jo|o
+Business Vital Hotel|h|||Mittelbergstraße 1|98527||1dy|1k9|o
+City Hotel am CCS|h|4||Friedrich-König-Straße 1|98527||1m9|1fr|o
+Crazy Horse|mh|||Carl-Fiedler-Straße 56|98527||1mo|1na|o
+David's|mh||||||1jy|1hh|o
+Ferienwohnung Hill|mh|||Meininger Straße 214|98529||1jr|14z|o
+Ferienwohnung Völler|mh||||||1jb|15i|o
+Gasthaus & Pension Haus am Berg|mh|||Heidersbacher Straße 49|98528||1su|1uu|o
+Gasthaus Linsenhof|h||||||1nw|1ba|o
+Gasthaus und Hotel Zur Henne|h|||Fritz-Arno-Wagner-Straße 36|98528||1m7|2f8|o
+Goldener Hirsch|h|||An der Hasel 91|98527||1jp|1gn|o
+Gästehaus Blau|mh|||Bergstraße 47|98528||1n9|2g5|o
+Gästehaus am Rubelsberg|mh|||Am Rubelsberg 19|98528||1in|29y|o
+Haus Markus|mh|||Oberlandstraße 30|98528||1ou|1jf|o
+Hostel am Bahnhof|ah|||Bahnhofstraße 30|98527||1ku|1er|o
+Hotel Daheim|h|||Ritterstraße 16|98528||24e|295|o
+Hotel Gastinger|h|||Alte Ilmenauer Straße 21|98528||1mh|2hw|o
+Hotel Thüringer Hof|h|||Vesser Straße 3|98528||1lm|2ex|o
+Monteurhaus Teichweg|ah|||Teichweg 12|98529||1jo|15u|o
+Pension "Deutsches Haus"|mh|||Stutenhausstraße 3|98528||1i0|28f|o
+Pension "Stadt-Kaffee"|mh||||||1m0|1h7|o
+Pension "Zum Glasmacher"|mh|||Glasmacherstraße 8|98528||25d|28i|o
+Pension "Zur Vesser"|mh|||Stutenhausstraße 8|98528||1hz|281|o
+Pension Anschütz|mh|||Suhler Chaussee 23|98528||1lu|2dn|o
+Pension Waldfrieden|mh|||Schleusinger Straße 117|98527||1h8|1pv|o
+Pension Zum Hirsch|mh|||Gehlberger Hauptstraße 29|98528||25m|28x|o
+Pension am markt|mh||||||1m7|1ig|o
+Prima Hotel am Eisenberg|h|||Schmückestraße 74|98528||1nl|2cl|o
+Rennsteighotel Grüner Baum|h|||Suhler Chaussee 3|98528||1lv|2ed|o
+Ringberghotel|h|3||Ringberg 10|98527||1o8|1px|o
+Schneestern|mh||||||1k2|1fm|o
+Sport Schmiede|mh||||||1lr|2eq|o
+Sportpension Suhl|h|||Schützenstraße 6|98527||1f6|1nd|o
+Waldhotel Schmücke|h|||Schmücke 5|98528||1yh|240|o
+Öko Pension Melle|mh||||||1m5|1ai|o
+Hôtel (nom non renseigné)|h|4|98|Bahnhofstraße 25|98527||1l8|1fa|mo
+Ferienhaus "Gäste Komfort"|ch|||Schmiedefelder Straße 13|98528||1il|28y|mo
+Ferienhaus "Juchtel Buchtel"|ch|||Haselbrunnstraße|98528||24z|287|mo
+Ferienhaus "Kraxel Knaxel"|ch|||Haselbrunnstraße|98528||24y|289|mo
+Ferienhaus "Sonnenscheune"|ch|||Schmiedefelder Straße 6|98528||1ic|28g|mo
+Ferienhaus "Unteres Vessertal"|ch|||Breitenbacher Straße 17|98528||1h1|29q|mo
+Ferienhaus "Vesserblick"|ch|||Vesser Straße 56|98528||1l3|2ds|mo
+Ferienhaus "Wurzelknurzel"|ch|||Haselbrunnstraße|98528||24y|283|mo
+Ferienhaus Ehrhardt|ch|||Kurparkstraße 30|98528||1kz|2fd|mo
+Ferienhaus Krämer|ch|||Schmückestraße 49a|98528||1n0|2d0|mo
+Ferienhaus Rempt|ch|||Schmiedefelder Straße 20|98528||1j5|29r|mo
+Ferienhaus bei Hartwig|ch|||Gehlberger Bergstraße 6|98528||24n|28k|mo
+Ferienhaus zum Kuckuck|ch|||Nordstraße 2a|98528||26b|286|mo
+Ferienwohnung "Vessertalblick"|ap|||Stutenhausstraße 2|98528||1i2|28l|mo
+Ferienwohnung Annemüller|ap|||Keßlerswiese 5|98528||1mw|2e1|mo
+Ferienwohnung Bolz|ap|||Fritz-Arno-Wagner-Straße 3|98528||1ld|2fx|mo
+Ferienwohnung Christel Koppenhöhl|ap||||||25z|28w|mo
+Ferienwohnung Engelhardt|ap|||Schmückestraße 42|98528||1ml|2do|mo
+Ferienwohnung Familie Schneeberg|ap|||Heldersbacher Weg 7e|98528||1qn|1mf|mo
+Ferienwohnung Familien Schmidt & Mertens|ap|||Hüttenstraße 4|98528||1li|2gk|mo
+Ferienwohnung Hans-Joachim Lübke|ap||||||257|28w|mo
+Ferienwohnung Haus "Tannenhof" Schmiedefeld|ap|||Alte Ilmenauer Straße 14|98528||1lw|2hg|mo
+Ferienwohnung Haus zum gelben Berg|ap||||||244|294|mo
+Ferienwohnung Heber|ap|||Schmiedefelder Straße 15|98528||1iq|297|mo
+Ferienwohnung Helga Hanf|ap||||||25l|28u|mo
+Ferienwohnung Helga Kotlinsky|ap||||||25n|28s|mo
+Ferienwohnung Ingrid Glanz|ap||||||25a|28x|mo
+Ferienwohnung Jürgen Oppermann|ap||||||26o|26d|mo
+Ferienwohnung Jürgen Oppermann|ap|||Südstraße 13|98528||23w|293|mo
+Ferienwohnung Krüger|ap|||Am Rubelsberg 17|98528||1im|29v|mo
+Ferienwohnung Martina Schulz|ap||||||25k|29m|mo
+Ferienwohnung Matthias Glanz|ap|||Südstraße 15|98528||23u|295|mo
+Ferienwohnung Petra Heinz|ap||||||249|28y|mo
+Ferienwohnung Petra Kohlmann|ap||||||266|290|mo
+Ferienwohnung Sauerbrey|ap|||Schmückestraße 48|98528||1mo|2di|mo
+Ferienwohnung Udo Müller|ap|||Gehlberger Bergstraße 24|98528||24b|28w|mo
+Ferienwohnung Wagner|ap|||Gehlberger Hauptstraße 15|98528||25y|28r|mo
+Ferienwohnung Wagner|ap|||Schmiedefelder Straße 4|98528||1i8|28h|mo
+Ferienwohnung Zorn|ap|||Am Rubelsberg 14|98528||1ih|29k|mo
+Ferienwohnungen|ap|||Gehlberger Hauptstraße 35|98528||25j|28u|mo
+Ferienwohnungen "Mühle"|ap|||Zum Zimmergrund 20|98529||1ov|13i|mo
+Gehlberger Bettchen|ap|||Gehlberger Hauptstraße 24|98528||25s|28q|mo
+Gästehaus Sonnenblick|ap|||Fritz-Arno-Wagner-Straße 8|98528||1lp|2fl|mo
+Harald + Heide Schmidt|ch||||||264|28w|mo
+Haus Am Brand|ch|||Zum Brand 21|98528||24w|26f|mo
+Haus Bergwiese|ch|||Gehlberger Bergstraße 30|98528||244|294|mo
+Haus Brockenblick|ch|||Zum Brand 30|98528||249|279|mo
+Haus Selma|ch|||Haselbrunnstraße 15|98528||24u|27y|mo
+Heinrichser Markt|ap|||Meininger Straße 65|98529||1jf|181|mo
+Lachnitt Ferienwohnung|ap|||Marktstraße 4|98528||1m3|2ez|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1jb|160|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ku|1le|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1o7|18y|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1id|1nj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1n3|1jt|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1jb|1k9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1kk|19k|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1pu|13u|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1in|1mp|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1lp|1bv|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1nj|1bt|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1mj|1i4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1oc|11v|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1l2|18r|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ie|1o9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ti|1tw|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1rz|1w9|mo
+Maison d'hôtes (nom non renseigné)|mh|||Schleusinger Straße 117|98527||1h7|1pu|mo
+Monis gemütliche Ferienwohnungen|ap||||||1me|2di|mo
+Rennsteig-Ferienwohnungen Fam. Grimm|ap|||Finsterbergstraße 26|98528||1n3|2e1|mo
+Villa Maienlust|ap|||Dombergweg 3|98527||1n1|1gg|mo
+Zum Kuckuck|ch|||Nordstraße 2c|98528||26g|281|mo
+Zur Post|ap|||Gehlberger Hauptstraße 45|98528||25a|28t|mo

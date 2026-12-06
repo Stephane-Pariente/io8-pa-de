@@ -1,0 +1,4 @@
+@de_artlenburg|53.2|10.3|de|Artlenburg
+Gasthaus Nienau|h|||Große Straße 24|21380||1c1|1g2|o
+Naturhof Gerstenkorn|mh|||Im Felde 1|21380||1a6|1ge|o
+Schützenhof|h|||Große Straße 22|21380||1c0|1gc|o

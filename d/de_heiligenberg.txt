@@ -1,0 +1,10 @@
+@de_heiligenberg|47.7|9.2|de|Heiligenberg
+Bayerischer Hof|h|||Röhrenbacher Straße 1|88633||xp|vf|o
+Berghotel Heiligenberg|h||||||xh|ur|o
+Gasthof & Hotel Hosbein|h|||Fürstenbergstraße 14|88633||xm|v9|o
+Gästehaus Hosbein|h|||Hohensteinstraße 13|88633||xp|v7|o
+Landgasthof zur Post - Gästehaus|mh|||Betenbrunner Straße 17|88633||wo|14x|o
+Winkelhof|mh|||3|88633||yz|130|o
+Ferienwohnung am Bodensee Heiligenberg|ap||4|Hohensteinstraße 14|88633||xj|ux|mo
+Baustadel Ferienwohnungen|ap||3|3|88633||v9|uf|mo
+Bodensee Ferienhaus Martin|ch||||||11p|12n|mo

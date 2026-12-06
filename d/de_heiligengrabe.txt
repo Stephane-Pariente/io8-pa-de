@@ -1,0 +1,3 @@
+@de_heiligengrabe|52.9|12.3|de|Heiligengrabe
+Pension & Gasthaus Kattenstieg|mh||5|Kattenstiegweg 2|16909||14c|16t|o
+Schloss Grabow|h|||Blumenthaler Straße 20|16909||1cq|s0|o

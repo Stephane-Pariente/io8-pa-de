@@ -1,0 +1,10 @@
+@de_chieming|47.7|12.4|de|Chieming
+Landhaus Jahnke|mh||9||||1p1|1av|o
+Jonathan|h|||Kellerstraße 5|83339||1qs|15a|o
+Jugendzeltlagerplatz Kreisjugendring Traunstein|ah||||||1lo|u2|o
+Gut Fasanenhöhe Ferienwohnungen|ap|||Tabinger Straße 46|83339||1s4|141|mo
+Irgenbauernhof|ap|||1|83339||1rp|11l|mo
+Lohner-Hof|ap|||4|83339||1ud|17q|mo
+Maierhof|ap|||2|83339||1v2|zl|mo
+Thomafischer Irmingard Wallner|ap||||||1gh|10u|mo
+Urlaubshof Kirchmaier|ap|||1|83339||1lc|ub|mo

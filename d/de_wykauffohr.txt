@@ -1,0 +1,62 @@
+@de_wykauffohr|54.5|8.4|de|Wyk auf Föhr
+Atlantis Hotel am Meer|h|4||Sandwall 29|25938||1fi|1av|o
+Charlottenburger Heim Wyk auf Föhr|ah|||Strandstraße 71|25938||1fg|15l|o
+DJH Jugendherberge Wyk auf Föhr|ah|||Fehrstieg 41|25938||1f8|132|o
+Gästehaus Hilligenlei|mh|||Waldstraße 2|||1ej|183|o
+Hotel Duus|h|||Hafenstraße 40|25938||1gy|1bi|o
+Hotel Gregory|h|||Georg-Reimers-Weg 1|||1g0|1au|o
+Hüs Winj|mh|||Tesken Waier 3|25938||1hw|17w|o
+Karl-Klasen-Haus|h|||Fehrstieg 33|25938||1fj|13g|o
+Kurhaus Hotel|h|||Sandwall 40|25938||1g6|1ay|o
+Pension Ruh-Ut|mh|||Sankt-Nicolai-Straße 9|25938||1gs|19l|o
+Schullandheim Nieblum der Region Hannover|ah|||Bredland 4|||1ez|v7|o
+Strandhotel|h|||Königstraße 1|25938||1gx|1bs|o
+Upstalsboom Wellness Resort Südstrand|h|4|||||1e7|16h|o
+Villa Flora|mh|||Feldstraße 20|25938||1g5|1a1|o
+Villa Friede|mh|||Feldstraße 11|25938||1g3|19u|o
+Strandburg|ap||4|Gmelinstraße 14|25938||1ed|16o|mo
+Appartement touristique (nom non renseigné)|ap||2||||1g6|1a1|mo
+Appartement touristique (nom non renseigné)|ap|||Berliner Ring 35|25938||1fv|173|mo
+Appartement touristique (nom non renseigné)|ap|||Am Grünstreifen 1c|25938||1f0|181|mo
+Appartement touristique (nom non renseigné)|ap||||||1eg|121|mo
+Appartement touristique (nom non renseigné)|ap||||||1e2|16m|mo
+Appartement touristique (nom non renseigné)|ap||||||1g6|142|mo
+Appartementvermietung Graf Luckner|ap||||||1e4|18w|mo
+Bi De Wyk|ap|||Gmelinstraße 5|25938||1e3|171|mo
+Bi Sterni|ap|||Badestraße 105a|25938||1ed|18b|mo
+Chalet (nom non renseigné)|ch|||Hasenkamp 20|25938||1eo|179|mo
+Ferienwohnanlage Tanneck|ch|||Olhörnweg 32|25938||1f3|191|mo
+Fiete-Deppe-Hus|ap|||Große Straße 2|25938||1gu|1bi|mo
+Gud Tidj|ap|||Badestraße 42|25938||1g2|19i|mo
+Halligblick|ap|||Am Flugplatz 1|25938||1el|124|mo
+Haus Blanke Hans|ap|||Badestraße 100|25938||1ej|186|mo
+Haus Eilun Föhr|ch|||Eulenkamp 4|25938||1ec|166|mo
+Haus Flora|ap|||Osterstraße 1|25938||1e8|175|mo
+Haus Habel|ap|||Am Flugplatz 7|25938||1eh|11r|mo
+Haus Hooge|ap|||Am Flugplatz 5|25938||1eo|11x|mo
+Haus Irma|ap|||Sandwall 21|25938||1fr|1b2|mo
+Haus Klaar Kiming|ap|||Sandwall 31|25938||1fg|1au|mo
+Haus Langeness|ap|||Am Flugplatz 11|25938||1ej|11i|mo
+Haus Meinert|ap|||Sandwall 33|25938||1fe|1au|mo
+Haus Oland|ap|||Am Flugplatz 13|25938||1ep|11j|mo
+Haus Otto|ap|||Ginsterweg 5|25938||1ea|14p|mo
+Haus Pidder Lyng|ap|||Stockmannsweg 10-10a|25938||1e5|197|mo
+Haus Rohwer|ch|||Fehrstieg 45a|25938||1ee|12d|mo
+Haus Uthlande|ap|||Am Flugplatz 9|25938||1em|11p|mo
+Haus Wesseleck|ap|||Sandwall 15|25938||1fw|1b4|mo
+Haus am Turm|ap|||Große Straße 37|25938||1gw|1an|mo
+Huus Godewind|ap|||Eulenkamp 2|25938||1ee|167|mo
+Hôtel (nom non renseigné)|h|||Gmelinstraße 11|25938||1e5|16a|mo
+Hörmann Ferienwohnungen|ap|||Am Flugplatz 9|25938||1en|11o|mo
+Hüs Strandleev 1|ch|||Eulenkamp 9|25938||1e2|15z|mo
+Hüs Strandleev 2|ch|||Eulenkamp 9a|25938||1e2|15y|mo
+Lütte Lee|ap||||||1fo|1au|mo
+Palais am Südstrand|ap|||Gmelinstraße 16a|25938||1eh|16m|mo
+Roter Seestern|ch|||Süderstraße 4|25938||1gd|1b3|mo
+Silbermöwe|ap|||Gmelinstraße 10b|25938||1ed|16y|mo
+Steensielhof|ap|||Kreisstraße 1|25938||1jo|18g|mo
+Strandkrebs|ap|||Gmelinstraße 36|25938||1er|15d|mo
+Victorias Hüs|ch|||Ginsterweg 6b|25938||1e6|14p|mo
+Villa Friedericia|ap|||Feldstraße 9|25938||1g1|19x|mo
+Villa Rambach|ap|||Badestraße 36|25938||1g7|19n|mo
+Wykend|ap|||Gmelinstraße 36a|25938||1es|15c|mo

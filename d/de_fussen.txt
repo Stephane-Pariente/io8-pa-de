@@ -1,0 +1,121 @@
+@de_fussen|47.4|10.5|de|Füssen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Hirsch|h|4|71|Kaiser-Maximilian-Platz 7|87629||1b0|1k6|o
+House L.A|ah||10|Wachsbleiche 2|87629||1bt|1kj|o
+Gästehaus Benedikt|mh||8|6|87629||1h8|1iq|o
+Aktiv Hotel Schweiger|h|4||Ländeweg 2|87629||19l|1hj|o
+Altstadthotel "Zum Hechten"|h|||Ritterstr. 6|87629|||||1
+B&B Gästehaus Schöberl|mh|||Luitpoldstraße 14|87629||1aq|1iv|o
+Bauernhof Stechele|mh||||||1p8|19x|o
+Bavaria City Hostel|ah|||Reichenstraße 15|87629||1as|1jg|o
+Bergruh|h|4||Alte Steige 16|87629||1d8|wf|o
+Best Western Plus Hotel Füssen|h|||Augsburger Straße 18|87629||1bu|1k6|o
+Biohotel Eggensberger|h|||Enzensbergstraße 5|87629||1m5|1es|o
+Central City Hotel|h|||Bahnhofstraße 8 1/2|||1b8|1jb|o
+City Apart Hotel|h|||Reichenstraße 33|87629||1b0|1jk|o
+City House Alpeneck|h|||Jesuitergasse 9|87629||1ax|1jb|o
+Der Rosengarten|h|||Von-Freyberg-Straße 28|87629||1bz|1gd|o
+Dreimäderlhaus|h|||Pfrontener Straße 43|87629||1cy|yi|o
+Family Apart House L.A|h|||Von-Freyberg-Straße 26|87629||1bq|1gv|o
+Ferienhaus Berger|h|||Ringweg 3|87629||1lz|1eq|o
+Fürstenhof|h|||Kemptener Straße 23|87629||1an|1h3|o
+Gasthof Krone|h|||Schrannengasse 17|87629||1au|1jx|o
+Gästehaus Geiger|mh|||27|87629||1lj|1km|o
+Gästehaus Guggomos|mh|||Uferstraße 11|87629||1le|1ej|o
+Gästehaus Höbel|mh|||Frauensteinweg 42c|87629||1c0|1lt|o
+Gästehaus Köpf|mh|||Wegscheiderweg 6|87629||1cv|1lj|o
+Gästehaus Raiser-Schneider|mh|||3|87629||1dj|tu|o
+Gästehaus Sankt Ulrich|h|3||Alatseestraße 1|87629||19y|1hs|o
+Gästehäuser Hartung|mh|||Uferstraße 32|87629||1lu|1ci|o
+Hartungs Hoteldorf|h|||Enzensbergstraße 20|87629||1mk|1f8|o
+Haus Schöffel|mh||||||1lu|1cg|o
+Hotel & Restaurant Alatsee|h|||Am Alatsee 1|87629||18v|13x|o
+Hotel & Restaurant Frühlingsgarten|h|3||Alatseestraße 8|87629||1a1|1hp|o
+Hotel Alpenglühn|h|||Höhenstraße 21|87629||1ls|1ez|o
+Hotel Christine|h|||Weidachstraße 31|87629||1cm|1lk|o
+Hotel Filser|h|||Säulingstraße 3|87629||1cm|1kx|o
+Hotel Fischer am See|h|||Uferstraße 25|87629||1ls|1dd|o
+Hotel Füssen|h|||Reichenstraße 9|87629||1aq|1je|o
+Hotel Geiger|h||||||1lm|1dz|o
+Hotel Luitpoldpark|h|4||Luitpoldstraße 5 a|87629||1b6|1j9|o
+Hotel Ruchti|h|||Alatseestraße 38|87629||19r|1ga|o
+Hotel Ruchti - Zeit für mich.|h|3||Alatseestr. 38|87629|||||1
+Hotel San Marco|h||||||1li|1eh|o
+Hotel Schlosskrone|h|4||Prinzregentenplatz 2|87629||1b6|1jk|o
+Hotel Sommer|h||||||1dz|1mf|o
+Hotel Sonne|h|||Prinzregentenplatz 1|87629||1b3|1jk|o
+Hotel Steigmühle|h|||Alte Steige 3|87629||1d1|y8|o
+Hotel am Hopfensee|h||||||1lc|1el|o
+Jugendherberge Füssen|ah|||Mariahilfer Straße 5|87629||1ca|1g3|o
+Kur-Vitalhotel Wiedemann|h|3||Am Anger 3|87629||19r|1hc|o
+Kurhotel Jakob|h|3||Schwärzerweg 6|87629||19n|1hf|o
+Landhaus Höß|mh||||||1dk|tp|o
+Landhaus Kössel|h|||Höhenstraße 8|87629||1kt|1fa|o
+Landhaus Pension Christian|mh|||Welfenstraße 35|87629||1c2|1e2|o
+Landhaus Seehof|mh|3||Gschrifter Straße 9|87629||1di|105|o
+Landhotel Wiesbauer|h|||112|87629||1h3|18k|o
+Ludwigs|h|||Reichenstraße 17|87629||1at|1jh|o
+Maurushaus|h|||Hintere Gasse 17|||1au|1j4|o
+Motel Füssen|h|||Kemptener Straße 31|87629||1ao|1gm|o
+My Hostel Füssen|ah|||Augsburger Straße 12|87629||1bj|1jz|o
+Old Kings|ah||||||1ai|1jr|o
+Parkhotel Bad Faulenbach|h|3||Fischhausweg 5|87629||19q|1gs|o
+Pension Carina|mh|||Seeweg 2|87629||1dg|zl|o
+Pension Kößler|mh||||||1au|1g4|o
+Pension Rexha|mh|||Pfrontener Straße 24|87629||1cb|12e|o
+Rote Villa|mh||||||1ap|1g3|o
+Seehotel Hartung|h||||||1lt|1cl|o
+Seehotel Weissensee|h|||Pfrontener Straße 23|87629||1cb|121|o
+Seespitz|h||||||1cs|yh|o
+Steakhaus Füssen|mh|||Tiroler Straße 31|87629||18x|1ie|o
+Suzanne's Bed & Breakfast|mh|||Im Venetianerwinkel 3|87629||1bz|1hc|o
+Villa Fantasia|h|||Ottostraße 1|87629||1au|1in|o
+Zum Hechten|h|3||Ritterstraße 6|87629||1am|1j5|o
+Alpin Lodge|ch|5|5|Tiroler Straße 45|87629||18g|1im|mo
+Allgäu Max|ap|||Augsburger Straße 37|87629||1dv|1kh|mo
+Allgäu Moni|ap|||Augsburger Straße 35|87629||1ds|1ke|mo
+Alpina Sonnen-Appartements|ap|||Abt-Goßwin-Straße 12 b|87629||1ek|1li|mo
+Amsel|ap||||||1jc|1f7|mo
+Beim Bergfreund|ap||||||1di|1kj|mo
+Drossel|ap||||||1jc|1fa|mo
+Ferienbauernhof Köpf|ap|||98 a|87629||1mb|1m4|mo
+Feriendorf Weißensee|ap|||Zwölferkopfweg 8|87629||1ee|yy|mo
+Ferienhaus Benedikt|ap|||8|87629||1h8|1it|mo
+Ferienhaus Elisabeth|ap|||Rupprechtstraße 12|87629||1bl|1j7|mo
+Ferienhaus Eschach|ap|||Eschacher Straße 23|87629||1h9|1jg|mo
+Ferienhaus im Königswinkel|ap|||Alatseestraße 9|87629||19u|1gv|mo
+Ferienhof Greinwald|ap|||Riedener Straße 2|87629||1ky|1fc|mo
+Ferienwohnung Allgäu-Füssen|ap||||87629||1lg|1l0|mo
+Ferienwohnung Am Ländeweg|ap|||Ländeweg 3|87629||19h|1hn|mo
+Ferienwohnung Dr. Wanner|ap|||Ländeweg 4|87629||19j|1hl|mo
+Ferienwohnung Familie Huber|ap|||See 2|87629||1dk|100|mo
+Ferienwohnung Schurr|ap||||||1ds|1kz|mo
+Ferienwohnung Seilerturm|ap|||Sebastianstraße 2|87629||1az|1jz|mo
+Ferienwohnung Shaki|ap|||Kemptener Straße 13 1/2|87629||1an|1hh|mo
+Ferienwohnung Viktoria|ap|||Schwangauer Straße 3|87629||19y|1jt|mo
+Ferienwohnung Zobl|ap|||Keltensteinstraße 14|87629||1ay|1gx|mo
+Ferienwohnungen Geigerhof|ap|||13|87629||1hi|1j3|mo
+Ferienwohnungen Guggemos|ap|||14|87629||1db|tl|mo
+Ferienwohnungen Mein Lieber Schwan|ap|||Augustenstraße 3|87629||1bg|1jd|mo
+Ferienwohnungen Mein Lieber Schwan|ap|||Klosterstraße 10|87629||1ao|1k8|mo
+Ferienwohnungen Reiss|ap|||Eschacher Straße 29|87629||1h0|1jh|mo
+Ferienwohnungen Sonnenhof|ap||||||1dm|1kh|mo
+Ferienwohnungen Theres Guggemos|ap|||Alatseestraße 10|87629||19z|1he|mo
+Fink|ap||||||1jb|1fb|mo
+Gästehaus Forggensee|ch|||Weidachstraße 69|87629||1e4|1m1|mo
+Gästehaus Meyer|ap|||Eschacher Straße 7|87629||1hc|1iv|mo
+Haus Allgäu|ap|||Alatseestraße 4|87629||1a1|1hw|mo
+Haus Antonie|ap|||Am Kobel|87629||1a2|1gt|mo
+Haus Bagci|ap|||Am Kapellenberg 1|87629||19t|1ho|mo
+Haus Christina|ap|||Keltensteinstraße 5|87629||1at|1hf|mo
+Haus Helga|ap|||Keltensteinstraße 1|87629||1at|1hj|mo
+Haus Reiter|ap|||Alatseestraße 5|87629||19y|1hi|mo
+Haus Waldfrieden|ap|||Schwärzerweg 16|87629||19i|1gy|mo
+Landhaus Seeblick|ap|||Höhenstraße 2|87629||1kt|1ey|mo
+Mein Urlaub: Allgäu|ap||||||1dn|1ke|mo
+Paulas Ferienwohnungen|ap|||Kemptener Straße 12|87629||1ap|1hp|mo
+Penthouse Bargholz|ap|||Wachsbleiche 3 b|87629||1by|1kf|mo
+Residenz Sonnenhang|ap|||Am Sonnenhang 7|87629||1m4|1cb|mo
+Romantikhütte Allgäu|ap|||Riederwies 113 1/2|87629||1gq|18k|mo
+Stadtvilla Füssen|ap|||Augsburger Straße 21 a|87629||1c5|1k6|mo
+Star|ap||||||1jb|1fd|mo

@@ -1,0 +1,4 @@
+@de_elsfleth|53.1|8.3|de|Elsfleth
+Hotel Alte Mühle|h|3|11|Mühlenstraße 101A|26931||145|1a0|o
+Eylers Ranch|h||||||19q|1bu|o
+Hotel zur Kogge|h|||Rathausplatz 7|26931||11o|19h|o

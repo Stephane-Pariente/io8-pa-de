@@ -1,0 +1,60 @@
+@de_lohberg|47.5|12.3|de|Lohberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Arberblick|h||||||cyy|684|o
+Berghotel Mooshütte|h|||Mooshütte 3|93470||cmy|6eo||1
+GarniHotel "zur Linde"|h|||Lindenweg 1|93470|||||1
+Gasthof Zum Wastl|pe|||Lamer Straße 3|93470|||||1
+Kapitän Goltz|h|||Altlohberghütte 5-6|93470||cxt|6f9|o
+Landhaus Köck|mh|||Ringstraße 7|93470||cxw|683|o
+Landhotel GrünWies|h|||Sommerauerstraße 10|93470||cuk|65q||1
+Lux & Fux|h|||Schwarzenbacher Straße 4|93470||cwf|62y|o
+Osserhotel|h|||Silbersbach 12|93470|||||1
+Osserhotel - das Biohotel im Bayrischen Wald|h|||12|93470||d1h|605|o
+Pension "Zur Reindlhöh"|pe|||Am Denkmal 3|93470||cu1|68q||1
+Pension Dreimädlhaus|mh|||Sesselweg 6|93470||cym|67y|o
+Pension Englmaier|pe|||Brennesstraße 16|93470||cxs|67o||1
+Pension Haus Waldesruh|pe|||Altlohberghütte 3|93470|||||1
+Pension Panorama|mh|||Am Denkmal 9|93470||cu2|68e|o
+Pension Silberbauer|pe|||Ringstraße 1|93470||cxx|67q||1
+Wastl|mh|||Lamer Straße 3|93470||cvy|660|o
+Zum Enzian|mh|||Enzianstraße 1|||cvy|63s|o
+Zum Hanslwirt|mh|||Scheibenstraße 1|93470||ctg|694|o
+Zur Linde|h||||||cyv|683|o
+arber wellness Landhotel|h|||Weidenweg 10|93470||cxx|66z|o
+Appartementhaus Osserblick|ap|||Dorfweg 3|93470||||m|1
+Dimpfl-Stadl|ch|3||Arberseestraße 6|93470||cti|68q|mo
+FeWo "Aschenbrenner Maria"|ap|||Am Schustergarten 3|93470||||m|1
+FeWo Winter|ap|||Ringstr. 10|93470||||m|1
+Ferienhaus Dimpfl|ap|||Silbersbacherstraße 14|93470||||m|1
+Ferienhaus Jakob|ap|||Dorfstraße 9|93470||||m|1
+Ferienhaus Mariele|ap|||Schulweg 4|93470||||m|1
+Ferienhaus NATUR|ch|4||Föhrenweg 4|93470||cv4|63z|mo
+Ferienhaus Wellisch|ap|||Fichtenweg 5 + 6|93470||||m|1
+Ferienhaus Wertes|ap|||Scheibenstr. 7a|93470||||m|1
+Ferienhaus beim Stojlhof|ap|||Dorfweg 9|93470||||m|1
+Ferienwohnung "Am Schneckenhof"|ap|||Dorfweg 13|93470||||m|1
+Ferienwohnung "Am Schustergarten"|ap|||Am Schustergarten 5|93470||||m|1
+Ferienwohnung "SonnenZeit"|ap|||Zum Regen 11|93470||1dm|1ai|m|1
+Ferienwohnung "Woidliebe"|ap|||Bredlweg 6|93470||||m|1
+Ferienwohnung Do Blym|ap|||Ringstr. 3|93470||||m|1
+Ferienwohnung Osser Woid|ap|||Bredlweg 10a|93470||||m|1
+Ferienwohnung Rank Andrea|ap|||Lärchenweg 4|93470||||m|1
+Ferienwohnung Schwarz|ap|||Neuschrenkenthal 30|93470||||m|1
+Ferienwohnung Stöberl Gerda|ap|||Kronerweg 4|93470||||m|1
+Ferienwohnung bei Wolf und Eule|ap|||Langer Weiher Weg 10|93470||||m|1
+Ferienwohnungen "Dimpfl-Stadl"|ap|||Arberseestr. 6|93470||||m|1
+Ferienwohnungen Kaml|ap|||Fichtenweg 1|93470||||m|1
+Ferienwohnungen Oberhaiderberg|ap|||Oberhaiderberg 3|93470||||m|1
+Ferienwohnungen Woferlbauer|ap|||Kirchenweg 4|93470||||m|1
+Ferienwohnungen am Arber - Haus Osser|ap|||Böhmackerstr. 17|93470||||m|1
+Gästehaus Kress|ap|||Hochweg 6|93470||||m|1
+Gästehaus Lisa|ap|||Bühelweg 6|93470||||m|1
+Gästehaus Moser|ap|||Am Denkmal 2|93470||||m|1
+Haus am Bramersbach|ap|||Bärenriegelweg 9|93470||||m|1
+Jugendfreizeitstätte - Althütte|ch||||||cnj|6c9|mo
+Lieblingsplatz|ap|||Langer Weiher Weg 6|93470||||m|1
+Maison d'hôtes (nom non renseigné)|mh|||Brennesstraße 18|93470||cy1|67t|mo
+Reiterhof Woferlbauer|ap|||Dorfstraße 8|93470||||m|1
+Ski-Bike Apartment|ap|||Bärenriegelweg 3|93470||cvv|63i|m|1
+Urlaub auf dem Haberlhof|ap|||Böhmackerstraße 16|93470||||m|1
+im Wiesenhaus|ch||||||cv4|6e1|mo

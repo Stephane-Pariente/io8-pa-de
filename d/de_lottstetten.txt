@@ -1,0 +1,6 @@
+@de_lottstetten|47.5|8.3|de|Lottstetten
+Hofgut Albführen|h||||||13a|1fd|o
+Hotel Holzscheiter|h||||||zm|23w|o
+Hotel Lottstetten|h|||Hauptstraße 34|79807||zn|247|o
+Schweizer Hof|h||||||zr|24j|o
+Appartement touristique (nom non renseigné)|ap||||||xl|1fm|mo

@@ -1,0 +1,4 @@
+@de_dausenau|50.2|7.6|de|Dausenau
+Lahnhof|h||15|Lahnstraße 3|56132||zv|182|o
+Secret Chalet|ap|||Wochenendgebiet Odenbach / Wochenend- & Ferienhäuser|56132||10c|16k|mo
+Stoffels-Ferienhaus|ap|||Wochenendgebiet Odenbach / Wochenend- & Ferienhäuser|56132||10d|15v|mo

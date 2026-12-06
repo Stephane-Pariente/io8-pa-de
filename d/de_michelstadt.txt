@@ -1,0 +1,16 @@
+@de_michelstadt|49.5|8.8|de|Michelstadt
+Drei Hasen|h||||||1dk|1ku|o
+Gästehaus am Bienentor|mh||||||1du|1kv|o
+Hotel Café Talblick|h|3|||||1mp|2bj|o
+Hotel Pension Restaurant Weyrich|h|||Limesstraße 5|64720||1mr|2ax|o
+Landgasthof Geiersmühle|h|||1|64720||1lo|2hj|o
+Michelstädter Hof|h|3||Rudolf-Marburg-Straße 41|64720||1er|1lm|o
+Pension Rosengarten|mh||||||1dc|1h6|o
+Träum weiter|h||||||1do|1l1|o
+die träumerei|h|||Obere Pfarrgasse 3|64720||1dl|1l1|o
+Ferienwohnung in Michelstadt|ap||2|Wingertsweg 43|64720||1cd|1ok|mo
+Boarding House Adlerhorst|ap|||Untere Pfarrgasse 8|64720||1ds|1kf|mo
+Ferienwohnung Breitenbach|ap|||Schulstraße 15|64720||1e9|1l4|mo
+Kuschelnest Michelstadt|ap|||Am Kirchenfeld 10|64720||1d3|1km|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1a5|1v6|mo
+Wehrmannhaus|ap|||Mauerstraße 17|64720||1dr|1l1|mo

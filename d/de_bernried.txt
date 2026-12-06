@@ -1,0 +1,11 @@
+@de_bernried|48.8|12.7|de|Bernried
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Berghotel Staufert|h||||||127|1f1|o
+Bernrieder Hof|h|3||Bogener Straße 9|||wi|1eb|o
+Frühstückspension Mayer-Schller|mh|||Bogener Straße 1|||wj|1eq|o
+Landhotel Winterl|h|||Engerlgasse 18|94505||x3|1ee||1
+Posthotel|h|3|||||wy|1f2|o
+Reblinger Hof|h|4|||||102|1qr|o
+Sporthotel Bernrieder Hof|h|||Bogener Straße 9|94505|||||1
+Wild-Berghof Buchet|pe|||Buchet 2|94505|||||1
+FeWo im Alten Schulhaus|ap|||Leithen 18|94505||||m|1

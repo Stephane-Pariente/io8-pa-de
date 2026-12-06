@@ -1,0 +1,5 @@
+@de_mittelneufnach|48.0|10.4|de|Mittelneufnach
+Gasthof zum Adler|h|||Kirchweg 2|86868||1cw|1io|o
+Gästehaus Waldblick|mh|||Waldstraße 2a|86868||1iz|1jm|o
+Pension zur Mühle|mh|||Waldstraße 2|86868||1iz|1ja|o
+Der Staudenhof|ap||||||1js|1if|mo

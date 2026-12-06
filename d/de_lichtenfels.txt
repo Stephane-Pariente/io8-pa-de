@@ -1,0 +1,17 @@
+@de_lichtenfels|49.9|8.6|de|Lichtenfels
+Landhaus Vesper|mh||13|Dalwigksthaler Straße 5|||9o0|16m|o
+Zur Bauernschänke|mh||4|Landesstraße 17|35104||9gk|1gl|o
+Braunes Ross|h||||||2ck|jls|o
+Gasthof Goldene Krone|h||||||20u|jdt|o
+Gasthof Metzgerei Spitzenpfeil|h||||||218|jer|o
+Gasthof Seeblick|mh||||||25i|jgc|o
+Gasthof-Pension Müller|mh|||Kloster-Banz-Straße 4|96215||1sy|ipg|o
+Hotel Krone|h|||Robert-Koch-Straße 11|96215||1u9|j2n|o
+Pension Haugeneder|mh|||Christ-König-Platz 9|96215||1sj|ipv|o
+Pension Zum Felsenkeller|h||||||9hd|1i8|o
+Stadthotel Lichtenfels|h|||Bamberger Straße 30|96215||1vx|iyo|o
+Zum Löwen|mh|||Ützinger Straße 1|96215||1iu|j8r|o
+Appartement touristique (nom non renseigné)|ap|||Orker Straße 11|35104||9gz|1h3|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1y7|iyp|mo
+Ferienhaus Tremel|ch|||Am Boden 8|96215||18d|jp1|mo
+Nemmert|ap||||||1sh|ipt|mo

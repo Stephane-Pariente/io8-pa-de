@@ -1,0 +1,94 @@
+@de_sellin|54.2|13.5|de|Sellin
+Park Hotel Sellin|h|3|72|Ostbahnstraße 20|||1c9|1je|o
+Privathotel Roewers|h||52||||1dw|1ic|o
+Villa Frohsinn|mh||20|Granitzer Straße 20|18586||1d0|1j9|o
+Alter Schwede Seedorf|ah|||Seedorf 4a|18586||179|16o|o
+Blockhaus Glückswinkel|mh|||Warmbadstraße 2|18586||1em|1iu|o
+Cliff Hotel|h|5||Cliff am Meer 1|||1a5|1m2|o
+Forsthaus|h|||Granitzer Straße 59|18586||1dn|1fx|o
+Glückauf|h|||Wilhelmstraße 2|18586||1da|1i3|o
+Haus Iduna|mh|||Luftbadstraße 2|18586||1dc|1ic|o
+Haus Nordstern Aileen|mh|||Ostseeweg|||1ca|1ju|o
+Hotel Bernstein|h|||Am Hochufer 8|18586||1ei|1jk|o
+Hotel Seeschloss|h|||Am Hochufer 7|18586||1ei|1jg|o
+Hotel Villa Subklew|h|3||Warmbadstraße 1|18586||1ek|1ik|o
+Hotel Waldfrieden|h|||Wilhelmstraße 5|18586||1dg|1i8|o
+Jugendherberge Sellin|ah|||Kiefernweg 4|18586||1bw|1jo|o
+Miramar Haus|h|||Wilhelmstraße 42|18586||1df|1hv|o
+Ostseeappartements Rügen|h|||Wilhelmstraße 1|18586||1da|1i7|o
+Pension Edelstein|mh|||Seestraße 11d|||1cv|1dj|o
+Pension Hanni|mh|||Seestraße 11b|||1cs|1dq|o
+Pension Seeperle|mh||||||17n|16r|o
+Residenz Seeblick|h|||Am Hochufer 3|18586||1ev|1ij|o
+Rügen Domizile|mh|||Wilhelmstraße 44|18586||1da|1hv|o
+Seepark Sellin|h||||||1c7|1iu|o
+Selliner Hof|h|3||Granitzer Straße 48|18586||1d8|1h9|o
+Solthus am See|h|||Bollwerkstraße 1|18586||15y|1fx|o
+Strandhotel Lindequist|h|||von-Lindequist-Weg 1|18586||19u|1mq|o
+Störtebeker|mh|||Westbahnstraße 1|18586||1cw|1gs|o
+Villa Anna|mh|||Granitzer Straße 49|18586||1d9|1h3|o
+Villa Elisabeth|h|||Wilhelmstraße 40|18586||1dj|1i1|o
+Villa Sand im Schuh|mh|||Wilhelmstraße 18|18586||1eb|1iu|o
+Waldhotel|h|||Luftbadstraße 16|18586||1df|1ix|o
+Wellness-Villa-Miramar|mh|||Wilhelmstraße 42|18586||1de|1hy|o
+meerblau|h|||Ostbahnstraße 5|18586||1cs|1jl|o
+Ferienwohnung Nr. 6 Granitzblick|ap||2|Seedorf 3a|18586||17d|16n|mo
+Vermietung Offermann|ap||2|Seestraße 21a|18586||1c5|1gc|mo
+Alte Strandvogtei|ch|||Granitzer Straße 12|18586||1d4|1i5|mo
+Am Yachthafen|ch||||||174|16j|mo
+Apartmenthaus "Alter Gutshof"|ch|||Alter Gutshof 9|18586||1ch|1ha|mo
+Appartement touristique (nom non renseigné)|ap|||Hauptstraße 9a|18586||1cy|1h6|mo
+Appartement touristique (nom non renseigné)|ap||||||1cw|1jq|mo
+Appartement touristique (nom non renseigné)|ap|||Moritzdorf 11|18586||16a|1f1|mo
+Appartmenthaus Victoria|ap||||||1d0|1gj|mo
+Appartments Ostseesonne|ap|||Moritzdorf 12|18586||168|1ez|mo
+Bernsteinsucher|ch|||Weißer Steg 17|18586||1cn|1kz|mo
+Burg Rotraut|ch|||Granitzer Straße 35|18586||1d6|1j1|mo
+Chalet (nom non renseigné)|ch|||Wilhelmstraße 16 a|18586||1e5|1it|mo
+Chalet (nom non renseigné)|ch|||Moritzdorf 1|||16v|1ey|mo
+Dünenhaus|ch|||Wilhelmstraße 13|18586||1e0|1io|mo
+Ferienhaus "Zum Südstrand"|ch|||Weißer Steg 4a|18586||1cp|1k2|mo
+Ferienhaus Kapitänsblick Seedorf|ch|||Seedorf 24a|18586||15b|16j|mo
+Ferienhaus Sellin Insel Rügen|ch|||Sonnensteg 4|18586||1cx|1jw|mo
+Ferienhausanlage Sonneneck|ap|||Quersteg 1|18586||1cy|1jr|mo
+Ferienklause|ch|||August-Bebel-Straße 11|18586||1dx|1hx|mo
+Ferienwohnung|ap|||Seedorf 5A Haus 3|||171|16o|mo
+Ferienwohnung Alter Gutshof|ap|||Alter Gutshof 3|18586||1cm|1gy|mo
+Ferienwohnung Ostseeland|ap|||Hauptstraße 17|18586||1cs|1gp|mo
+Ferienwohnung zum alten Fährmann|ap|||Moritzdorf 10|18586||16c|1f2|mo
+Ferienwohnungen Moritzdorf|ap|||Moritzdorf 13|18586||167|1ew|mo
+Ferienwohnungen Moritzdorf|ap|||Moritzdorf 1a|18586||16t|1er|mo
+Friesenhus Sellin|ch|||Alter Gutshof 4|18586||1cn|1h1|mo
+Fährhaus Sellin|ch|||Seestraße 16|18586||1c9|1ez|mo
+Haus Eintracht|ap|||Wilhelmstraße 20|18586||1ee|1ix|mo
+Haus Ferienglück|ch|||Granitzer Straße 10|18586||1d4|1hx|mo
+Haus Having|ch||||||16w|16s|mo
+Haus Käte|ch|||Granitzer Straße 15|18586||1d3|1ii|mo
+Haus Möwe|ch|||Kirchstraße 1|||1di|1ht|mo
+Haus Sandhop|ch|||Granitzer Straße 42|18586||1d7|1i8|mo
+Haus Sellin|ch|||Wilhelmstraße 9|18586||1dr|1ih|mo
+Haus Stolzenfels|ch|||Granitzer Straße 40|18586||1d7|1if|mo
+Haus Vergißmeinnicht|ch|||Granitzer Straße 39|18586||1d6|1ii|mo
+Haus am Meer|ap|||Wilhelmstraße 31|18586||1ea|1im|mo
+Hus Jannik|ch|||Granitzer Straße 73|18586||1dl|1fe|mo
+Irene|ch|||Wilhelmstraße 3|18586||1dc|1i4|mo
+Johanneshorst|ch|||Wilhelmstraße 7|18586||1dm|1ic|mo
+Luv & Lee|ch|||Strindbergweg 5|18586||1di|1gm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1co|1k6|mo
+Pension Ari|ch|||Seestraße 18|18586||1c7|1fs|mo
+Residenz Waldschlößchen|ap|||Kiefernweg 5|||1bk|1kc|mo
+Strandhaus Manatee|ap|||Neuer Weg 13b|18586||1d2|1k6|mo
+Villa Annika|ch|||Granitzer Straße 38|18586||1d6|1im|mo
+Villa Celia|ch|||Wilhelmstraße 12|18586||1dx|1im|mo
+Villa Fernsicht|ap|||Wilhelmstraße 41|18586||1dg|1hz|mo
+Villa Freya|ch|||Wilhelmstraße 6|18586||1dk|1ib|mo
+Villa Gustav Adolf|ch|||Granitzer Straße 14|18586||1d3|1if|mo
+Villa Hoffnung|ap|||Hauptstraße 3|18586||1cn|1gl|mo
+Villa Kleist|ch|||Granitzer Straße 7a|18586||1d5|1hg|mo
+Villa Li|ch|||Wilhelmstraße 16|18586||1e6|1ir|mo
+Villa Meeresgruß|ch|||Wilhelmstraße 38|18586||1dl|1i3|mo
+Villa Rosa|ch|||Wilhelmstraße 15|18586||1e3|1ir|mo
+Villa Rügen|ch|||August-Bebel-Straße 3|18586||1df|1hk|mo
+Villa Svantevit|ch|||Granitzer Straße 19|18586||1d1|1j1|mo
+Villa Vitalis|ch|||Granitzer Straße 12a|18586||1d3|1ib|mo
+Villa Wiking Hall|ch|||Granitzer Straße 36|18586||1d6|1iv|mo

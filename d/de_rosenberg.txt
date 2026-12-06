@@ -1,0 +1,5 @@
+@de_rosenberg|48.9|9.8|de|Rosenberg
+Gasthaus Hirsch|mh||||||xc|1sc|o
+Landgasthof Adler|h|||Ellwanger Straße 15|73494||xb|1tm|o
+Pilgerhospiz auf dem Hohenberg|ah||||||sg|1v2|o
+Waldgasthof Goldenes Kreuz|mh|||1|73494||z5|1h9|o

@@ -1,0 +1,7 @@
+@de_badsaulgau|47.9|9.3|de|Bad Saulgau
+Kleber Post|h|||Hauptstraße 1|88348||vy|1jw|o
+Landhotel Zum Hasen|mh|||Hochstraße 37|88348||su|23s|o
+Oberamer Hof|mh|||St.-Bruno-Straße 34|88348||wv|1sf|o
+Schwarzer Adler|h|||Hauptstraße 41|88348||wp|1ja|o
+Württemberger Hof|h|||Karlstraße 13|88348||vi|1k4|o
+Apartment am Stadtmuseum|ap|||6|||wk|1j3|mo

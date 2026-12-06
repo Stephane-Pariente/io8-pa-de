@@ -1,0 +1,9 @@
+@de_graachandermosel|49.8|6.9|de|Graach an der Mosel
+Gästehaus Eckstein|mh|3|||||10z|1bu|o
+Kees Kieren|mh|||Hauptstraße 22|54470||12f|18c|o
+Kemmer's Hotel Panorama|h||||||10t|1bu|o
+Zum Himmelreich|h||||||118|19o|o
+Zum Josefshof|h||||||11a|19m|o
+Zummethöhe|mh|||Panoramastraße 31|54470||10m|1c5|o
+Gästehaus Blesius|ap||||||11g|19k|mo
+Im Himmelreich|ap|||Weingartenstraße 18|54470||106|1aj|mo

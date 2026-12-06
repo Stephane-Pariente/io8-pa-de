@@ -1,0 +1,4 @@
+@de_apenburgwinterfeld|52.6|11.1|de|Apenburg-Winterfeld
+Landgasthaus Apenburger Hof|mh|||Vorderstraße 5|38486||ua|st|o
+Landhotel Wieseneck|h|||Im Winkel 7|||135|13n|o
+Lindenhof|mh|||Lindenwall 6|38486||ue|t2|o

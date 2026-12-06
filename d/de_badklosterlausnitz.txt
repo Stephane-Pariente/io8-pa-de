@@ -1,0 +1,12 @@
+@de_badklosterlausnitz|50.8|11.7|de|Bad Klosterlausnitz
+Waldhotel " Zur Köppe "|h|2|15|Jenaische Straße 21|07639||w9|186|o
+Café & Hotel Fabrice|h|3||Eisenberger Straße 9|07639||wm|1ap|o
+Gasthof & Landhotel "Zu den Drei Schwänen"|h|3||Köstritzer Straße 13|07639||vp|1b7|o
+Pension & Gaststätte "Am Markt"|mh|||Markt 4|07639||wf|1ak|o
+Pension Sachsenhof|mh|||Gartenstraße 5|07639||x9|1al|o
+Pension& Restaurant Friedrichshof|h|3||Markt 9|07639||wb|1a9|o
+Ristorante & Hotel »In Piazza«|h|3||Bahnhofstraße 6|07639||vi|1a2|o
+Zimmervermietung Kluge|mh|||Straße des Friedens 20|07639||x5|19y|o
+Ferienwohnung Plötner|ap|||Straße des Friedens 14|07639||x1|1a2|mo
+Ferienwohnung Pohl|ap|||Köstritzer Straße 8|07639||vj|1an|mo
+Ferienwohnungen Kirchbichler|ap|||Jenaische Straße 2|07639||we|1aa|mo

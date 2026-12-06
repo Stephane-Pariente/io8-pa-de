@@ -1,0 +1,4 @@
+@de_marzling|48.3|11.6|de|Marzling
+Landgasthof Nagerl|h|||Bahnhofstraße 6|85417||u1|1ig|o
+Nagerl Landgasthof & Hotel|h|||Bahnhofstraße 6|85417||u1|1ig|o
+Schranner's Hotel + Cafe|h|||Hangenham 27|85417||ut|1sv|o

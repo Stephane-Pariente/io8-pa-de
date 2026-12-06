@@ -1,0 +1,7 @@
+@de_weingarten|47.7|9.5|de|Weingarten
+Art-Hotel|h|||Promenade 6/1|88250||uf|12c|o
+Dormero Hotel Weingarten|h|||Abt-Hyller-Straße 37-39|88250||ua|119|o
+Hotel Altdorfer Hof|h|||Burachstraße 12|88250||sg|11s|o
+Hotel Sonne|h|||Liebfrauenstraße 26|88250||te|12d|o
+Zum Rössle|h|||Friedhofstraße 5|88250||t9|13f|o
+AnliegerWohnung Weingarten|ap||1|Schwabenstraße 18|88250||ub|zp|mo

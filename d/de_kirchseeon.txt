@@ -1,0 +1,4 @@
+@de_kirchseeon|47.9|11.7|de|Kirchseeon
+Gasthof Eisenschmid|mh|||Ebersberger Straße 18|85614||1bk|1m5|o
+Gasthof Hamberger|mh|||Pöringer Straße 1a|85614||1eo|185|o
+Hotel Bildungsblick|h|||Moosacher Straße 31|85614||19s|1ij|o

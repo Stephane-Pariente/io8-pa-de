@@ -1,0 +1,12 @@
+@de_verchen|53.7|12.8|de|Verchen
+Kinder- und Jugendhotel Verchen|h|||Kirchstraße 16a|17111||165|su|o
+Appartement touristique (nom non renseigné)|ap|||Dorfstraße 14|17111||15o|tr|mo
+Bieberburg|ch|||Budenstraße 9|17111||15h|tp|mo
+Ferienbungalow "Maritim"|ch||||||157|uj|mo
+Ferienwohnung Dinse|ap|||Breite Straße 2|17111||16k|rw|mo
+Ferienwohnung Petra Kasch|ap|||Seestraße 16|17111||15g|sj|mo
+Ferienwohnung Werner Müller|ap|||Budenstraße 8|17111||15b|tg|mo
+Haus Ninive|ap||||||15n|tn|mo
+Möwennest|ch|||Budenstraße 9|17111||15i|tp|mo
+Schwalbennest|ch|||Budenstraße 9|17111||15g|to|mo
+Storchennest|ch|||Budenstraße 9|17111||15f|tn|mo

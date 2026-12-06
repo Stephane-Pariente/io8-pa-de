@@ -1,0 +1,17 @@
+@de_gerstungen|50.8|9.9|de|Gerstungen
+Haus an der Werra|mh||4|Werrastraße 36|99834||1hu|1xu|o
+Am Elteschlösschen|mh||||||12m|2l3|o
+Aßmans Hof|mh|||Gerstunger Straße 4|99834||1hn|1z5|o
+BB - Bildungs- und Tagungsstätte|mh|||Alte Bahnhofstraße 2|99834||127|2u2|o
+Ferienappartementhaus Kirchhof|mh|||Am Rain 13|99834||1jz|1kz|o
+Festsaal im Bahnhof|h||||||19o|19z|o
+Gasthaus Zum Goldnen Engel|mh|||Marktplatz 7|99834||vh|2c5|o
+Grüner Baum|mh|||Marktplatz 7|99834||w0|2c0|o
+Landhaus Hofmeisters|mh|||Karlstraße 9|99834||1ak|1ck|o
+Pilgerherberge auf dem Hütschhof|ah||||||17l|2kh|o
+Zu Gast bei Freunden|mh|||Eiermarkt 2|99834||vo|2bz|o
+Altes Pfarrhaus Neustädt|ap||||||1j0|1ia|mo
+Appartement touristique (nom non renseigné)|ap||||||1ha|1y4|mo
+Beim Schulland|ap|||Gerstunger Straße 36|99834||1hd|1xy|mo
+Ferienwohnungen Clausberg|ap|||Clausberg 5|99834||187|2nw|mo
+Villa Clausberg|ap|||Clausberg 7|99834||18g|2oc|mo

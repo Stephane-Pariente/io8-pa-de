@@ -1,0 +1,4 @@
+@de_hahnbach|49.4|11.7|de|Hahnbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Familie Ulrich - Laubhof|ah|||Laubhof 1|92256|||||1
+Chalet (nom non renseigné)|ch|||25|92256||1ek|123|mo

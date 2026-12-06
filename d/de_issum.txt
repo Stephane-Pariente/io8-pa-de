@@ -1,0 +1,21 @@
+@de_issum|51.3|6.3|de|Issum
+Hotelpension bei Oma Ida|ah||5|Mühlenstraße 41|47661||1tl|vz|o
+Dahlen-Mühle|mh||1|Nieukerker Straße 32|47661||1h4|x3|o
+Issum's Hotel-Pension|ah|||Gelderner Straße 14|47661||1t4|yq|o
+Apartment "Dahlenmühle"|ap|||Nieukerker Straße 32|47661||1h4|x4|mo
+Ferienappartment Jung|ap|||Dorfstraße 69|||1mi|1az|mo
+Ferienhaus "Villa Issum"|ch|||Kapellener Straße 82|47661||1uk|y2|mo
+Ferienhaus Villa Doro "Wie es euch gefällt"|ch|||Köstersweg 14|47661||1i1|10e|mo
+Ferienwohnung "Gingter"|ap|||Unterstraße 11|47661||1ic|11i|mo
+Ferienwohnung "Helmes"|ap|||Dammweg 15|47661||1h5|10o|mo
+Ferienwohnung "Jakobs"|ap|||Heller Weg 7|47661||1hf|16i|mo
+Ferienwohnung "Koenig-Flaswinkel"|ap|||Büllenstraße 42|47661||1h4|11e|mo
+Ferienwohnung "Kolb"|ap|||Sevelener Straße 29|47661||1nq|xi|mo
+Ferienwohnung "Krebber"|ap|||Wiesenweg 59a|47661||1u1|vk|mo
+Ferienwohnung "Kupsch"|ap|||Kapellener Straße 111|47661||1uy|wt|mo
+Ferienwohnung "Küsters"|ap|||Amray 55|47661||1tx|zq|mo
+Ferienwohnung "Lohrmannshof"|ap|||Girlitzweg 8|47661||1v5|105|mo
+Ferienwohnung "Reinders"|ap|||Wiesenweg 78|47661||1tp|vm|mo
+Ferienwohnung "Rosenwald"|ap|||Oermter Weg 41|47661||1hu|12e|mo
+Ferienwohnung & Apartment "Pauenhof"|ap|||Pauenweg 68|47661||1s6|165|mo
+Ferienwohnung Villa Doro|ap|||Köstersweg 14|47661||1i0|10e|mo

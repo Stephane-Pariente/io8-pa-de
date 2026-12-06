@@ -1,0 +1,4 @@
+@de_weisendorf|49.5|10.7|de|Weisendorf
+Acantus|h|||Ringstraße 13|91085||118|xb|o
+Jägerhof|h||||||xx|yz|o
+Seebach Ferienwohnung|ap||||||y5|107|mo

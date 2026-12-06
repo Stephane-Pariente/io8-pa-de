@@ -1,0 +1,5 @@
+@de_eschenlohe|47.4|11.0|de|Eschenlohe
+Alpenhotel Wengererhof garni|mh|3|||||1h5|1ie|o
+Gasthaus zur Brücke|h|||Loisachstraße 1|||1ix|1fv|o
+Hotel-Restaurant Tonihof|mh||||||1ir|1i4|o
+Ferienwohnung 'Haus Kistenblick'|ap|||Rautstraße 1b|82438||1h6|1g2|mo

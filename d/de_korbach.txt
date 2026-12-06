@@ -1,0 +1,9 @@
+@de_korbach|51.1|8.7|de|Korbach
+Hotel Am Dalwigker Tor|h||17||||1bh|1cq|o
+DJH Jugendherberge Korbach|ah|2||Enser Straße 9|34497||1b8|1bx|o
+Green Trail Hotel|h||||||1ck|1aw|o
+Hotel Goldflair am Rathaus|h|||Stechbahn 8|34497||1bt|1bd|o
+Hotel Touric|h|||Medebacher Landstraße 10|34497||1bu|193|o
+Das Forsthause|ch||||||1iw|209|mo
+FeWo Am Hanseplatz|ap||||||1df|1bw|mo
+Ferienwohnung An Der Stadtmauer|ap||||||1be|1bs|mo

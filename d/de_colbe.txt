@@ -1,0 +1,4 @@
+@de_colbe|50.7|8.6|de|Cölbe
+Hotel Ancho|h|3|22|Lahnstraße 6|35091||154|1cr|o
+Cölber Hof|h|||Kasseler Straße 49|35091||14t|1eb|o
+Hotel-Restaurant Orthwein|h|||Kasseler Straße 48|35091||14r|1e5|o

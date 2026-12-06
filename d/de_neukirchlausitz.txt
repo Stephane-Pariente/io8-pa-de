@@ -1,0 +1,4 @@
+@de_neukirchlausitz|50.9|14.1|de|Neukirch/Lausitz
+Pension Sonneneck|mh||5|Karl-Berger-Straße 16b|01904||1eq|1o0|o
+Bethlehemstift|mh|||Georgenbadstraße 27|01904||1ff|1gs|o
+Schullandheim Neukirch/Lausitz|ah|||Wilthener Straße 55|01904||1ik|1t4|o

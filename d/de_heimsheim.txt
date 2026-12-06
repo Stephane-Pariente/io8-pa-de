@@ -1,0 +1,4 @@
+@de_heimsheim|48.7|8.7|de|Heimsheim
+Business-Motel Heimsheim|mo||54|Römerstraße 40|71296||z5|1c9|o
+Drei König|mo|||Gottlob-Armbrust-Straße 3|71296||wp|197|o
+Hotel-Gasthof Hirsch|h||||||t9|196|o

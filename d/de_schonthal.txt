@@ -1,0 +1,10 @@
+@de_schonthal|48.2|9.3|de|Schönthal
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Bella Napoli|mh||||||rx|eym|o
+Gasthaus Kraus|mh|||Flischbach 15|93488||8rj|pf2|o
+Gästehaus Heckmann|mh||||||903|1fw|o
+Bei Lisa|ap|||Flischberg 5|93488||||m|1
+Beim Kraus-Wirt|ap|||Flischbach 15|93488||||m|1
+Beim Schuster|ap|||Flischbach 6|93488||||m|1
+Beim Wirt|ap|||Loitendorf 10|93488||u3|ex5|m|1
+Jugendzeltplatz "Hohenhart"|cp||||93488||8ty|1ko|m|1

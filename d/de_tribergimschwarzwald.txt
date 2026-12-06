@@ -1,0 +1,15 @@
+@de_tribergimschwarzwald|48.0|8.1|de|Triberg im Schwarzwald
+Gasthaus Staude|h|||Obertal 20|||154|1fs|o
+Hotel Restaurant Pfaff|h|||Hauptstraße 85|78098||zs|10b|o
+Kuckucknest|mh||||||zu|zw|o
+Landgasthof Rössle|mh|||Dorf 1|||184|17o|o
+daHeim Indoor Camping|ah|||An der Gutach 1|78098||10s|10q|o
+Appartement touristique (nom non renseigné)|ap|||Im Hoflehen 65|||yd|13q|mo
+Bahnwärterhaus Seelenwald|ch|||1|||186|16d|mo
+Bopper|ap|||Bopperweg 4|||13k|1f2|mo
+Ferienhof Reiner|ap|||6|78098||u4|1bp|mo
+Gibbesbachhof|ap|||Hubertusweg 5|78098||11u|17a|mo
+Hilserhof|ap||||||16p|19r|mo
+Landhaus Valentin|ap|||Hohnenweg 18|78098||12f|15w|mo
+Schwenninger Hütte|ch|||Heidensteinstraße 3|78098||u9|18t|mo
+Unterhohnenhof|ch|||Hohnenweg 19|78098||132|156|mo

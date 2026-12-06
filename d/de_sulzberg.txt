@@ -1,0 +1,13 @@
+@de_sulzberg|47.5|10.2|de|Sulzberg
+AllgäuWeite|mh||||||14o|18u|o
+Ferienhof Barensteiner|mh|||Eigen 1|87477||1bb|13s|o
+Ferienhof Sommer|mh||||||1d5|wa|o
+Ferienhof Steidele|mh||||||1eb|10x|o
+Gasthof Krone|h||||||1b6|ta|o
+Gasthof Rössle|mh|||11|87477||12y|118|o
+Pension Seebad|mh||||||1e7|10w|o
+Pension Seerose|mh|||Burgratzerstrasse 4|87477||1d6|zy|o
+Rottachstubn|mh||||||142|1ai|o
+Sulzberger Hof|h||||||17h|15m|o
+Ferienhof Mayr|ap|||5a|87477||1ai|1e4|mo
+Ferienwohnung Familie Weiße|ap||||||1ev|ux|mo

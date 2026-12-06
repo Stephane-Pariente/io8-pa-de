@@ -1,0 +1,18 @@
+@de_westerdeichstrich|54.0|8.7|de|Westerdeichstrich
+Der Mühlenhof|h|||Dorfstraße 22|25761||19h|1aa|o
+Pension Sonnenhof|mh|||Müschendörp 6|25761||1a0|17x|o
+Austernfischer|ch||||||19y|14j|mo
+Bernstein|ch||||||1a0|14e|mo
+Bude24|ch|||Dorfstraße 24|25761||19d|19v|mo
+Chalet (nom non renseigné)|ch|||Butendörp 5|25761||17m|152|mo
+Ferienhaus im Apfelgarten|ch|||Bundesstraße 1|25761||152|1da|mo
+Ferienhof Doose|ap||||||160|187|mo
+Ferienwohnung Diekskieker|ap|||Stinteck 37a|25761||17x|10w|mo
+Haus Lisa|ap|||Wulfenweg 10|25761||17q|13i|mo
+Herzmuschel|ch||||||1a1|14j|mo
+Krabbe|ch||||||1a0|14p|mo
+Möwe|ch||||||19z|14n|mo
+Robbe|ch||||||1a1|14m|mo
+Schwalbe|ch||||||1a1|14o|mo
+Seestern|ch||||||1a0|14h|mo
+Strandläufer|ch||||||19x|14h|mo

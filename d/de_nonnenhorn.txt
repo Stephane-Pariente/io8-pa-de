@@ -1,0 +1,22 @@
+@de_nonnenhorn|47.4|9.5|de|Nonnenhorn
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Adler|h|||Sonnenbichlstraße 25|88149||1cw|vd|o
+Adler Hotel und Gasthaus|pe|||Sonnenbichlstraße 25|88149|||||1
+Ferienhaus-Hornstein am See|mh|||Conrad-Forster-Straße 50|88149||1bx|v8|o
+Ferienhof Schmid|h||||||1d7|tv|o
+Gasthof Zur Kapelle|h|||Kapellenplatz 3|88149|||||1
+Hotel Erika Hornstein|h|||Sonnenbichlstraße 5-7|88149|||||1
+Hotel Haus am See|h|||Uferstraße 23|88149|||||1
+Hotel Seehalde|h|||Seehalde 6|88149||1cn|ud||1
+Hotel Torkel|h|||Seehalde 14|88149||1cq|uz||1
+Hotel Weingut Hornstein|h|||Sonnenbichlstraße 5|88149||1d9|v1|o
+Hotel-Gasthof "Zur Kapelle"|pe|3||Kapellenplatz 3|88149|||||1
+Campingplatz Nonnenhorn|cp|||Seestraße 32|88149||1c4|u2|m|1
+Ferienhaus Dani|ap||||||1bz|v2|mo
+Ferienwohnung Cony|ap||||||1c0|v0|mo
+Ferienwohnung Susanne Kiefer|ap||||||1dn|ur|mo
+Ferienwohnungen Säntisblick|ap||||||1dy|v0|mo
+Fürst Ferienwohnungen|ap||||||1d3|ua|mo
+Haus Dorn|ap|||Uferstraße 40|88149||1e5|tf|mo
+Maisonette am See|ap||||||1ct|uw|mo
+Villa Linke|ap||||||1d6|u6|mo

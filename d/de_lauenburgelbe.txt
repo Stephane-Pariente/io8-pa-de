@@ -1,0 +1,12 @@
+@de_lauenburgelbe|53.2|10.4|de|Lauenburg/Elbe
+Bellevue Hotel & Restaurant|h|||Blumenstraße 29|21481||1bq|14m|o
+DJH Jugendherberge Lauenburg-Zündholzfabrik|ah|3||Elbstraße 2|21481||1bg|152|o
+ElbGlück Hotellerie|mh||||||1bf|17z|o
+Fährleutehaus|h|||Elbstraße 119|21481||1bf|17s|o
+Hotel Zum Halbmond Lauenburg|h||||||1c9|1bm|o
+Jugendherberge Lauenburg|ah|||Am Sportplatz 7|21481||1br|12s|o
+Lauenburger Mühle|h||||||1d9|18k|o
+Villa Horstmann|mh|||Neustadt 15|21481||1bo|15t|o
+Von Herzen Gästehaus|mh|||Elbstraße 46|21481||1ba|16c|o
+Zum Alten Schifferhaus|h|||Elbstraße 114|21481||1be|17r|o
+Ferienhaus am Fürstengarten|ch|||Fürstengarten 24|21481||1bs|17t|mo

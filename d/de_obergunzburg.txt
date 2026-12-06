@@ -1,0 +1,7 @@
+@de_obergunzburg|47.7|10.3|de|Obergünzburg
+Bauernhaus Alya|mh||||||1eq|17n|o
+Gasthof Hirsch|mh||||||xo|12o|o
+Hostel Simic|ah|||Rotleitenstraße 29|87634||16o|z8|o
+Pension Marianne|mh|||2|87634||127|ws|o
+Seminarhaus Allgäu - Der Schnaithof|mh||||||sq|tc|o
+Chalet (nom non renseigné)|ch||||||1el|164|mo

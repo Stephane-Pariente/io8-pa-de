@@ -1,0 +1,10 @@
+@de_hansestadtkyritz|52.8|12.2|de|Hansestadt Kyritz
+Pension Miss Sophie|mh||8|Seestraße 72|16866||12a|1rq|o
+Bluhm's Hotel und Restaurant|h|||Maxim-Gorki-Straße 34|16866||13o|1jb|o
+Kyritzer Landhotel Heine|h|3||Pritzwalker Straße 42|16866||165|1in|o
+Landhaus Lellichow|h|||Lellichower Allee 11|16866||1rz|1wl|o
+Waldschlösschen|h|||Seestraße 110|16866||125|1tp|o
+Blauer Anker|ch||||||1q7|1rj|mo
+Ferienlager|ch||||||1qf|1rx|mo
+Hôtel (nom non renseigné)|h|||Pritzwalker Straße 42a|16866||167|1ip|mo
+Rother|ap|||Maxim-Gorki-Straße 68|16866||148|1j0|mo

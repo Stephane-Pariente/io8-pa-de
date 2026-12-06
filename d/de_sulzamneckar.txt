@@ -1,0 +1,12 @@
+@de_sulzamneckar|48.2|8.4|de|Sulz am Neckar
+Gästehaus Talblick|mh||14|Birkhaldenstraße 27|72172||13v|28v|o
+Ferienhof Kaltenhof|ah||||||1ik|18i|o
+Friedrichshof|mh||||||17b|10c|o
+Hotel - Landgasthof Brachfeld|h|||Brachfeld 10|72172||190|192|o
+Hotel Kaiser|h|3||Oberamtstraße 23|72172||1g5|1q4|o
+Hotel Restaurant Züfle|h|3||Oberamtstraße 10|72172||1fx|1pg|o
+Pension Birkhalde|h|||Birkhaldenstraße 29|72172||13y|28w|o
+Pension Himmelreich|mh|||Weinbergstraße 74|72172||1gc|1ps|o
+Pension Talblick|mh|||Weinbergstraße 23|72172||1gg|1rb|o
+Zur Freystatt|h|3||Schloßplatz 11|72172||1ft|1qc|o
+FeWo-Sulz|ap|||Alter Rainweg 13|72172||1fj|1rb|mo

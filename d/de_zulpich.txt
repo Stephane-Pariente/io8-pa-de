@@ -1,0 +1,6 @@
+@de_zulpich|50.5|6.5|de|Zülpich
+Siechhaus|mh||6|Siechhaus 1|53909||1oa|1fb|o
+Das Häuschen|mh||||||1o6|1fe|o
+Hotel Europa|h|||Bonner Straße 2|53909||1gl|15s|o
+Ferienwohnung Jambor|ap|||Merzenicher Straße 8a|53909||18j|14p|mo
+Ferienwohnung/Gästezimmer Schmitz|ap|||Heerstraße 55|53909||1bc|1n2|mo

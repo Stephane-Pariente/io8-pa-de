@@ -1,0 +1,7 @@
+@de_konigshainwiederau|50.8|12.7|de|Königshain-Wiederau
+Fischhof Fuhrmann|mh||||||1h9|1a7|o
+Pension Landhaus|mh||||||189|1s2|o
+Pension Zum Hirsch|mh|||Mittweidaer Straße 58|09306||1bt|15p|o
+Ferienhaus Wiederau|ch|||Lunzenauer Straße 78|09306||1by|y6|mo
+Ferienwohnung Saupe|ap|||Dorfstraße 155|09306||1b8|1fd|mo
+Ferienwohnungen Wiederau|ap|||Königshainer Straße 3|09306||1cq|13b|mo

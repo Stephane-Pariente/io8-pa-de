@@ -1,0 +1,17 @@
+@de_eckernforde|54.3|9.7|de|Eckernförde
+BeachSide|h|||Berliner Straße 71-73|24340||18e|13t|o
+Eckotel H1|h|||Holm 1|24340||15g|11h|o
+Haus Fördeblick|mh|||Berliner Straße 57|24340||18n|13g|o
+Haus Meeresblick|mh|||Berliner Straße 55|24340||18p|13f|o
+Heldts Hotel|h|||Berliner Straße 10|24340||19d|12i|o
+Hotel Alte Fischereischule|h|||Sehestedter Straße 77|24340||17e|14j|o
+Hotel Seelust|h|||Preußerstraße 3|24340||18v|13n|o
+Jugendherberge Eckernförde|ah|2||Sehestedter Straße 27|24340||187|13p|o
+Lüttes Loft Boutique Hotel|ah|||Gartenstraße 2|24340||1bs|11e|o
+Reetdachferienhaus Humpert|mh|||Louisenberger Weg 4|24340||1e2|18e|o
+Siegfried-Werft|h|||Vogelsang 12|24340||1co|11m|o
+Stadthotel Eckernförde|h|||Am Exer 3|24340||1ak|12p|o
+Zeit in Eckernförde|mh|||Sankt-Nicolai-Straße 17|24340||1bs|11l|o
+Zum Seepferdchen|h|||Fischerstraße 33|24340||1ch|12a|o
+Frau-Clara-Haus Eckernförde|ap|||Frau-Clara-Straße 8|24340||1c4|11v|mo
+Marion|ap|||Jungfernstieg 40|24340||1bd|12s|mo

@@ -1,0 +1,2 @@
+@de_prem|47.5|10.7|de|Prem
+Ponyhof Prem|ch|||2|86984||1hp|vv|mo

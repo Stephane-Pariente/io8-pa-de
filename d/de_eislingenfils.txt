@@ -1,0 +1,7 @@
+@de_eislingenfils|48.5|9.5|de|Eislingen/Fils
+Eislinger Tor|h|||Gutenbergstraße 1|73054||1jk|1iu|o
+Gasthaus Vogelgarten|mh|||Amselweg 2|73054||1lz|1mb|o
+Hotel Eichenhof|h|||Leonhardstraße 81|73054||1iz|1on|o
+Hotel Gasthof Hirsch|h||||||1hz|1l9|o
+Kronprinz|mh|||Kronprinzstraße 54|73054||1jp|1mc|o
+LOOM Hotel & Skybar|h||||||1it|1hl|o

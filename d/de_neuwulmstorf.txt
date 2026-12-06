@@ -1,0 +1,5 @@
+@de_neuwulmstorf|53.3|9.6|de|Neu Wulmstorf
+Schullandheim am Scharlbarg|ah||10||||195|1pt|o
+M & M Hotels Pension|h||||||18s|1dc|o
+Pension Hildebrandt|mh|||Schifferstraße 9|21629||19y|1jg|o
+Residenz Hotel Neu Wulmstorf|h|3||Bahnhofstraße 18|21629||19x|1i0|o

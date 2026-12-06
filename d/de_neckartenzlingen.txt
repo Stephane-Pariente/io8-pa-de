@@ -1,0 +1,5 @@
+@de_neckartenzlingen|48.4|9.1|de|Neckartenzlingen
+Gästehaus Neckarburg|mh||7|Neckarburg 1|72654||1gk|zp|o
+Hotel Fantstic|h|||Hauptstraße 7|72654||1gv|11a|o
+Hotel zum Flößer|h||||||1hq|11i|o
+Ferienwohnung Schlaitdorf|ap||||||1kx|y2|mo

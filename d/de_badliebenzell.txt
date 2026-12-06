@@ -1,0 +1,23 @@
+@de_badliebenzell|48.6|8.5|de|Bad Liebenzell
+Aparthotel Hochwald|h|||Am Hochwald 11|75378||1b4|1v1|o
+Gasthof Hirsch|mh||||||1of|1vc|o
+Haus am See|mh|||Seestraße 8|75378||1c6|1rv|o
+Koch|h||||||1by|1sk|o
+Kronen-Hotel|h|||Badweg 7|75378||1c1|1sp|o
+Rettungsarche|mh|||Barthstraße 38|75378||184|2ag|o
+Waldhotel Post|h||||||1br|1ue|o
+Zedakah|mh|||Talstraße 100|75378||19x|1dh|o
+Ferienhaus 1|ch|||Im Monbachtal 9|75378||1jv|1sv|mo
+Ferienhaus 10|ch|||Im Monbachtal 37|75378||1k0|1sz|mo
+Ferienhaus 11|ch|||Im Monbachtal 33|75378||1k2|1sz|mo
+Ferienhaus 12|ch|||Im Monbachtal 35|75378||1k3|1t2|mo
+Ferienhaus 2|ch|||Im Monbachtal 11|75378||1ju|1ss|mo
+Ferienhaus 3|ch|||Im Monbachtal 13|75378||1jt|1sp|mo
+Ferienhaus 4|ch|||Im Monbachtal 15|75378||1js|1sn|mo
+Ferienhaus 5|ch|||Im Monbachtal 23|75378||1jx|1sv|mo
+Ferienhaus 6|ch|||Im Monbachtal 21|75378||1jw|1ss|mo
+Ferienhaus 7|ch|||Im Monbachtal 25|75378||1jy|1sy|mo
+Ferienhaus 9|ch|||Im Monbachtal 31|75378||1k1|1sw|mo
+Gästehaus Kliewer|ap|||Burghaldenweg 50|||1e7|1ps|mo
+Gästehaus Oetzbach|ap||||||1dy|1nu|mo
+Spielehaus|ch|||Im Monbachtal 27|75378||1jy|1su|mo

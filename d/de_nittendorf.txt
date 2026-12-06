@@ -1,0 +1,12 @@
+@de_nittendorf|48.9|11.3|de|Nittendorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Buchberger|pe|||Zeilerweg 14|93152||158|10p||1
+Landgasthof Spitzauer|h|||Löweneckstraße 1|93152||13r|55h|o
+Naturfreundehaus Alpiner Steig|ah|||Alpinenstraße 18|93152||ut|54h|o
+Ferienanlage Naabtal|ap|||Amberger Straße 1|93152||||m|1
+Ferienappartement Jolanda und Hans Müller|ap|||Löweneckstraße 25|93152||||m|1
+Ferieninsel Schönhofen - Familie Promberger|ap|||Schloßstraße 13|93152||||m|1
+Ferienwohnung Albrecht|ap|||Am Hardt 25|93152||||m|1
+Ferienwohnung Bantelmann|ap|||Föhrenstraße 13|93152||||m|1
+Ferienwohnungen Stöckl|x|||Föhrenstraße 15|93152||||m|1
+Ferienwohnungen Weigert Homes eG|ap|||Am Hardt 6|93152||||m|1

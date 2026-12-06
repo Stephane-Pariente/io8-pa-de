@@ -1,0 +1,83 @@
+@de_mannheim|49.3|8.3|de|Mannheim
+NH Mannheim|h|4|255|Seckenheimer Straße 146|||1cy|1gg|o
+Radisson Blu|h||229|27|68161||1fr|1bz|o
+Hilton Garden Inn Mannheim|h|4|197|Willy-Brandt-Platz 13|68161||1ds|1bm|o
+the niu Square|h|3|168|Seckenheimer Straße 148|||1cz|1gn|o
+Premier Inn Mannheim City Centre|h||160|Heinrich-von-Stephan-Straße 18|68161||1d7|1cx|o
+Essential by Dorint Mannheim Taylor Park|h||141|Havellandstraße 6|68309||1oq|1x6|o
+PLAZA INN Mannheim|h||121|Joseph-Meyer-Straße 17-19|68167||1jd|1jm|o
+Tante Alma Hotel|h|3|105|Augustaanlage 45|||1e4|1fn|o
+Syte|h||39||||1dv|1bp|o
+Alexandros|h||||||1m0|1o9|o
+Appartments Casterfeld|mo|||Casterfeldstraße 198|68219||13h|1ob|o
+B&B Hotel|h|||Langlachweg 18|68229||14u|238|o
+B&B Hotel|h|||Will-Sohl-Straße 7|68163||1ck|1qe|o
+Badischer Hof|h|3||Vogesenstraße 101|68229||12j|23j|o
+Badischer Hof|h|||Deutsche Gasse 34|68307||1vs|140|o
+Best Western Delta Park Hotel|h|4||Keplerstraße 24|68165||1dw|1cq|o
+Best Western Premier Hotel LanzCarré|h|4||Heinz-Haber-Straße 2|68163||1ca|1bx|o
+BoardingHouse Mannheim|h|||26|68161||1g0|1cp|o
+Boardinghouse Platanenhof|h|||Ida-Dehmel-Ring 7|68309||1ld|1rf|o
+Central|h||||||1eh|1bw|o
+City Hotel|h|||Tattersallstraße 20|68165||1ea|1c2|o
+Corniche Hotel|h|||Industriestraße 39|68169||1n7|1b2|o
+Deutscher Hof|h|3||Seckenheimer Hauptstraße 201|68239||1bg|1zc|o
+Dorint|h|||Friedrichsring 6|68161||1fn|1d2|o
+Garner|h||||||1ej|1b9|o
+Gasthaus Egardia im Vereinshaus|mh||||||1an|1ze|o
+Gasthaus zum Ochsen|h||||||1fx|1s4|o
+GuestHouse Mannheim|mh|||21|68161||1f7|1c0|o
+Gästehaus am Riedweg|h|||Rohrhofer Straße 71|68219||xo|1r0|o
+Hanauer Hof|h|||Hanauer Straße 1|68305||1qh|1fs|o
+Haus Baron|mh|||Schulstraße 108|68199||18m|1hc|o
+Holiday Inn|h||||||1db|1ax|o
+Holiday Inn Mannheim City - Hauptbahnhof|h|||Glücksteinallee 1|68163||1de|1ay|o
+Hostel Mannheim|ah|||D2 10|68159||1g9|19n|o
+Hotel Adler|h|||Ausgasse 3|68307||1w5|13n|o
+Hotel Alt Nürnberg|h|||Friedrichstraße 19|68199||16e|1hd|o
+Hotel Am Exerzierplatz|h|||Am Exerzierplatz 4|68167||1kf|1i7|o
+Hotel Kleiner Rosengarten|h|||19|68161||1gk|1cq|o
+Hotel Lounge|h||||||1kl|197|o
+Hotel Löwen|h|3||Seckenheimer Hauptstraße 159|68239||1aw|203|o
+Hotel Mack|h|||Mozartstraße 14|68161||1go|1dj|o
+Hotel Restaurant Stern|h||||||1ax|206|o
+Hotel Wasserturm|h||||||1eh|1ep|o
+Hotel Wegener|h|3||Tattersallstraße 16|68165||1e3|1bw|o
+Hotel Weingärtner|h||||||1aj|219|o
+Hotel Zur Axt|h||||||17f|1gv|o
+Hotel am Bismarck|h|3||Bismarckplatz 9, 11|68165||1e9|1c2|o
+Hotel am Hafen|mh|||Hafenstraße 60|68159||1i2|17q|o
+Hotel an den Planken|h||||||1fy|1b7|o
+Hotel-Garni-Haase|h||||||1if|17x|o
+Hotel-Restaurant memo|h||||||1ik|1cu|o
+IntercityHotel Mannheim|h|4|||||1e5|1aw|o
+Jugend-, Wander- und Freizeitheim der Naturfreunde Mannheim|ah|||Zum Herrenried 18|68169||1mo|1ex|o
+Jugendherberge Mannheim International|ah|||Rheinpromenade 21|68163||1d4|19n|o
+Kurpfalzstuben|h|3||15|68161||1eg|1bk|o
+Leonardo Hotel Mannheim City Center|h|||3|68161||1fd|1b1|o
+Limehome|mo||||||1fa|1bj|o
+Ludwig Darmstaedter Haus|h|||Heinrich-von-Stephan-Straße 20|68161||1d2|1d0|o
+Mannheimer Hof|h|4||Augustaanlage 4-8|68165||1ep|1dj|o
+Mercure Am Friedensplatz|h|4||Am Friedensplatz 1|68165||1do|1hv|o
+Mercure Hotel Mannheim am Rathaus|h|3||5-13|68159||1h3|18x|o
+Motel 24h Mannheim|h|||Lembacher Straße 4|68229||14l|244|o
+Motel One|h|2|||||1fy|1ac|o
+NYX Hotel Mannheim|h|4||F4 4-11|68159||1gs|19p|o
+Palazzo Hotel|h||||||1e9|1bx|o
+Parkhotel 1901 Mannheim|h|||Friedrichsplatz 2|68165||1ey|1ch|o
+Pension Arabella|mh||||||1fi|1a5|o
+Pension Münch|mh||||||1wz|14v|o
+Pension Seleth|mh||||||1r8|1df|o
+Pension Stadt Halle|mh|||Belfortstraße 43|68199||15h|1i5|o
+Premier Inn Hotel|h|||5-10|68161||1h3|1b7|o
+Rhein Neckar Hotel|h|||Riedfeldstraße 107|68169||1ki|19a|o
+SchlafGut|mh||||||1ix|1qn|o
+Weber Hotel|h|||Frankenthaler Straße 85|68307||1xb|159|o
+Work Sleep Boardinghouse|mh||||||14d|1m0|o
+Youngstar|h|||Graudenzer Linie 96|68307||1un|1am|o
+Zum goldenen Engel|mh||||||1ac|21d|o
+eXo Boutique Hotel|h|||11|68161||1he|1bd|o
+sevenDays|h||||||1ej|1c6|o
+Steuben Apartments|ap||||68199||17m|1e8|mo
+aprtInn|ap||||||1bf|1ad|mo
+bed & breakfast|ap||||||1bf|1ad|mo

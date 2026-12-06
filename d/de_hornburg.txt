@@ -1,0 +1,4 @@
+@de_hornburg|51.9|10.5|de|Hornburg
+Hotel und Restaurant Schützenhof|h||||||101|s9|o
+Ferienwohnung "Tante Emma"|ap|4|3|Schloßbergstraße 34A|38315||zp|u8|mo
+Ferienwohnung "Villa Reischel"|ap|||Vor dem Dammtor 2|38315||10e|sh|mo

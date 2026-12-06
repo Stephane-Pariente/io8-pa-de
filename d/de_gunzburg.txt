@@ -1,0 +1,36 @@
+@de_gunzburg|48.3|10.1|de|Günzburg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Günzburg City|h|3|17|Dillinger Straße 8,10|89312||17p|1dy|o
+Hotel Römer|h||17|Ulmer Straße 26|89312||171|1b9|o
+Hotel Gasthof Rose|h||14|Augsburger Straße 23|89312||16y|1ef|o
+Brauereigasthof zur Münz|h|||Marktplatz 25|89312||174|1cx|o
+Die Drachenburg|h||||||yh|1lx|o
+Die Ritterburg|h||||||ya|1lx|o
+EuroHotel Günzburg|h|3||Spielplatzstraße 6|89312||116|1hu|o
+Goldener Löwe|h|||Ichenhauser Straße 62|89312||13v|1et|o
+Hotel Bettina|h|3||Augsburger Straße 66-68|89312||16e|1go|o
+Hotel Guntia|h|||Marktplatz 14|89312||17a|1d7|o
+Hotel Hirsch|h||||||17a|1d3|o
+JGH Günzburg|ah||||||159|1ea|o
+Kulisse Appartements|h|||Hofgasse 5|89312||175|1di|o
+Königsburg|h||||||yd|1lp|o
+Pension Gästeparadies|mh||||||wp|1i0|o
+Pension Wolf|mh|||Waldweg 20|89359||wv|1hv|o
+Piratenhafen|h||||||z4|1n5|o
+Pirateninsel|h||||||z5|1mu|o
+Prinz Hotel|h|||Maria-Merian-Straße 2|89312||1bb|1ed|o
+Vienna House Easy Günzburg|h|||Jahnstraße 4|89312||16r|1de|o
+Zimmervermietung Lacher|mh||||||19d|1kd|o
+garni Hotel Heike|ap||||||wt|1id|o
+Ferienwohnung zur BlauEnte|ap||2|Reisensburger Straße 1|89312||18j|1fe|mo
+Appartement touristique (nom non renseigné)|ap||||||18r|1ms|mo
+Ferienwohnung Fasold|ap|||Nordstraße 8|||11z|1i4|mo
+Ferienwohnung Heß|ap|||Lindenstraße 9|||11z|1i5|mo
+Ferienwohnungen Bertelemühle|ap|2||Wasserburger Weg 123|||148|1bp|mo
+Ferienwohnungen Kulawik|ap|||Gustav-Freytag-Straße 28|||14y|19l|mo
+Günzburg Apartments Schwabenglück|ap|||Hauptstraße 1e|||11k|1ha|mo
+Konrad Pfünder Monteur / Ferienwohnungen|ap|||Nordstraße 3|||121|1hw|mo
+LEGOLAND® Feriendorf Campingplatz|cp|||LEGOLAND Allee 3|89312||||m|1
+Legoland Feriendorf|ch||||||yr|1mc|mo
+Waltraud's Ferienwohnungen|ap||||||wm|1hz|mo
+Wohnmobilstellplatz am Waldbad|cp|||Heidenheimer Str. 6|89312||||m|1

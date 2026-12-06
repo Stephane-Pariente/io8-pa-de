@@ -1,0 +1,11 @@
+@de_frechen|50.8|6.6|de|Frechen
+B&B Hotel Köln Frechen|h|||Kölner Straße 213|50226||w0|1to|o
+Haus Wagner|h|||Aachener Straße 548|50226||125|1dc|o
+Hotel Frechener Hof|h|4||Johann-Schmitz-Platz 22|50226||tv|1m1|o
+Hotel Heute|h||||||u7|1jx|o
+Hotel Ibis Köln West Frechen|h|||Europaallee 3a|50226||wm|1u5|o
+Hotel Olympia|h|||Hüchelner Straße 154|50226||we|1n0|o
+Hotel Rothkamp|h||||||ut|1n4|o
+Motel 24h Köln|h|||Europaallee 3|50226||wi|1u2|o
+SITE.INN Cologne|h|||Alfred-Nobel-Straße 1a|50226||x5|1ql|o
+Appartement touristique (nom non renseigné)|ap||||||v4|1pr|mo

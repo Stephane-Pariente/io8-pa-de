@@ -1,0 +1,9 @@
+@de_bretzfeld|49.0|9.2|de|Bretzfeld
+Motel Hohenloher Tor|mo||30|Maybachstraße 21|74626||1ff|1n1|o
+Micro Motel|mo||6|Adolzfurter Straße 25|||1ct|1uh|o
+Hotel Restaurant Bahnhof Busch|h|||Bahnhofstraße 23|74626||1c1|1ur|o
+Hotel-Restaurant Rose|h|4||Weißlensburger Straße 12|74626||1h6|1vp|o
+Vinotel Heinz J. Schwab|h|3||Waldbacher Straße 3|74626||1b1|1fj|o
+Ferienwohnung Homm|ap|||Unterer Steinich 16|74626||1bp|1tw|mo
+Ferienwohnung Köppel|ap|||Schulstraße 41/1|74626||11q|21j|mo
+Hôtel (nom non renseigné)|h|||Wassergasse 2|74626||1b0|1fl|mo

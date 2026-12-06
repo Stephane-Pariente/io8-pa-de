@@ -1,0 +1,8 @@
+@de_plattenburg|52.8|11.9|de|Plattenburg
+Pension Blüthmann|mh|||Bahnhofstraße 49|19339||tl|1fa|o
+Pension up'n Dörp|mh|||Rambower Hauptstraße 2|19339||1tg|w5|o
+Am Mühlenberg|ap|||Kleine Straße 5|19339||150|19w|mo
+Appartement touristique (nom non renseigné)|ap|||Burgstraße 16|19339||17j|zj|mo
+Chalet (nom non renseigné)|ch|||Burgstraße 7|19339||17y|zy|mo
+Ferienwohnung Graf|ap|||Vehliner Dorfstraße 32|16866||17k|1ut|mo
+Pension up'n Doerp|ap|||Rambower Hauptstraße 2|19339||1th|w5|mo

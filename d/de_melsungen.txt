@@ -1,0 +1,18 @@
+@de_melsungen|51.0|9.4|de|Melsungen
+IBIS Kassel Melsungen|h|2|99|Bürstoß 2a|34212||10o|y2|o
+Hotel Hessischer Hof|h||25|Rotenburger Straße 22|34212||zu|14j|o
+Sonnenhof|h|3|24|Franz-Gleim-Straße 11|34212||zg|15m|o
+CentRinum Altstadt-Hotel|h||23|Rosenstraße 1|34212||10b|13w|o
+Pension Lärchenhof|mh||16|Lindenbergstraße 35|34212||yq|16a|o
+Hotel Bartenwetzer|h||11|Bahnhofstraße 14|34212||105|15j|o
+Pension Sonnenhang|mh||10|Breslauer Straße 12|34212||y4|14x|o
+Alte Scheune|mh||8|Friedhofstraße 11|34212||106|13u|o
+Pension Zum Eulenturm|mh||4|Obere Mauergasse 3|34212||105|13z|o
+Zur Traube|mh||4|Brückenstraße 26|34212||10k|14n|o
+Hof Lassas|mh||3|Mittelhöhle 1|34212||11b|xu|o
+Alte Scheune - Gästehaus -|mh||||||109|13k|o
+Herberge Lurenbach|mh|||Laudenbachstraße 3|34212||1b5|20h|o
+Pension Lärchenhof (Haus 2)|mh|||Pfaffenberg 5|34212||10g|10e|o
+Waldwiese|mh|||Lichtenauer Straße 30|34212||1b6|20d|o
+Ferienwohnungen Best Place|ap||2|Zur Schlade 26|34212||121|14z|mo
+Los Angeles|ch|||Spelzbachstraße 22|||1bv|21i|mo

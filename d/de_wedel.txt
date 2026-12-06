@@ -1,0 +1,6 @@
+@de_wedel|53.4|9.5|de|Wedel
+Hotel Diamant|h|3||Schulstraße 2-4|22880||1em|1jn|o
+Hotel Freihof am Roland|h|||Am Marktplatz 6-8|22880||1ez|1iz|o
+Hotel Kreuzer|h|3|||||1fj|1u1|o
+Hotel-Pension Wedel|h|||Pinneberger Straße 69|22880||1gf|1lm|o
+Senator Marina|h|||Hafenstraße 28|22880||1bo|1jo|o

@@ -1,0 +1,14 @@
+@de_obernburgammain|49.7|9.0|de|Obernburg am Main
+Hotel Gutsmühle|h||40|An der Wehrinsel 3|63785||10i|zs|o
+Gottwalds Inn|h||28|Mainstraße 3|63785||13g|156|o
+Naturfreundehaus Eisenbach|ah||4|Im Adel 1|63785||zp|s7|o
+Boarding House Obernburg|mh|||Römerstraße 30|63785||136|14s|o
+Hotel Römerhof|h|||Römerstraße 83|63785||13s|159|o
+Zum Karpfen|h|||Mainstraße 8-13|63785||139|15m|o
+Boarding-Apartment Obernburg|ap|||Bachstraße 10|63785||10s|wz|mo
+Boardinghaus Götterhimmel|ap|||Römerstraße 4|63785||12u|148|mo
+City4Living Löwenappartments|ap||||||136|14t|mo
+Haus Bachstelze|ap|||Bachstraße 3|63785||10v|wm|mo
+MainHaus|ap|||Badgasse 5|63785||136|14x|mo
+O-Apartment|ap|||Nibelungenstraße 24|63785||11r|xl|mo
+Villa Renatus|ap||||||12v|143|mo

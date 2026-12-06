@@ -1,0 +1,11 @@
+@de_gummersbach|50.8|7.3|de|Gummersbach
+Das Steinmüller|h||81|Steinmüllerallee 24|51643||1q0|21g|o
+Hotel Stremme|h||17|Beckestraße 55|51647||1ty|290|o
+Landgasthof Hotel Reinhold|h||17|Kirchplatz 2|51647||20t|2t9|o
+Brauhaus Gummersbach|h|||Hindenburgstraße|51643||1qo|22b|o
+Ferien-Zentrum Lieberhausen Käte-Strobel-Haus|ah|||Käte-Strobel-Weg 30|51647||241|2yu|o
+Hotel Aggertal|h|||Vollmerhauser Straße 127|51645||1fe|1vp|o
+Theile Hotel|h||||||1qo|22p|o
+Wyndham Garden Gummersbach|h||||||1us|1z2|o
+Hôtel (nom non renseigné)|h||49||||1kz|22j|mo
+Bergische Ferienwohnung|ap||||||1he|1gn|mo

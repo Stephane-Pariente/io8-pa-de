@@ -1,0 +1,107 @@
+@de_pfronten|47.4|10.4|de|Pfronten
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Pfrontener Hof|h||19|Tiroler Straße 174|87459||19y|1ck|o
+Hotel Pfronten|h||10|Kirchsteige 10|87459||1fz|181|o
+8peaks|h||||||1ky|11p|o
+Alpenhotel Krone|h|4||Tiroler Straße 29|87459||1d4|17l|o
+Alpenlandhaus|mh||||||1bf|1a1|o
+Bayerischer Hof|mh||||||1ic|1a0|o
+Berghof|h|4||Falkensteinweg 13|87459||1el|1b4|o
+Berghotel Schloßanger Alp|h|||Am Schloßanger 1|87459||1b9|1fr|o
+Boutique-Hotel Blaue Burg im Allgäu|h|||Auf dem Falkenstein 1|87459||1b8|1hc|o
+Fallmühle|mh|||Fallmühle 62|87459||17y|xo|o
+Gasthof Engel - Alps Hostel|h||||||1l1|11h|o
+Gasthof Löwen|mh|||Tiroler Straße 112|87459||1b8|18z|o
+Gästehaus Ellen|mh|||Oberer Hauswang 20|87459||1bd|186|o
+Gästehaus Sommer|mh||||||1l0|11n|o
+Gästehaus Stiller Winkel|mh|||Einfängweg 5|87459||1g4|13a|o
+Happy Kienberg Appartement-Hotel|h|||Kienbergstraße 58|87459||1bg|167|o
+Haus Achtal|h|||Brentenjochstraße 4|87459||1be|16h|o
+Haus Birkenau|mh|||Edelsbergweg 57|87459||1f3|13c|o
+Haus Dorn-Röschen|mh|||Zerlachweg 8|87459||1fk|13n|o
+Haus Fidéle|mh|||Bäckerweg 9|87459||1at|18r|o
+Haus Jehle|mh|||Zerlachweg 5|87459||1fn|13n|o
+Haus Kornelia|mh|||Am Tränkbach 16|87459||1ca|1aj|o
+Haus Lenzer|mh|||Kienbergstraße 19|87459||1ck|172|o
+Haus Roßbergblick|mh|||Edelsbergweg 66|87459||1f0|135|o
+Haus Zauberberg, Kolping Ferienheim|h|||Kolpingstraße 23|87459||1l7|195|o
+Haus der Begegnung St. Hildegard|ah|||Kirchsteige 7|87459||1g1|17w|o
+Hotel Bavaria|h|4||Kienbergstraße 62|87459||1b7|160|o
+Hotel Bergidyll|h|||Römerweg-Nord 1|87459||1c2|190|o
+Hotel Garni Birkenhof|h|||Birkenweg 21|87459||1f4|19c|o
+Hotel Kalkbrennerhof|h|||Scheiberweg 6|87459||1al|196|o
+Hotel Kienberger Hof|h|||Kienbergstraße 56|87459||1bm|16b|o
+Landgasthaus am Rosenbächle|mh|||Edelsbergweg 21|87459||1g8|141|o
+Landhotel Röfleuten|h|||Zerlachweg 1|87459||1fm|13f|o
+Landhotel Röfleuten Gästehaus|h|||Zerlachweg 3|87459||1fn|13j|o
+Pension Freiheit|mh|||Vilstalstraße 53|87459||1e6|150|o
+Pension Haus Vöste|mh|||Edelsbergweg 30|87459||1ft|135|o
+Pension Pfrontner Blick|mh|||Burgweg 25|87459||1de|1bt|o
+Pension Vendel|mh|||Achtalstraße 26|87459||1av|18b|o
+Rietzlerhof|mh||||||1q7|1d1|o
+Sunrise Belvedere|h|||Rißbachweg 7|87459||1fq|12u|o
+Zugspitzblick|h|||Edelsbergweg 71|87459||1el|12n|o
+Wildgrün Allgäu Lodge|ap||16|Edelsbergweg 86|87459||1en|12k|mo
+Haus Römerweg|ap||3|Römerweg-Süd 8|87459||1b3|19w|mo
+Allgäuer Appartementhaus|ap|||Achweg 5|87459||1el|1av|mo
+Alpensonne|ap|||Kienbergstraße 37|87459||1bx|16p|mo
+Alpensonne 2000|ap|||Kienbergstraße 37-39|87459||1bu|16o|mo
+Alpensonne Ried|ap|||Im Oberried 30|87459||1ep|15h|mo
+Appartementhaus Neumann|ap|||Kolpingstraße 22|87459||1l0|18l|mo
+Bauernhof Heer|ch|||Röfleuter Weg 20|87459||1hd|15r|mo
+Bed and Breakfast Lucia|ap|||Achweg 25|87459||1d0|1b7|mo
+Berg und Tal - Allgäu Lofts|ch|||Falkensteinweg 19|87459||1f6|1bo|mo
+Chalet Manhard|ap|||Am Kurpark 7|87459||1e1|17f|mo
+Chalet Pfronten|ap|||Scheiberweg 30|87459||1a7|18g|mo
+Das Landhaus|ch|||Scheiberweg 15|87459||1aa|199|mo
+Das Steinach|ap|||Enzianstraße 15|87459||1a6|19r|mo
+Dorf Chalet|ap|||Gundweg 1|87459||1ff|139|mo
+Edelsberghütte – Berghütte & Chalets|x|||Vilstal 1|87459||||m|1
+Edelweiss Ferienwohnungen|ap|||Edelsbergweg 73|87459||1ei|12g|mo
+FeWo Alpenglück|ap|||Bruder-Georg-Weg 23|87459||1io|1ay|mo
+FeWo Kathan|ap|||Dornierstraße 6 a|87459||1i9|19v|mo
+FeWo Leitenmaier|ap|||Malerweg 5|87459||1i4|16d|mo
+FeWo Lotter|ap|||Dornierstraße 4|87459||1ic|19u|mo
+FeWo März|ap|||Am Lerchenrain 11|87459||1ip|17j|mo
+FeWo Ost|ap|||Am Lerchenrain 18|87459||1ir|17l|mo
+FeWo Scheerschmidt|ap|||Schönblickweg 18|87459||1i9|191|mo
+FeWo Schneider|ap|||Kemptener Straße 6|87459||1hn|17h|mo
+FeWo Schneider|ap|||Bruder-Georg-Weg 25|87459||1ir|1ay|mo
+FeWo Seeboldt|ap|||Füssener Straße 1 a|87459||1i9|16v|mo
+FeWo Witsch|ap|||Bruder-Georg-Weg 13|87459||1iv|1a9|mo
+FeWo Zapf|ap|||Zeller Straße 1|87459||1j1|1a0|mo
+Ferienhaus Herz|ap|||Kirchenweg 10|87459||1ew|17w|mo
+Ferienhaus Kössel|ap|||Unterriedweg 5|87459||1ff|193|mo
+Ferienhaus Waibel|ap|||Auf der Geigerhalde 20|87459||1ic|18o|mo
+Ferienhof Nägele|ap||||||1pu|18w|mo
+Ferienwohnung Allgäutraum|ap|||Oberer Hauswang 9|87459||1bf|189|mo
+Ferienwohnung Gabriele Keller|ap|||Röfleuter Weg 11|87459||1hi|16m|mo
+Ferienwohnung Martin|ap|||Füssener Straße 47|87459||1i8|1ab|mo
+Ferienwohnung Schneider|ap|3||Edelsbergweg 62|87459||1f5|137|mo
+Ferienwohnung Zum Traumblick|ap||||||1bt|18j|mo
+Ferienwohnungen Babel|ap|||Vilstalstraße 66|87459||1e7|14h|mo
+Ferienwohnungen Immer schön|ap|||Edelsbergweg 38|87459||1fl|134|mo
+Ferienwohnungen Wolf|ap|||Am Angerbach 11|87459||1eo|175|mo
+Ferienwohnungen am Steinebach|ap|||Steinebachweg 6|87459||1ld|114|mo
+Geigerhof|ap|||Auf dem Kreuzeggle 1|87459||1jk|1c4|mo
+Gästehaus Ski-Mayr|ap|||Kienbergstraße 42|87459||1c3|16n|mo
+Haus Alpenkranz|ap|||Auf der Geigerhalde 49|87459||1i7|188|mo
+Haus Alpenruh|ap|||Kolpingstraße 28|87459||1l2|18w|mo
+Haus Berlin|ch|||Vilstalstraße 106|87459||1cr|uu|mo
+Haus Bonn|ch|||Vilstalstraße 102|87459||1cs|uz|mo
+Haus Edelweiß|ch|||Kreuzleweg 8|87459||1kk|11f|mo
+Haus Fernblick|ch|||Brauerweg 17|87459||1ir|16r|mo
+Haus Gebhardt|ap|||Kolpingstraße 22 a|87459||1l0|18o|mo
+Haus Lauterbach|ch|||Am Lerchenrain 9|87459||1io|17n|mo
+Haus Martin|ch|||Auf der Geigerhalde 59|87459||1ie|18l|mo
+Haus Regina|ch|||Auf der Herze 9|87459||1ij|1aq|mo
+Haus Schaffrath|ap|||Dr.-Hezner-Straße 5|87459||1ew|17z|mo
+Haus Wiesbaden|ch|||Vilstalstraße 104|87459||1ct|uw|mo
+Landh. Friedl|ch|||Rößleweg 8 a|87459||1im|16n|mo
+Landhaus Berkmiller|ap|4|||||1ng|19z|mo
+Landhaus Gisela|ch|||Auf der Geigerhalde 57|87459||1ih|18k|mo
+Landhaus Kiechle|ap|||Sorgschrofenweg 14|87459||1eg|14e|mo
+Landhaus Raiser|ap|||Bruder-Georg-Weg 18 a|87459||1il|1a5|mo
+Landhaus Wanger|ap|||Falkensteinweg 3|87459||1ex|1as|mo
+Landhaus am Kienberg|ap|||Kienbergstraße 40|87459||1c6|16o|mo
+Zur Edelweisskönigin|ch|||Am Wiesele 16|87459||1iy|16k|mo

@@ -1,0 +1,5 @@
+@de_wincheringen|49.4|6.3|de|Wincheringen
+Warsberger Hof|mh||6|Warsbergerstraße 45|54457||1ma|zg|o
+Gatsby|h|||Am Mühlenberg 1|54457||1mk|w2|o
+Gästehaus und Pension zur Moselbrücke|mh|||Am Bahnhof 4|54457||1li|td|o
+Ferienhof Lahr|ap|||Zum Wetterbrunnen 30|54457||1iu|15m|mo

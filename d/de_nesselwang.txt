@@ -1,0 +1,68 @@
+@de_nesselwang|47.5|10.3|de|Nesselwang
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension Silberdistel|mh||6|Aggensteinstraße 8|87484||yp|1me|o
+Alpenhotel - Sportcafé Martin|h||||||xo|1in|o
+Brauerei-Gasthof Hotel Post|h||||||xw|1jd|o
+Edelsbergblick|mh||||||xx|1lb|o
+Explorer Hotel Neuschwanstein|h|||An der Riese 45|87484||wt|1jr|o
+Ferienhof Boos - Zimmer + FeWo|mh||||||11d|1gu|o
+Ferienhof Erd|mh|||8|87484||zy|1ez|o
+Gästehaus Annabell|mh|||Jupiterstraße 5|87484||za|1iz|o
+Haus Bergblick|mh||||||z8|1iu|o
+Hotel Alpenrose|h||||||ze|1j6|o
+Landhaus Ohnesorg|mh|||Jupiterstraße 7|87484||zc|1j3|o
+Nesselwanger Hof|h|4|||||xz|1i6|o
+Pension Schürer|mh||||||yj|1ku|o
+Zillhalde Stuben|h||||||z3|1lq|o
+Zum Alten Reichenbach|h||||||w6|1d7|o
+Allgäu-Suite|ap||||||y6|1kq|mo
+Alpenblick Schmid|ap||||||z3|1mj|mo
+Alpenseehof am Attlesee|ap|||14|87484||11r|1ub|mo
+Alpina Gästehaus|ap||||||yh|1mz|mo
+Apartment Mühlbach|ap||||||xu|1lu|mo
+Beim Patzelt|ch|||Wank 9|87484||vu|1pb|mo
+Ebentheur|ap||||||xk|1kh|mo
+FeWo Allgaier|ap||||||vz|1p7|mo
+FeWo Alpennest|ap|||Merkurstraße 7|87484||zd|1im|mo
+FeWo Asche|ap||||||y2|1ki|mo
+FeWo Bergliebe|ap||||||xz|1kc|mo
+FeWo Diemer|ap||||||ys|1is|mo
+FeWo Egger|ap||||||z7|1kr|mo
+FeWo Endras|ap||||||zh|1i9|mo
+FeWo Falkenstein|ap||||||yt|1mh|mo
+FeWo Haslach|ap||||||zw|1ik|mo
+FeWo Hindelang|ap||||||yu|1jc|mo
+FeWo Kallenberger|ap||||||z1|1mh|mo
+FeWo Klotz|ap||||||yy|1jo|mo
+FeWo Knoll|ap||||||xl|1ir|mo
+FeWo Max|ap||||||y2|1hx|mo
+FeWo Mühlegg|ap||||||yj|1mn|mo
+FeWo Petra|ap||||||z4|1je|mo
+FeWo Scheiblesmoos|ap||||||yj|1n3|mo
+FeWo Schmid|ap||||||z3|1j6|mo
+FeWo Schmölz|ap||||||xv|1k3|mo
+FeWo Wohlfart|ap||||||xq|1iy|mo
+FeWo Zocher|ap||||||yx|1m9|mo
+Ferienhaus Bergmandl|ap||||||z5|1iw|mo
+Ferienhaus Briechle|ap||||||z1|1jf|mo
+Ferienhaus Erika|ap||||||yf|1mw|mo
+Ferienhaus Ferroni|ap||||||za|1j9|mo
+Ferienhaus Fricker|ap||||||z7|1j8|mo
+Ferienhaus Riefler|ap||||||z3|1j2|mo
+Ferienhof Mayr|ap|||15a|87484||11y|1uk|mo
+Ferienwohnung Buresch|ap||||||yr|1io|mo
+Gästehaus Brenner|ap||||||z4|1iq|mo
+Gästehaus Kerpf|ap||||||z2|1jb|mo
+Gästehaus Sirch|ap||||||yg|1ll|mo
+Haus Arnika|ap|||Enzianweg 30|87484||yd|1n1|mo
+Haus Berger|ap||||||yb|1ma|mo
+Haus Garscha|ap||||||z1|1l7|mo
+Haus Korn|ap||||||xu|1lf|mo
+Haus Miller|ap||||||z4|1j9|mo
+Haus Tüch|ap||||||zb|1i9|mo
+Haus am Geißlerbach|ap||||||y9|1j7|mo
+Heidi's Ferienwohnungen|ap||||||yv|1mk|mo
+Kuschel-FeWo Almnest|ap||||||yf|1mg|mo
+Landhaus Ohnesorg Ferienwohnungen Partner der KönigsCard|x|||Jupiterstraße 7|87484||||m|1
+Mühlegg-Greis|ap||||||xm|1kb|mo
+Schöne Aussicht|ap||||||yo|1ip|mo

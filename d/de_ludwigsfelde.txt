@@ -1,0 +1,11 @@
+@de_ludwigsfelde|52.1|13.0|de|Ludwigsfelde
+Landhotel Löwenbruch|h||30|Alt-Löwenbruch 57|||1h7|2ey|o
+B&B Hotel Genshagen Nord|h|||Lindenweg 1|||1lq|2f9|o
+B&B Hotel Genshagen Süd|h|||Lindenweg 3|||1lm|2f4|o
+Forsthaus Siethen|h|||Potsdamer Chaussee 75|14974||1ig|1li|o
+Hotel Ambassador Ludwigsfelde|h|||Potsdamer Straße 76|14974||1kt|1yo|o
+Landhotel Theodore F.|h|||Gröbener Dorfstraße 50a|14974||1es|1a2|o
+Motel 24h|h|||Kastanienweg 2|14974||1mi|28n|o
+Pension Dörthe|mh|||Am Berg 1|14974||1c0|25k|o
+Pension Tietz|mh|||Emsstraße 3|14974||1m6|1u7|o
+Plaza Inn|h|||Kastanienweg 4|14974||1mf|28r|o

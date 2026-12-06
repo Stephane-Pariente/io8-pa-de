@@ -1,0 +1,10 @@
+@de_nunchritz|51.1|13.3|de|Nünchritz
+Weingut Jan Ulrich|mh||8|An der Weinstraße 40|01612||10t|zh|o
+Seußlitzer Weinstuben und Hotel|h||4|An der Weinstraße 26|01612||120|xg|o
+Privatzimmer Christa Mildner|mh||1|An der Weinstraße 29|01612||11u|xo|o
+Ave Marie|h|||An der Weinstraße 45-46|01612||zr|z8|o
+Gästezimmer Wilfried Putzke|mh|||An der Weinstraße 36|01612||11e|yv|o
+Löwenvilla|mh||||||103|zb|o
+Zum Roß|h|||An der Weinstraße 50|01612||z9|z2|o
+Ferienwohnungen|ap||||||zp|xd|mo
+Haus Waldpool|ch|||Forststraße 15|01612||12w|y1|mo

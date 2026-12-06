@@ -1,0 +1,6 @@
+@de_erkrath|51.0|6.7|de|Erkrath
+Hotel Weber|h|1|36|Neuenhausplatz 37|40699||1js|1n8|o
+Bach-Stuben|h||||||1qh|1mu|o
+ESSENSIO Sport – Hotel – Spa|h|||Freiheitstraße 50|40699||1q1|1hu|o
+Hotel Unterfeldhaus|h|2||Millrather Weg 21|40699||1jg|1oc|o
+Fabrikantenvilla Bed & Breakfast|ap|||Neanderstraße 39|40699||1qk|1kz|mo

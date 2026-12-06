@@ -1,0 +1,5 @@
+@de_willebadessen|51.5|8.9|de|Willebadessen
+Jägerhof|h|||Am Jägerpfad 6|34439||y2|vn|o
+Melcrea Seminarzentrum visavis|h|||Alter Markt 5|34439||z8|11g|o
+Pension Herzog|mh|||Bachstraße 5|34439||z5|10o|o
+Wohlfühlhotel im Schlosspark|h|||Klosterhof 10|34439||yu|116|o

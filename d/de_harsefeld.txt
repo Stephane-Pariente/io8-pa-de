@@ -1,0 +1,4 @@
+@de_harsefeld|53.3|9.3|de|Harsefeld
+Kino-Hotel Meyer|h||42|Marktstraße 19|21698||16n|1kl|o
+Pilgerraum Jakobsweg|ah||1||||15t|1k5|o
+Quartier am Schmiedefeuer|ap|||Buschhornweg 8|21698||10i|19t|mo

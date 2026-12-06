@@ -1,0 +1,55 @@
+@de_euskirchen|50.4|6.6|de|Euskirchen
+Welcome Hotel Euskirchen|h|4|92|Alleestraße 1|53879||1zt|1h2|o
+Bildungsstätte Steinbachtalsperre|ah||40|Talsperrenstraße 90|53881||1hw|1so|o
+Hotel Regent|h||23|Kirchwall 18|53879||20y|1g7|o
+Gästezimmer Büllesheimer Hof|mh||11|Luxemburger Straße 22|53881||24f|1r1|o
+Alte Posthalterei (Hotel)|mh||6|Kölner Straße 7|53879||20c|1h8|o
+Gästehaus Haus Grober|mh||6|Hochstraße 70|53879||1zs|1g8|o
+Nachtquartier Burg Flamersheim|h||5||||1pv|1xt|o
+Jakobsweg-Pilgerherberge Euskirchen|ah||1|Am Kahlenturm 2|53879||20p|1h3|o
+Design Hotel Eifel|h|4||Frauenberger Straße 181|53879||22j|1c9|o
+Gasthaus zur Linde Gästezimmer|mh|||Kirchheimer Straße 43|53881||1ll|1tn|o
+Gästezimmer em Dorfkrug|mh|||Großbüllesheimer Straße 25|53881||26y|1oy|o
+Hotel Concordia|h|||Kessenicher Straße 36|53879||215|1gi|o
+Hotel Garni St. Michael|h|||Michaelstraße 13|53881||26s|1pp|o
+Hotel Klosterhof am Jakobsweg|h|||Stotzheimer Straße 36-38|53881||1s0|1mm|o
+Hotel Restaurant Rothkopf|h|||Kommerner Straße 76|53879||200|1dn|o
+Hotel zum Frankengraben|h|||Frauenberger Straße 197|53879||22t|1bx|o
+Kotzur|mh||||||1lw|141|o
+Rübchen vegan BnB & Retreat|mh|||Schweinheimer Straße 12|53881||1my|22t|o
+Zur Waage|h||||||1iq|1fy|o
+Zimmervermietung Nonnenhof|ap||3|Am Nonnenhof 1|53881||24p|20o|mo
+Zur Steinbachtalsperre|ap||2|Talsperrenstraße 41|53881||1lq|1u4|mo
+Aparthostel Euskirchen|ap|||Wißkirchener Straße 19|53881||1xg|11h|mo
+Apartment Red|ap|||Dechant-Vogt-Straße 14|53879||20w|1f2|mo
+Eifeler Romantiksuite Euskirchen|ap|||Unitasstraße 36|53879||220|1gs|mo
+Eifelsein Dömchen|ap|||Doktor-Bayer-Straße 21|53881||24j|20n|mo
+Ferienhaus "Om Ringel"|ch|||Ringelstraße 8|53881||1rl|1c5|mo
+Ferienwohnung Am Römerkanal|ap|3||Josef-Gebertz-Straße 6|53881||1nb|1i7|mo
+Ferienwohnung Bee@Home|ap|||Alleestraße 16|53879||1zi|1gd|mo
+Ferienwohnung Buderath|ap|||Max-Planck-Straße 25|53881||1lt|1w6|mo
+Ferienwohnung Euskirchen am Badeparadies|ap|||Erftstraße 54|53879||21k|1is|mo
+Ferienwohnung Hahs|ap|||Adolf-Bohnen-Weg 2|53881||1n2|1i5|mo
+Ferienwohnung Liebertz|ap|||Fraunhoferstraße 9|53881||1l5|1vh|mo
+Ferienwohnung Meyer|ap|||P.-C.-Ettighoffer-Straße 22|53881||27y|1nj|mo
+Ferienwohnung Schau-ins-Land|ap|||Ernastraße 22|53881||1sz|20e|mo
+Ferienwohnung Weber|ap|||James-Cook-Straße 5|53881||27z|1oz|mo
+Ferienwohnung Weiche|ap|||Konrad-von-Hochstaden-Straße 19|53881||1pg|1lf|mo
+Ferienwohnung Wirtz|ap|||Geschwister-Burch-Straße 13|53881||1kk|1tg|mo
+Ferienwohnung Zalfen|ap|||Londoner Straße 3|53881||246|1ox|mo
+Ferienwohnungen Euskirchen – Erftbleiche 17|ap|||Erftbleiche 17|53879||225|1ir|mo
+Ferienwohnungen Euskirchen – Stotzheimer Straße 29|ap|||Stotzheimer Straße 29|53881||1s2|1mq|mo
+Gästeunterkunft Hofpfad 11|ap|||Hofpfad 11|53879||20j|1du|mo
+Haus Maria Rast Gästezimmer|ap|||Josef-Kentenich-Weg 1|53881||1ms|1bq|mo
+Klein-Fein|ap|||Kleinbüllesheimer Straße 18a|53881||23t|1pp|mo
+Monteuerwohnung Stöcker|ap|||Eulenhecker Weg 20|53881||1hj|1r1|mo
+Monteurwohnung Euskirchen|ap|||Carmanstraße 38|53879||21m|1f7|mo
+Monteurwohnung Ewa|ap|||Große Höhle 18|53881||1pi|1yc|mo
+Monteurzimmer Euskirchen|ap|||Jakobstraße 3|53879||206|1e6|mo
+Monteurzimmer Euskirchen|ch|||In den Seebenden 10|53879||213|1mf|mo
+Monteurzimmer Holzem|ap|||Max-Born-Straße 5|53881||1i4|1rs|mo
+Pension Zundelevic|ap|||An der Vogelrute 45|53879||1ys|1ja|mo
+Waldhaus am Eulenhorst|ch|||Am Eulenhorst 11|53881||1ic|1ra|mo
+Work & Stay Apartments in Euskirchen|ap|||Am Dorfgraben 3-5|53881||20c|1uq|mo
+Zimmervermietung Sandführer|ap|||Roitzheimer Straße 92|53879||1yk|1hz|mo
+Übernachtungszimmer/Ferienwohnung Kloster Schweinheim|ap|||Kloster Schweinheim|53881||1jr|1xv|mo

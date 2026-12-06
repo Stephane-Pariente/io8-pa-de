@@ -1,0 +1,3 @@
+@de_leizen|53.2|12.3|de|Leizen
+Schloss Leizen|h|||Schlossstraße 12|17209||19o|1d2|o
+St. Oberholz|h||||||1jb|1el|o

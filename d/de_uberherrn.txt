@@ -1,0 +1,10 @@
+@de_uberherrn|49.1|6.5|de|Überherrn
+Felsberger Hof|h||||||1gy|1ii|o
+Hotel Chapeau Noir|h|||Hauptstraße 1|66802||153|1io|o
+Hotel Linslerhof|h|||Linslerhof 1|66802||16f|1sd|o
+Häsfeld|h|||Comotorstraße 9|66802||1bp|1pg|o
+Margaretenhof|h|||Margaretenhof 1|66802||1al|1er|o
+Pension Klein|mh|||Mertener Straße 73|66802||16h|1g4|o
+Pension Zum schönen Zweig|h|||Orannastraße 16|66802||19t|1ge|o
+Zur Hexe|h|||Alleestraße 100|66802||121|1jl|o
+ADES Haus|ch|||Saarlouiser Straße 116|66802||1cp|1jr|mo

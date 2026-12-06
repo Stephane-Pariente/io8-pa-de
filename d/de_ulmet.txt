@@ -1,0 +1,3 @@
+@de_ulmet|49.4|7.3|de|Ulmet
+Waldhotel Felschbachhof|h|4||Felschbachhof 1|66887||1f0|14k|o
+Zum Steinernen Mann|h|||Zweibrücker Straße 13|66887||1fg|17a|o

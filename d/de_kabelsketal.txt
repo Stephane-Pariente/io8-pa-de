@@ -1,0 +1,7 @@
+@de_kabelsketal|51.3|11.9|de|Kabelsketal
+Good Morning Hotel|h||121|Hotelstraße 1|06184||1d6|1eo|o
+Arc-hotel|h||100||||128|13g|o
+Gasthof und Pension Czok|mh||||||17t|1ap|o
+Hotel Haus am Park|h|||Neue Siedlung 9|06184||10i|11z|o
+Pension Jürgen Stoye|mh|||Dorfstraße 7|06184||wl|1w4|o
+Zimmervermietung Weitland|mh|||Proitzer Platz 5|06184||13a|1ih|o

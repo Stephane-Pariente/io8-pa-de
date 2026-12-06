@@ -1,0 +1,16 @@
+@de_schramberg|48.0|8.2|de|Schramberg
+Bären|h||||||1qz|1fh|o
+Drei Könige|h||||||1ox|1nl|o
+Familienbildungs- und Feriendorf Eckenhof|ah||||||1q5|1kg|o
+Gasthaus Adler|h|||Hauptstraße 60|78144||1gy|16m|o
+Gasthaus Linde|h||||||1gx|16q|o
+Gruppenhaus Burgstüble|mh|||Hohenschramberg 1|78713||1qu|1dn|o
+Hirschen|h||||||1qz|1fe|o
+Landgasthof Löwen|h|||Löwenstraße 12|78144||1h4|164|o
+Zum Hasen|h|||Rottweiler Straße 8|78713||1r6|1pd|o
+Bio Mooshof FeWo|ap|||Schwarzenbach 271|78144||1bz|ya|mo
+Ferienwohnung Schwarzwaldblick|ap||||||1s1|1hn|mo
+Haus Birke|ch|||80a|78144||1eb|1en|mo
+Haus Nussbaum|ch|||80a|78144||1ea|1el|mo
+Haus Nussbaum Spielraum|ch|||80a|78144||1e8|1em|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1tn|1ri|mo

@@ -1,0 +1,4 @@
+@de_walderbach|49.0|12.2|de|Walderbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Rückerl|h|||Am Prälatengarten 2-4|93194||1f6|1dd|o
+Camping Gasthof Pindl|cp|||Haus 6|93194||||m|1

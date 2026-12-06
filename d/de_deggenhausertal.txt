@@ -1,0 +1,20 @@
+@de_deggenhausertal|47.6|9.2|de|Deggenhausertal
+Ferienhof Scherer|h||45|7|88693||1nd|1q9|o
+Biohotel Mohren|h||32||||1ib|1rz|o
+Landgasthof Sternen|mh||20||||1ct|1dk|o
+Ferienhof Markhart|mh|||2|88693||1k9|1mr|o
+Gasthaus zum Sternen|mh|||Lellwanger Straße 3|88693||1hr|1fz|o
+Gästehaus Alte Schule|mh||||||1l6|1el|o
+Hangab & Naturoase|mh|||2|88693||1l3|1aq|o
+Landgasthaus Linde|h|||9|88693||1n0|1o4|o
+Landhotel Adler|h||||||1ef|1gv|o
+Landhotel Krone|h|||Gehrenbergstraße 2|88693||1bf|1l7|o
+Ferienhaus Voß|ch||3|2|88693||1ag|1fi|mo
+Chalet (nom non renseigné)|ch||||||1hr|1g7|mo
+Ferienhof Sturm|ap|||Benistobel 1|88693||1fs|1va|mo
+Hansenhof|ap|||Vorderharresheim 9|88693||15x|1jq|mo
+Haus Jegler|ap||||||149|1nn|mo
+Hubertushof Steidle - Ferienwohnungen|ap||||||1cq|15j|mo
+Landhaus Bodensee|ch|||Homberger Straße 16|88693||1ll|1nf|mo
+Landhaus Höchsten|ch|||Rubacker 28|88693||1nu|1ja|mo
+Schöngeisterurlaub|ap||||||1g1|1r8|mo

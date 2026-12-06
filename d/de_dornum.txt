@@ -1,0 +1,67 @@
+@de_dornum|53.5|7.2|de|Dornum
+Hotel Restaurant Fährhaus|h||19|Dorfstraße 42|26553||1c3|17e|o
+Heuhotel|ch||||||19t|xc|o
+Hotel Herrlichkeit Dornum|h|||Bahnhofstraße 23|26553||14f|1tg|o
+Hotel und Restaurant HaWattn|h|||Hafenstraße 7|26553||1dk|26k|o
+Pension Deichgraf|mh|||Alte-Post-Straße 1|26553||14z|1sa|o
+Pension Gisela Schönberger|mh|||Accumer Riege 94|26553||13z|269|o
+Pension Nordseebriese|mh|||Vogtlandstraße 3|26553||15i|1pw|o
+Villa Nordeney|h||||||1bp|177|o
+Zum Wikinger|h|||Dorfstraße 18|26553||1b9|17c|o
+Ferienhaus Ankerkette|ch||3|Ostdorfer Straße 5|26553||14r|10q|mo
+Ferienhaus Watten|ch||3|Rotschenkelweg 15|26553||1bm|16c|mo
+Haus Dorthe|ch||3|Seeregenpfeiferweg 6|26553||1bt|160|mo
+Ockenfels|ch||3|Stockentenweg 18|26553||1bw|16g|mo
+Stockente|ch||3|Stockentenweg 16|26553||1by|16f|mo
+Ferienhaus Lisa|ch||2||||1bo|16t|mo
+Alter Hafen|ap|||Störtebekerstraße 142|26553||1c6|24u|mo
+Apartmenthaus Seestern|ap|||Störtebekerstraße 28|26553||1aj|177|mo
+Appartement touristique (nom non renseigné)|ap||||||1bl|16u|mo
+Appartement touristique (nom non renseigné)|ap|||Mariannenstraße 19|26553||13b|1uy|mo
+Appartement touristique (nom non renseigné)|ap|||Buterhusener Straße 18|26553||1a5|21y|mo
+Chalet (nom non renseigné)|ch||||||1bf|163|mo
+Chalet (nom non renseigné)|ch||||||1b1|179|mo
+Chalet (nom non renseigné)|ch|||Dorfstraße 37|26553||1bs|179|mo
+Dat Krebs Huus|ch||||||1b8|16c|mo
+Dreybült|ch|||Störtebekerstraße 6|||1a0|zb|mo
+Ferienhaus "Dittmann & Hassel"|ch|||Stockentenweg 1|26553||1bw|16u|mo
+Ferienhaus "Ferien für Alle"|ch|||Seeregenpfeiferweg 18|26553||1bu|169|mo
+Ferienhaus Familie Flix|ch|||Stockentenweg 5|26553||1bv|16p|mo
+Ferienhaus Heiderose|ap|||Seeregenpfeiferweg 10,12|26553||1bu|163|mo
+Ferienhaus Krauss - Jugendstilvilla|ch|||Pumpsieler Straße 16A|26553||180|29o|mo
+Ferienhaus Krauss - Lütje Hörn|ch|||Lütje Hörn 3|26553||181|29i|mo
+Ferienhaus Krauss - Nordsee|ch|||Lütje Hörn 1|26553||183|29j|mo
+Ferienhaus Krefthuus|ch|||Brandgansstraße 2b|26553||1be|16v|mo
+Ferienhaus Maare & Meer|ch|||Alpenstrandläuferweg 18|26553||1b0|16k|mo
+Ferienhaus Margeretha|ch||||||1b0|16n|mo
+Ferienhaus Schwobahäusle|ch|||Seeregenpfeiferweg 17|26553||1bx|169|mo
+Ferienhaus Seewind Dornumersiel|ch|||Schäpker Weg 3|26553||18m|2br|mo
+Ferienhaus Siebels|ch|||Pumpsieler Straße 7|26553||18c|29v|mo
+Ferienhaus Urlaubsglück|ch|||Brandgansstraße 2a|26553||1bg|16u|mo
+Ferienhaus Wolkenkucksheim|ch|||Westerdeicher Straße 63|26553||1cc|13n|mo
+Ferienhaus kleines Glück|ch|||Drosselstraße 77|26553||1bq|16z|mo
+Ferienhof Altensiel|ch|||Buterhusener Straße 23|26553||1ap|209|mo
+Ferienhäuser Dornumersiel Haus 1|ch|||Seefahrerstraße 19|26553||1b7|22x|mo
+Ferienwohnung Haus Condor|ap|||Am Sielhof 4|26553||1bn|24m|mo
+Ferienwohnung Wilhelminenhof|ap|||Störtebekerstraße 116|26553||1ch|1zy|mo
+Ferienwohnungen Haus Freya|ap|||Konsul-Fokken-Straße 9|26553||1be|23b|mo
+Ferienwohnungen im "Haus Norderney"|ap||||||1bq|22o|mo
+Ferienwohungen Buss|ch||||||1bp|186|mo
+Friesenhaus Montag|ch||||||1br|16v|mo
+Gulfhof Bengen|ap|||Störtebekerstraße 8|26553||19s|10t|mo
+Haus Freya|ch||||||1bu|16u|mo
+Haus Seestern|ap|||Zur Leegde 10|||1bg|1ux|mo
+Haus Ute|ch|||Knuttweg 2|26553||1be|161|mo
+Haus Wattkieker|ch|||Osterdeicher Weg 53|26553||1cg|1dc|mo
+Kleine Möwe|ap|||Störtebekerstraße 5|26553||1ap|16u|mo
+Kluntje|ch|||In Luv 3|26553||1b1|24a|mo
+Landhaus am Alten Hafen|ch|||Osterdeicher Weg 169|26553||1c0|17n|mo
+Lütje Bries|ch|||Nordbuscherweg 15|26553||16u|1es|mo
+Mahlbusen|ap|||Störtebekerstraße 142|26553||1c7|24u|mo
+Nenanie|ch|||Brandgansstraße 28|26553||1az|16t|mo
+Nordseeferienhaus annerswo|ch|||Sperlingstraße 15a|26553||1bz|15i|mo
+Nordseerobbe|ch||||||1b8|16c|mo
+Pension "An der Reling"|ap|||An der Reling 5|26553||1bm|24i|mo
+Seesturm 1-4|ap|||Störtebekerstraße 30a,30b, 30c, 30d|26553||1aj|17a|mo
+Seesturm 5-8|ap|||Störtebekerstraße 30e, 30f, 30g, 30h|26553||1aj|17c|mo
+das LEIIHAUS|ch|||Knuttweg 4|26553||1be|161|mo

@@ -1,0 +1,6 @@
+@de_ahlerstedt|53.2|9.3|de|Ahlerstedt
+Pilgerzimmer Jacobsweg|ah||1||||1kk|ta|o
+Schützenhof Ahlerstedt|h|||Stader Straße 2|21702||1kk|162|o
+Ferienhaus Ahrensmoor|ch||||||1kt|1kd|mo
+Ferienwohnung Geest|ch||||||1la|14p|mo
+Ferienwohnung Lemmermanns Hoff|ch||||||1iy|15f|mo

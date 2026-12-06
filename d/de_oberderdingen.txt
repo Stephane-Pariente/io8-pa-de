@@ -1,0 +1,12 @@
+@de_oberderdingen|48.9|8.6|de|Oberderdingen
+Adler|mh||||||1fx|1e2|o
+Ferienhof Schiek|mh|||Auf der Mauer 1|75038||18w|1ng|o
+Ferienhof Schäfer|mh|||Bachstraße 12|75038||1b0|1kr|o
+Fünf Schneeballen|mh|||Bissingerstraße 31|75038||1fm|1dp|o
+Hotel Gasthaus Zur Ölmühle|h|||Ölmühle 2|75038||19i|1q8|o
+Hotel Lindner|h|||Hemrich 7|75038||18y|1lo|o
+OBD Hotel|h|||Carl-Neff-Straße 15|75038||1ew|1at|o
+Stevenson House B&B|mh|||Hintere Gasse 20|75038||18m|1kc|o
+Weingut Kern|mh|||Sternenfelser Straße 51|75038||18x|1lg|o
+Weingut Lutz|mh|||Amthof 1|75038||18m|1jr|o
+Apartement Aposto 4|ap|||Obere Gasse 6|75038||18i|1k2|mo

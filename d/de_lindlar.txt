@@ -1,0 +1,9 @@
+@de_lindlar|50.8|7.1|de|Lindlar
+DJH Jugendherberge Lindlar|ah||29|Jugendherberge 30|51789||1od|27w|o
+Bolzenbacher Hof|h|3||Alsbacher Straße 14|51789||1nc|25w|o
+CVJM Jugendbildungsstätte|mh|||Köttingen 44|51789||1ef|1hl|o
+Landhaus Bleeker|h|||Hochstraße 19|51789||1fh|1ei|o
+Schullandheim Klefhaus|ah|||Klefhaus 15|51491||1fg|149|o
+Tix|h||||||1x6|277|o
+Zum Holländer|h|||Kölner Straße 6|51789||1ov|247|o
+Haus Lichtbrücke|ch||||||1co|26h|mo

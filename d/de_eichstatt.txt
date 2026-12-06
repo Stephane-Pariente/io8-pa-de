@@ -1,0 +1,16 @@
+@de_eichstatt|48.7|11.0|de|Eichstätt
+Hotel DAS ALTMÜHLTAL|h||90|Franz-Xaver-Platz 1|85072||1hq|1ec|o
+Hirschenwirt|h||40|Brückenstraße 9|85072||1cs|19d|o
+Hotel Adler|h||27|Marktplatz 22|85072||1hv|1f3|o
+Wellnesshotel Schönblick|h|4|18|Hohes Kreuz 11|85072||1jw|18n|o
+Pension Georg Schönleitner|mh||2|Pflanzgarten 1|85072||1gn|19j|o
+Braugasthof Trompete|mh|||Ostenstraße 3|85072||1gx|1fz|o
+CS Hotel Schweiger|h|||Hauptstraße 10|85072||1cj|19u|o
+Gasthof Goldener Adler|mh|||Westenstraße 78|85072||1ix|1ea|o
+Gästehaus St. Walburg|mh||||||1i9|1f0|o
+Haus Elisabeth|mh|||Kilian-Leib-Straße 81|85072||1ei|1a4|o
+Hotel & Cafe Fuchs|h|3||Ostenstraße 8|85072||1gv|1g0|o
+Jugendherberge Eichstätt|ah|||Reichenaustraße 15|85072||1hx|1ck|o
+Familie Auer|ap||1||||1i0|1f7|mo
+Hôtel (nom non renseigné)|h||||||1lo|1i8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1nc|1ib|mo

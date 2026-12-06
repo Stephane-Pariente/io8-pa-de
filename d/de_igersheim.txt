@@ -1,0 +1,7 @@
+@de_igersheim|49.3|9.7|de|Igersheim
+Gasthof Goldenes Kreuz|mo|||Würzburger Straße 18|||20x|1hi|o
+Gästehaus Golfblick|mh|||Erlenbachtalstraße 24|97999||1iy|ru|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1i1|v9|mo
+Landhaus Fohlenblick|ch||||||1tn|za|mo
+Landhaus Johanna|ch||||||1tl|z8|mo
+Landhaus Marianne|ch|||7|||1tn|z5|mo

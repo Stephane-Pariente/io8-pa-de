@@ -1,0 +1,20 @@
+@de_schleswig|54.4|9.4|de|Schleswig
+Hotel Hohenzollern|h||92|Moltkestraße 41|24837||xo|17g|o
+Alter Kreisbahnhof|h|3||Königstraße 9|24837||vw|1a8|o
+Bed & Breakfast am Dom|mh|||Töpferstraße 9|24837||vk|1bu|o
+Deutscher Hof|h|||Domziegelhof 14|24837||vs|179|o
+Domhotel|h|||Domziegelhof 6|24837||vt|17g|o
+Haus am Dom|mh|||Süderdomstraße 19|24837||||o
+Hotel F-RITZ|h|||Friedrichstraße 102|24837||rx|14l|o
+Hotel Gottorfer Hof|h|||Gottorfstraße 7|24837||ub|13m|o
+Pension Zum Weißen Schwan|mh|||Gottorfstraße 1|24837||uf|13p|o
+Schleiblick|h|||Hafengang 4|24837||v7|1bn|o
+Strandhalle|h|||Strandweg 2|24837||vg|17m|o
+Strandleben|h|||Schleibogen 6|24837||ur|1fp|o
+Waldschlösschen|h|||Kolonnenweg 152|24837||u6|xh|o
+Zollhaus zu Gottorf|h|||Lollfuß 110|24837||v5|14o|o
+bed & kitchen|h|||Husumer Baum 4|24837||rz|142|o
+Hausboot Habitide|ap||3||||us|1be|mo
+Ferienwohnung Annettenhöh und Pulverholz|ap|||Hasselholmer Weg 1|24837||u3|xw|mo
+Ferienwohnung Steffensen|ap|||Hesterberg 22a|24837||w1|159|mo
+Lütt Huus Ferienwohnung|ap||||||vo|1as|mo

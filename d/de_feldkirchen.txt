@@ -1,0 +1,13 @@
+@de_feldkirchen|48.0|11.6|de|Feldkirchen
+Hilton Garden Inn Munich Messe|h||166|Otto-Lilienthal-Ring 32|85622||12v|12l|o
+Appartment Pension Zum Zacherl|mh||||||14z|103|o
+Express by Holiday Inn|h|||Otto-Lilienthal-Ring 6|85622||13a|13a|o
+Hotel Bauer|h|4||Münchner Straße 6|85622||14s|zk|o
+Hotel accolo|h|2||Emeranstraße 14|85622||15c|11b|o
+Landgasthof Pension Hartmann|h|||Kirchenstraße 6|85622||157|zz|o
+McDreams Hotel München Messe|h|3||Kapellenstraße 14|85622||155|14j|o
+Novitel Kirchheim|h||||||16c|13p|o
+Pension Marika|mh|||Kirchenstraße 8a|85622||15a|zs|o
+Pension Seitz|mh|||Münchner Straße 15|85622||14f|zd|o
+ibis Hotel München Messe|h|||Otto-Lilienthal-Ring 2|85622||136|131|o
+Brauereiweg 5|ap|||Brauereiweg 5|85622||14o|12n|mo

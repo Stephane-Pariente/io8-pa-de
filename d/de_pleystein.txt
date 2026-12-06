@@ -1,0 +1,10 @@
+@de_pleystein|48.7|11.9|de|Pleystein
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Regina|h|||Marktplatz 18|92714||7ai|3x5|o
+Landhaus Sonnenleite|pe|||Miesbrunn 58|92714|||||1
+Pension Haus Christa|pe|||Bischof-Wittmann-Straße 4|92714|||||1
+Ferienanlage Klotz Pleystein|ap|||Anton-Wurzer-Straße 6|92714||100|181|m|1
+Ferienhaus Spielhof|ap|||Spielhof 4|92714||||m|1
+Ferienwohnung Kreuzbergkirche|ap|||Altstadt 3|92714||||m|1
+Ferienwohnung Pleystein|ap|||Untere Steingasse 14|92714||||m|1
+Grießlhof|ap|||Burkhardsrieth 4|92714||||m|1

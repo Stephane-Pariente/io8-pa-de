@@ -1,0 +1,15 @@
+@de_thanstein|49.3|12.3|de|Thanstein
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof-Pension Krämerhof|pe|||Neunburger Straße 1|92554|||||1
+Bayerhof|ap|||Bayerhof 2|92554||||m|1
+Ferienwohnung Kuschel|ap|||Berg 3|92554||||m|1
+Ferienwohnung Schwendner|ap|||Dautersdorf 24|92554||||m|1
+Ferienwohnung Simmernhof|ap|||Neunburger Straße 18|92554||||m|1
+Ferienwohnung Träxler|ap|||Stiegelweg 9|92554||||m|1
+Ferienwohnung Wald und Weitblick|ap|||Dautersdorf 10|92554||||m|1
+Ferienwohnungen Kiesenberg|ap|||Kiesenberg 9|92554||||m|1
+Husky-Hof|ap|||Johannesstraße 14|92554||sh|19c|m|1
+Maison d'hôtes (nom non renseigné)|mh||||||z1|1e8|mo
+Ponyhof Thanstein (BAYERHOF )|ap|||Bayerhof 1|92554||||m|1
+Simmernhof|ap|||Neunburger Straße 18|92554||sz|18i|mo
+Stockerlranch|ap|||Bergstraße 7|92554||u2|194|mo

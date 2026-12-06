@@ -1,0 +1,5 @@
+@de_ellefeld|50.3|12.2|de|Ellefeld
+Pension Bahnschlössel|mh||7|Bahnhofstraße 36|08236||1ga|1ff|o
+Ellefelder Hof|h|||Marktplatz 1|||1em|1fo|o
+Ferienwohnung Möckel|ap|||Schulstraße 26|08236||1eu|1f8|mo
+Privatzimmer Schmalfuß|ap|||Hohofener Straße 26|08236||1fg|1it|mo

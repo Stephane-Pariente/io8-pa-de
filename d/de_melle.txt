@@ -1,0 +1,9 @@
+@de_melle|52.0|8.1|de|Melle
+Bayrischer Hof|h||25|Bahnhofstraße 14|49324||1ly|1vo|o
+Boutique Hotel am Markt|h||12|Markt 1|49324||1ke|1u2|o
+Hotel Alt Riemsloh|h|||Alt Riemsloh 51|49328||1ed|2hh|o
+Hotel Melle|h|4|||||1i2|1ok|o
+Hotel Oldendorfer Tor|h||||||1tr|1ok|o
+Hotel Wortmann-Klockenbrink|h|||Gesmolder Straße 189|||1ma|1c9|o
+Hotel-Restaurant HUBERTUS|h|||Westerhausener Straße 50|49324||1te|1e2|o
+Jugendgästehaus Stadt Melle|ah|||Wieboldstraße 7|49326||120|269|o

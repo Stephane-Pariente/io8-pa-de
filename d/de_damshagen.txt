@@ -1,0 +1,12 @@
+@de_damshagen|53.8|10.9|de|Damshagen
+Gutshaus Parin|h|||Wirtschaftshof 1|23948||vb|28q|o
+Hotel Gutshaus Stellshagen|h||||||14p|1v1|o
+Haus Landidyll|ch||3||||10y|1pr|mo
+Altes Schäferhaus|ch|||Dorfstraße 12|||10k|1jq|mo
+Appartement touristique (nom non renseigné)|ap||||||17d|1bm|mo
+Appartement touristique (nom non renseigné)|ap||||||rw|1cg|mo
+Chalet (nom non renseigné)|ch|||Lange Straße 5|||sv|21s|mo
+Chalet (nom non renseigné)|ch||||||17d|1bq|mo
+FeWo Heinemann|ap||||||13a|1v7|mo
+Fewo Apfelgarten|ch|||Waldstraße 16|23948||zn|1z4|mo
+Rolofshagen|ch|||Lange Straße 5|23948||sv|21t|mo

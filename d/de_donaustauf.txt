@@ -1,0 +1,8 @@
+@de_donaustauf|48.9|12.1|de|Donaustauf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Die Kupferpfanne|h|||Lessingstraße 48|93093||11g|xi|o
+Gasthof Hotel Hammermühle|h||||||12h|16j|o
+Landgasthof-Hotel Hammermühle|h|||Thiergartenstraße 1|93093|||||1
+Posthotel Donaustauf|h|4||Maxstraße 43|93093||zq|tm||1
+Ferienwohnung Eibl|ap|||Karlstraße 45|93093||||m|1
+Ferienwohnung Petrina Donaustauf|ap|||Kolpingstraße 9|93093||||m|1

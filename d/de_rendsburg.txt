@@ -1,0 +1,11 @@
+@de_rendsburg|54.1|9.5|de|Rendsburg
+Pelli-Hof|h||38|Materialhofstraße 1|24768||1jz|1a9|o
+Hotel Hansen|h||27||||1k0|1cx|o
+Restaurant Tüxen|h||20|Lancasterstraße 44|24768||1kv|1hr|o
+Antje´s Gästehaus Bett & Bike|mh|||Preußerstraße 8|24768||1hm|190|o
+Conventgarten|h|||Hindenburgstraße 38-42|||1h6|198|o
+Hotel 1690 - Designhotel|h|||Herrenstraße 6|24768||1jk|1ax|o
+Hotel Rendsburg|h|||Herrenstraße 12|24768||1jp|1aw|o
+Jugendherberge Nobiskrug|ah|||Steglitzer Straße 24|24768||1l8|1jk|o
+ONNO Hotel by Norman|h|||Königstraße 4|24768||1jb|19x|o
+Tüxen Hotel|h||||||1kw|1hq|o

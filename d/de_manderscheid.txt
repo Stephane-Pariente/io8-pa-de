@@ -1,0 +1,10 @@
+@de_manderscheid|49.9|6.2|de|Manderscheid
+Cozy Escapes|mh|||Zur Turnerwiese 1|54531||1h3|4rr|o
+DJH Vulkaneifel-Jugendherberge Manderscheid|ah|||Mosenbergstraße 17|54531||1gr|4nm|o
+Gästehaus Wilhelmsruh|mh|||Am Wald 8|54531||1j2|4p7|o
+Haus Sonneck|h|||Burgstraße 20|54531||1hd|4qn|o
+Haus Weitblick|h||||||1fb|y2|o
+Heidsmühle|h|3||Mosenbergstraße 22|54531||1fi|4mf|o
+Hotel Zens|h||||||1hl|4pm|o
+Old Dutch Pub|h|||Wittlicher Straße 2|54531||1hg|4ox|o
+Zum Mühlbachtal|ch|||Manderscheiderhof 6|54649||1i3|xi|mo

@@ -1,0 +1,10 @@
+@de_pegau|51.0|12.0|de|Pegau
+Gästehaus "Altes Postamt" Pegau|mh||6|Bahnhofstraße 24|04523||1a6|1vi|o
+Landhotel Eisdorf|h|||Alte Handelsstraße 5|04523||1qi|1l5|o
+Pension Juli & Beere|mh|||Kramergasse 15|04523||1ac|1yi|o
+Pension Krüger|mh|||Hauptstraße 19|04523||1hm|27g|o
+Pension Rasch|mh|||Asternweg 36|04523||1oy|1qw|o
+Seegeler Heil- und Wunderbrunnen|mh|||Am Wunderbrunnen 1|04523||1km|1q5|o
+Starsiedler Eck|mh||||||1on|130|o
+Brachmann GmbH|ap|||Ernst-Thälmann-Straße 9|04523||1qq|1q9|mo
+Gästewohnung Johanna|ap|||Martin-Luther-Platz 17|04523||1a1|1ze|mo

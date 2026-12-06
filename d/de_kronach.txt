@@ -1,0 +1,16 @@
+@de_kronach|50.1|11.1|de|Kronach
+Bio-Ferienhof Heil|mh||||||zw|2g9|o
+Economy Hotels Kronach|h|||Adolf-Kolping-Straße 15|96317||13g|1pr|o
+FeWo Barnickel|mh||||||13z|1q6|o
+Ferienhof Barnickel-Thierauf|mh|||Alte Ludwigsstädter Straße 22|96317||167|1pa|o
+Försterhof|h||||||110|1q0|o
+Gasthof Zum Bischofshof|mh|||Haiger Straße 18|96317||1ci|1jv|o
+Hotel-Gasthof Klosterkeller|h|||Amtsgerichtsstraße 33|96317||13k|1qc|o
+Hotel/Landgasthof Detsch|h||||||1e1|1d6|o
+JUFA Hotel Kronach - Festung Rosenberg|h|||Festung 1|96317||146|1rd|o
+Schullandheim|ah|||Hammermühle 4|96317||10b|1r1|o
+Stadthotel Pfarrhof|h|||Amtsgerichtsstraße 12|96317||13a|1qe|o
+Appartement touristique (nom non renseigné)|ap|||4|96317||xy|1vz|mo
+Ferienhaus an der Strau|ch|||Strauer Torweg 6|96317||133|1qn|mo
+Hôtel (nom non renseigné)|h||||||wh|25y|mo
+Maximilian von Welsch|ch||||||139|1r6|mo

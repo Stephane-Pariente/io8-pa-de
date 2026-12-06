@@ -1,0 +1,11 @@
+@de_badrippoldsauschapbach|48.2|8.1|de|Bad Rippoldsau-Schapbach
+Landpension Am Sommerhang|mh||4||||1wx|1j1|o
+Alban Sonne|h|||Dorfstraße 31|77776||1dh|1he|o
+FeWo Gästehaus Schoch|mh|||Holzwaldstraße 13|77776||1xw|1g1|o
+Gästehaus Herrmann|mh|||Holzwaldstraße 15|77776||1y3|1g6|o
+Hotel Kranz|h|||Reichenbachstraße 2|77776||1r4|1s8|o
+Ochsenwirtshof|h|||Wolfacher Straße 21|77776||1al|1dw|o
+Blockhausferien für Selbstversorger|ch||||||1wv|1hx|mo
+Gästehaus Asbachtal|ch|||Absbachstraße 2|77776||1wa|1hf|mo
+Hanselehof|ap||||||1ag|17c|mo
+Haus Beate|ap||||||1rn|1rk|mo

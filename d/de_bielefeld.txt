@@ -1,0 +1,62 @@
+@de_bielefeld|51.8|8.3|de|Bielefeld
+légère express bielefeld|h||112|Kavalleriestraße 9|33602||1qr|1tz|o
+Bielefelder Berghotel|h||16|Selhausenstraße 12-14|33699||1fi|23w|o
+Altstadt Hotel Bielefeld|h|||Ritterstraße 15|33602||1pr|1ry|o
+B&B Hotel|h|||Detmolder Straße 314|33605||1jy|22r|o
+B&B Hotel|h|||Europa Platz 2|33613||1s8|1sl|o
+Bartsch|h|||Viktoriastraße 54|33602||1pg|1vh|o
+Bella Fino|h|||Cheruskerstraße 35|33647||1g7|1km|o
+Boardinghouse Bielefeld Altstadt|h|||Niedernstraße 5-7|33602||1pe|1sb|o
+Boardinghouse City Home|mh|||Jöllenbecker Straße 36|33613||1s2|1re|o
+Brackweder Hof|h|||Gütersloher Straße 236|33649||1e5|1dh|o
+Brenner-Hotel|h|||Otto-Brenner-Straße 135|33607||1n0|21m|o
+Centro Hotel Ravensberger Hof|h|4||Güsenstraße 4|33602||1pl|1s4|o
+Colourful Hotel|h|||Detmolder Straße 548|33699||1hs|2c8|o
+DJH Jugendherberge Jugendgästehaus Bielefeld|ah|||Hermann-Kleinewächter-Straße 1|33602||1ox|1v2|o
+Das Bunte Haus - ver.di Bildungszentrum|h|||Senner Hellweg 461|33689||179|2gs|o
+Entrada|h|||Walther-Rathenau-Straße 28|33602||1qn|1vm|o
+Gaststätte Oertmann|mh||||||26x|2h9|o
+Haus Neuland|h|||Senner Hellweg 493|33689||15q|2ky|o
+Hotel Diembeck|h|||Steinhagener Straße 45|33649||1aw|15r|o
+Hotel Gasthof Klusmeyer|h|||Altenhagener Straße 43|33719||1sz|2e9|o
+Hotel Kraus|h|||Alter Postweg 60|33719||1rf|2c6|o
+Hotel Lindenhof|h|||Quellenhofweg 133|33617||1j4|1tb|o
+Hotel Schwedenfrieden|h|||Zur Schwedenschanze 75|33619||1t9|114|o
+Hotel Senator|h|||Sonderburger Straße 3|33605||1jo|251|o
+Hotel Wali|h|||August-Bebel-Straße 83|33602||1ql|1uo|o
+Hotel Weitblick|h|||Heidsieker Heide 114|33739||261|1jh|o
+Hotel Wintersmühle|h|||Sender Straße 6|33689||12e|23c|o
+Hubertus Hof|h|||Osningstraße 299|33605||1em|23l|o
+Ibis Styles Bielefeld|h|||Niederwall 31-35|33602||1p3|1t9|o
+Jugendlandheim Greten-Venn|ah|||Schopketalweg 53|33689||12h|2gu|o
+Key Less Boardinghouse|h||||||1i1|2bc|o
+Lila Haus|h|||Senner Hellweg 493|33689||15y|2ld|o
+Local's Stadthotel Bielefeld|h|||Bahnhofstraße 32|33602||1qw|1sc|o
+Légère Hotel|h|||Neumarkt 2|33602||1qp|1to|o
+Motelo Hostel|h|||Detmolder Straße 108|33604||1m3|1v6|o
+Naturfreundehaus Brackwede|ah|||Am Rosenberg 101|33647||1gt|1rw|o
+Naturfreundehaus Teutoburg|ah|||Detmolder Straße 738|33699||1cy|2me|o
+Parkhotel Bielefeld|h|||Herforder Straße 534|33729||206|2c5|o
+Pension Highway Bielefeld|mh|||Paderborner Straße 290|33689||11g|2ba|o
+Pension bei Toni|mh|||Osnabrücker Straße 65|33649||1j9|1hv|o
+Rael Boardinghouse|h|||Engersche Straße 197|33611||20i|1yx|o
+Schiller Pension|h|||Schillerstraße 85|33609||1u5|1z3|o
+Schlichte Hof|h|||Osnabrücker Straße 100|33649||1kc|1gd|o
+Stay-Inn Boardinghouse|h|||Herforder Straße 29|33602||1qv|1t8|o
+Stayery|h|||Herforder Straße 69|33602||1s3|1tr|o
+Steigenberger Hotel Bielefelder Hof|h|||Am Bahnhof 3|33602||1rn|1t1|o
+Sunday Hotel Bielefeld  Johannisberg|h|4||Am Johannisberg 5|33615||1ot|1or|o
+WALDHOTEL Brand´s - Busch|h|||Furtwänglerstraße 52|33604||1kh|1vh|o
+Waldhotel Peter auf'm Berge|h|||Bergstraße 45|33619||1pd|17t|o
+Waldpension Bielefeld|h|||Klippenweg 27|33729||24p|29c|o
+Zweischlingen|mh|||Osnabrücker Straße 200|33649||1m9|1ax|o
+Zzzpace|h||||||1pz|1s6|o
+aappartel boardinghouse city center|h|||Friedrich-Verleger-Straße 1|33602||1q5|1tg|o
+mey Boardinghouse|h|||Hauptstraße 54|33647||1gj|1n8|o
+smartments|h|||Bahnhofstraße 55|33602||1re|1sf|o
+Senneheim|ch||18|Feuerbachweg 14|33659||1bs|1z2|mo
+Chalet (nom non renseigné)|ch||||||12b|289|mo
+Chalet (nom non renseigné)|ch||||||15z|2nn|mo
+Chalet (nom non renseigné)|ch||||||15c|2o6|mo
+Ferienhof Kröger|ap|||Am Petersberg 61|33619||1ut|zw|mo
+Ferienwohnung Erdogan|ap||||||1mg|2i3|mo

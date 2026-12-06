@@ -1,0 +1,5 @@
+@de_edermunde|51.1|9.2|de|Edermünde
+Gasthaus Werner|mh||21|Steinweg 10|34295||v2|1vy|o
+Zur Linde|h||11|Haldorfer Straße 9|34295||un|1vw|o
+Gasthaus Hühne|mh||9|Dissener Straße 1|34295||s8|1rt|o
+Bierstube "Besser Hof"|mh||1|Klappgasse 13|34295||xt|1g2|o

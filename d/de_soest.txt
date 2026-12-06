@@ -1,0 +1,13 @@
+@de_soest|51.4|7.9|de|Soest
+Deck 8|h||77|Werkstraße 8|59494||1df|1lv|o
+Hotel Susato|h||60|Dasselwall 5|59494||1a1|1kt|o
+Villa AusZeit|mh||9||||1bz|1ky|o
+AlmaViva Bed & Breakfast|mh||||||19t|1lg|o
+CityMotel Soest|h|||Altes Stellwerk 9|59494||1cq|1ns|o
+Gästehaus Alter Hellweg|mh||||||1ai|1ib|o
+Hanse Hotel|h|3||Siegmund-Schultze-Weg 100|59494||16o|1ja|o
+Hotel Domhof|h|||Wiesenstraße 18|59494||1ca|1me|o
+Hotel Stadt Soest|h|||Brüderstraße 50|59494||1cv|1ki|o
+Hotel am Wall|h|3||Dasselwall 19|59494||1a7|1kh|o
+Im Wilden Mann|h||||||1c0|1l7|o
+Pilgrimhaus|h|||Jakobistraße 75|59494||1at|1k5|o

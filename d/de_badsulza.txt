@@ -1,0 +1,15 @@
+@de_badsulza|50.9|11.4|de|Bad Sulza
+Hotel an der Therme|h||97|Wunderwaldstraße 2|99518||||o
+Gasthaus Stadt Bad Sulza|mh||4|Ludwig-Wiegand-Straße 11,13|99518||1gi|1qa|o
+DJH Jugendherberge Bad Sulza|ah|||August-Bebel-Straße 27|99518||1fn|1tb|o
+Klosterhof Bergsulza|h|||August-Bebel-Straße 19|99518||1fc|1tb|o
+Pension Schwanenteich|h||||||1gw|1r0|o
+Pension Weichelt|mh||||||1ir|1rp|o
+Traumparadies|h||||||1gv|1r6|o
+Appartement touristique (nom non renseigné)|ap||||||1fp|1rc|mo
+Chalet (nom non renseigné)|ch||||||1jb|1gi|mo
+Feriendorf Slawitsch|ch||||||1ig|1t9|mo
+Ferienwohnung Traxdorf|ap||||||1gx|1qk|mo
+Haus Toskana|ap||||||1fr|1rf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ip|1re|mo
+Vier Napoleonslinden|ap|||Sackberg 65|99518||1j9|1gd|mo

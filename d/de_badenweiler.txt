@@ -1,0 +1,29 @@
+@de_badenweiler|47.6|7.5|de|Badenweiler
+Hotel Schwarzmatt|h|4|38|Akazienstraße 4|79410||1kk|1dq|o
+Hotel Anna|h|4|36|Oberer Kirchweg 2|79410||1kv|1cv|o
+Romantik Hotel zur Sonne|h|3|35|Moltkestraße 4|79410||1jv|1by|o
+Hotel Burgblick|h|3|18|Hebelweg 15|79410||1j2|1a3|o
+Hotel Schlossberg|h|3|17|Schloßbergstraße 3|79410||1kn|1ay|o
+Badenweiler Hof|h||||||1jz|1di|o
+Blauenwald|h|3||Blauenstraße 11|79410||1ji|1bm|o
+Fini-Resort Badenweiler|h|4||Blauenstraße 15|79410||1j9|1bm|o
+Friedrich|mh|||Weilertalstraße 21/2|79410||1lz|1bg|o
+Haus am Brühl|h||||||1ko|1ec|o
+Hotel Behringer’s Traube|h|||Badstraße 16|79410||1kf|1dy|o
+Hotel Garni Neuenfels|h|3||Badstraße 18|79410||1kf|1e3|o
+Hotel Markgräfler Hof|h|||Ernst-Eisenlohr-Straße 7|||1ks|1d5|o
+Hotel Restaurant Luise|h|||Luisenstraße 17|79410||1ke|1cr|o
+Hotel Ritter|h|||Friedrichstraße 2|79410||1jq|1av|o
+Hotel Villa Rosenhof|h|||Wilhelmstraße 4|79410||1k3|1ce|o
+Hotel Yoga Jasmin|h|||Waldweg 4|79410||1jx|1c5|o
+Kellner's Spa|h|4||Hochwaldstraße 7|79410||1jo|1bx|o
+Morgensonne|h||||||1jx|1d0|o
+Parkhotel & Spa Katharina|h|||Römerstraße 2|79410||1ko|1cj|o
+Privathotel Post|h|4||Sofienstraße 1|79410||1jx|1bu|o
+Residenz-Hotel Vogesenblick|h|||Badstraße 29|79410||1kk|1ey|o
+Schlössle|h|||Markgrafenstraße 1|||1io|1b1|o
+Siegle|h|3||Römerstraße 4|79410||1km|1cd|o
+Waldhotel Badenweiler|h|3||Badstraße 42|79410||1kf|1fl|o
+FeWo22|ap||3|Wilhelmstraße 22|79410||1k5|1d7|mo
+Ferienwohnung Zwergenbau|ap|||Blauenstraße 17|79410||1j1|1bg|mo
+Ferienwohnung Zwergenwald|ap|||Luisenstraße 23|79410||1kg|1cy|mo

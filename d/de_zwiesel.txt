@@ -1,0 +1,120 @@
+@de_zwiesel|48.8|9.2|de|Zwiesel
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Bavaria|h|4|54|Lindenweg 9|94227||1v3|uvf|o
+Pension Hochfeld|h||12|Schützenstraße 14|94227||1ld|v26|o
+AngerResidenz, FeWo & Hotel|h|||Am Angerpark 16|94227|||||1
+Danebauer|mh|||Bärnzell 47|94227||1hr|v14|o
+FW Margarete|pe|||Buschweg 24 und 26|94227|||||1
+Familienbauernhof Wenzl|mh|||Bärnzell 18|94227||1ie|v0i|o
+Feriendomicil Leithenwald|mh|||Bärnzell 75a|94227||1hb|v0s|o
+Ferienwohnungen - Pension Bredl|mh|||Karl-Dörfler-Weg 27|94227||1ur|utp|o
+GlasHotel|h|||Hochstr. 45|94227|||||1
+GlasHotel Zwiesel|h|3||Hochstraße 45|94227||1p7|v4t|o
+Gästehaus Augustiner|ah|||Augustinerstraße 10|||1om|v4s|o
+Gästehaus Kissinger|mh|||Anton-Pech-Straße 24|||1nj|v78|o
+Gästehaus Linzmeier|mh||||||1ng|v7k|o
+Gästehaus Rosengarten|mh||||||1tu|vau|o
+Gästehaus Steininger|pe|||Anton-Pech-Str. 19|94227||1ng|v6p||1
+Haus Bettina|mh|||Brücklhöhe 24|94227||1u9|ux6|o
+Haus Hildegard|mh||||||1ml|v03|o
+Haus Isabella|mh||||||1l6|v08|o
+Haus Lüssenberg|mh||||||1pv|v2h|o
+Haus Margarete|mh|||Buschweg 26|94227||1kx|v01|o
+Hotel Gasthof Posthalter|h|||Stadtplatz 22 - 24|94227||1nb|v3t||1
+Hotel Kapfhammer|h|||Holzweberstraße 6 -10|94227||1p3|v2s||1
+Hotel Magdalenenhof GbR|h|||Ahornweg 17|94227|||||1
+Hotel Sonnenhof|h|3||Ahornweg 10|94227||1pn|v0d|o
+Hotel Zur Waldbahn|h|||Bahnhofsplatz 2|94227||1p9|v2q||1
+JGH Zwiesel|ah||||||1nq|v6x|o
+Landal Arber|pe|||Waldesruhweg 34|94227|||||1
+Landhotel Magdalenenhof|h|3||Ahornweg 17|94227||1pi|v0a|o
+Paulihof|mh|||Bärnzell 13|94227||1ih|v0q|o
+Pension "Zur Alten Schmiede"|pe|||Dorfplatz 21|94227||1up|uvt||1
+Pension Einsiedelei|mh|||Hochfeldstraße 8|94227||1lw|v2b|o
+Pension Erna|pe|||Franz-Betz-Str. 21|94227|||||1
+Pension Haus Inge|pe|||Buschweg 34|94227||1kj|v00||1
+Pension Heidi|mh|||Stormbergerstraße 44|94227||1vs|uwg|o
+Pension Heidi|mh|||Röckkellerstraße 34|94227||1pv|v0r|o
+Pension Landhaus Hochfeld|pe|||Schützenstr. 14|94227|||||1
+Pension Leithenwald|pe|||Bärnzell 28|94227||1i6|v0o||1
+Pension Papke|mh|||Dorfplatz 6|94227||1ut|uvw|o
+Pension Sonnleit'n|mh|||Büchelweg 8|94227||1si|v0g|o
+Pension Sonnleitn - Ihr Urlaub mit Hund|pe|||Büchelweg 8|94227|||||1
+Pension Wittmann|mh||||||1ox|v5w|o
+Robenstein Hotel & Spa|h||||||1vr|uw7|o
+Sonneneck|mh||||||1q4|v56|o
+Sporthotel Ahornhof|h|3||Lehen 35a|||1wb|vcu|o
+Süsshof|mh|||Bärnzell 33|94227||1i3|v0v|o
+Testhaus Reif|h|||Alfons-Maria-Daiminger Str. 9|94227|||||1
+Waldferienhof Almer|mh|||Bärnzell 51|94227||1ho|v10|o
+Lindenhaus|ap||5|Bärnzell 7|94227||1il|v0r|mo
+AWO Arber-Feriendorf Zwiesel|ap|||Karl-Herold-Str. 9|94227||||m|1
+AWO-Feriendorf|ch|||Karl-Herold-Straße 7|||1qc|v0g|mo
+Almerhof - Waldferienhof Almer|ap|||Bärnzell 51|94227||||m|1
+AngerResidenz|ap|4||Am Angerpark 16|94227||1mp|v1k|mo
+Apartment Heidelbeere|ap|||Ahornweg 2-4|94227||||m|1
+Apartmán Sisi S269|ap|||Ahornweg 2-4|94227||||m|1
+Arber Lofts in Zwiesel|ap|||Schmelzerweg 5|94227||||m|1
+Bauernhof Bauer|ap|||Griesbach 5|94227||||m|1
+Bauernhof König|ap|||Bärnzell 12a|94227||1if|v0g|m|1
+Bauernhof Mich l|ap|||Tröpplkellerweg 6|94227||||m|1
+Bauernhof Pauli|ap|||Bärnzell 13|94227||||m|1
+Bauernhof Süßhof|ap|||Bärnzell 33|94227||||m|1
+Campingplatz Tröpplkeller|cp|||Tröpplkeller 48|94227||||m|1
+Chalet (nom non renseigné)|ch|||Bärnzell 18 b|94227||1ia|v05|mo
+Chalet (nom non renseigné)|ch|||Lindenweg 11|||1qv|v0p|mo
+Chalet (nom non renseigné)|ch||||||1qw|uzy|mo
+FH Kramheller|ap|||Dorfstr. 56|94227||||m|1
+FW Beim Schindelmacher|ap|||Am Sonnenhügel 16|94227||||m|1
+FW Bredl|ap|||Karl-Dörfler-Weg 23|94227||||m|1
+FW Ferienhof Mühl|ap|||Griesbach 14|94227||||m|1
+FW Fuchs|ap|||Prof.-Mauder-Str. 11|94227||||m|1
+FW Hannes|ap|||Frauenauerstr. 47|94227||||m|1
+FW Haus Anton|ap|||Ferdinandshöhe 6|94227||||m|1
+FW Haus Isabella|ap|||Buschweg 8|94227||||m|1
+FW Hildegard|ap|||Alte-Langdorferstr. 14|94227||||m|1
+FW Huber|ap|||Badstr. 3|94227||||m|1
+FW Körner|ap|||Schadenfrohstraße 9|94227||||m|1
+FW Lüsselfeld|ap|||Leithenwaldstr. 7|94227||||m|1
+FW Scheifele|ap|||Augustinerstr. 4|94227||||m|1
+FW Sofia|ap|||Brücklhöhe 37|94227||||m|1
+FW Theresia Rankl|ap|||Hindenburgstr. 51|94227||||m|1
+FW Theresienthal|ap|||Kuglerweg 15|94227||||m|1
+FW Villa Sonnenhügel|ap|||Am Sonnenhügel 20|94227||||m|1
+FW Winterer|ap|||Zwieselberg 68|94227||||m|1
+FW Zauberblick|ap|||Degenbergerstr.19a|94227||||m|1
+FW im Herzen von Zwiesel|ap|||Gebäudeplatz 4|94227||||m|1
+FW im Wernerhäusl|ap|||Alter Lindberger Weg 78|94227||||m|1
+Familienhof Kroner|ap|||Zwieselberg 92|94227||||m|1
+Feriendomizil Leithenwald|ch|||Bärnzell 77 a|94227||1h9|v0x|mo
+Ferienhaus Florian|ap|||Weideweg 1|94227||||m|1
+Ferienhof Hackl|ap|||Griesbach 6|94227||||m|1
+Ferienpark Arber|ch||||||1qv|v08|mo
+Ferienwohnung Arber - Zwiesel|ap|||Bergstr. 17|94227||||m|1
+Ferienwohnung Bauer|ap||||||1i1|162|mo
+Ferienwohnung Bule|ap|||Ahornweg 2|94227||||m|1
+Ferienwohnung Hoizwurm|ap|||Brücklhöhe 12|94227||||m|1
+Ferienwohnung Kollmaier|ap|||Lichtenthal 24|94227||||m|1
+Ferienwohnung Mantel|ap|||Röckkellerstr. 31/App 10|94227||||m|1
+Ferienwohnung Pauli|ap|||Griesbach 29|94227||1ib|14z|m|1
+Ferienwohnung Traum am Berg|ap|||Karl-Dörfler-Weg 20|94227||||m|1
+Ferienwohnung Utz|ap|||Franz-Betz-Str. 76|94227||||m|1
+Ferienwohnung am Arberzentrum|ap|||Lusenweg 2|94227||||m|1
+Ferienwohnungen Haus Doris|ap|||Röckkellerstr. 7|94227||||m|1
+Ferienwohnungen Keilhofer|ap||||||1mv|v6s|mo
+Ferienwohnungen Leithenwald|ap|||Bärnzell 77|94227||||m|1
+Ferienwohnungen Woidzauber|ap|||Lindberger Straße 17|94227||||m|1
+Fewo Christa|ap|||Schachtenstr. 7|94227||||m|1
+Gästehaus Brunner|ap|||Prälat-Neun-Str. 23|94227||||m|1
+Haus Farbenklang|ap|||Rachelstr. 37|94227||||m|1
+Haus Fritz|x|||Hüttenweg 2|94227||||m|1
+Haus Hollerbusch|ap|||Dorfplatz 13|94227||||m|1
+Haus Lohwald|ch||||||1wq|vcy|mo
+Landhaus Almer|ap|||Dorfstr. 3a|94427||1s8|v1f|m|1
+Landhaus Killinger|ap|||Zwieselberg 90|94227||||m|1
+Landhaus Melch|ap|||Kasimir-Brandt-Str. 28|94227||||m|1
+Naturfreundehaus Am Rotkot|ch|||Rotkotstraße 16|94227||1ug|v4k|mo
+Rabenstein Suiten|ap|||Stormbergerstr. 22,24|94227||||m|1
+Sternsteinhof|ap||||||1os|v17|mo
+Wenzlhof|ap|||Bärnzell 18|94227||||m|1
+Zwiesel Grenzlandfestplatz|cp|||Baumsteftenlenzstraße|94227||||m|1

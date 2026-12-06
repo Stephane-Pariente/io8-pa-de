@@ -1,0 +1,8 @@
+@de_schnaittenbach|49.4|11.8|de|Schnaittenbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel-Gasthof Haas|h|||Hauptstraße 20|92253||152|1kd|o
+Campingplatz "Am Naturerlebnisbad"|cp|||Badstr. 13|92253||177|1l5|m|1
+Ferienwohnung Lindner|ap|||Dr.-Georg-Stauber-Straße 19|92253||13w|1fj|mo
+Ferienwohnungen Josef Strobl|ap|||Jahnstraße 14|92253||||m|1
+Gutsverwaltung Holzhammer|ch|||Schloßstraße 10|92253||14y|208|mo
+Quinys Ferienwohnung|ap|||Haidhof 15|92253||15d|1fo|mo

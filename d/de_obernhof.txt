@@ -1,0 +1,5 @@
+@de_obernhof|50.2|7.7|de|Obernhof
+Haus Fumiko|mh|||Seellbacher Straße 3|56379||vy|168|o
+Hotel am Goetheberg|h|||Hauptstraße 18|56379||wi|16a|o
+Ferienwohnung "Klose"|ap||||||wj|16r|mo
+Weinschänke in der Borngass|ap|||Borngasse 5a|56379||wp|16b|mo

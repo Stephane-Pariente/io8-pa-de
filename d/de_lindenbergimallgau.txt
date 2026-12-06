@@ -1,0 +1,13 @@
+@de_lindenbergimallgau|47.4|9.7|de|Lindenberg im Allgäu
+Alpengasthof Bavaria|h||||||1l4|1nb|o
+Alpina|h||||||1jw|1ji|o
+Bayrischer Hof|h||||||1ji|1f1|o
+Fink|mh||||||1l9|1nb|o
+Gasthof Hirsch|mh||||||1rr|1kc|o
+Goldener Adler|h|||Goßholz 11|88161||1nn|1l9|o
+Landgut Lindenhof|mh||||||1jb|1hr|o
+Lindenberger Hof|h|||Hauptstraße 50|88161||1kf|1ge|o
+Pension Alpenblick|h||||||1k0|1jq|o
+Waldsee Hotel|h|||Austraße 41|88161||1kd|1bu|o
+Barrierefreie Ferienwohnung Allgäuwinkel - Bodensee|ap||1||||1lg|1ni|mo
+Ferienhof Fink|ap||||||1mu|1rz|mo

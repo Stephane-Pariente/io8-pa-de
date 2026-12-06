@@ -1,0 +1,5 @@
+@de_hardegsen|51.5|9.6|de|Hardegsen
+Hotel und Restaurant Illemann|h|||Lange Straße 32/34|37181||15s|1rg|o
+Ringhotel Altes Forsthaus|h|||Goseplack 8|37181||133|1ae|o
+Sleep & Eat|h|||Lange Straße 21|37181||15r|1rn|o
+Gruppenhaus Göttinger Land|ch|||An der Berghecke 2|37181||wh|1ln|mo

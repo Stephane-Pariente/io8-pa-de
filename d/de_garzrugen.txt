@@ -1,0 +1,7 @@
+@de_garzrugen|54.1|13.2|de|Garz/Rügen
+Am Wiesengrund|h||||||1my|16l|o
+Pension Forsthaus Garz|mh|||1|18574||1pz|vn|o
+Apartments Zicker 3b|ap|||Zicker 3b|18574||16j|1gp|mo
+Das Blaue Haus|ch||||||1p6|tx|mo
+Haus am Schwanenteich|ap|||Maltzien 31|18574||13p|17q|mo
+Landhaus Maltzien|ap|||Maltzien 29|18574||13t|17t|mo

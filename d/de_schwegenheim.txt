@@ -1,0 +1,3 @@
+@de_schwegenheim|49.1|8.2|de|Schwegenheim
+Schwegenheimer Hof|h|3||Hauptstraße 27|67365||1bg|10x|o
+Ferienhaus "Alte Heimat"|ch|||Kirchstraße 24a|67365||1ar|xt|mo

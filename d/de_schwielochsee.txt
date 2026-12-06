@@ -1,0 +1,22 @@
+@de_schwielochsee|51.8|14.0|de|Schwielochsee
+Alte Schmiede|mh||||||1oe|13y|o
+Alte Schule|ah|||Dorfstraße 30|15913||1pk|1i2|o
+Jo's Ferienhof Gohlen|mh||||||1oz|136|o
+Kuschelnest|mh||||||1ow|1ct|o
+Pension "Zur Linde"|mh|||Hauptstraße 1a|15913||1t3|1ot|o
+Pension Mochow|mh|||Mochower Dorfstraße 18|15913||1d4|1gk|o
+Pension Rademacher|mh||||||1uz|1ec|o
+Schumann|mh||||||19p|1w9|o
+See-Idyll|mh|||Lamsfelder Dorfstraße 34a|15913||1ea|1oj|o
+Staude|mh||||||1ox|1c6|o
+Vorwachs|mh||||||1ou|1c2|o
+Bungalow Lange|ch|||Am See 173|15913||1qe|1dl|mo
+Bungalow am Schwielochsee|ch|||Am Bahnhof 47 A|15913||1ng|1eb|mo
+Ferienhaus Familie Schade|ch|||Bergsiedlung 52|15913||1rf|1iz|mo
+Ferienhaus Jelowik|ap|||Guhlener Straße 27|15913||1ow|1cd|mo
+Ferienhaus Schwarz|ap||||||1mn|1ea|mo
+Ferienwohnung am Bloschk|ap|||Mochower Dorfstraße 23|15913||1d6|1g1|mo
+Landhaus am Schwielochsee|ch|||Hauptstraße 1b|15913||1sy|1ok|mo
+Lanto|ch|||Am See 47|||1p1|1df|mo
+Monis Gästehaus am Schwielochsee|ap|||Dorfstraße 11E|15913||1qv|1i7|mo
+Zollhaus am Schwielochsee|ch|||Am Bahnhof 36|15913||1ns|1ey|mo

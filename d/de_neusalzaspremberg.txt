@@ -1,0 +1,3 @@
+@de_neusalzaspremberg|50.9|14.4|de|Neusalza-Spremberg
+Jüttelbergblick|ap||3|Bergstraße 20|02742||10f|10h|mo
+Marktquartier 5|ap||3|Niedermarkt 5|02742||128|10u|mo

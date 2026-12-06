@@ -1,0 +1,9 @@
+@de_neresheim|48.6|10.1|de|Neresheim
+Zur Kanne|h|3|48|Brühlstraße 2|73450||1da|1xs|o
+Hotel Krone|h||33|Hauptstraße 13|73450||16i|1te|o
+Pension Weber|mh||4|Ebnater Weg 2/2|73450||1i5|181|o
+Gästehaus Erika|mh||||||16g|1tw|o
+Gästehaus Mahler|mh|||Hohlenbergstraße 1|73450||1i1|19c|o
+Härtsfeldhof|ah|||Am Kirchplatz 1|73450||1hv|19s|o
+Ochsen|h||||||1hw|19d|o
+Flugplatzgaststätte|ch||||||1dr|1bg|mo

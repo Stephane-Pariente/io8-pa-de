@@ -1,0 +1,3 @@
+@de_fredenleine|51.8|9.7|de|Freden (Leine)
+Hotel Steinhoff|h|||Mitteldorf 1|31084||zl|1gn|o
+Ferienwohnung Lamspringe|ap|||Glashüttenweg 4|31084||zz|1zo|mo

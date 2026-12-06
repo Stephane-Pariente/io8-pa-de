@@ -1,0 +1,64 @@
+@de_hohnstein|50.8|13.9|de|Hohnstein
+Pension & Gasthaus Polenztal|mh||27|Polenztal 2|01848||1dy|1ki|o
+Haus 5|mh||16||||1dw|1lx|o
+Pension Kunert|mh||12|Zum Amselgrund 10|01848||1fl|1cp|o
+Gasthof & Pension Almenhof|mh||11|Am Sportplatz 4|01848||1a5|2cf|o
+Gaststätte & Pension "Hocksteinschänke"|mh||11|Am Hockstein 1|01848||1f9|1h5|o
+Gasthof & Pension Bockmühle|mh||9|Im Polenztal 2|01848||1o9|1qz|o
+Gasthof & Pension Zum Erbgericht|mh||8|Dorfstraße 20|01848||194|2do|o
+Pension & Gaststätte Waitzdorfer Schänke|mh||8|Zum Dorfgrund 1|01848||177|1u8|o
+Meschkes Gasthaus & Pension|mh||6|Sebnitzer Straße 1|01848||1dy|1ok|o
+Landgasthaus zum Schwarzbachtal|mh||4|Niederdorfstraße 3|01848||1bk|25r|o
+Café & Pension Hänsel|mh||2|Hauptstraße 47|01848||1g9|1zv|o
+Brand-Baude|mh|||Brandstraße 20|01848||17c|1qv|o
+Einkehr zur Rennstrecke|mh|||Brückenstraße 10|01848||1iw|1cu|o
+Ferienzimmer im Haus Lesche|mh|||Bockmühlenstraße 14|01848||1ko|1ux|o
+Gaststube & Pension Russigmühle|mh|||Polenztal 4|01848||1h1|1l3|o
+Herberge Rathewalde|mh|||Basteiweg 7|01848||1dy|1bp|o
+Hotel & Restaurant Weißer Hirsch|h|3||Obere Straße 1|01848||1e5|1mc|o
+Hotel Zur Aussicht|h|3||Am Bergborn 7|01848||1eh|1mt|o
+Parkhotel Steiger Hohnstein|h|||Waldstraße 26|01848||1ci|1n4|o
+Waldhaus|mh|||Basteiweg 13|01848||1d9|1b3|o
+Wauer Ferienscheune|mh|||Am Sportplatz 6|01848||1a3|2ca|o
+Ferienwohnung Thunig|ap||3|Zum Amselgrund 35|01848||1ev|1d5|mo
+Mays Landidylle|ap||3|Hutbergweg 40|01848||180|2b5|mo
+Cosis Ferienwohnung|ap|||Markt 2|01848||1e1|1m7|mo
+Ferienhaus Goßdorf|ch|||Hohlweg 6|01848||16f|223|mo
+Ferienhaus Henke|ch|||Oberdorfstraße 29|01848||1cx|221|mo
+Ferienhaus Ilse|ch|||Mühlweg 1|01848||1bn|25a|mo
+Ferienhaus Leana|ch|||Oberdorfstraße 38|01848||1d2|21n|mo
+Ferienhaus Pallme|ch|||Niederdorfstraße 11|01848||1bo|25g|mo
+Ferienhaus Schmidt|ch|||An der Glasstraße 5|01848||1c5|24f|mo
+Ferienhaus Stern|ap|||Teichgasse 2|01848||1dt|1n7|mo
+Ferienhaus Waitzdorfer Zinne|ch|||Zum Dorfgrund 24|01848||17c|1ua|mo
+Ferienhaus am Schwarzbachtal|ch|||Mühlweg 3|01848||1bk|25a|mo
+Ferienhaus im Sebnitztal|ch|||Sebnitztalstraße 6|01848||13g|227|mo
+Ferienwohnung "Zum Rundblick"|ap|||Zum Rundblick 8a|01848||1g8|1cw|mo
+Ferienwohnung Am Gnaucks Hutberg|ap|||Grundweg 8|01848||183|2eg|mo
+Ferienwohnung Bussmann|ap|||Bergstraße 21|01848||173|224|mo
+Ferienwohnung Fischer|ap|||Bergstraße 35|01848||16c|22g|mo
+Ferienwohnung Friebel|ap|||Zum Amselgrund 24|01848||1f1|1cp|mo
+Ferienwohnung Hausdorf|ap|||Butterlecke 8|01848||15z|232|mo
+Ferienwohnung Magdalena|ap|||Rundling 26|01848||1i7|1gf|mo
+Ferienwohnung Müllerslust und Wanderers Ruhe|ch|||Am Grünbach 5|01848||1dw|1bt|mo
+Ferienwohnung Rasche|ap|||Niederdorfstraße 9|01848||1bj|25i|mo
+Ferienwohnung Rittergut Zeschnig|ap|||Rundling 22|01848||1hl|1gd|mo
+Ferienwohnung Schubert|ap|||Zum Amselgrund 20|01848||1f3|1cp|mo
+Ferienwohnung Waitzdorf|ap|||Zum Dorfgrund 13|01848||17m|1tg|mo
+Ferienwohnungen Felsenblick|ap|||Querweg 10|01848||1e1|1ca|mo
+Ferienwohnungen Kunert|ap|||Zum Amselgrund 10|01848||1fk|1cr|mo
+Ferienwohnungen May|ap|||Dorfstraße 7|01848||19t|2da|mo
+Ferienwohnungen Schwerg|ap|||Zum Amselgrund 43|01848||1ep|1d3|mo
+Ferienwohnungen Thomas|ap|||Hauptstraße 94|01848||1gm|1zc|mo
+Ferienwohnungen im Gesundheitshaus|ap|||Rathausstraße 6|01848||1e2|1mm|mo
+Ferienwohung Thieme|ap|||Neustädter Straße 29|01848||1ik|1uy|mo
+Grundmühle|ch|||Schandauer Straße 24|01848||1b5|1ul|mo
+Gästezimmer Pavlicek|ap||||||1ec|1ly|mo
+Haus auf dem Neudorf|ap|||Neudorfstraße 15|01848||183|2f6|mo
+Hofmann|ch|||Bärengarten 4|01848||1e0|1ml|mo
+Jägerklause|ch||||||1dy|1bs|mo
+Landhaus Sorgenfrei|ap||||||1gd|1zd|mo
+Landhaus Sorgenfrei|ch|||Hauptstraße 45|01848||1g7|201|mo
+Rucksackquartier Kuhstall|ch||||||1dw|1bs|mo
+Sägestube|ap|||Am Grünbach 5|01848||1dz|1bt|mo
+Weixdorfer Hütte|ch|||Dresdner Straße 18|01848||1eg|1lp|mo

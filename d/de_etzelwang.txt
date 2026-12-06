@@ -1,0 +1,7 @@
+@de_etzelwang|49.4|11.4|de|Etzelwang
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus Goldene Krone|mh|||Dorfstraße 18|92268||13t|1hx|o
+Gasthof Zum Neutrasfelsen|pe|||Neutras 5|92268||11v|14t||1
+Gästehaus Erika|mh|||Hauptstraße 26|92268||zb|1fa|o
+Landgasthof Peterhof|pe|||Lehendorf 20|92268||xw|1bf||1
+Stöckleinshütte - Das blaue Haus im Wald|ap||||92268||||m|1

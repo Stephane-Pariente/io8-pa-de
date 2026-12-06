@@ -1,0 +1,19 @@
+@de_gohrenlebbin|53.3|12.3|de|Göhren-Lebbin
+BEECH Resort Fleesensee|h|||Am Kalkberg 1|17213||1cf|1n6|o
+Golfclub Fleesenseen|h||||||1cq|1hz|o
+Pension Roez|mh||||||16u|1ow|o
+Residenz Fleesensee|h|||Teichgasse 2|17213||1dv|1m7|o
+Robinson Club Fleesensee|h|||Penkower Straße 2|17213||1d7|1lr|o
+Schlosshotel Fleesensee|h|||Schlossstraße 1|17213||1dm|1na|o
+Seehotel Fleesensee|h|4||Seeblick 30|17213||1h6|1f8|o
+Zur Schmiede|h|||Malchower Straße 6a|17213||16n|1ot|o
+Chalet (nom non renseigné)|ch||||||1c1|1l7|mo
+Ferienhaus "Juliane"|ch|||Zur Seetreppe 21|17213||1gs|1eh|mo
+Ferienhaus "Reinisch"|ch|||Seerosenweg 3|17213||1gs|1f3|mo
+Ferienhaus "Roland"|ch|||Zur Seetreppe 23|17213||1gs|1ed|mo
+Ferienhaus Residenz am See|ch|||Strandblick 10|17213||1hf|1ht|mo
+Foresta|ch|||An der Pferdekoppel 3|17213||1dq|1p4|mo
+Gutshaus Laschendorf|ap||||||1e6|19w|mo
+Haus Seerose|ch|||Seerosenweg 17|17213||1gx|1ex|mo
+The Golfer's Blue|ch|||Seerosenweg 13|17213||1gv|1ez|mo
+Villa Casa de Jolie|ch||||||1h8|1hf|mo

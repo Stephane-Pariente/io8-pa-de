@@ -1,0 +1,4 @@
+@de_forst|49.0|8.4|de|Forst
+Seehotel Forst|h||22|Gottlieb-Daimler-Straße 6|76694||16y|1d4|o
+Pension CORONA|h|||Bruchsaler Straße 35|||15p|1ft|o
+Serways Hotel Bruchsal West|h||||||195|1aj|o

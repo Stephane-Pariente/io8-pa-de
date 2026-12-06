@@ -1,0 +1,11 @@
+@de_hirschberganderbergstrae|49.3|8.4|de|Hirschberg an der Bergstraße
+Roatel Hirschberg an der Bergstraße|mo||4|Goldbeckstraße 1|69493||1lq|1tz|o
+Die Fässer|h|||Lobdengaustraße 1|69493||1mp|1z0|o
+Gasthof Goldener Hirsch|mh||||||1jo|20v|o
+Hotel Gramlich|h||||||1k6|1kn|o
+Hotel Hirschberg|h|||Goethestraße 2|69493||1ia|1zf|o
+Hotel Krone|h|3||Landstraße 9-11|69493||1mu|1z2|o
+Kali Mera|h||||||1l1|1iw|o
+Roatel Hirschberg an der Bergstraße (A5)|mo|||Goldbeckstraße 1|69493||1lq|1tz|o
+Zur Bergstraße|h|||Bahnhofstraße 45|69493||1j2|1zi|o
+Hôtel (nom non renseigné)|h|4||Brandenburger Straße 30|69493||1i3|1yz|mo

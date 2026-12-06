@@ -1,0 +1,17 @@
+@de_siegsdorf|47.6|12.5|de|Siegsdorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension Bresina|mh||3|Gehstraße 8|83313||1ol|15k|o
+Alte Post|h|||Traunsteiner Straße 5 - 7|83313||1po|138|o
+Bauernhof Pension Hashof und Gästehaus|mh|||Haslachweg 2|83313||1ua|128|o
+Ferien- und Bildungszentrum Siegsdorf|ah|||Gerhartsreiter Straße 14|83313||1mf|17b|o
+Forellenhof|h|||Salinenweg 4|83313||1ja|12p|o
+Franz Obermayer|mh|||Dorfstraße 51|83313||1it|12t|o
+Haus Bergblick|mh|||Sparzer Weg 17|83313||1pr|15f|o
+Heutauer Hof|ah||||||1o7|1e7|o
+Hotel Garni Edelweiss|h||||||1pz|14v|o
+Hotel Garni Edelweiß|h|||Hauptstraße 21|83313|||||1
+Kloster-Gasthof Maria-Eck|h|||Maria-Eck-Straße 3|83313||1hx|x2|o
+Landhaus am Scharam|h|||Dr.-Liegl-Straße 33|83313||1mr|10o|o
+TS Hotel Siegsdorf|mo|||Breslauer Straße 9|83313||1ri|11l|o
+Betinas Apartment|ap||||||1mb|16l|mo
+Hochgallinger Hof|ap|||1|83313||1nf|10n|mo

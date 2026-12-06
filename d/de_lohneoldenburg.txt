@@ -1,0 +1,5 @@
+@de_lohneoldenburg|52.5|8.1|de|Lohne (Oldenburg)
+Sohnemanns - Hotel & Restaurant|h||11|Steinfelder Straße 7|49393||16h|13r|o
+Hotel-Restaurant Hopener Wald|h|||Burgweg 16|49393||17d|122|o
+Lohne Business Hotel|h||||||193|zu|o
+Stratmanns Hotel|h|3||Brandstraße 94|49393||1bi|wy|o

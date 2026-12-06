@@ -1,0 +1,110 @@
+@de_todtnau|47.6|7.8|de|Todtnau
+Berggasthof Stübenwasen|h||10|Stübenwasen 1|79674||24n|16z|o
+Genossenschaftliches Dorfgasthaus das Rößle|h||7|Im Dürracker 3|79674||1ki|13j|o
+Adler|h||||||1zy|wt|o
+BIO-Frühstückspension Günter|mh|||Schauinslandstraße 18|79674||1zs|wz|o
+Bella Italia|mh|||Feldbergstraße 2|79674||1s1|14v|o
+Berggasthaus Gisiboden-Alm|mh|||Gisibodenstraße 1|79674||1oo|1em|o
+Bergseele Privat- & Retreathotel Schwarzwald|h|||Hornweg 21|79674||1xt|125|o
+Gasthaus Feldberg|h|||Schönauer Straße 5|79674||1rm|14t|o
+Gasthaus Lamm|mh|||Hauptstraße 5|79674||1p0|131|o
+Gasthaus Waldeck|h|3||Poche 6|79674||1sl|18q|o
+Glöcklehof|mh|||Martin-Heidegger-Weg 16|79674||205|15u|o
+Gästehaus Silberdistel|mh|||Paßstraße 33/1|79674||1vx|1dj|o
+Gästehaus Steiert|mh|||Sonnhalde 45|79674||1t6|12l|o
+Haupthaus|mh|||Hanna-Brauweiler-Straße 30|79674||1rv|10q|o
+Haus Mühl|mh|||Hohfelsstraße 14|79674||1z0|w5|o
+Herrihof|h|||Kurhausstraße 21|79674||1y3|133|o
+Hirschen|mh|||Wachtstraße 6|79674||1g4|19n|o
+Hirschen|h|||Kapellenstraße 1|79674||1vh|1cn|o
+Hotel - Pension Enzian|h|3||Ennerbachstraße 1|79674||1xt|14j|o
+Hotel Arnika|h|||Hornweg 26|79674||1xy|124|o
+Hotel Engel|h|4||Kurhausstraße 3|79674||1xl|12t|o
+Jugendherberge Fleinerhaus Todtnauberg|ah|||Radschertstraße 12|79674||1zx|13d|o
+Landgasthaus Kurz|h|||Paßstraße 38|79674||1uy|1cf|o
+Lawine - Hotel Restaurant|h|||7|79674||1y8|1ik|o
+Oase Revitalis|h|||Kurhausstraße 23|79674||1y8|13v|o
+Silberberg Appartements|mh|||Paßstraße 30|79674||1ut|1cg|o
+Sonnenhof|h|||Hochkopfstraße 1|79674||1fi|1a9|o
+Sternen|h|||Kurhausstraße 1|79674||1xh|12r|o
+Vitalhotel Grüner Baum|h|3||Schauinslandstraße 3|79674||1zd|wi|o
+Waldhotel Auerhahn "Hochkopfhaus"|h|||Hochkopf 1|79674||196|1ct|o
+Waldhotel am Notschreipass|h|4||Notschrei Passhöhe 2|79674||24p|uo|o
+Haus Besamia|ap||3|Radschertstraße 23|79674||1yr|13h|mo
+Haus Malea|ap||3|Buchenweg 5|79674||1ye|13n|mo
+Ferienwohnung Claudia|ap||2|Ennerbachstraße 7|79674||1xq|14m|mo
+Berghof Almzeit|ap|||Rüttestraße 21|79674||1zx|15w|mo
+Büretenhof|ap|||Büreten 1|79674||1yx|13m|mo
+Chalet (nom non renseigné)|ch||||||1y6|139|mo
+Erlenhof|ap|||Rüttestraße 16|79674||1yc|155|mo
+Ferienwohnung Chalet Fiz|ap|||Hasbachstraße 4|79674||1vy|y5|mo
+Ferienwohnung Silberdistel|ap|||Paßstraße 33|79674||1vv|1dg|mo
+Haus 1|ch||||||1rw|10l|mo
+Haus 10|ch||||||1s0|10e|mo
+Haus 11|ch||||||1rz|10g|mo
+Haus 12|ch||||||1ry|10g|mo
+Haus 13|ch||||||1rx|10g|mo
+Haus 14|ch||||||1rw|10h|mo
+Haus 15|ch||||||1rv|10j|mo
+Haus 16|ch||||||1rv|10i|mo
+Haus 17|ch||||||1rt|10j|mo
+Haus 19|ch||||||1rs|10g|mo
+Haus 2|ch||||||1rx|10l|mo
+Haus 20|ch||||||1rs|10f|mo
+Haus 21|ch||||||1rs|10b|mo
+Haus 22|ch||||||1rs|10b|mo
+Haus 23|ch||||||1rt|10d|mo
+Haus 24|ch||||||1ru|10d|mo
+Haus 25|ch||||||1rv|10e|mo
+Haus 26|ch||||||1rw|10e|mo
+Haus 27|ch||||||1rx|10d|mo
+Haus 28|ch||||||1ry|10d|mo
+Haus 29|ch||||||1rz|10b|mo
+Haus 3|ch||||||1ry|10k|mo
+Haus 30|ch||||||1rz|10a|mo
+Haus 31|ch||||||1s0|109|mo
+Haus 32|ch||||||1s1|109|mo
+Haus 33|ch||||||1s2|108|mo
+Haus 34|ch||||||1s2|107|mo
+Haus 35|ch||||||1s3|105|mo
+Haus 36|ch||||||1s4|105|mo
+Haus 37|ch||||||1rw|109|mo
+Haus 38|ch||||||1rv|109|mo
+Haus 39|ch||||||1ru|108|mo
+Haus 4|ch||||||1ry|10j|mo
+Haus 40|ch||||||1rt|107|mo
+Haus 41|ch||||||1rs|105|mo
+Haus 42|ch||||||1rs|105|mo
+Haus 43|ch||||||1ru|106|mo
+Haus 44|ch||||||1rv|107|mo
+Haus 45|ch||||||1rx|105|mo
+Haus 46|ch||||||1ry|105|mo
+Haus 47|ch||||||1ry|103|mo
+Haus 48|ch||||||1rz|103|mo
+Haus 49|ch||||||1s0|zx|mo
+Haus 5|ch||||||1rz|10i|mo
+Haus 50|ch||||||1s0|zy|mo
+Haus 51|ch||||||1s0|100|mo
+Haus 52|ch||||||1rz|101|mo
+Haus 53|ch||||||1ry|102|mo
+Haus 54|ch||||||1ry|102|mo
+Haus 55|ch||||||1rw|103|mo
+Haus 56|ch||||||1rw|103|mo
+Haus 57|ch||||||1rv|101|mo
+Haus 58|ch||||||1rw|101|mo
+Haus 59|ch||||||1rx|100|mo
+Haus 6|ch||||||1rz|10i|mo
+Haus 60|ch||||||1rx|100|mo
+Haus 61|ch||||||1rz|zw|mo
+Haus 62|ch||||||1rz|zv|mo
+Haus 63|ch||||||1s0|zu|mo
+Haus 64|ch||||||1s0|zt|mo
+Haus 7|ch||||||1s1|10b|mo
+Haus 8|ch||||||1s1|10b|mo
+Haus 9|ch||||||1s0|10d|mo
+Haus Andrea|ch|||Hasbach 4|79674||1u4|z9|mo
+Haus Bergblick|ch|||Hasbach 10|79674||1tv|yw|mo
+Haus Petra|ap|||Silberbergstraße 13|79674||1tq|1c9|mo
+Haus am Buchenweg|ap||||||1yd|13j|mo
+Schwarzwald-Chalet Ferienhaus Scheuermatthof|ch|||Ennerbachstraße 38|79674||1xa|15c|mo
+stuub todtnauberg|ap|||Ennerbachstraße 34|79674||1xa|154|mo

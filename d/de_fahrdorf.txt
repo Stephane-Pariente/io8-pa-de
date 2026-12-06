@@ -1,0 +1,3 @@
+@de_fahrdorf|54.3|9.4|de|Fahrdorf
+Klöndeel|mh||10||||1ht|1f8|o
+Hotel an der Schlei|h|||Dorfstraße 44|24857||1ks|1i0|o

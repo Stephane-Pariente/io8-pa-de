@@ -1,0 +1,43 @@
+@de_neukirchenbeimheiligenbl|49.1|12.8|de|Neukirchen beim Heiligen Blut
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Berghaus Hohenbogen|pe|||Hohenbogen 2|93453|||||1
+Burghotel am hohen Bogen|h|||Kühberg 31|93453||11v|1g4|o
+Donna Burghotel Am Hohen Bogen|h|||Kühberg 31|93453|||||1
+Donna Hotel Klosterhof|h|||Marktstraße 49|93453|||||1
+Ferienhaus am Kagerstein|mh||||||11p|1cs|o
+Ferienhotel Münch|h|||Lambergerstraße 8|93453||16y|1ct||1
+Gastheim Haus zur Aussaat|pe|||Klosterplatz 1|93453|||||1
+Gasthof Müller|pe|||Marktplatz 13|93453||183|1b9||1
+Gasthof-Pension Kolmsteiner Hof|h|||Kreuzwegstraße 9|93453|||||1
+Gasthof-Pension Schamberger|h|||Hauptstraße 21 + 23|93453|||||1
+Genusshotel-Hohenbogen|h|||Hohenbogenstraße 49|93453|||||1
+Haus am Berg|pe|||Heuweg 10|93453|||||1
+Hotel-Gasthof Zum Bach|h|||Marktstraße 1|93453|||||1
+Hotel-Gasthof Zur Linde|h|||Marktplatz 9|93453||181|1b6||1
+Hotel-Gasthof Zur Linde (FeWo)|ap|||Marktplatz 9|93453|||||1
+Landgasthof Vogl - Zum Klement|pe|||Tanneneckstraße 5|93453|||||1
+Regenbogen|mh||||||128|1fh|o
+Schönblick|mh|||Hohenbogen 1|93453||11m|163|o
+Vogl|mh||||||12e|1fo|o
+Zum schwarzen|mh||||||188|1b8|o
+Bio-Bauernhof Josef und Anita Breu|ap|||Gruberweg 25|93453||||m|1
+Birkenhof|ap|||Haberlsägstr. 39|93453||||m|1
+Blockhaus Hofberg|ap|||Hofberg 2|93453||||m|1
+Ferienhaus Baumann|ap|||Hauptstraße 19|93453||15k|1w4|m|1
+Ferienhaus Dorner Edeltraud|ap|||Haselbrücke 6a|93453||||m|1
+Ferienhaus Drexler|ap|||Unterkaltenhofstraße28|93453||||m|1
+Ferienhaus Förster|ap|||Ahornstraße 2|93453||||m|1
+Ferienhaus Pongratz|ap|||Bergweg 4|93453||||m|1
+Ferienhaus Wollinger|ap|||Klapfenbachstraße 22|93453||||m|1
+Ferienwohnung Haus Elfriede|ap|||Jägershof 20|93453||||m|1
+Ferienwohnung Hohenbogen|ap|||Klapfenbachstr. 24|93453||||m|1
+Ferienwohnung Laurer|ap|||Brünst 11|93453||||m|1
+Freimuth Maria|ap|||Heiliggasse 1|93453||||m|1
+Gasthof Zum Wirt / Ferienwohnung Hohenbogenblick|ap|||Vorderbuchberg 32|93453||||m|1
+Hofmann Egid|ap|||Pater-Fortunat-Straße 19|93453||||m|1
+Rank Maria|ap|||Vorderbuchberg 11|93453||||m|1
+Riederer Franz|ap|||Jägershof 27|93453||||m|1
+Schuniglhof|ap|||Brünst 12|93453||||m|1
+Simeth Regina|ap|||Heiliggasse 9|93453||||m|1
+Urlaubshof Altmann|ap|||Vordermais 22|93453||||m|1
+Waldlerhaus Neumeier|ap|||Schicherhof 5|93453||||m|1

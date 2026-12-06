@@ -1,0 +1,4 @@
+@de_walkendorf|53.8|12.4|de|Walkendorf
+Ferienhof Marth|mh|||Kastanienallee 13|17179||16q|135|o
+Schöne Aussicht|ap||3||||1dl|1d6|mo
+Koppelblick|ap||2|Strietfeld 6|||1de|1d8|mo

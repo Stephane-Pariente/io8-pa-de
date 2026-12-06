@@ -1,0 +1,4 @@
+@de_hugelsheim|48.6|8.0|de|Hügelsheim
+Hotel Hirsch|h|||Hauptstraße 28|76549||1j0|v5|o
+Hotel Schwan|h|||Hauptstraße 45|76549||1ir|uw|o
+Hotel Waldhaus|h||||||1jm|va|o

@@ -1,0 +1,9 @@
+@de_rosbachvdhohe|50.1|8.5|de|Rosbach v. d. Höhe
+Hotel Garni|h||22|Homburger Straße 84|61191||1ix|1fv|o
+Schnitzelhaus "Stadt Rosbach"|mh||10|Rodheimer Straße 23|61191||1j8|1je|o
+Gästehaus Firl|mh|||Gerhart-Hauptmann-Straße 12|61191||1jf|1mb|o
+Hotel Post|h|||Nieder-Rosbacher-Straße 11|61191||1k1|1h2|o
+Pension Taunusblick|mh|||Kurt-Schumacher-Straße 42|61191||1kk|1g3|o
+Pension-Romantica|mh|||Ringstraße 78|61191||19i|1k8|o
+Step Inn|h|||Raiffeisenstraße 20|61191||1is|1hy|o
+Zimmervermietung Bruver|mh|||Frankenstraße 7|61191||1jf|1lx|o

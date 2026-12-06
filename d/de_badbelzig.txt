@@ -1,0 +1,10 @@
+@de_badbelzig|52.0|12.3|de|Bad Belzig
+Hotel Burg Eisenhardt|h||8|Straße der Einheit 41|14806||13o|287|o
+Pension Zur Mühle|mh||6|Baitzer Straße 22|14806||1ge|2lu|o
+Coconat - Workation Retreat|h|||Klein Glien 25|14806||10n|1ob|o
+Ferienpark Hohenspringe|ah||||||1kp|164|o
+Paulinenhof|h|||Kuhlowitzer Dorfstraße 1|14806||12e|2mh|o
+Reit- und Landhaus Weitzgrund|mh|||Weitzgrund 11|14806||1i1|1sg|o
+Springbachmühle|h|||Mühlenweg 2|14806||19l|2d5|o
+Ferienwohnung Richter|ap|||Zum Kirschberg 43|14806||vf|1th|mo
+Grobheiser|ap|||Waldsiedlung 6|14806||17s|26j|mo

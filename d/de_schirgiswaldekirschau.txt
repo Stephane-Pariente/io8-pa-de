@@ -1,0 +1,7 @@
+@de_schirgiswaldekirschau|50.9|14.2|de|Schirgiswalde-Kirschau
+Bei Schumann|h|||Bautzener Straße 74|02681||1if|1rs|o
+Gesundheitshotel Oberlausitz|h|||Wurbiser Straße 2|02681||1en|1y2|o
+Hotel und Freizeitpark Am Lärchenberg|h|||Lärchenbergweg 2|02681||1dw|1qd|o
+Landhotel Thürmchen|h|||Marienplatz 5|02681||1d5|1qq|o
+Marktstuben|h||||||1dd|1s8|o
+Zur frischen Quelle|ch|||Neudorf 7|02681||1c8|1ip|mo

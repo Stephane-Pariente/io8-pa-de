@@ -1,0 +1,16 @@
+@de_sommerach|49.7|10.1|de|Sommerach
+Am Engelsberg|mh||||||10m|u9|o
+Gästehaus Streng|mh||||||10k|th|o
+Pension Sankt Urban|mh||||||106|sz|o
+Pension Winzerhof|mh|||Volkacher Str. 11|97334||10h|u4|o
+Villa Sommerach|h|||Nordheimer Straße 13|97334||zw|sg|o
+Weinblatt|h|||Raiffeisenstraße 1|97334||106|sn|o
+Wombachers Gästehaus|mh||||||zg|t0|o
+Zehnthof|mh|||Hauptstraße 17|97334||zg|tg|o
+Zum weißen Lamm|mh|||Hauptstraße 2|97334||zs|t1|o
+Appartement touristique (nom non renseigné)|ap||||||z9|t2|mo
+FeWo Schlummerboden|ap||||||zz|s3|mo
+Landhaus Schmitt|ch|||Sonnenstraße 34|97334||10e|vs|mo
+Pension|ap|||Am Schwarzacher Tor 8a|97334||zq|tw|mo
+Weingut Galena|ch|||Turmstraße 11|97334||zd|t8|mo
+Weingärtners Hof|ch||||||zz|sx|mo

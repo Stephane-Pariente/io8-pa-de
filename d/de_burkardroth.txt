@@ -1,0 +1,8 @@
+@de_burkardroth|50.1|9.8|de|Burkardroth
+Gasthaus Schöne Aussicht|mh||2|Steinbergstraße 5|97705||1kc|1qn|o
+Gästehaus Albert|mh||1|Obere Marktstraße 7|97705||1b8|1hl|o
+Gästehaus Pension Kordula Straub|mh|||Zum Lärcheneck 29|97705||17m|17l|o
+Landgasthof zum Weißen Rössl|mh|||Von-Henneberg-Straße 15|97705||150|1m3|o
+Zur Fliegerbank|mh|||Steinwiesenfeld 1|97705||19w|1n3|o
+Holzmüller-Haus|ch|||Wendelinusstraße 2|97705||1ep|1fb|mo
+Maison d'hôtes (nom non renseigné)|mh|||Am Krüglein 4|97705||18u|16e|mo

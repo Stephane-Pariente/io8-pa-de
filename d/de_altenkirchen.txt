@@ -1,0 +1,13 @@
+@de_altenkirchen|50.5|7.5|de|Altenkirchen
+Hotel Zum Eichhahn|h||10||||1cm|113|o
+Ferienpark "Zur alten Schule"|mh|||Werner-Seelenbinder-Straße 21a|18556||vwz|191p|o
+Gästezimmer Nickel|mh|||Ludwig-Jahn-Straße 9|57610||1fs|153|o
+Jugenddorf Wittow|ah|||Hinter der Düne 2|18556||vu6|19bo|o
+Sport- und Seminarhotel Glockenspitze|h||||||1ha|188|o
+Chalet (nom non renseigné)|ch||||||vx2|19bz|mo
+Feriendorf Duna|ap|||Am Wald 1|18556||w5u|18rr|mo
+Ferienparadies|ap|||Werner-Seelenbinder-Straße 17|18556||vx2|1920|mo
+Ferienwohnung Klabautermann|ap|||Am Teich 36|18556||vws|192w|mo
+Ferienwohnungen Altenkirchen|ch|||Max-Reimann-Straße 25|18556||vxb|193a|mo
+Gutshaus Reidervitz|ap|||Presenske 10|||vx1|198e|mo
+Rana Rieke|ch||||||vw1|19bd|mo

@@ -1,0 +1,9 @@
+@de_usingen|50.2|8.4|de|Usingen
+Hotel zur goldenen Sonne|h||15|Obergasse 17|61250||11m|121|o
+Hotel Restaurant Walkmühle|h||10|Walkmühle 1|61250||11v|17a|o
+Landgasthof Eschbacher Katz|h||7|Michelbacher Straße 2|61250||17p|125|o
+Gasthaus "Zur Schönen Aussicht"|mh|||Neutorstraße 20|61250||11u|zr|o
+Kaminstube|h|||Frankfurter Straße 14|61250||zt|13v|o
+Waldgasthof Schloßblick|mh|||Schloßstraße 15|61250||140|1h8|o
+Baudenberghof|ap|||Baudenberghof 1|61250||128|19l|mo
+Gästehaus Schmidt|ap|||Hubertusstraße 12a|61250||1bv|118|mo

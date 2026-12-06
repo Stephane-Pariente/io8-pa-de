@@ -1,0 +1,4 @@
+@de_mandelbachtal|49.0|7.0|de|Mandelbachtal
+Gästehaus Perrin|mh|||Bliesransbacher Straße 27|66399||17d|sh|o
+Zum Dorfkrug|h||||||1rm|126|o
+Ferienwohnung Post|ap|||Jahnstraße 1|66399||1ox|17r|mo

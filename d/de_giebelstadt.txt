@@ -1,0 +1,7 @@
+@de_giebelstadt|49.5|9.8|de|Giebelstadt
+ARB Pension-Leona|mo|||Ludwig-Pfeuffer-Ring 2|97232||17w|14e|o
+Hotel-Gasthof Lutz|h|||Ingolstadter Straße 17|97232||16t|148|o
+Landhaus Odaia|mh|||Gaubüttelbrunner Straße 17|97232||15h|sm|o
+Zehnter|mh||||||10g|1ke|o
+i_Park-Hotel|h||||||1gd|14t|o
+Hôtel (nom non renseigné)|h||||||10h|1kh|mo

@@ -1,0 +1,3 @@
+@de_sulzbachtaunus|50.0|8.4|de|Sulzbach (Taunus)
+Dorint Hotel Main-Taunus-Zentrum|h|4|282|Am Main-Taunus-Zentrum 1|65843||yb|x9|o
+Sulzbacher Hof|h|||Mühlstraße 11|65843||10a|12q|o

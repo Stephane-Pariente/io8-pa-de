@@ -1,0 +1,8 @@
+@de_leck|54.6|8.8|de|Leck
+Pension am Wald|mh|||Grüner Weg 1|25917||15c|1a6|o
+Urlaubs- und Früchtehof Schmörholm|h|||Schmörholmer Weg 1|25917||19l|1g3|o
+Appartement touristique (nom non renseigné)|ap|||Sylter Weg 8|25917||1dc|17z|mo
+Ferienhaushälfte Ketelsen|ch|||Georg-Ohm-Straße 9|25917||1dx|1eo|mo
+Ferienwohnung Alte Schule|ap|||Dorfstraße 14|25917||164|153|mo
+Hof Nahnsen|ap|||Dorfstraße 11|25917||15q|153|mo
+Hôtel (nom non renseigné)|h||||||1bn|1cq|mo

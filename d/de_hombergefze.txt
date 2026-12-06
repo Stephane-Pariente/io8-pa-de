@@ -1,0 +1,9 @@
+@de_hombergefze|50.8|9.2|de|Homberg (Efze)
+Burghotel|h|||Holzhäuser Straße 32|||1sj|1lh|o
+Hohlebach Mühle|h|||Ziegenhainer Straße 51|34576||1qc|1je|o
+Hotel Stadt Cassel|h||||||1su|1k9|o
+Hotel Wettlaufer|h|||Am Teich 4|34576||14v|1zj|o
+Lutherisches Jugendgästehaus|ah|||Bergstraße 17|34576||1t7|1l2|o
+Pension Homberg|mh||||||1ri|1jf|o
+Landhaus im Rinnetal|ap||5|Wanderweg 14|34576||1d1|1st|mo
+Ferienwohnungen Homberger Altstadt|ap|||Pfarrstraße 20|34576||1t3|1l4|mo

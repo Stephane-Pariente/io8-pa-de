@@ -1,0 +1,11 @@
+@de_stadland|53.3|8.2|de|Stadland
+Hülsmann|h|||Stadlander Platz 2|26935||sd|1y4|o
+Seminarhotel Kunzehof|h||||||16z|11t|o
+Apartmenthaus Ritter|ap||||||tg|21e|mo
+Appartement touristique (nom non renseigné)|ap||||||15d|2c1|mo
+Appartement touristique (nom non renseigné)|ap||||||14c|2c3|mo
+Ferienhaus Hof Coldewey|ch|||Stadlander Straße 82|26937||13o|13a|mo
+Ferienhof Achgelis|ap|4||Havendorfersand 9|26935||149|20u|mo
+Heribert Kleen|ap||||||14y|2cs|mo
+Imke Buchholz|ap||||||y0|2f0|mo
+Karin Erbst|ap||||||15n|2c1|mo

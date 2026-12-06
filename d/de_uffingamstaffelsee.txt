@@ -1,0 +1,8 @@
+@de_uffingamstaffelsee|47.6|10.9|de|Uffing am Staffelsee
+Unterm Hartl Dach|mh||1|Kirchstraße 5|82449||vr|1xk|o
+Blaslhof|mh|||10|82449||ug|1bh|o
+Gästehaus Schönblick|mh|||Ettaler-Mandl-Weg 6|82449||vj|1zn|o
+Naglhof|mh|||Am Mühlberg 1|||14t|24t|o
+Stücklhof|mh|||Schöffauer Straße 41|82449||vj|1w4|o
+Rechenmacherhof|ap||5|Sallach 1|82449||tz|1hs|mo
+Gut Grasleiten|ch|||Grasleiten 1|||141|1k3|mo

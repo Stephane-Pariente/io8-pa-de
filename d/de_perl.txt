@@ -1,0 +1,26 @@
+@de_perl|49.3|6.2|de|Perl
+Victor's Residenz-Hotel Schloss Berg|h||90|Schloßstraße 27-29|66706||1ti|1ft|o
+Hotel Perler Hof|h||25||||1c3|1fs|o
+Hotel Restaurant Zur Traube|h||21|Bübinger Straße 22|66706||1un|1d9|o
+Sonnenhof Landhaus & Hotel|h||17|Merziger Straße 3|66706||1fb|1zx|o
+Hotel Hammes|h||12|Hubertus-von-Nell-Straße 15|66706||1c7|1gk|o
+Hotel-Restaurant Winandy|h||10|Biringerstraße 2a|66706||1c3|1fj|o
+Landgasthaus Birkenhof Sinz|h||10|Saarbrücker Straße 9|66706||1s1|1qj|o
+Schloss Thorn|mh||5||||1xw|1es|o
+Alte Maimuehle|h||3|Bahnhofstraße 100|66706||1bv|1b7|o
+Auf der Heide|h|||Auf der Heide 7|66706||1bj|243|o
+Central-Hotel Greiveldinger|h||||||1c5|1fu|o
+Gasthaus Scherer|h|||Johannesstraße 6|66706||1ij|1u1|o
+Hotel-Restaurant Struppshof|h|||Struppshof 1|66706||1fx|1yb|o
+Maimühle|h||||||1bu|1b7|o
+Pension Lisa|mh||||||1c5|1fj|o
+Residence-Hotel|h|||Hubertus-von-Nell-Straße 19a|66706||1c2|1gi|o
+Schlossgut Pillingen|mh|||Pillingerhof 1|66706||1fg|1m3|o
+Wieser Gästehaus|ap||6|Wieser Straße 14|66706||1tx|1de|mo
+Appartement touristique (nom non renseigné)|ap|||Donatusring 1|66706||1k7|1l7|mo
+Ferienhaus|ch|||Schloßstraße 12|66706||1sn|1fi|mo
+Ferienwohnung Kirschenknupp|ap|||Luxemburger Straße 4|||1lh|23f|mo
+Hôtel (nom non renseigné)|h||||||1t9|1fw|mo
+Pension Lisa|ap|||Kapellenweg 20|66706||1nf|26z|mo
+Pension Lisa|ap||||||1uk|1d2|mo
+Trulerhof|ap|||Trulerhof 1|66706||1dv|1vn|mo

@@ -1,0 +1,4 @@
+@de_durmersheim|48.8|8.1|de|Durmersheim
+Adler|h|||Hauptstraße 49|76448||10i|1ax|o
+Hotel Durmersheim garni|h|||Wagnerstraße 10|76448||y5|1ba|o
+Hotel Wolf|h||||||109|1an|o

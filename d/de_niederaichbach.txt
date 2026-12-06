@@ -1,0 +1,4 @@
+@de_niederaichbach|48.5|12.2|de|Niederaichbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof und Pension Kirchenwirt|pe|||Friedhofstr. 5|84100|||||1
+Gästehaus Kirchenwirt|h|||Isarstraße 13|84100||tz|we|o

@@ -1,0 +1,3 @@
+@de_rochau|52.6|11.6|de|Rochau
+Landgasthaus Libelle|mh||9|Rochauer Straße 1|39579||u4|1fa|o
+Gasthof Gose|h|3||Am Eichengrund 1|39579||yo|1d5|o

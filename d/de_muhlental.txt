@@ -1,0 +1,4 @@
+@de_muhlental|50.2|12.1|de|Mühlental
+Ferienhof Wilfert|h|4||Hauptstraße 6|||1cq|xw|o
+Ferienhäuser Rapunzelturm Familie Doll|ch||||||1p8|zh|mo
+Pietsch-Ferienwohnung|ap|2||Schönecker Straße 5|08606||1kz|zw|mo

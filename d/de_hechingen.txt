@@ -1,0 +1,8 @@
+@de_hechingen|48.2|8.8|de|Hechingen
+Falken|h||28|Hechinger Straße 52|72379||15h|1cu|o
+Brielhof|h|3||Brielhof 2|72379||11o|15t|o
+Hotel Bären|h|||Gutleuthausstraße 3|72379||16y|1af|o
+Hotel am Schlossplatz|h|||Schloßstraße 18|72379||16k|19h|o
+Lamm|h|3||Römerstraße 29|72379||1bq|12i|o
+Pension Rapphof|mh|||Niederhechinger Straße 57|||18k|16l|o
+Unsere Stadtvilla|mh|||St.-Luzen-Weg 2|72379||17b|1bf|o

@@ -1,0 +1,4 @@
+@de_altomunster|48.2|11.1|de|Altomünster
+Kapplerbräu|h||20|Nerbstraße 8|85250||1g0|17u|o
+Hotel Maierbräu|h||18|Marktplatz 2|85250||1g2|17b|o
+Aparthotel|h|||Stumpfenbacher Straße 23|85250||1ex|17h|o

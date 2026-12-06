@@ -1,0 +1,10 @@
+@de_heiligenstadtiofr|49.7|11.0|de|Heiligenstadt i. OFr.
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gästehaus Sponsel-Regus|mh||||||134|1iy|o
+Hotel Heiligenstadter Hof|h|3|||||19o|1b2|o
+Landgasthof Lahner|h|||10|91332||136|1j2|o
+Landhaus Sponsel-Regus|h|4|||||13d|1iz|o
+Naturfreundehaus Veilbronn|ah|||17|91332||13e|1jj|o
+Frühstücks-Pension Leicht|ap|||31|91332||12v|1iu|mo
+Hôtel (nom non renseigné)|h|||54|91332||17b|1e3|mo
+Wohnmobilstellplatz am Naturbadesee|x|||Hauptstraße 43|91332||||m|1

@@ -1,0 +1,11 @@
+@de_gerolstein|50.1|6.5|de|Gerolstein
+DJH Jugendherberge Gerolstein|ah|||Zur Büschkapelle 1|54568||w2|18o|o
+Gästehaus zur Linde|mh|||Hauptstraße 12|54568||xv|18l|o
+Hotel Löwenstein|h|||Zur Büschkapelle 5|54568||w9|19b|o
+Hotel am Brunnenplatz|h|||Raderstraße 7D|54568||xw|18c|o
+Landhaus Müllenborn|h|||Auf dem Sand 45|54568||138|wn|o
+Schullandheim|ah||||||14i|vo|o
+Seehotel Am Stausee|h|4||Am Stausee 4|54568||10g|149|o
+Ferienpark Hillenseifen|ch|||Hillenseifen|54568||vs|sn|mo
+Villa Veronica|ch|||Hillenseifen 129|54568||vj|s9|mo
+Waldferienpark Hinterhausen|ch|||Hillenseifen|54568||vy|sv|mo

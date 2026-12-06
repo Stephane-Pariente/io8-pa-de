@@ -1,0 +1,4 @@
+@de_schwarzachbeinabburg|0|0|de|Schwarzach bei Nabburg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Luxus-Chalet am Fluss|ap|||Am Eisenhammer 7|92548||||m|1
+Müllner-Hof|ap|||Am Eisenhammer 3|92548||||m|1

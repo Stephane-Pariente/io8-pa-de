@@ -1,0 +1,7 @@
+@de_stemwede|52.2|8.3|de|Stemwede
+Gasthof Rosengarten|mh||6|Haldemer Straße 5|32351||1s9|s6|o
+Altenheim Langer|ah||||||1dc|16u|o
+Berggasthof Wilhelmshöhe|h|||Zur Wilhelmshöhe 14|32351||1u2|ur|o
+Heuhotel Grummert|mh|||Zur Großenheide 5|32351||1ij|1cv|o
+Hotel - Restaurant - Cafe Moorhof|h|||Wagenfelder Straße 34|32351||2be|1td|o
+Hotel und Restaurant SchwiizerAlp|h|||Am Kirchplatz 5|32351||1ce|16h|o

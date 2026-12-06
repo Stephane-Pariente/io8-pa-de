@@ -1,0 +1,11 @@
+@de_schwarzatal|50.4|10.9|de|Schwarzatal
+Berghotel Mellenbach|h|3||Karl-Marx-Straße 65|98744||1fr|1kr|o
+Flair-Hotel Waldfrieden|h|||Mellenbacher Straße 2|98744||1ej|1e0|o
+Gasthaus zum Panoramaweg|mh|||August-Bebel-Straße 1|98744||1kj|1ma|o
+Gasthof & Pension zur Schenke|mh|||Markt 8|98744||1er|1vm|o
+Gaststätte Thüringer Hof|mh|||Rudolstädter Straße 28|98744||1fr|1xc|o
+Pension Heinze|mh|||Rudolstädter Straße 112|98744||1fn|1xa|o
+Pension Sabine|mh|||Ortsstraße 22|98744||1h8|1r5|o
+Pension Zur Bergbahn|mh|||Ortsstraße 15|98744||1h5|1ra|o
+Angelika Schwarz|ch|||Am Pfarrtal 1|98744||1hx|1pu|mo
+Falkenhöhe|ch|||Schulweg 1e|||1co|1hj|mo

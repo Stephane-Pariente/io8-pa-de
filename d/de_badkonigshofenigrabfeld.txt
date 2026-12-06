@@ -1,0 +1,5 @@
+@de_badkonigshofenigrabfeld|50.1|10.3|de|Bad Königshofen i. Grabfeld
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Ebner|h|||Schottstraße 36|97631||1jb|1bg||1
+Maison d'hôtes (nom non renseigné)|mh||||||1s9|1i9|mo
+Reisemobilstellplatz an der FrankenTherme Bad Königshofen|x|||Am Kurzentrum 1|97631||||m|1

@@ -1,0 +1,47 @@
+@de_oberhof|50.5|10.5|de|Oberhof
+Aktiv Pension|mh||4|Gräfenrodaer Straße 19|98559||1l4|1rq|o
+AWO SANO Ferienzentrum Oberhof/ Rennsteig|h|||Zellaer Straße 48|98559||1ip|1q2|o
+Ahorn Panorama Hotel Oberhof|h|||Theo-Neubauer-Straße 29|98559||1my|1px|o
+Aparthotel|h||||||1kl|1rv|o
+Berghotel Oberhof|h|4||Theo-Neubauer-Straße 20|98559||1me|1qh|o
+Chalet Sonnenhang|h|||Crawinkler Straße 22|98559||1m8|1q0|o
+Ferienwohnungen "Haus Schmiechen"|mh|||Zellaer Straße 42|98559||1jp|1qk|o
+Haus Repin|mh|||Neue Straße 7|98559||1kg|1qb|o
+Haus Tannenblick|mh||||||1m7|1pq|o
+Hotel Thüringenschanze|h|3||Dr.- Theodor-Neubauer-Straße 19|98559||1mb|1q7|o
+Hotel Vergißmeinnicht|h|||Crawinkler Straße 10|98559||1lv|1qd|o
+Obere Schweizerhütte|h|||Alte Ohrdrufer Straße 8|98559||1nb|1n6|o
+Pension Armbruster|mh|||Breitscheid-Straße 27|98559||1ly|1rh|o
+Pension Danzer|mh|||Breitscheidstraße 11|98559||1m4|1qr|o
+Pension Haus Wiederkehr|mh|||Gräfenrodaer Straße 21|98559||1l4|1ru|o
+Pension Luzia|mh|||Breitscheidstraße 1|98559||1m4|1qg|o
+Pension Oberhof 810M|mh|||Crawinkler Straße 19|98559||1mb|1pn|o
+Pension Vierling|mh|||Breitscheidstraße 3|98559||1m4|1qi|o
+Pension Wiegand-Lichtleitner|mh|||Poststraße 2|98559||1kq|1rn|o
+Pension und Restaurant „Zur alten Post”|mh|||Zellaer Straße 20|98559||1ks|1r3|o
+Pension „Haus Regina”|mh|||Poststraße 13|98559||1kw|1rr|o
+Pension „Haus am Waldesrand”|mh|||Tambacher Straße 30|98559||1kv|1oq|o
+Pension „Morgensonne”|mh|||Crawinkler Straße 5|98559||1ly|1q2|o
+Pension „Villa Immergrün”|mh|||Breitscheid-Straße 2|98559||1m2|1qo|o
+Schlossberghotel Oberhof|h|4||Am Schloßberg 2|98559||1lz|1rc|o
+Sporthotel|h|||Am Harzwald 1|98559||1kc|1pa|o
+Sterngrund|h|3|||||1eq|1g9|o
+The Grand Green|h|||Tambacher Straße 4|98559||1l7|1pm|o
+Traumblick|mh|||Gräfenrodaer Straße 36|98559||1ka|1sj|o
+Villa Edelweiß|mh|||Theo-Neubauer-Straße 17|98559||1m7|1qb|o
+Villa Silva - Oberhof|h||||||1mk|1qm|o
+Waldschlösschen|mh|||Tambacher Straße 24|98559||1ks|1p5|o
+Zum Gründle|h|||Breitscheidstraße 8|98559||1ly|1r0|o
+Am Kauzeneck|ap|||Theo-Neubauer-Straße 15|98559||1m5|1qd|mo
+Appartement touristique (nom non renseigné)|ap||||||1mp|1qg|mo
+Appartement touristique (nom non renseigné)|ap|||Zellaer Straße 24|98559||1ko|1r3|mo
+Chalet (nom non renseigné)|ch||||||1l2|1p7|mo
+Ferien Appartements am Park|ap|||Magnus-Poser-Straße 4|98559||1mm|1qr|mo
+Ferienwohnung Oberhof 810M|ap|||Crawinkler Straße 26|98559||1mc|1pr|mo
+Ferienwohnung-Elke-Pfeiffer.de|ap||||||1kq|1ri|mo
+Germina Apart|ap|||Theo-Neubauer-Straße 10|98559||1m1|1qi|mo
+Let's Oberhof|ch|||Gräfenrodaer Straße 24|98559||1l1|1rk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1m6|1ps|mo
+Quisisana|ap|3||Theo-Neubauer-Straße 11|98559||1m2|1qd|mo
+The Grand Green - Chalets|ch|||Tambacher Straße 4|98559||1l1|1p8|mo
+Villa Johanna|ap||||||1ki|1qz|mo

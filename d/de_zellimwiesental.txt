@@ -1,0 +1,4 @@
+@de_zellimwiesental|47.6|7.7|de|Zell im Wiesental
+Berggasthof Schlüssel|mh|||Pfaffenberg 2|79669||11a|1b2|o
+Hotel Löwen|h|||Schopfheimer Straße 2|79669||tr|167|o
+Leo|h|||Gresgen 40|79669||uw|x1|o

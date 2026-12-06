@@ -1,0 +1,6 @@
+@de_kusterdingen|48.3|9.0|de|Kusterdingen
+Mayer’s Waldhorn|h|3|18|Neckar-Alb-Straße 47|72127||1fi|us|o
+Hotel Gasthof Löwen|h|||Obere Straße 15|72127||1is|s1|o
+Pension Turm|h||||||1dp|12o|o
+Ferienwohnungen Landgut Kemmler|ap||8|Hauptstraße 30|72127||1jb|s5|mo
+Bürgerstüble|ap|||Goethestraße 32|72127||1pn|vg|mo

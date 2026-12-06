@@ -1,0 +1,9 @@
+@de_seeheimjugenheim|49.6|8.5|de|Seeheim-Jugenheim
+Hotel Brasserie Chaussee|h||7|Tannenstraße 3|64342||1c2|13l|o
+Brandhof|h||3|Stettbacher Tal 61|64342||16e|17d|o
+Hotel Jugenheim|h|||Hauptstraße 54A|64342||16m|11m|o
+Hotel Malchen|h|||Im Grund 21|64342||1h9|168|o
+Ferienwohnung Casa Sophia|ap||4|Am Stützelbaum 2|64342||1bz|13t|mo
+Alte Brennerei|ch||||||13b|yn|mo
+Ferienwohnung Stettbach|ap|||Talstraße 3d|64342||153|1cs|mo
+Maison d'hôtes (nom non renseigné)|mh||||||135|z5|mo

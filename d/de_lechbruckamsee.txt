@@ -1,0 +1,22 @@
+@de_lechbruckamsee|47.5|10.6|de|Lechbruck am See
+Gasthof Pension Hirsch|mh||10|Brandach 20|86983||1kd|1gx|o
+Ferienhaus Sefi|mh||||||1k8|1hp|o
+Ferienhaus Weber|mh||||||1nr|1a6|o
+Ferienhof Maas|mh||||||1ho|1a6|o
+Gasthaus zum Weißen Rößl|mh|||Grubweidach 3|86983||1j9|1hh|o
+Gasthof Holler|mh|||Bahnhofstraße 10|86983||1j4|1i1|o
+Gästehaus Riesemann|mh||||||1k8|1gl|o
+Haus Stadler|mh||||||1hv|1is|o
+Hotel Auf der Gsteig|h|4||1|86983||1l7|1g3|o
+Lechbrücker Hof|h|||Flößerstraße 18|86983||1in|1iq|o
+Pension Elisa|mh|||Am Bichl 12|86983||1ic|1io|o
+Ferienhaus Kuttig|ap||||||1hj|1ih|mo
+Ferienhaus Lechwiese|ap||||||1j0|1l1|mo
+Ferienhof Leiß|ap||||||1n2|1ia|mo
+Ferienwohnug Fliegauf|ap|||1 b|86983||1gg|1id|mo
+Ferienwohnung "Am Lechpark"|ap||||||1ja|1ii|mo
+Ferienwohnung Allgäu|ap|4|||||1ht|1iy|mo
+Ferienwohnung Hafegg|ap||||||1no|1ac|mo
+Ferienwohnung Judie|ap||||||1k8|1hp|mo
+Ferienwohnung Steinwies|ap||||||1g9|1jz|mo
+Haus Heidi|ap||||||1k1|1h8|mo

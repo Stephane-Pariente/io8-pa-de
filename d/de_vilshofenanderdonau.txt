@@ -1,0 +1,9 @@
+@de_vilshofenanderdonau|48.4|13.0|de|Vilshofen an der Donau
+Bayerischer Hof|h|||Vilsvorstadt 29|94474||1rx|1gl|o
+Evangelische Jugendtagungsstätte Rammelsbach|ah||||||1el|1yf|o
+Frühstücks- und Radler-Pension Sagerer|mh|||Alte Fischergasse 4|94474||1se|1gh|o
+Gasthof Wolferstetter|mh||||||1sx|1fs|o
+Gästehaus Schweiklberg|mh||||||1rs|1cu|o
+Landhof Eineder|mh|||Schönerting 42|94474||1lo|vj|o
+Sandbacher Hof|h|||Sandbacher Straße 58|94474||1l7|23b|o
+Wittelsbacher Zollhaus|h|||Donaugasse 10-12|94474||1t2|1g6|o

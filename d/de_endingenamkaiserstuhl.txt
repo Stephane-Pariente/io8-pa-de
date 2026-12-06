@@ -1,0 +1,34 @@
+@de_endingenamkaiserstuhl|48.0|7.5|de|Endingen am Kaiserstuhl
+ZOLLhaus|h||4|Hauptstraße 3|79346||13b|1ll|o
+Gasthaus Hotel Adler|h|||Endinger Straße 35|79346||11n|17u|o
+Gasthaus Ochsen|mh|||Endinger Straße 12|79346||11a|17m|o
+Gasthof Engel|h|||Hauptstraße 10|79346||13d|1ld|o
+Gästehaus Rebland|mh|||Seilnachtstraße 12|79346||14b|1kw|o
+Hotel Garni Pfauen|h|||Hauptstraße 78|79346||13j|1k5|o
+Hotel Garni Stube|h|||Untere Guldenstraße 10|79346||11a|17a|o
+Kirchers Park & Wellnesshotel Kaiserstuhl|h|||Alfred-Herr-Straße 1|79346||152|1kb|o
+Ferienwohnung "bei Julia"|ap||1|Nächstentalstraße 36|79346||12p|1ia|mo
+Altstadttraum Endingen|ap|||Hauptstraße 19|79346||13c|1l9|mo
+Apartment Schwär|ap|||Hauptstraße 8|79346||13d|1lg|mo
+Boardinghouse Siebzehn82|ap|||Marktplatz 5|79346||13b|1kj|mo
+Braviscasa Ferienresidenz Badnerstraße|ch|||Königschaffhauser Straße 3|79346||13k|1jr|mo
+Braviscasa Ferienresidenz Badnerstraße|ch|||Badnerstraße 8|79346||142|1in|mo
+Braviscasa Ferienresidenz Stadthaus|ap|||Hauptstraße 4|79346||13d|1lj|mo
+Brunndelhütte|ch||||||y1|1dx|mo
+Ferienhaus Engelsberghof|ch|||1|79346||10z|1od|mo
+Ferienhof Lindenplatz|ap|||Lindenplatz 8|79346||12w|1kj|mo
+Ferienwohnung Busch|ch|||Huttenhofstraße 7|79346||12i|1lc|mo
+Ferienwohnung Dr. Jörg Dassow|ap|||Königschaffhauser Straße 21|79346||13r|1il|mo
+Ferienwohnung am Fuß des Katharinenberges|ap|||Krummackerstraße 36|79346||12m|1hz|mo
+Ferienwohnung amTORli|ap|||Hauptstraße 76|79346||13j|1k7|mo
+Ferienwohnungen Haus Kindler|ap|||Hauptstraße 84|79346||13j|1k4|mo
+Ferienwohnungen Schneider|ap|||Konrad-Adenauer-Straße 2a|79346||12l|1kh|mo
+Gästehaus Henninger|ap|||Kirschenweg 8|79346||115|18j|mo
+Gästehaus Linde|ch|||Marienstraße 2|79346||121|1kc|mo
+Gästehaus Trahasch|ap|||Adelshof 14|79346||13l|1kw|mo
+Haus Burgblick|ch|||Baschigäßli 3|79346||13c|1k2|mo
+Haus Völker|ap|||Schönenbergstraße 8|79346||13k|1ij|mo
+Haus am Kaiserstuhl|ch|||Kurt-Schumacher-Straße 7|79346||12c|1je|mo
+Wilde Hilde|ch|||Im Erle 26|79346||11o|1js|mo
+Williams|ch||||||zk|1co|mo
+Zum Brennstüble|ap|||Endinger Straße 49|79346||11w|182|mo

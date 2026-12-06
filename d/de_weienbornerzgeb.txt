@@ -1,0 +1,4 @@
+@de_weienbornerzgeb|50.7|13.2|de|Weißenborn/Erzgeb.
+Andreas-Hof|mh|||Hauptstraße 132|09600||1au|1fn|o
+Ferienwohnung am Fuße des Silbernen Erzgebirges|ap|||Hauptstraße 81|09600||1aw|1ec|mo
+Gästewohnung|ap|||Hauptstraße 37|09600||1ao|1ao|mo

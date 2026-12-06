@@ -1,0 +1,7 @@
+@de_niederorschel|51.2|10.2|de|Niederorschel
+Bergschänke|mh|||Bergstraße 15|37355||1b7|1rk|o
+Hotel Reifenstein|h|4||Am Sonder 37|37355||14y|16k|o
+Landgasthaus Huke|h|||Hauptstraße 70|37355||1bl|1qa|o
+Pension Henkel|mh|||Hauptstraße 109|37355||19z|1pw|o
+Ferienhaus Adele Müller|ch|||Erlengrund 14|37355||1c8|1ph|mo
+MANUFAKTUR Ferienwohnungen|ap|||Bahnhofstraße 50|37355||1ep|1nd|mo

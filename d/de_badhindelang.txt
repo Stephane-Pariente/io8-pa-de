@@ -1,0 +1,80 @@
+@de_badhindelang|47.3|6.9|de|Bad Hindelang
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Oberjoch – Familux Resort|h||138|Am Prinzenwald 3|87541||1o2|r0j|o
+Hotel Pfeiffermühle - Zimmer + FeWo|h|3|15||||22l|r9l|o
+Fink FERIEN|mh||2||||1jt|qin|o
+Alpenhotel Sonneck|h|||Rosengasse 10|87541||1lz|qsq||1
+Alte Schmiede am Nordpol|h||||||1jc|qtb|o
+Amadeus|h|||Alpgasse 11|||1kk|qr4|o
+Berg Buddies|h|||Paßstraße 36|87541||1no|r2m|o
+Berg- und Aktivhotel Edelsberg|h||||||1vf|r4h|o
+Berghaus Iseler|ah||||||1lz|r2n|o
+Bergheim Unterjoch|ah||||||1uj|r3l|o
+Berghotel Mattlihüs|h||||||1mg|r2z|o
+Bergsteiger-Hotel Grüner Hut|h|||Talstraße 97|87541||1cu|r49|o
+Bergzeit am Hochpaß|h||||||1nd|r29|o
+Bärblars Hüs|mh|||Talstraße 57|87541||1dy|r2j|o
+Dorfpension Alpenrose|mh||||||1vy|r7h|o
+Du-Hotel Krone|h||||||1w3|r8a|o
+Ferienanlage „Hinterstein“|mh||||||1e8|r2e|o
+Ferienhof Amman|mh||||||1z8|r78|o
+Ferienwohnungen Weber|ah|||Talstraße 24|87541||1ed|r0d|o
+Gästehaus "A21"|mh||||||klf|16x|o
+Haus Kühgund|mh||||||1o3|r2h|o
+Hirschbach|h|||Jochstraße 35|87541||1ln|qv1|o
+Hotel Anneliese|h||||||1vy|r6l|o
+Hotel Heckelmiller|h||||||1o6|r1p|o
+Hotel Prinz-Luitpold-Bad|h|4||Andreas-Gross-Str. 7|87541||1kl|qxf||1
+Hotel Waidmannsheil|h|||Talstraße 35|87541||1ef|r15|o
+Hotel Wiesengrund|h||||||1jr|qrr|o
+Huberts Hüs|mh|||Haselschwande 11|87541||1om|r21|o
+Jugendbildungsstätte Hindelang|ah|||Jochstraße 50|87541||1l8|qw7|o
+Landhotel Berghof|h||||||1w5|r6w|o
+Malerwinkl|h|||Heulandweg 2|87541||1kp|qme|o
+Panoramahotel Oberjoch|h|||Paßstraße 41|87541||1nw|r2s|o
+Pension Krone|mh||||||1la|qrq|o
+Pension Zenz-Pohl|mh||||||klb|177|o
+Ferienwohnungen Scholl|x|5|8|Jochstraße 10|87541||||m|1
+Allgäu Alps|x|4||Zum Stegacker 4|87541||||m|1
+Alpin Chalets|ch||||||1nv|r2f|mo
+Appartement touristique (nom non renseigné)|ap||||||1eb|r1f|mo
+Appartement touristique (nom non renseigné)|ap|||Ostrachstraße 36|87541||1iz|qun|mo
+Appartement touristique (nom non renseigné)|ap|||Zillenbachstraße 2|87541||1l7|qqz|mo
+Bergbauernhof Erlenhof|ap||||||1vt|r71|mo
+Bergblick Hinterstein|ap|||Talstraße 78|87541||1d8|r36|mo
+Chalet (nom non renseigné)|ch||||||1vx|r87|mo
+Feriendomizil Panorama|ap||||||1nz|r2g|mo
+Ferienhaus Sonneck - Ferienwohnung|ap||||||1w6|r71|mo
+Ferienhof Beim Wendlar|ap||||||1w4|r79|mo
+Ferienhof Buchlar - Ferienwohnungen|ap||||||1u7|r3a|mo
+Ferienhof Haus Hotzenbauer|ap||||||1tn|r5z|mo
+Ferienpension Jörg|ap||||||1vm|r5h|mo
+Ferienwohnung Brunnäcker|ap|||Brunnäcker 2|87541||1m2|qso|mo
+Ferienwohnung Eichinger|x|4||Reckenberg 24|87541||||m|1
+Ferienwohnung Halbritter|ap|||Brunnäcker 1|87541||1m5|qss|mo
+Ferienwohnung Henzler|ap||||||1nl|r2b|mo
+Ferienwohnungen Haus Silberberg|ap||||||1nn|r30|mo
+Ferienwohnungen Hennenmühle|x|5||Sonthofer Str. 25|87541||||m|1
+Ferienwohnungen Kappeler|x|5||Schwandenweg 3|87541||||m|1
+Gästehaus Wechs|x|||Engelgasse 1|87541||||m|1
+Gästehaus am Brunnen|x|4||Brunnengasse 5|87541||klv|167|m|1
+Haus Alpenblick|ap||||||1ny|r27|mo
+Haus Auerhahn|ap||||||1vk|r5c|mo
+Haus Bergkristall|ap||||||1vx|r6x|mo
+Haus Edelweiss|ap|||Am Zehrer 1|87541||1vc|rd5|mo
+Haus Marianne|ap||||||1nq|r14|mo
+Haus Petra|ap||||||1nn|r2u|mo
+Haus Pfannenhölzer|x|||Im Schlauchen 24|87541||||m|1
+Haus Rosi Göhl|x|3||Zillenbachstr. 25|87541||||m|1
+Haus Wehn|x|3||Kurze Gasse 16|87541||||m|1
+Haus am Weißenbach|ap||||||1u5|r3r|mo
+Holzhaus Besler|ch|||Im Schlauchen 17|87541||1bz|r4h|mo
+Hôtel (nom non renseigné)|h|||Haldenweg 5|87541||1vj|r8j|mo
+Jagdhof Rother|ap||||||1nm|r0q|mo
+Landhaus Gertrud|ap||||||1nt|r21|mo
+Landhaus Lipp & Beck - Ferienwohnungen|ap||||||1ue|r45|mo
+Landhaus Thomma|ap||||||1ob|r21|mo
+Olympia Lodge|ap|||Paßstraße 19|87541||1np|r20|mo
+Pinocchio|ap||||||1le|qrp|mo
+Sonnenbichl|ap|||Schindackerweg 1|87541||1lm|qtp|mo
+fewo-badhindelang|ap|3||Hindelanger Straße 28|87541||1kv|qu7|mo

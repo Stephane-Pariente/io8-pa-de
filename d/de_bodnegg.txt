@@ -1,0 +1,4 @@
+@de_bodnegg|47.6|9.5|de|Bodnegg
+Ferienhof Metzler|ap||10|Fahnhalden 1|88285||s2|1eo|mo
+Ferienhof Heine|ch|||3|88285||tw|1ph|mo
+Ferienhof Hopfgärtle Müller|ap|||3|88285||to|185|mo

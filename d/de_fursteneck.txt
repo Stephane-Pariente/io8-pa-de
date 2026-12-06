@@ -1,0 +1,6 @@
+@de_fursteneck|48.6|13.3|de|Fürsteneck
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Segl Gasthof und Pension|h||||||11c|12a|o
+Camping Schrottenbaummühle|cp|||Schrottenbaummühle 1|94142||11h|11w|m|1
+Ferienwohnung Kern|ap|||Anzerreut 3|94142||||m|1
+Ferienwohnungen Waldesruh|ap|||Aschberg 6|94142||||m|1

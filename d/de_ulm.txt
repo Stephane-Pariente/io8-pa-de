@@ -1,0 +1,50 @@
+@de_ulm|48.2|9.8|de|Ulm
+Maritim|h|5|287|Basteistraße 40|89073||1jn|1kx|o
+Leonardo Royal Hotel Ulm|h||148|Mörikestraße 17|89077||1jx|1dr|o
+Me and All Hotel Ulm|h|4|147|Bahnhofplatz 7|89073||1jc|1fa|o
+Ibis Budget|h|1|129||||1k5|1fy|o
+B&B Hotel|h||124|Ehinger Straße 11|89077||1ic|1ez|o
+Hotel Comfor|h||100|Frauenstraße 51|89073||1jx|1il|o
+Ibis|h|2|85|Neutorstraße 12|89073||1k2|1g2|o
+LeoMar Flatrate|h|3|68||||1jy|1c3|o
+Klinikhotel Recover|h||51||||1q3|146|o
+Hotel Blaubeurer Tor|h||40||||1jy|1cy|o
+RiKu Hotel Ulm|h||40|Apothekergasse 3|||1ix|1hw|o
+Goldenes Rad|h|4|36|Neue Straße 65|89073||1iu|1h5|o
+Roter Löwe|h||35|Ulmergasse 8|||1jc|1gf|o
+Anker|h||13|Rabengasse 2|||1jc|1hi|o
+Abbate Boutique Hotel|h|||Münsterplatz 24|89073||1j5|1hw|o
+Adler|h||||||1by|11k|o
+Apartmenthotels Ramey|h||||||1ln|1ik|o
+Centro Hotel Stern|h||||||1jo|1g7|o
+Economy-Hotel|h||||||1jo|1az|o
+Gasthof Engel|h|3||Loherstraße 35|89081||1sj|1bb|o
+Geschwister-Scholl-Jugendherberge Ulm|ah|||Grimmelfinger Weg 45|89077||1e3|180|o
+Gästehaus Donautal|ah|||Illerstraße 179|||1cv|186|o
+Gästehaus Heigeleshof|mh||||||1ji|1fu|o
+Hirsch|h||||||1c3|10z|o
+Hotel Donautal|h|||Illerstraße 201|89079||1ci|16z|o
+Hotel Neuthor|h|||Neuer Graben 17|||1jt|1gi|o
+Hotel Restaurant Löwen|h|||Klosterhof 41|89077||1in|16y|o
+Hotel Seligweiler|h|||3|89081||1zg|1sc|o
+Hotel am Rathaus|h|||Kronengasse 8,10|89073||1ij|1hg|o
+Hotel am Römerplatz|h|||Römerstraße 67|89077||1gp|1ca|o
+IntercityHotel Ulm|h|||Bahnhofplatz 1/1|89073||1j9|1ey|o
+LAGO Hotel|h|4||Friedrichsau 50|89073||1mw|1n2|o
+Lehrertal Garni|h|||Lehrer-Tal-Weg 3|89075||1lg|1cp|o
+Maison Meissner|h|||Kohlgasse 6|89073||1jf|1ha|o
+Motel One|h|||Münsterplatz 7|89073||1ja|1h0|o
+O sole mio|h||||||1ad|12z|o
+PLAZA INN Ulm|h|||Kässbohrerstraße 18|89077||1ix|1bk|o
+Pension Rösch|mh||||||1im|1gq|o
+Safranberg Hotel|h|||Steinhövelstraße 6|89075||1ml|1kl|o
+Scotty + Emily Hotel Ulm|h|3||Eberhard-Finckh-Straße 17|89075||1pi|1l4|o
+Sternberg|h||||||1i5|17v|o
+Ulmer Münster Hotel|h|2||Münsterplatz 14|89073||1jc|1ha|o
+Ulmer Spatz|h|||Münsterplatz 27|89073||1j0|1ho|o
+Ulmer Stuben|h|||Adolph-Kolping-Platz 11|||1ib|1fj|o
+iQ-Hotel|h|||Lise-Meitner-Straße 26|89081||1q1|12e|o
+Apartement im F4|ap||||||1iy|1ii|mo
+Brera Serviced Apartments|ap||||||1jr|1dm|mo
+Ferienwohnung Abendsonne|ap||||||1m2|12c|mo
+Ferienwohnung Ulm Blaustein|ap||||||1nj|wh|mo

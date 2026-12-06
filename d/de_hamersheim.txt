@@ -1,0 +1,8 @@
+@de_hamersheim|49.1|9.0|de|Haßmersheim
+Gasthof Adler|mh|||Marktstraße 50|74855||1j9|15p|o
+Gästehaus Pröger|mh|||Dölchenstraße 2|74855||1j5|15o|o
+Heuherberge "Zum Alten Marstall"|mh|||Heinsheimer Straße 4|74855||1es|113|o
+Hotel Gasthof zum Ritter|h|3||Neckarstraße 5|||1jx|168|o
+Naturfreundehaus Frankenbacher Haus|ah|||Ziegelhäldenweg 35|74855||1fz|10g|o
+Schloss Hochhausen|h|||Schlossweg 1|74855||1q2|tb|o
+Wirtshaus am Treidelpfad|mh|||Obere Straße 12|74855||1jf|164|o

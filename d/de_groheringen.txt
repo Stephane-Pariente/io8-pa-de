@@ -1,0 +1,5 @@
+@de_groheringen|51.0|11.5|de|Großheringen
+Gutshaus Großheringen|mh|||Straße des Friedens 2|||si|19x|o
+Gutshof Großheringen|mh||||||sq|1aj|o
+Hotel *** Gutshof Sonnekalb|h|3|||||ta|1cf|o
+Wasserturm Großheringen|ch|||Sulzaer Straße 3|99518||tl|179|mo

@@ -1,0 +1,64 @@
+@de_badsoodenallendorf|51.1|9.7|de|Bad Sooden-Allendorf
+Waldhotel Soodener Hof|h|3|57|Hardtstraße 7|||1bs|1zs|o
+Haus Erika|mh||16||||1bk|20v|o
+Haus Johanna|mh||10|Bismarckstraße 6|37242||1bm|218|o
+Simones Landhaus|mh|3|10|Auf dem Ahrenberg 4|37242||1eo|1xl|o
+Pelikans Krone|h||9|Kirchstraße 76|37242||1cb|240|o
+Gasthaus Krug|mh||5|An der Hufe 11|||1ay|1m9|o
+Gästehaus Reins|mh||5|Wilhelm-Büchner-Straße 11|37242||1bj|26o|o
+Deutsches Haus|mh||4|Ackerstraße 56|37242||1bp|256|o
+Landgasthaus "Zum Stern"|mh||4|Klus 17;15|37242||16q|1be|o
+Lange Reihe 6|h||4||||1ak|21p|o
+Gästehaus Axt|mh||3|Königsberger Straße 15|37242||1cn|20s|o
+Gästehaus Dittrich|mh||3||||1az|21b|o
+Klosterschänke|mh||3|Am Tor 3|37242||1ay|21p|o
+Pension Anderswo|mh||2|Brunnenstraße 14|37242||1ak|217|o
+Ahle Schinn|mh|||Fischerstad 1|37242||1bj|243|o
+Alte Post|mh|||Wendischer Markt 1|37242||1an|212|o
+Gästehaus Ambiente|h|||Rosenstraße 8|||1b8|20y|o
+Gästehaus Roselieb|mh|||Eichweg 1|37242||1cw|23f|o
+Haus Brunhilde|mh||||||1bs|20k|o
+Haus Dea|mh|||Berliner Straße 1|37242||1bx|20n|o
+Haus Rum|mh||||||1cs|20w|o
+Haus am Haintor|mh||||||1b3|20m|o
+Heuhotel Kleinvach|mh|||Fährgasse 6|37242||155|29a|o
+Hof Sickenberg|mh|3||Sickenberg 9|37318||1g1|2dl|o
+Hotel Ahrenberg|h|||Auf dem Ahrenberg 5|37242||1ed|1xi|o
+Hotel Central|h|||Am Haintor 3|37242||1b1|20n|o
+Hotel Hilgenfeld|h|||Freiherr-vom-Stein-Straße 23|37242||1c8|1zw|o
+Hotel Martina|h|3||Westerburgstraße 1|37242||1ax|20i|o
+Pension Bräunig|mh|||Lange Reihe 8|37242||1ai|21m|o
+Pension Bräunig|mh|||Balzerbornweg 7|37242||19x|21u|o
+Pension Feldmann|mh||||||1as|21s|o
+Pension Meine Sonne ... Sole Mio|mh|4|||||1ca|1zh|o
+Pension Renate|mh||||||1bt|201|o
+Pension Schulz|mh||||||1aq|224|o
+Schulbauernhof Hutzelberg|mh|||Jahnstraße 4|37242||1m0|1q3|o
+Ulrikes Pension am Kurpark|mh|||Brunnenstraße 12|||1ak|217|o
+Werratal|h|||Kirchstraße 62|37242||1bz|24a|o
+Zur Linde|mh|||Brückenstraße 7|37242||14y|298|o
+Appartement touristique (nom non renseigné)|ap|||Hörnestraße 46|||156|2b0|mo
+Appartement touristique (nom non renseigné)|ap||||||1bv|20a|mo
+Appartement touristique (nom non renseigné)|ap||||||1au|28h|mo
+Chalet (nom non renseigné)|ch||||||1cw|23c|mo
+Chalet (nom non renseigné)|ch|||Auf dem Ahrenberg 14|37242||1e3|1x6|mo
+Ferienhaus Bine|ch|||In den Weiden 6|37242||15s|2a4|mo
+Ferienhaus G. Glorius|ch|||Hohlgasse 6|37242||1bg|24v|mo
+Ferienhaus Vogelsang|ch|||Am Scheiderasen 75|37242||1d8|268|mo
+Ferienhäuser Immke|ch|4|||||1e8|1x6|mo
+Ferienwohnung Lange Reihe 14|ap||||||1af|21i|mo
+Ferienwohnung Leis|ap|||Schulzengasse 2|37242||1bk|24m|mo
+Frau Holle, Gästehaus und Teestube|ap||||||za|1zh|mo
+Fährgassenhof|ap|||Fährgasse 1|37242||155|298|mo
+Gästehaus Jekel|ap||||||1ah|21m|mo
+Gästehaus Kobold|ap||||||1as|229|mo
+Haus Hubertus|ap|||Am Scheiderasen 75|37242||1da|269|mo
+Haus Lieberum|ap|||Untere Bergstraße 2|||1ag|216|mo
+Haus Luib|ap||||||1au|20r|mo
+Haus am Söderwald|ap|||Westerburgstraße 4|37242||1b5|20h|mo
+Kleinvilla|ap|||Brückenstraße 4|37242||14u|295|mo
+Rittergut Kleinvach|ap|||Hörnestraße 12|37242||157|29u|mo
+Sonnenhaus Hüller|ap|||Am Ahrenbach 4|37242||1iw|1zv|mo
+Tiny House|ch|||Steinweg|37242||1c5|23o|mo
+Villa Fredora|ap||||||1ca|20g|mo
+Villa Pauline|ap||||||1at|225|mo

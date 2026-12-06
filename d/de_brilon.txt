@@ -1,0 +1,38 @@
+@de_brilon|51.2|8.4|de|Brilon
+Schlosshotel Brilon-Wald|h||21|Korbacher Straße 76|59929||11r|1e3|o
+Dependance zur Post|mh||15|Königstraße 4|59929||1i6|1av|o
+Buiterling|h||10||||1ia|1as|o
+DAS LOFT Hotel Hölsterloh|h|||Hölsterloh 1|59929||1ev|1g3|o
+DJH Jugendherberge Brilon|ah|||Hölsterloh 3|59929||1f4|1ga|o
+Domschänke|h|||Bontkirchener Straße 24|59929||1cw|1v5|o
+Ferienhof Gisela|mh|||Zur Hebe 17|59929||1uh|1so|o
+Ferienhof Homann|h|||Kräuterhagen 12|59929||1uc|1uu|o
+Haus Hellhohl|h|||Am Schönschede 2|59929||1fe|1f1|o
+Hof Schröder|h|||Kräuterhagen 7|59929||1ty|1uj|o
+Home und Pferde|h|||Auf'm Grünnecken 5|59929||1ty|1uw|o
+Hotel Eulenhof|h|||Untere Bahnhofstraße 3|59929||1zn|1qo|o
+Hotel Rech|h|3|||||1hb|1aj|o
+Hotel Starke GmbH|h|||Am Markt 15|59929||1i9|1ap|o
+Hotel am Kurpark|h|||Hellehohlweg 40|59929||1f3|1cm|o
+Hotel am Wallgraben|h|3||Strackestraße 23|59929||1i6|19k|o
+Hotel zur Post|h|3||Königstraße 7|59929||1i5|1b1|o
+Landgasthof Gruß|h|||Am Hängeberg 1|59929||1d8|1gl|o
+Landhotel Menke|h|3||Korbacher Straße 13|59929||163|1cw|o
+Landhotel Schnier|h|||Mittlere Straße 9|59929||1qj|108|o
+Planken|mh|||An den Linden 6|59929||1zq|1r7|o
+Waldbahnhof Sauerland|h||||||15g|1cs|o
+Haus am Ginsterkopf|ch||4|Am Ginsterkopf 6|59929||13p|1bz|mo
+Chalet (nom non renseigné)|ch||||||1dw|1et|mo
+Chalet (nom non renseigné)|ch||||||1di|1eh|mo
+Chalet (nom non renseigné)|ch||||||1e9|1eb|mo
+Chalet 83|ch||||||1e3|1ei|mo
+Chalet 84|ch||||||1e3|1ef|mo
+Chalet 85|ch||||||1e4|1ee|mo
+Ferienhaus Drei Birken|ch||||||1cm|1ju|mo
+Ferienhaus Eisvogel|ch||||||1d3|1lb|mo
+Ferienheim Rixen|ch|||Rixener Dorfstraße 22|59929||1n0|t7|mo
+Ferienwohnung Dünschede|ap|||Zum Kalkofen 14|59929||1zh|1rs|mo
+Ferienwohnung Schmies|ap|||Zur Kapelle 9|59929||1tp|1tf|mo
+Löffler Hütte|ch||||||1ct|1le|mo
+Sauerländer Tor|ch||||||1bq|1el|mo
+Vakantiehuis Der Bienenkorb|ch|||Sebastianstraße 18|59929||209|1ro|mo

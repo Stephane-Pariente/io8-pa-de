@@ -1,0 +1,6 @@
+@de_gailingenamhochrhein|47.5|8.6|de|Gailingen am Hochrhein
+Hotel Lotus Garden|mh|||Hauptstraße 26|78262||1iw|16l|o
+Hotel Rheingold|h|||Hauptstraße 21|78262||1ix|16h|o
+Johannihof|ah|||Obergailingen 4a|78262||1fm|1cy|o
+Alt-Gailingen|ap||3|Brühlstraße 1|78262||1iw|16s|mo
+Ferienwohnung Wälder|ap|||Kapellenstraße 17|78262||1hf|19e|mo

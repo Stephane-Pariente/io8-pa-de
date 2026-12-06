@@ -1,0 +1,6 @@
+@de_owingen|47.7|9.0|de|Owingen
+Pension Adler|h||7|Lindenstraße 25|88696||ya|1mm|o
+Landgasthof Engel|mh|||Überlinger Straße 27|88696||uw|19s|o
+Ferienwohnungen Happenmühle|ap||4|68|88696||12s|1ks|mo
+Häusernhof|ap||||||yw|1f8|mo
+Risthof|ap|||89|88696||rw|1az|mo

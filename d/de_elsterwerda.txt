@@ -1,0 +1,9 @@
+@de_elsterwerda|51.3|13.4|de|Elsterwerda
+Arcus|h|||Hauptstraße 14|04910||17q|y5|o
+Holzhof|h|||Holzhof 1a|04910||14n|wk|o
+Landhaus Gröden|mh||||||s6|1bz|o
+Omelys|h|||Denkmalsplatz 1|04910||18c|y0|o
+Restaurant Herr K|h|||Breite Straße 5|04910||1bl|sa|o
+Teschners Gasthof Am Glockenturm|h|||Haidaer Straße 38|04910||1bn|sp|o
+Weißes Ross|h|||Hauptstraße 30|04910||183|y7|o
+Appartement touristique (nom non renseigné)|ap|||Breite Straße 5|04910||1bk|s9|mo

@@ -1,0 +1,61 @@
+@de_kiel|54.1|9.9|de|Kiel
+Hampton by Hilton Kiel|h||208|Exerzierplatz 5|24103||1pb|1rp|o
+Me and All Hotel Kiel|h|4|164|Kaistraße 80|24114||1mz|1s9|o
+Steigenberger Conti Hansa|h||164|Schloßgarten 7|24103||1qv|1vd|o
+Garner-Hotel Kiel - Akademie|h||147|Faluner Weg 2|||1qp|1al|o
+Hotel Berliner Hof by Coffee Fellows Hotels|h||91|Ringstraße 6|24103||1nr|1ru|o
+B&B Kiel-Wissenschaftspark|h||88|Fraunhoferstraße 3|24118||1v0|1qm|o
+Astor|h||87|Holstenplatz 1|24103||1p6|1t8|o
+Am Segelhafen Hotel|h|3|57||||1qu|26n|o
+Alte Räucherei|mh|||Julienstraße 11|24148||1q7|21o|o
+Alte Schmiede Pries|mh|||Dorf 22|24159||2c7|1zc|o
+Am Kieler Schloss|h||||||1q4|1uv|o
+Atlantic Hotel|h|4||Raiffeisenstraße 2|24103||1o1|1sq|o
+B&B Hotel Kiel-City|h|||Kaistraße 70|24114||1n6|1sd|o
+B&B Hotel Kiel-Holstenbrücke|h|||Willestraße 8-10|24103||1pn|1tc|o
+Basic Hotel Ostseehalle|h|2||Lange Reihe 5|24103||1p3|1ss|o
+Central Hotel|h|||Preetzer Chaussee 123|24146||1im|249|o
+Centro Hotel Consul|h|||Walkerdamm 11|24103||1ou|1rv|o
+City Hostel Kiel|ah|||Kleiner Kuhberg 32-34|24103||1pj|1s2|o
+DJH Jugendherberge Kiel|ah|||Johannesstraße 1|24143||1nf|1vd|o
+Dietrichsdorfer Hof|h|||Heikendorfer Weg 54|24149||1sg|26i|o
+Flämischer Hof|h|||Flämische Straße 4|24103||1pu|1v0|o
+Förde Hotel Kiel|mo|||Karlstal 14|||1mm|1v6|o
+Gode-Wind|h|||Kurallee 8|24159||2ih|238|o
+Holiday Inn the niu Welly|h|||Andreas-Gayk-Straße 10|24103||1pb|1th|o
+Hostel am Hafen|ah|||Wall 58|24103||1pu|1vd|o
+Hotel Birke|h|||Martenshofweg 2-8|24109||1od|1br|o
+Hotel Gaarden City|h|||Kaiserstraße 62|24143||1mh|1wp|o
+Hotel Kiel by Golden Tulip|h|||Hamburger Chaussee 2|24114||1lw|1qf|o
+Hotel Kiel-Schwedenkai|h|||Holstenbrücke 26|24103||1pb|1u4|o
+Hotel Kieler Förde|h|||Prieser Strand 4|24159||280|22a|o
+Hotel Reimers|mh|||Dorfstraße 2|24146||1ii|243|o
+Hotel Runge|h|||Elisabethstraße 16|24143||1nx|1xd|o
+Hotel Wiking|h|3||Schützenwall 1-3|24114||1p0|1pn|o
+Hotel an der Hörn|h|3||Gablenzstraße 8|24114||1mj|1rm|o
+InterCityHotel Kiel|h|||Kaistraße 54|24114||1np|1sq|o
+Jugend- und Freizeitheim Kahlenberg|ah||||||2ew|27f|o
+Kieler Kaufmann|h|||Niemannsweg 102|24105||1uc|1xy|o
+Kieler Yacht Club|h|||Kiellinie 70|24105||1um|1z4|o
+Liegeplatz 13|h||||||1ob|1rc|o
+Margarethenhöh|mh|||Kirschberg 17|24149||1rr|291|o
+Maritim Hotel Bellevue|h|||Bismarckallee 2|24105||1w8|1xt|o
+Motel Karlstal-Hotel|mo|||Karlstal 18-20|24143||1ml|1va|o
+Olympia Hotel|h|||Drachenbahn 20|24159||2jk|229|o
+Rabe's Hotel|h|||Ringstraße 30|24103||1ny|1r5|o
+Sporthotel Avantage|h|||Braunstraße 40|24145||1es|1ww|o
+Unique|h|3||Kaistraße 30|||1o5|1sy|o
+tom Kyle|h|3||Langer Segen 5a|24105||1ro|1u3|o
+DIE Ferienwohnung in Kiel|ap||2|Fahrenkuhl 3|24145||1ge|1ux|mo
+Stadt-Appartement Die Blaubeere|ap||2|Gneisenaustraße 3|24105||1ul|1t5|mo
+Stadt-Appartement Die Hagebutte|ap||2|Waisenhofstraße 46|24103||1q8|1r8|mo
+Stadt-Appartement Die Kastanie|ap||2|Kastanienstraße 27|24114||1n4|1pr|mo
+Stadt-Appartement Die Quitte|ap||2|Schützenwall 63|24114||1o3|1ne|mo
+Ferienwohnung Heinsen|ap|||Krummbogen 117|||1hl|1n7|mo
+Gemütliches Dachstübchen|ap|||Sonthofener Straße 56|||1go|2ci|mo
+Haus Frohsinn|ch|||Am Kurpark 8|24159||2hw|244|mo
+Kajüte Holtenau|ap|||Strandstraße 1|24159||236|1ya|mo
+Schippers Ruh|ch|||Am Kurpark 10|24159||2hx|242|mo
+Stadt-Appartement Die Macadamia (5.OG)|ap||||||1n3|1pq|mo
+Strandperle|ap|||Fliegender Holländer 25|24159||2j9|22l|mo
+Villa Falkenhorst|ch|||Falckensteiner Strand 35|24159||2bo|28l|mo

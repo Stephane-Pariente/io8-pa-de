@@ -1,0 +1,16 @@
+@de_rhedawiedenbruck|51.7|8.1|de|Rheda-Wiedenbrück
+Albermann|h|||Beckumer Straße 22|33378||u3|1id|o
+Gästehaus|mh||||||xh|103|o
+Hotel Marburg|h|||Marburg 16|33378||13l|14i|o
+Hotel am Doktorplatz|h|||Berliner Straße 19|33378||16a|1h6|o
+Hotel zur Wartburg|h|||Mönchstraße 4|33378||127|1ne|o
+Jägerheim|h|||Am Jägerheim 1|33378||10x|1u9|o
+Königs Hotel am Schlosspark|h|||Berliner Straße 47|33378||16s|1he|o
+Pension Biermann|mh|||Maaßfeld 4|33378||yi|1vh|o
+Pöppelbaum|h|||Am Postdamm 28|33378||11u|22i|o
+Rentruper Hof|mh|||Rentruper Straße 4|33378||yg|198|o
+Reuter|h|||Bleichstraße 3|33378||16s|1h4|o
+Romantik Hotel|h||||||11h|1mb|o
+Sport Hotel|h|||Wasserstraße 40|33378||11e|1n8|o
+Zur Sonne|h|4||Hauptstraße 29|33378||11l|1kf|o
+Maison d'hôtes (nom non renseigné)|mh||||||125|1o2|mo

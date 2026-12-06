@@ -1,0 +1,6 @@
+@de_ottersberg|52.9|8.9|de|Ottersberg
+Bellmann's Gasthof|h|||Landstraße 1|28870||1op|17r|o
+Haus Biederstedt|h|||Am Kindergarten 3|28870||1mw|1vk|o
+Hotel Restaurant Café Berkelmann|h|||Zum Dieker Ort 13|28870||1oa|187|o
+Zur Moorhexe|mh||||||1di|20f|o
+Natur-Luxus FeWo|ap||||||1nq|1c1|mo

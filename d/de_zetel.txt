@@ -1,0 +1,7 @@
+@de_zetel|53.2|7.8|de|Zetel
+Naturfreundehaus Zetel|ah|||An der Hasenweide 42a|26340||1m7|1do|o
+Neuenburger Hof|h|||Am Markt 12|26340||1gi|161|o
+Chalet (nom non renseigné)|ch||||||20l|1gn|mo
+Freizeitclub Grabstederfeld|ch||||||16w|17s|mo
+Onkens Hof|ap|||Astede 59|26340||1e1|190|mo
+Tiefblick 1|ch|||Zetelermarsch 20|26340||20l|1go|mo

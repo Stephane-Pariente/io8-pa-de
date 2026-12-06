@@ -1,0 +1,7 @@
+@de_dietzenbach|49.9|8.6|de|Dietzenbach
+Artrium am Park|h||35|Waldstraße 94|63128||wf|1ll|o
+Alpha|h|4|24|Taunusstraße 15|63128||105|1gz|o
+Hotel Mainstreet|h|3||Offenbacher Straße 35b|63128||y4|1f4|o
+Hotel Sonnenhof|h|4||Otto-Hahn-Straße 7|63128||w6|1hk|o
+Steinberger Hof|h|||Gottlieb-Daimler-Straße 2|63128||wt|1i8|o
+Tiroler Eck|mh||||||x0|1bt|o

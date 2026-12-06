@@ -1,0 +1,13 @@
+@de_bingenamrhein|49.8|7.7|de|Bingen am Rhein
+DJH Rhein-Nahe-Jugendherberge|ah|||Herterstraße 51|55411||1av|1dr|o
+Hotel Krone|h|||Rheinkai 19-20|55411||1b2|1j6|o
+Hotel Köppel|h|||Kapuzinerstraße 12|55411||1ak|1ii|o
+Hotel Römerhof|h|||Am Rupertsberg 10|55411||19y|1gh|o
+Hotel Selmigkeit|h|||Mainzer Straße 218|55411||1az|1tf|o
+Hotel Würth am Freidhof|h|||Freidhof 2|||1aj|1hb|o
+Landgasthof Zurstraßen|mh|||Mainzer Straße 323-325|55411||1ac|1yo|o
+NH Bingen|h|||Museumstraße 3|55411||1b3|1h3|o
+Papa Rhein Hotel & Spa|h|||Hafenstraße 47|55411||1bc|1mt|o
+Weinhotel Michel|h|3||Mainzer Straße 74|55411||1ax|1mi|o
+Hôtel (nom non renseigné)|h||||||19t|1oo|mo
+Lautershof|ap||||||18f|1cl|mo

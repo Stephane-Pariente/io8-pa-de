@@ -1,0 +1,13 @@
+@de_eisenhuttenstadt|52.0|14.4|de|Eisenhüttenstadt
+LAT Hotel & Apartmenthaus Berlin|h|3|103|Beeskower Straße 114|15890||16g|1rh|o
+Hotel Fürstenberg|h||34|Gubener Straße 11-12|15890||13i|22e|o
+Gasthof Schierenberg|h||||||19c|183|o
+Gästehaus Sänger|mh|||Grünstraße 6|15890||15m|1o0|o
+Pension|mh|||Königstraße 47|15890||14d|23w|o
+Pension|mh|||Beeskower Straße 218|15890||16k|1mn|o
+Pension "Zur Sonne"|mh||||||16h|1mh|o
+Pension Stadtmitte|mh|||Königstraße 53|15890||148|23o|o
+Schönfließer Stuben|mh||||||16d|1qe|o
+Zum Schnauz|mh|||Gubener Straße 63|15890||11v|20f|o
+Forellenhof|ch||||||17r|18i|mo
+Pension & Zimmervermietung|ap|||Beeskower Straße 8|15890||154|1yo|mo

@@ -1,0 +1,10 @@
+@de_ingelfingen|49.1|9.5|de|Ingelfingen
+Ferienhof Ilse|mh|||Friedhofstraße 23|||1tf|1af|o
+Gasthaus Rose|h||||||1i8|w1|o
+Haus Nicklass|h||||||1j0|17t|o
+Jäger's Landhaus Rössle|h||||||1i6|w6|o
+Landgasthof Lell|h||||||1l3|1ff|o
+Rustikana|mh||||||1fs|xa|o
+Schlosshotel Ingelfingen|h||||||1jr|16c|o
+Lumina Apartments|ap|||Gemünderstraße 4|74653||1ir|16a|mo
+Robin May Ferienwohnungen|ap|||Am Hohenberg 5|74653||1jr|16t|mo

@@ -1,0 +1,34 @@
+@de_bernauimschwarzwald|47.6|7.9|de|Bernau im Schwarzwald
+Landgasthof Bergblick|h|3|12|Hasenbuckweg 1|79872||1mo|zh|o
+Pension Hofeck|mh||7|Hofeckweg 2|79872||1pl|vn|o
+Behringer|mh|||Gässlewaldweg 11|79872||1gz|18v|o
+Bären|h|||Weiherweg 1|79872||1gd|157|o
+Das Rössle|h|||St.-Johann-Weg 2|79872||1k8|11s|o
+Gasthaus Löwen|mh|||Dorf-Hauptstraße 18|79872||1lw|10x|o
+Gasthof Schwarzwaldhaus|h|||Am Kurpark 26|79872||1jj|128|o
+Gästehaus Bernau|mh|||Kaiserhausstraße 99|79872||1iz|1ak|o
+Gästehaus Sonnenhof|mh|||Rathausstraße 5|79872||1kn|112|o
+Haus Rosenfelder|mh|||Riggenbacher Weg 27|79872||1kf|13f|o
+Haus der Balance|ah|||Kaiserhausstraße 97|79872||1j5|1a4|o
+Hotel Breggers Schwanen|h|4||Todtmooser Straße 17|79872||1gv|15x|o
+Hotel Landgasthof Adler|h|||Riggenbacher Landstraße 10|79872||1jw|14p|o
+Krunkelbachhütte|mh|||Krunkelbachweg 10|79872||1rk|10f|o
+Appartement Bergblick|ap||||||1mq|zm|mo
+Baur|ap||||||1jm|11v|mo
+Bernau Dorf|ap||||||1md|10q|mo
+Chalet (nom non renseigné)|ch||||||1fr|14n|mo
+Chalet (nom non renseigné)|ch|||Hofstraße 6|79872||1pe|w8|mo
+Chalet (nom non renseigné)|ch||||||1fe|14c|mo
+Haus Alb|ap||||||1hw|15v|mo
+Haus Anni Karrach|ap||||||1jv|147|mo
+Haus Sahner|ap||||||1jm|11k|mo
+Haus Schweizer|ap||||||1m7|114|mo
+Haus Tannruh|ap||||||1kl|11e|mo
+Janssen|ap||||||1j3|124|mo
+Kirchenrain Hof|ch|||Hofstraße 8|79872||1pg|w4|mo
+Martina Bauer|ap|||Hofstraße 4|79872||1pd|wc|mo
+Schwarzwaldbauernhaus Bernau|ch|||Schmiedeweg 1|||1he|170|mo
+Schwarzwaldhaus Waltraud Baur|ap||||||1gk|150|mo
+Skilift Hofeck|ap||||||1pi|va|mo
+Troendle-Hus|ap||||||1hh|1a2|mo
+Verena|ap||||||1h7|16r|mo

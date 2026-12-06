@@ -1,0 +1,5 @@
+@de_kirchenlamitz|50.0|11.8|de|Kirchenlamitz
+Gästehaus Sonnenschein|mh||||||16d|13t|o
+Jagdschloß Fahrenbühl|h|||14|95158||1g8|1a6|o
+Naturfreundehaus Epprechtstein|ah|||Epprechtstein 5|95158||14t|zm|o
+Buchhaus Vier|ch|||4|95158||13q|zm|mo

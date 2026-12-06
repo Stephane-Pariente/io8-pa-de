@@ -1,0 +1,7 @@
+@de_wiesloch|49.1|8.5|de|Wiesloch
+Best Western Plus Palatin Boarding House|mh|4|19|Ringstraße 12|69168||1hr|1ju|o
+Hotel Freihof|h||10|Schustergasse 6|69168||1i1|1jk|o
+Adler|h||||||1i9|1ju|o
+Best Western Plus Palatin|h|||Ringstraße 17-19|69168||1hi|1jt|o
+Gasthof Kurpfalz|mh||||||1hu|1hr|o
+Ifen|h||||||1h6|1du|o

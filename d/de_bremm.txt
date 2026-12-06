@@ -1,0 +1,15 @@
+@de_bremm|49.9|7.0|de|Bremm
+Hotel Restaurant Hutter|h||42|Moselstraße 30|56814||1jr|wr|o
+Hotel Weinhaus Berg|h|3|24|Moselstraße 39|56814||1jk|wx|o
+Gästehaus Am Kloster Stuben|mh||5|Moselstraße 12|56814||1k8|wg|o
+Gästehaus Treis|mh||4|Calmontstraße 11|56814||1jj|wg|o
+Pension Kölsch|mh||3|Moselstraße 3|56814||1kh|we|o
+Pension Kölsch|mh||3|Brunnenstraße 92|56814||1j2|w6|o
+Pension Schmitz|mh||3|Calmontstraße 7|56814||1jl|we|o
+Gästehaus Lotte Unzen|mh||2|Calmontstraße 26|56814||1jf|wk|o
+Gästezimmer Zelt|mh||2|Gartenstraße 3|56814||1jl|wq|o
+Weinbau & Gästehaus Schmitz|mh||2|Moselstraße 35|56814||1jm|wu|o
+Weingut Schmitz|mh||1|Auf Cales 42|56814||1ir|x5|o
+Appartement touristique (nom non renseigné)|ap||||||1jp|wr|mo
+Marie|ch||||||1jy|wi|mo
+Weingut und Vinothek Oster-Franzen GbR|ap|||Calmontstraße 96|56814||1ie|ye|mo

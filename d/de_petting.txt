@@ -1,0 +1,9 @@
+@de_petting|47.7|12.6|de|Petting
+Chalet (nom non renseigné)|ch||||||1p9|1tl|mo
+Chalet (nom non renseigné)|ch|||Salzburger Straße 33|83367||1f9|1yu|mo
+Ferienhof Stubern - Ferienwohnung Brunner|ap|||1|83367||1gp|1fd|mo
+Ferienwohnung VILLA|ch|5||1|83367||1oe|1ig|mo
+Ferienwohnungen GÜTL|ap|||1|83367||1of|1ic|mo
+Ferienwohnungen Junger|ap|||2|83367||1md|1qn|mo
+Ferienwohnungen Seehof|ap|||1|83367||1ng|1kb|mo
+Peterkainhof|ap|||Seestraße 21|83367||1nh|1n2|mo

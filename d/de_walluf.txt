@@ -1,0 +1,6 @@
+@de_walluf|49.9|8.0|de|Walluf
+Hotel Alt Walluf|h||12|Hauptstraße 34|65396||11d|18b|o
+An den Weinbergen|mh|||Eilweg 18|65396||12n|12p|o
+Hotel-Restaurant Ruppert|h|||Hauptstraße 61|65396||11x|18w|o
+Zum neuen Schwan|h|||Rheinstraße 3|65396||116|18l|o
+Zum weißen Mohren|h|||Rheinallee 2|65396||11f|190|o

@@ -1,0 +1,6 @@
+@de_mozen|53.8|10.0|de|Mözen
+Dunker's Gasthof|h||||23795||uz|20z|o
+Haus Rothfos|ah|||Wiesengrund 20|23795||vr|1x5|o
+Jugendzeltplatz Wittenborn|ah||||||wi|1su|o
+Kleines Landhotel Schafhaus|h||||||xl|1bn|o
+Ferienwohnung Rossberg|ap||||||y2|1r1|mo

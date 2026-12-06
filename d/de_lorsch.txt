@@ -1,0 +1,7 @@
+@de_lorsch|49.5|8.4|de|Lorsch
+Gasthof und Pension Zum Lamm|h|||Bahnhofstraße 16|64653||175|1ah|o
+Hotel Jäger|h||||||187|1as|o
+Hotel Karolinger Hof|h||||||183|1a7|o
+Schillereck|mh||||||173|19b|o
+Chalet (nom non renseigné)|ch||||||16n|19g|mo
+Gästehaus Swider|ch|||Siegfriedstraße 2|64653||16m|17w|mo

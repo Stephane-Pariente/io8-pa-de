@@ -1,0 +1,5 @@
+@de_wenzenbach|0|0|de|Wenzenbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienwohnung Amelie|ap|||Zeitlhofgarten 13|93173||||m|1
+Ferienwohnung Schleinkofer|ap|||Regensburger Straße 20|93173||||m|1
+Schloss Schönberg|x|||Am Schloß 2|93173||||m|1

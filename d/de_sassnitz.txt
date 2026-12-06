@@ -1,0 +1,50 @@
+@de_sassnitz|54.3|13.4|de|Sassnitz
+Kurhotel Sassnitz|h||90|Hauptstraße 1|18546||1ni|1uu|o
+Top Motel|mo||44|Gewerbepark 6|18546||1no|1ku|o
+Alter Reichshof|mh||||||1ok|1zg|o
+Aparthotel Königslinie|h|||Neu Mukran 15|18546||1dy|1cs|o
+Atelierhaus am Schmetterlingspark|mh||||||1m3|1qc|o
+Baumhaus Hagen|h|||Hagensches Baumhaus 1|18546||20e|1ta|o
+Bungalow|mh|||Weddingstraße 43|||1pb|20t|o
+Ferienanlage "Weiße Möwe" Staphel|h||||||1ej|1bh|o
+Ferienwohnung Strandjen Sassnitz|mh|||Am alten Kreidebruch 14 a|18546||1ot|1wy|o
+Gastmahl des Meeres|h|||Strandpromenade 2|18546||1ny|1xv|o
+Haus zur Piratenschlucht|mh||||||1pn|21i|o
+Hotel Mukran|h|||Neu Mukran 27|18546||1el|1ak|o
+Hotel Waterkant|h|||Walterstraße 3|||1nn|1vs|o
+Hotel zum Hafen|mh|||Hafenstraße 3|18546||1oh|1wx|o
+Kapitänsmesse|mh|||Walterstraße 8|||1nt|1w8|o
+Kutscherhaus|mh||||||1op|1za|o
+Meeresgruß|h|||Ringstraße 8|18546||1oc|1yv|o
+Parkhotel del Mar|h|||Hauptstraße 36|18546||1oq|1yc|o
+Pension Hafenquartier|mh||||||1ok|1wz|o
+Pension Klande|mh||||||1ow|1x0|o
+Pension Kreidefels|mh||||||1oy|1zx|o
+Pension Lenz|mh||||||1os|1wy|o
+Pension Schneidereit|mh|||Hermann-Bebert-Straße 11|18546||1oh|1ww|o
+Pension Villa Elisabeth|mh|||Bergstraße 20|||1ot|1zd|o
+Rügen-Hotel|h|||Seestraße 1|18546||1nl|1v8|o
+Villa Aegir|h|||Mittelstraße 5|18546||1nw|1wm|o
+Villa Anna|h|||Johannes-Brahms-Straße 6|18546||1ol|1yp|o
+Villa Gustavia|mh||||||1oq|1z8|o
+Villa Meeresblick|h||||||1oc|1yy|o
+Villa Seestern|mh||||||1o6|1xt|o
+Villa Sophia|mh||||||1pi|216|o
+Villa „Zur Altstadt“|mh|||Bachpromenade 4|18546||1oe|1za|o
+Zum Hülsenkrug|mh|||Neu Mukran 8|18546||1e9|1da|o
+Auszeit|ap||3|Bahnhofstraße 7a|18546||1nf|1un|mo
+Penthouse 19|ap||3|Strandpromenade 8|18546||1ob|1zk|mo
+Penthouse 20|ap||3|Strandpromenade 8|18546||1oc|1zm|mo
+Appartement touristique (nom non renseigné)|ap|||Ringstraße 7|18546||1oc|1ys|mo
+Chalet (nom non renseigné)|ch|||Birkenweg 28a|18546||1nn|1tf|mo
+Ferienhaus Erlengrund|ch||||||1el|1c7|mo
+Ferienhaus Leuchtturmblick Rügen|ch|||Bahnhofstraße 11|18546||1na|1us|mo
+Ferienhaus Trelleborg|ch|||Trelleborger Straße 4b|||1mq|1te|mo
+Ferienwohnung Flintstone|ap|||Neu Mukran 34a|18546||1eo|1c6|mo
+Fürstenhof|ap|||Rosenstraße 11|18546||1o9|1z3|mo
+Kleine Rosenvilla|ch|||Rosenstraße 1|18546||1oo|1z2|mo
+Luv & Lee|ap|||Mittelstraße 10|18546||1oa|1w6|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bergstraße 17|||1ov|1zm|mo
+Sonnenbad|ap|||Ringstraße 6a|18546||1of|1yn|mo
+Villa Am Steinbach|ch|||Rosenstraße 16|18546||1oo|1z5|mo
+Villa Nause|ap|||Ringstraße 4|18546||1od|1yd|mo

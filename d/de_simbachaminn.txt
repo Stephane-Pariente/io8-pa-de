@@ -1,0 +1,11 @@
+@de_simbachaminn|48.1|12.8|de|Simbach am Inn
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension Moosbräu|mh||20|Pfarrkirchner Straße 27|84359||1aw|1py|o
+Göttler|mh|||Pfarrkirchner Straße 18|84359||1au|1qj|o
+Kirchberger Hof|h|||Matzenhof 2|84359||1i3|1i8|o
+Motel Inn|h|||Münchner Straße 86|84359||18u|1lt|o
+Wimmer Weißbräu|h|||Schulgasse 6|84359||1ab|1r1|o
+Appartement touristique (nom non renseigné)|ap|||Dorfstraße 20|||5e2|1mb|mo
+Appartement touristique (nom non renseigné)|ap|||Am Kirchplatz 1|||54v|1qw|mo
+Ferienwohnung Denk|ap|||Dattenbach 3|84359||54z|1pw|m|1
+Wohnmobilstellplatz Simbach|cp|||An der Gollinger Str. 7|84359||||m|1

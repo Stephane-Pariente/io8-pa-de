@@ -1,0 +1,5 @@
+@de_oppach|50.9|14.3|de|Oppach
+Gondelfahrt|h|||Am Alten Graben 5|02736||16t|1iv|o
+Heiterer Blick|mh|||August-Bebel-Straße 60|02736||15u|1m0|o
+Ferienhaus Jägerhaus Oppach|ch||5|Jägerhausstraße 8|02736||185|1ow|mo
+Skihütte|ch||||||175|1p6|mo

@@ -1,0 +1,13 @@
+@de_schaufling|48.7|12.9|de|Schaufling
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Landgasthof Düllhof|mh||7|Ensmannsberg|94571||17p|1bj|o
+Landhaus Lehnerhof|pe|||Nadling 72|94571||16o|140||1
+Camping Landgasthof Düllhof|cp|||Ensmannsberg 3|94571||||m|1
+Düllhof-Austragshäusl|ch|||2|94571||17q|1bn|mo
+FeWo Böhaming|ap|||Böhaming 13|94571||||m|1
+Ferienhaus am Edberg|ap|||Edbergstraße 14|94571||||m|1
+Ferienhof Streicher|ap|||Geßnach 9|94551||||m|1
+Ferienwohnung Gawlik|ap|||Schützing 2b|94571||119|z2|m|1
+Haus Rusel|ap|||Rusel 121|94571||||m|1
+Landgasthof Düllhof am Hausstein|cp|||Ensmannsberg 3|94571||||m|1
+Landhaus Gulde|ap|||Martinstetten 2|94571||||m|1

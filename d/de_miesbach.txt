@@ -1,0 +1,5 @@
+@de_miesbach|47.6|11.7|de|Miesbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension Wendelstein Miesbach|pe|||Bayrischzeller Straße 9|83714|||||1
+Bayerischer Hof Miesbach|x|4||Oskar-von-Miller-Str. 2-4|83714||1ie|12j|m|1
+House of Gaming|ap|||Oskar-von-Miller-Straße 3|||1ig|122|mo

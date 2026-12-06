@@ -1,0 +1,8 @@
+@de_rickenbach|47.4|7.8|de|Rickenbach
+Begegnungsstätte St. Fridolin|ah|||Wehrer Straße 2|79736||1u2|140|o
+Gasthaus Adler|h||||||1p3|1dp|o
+Gästehaus Willaringen|mh|||Willaringen 15|79736||1lb|1ch|o
+Haus am Wald|mh|||Jurablick 4|79736||1g3|18l|o
+Biohof Gerspach|ap|||Schweikhof 23|79736||1is|1ek|mo
+Haus Uschi|ap|||Sonnenweg 31a|79736||1ug|1fh|mo
+Pension Sonne|ap|||Hohlgasse 1|79736||1qm|1kj|mo

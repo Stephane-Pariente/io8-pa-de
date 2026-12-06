@@ -1,0 +1,22 @@
+@de_kothenanhalt|51.6|11.8|de|Köthen (Anhalt)
+Apart-Pension|mh|||Maxdorfer Straße 2|06366||17p|196|o
+City Pension Köthen|mh|||Neustädter Platz 3|06366||16a|1dp|o
+Hotel "Stadt Köthen" GmbH & Co. KG|h|||Friedrich-Ebert-Straße 22|06366||||o
+Hotel Anhalt|h|||Ludwigstraße 53|06366||15g|1dv|o
+Pension "Brauhaus Köthen"|mh||||||166|1cz|o
+Pension "Zum Rüdesheimer"|mh|||Friedrich-Ebert-Straße 48|06366||16e|1fg|o
+Pension "Zur Erholung"|mh||||||16i|1ts|o
+Pension & Ferienwohnungen am Ratswall|mh|||Ratswall 10b|06366||18c|1d0|o
+Pension Akazie|mh|||Akazienstraße 5a|06366||17a|1gc|o
+Pension Feldner|mh|||Hallesche Straße 53|06366||154|1bo|o
+Pension Köthen|mh|||Merziener Straße 45 a|06366||16m|1li|o
+Pension Lehmann|mh|||Friedhofstraße 25|06366||157|1d5|o
+Pension Rosi|mh||||||151|19b|o
+Pension Siegl|mh|||Merziener Straße 91|06366||16q|1kp|o
+Pension Streblow|mh|||Querstraße 13|06366||15s|1f2|o
+W. Müns|mh|||Sebastian-Bach-Straße 36|06366||14v|19s|o
+Zur Schlachteplatte|mh||||||16h|1dl|o
+Ferienwohnung Karkosch|ap|||Baasdorfer Straße 36|06366||153|1dg|mo
+Ferienwohnung Northoff|ap|||Luisenstraße 11|06366||14x|1fo|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ae|10t|mo
+Pension Ferienwohnung Zimmervermietung in Citynähe|ap|||Querstraße 13|06366||15s|1f1|mo

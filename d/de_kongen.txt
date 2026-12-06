@@ -1,0 +1,5 @@
+@de_kongen|48.5|9.2|de|Köngen
+Dasluki|h|||Plochinger Straße 10|73257||1e5|1an|o
+Hotel Krone|h|||Kiesweg 33|73257||1eo|19m|o
+Hotel Restaurant Schwanen|h|||Schwanenstraße 1|73257||1fc|19h|o
+Neckartal|h|||Bahnhofstraße 19|73257||1dh|1ag|o

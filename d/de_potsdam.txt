@@ -1,0 +1,99 @@
+@de_potsdam|52.2|12.8|de|Potsdam
+Kongresshotel Potsdam|h|4|446|Am Luftschiffhafen 1|14471||1cz|1nq|o
+Dorint Sanssouci Berlin/Potsdam|h|4|309|Jägerallee 20|14469||1m4|1yd|o
+Mercure Hotel Potsdam City|h|4|210|Lange Brücke|14467||1ht|207|o
+Holiday Inn Express|h||198|Am Kanal 15|14467||1j0|20s|o
+Hampton by Hilton Potsdam Babelsberg|h||168|Ahornstraße 6|14482||1f0|2g3|o
+Le doux Souvenir|h||145|Friedrich-Ebert-Straße 88|14467||1k9|1zk|o
+MAXX by Steigenberger Sanssouci Potsdam|h||137|Allee nach Sanssouci 1|14471||1jn|1wc|o
+Ascot Bristol|h|4|94|Asta-Nielsen-Straße 2|14480||1ba|2mj|o
+greet Hotel Potsdam am Park Sanssouci|h|3|91|Forststraße 79|14471||1ht|1mx|o
+Seminaris Sunday Hotel Potsdam Babelsberg|h|4|87|Rudolf-Breitscheid-Straße 190|14482||1ia|2ix|o
+Filmhotel "Lili Marleen"|h||65|Großbeerenstraße 75 A|14482||1g0|2bc|o
+Landhotel Potsdam|h||58|Reiherbergstraße 33|14476||1lc|1ab|o
+Altstadt Hotel|h||42|Dortustraße 10|14467||1jx|1ye|o
+Hotel am Luisenplatz|h|4|38|Luisenplatz 5|14471||1jg|1wf|o
+Waveboard|h||37|Schiffbauergasse 13a/b|14467||1kk|24c|o
+Pension Am Findling|mh||35|Großbeerenstraße 105|14482||1fu|2co|o
+Hotel am Großen Waisenhaus|h||34|Lindenstraße 28/29|14467||1iv|1xn|o
+Hotel zum Hofmaler|h||18|Gutenbergstraße 73|14467||1k8|20o|o
+Pension Zeitlos|mh||14|Rudolf-Breitscheid-Straße 64|14482||1hg|2ax|o
+Hotel Walhalla|h|2|12|Dortustraße 5|14467||1k4|1yg|o
+Seminarhaus|ah||4|Rudolf-Breitscheid-Straße 164|14482||1ia|2gt|o
+Pension Mittenentzwei|mh||3|Grenzstraße 7|14482||1iz|29v|o
+Amaroo Apartment Kiewitt|mh||2|Auf dem Kiewitt 8|14471||1hd|1uy|o
+Pension Sanssouci Holidays|mh||2|Hegelallee 17|14467||1k9|1xk|o
+Albrechtshof|h|||Potsdamer Chaussee 104|14476||230|2bl|o
+Altes Haus|mh|||Meistersingerstraße 17|14471||1if|1t8|o
+Altstadt Pension|mh|||Charlottenstraße 89|14467||1jk|1zq|o
+Ambassador Potsdam|h|||Lessingstraße 35|14482||1i1|2dm|o
+Anno 1900 Hotel Babelsberg|h|||Stahnsdorfer Straße 68|14482||1hc|2fo|o
+Apart Pension Babelsberg|h|||August-Bier-Straße 9|14482||1je|2et|o
+Apartmentpension am Krongut|mh|||Potsdamer Straße 46|14469||1oq|1nx|o
+B&B Hotel Potsdam|h|||Babelsberger Straße 24|14473||1hh|22w|o
+Design Apartments Potsdam|mh||||||1ko|20n|o
+FRITZ Aparthotel Potsdam|h|||Weberplatz 17|14482||1ht|29u|o
+Filmeck-Apartements|mh||||||1er|2hn|o
+Gästehaus Garni Roggenbuck|mh|||Eschenweg 28|14476||1zl|1bf|o
+Gästehaus Urban|mh|||Charlottenstraße 97|14467||1jh|1z0|o
+Haus am Wald|mh|||Ravensbergweg 16a|14478||1bt|261|o
+Hotel Brandenburger Tor Potsdam|h|4||Brandenburger Straße 1|14467||1jd|1x2|o
+Hotel Garni Kranich|mh|||Kirschallee 57|14469||1qe|1v6|o
+Hotel Schloß Kartzow|h|4|||||28x|1dz|o
+Hotel am Jägertor|h|4||Hegelallee 11|14467||1kd|1y4|o
+Hotel garni Am Katharinenholz|h|||Amundsenstraße 24 d|14469||1oj|1pb|o
+Hotel im Hofgarten|h||||||23o|2e5|o
+Inselhotel Potsdam|h|4||Hermannswerder 30|14473||1e4|1s9|o
+Jugendbildungsstätte HOchLLAND|mh|||Holzmarktstraße 12|14467||1ju|23c|o
+Jugendherberge Potsdam|ah|||Schulstraße 9|14482||1gx|296|o
+Kaiser-Friedrich-Apartment-Haus|mo|||Kaiser-Friedrich-Straße 115|14469||1l0|1iw|o
+Landgut Nedlitz|h|||Lerchensteig 40b|14469||1un|1rp|o
+Pension Bolle|mh|||Kietzer Straße 8|14476||22s|1mm|o
+Pension Havelbucht|mh|||Schopenhauerstraße 39|14467||1io|1wx|o
+Pension Mark Brandenburg|mh|||Heinrich-Mann-Allee 71|14478||1d1|26t|o
+Pension Remise Blumberg|mh||||||1ki|1wo|o
+Pension Sanssouci|h|||Zeppelinstraße 164a|14471||1i8|1uu|o
+Pension Unicat|mh|||Karl-Liebknecht-Straße 26|14482||1i1|29l|o
+Pension Weller am Krongut|mh||||||1ni|1sc|o
+Pension am Filmpark|mh|||Großbeerenstraße 235|14480||1ef|2iv|o
+Pension am Holländischen Viertel|mh|||Leiblstraße 12|14467||1kl|21y|o
+Quartier Potsdam Hostel|ah|||Ribbeckstraße 41|14469||1lz|1rp|o
+Ruden|mh||||||1zh|1uj|o
+V60|mh|||Drewitzer Straße 41|14478||19k|2cl|o
+Villa Fritz|mh||||||1l4|23s|o
+Villa Monte Vino|h|||Gregor-Mendel-Straße 27|14469||1ku|1w5|o
+the niu Amity|h||||||1h1|212|o
+Seedblick|ch||3||||18g|1pn|mo
+Eisvogel|ch||2||||18j|1pq|mo
+Haus Weißenstein|ap||2|Goethestraße 34|14482||1ij|2dg|mo
+Sonnenschein|ch||2||||18h|1pp|mo
+Angerapartment|ap|||Neuendorfer Anger 3|14482||1gk|280|mo
+Apartment Babelsberg|ap|||Weberplatz 16|14482||1hw|29s|mo
+Apartmenthaus Gutenberg 78|ap|||Gutenbergstraße 78|14467||1k5|208|mo
+Apartmenthaus im Holländischen Viertel|ap|||Mittelstraße 29|14467||1kg|20l|mo
+Appartement touristique (nom non renseigné)|ap||||||18x|1lm|mo
+Appartement touristique (nom non renseigné)|ap|||Berliner Straße 127|14467||1lf|243|mo
+Bett-Point|ap||||||1l7|1zp|mo
+Boarding Haus Potsdam|ap|||Helene-Lange-Straße 18/18a|14469||1le|1zj|mo
+Boarding-House Lindenstraße|ap|||Lindenstraße 41|14467||1iy|1xw|mo
+Das Grüne Apartment der Mitte|ap|||Charlottenstraße 98|14467||1ji|1yy|mo
+Ferienapartement Potsdam|ap|||Lindenstraße 65|14467||1k6|1y8|mo
+Ferienhaus Brauhausberg|ch|||Max-Planck-Straße 10a|14473||1gk|20i|mo
+Ferienlounge Potsdam|ap||||||1wh|1sx|mo
+Ferienwohnungen Wankelmuth|ap|||Geschwister-Scholl-Straße 8|14471||1hx|1tl|mo
+Halbe Treppe|ch|||Gregor-Mendel-Straße 8|14469||1l1|1x8|mo
+Haus Vogelsang|ch||||||1bu|263|mo
+Kleines Glück|ap|||Gutenbergstraße 85|14467||1k4|1zs|mo
+Kornblume|ap|||Hebbelstraße 56|14467||1ka|20z|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wublitzstraße 20|14469||1sh|17p|mo
+Pension Scheffler|ap|||Grenzstraße 11|14482||1j3|29p|mo
+Pension am Stadion|ap||||||1j6|2a8|mo
+Petit Logis|ap|||Brandenburger Straße 70|14467||1ji|1x3|mo
+Potsdam Apart|ch||||||22b|2a3|mo
+Restaurant Otto Hiemke|ap|||Karl-Gruhl-Straße 55|14482||1ij|2ad|mo
+Waldbad Templin|ch|||Templiner Straße 103|14473||18i|1pq|mo
+Winzerhof-Potsdam|ap|||Birkenstraße 9|14469||1mb|20i|mo
+Zimmer am Filmpark|ap|||Großbeerenstraße 99|14482||1fx|2ca|mo
+cosa apart|ap|||Lindenstraße 58|14467||1jx|1y6|mo
+elisapart - Apartments am Sommerschloss|ap|||Zeppelinstraße 143|14471||1hf|1tc|mo
+jad's|ap|||Benkertstraße 19|14467||1kd|20g|mo

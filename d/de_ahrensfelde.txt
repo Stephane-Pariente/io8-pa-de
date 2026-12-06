@@ -1,0 +1,10 @@
+@de_ahrensfelde|52.4|13.4|de|Ahrensfelde
+Ingos Gerüchteküche|mh||5|Bernauer Straße 3|16356||1km|yi|o
+Aragon|h|||Kietz 2a|16356||1l8|1ov|o
+Gaststätte Lindenstübchen|mh|||Gudrunstraße 49|16356||1lc|193|o
+Hotel Lindenberger Hof|h|||Karl-Marx-Straße 4|16356||1jx|x6|o
+Pension Falkenberg|mo||||||1c7|17s|o
+Pension M. Buttke|mh|||Schillerstraße 2|16356||1f0|19p|o
+Pension Woite|mh|||Birkholzer Allee 48|16356||1l5|19p|o
+Pension Woite|mh|||Birkholzer Allee 90|16356||1jh|178|o
+Pension am Wuhlefließ|mh||||||1cl|1ct|o

@@ -1,0 +1,6 @@
+@de_kups|50.1|11.1|de|Küps
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension Fiedler|mh||||||w4|1i4|o
+Pension Gerti|mh|||Am Sportplatz 37|96328||va|1d6|o
+Appartement touristique (nom non renseigné)|ap|||Am Sportplatz 7|96328||vi|1dd|mo
+Ferienwohnung Ruf|ap|||Hummenberg 10|96328||||m|1

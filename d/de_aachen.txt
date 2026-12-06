@@ -1,0 +1,67 @@
+@de_aachen|50.5|5.9|de|Aachen
+Hampton by Hilton Aachen Tivoli|h|3|164|Merowingerstraße 2|52070||288|1i0|o
+INNSIDE by Melia|h||158|Sandkaulstraße 20|52062||25n|1gf|o
+B&B Hotel Aachen-City|h||144|Großkölnstraße 57-63|52062||257|1fz|o
+Hotel Leonardo|h||99|Krefelder Straße 221|52070||2ao|1kd|o
+Best Western Plus Hotel Regence|h|4|60|Peterstraße 71|52062||256|1h6|o
+DJH Jugendherberge Aachen - Euregionales Jugendgästehaus|ah||55|Maria-Theresia-Allee 260|52074||1y5|1bx|o
+Hotel Marina|h||11|Trierer Straße 546|52078||1z9|1ww|o
+Brunnenhof|h||10||||1ls|26j|o
+A&O Hostel Hauptbahnhof|h|||Hackländerstraße 5|52064||22k|1hm|o
+Am Bismarckturm|h|||Monschauer Straße 44|52076||1wv|1ka|o
+Apartments Villaana|h|||Krefelder Straße 22|52070||27d|1hg|o
+Aquis Grana|h|4||Büchel 32|52062||24k|1fs|o
+B&B Hotel Aachen City-Ost|h|||Jülicher Straße 10-12|52070||25b|1ig|o
+B&B Hotel Aachen-Hbf|h|2||Zollernstraße 2|52066||22q|1ic|o
+B&B Hotel Aachen-Nord|h|1||Strangenhäuschen 15|52070||2bt|1my|o
+Baccara|h|||Turmstraße 174|52064||24r|1br|o
+Bestprice Hotel|h|||Römerstraße 5-9|52064||22p|1h6|o
+Bestprice Hotel|h|||Friedlandstraße 20|52064||227|1fv|o
+Boarding House Rathsmühle|h|||Schloss-Rahe-Straße 17|52072||2at|1bb|o
+Boarding House am Hühnerdieb|h|||Rommelsgasse 2-3|52062||24m|1ff|o
+Campus Boardinghouse|mh|||Keltenstraße 2|52074||230|zn|o
+City Apartments Regence|h|4|||||25c|1he|o
+Cityhotel Kaiser Karl|h|||Jülicher Straße 1|52070||25f|1i7|o
+Das Loft Apartments|h|||Stiftstraße 39-43|52062||24l|1hw|o
+Forsthaus Schöntal|h|||Kornelimünsterweg 101|||1wr|1nq|o
+Gästehaus am Salvatorberg|mh|||Salvatorberg 1|52070||270|1fo|o
+Gästezimmer Siminciuc|mh|||Roermonder Straße 552|52072||2eb|18p|o
+Hansa Haus|h||||||24y|1wf|o
+Haus Daphne|h||||||24q|1j5|o
+Hotel 3 Könige|h|||Büchel 5|52062||24s|1fc|o
+Hotel Am Bahnhof|h|||Bahnhofplatz 8|52064||22s|1gw|o
+Hotel Brabant|h|||Stolberger Straße 42|52068||24m|1mr|o
+Hotel Buschhausen|h|3||Adenauerallee 215|52066||1yl|1kl|o
+Hotel Granus|h|3||Passstraße 2a|52070||25m|1j4|o
+Hotel Klenkes|h|||Lagerhausstraße 5|52064||22l|1gb|o
+Hotel Krone|h|3||Jülicher Straße 91a|52070||25x|1ju|o
+Hotel Lousberg|h|||Saarstraße 108|52062||26b|1g4|o
+Hotel Marx|h|||Hubertusstraße 33|52064||22u|1dq|o
+Hotel Rosenpark Laurensberg|h|||Adele-Weidtman-Straße 87-93|52072||2bn|19v|o
+Hotel Soers|h||||||28i|1ik|o
+Hotel Zur Abtei|h|||Napoleonsberg 132|52076||1rk|25q|o
+Hotel am Marschiertor|h|||Wallstraße 1-7|52064||22l|1g1|o
+Ibis Aachen Marschiertor|h|2||Friedlandstraße 8|52064||22c|1fn|o
+Ibis Budget Aachen City|h|1||Schumacherstraße 12|52062||24z|1hd|o
+Im Krebsloch|h|||Napoleonsberg 54|52076||1sz|23z|o
+Jugendbildungsstätte Rolleferberg|ah|||Rollefbachweg 64|52078||1v6|23a|o
+Klenkes Appartements|h|||Heinrichsallee 46|52062||24w|1ia|o
+Limehome Aachen Vereinsstraße|h|||Vereinsstraße 2|||22y|1ho|o
+Mercure Hotel Aachen Europaplatz|h|||Joseph-von-Görres-Straße 21|52068||268|1lw|o
+Mercure Hotel Aachen am Dom|h|3||Peterstraße 1|52062||24k|1ga|o
+Minx City Hotels|h|3||Seilgraben 2|52062||25c|1g7|o
+Motel One|h|||Kapuzinergraben 10|52062||23v|1fr|o
+Novotel Aachen City|h|4||Peterstraße 66|52062||253|1hi|o
+Pallazzo|h|||Alfonsstraße 26|52070||23i|1iv|o
+Paseo|h|||Vaalser Straße 387|52074||22t|141|o
+Pension Aachen|mh|||Jakobstraße 179|52064||22w|1cm|o
+Pension Doemens|mh|||Donatusstraße 15|52078||1xm|224|o
+Platinium Hotel|h|||Krefelder Straße 52|52070||27x|1i0|o
+Quellenhof|h|5||Monheimsallee 52|52062||269|1h1|o
+RWTH Gästehäuser|h|||Melatener Straße 31-35|52074||24s|1al|o
+Relais Königsberg|h|||Schleidener Straße 440|52076||1eq|25w|o
+Suite’s Aix la Chapelle|h|||Alexanderstraße 35|52062||25f|1go|o
+Zur Heide|h|||Raafstraße 76|52076||1nt|1s9|o
+art Hotel Aachen|h|3||Adenauerallee 209|52066||1yo|1kp|o
+art Hotel Aachen Superior|h|4||Am Branderhof 101|52066||201|1lc|o
+bensons hotel|h|||Bahnhofstraße 3|52064||231|1hb|o

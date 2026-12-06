@@ -1,0 +1,8 @@
+@de_oberkochen|48.6|10.0|de|Oberkochen
+Hotel Garni Gasthof zum Pflug|mh||27|Katzenbachstraße 20|73447||1fh|sx|o
+Aparthotel De Luxe|h|||Gartenstraße 26|73447||1fd|rz|o
+Naturfreundehaus Am Tierstein|ah|||Heideweg 22|73447||1h2|ty|o
+Vilotel|h|||Eugen-Bolz-Platz 2|73447||1gc|u9|o
+Zimmerpool.com|mh||||||1ex|t4|o
+Boardinghouse|ap|||Heidenheimer Straße 64|73447||1ee|st|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ez|t1|mo

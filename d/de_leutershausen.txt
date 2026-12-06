@@ -1,0 +1,13 @@
+@de_leutershausen|49.1|10.2|de|Leutershausen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus zur Krone|mh||4|Am Markt 31|91578||||o
+Brauerei Reindler|mh|||Brauhausweg 5|91578||1mu|1gu|o
+Gut Weihersmühle|h|||1|91578||1es|zi|o
+Hotel-Gasthof Neue Post|h|||Mühlweg 1|91578||1j8|1m7||1
+Hotel-Gasthof Neue Post - Leutershausen|h|||Mühlweg 1|91578|||||1
+Ferienhof Neudeck - Ferienwohnungen|x|||Waizendorf 3|91578||||m|1
+Nürnberger Hof|ap|||Lehrberger Straße 5|91578||1rr|1ub|mo
+Schwabenhof|x|||Steinbächlein 1|91578||||m|1
+Stellplatz Altmühlwiesen, Leutershausen|x|||Steinweg|91578||||m|1
+Thomasmühle|ap|||Rammersdorfer Straße 3|91578||1js|1mr|mo
+Thomasmühle - Leutershausen|x|||Rammersdorfer Straße 3|91578||||m|1

@@ -1,0 +1,26 @@
+@de_bacharach|49.9|7.6|de|Bacharach
+Gelber Hof|h||23|Blücherstraße 26|55422||18g|1a6|o
+Zur Fledermaus|mh||5||||16t|14f|o
+Altkölnischer Hof|h|||Blücherstraße 2|55422||18h|1an|o
+Bacharacher Hof|h|3||Marktstraße 8|55422||18d|1av|o
+DJH Jugendherberge Burg Stahleck|ah|||Burg Stahleck|55422||182|1a5|o
+Ferienhaus Oldach|ah|||Lindenhof|55422||1c8|17x|o
+Gästehaus Ströter|mh|||Blücherstraße 71|55422||180|190|o
+Haus Irmgard Orthb|mh|||Spurgasse 2|55422||17v|1au|o
+Hotel Altköllscher Hof|h|||Blücherstraße 2|55422||18q|1ap|o
+Hotel Blüchertal|h|||Blücherstraße 162|55422||16w|15d|o
+Hotel Kranenturm|h|||Langstraße 30|55422||184|1ay|o
+Hotel Krone|h|||Langstraße 7|55422||17w|1ax|o
+Hotel am Markt|h|||Oberstraße 64-66|55422||18j|1aq|o
+Im Malerwinkel|mh|||Blücherstraße 41|55422||18b|19t|o
+Pension Binz|mh|||Koblenzer Straße 1|55422||18p|1ap|o
+Pension Winzerhaus|mh|||Blücherstraße 60|55422||182|191|o
+Rheinhotel|h|3||Langstraße 50|55422||18c|1ax|o
+Steeger Weinstube|h|||Blücherstraße 149|55422||16z|15r|o
+Weinstube & Gästehaus " Traube Bacharach"|mh|||Blücherstraße 59|55422||187|19d|o
+Zur alten Mühle|h|||Blücherstraße 105|55422||17e|17i|o
+Am Grindel|ap|||Blücherstraße 175|55422||16u|14z|mo
+Appartement touristique (nom non renseigné)|ap|||Rheingoldstraße 8a|55422||1d2|16g|mo
+Bacchus Holiday Homes|ap||||||185|1aq|mo
+Ferienwohnung Kachel|ap|||Blücherstraße 148A|55422||16z|15t|mo
+Ferienwohnungen Bunke-Eichner|ap|||Blücherstraße 75|55422||17x|18u|mo

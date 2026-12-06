@@ -1,0 +1,14 @@
+@de_wald|47.5|10.4|de|Wald
+Berghof Babel|h||||||1o9|178|o
+Gästehaus Berghof Babel|mh||||||1nu|171|o
+Gästehaus Gast|mh||||||1kb|1ks|o
+Pension Mayr|mh|||Nesselwanger Straße 46|87616||1o2|178|o
+Walder Käskuche|mh||||||1ns|176|o
+Zum Hirsch|h||||||1lg|u9|o
+Bauernhof Fichtl-Valtin|ap||||||1iz|1fr|mo
+Biolandhof|ap||||||1my|11h|mo
+Ferienhof Ammersinn|ap||||||1lf|1dc|mo
+Ferienhof Berkmiller|ap||||||1mm|136|mo
+Ferienhof Martin|ap||||||1k1|15k|mo
+Gästehaus Bethlehem|ap||||||1kk|1kr|mo
+Landhaus Knestel|ap||||||1jx|1m6|mo

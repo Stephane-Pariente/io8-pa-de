@@ -1,0 +1,13 @@
+@de_bornheim|50.6|6.7|de|Bornheim
+Bonnem Inn|h|||Kalkstraße 4|53332||18a|27s|o
+Domäne Walberberg|h|||Rheindorfer-Burg-Weg 39|53332||1iq|1k8|o
+Haus am See|mh|||Coloniastraße 6|53332||1ik|1hj|o
+Hotel zur Krone|h|||Hauptstraße 112|53332||1ia|1n0|o
+Köln-Bonn|h|||Bonn-Brühler-Straße 109|53332||1eu|1qa|o
+Landhaus Wieler|h|||Hauptstraße 94-96|53332||1i4|1n9|o
+Vorgebirgsblick|h||||||1es|1th|o
+Zum Dorfbrunnen|h|3||Schmiedegasse 36|53332||19b|1xq|o
+Zur gemütlichen Ecke|h|||Bonner Straße 61|53332||175|2e2|o
+Ferienwohnung Baur|ap|||Büttgasse 14|53332||19e|1xc|mo
+Hôtel (nom non renseigné)|h||||||16v|2en|mo
+Kleine Aussicht|ap||||||1a8|1pm|mo

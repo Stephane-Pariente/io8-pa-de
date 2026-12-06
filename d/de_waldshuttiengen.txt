@@ -1,0 +1,18 @@
+@de_waldshuttiengen|47.5|8.0|de|Waldshut-Tiengen
+Adler|mh|||Obere Landstraße 28|79761||19r|1mv|o
+Brauerei Walter|h||||||118|242|o
+Fährhaus|h|||Konstanzer Straße 7|79761||ut|1sy|o
+Gästehaus Adler|mh|||Krenkingen 37|79761||1en|2da|o
+Hotel Arina|h|3|||||wq|1gn|o
+Hotel Bad Bruckhaus|h|||Tiengener Straße 1a|79761||14m|1wy|o
+Hotel Bercher|h||||||11l|241|o
+Hotel Europa|h||||||10s|22o|o
+Hotel Mezzero|h|||Schaffhauser Straße 44|79761||11e|27c|o
+Hotel Restaurant Pizzeria|h|||Amthausstraße 2|79761||xy|1na|o
+Landgasthof Löwen|mh|||107|79761||1ct|20i|o
+Pension Jägerhof|h||||||11o|2a4|o
+Rhein-Camping Waldshut|ah|||Jahnweg 22|79761||ut|1qj|o
+Sport Arena Motel|mo||||||wh|1uc|o
+Waldshuter Hof|h|||Kaiserstraße 56|79761||y5|1my|o
+Zum Storchenturm|h||||||11b|24i|o
+Ferienwohnungen Russ|ap||||||13a|1ws|mo

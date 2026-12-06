@@ -1,0 +1,4 @@
+@de_irmenach|49.7|7.0|de|Irmenach
+Pension Bauernstube|mh||4|Kirchstraße 8|56843||1q1|1g5|o
+Landhaus Arnoth|h||||||1hf|1fh|o
+Idarhof|ap|4|||||1ic|1e4|mo

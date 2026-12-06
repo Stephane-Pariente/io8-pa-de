@@ -1,0 +1,8 @@
+@de_deudesfeld|50.0|6.6|de|Deudesfeld
+Pension-Gaststätte Zur Quelle|mh||6|Manderscheider Straße 5|54570||se|10n|o
+Hotel Zur Post|h|3||Hauptstraße 8|54570||tb|10g|o
+Pappelhof|h|2|||||ze|tf|o
+Reiterhotel Windrosenranch|h|||1|54570||us|v9|o
+Ferienhaus -Vulkaneifel Haus Schneider Kättchen|ch|||Hauptstraße 23|54570||st|10j|mo
+Ferienhaus Johannes|ch||||||st|10k|mo
+Hunz|ap||||||zj|18o|mo

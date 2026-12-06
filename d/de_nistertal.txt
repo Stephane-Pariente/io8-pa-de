@@ -1,0 +1,4 @@
+@de_nistertal|50.5|7.7|de|Nistertal
+Hotel Restaurant Zur Post|h||||||10a|1kk|o
+Landgasthaus Zur Quelle|h|||Brückenstraße 36|57647||108|1je|o
+Rückert|h|||Erbacher Straße 8|57647||10k|1kp|o

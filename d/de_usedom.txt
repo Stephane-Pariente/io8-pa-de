@@ -1,0 +1,10 @@
+@de_usedom|53.7|13.7|de|Usedom
+Haus Kathrin|mh||8|Zecherin 4|17406||19z|10o|o
+Gasthaus Natzke|mh|||Geschwister-Scholl-Straße 5|17406||1c2|1ns|o
+Künstlerhaus Alte Schule|mh||||||1h7|10n|o
+Norddeutscher Hof|h|||Markt 12|17406||1bu|1p7|o
+Ferienhaus Gut Landleben|ch|||Gneventhin 4|||19d|18d|mo
+Ferienhaus am Peenestrom|ap|||Kölpin 2|||15t|15t|mo
+Ferienhof Gliesner|ap|||Gneventhin 8|||19b|17u|mo
+Jennys Hofladen|ap|||Gneventhin 9|||195|17u|mo
+Landhaus Karnin|ap|||Karnin 32|||15w|174|mo

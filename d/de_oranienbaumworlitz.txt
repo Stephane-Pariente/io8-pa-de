@@ -1,0 +1,19 @@
+@de_oranienbaumworlitz|51.6|12.1|de|Oranienbaum-Wörlitz
+Elbterrasse Wörlitz|h|||Elbterrasse 1|06785||250|2pj|o
+Forsthaus Leiner Berg|mh|||Leinerberg 1|06785||21a|1hf|o
+Goldener Fasan|h|3|||||1j2|2c0|o
+Hotelpension "Am Waldhaus"|mh||||||1ki|29z|o
+Hotelpension Schulze|mh|||Georg-Forster-Straße 166|06785||1ux|2g6|o
+Ilse Stieler|mh||||||1v1|2g5|o
+Landhaus Wörlitzer Hof|h|4||Wörlitzer Markt 96|06785||1vy|2gv|o
+Motel Elbebrücke|mo||||||1wd|1vx|o
+Parkhotel|h||||||1v7|2hq|o
+Pension A9|h||||||1wm|1wi|o
+Pension Springer|mh||||||1r8|322|o
+Pension am Park|mh|||Wörlitzer Markt 12|06785||1vp|2gw|o
+Ringhotel Zum Stein|h|||Erdmannsdorffstraße 228|06785||1u7|2jc|o
+Zum Hauenden Schwein|mh|||Erdmannsdorffstraße 69|06785||1vc|2hb|o
+Zum kleinen Landhaus|h|2|||||1wf|1yf|o
+Appartement touristique (nom non renseigné)|ap||||||1w0|2hv|mo
+Chalet (nom non renseigné)|ch||||||1vm|2f9|mo
+Jagdhütte Rosenwiesche|ch||||||1z8|2wa|mo

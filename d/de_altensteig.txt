@@ -1,0 +1,11 @@
+@de_altensteig|48.4|8.4|de|Altensteig
+Rössle|h||40|Marktplatz 8|72213||1kg|1o0|o
+Hirsch|h||30|Simmersfelder Straße 24|72213||1ib|1fc|o
+Landgasthof Linde|h||9|Schwarzwaldstraße 1|72213||18n|1fp|o
+Gasthaus Rose|h|||Rosenstraße 26|72213||1fj|1kb|o
+Gasthof Ochsen|h||||||1t0|1gm|o
+Köllbachhaus|ah||||||1p9|xr|o
+Sonnenbühl|h|||Wildbader Straße 44|72213||1qt|1uo|o
+Waldblickstüble|mh||||||1t5|1np|o
+Waldschulheim Burg Hornberg|ah|||Johannes-Brenz-Weg 2|72213||1of|1dq|o
+FelixToy|ch|||Wildbader Straße 48|72213||1qw|1uy|mo

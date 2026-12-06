@@ -1,0 +1,18 @@
+@de_kinheim|49.8|6.9|de|Kinheim
+Hotel Pohl "Zum Rosenberg"|h|3|31|Moselweinstraße 3|54538||1by|17h|o
+Gästehaus Römer|mh||6|Burgstraße 26|54538||1c9|16w|o
+Gästehaus Echternacher Hof B&B|mh||5|Echternacher Straße 2|54538||1cd|16e|o
+Wein- und Gästehaus Hans Herges|mh||5|Kröver Straße 2|54538||1c4|1ab|o
+Gästehaus "Alter Weinhof"|mh||4||||1cc|16o|o
+Gästehaus Helmut Kaufmann|mh|4|4|Hubertusgasse 1|54538||1cb|16g|o
+Wein- und Gästehaus "Bett & Wein"|mh||4||||1ca|19w|o
+Wein- und Gästehaus Christel Roth|mh||4|Schulgasse 1|54538||1c8|16s|o
+Wein- und Gästehaus Manfred Ames|mh||4||||1c1|17k|o
+Gästehaus "Haus Sibylle"|mh|3|3|Kröver Straße 25|54538||1bw|19m|o
+Gästehaus Walburga u. Toni Baedorf|mh||3|Neustraße 2|54538||1c5|16z|o
+Gästehaus Werner Leitzgen|mh||3||||1cc|16n|o
+Wein- und Gästehaus Schneider-Faber|mh||3|Burgstraße 67|54538||1cc|16i|o
+Gästehaus "VINARIA"|mh||2|Brückenstraße 37|54538||1bj|15r|o
+Gästehaus Cilli Jacoby|mh||2|Marienhof 1|54538||1bw|17v|o
+Ferienwohnungen Apartments Mosel 115|ap|||Kröver Straße 15|54538||1by|19x|mo
+Weingut Justen-Kiebel|ap|||Kröver Straße 4|54538||1c3|1a8|mo

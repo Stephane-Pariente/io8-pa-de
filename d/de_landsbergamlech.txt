@@ -1,0 +1,23 @@
+@de_landsbergamlech|47.8|10.7|de|Landsberg am Lech
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Vienna House Easy Landsberg|h||103|Graf-Zeppelin-Straße 6|86899||22e|19g|o
+Landsberger Hof|h||26|Weilheimer Straße 5|86899||1wk|1f4|o
+Pension Aufeld|mh||19|Aufeldstraße 3|86899||1nf|1ed|o
+Arthotel ANA Goggl|h||15|Hubert-von-Herkomer-Straße 19/20|86899|||||1
+Stadthotel Augsburger Hof|h||15|Schlossergasse 378|86899||1xo|1dg|o
+Augsburger Hof|h||10||86899||4fz|1i8||1
+Balserhof|mh||6|Emmenhauser Straße 4|86899||1k4|112|o
+Alte Post|h||||||1mh|23c|o
+Augsburger Hof|h|||Schlossergasse 378|86899||4fz|1i8||1
+Chapeau|mh|||Alte Bergstraße 405|86899||1xa|1dj|o
+Gästehaus Christine|mh|||Galgenweg 4|86899||1v2|18i|o
+Hotel Goggl|h|||Hubert-von-Herkomer-Straße 19/20|86899||1x2|1d6|o
+Landhotel Endhart|h|3||Erpftinger Str. 19|86899||1ub|18k||1
+Landhotel Endhart ***S|h|3||Erpftinger Strasse 19|86899|||||1
+Privatpension Zweite Heimat|mh|||Alte Bergstraße 451|86899||1wx|1eg|o
+Schafbräu|h|||Hinterer Anger 338|86899||1y2|1df|o
+Vienna House Easy|h|||Graf-Zeppelin-Straße 6|86899|||||1
+Chalet (nom non renseigné)|ch||||||1ha|1f1|mo
+Gabler|ap|||Welfenstraße 5|86899||1uk|189|mo
+Spitalgut Pössing|ap||||||1sc|1eo|mo
+Villafunkelbunt|ap|||Schlossergasse 389|86899||1xh|1dd|mo

@@ -1,0 +1,4 @@
+@de_wurzbach|50.3|11.3|de|Wurzbach
+Familotel Aparthotel Am Rennsteig|h|3||Oßlaberg 6|07343||18x|1sd|o
+Gasthaus "Zum Frankenwald"|mh|||Grumbach 40|07343||zx|1jg|o
+Ochsentelle|mh||||||1ae|1gj|o

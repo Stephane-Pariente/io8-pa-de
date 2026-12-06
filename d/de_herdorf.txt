@@ -1,0 +1,4 @@
+@de_herdorf|50.6|7.8|de|Herdorf
+Haus Schneider|h|||Hauptstraße 84|57562||1e0|16z|o
+Sporthotel Hellertal|h||||||1fi|1ll|o
+Appartement touristique (nom non renseigné)|ap|||Hellerstraße 17|57562||1dp|14h|mo

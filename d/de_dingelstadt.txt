@@ -1,0 +1,11 @@
+@de_dingelstadt|51.1|10.2|de|Dingelstädt
+Deutsches Haus|h|||Mühlhäuser Straße 30|37351||1n1|xa|o
+Gaststätte & Pension im Unstruttal|mh|||An der Hauptstraße 17|37351||1is|15x|o
+Hotel Steinernes Haus|h||||||1nc|wd|o
+Landhotel "Berggaststätte" Bickenriede|h|||Anröder Weg 5|37351||16n|13k|o
+Pension Rothagen|mh|||Reifensteiner Straße 19|37351||1st|1ql|o
+Pension Wagner|mh|||Oberdorf 32a|37351||1ro|1t0|o
+Pension Zur Linde|mh||||||1o3|wa|o
+Ferienwohnung Wedekind|ap|||Hüpstedter Unterdorf 9|37351||1qc|1uu|mo
+Gutshaus Breitenbich|ap|||Breitenbich 1|37351||1hd|1ha|mo
+Hôtel (nom non renseigné)|h|||2a|||1mz|x9|mo

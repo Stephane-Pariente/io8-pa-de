@@ -1,0 +1,20 @@
+@de_geestland|53.4|8.5|de|Geestland
+Seehotel Dock|h||43|Zum Hasengarten 2|27624||1r1|2m2|o
+Hotel "Am Hasengarten" im Beerster Sportpark|h||13|Zum Hasengarten 9|27624||1ra|2m3|o
+Ankeloher Hof|h|||Am Brink 16|27624||1r9|32d|o
+FeWo|mh|||Im Malerwinkel 5|27607||1o4|xh|o
+Gut Ankelohe|mh|||Am Brink 1|27624||1ri|31o|o
+Romantik Hotel Bösehof|h|||Hauptmann-Böse-Straße 19|27624||1qe|2kl|o
+Städtische Jugendherberge Wüstewohlde|ah||||||1eg|35y|o
+Achims Moorblick|ap|||Glind 24|||26t|2u3|mo
+Chalet (nom non renseigné)|ch|||Rotes Haus 1|||1sn|301|mo
+Chalet (nom non renseigné)|ch|||Südweg 30|27624||1ju|2sc|mo
+Chalet (nom non renseigné)|ch|||Südweg 14|27624||1k8|2sl|mo
+Chalet (nom non renseigné)|ch|||Südweg 1|27624||1kn|2sq|mo
+Chalet (nom non renseigné)|ch|||Nordweg 13|27624||1l3|2st|mo
+Chalet (nom non renseigné)|ch|||Nordweg 25|27624||1li|2st|mo
+Chalet (nom non renseigné)|ch||||||1p4|2qg|mo
+Chalet (nom non renseigné)|ch|||Deichsmoor 19|27624||1dv|30d|mo
+Ferienwohnung|ap|||Hohe Luft 12|||1zs|2c7|mo
+Marina Am See|ap||||||1rk|2ni|mo
+Marina am See - Ferienhausboote|ch|||Dobbendeel|27624||1rk|2ng|mo

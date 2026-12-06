@@ -1,0 +1,20 @@
+@de_badsalzungen|50.7|10.0|de|Bad Salzungen
+Solewerk / Hotel|h||71|Bahnhofstraße 21|36433||vr|1sb|o
+Pension Stegmann|mh||10|Flößrasen 3|36433||w5|1tk|o
+Hotel "Zum Lindentor"|mh||9|Steinweg 22|36433||vl|1tw|o
+Pension Zum goldenen Stern|mh||7|Zum Steinhauck 5|36469||1dr|13d|o
+Pension Kaiser|mh|2|3|August-Bebel-Straße 21|36433||vh|1vt|o
+Engelsburg|h||||||v3|1sx|o
+Haus Hufeland|h|||Sulzberger Straße 13|36433||v6|1tv|o
+Hecker Hof|mh||||||13m|1x0|o
+Lieteblickhütte|mh||||||1bu|230|o
+Panorama Hotel am Frankenstein|h|||Am Frankenstein|36433||we|21t|o
+Pension Morgenweck|mh||||||ug|1ra|o
+Pummpälzhof|mh||||||xy|27p|o
+Ferienwohnung - La Finesse|ap||3|Markt 20|36433||ve|1tt|mo
+Appartement touristique (nom non renseigné)|ap||||||s1|1wc|mo
+Blick zum Rennsteig|ch|||Jagdrasen 4|36433||1j5|2az|mo
+Feriendomizil Lutherstammhaus|ap|||Lutherplatz 1a|36433||18x|1yy|mo
+Ferienhaus Seeblick|ch|||Gerlachshöhe 1|36469||1ed|149|mo
+Ferienwohnung|ap|||Stiege 11|36433||11e|29e|mo
+Spinnstube|ap|||Türkstraße 5|36433||18o|1yr|mo

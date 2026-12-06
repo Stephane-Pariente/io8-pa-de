@@ -1,0 +1,16 @@
+@de_hurth|50.7|6.7|de|Hürth
+Alt-Hürth|h||||||1b8|1b0|o
+Breitenbacher Hof|h|||Raiffeisenstraße 62-64|50354||19i|1iv|o
+Gleuel Inn Hotel & Apartments|h|||Innungstraße 31|50354||1ge|13s|o
+H+ Hotel|h|4||Kreuzstraße 99|50354||1df|1de|o
+Haus Schütze|h||||||1ig|1jf|o
+Hotel am Freischütz|h||||||1hl|13l|o
+K-Apart Hotel|h|||Hans-Böckler-Straße 150|50354||1dt|1l5|o
+Palast Hotel|h||||||1ez|1jt|o
+Pension Wehedy|mh||||||1gr|1lf|o
+Appartement touristique (nom non renseigné)|ap|||Schmittenstraße 95|||17l|1i0|mo
+Appartement touristique (nom non renseigné)|ap|||Kreuzstraße 37A|||1c9|1b4|mo
+Appartement touristique (nom non renseigné)|ap|||Kalscheurener Straße 3B|||1hn|1l4|mo
+Appartement touristique (nom non renseigné)|ap|||Florianstraße 7A|||1h1|10a|mo
+Appartement touristique (nom non renseigné)|ap|||Auf der Höhe 3a|||176|1fu|mo
+Mein Appartement Hürth|ap|||Luxemburger Straße 36|50354||1ij|1lf|mo

@@ -1,0 +1,6 @@
+@de_lauterbernsbach|50.4|12.6|de|Lauter-Bernsbach
+Waldschulheim Conradswiese|ah||9|Weg zur Conradswiese 1-3|08315||12x|wp|o
+Bahnschlößchen|mh|||Obere Bahnhofstraße 3|08315||1eg|1av|o
+Danelchristelgut|h|||Antonsthaler Straße 44|08315||14s|131|o
+Landgasthof "Zum Bären"|h|||Straße der Einheit 39|08315||1dw|1ah|o
+Ferienwohnung Boden|ap|||Bonitzraumweg 1|08315||1f3|18z|mo

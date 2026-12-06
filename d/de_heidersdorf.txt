@@ -1,0 +1,6 @@
+@de_heidersdorf|50.5|13.2|de|Heidersdorf
+Landhotel "Quelle"|h|||Dorfstraße 44|09526||1cu|1l9|o
+Landhotel Flöhatal|h|||Olbernhauer Straße 40|09526||17v|1m0|o
+Ferienhaus am Mortelbach|ch|||Saydaer Straße 20A|09526||1c0|1p8|mo
+Ferienwohnung "Schwartenbergblick"|ap|||Dorfstraße 82|09526||1e0|1jc|mo
+Ferienwohnungen Brandthausen am Lässigherd|ap|||Am Lässigherd 6|09526||19d|1se|mo

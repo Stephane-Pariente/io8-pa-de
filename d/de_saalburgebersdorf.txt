@@ -1,0 +1,14 @@
+@de_saalburgebersdorf|50.3|11.5|de|Saalburg-Ebersdorf
+Hotel Restaurant Kranich|h|||Markt 59|07929||1jh|1ro|o
+Jugendbegegnungsstätte Saalburg|ah|||Am Strandbad 2|07929||1ic|1sf|o
+Lemnitzer Hof|mh|||Raila 17|07929||1oj|28u|o
+Parkhotel|h|||Parkstraße 6|07929||1es|19k|o
+Seeblick|h||||||1ju|1tg|o
+Zum Kanzler|ah||||||1ia|13m|o
+Auberge de jeunesse (nom non renseigné)|ah|||Kloster 1|07929||1o1|1sb|mo
+Chalet (nom non renseigné)|ch||||||1nq|1ry|mo
+Chalet (nom non renseigné)|ch||||||1nd|2jo|mo
+Ferienwohnungen Hellfritsch|ap|||Ortsstraße 27|07929||1lp|1y2|mo
+Maison d'hôtes (nom non renseigné)|mh|||18|||1g7|1a7|mo
+Treibhouse - Carlos|ch||||||1n9|1qq|mo
+Treibhouse - Wolfgang|ch||||||1n9|1qp|mo

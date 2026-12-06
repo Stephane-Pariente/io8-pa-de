@@ -1,0 +1,4 @@
+@de_calbesaale|51.8|11.6|de|Calbe (Saale)
+Hotel Zur Altstadt|h|||Schloßstraße 11|39240||t4|1da|o
+Rehbein|mh||||||t2|1d0|o
+Zimmervermietung Ines Schmechel|mh||||||wa|1gh|o

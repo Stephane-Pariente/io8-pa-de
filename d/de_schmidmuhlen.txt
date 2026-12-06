@@ -1,0 +1,6 @@
+@de_schmidmuhlen|0|0|de|Schmidmühlen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus Bauer|pe|||Schmidmühlener Straße 1|92287|||||1
+Gasthof "Zum Goldenen Lamm"|pe|||Hauptstraße 10|92287|||||1
+Gasthof Pension Lindenhof|pe|||Am Anger 1|92287|||||1
+Ferienwohnung Schaller|ap|||Brunnlettstraße 25|92287||||m|1

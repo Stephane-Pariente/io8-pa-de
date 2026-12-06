@@ -1,0 +1,5 @@
+@de_jubar|52.5|10.7|de|Jübar
+Zur Eiche|mh||7|Drebenstedt 16|38489||1pi|1ly|o
+Gasthaus Wendischbrome|mh|||Ohrestraße 45|38489||wg|1qk|o
+Landgasthaus Niemann|h||||||1xd|1kl|o
+Pension Schlundt|mh||||||1y1|1bd|o

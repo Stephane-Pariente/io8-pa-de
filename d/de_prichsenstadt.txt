@@ -1,0 +1,12 @@
+@de_prichsenstadt|49.7|10.2|de|Prichsenstadt
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Goldener Adler Hotel|h|||Karlsplatz 10|97357|||||1
+Hotel Freihof|h|4||Freihofgasse 3|97357||ws|16v|o
+Kohles, Weinbau und Gästehaus|mh||||||wq|15z|o
+Landhotel Alte Schmiede|mh|||Karlsplatz 7|97357||wp|16j|o
+Landhotel Neuses|mh|||Neuses am Sand 19|97357||144|16u|o
+Weingut Keßler|mh|||Luitpoldstraße 1|97357||wn|16d|o
+Wörners Schloss|mh|||21|97357||13y|16w|o
+Zum Goldenen Adler|mh|||Karlsplatz 10|97357||wn|16i|o
+Zum Storch|mh|||Luitpoldstraße 5|97357||wn|168|o
+Gasthaus Grüner Baum|ap|||Schulinstraße 14|97357||wk|16x|m|1

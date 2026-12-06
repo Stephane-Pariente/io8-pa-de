@@ -1,0 +1,11 @@
+@de_bleicherode|51.3|10.4|de|Bleicherode
+Ferienhof Schlotterhose|mh|||Eichsfelder Straße 24|99752||16w|y0|o
+Herberge Schloss Wöbelsburg|ah|||Zur Bleiche 18|99752||vj|2bc|o
+Pension Schachtblick|mh|||Kehmstedter Weg 45|99752||176|1jd|o
+Ferienwohnung Alte Feuerwehr|ap|||Wallstraße 1|99752||135|1bk|mo
+Ferienwohnung Degener|ap|||Hauptstraße 25|99752||128|1ai|mo
+Ferienwohnung Keilholz|ap|||Obergebraer Dorfstraße 34|99752||vu|1ep|mo
+Fewo Brockenblick|ap|||Am Waldrand|99752||rt|2lr|mo
+Haus Vogelberg|ap|||Angerbergstraße 12|99752||11s|1ad|mo
+Maison d'hôtes (nom non renseigné)|mh||||||t9|27r|mo
+Novasol Ferienhaus DTH 200|ch|||Zum Teichtal 60|99752||uf|28b|mo

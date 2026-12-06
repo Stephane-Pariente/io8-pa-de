@@ -1,0 +1,52 @@
+@de_duisburg|51.2|6.5|de|Duisburg
+DJH Jugendherberge Duisburg Sportpark - Sport-Jugendherberge|ah||70|Kruppstraße 9|47055||1mi|24v|o
+DJH Jugendherberge Duisburg Landschaftspark für Industriekultur|ah||39|Lösorter Straße 133|47137||25i|25u|o
+Aletta Haniel Gästehaus|h||30|Harmoniestraße|47119||1y8|1sk|o
+Akazienhof|h|||Düsseldorfer Straße 270|47053||1oy|22b|o
+Altes Fährhaus|h||||||1n8|1qn|o
+B&B Hotel Duisburg|h|||Zum Portsmouthplatz 20|47051||1rg|23q|o
+B&B Hotels|h||||||1s1|243|o
+Belweder|h|||Kronprinzenstraße 67|47229||1i8|1nh|o
+Central Hotel Duisburg|h|||Klöcknerstraße 10 - 12|47057||1s1|25f|o
+Central Pension|mh|||Moerser Straße 98|47198||1xd|1jx|o
+Ferrotel Duisburg|h|3||Düsseldorfer Straße 124|47051||1qy|21j|o
+Friederichs|h||||||1rv|25f|o
+Gästezimmer|mh|||Gasteiner Straße 14|47249||1ec|20d|o
+Haus Scheuten Hotel|h||||||1gu|23v|o
+Hotel Campanile Duisburg City|h|||Unterstraße 24|47051||1tc|1zc|o
+Hotel Carlton|h|||Dellplatz 1-3|47051||1s0|20y|o
+Hotel Conti|h|||Düsseldorfer Straße 131-137|47051||1qw|21p|o
+Hotel EuroHof|h|||Elisenstraße 39|47199||216|1ct|o
+Hotel Garni Langen|mh||||||1x3|1kw|o
+Hotel Garni Schilling|h|||Bregenzer Straße 17|47249||1eu|21p|o
+Hotel Goldener Hahn|h|||Hohe Straße 26a|47051||1s4|237|o
+Hotel Lonac|h||||||19h|1xs|o
+Hotel Mirage|h|||Ulrichstraße 28|47051||1sl|1yy|o
+Hotel Ramor|h|||Angermunder Straße 37a|47269||191|25u|o
+Hotel Rheingarten|h||||||1y4|1on|o
+Hotel Sittardsberg|h|3||Sittardsberger Allee 10|47249||1cv|20c|o
+Hotel Zum Loewen|h|||Kremerstraße 21|||1r5|20l|o
+Hotel am Freihafen|h|||Bergiusstraße 36|47119||1yd|1u4|o
+Hotel am Kamin Duisburg|h||||||2c0|1xy|o
+Hotel am Kantpark|h|||Gallenkampstraße 6-8|47051||1rv|22t|o
+Hotel am Sportpark|h|||Buchholzstraße 27|47055||1kr|22i|o
+Hotel am Stadion|h|||Kalkweg 26|47055||1mf|241|o
+Ibis Budget|h|||Kardinal-Galen-Straße 108|47058||1tx|24z|o
+IntercityHotel Duisburg|h|||Mercatorstraße 57|47051||1rr|23j|o
+LaVigie|h|||Kasteelstraße 1-3|47119||1xo|1sh|o
+Landhaus Milser|h|||Zur Sandmühle 2|47259||17k|1w5|o
+Mercure|h|||Landfermannstraße 20|47051||1st|23z|o
+Niteroom|h|||Grünstr. 55|47051||1r7|20f|o
+Pivatzimmerbörse|ah||||||1qz|2ah|o
+Plaza|h|||Düsseldorfer Straße 54|47051||1rt|21j|o
+Rheinischer Hof|h|||Mülheimer Straße 119;119a|47058||1ss|28m|o
+Taverne im Deutschen Haus|h||||||1ym|1te|o
+Twins Hotel|h||||||1s5|1zo|o
+Wyndham Duisburger Hof Hotel|h|||Opernplatz 2|47051||1t5|23j|o
+Zum Bügeleisen|h|||Augustastraße 2|47198||1xe|1kx|o
+Mühlenberger Ponyhof|ap||||||1fk|1en|mo
+Pension Sea Scape|ap||||||1fg|26t|mo
+Secret Hideaways|ap|||Horststraße 22|47137||23a|1yq|mo
+Secret Hideaways|ap|||Brückenplatz 16|47053||1qd|1ym|mo
+Secret Hideaways|ap|||Finkenstraße 5|47057||1rq|29u|mo
+Secret Hideaways Parking|ap|||Sternbuschweg 41|47057||1s1|2a9|mo

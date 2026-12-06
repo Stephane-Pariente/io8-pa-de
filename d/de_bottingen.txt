@@ -1,0 +1,4 @@
+@de_bottingen|48.0|8.7|de|Böttingen
+Heuberg-Lama|mh|||Brechgasse 1|78583||rz|sm|o
+Landgasthof Kreuz|mh||||||s2|18y|o
+Ferienwohnung Löwenzahn|ap|||Friedhofstraße 15|78583||rs|s4|mo

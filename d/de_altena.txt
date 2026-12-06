@@ -1,0 +1,11 @@
+@de_altena|51.1|7.5|de|Altena
+Pfadfinderheim Jung-Stilling|ah||8|Horst 4|58762||17c|1gw|o
+Alte Linden|h||||||1jx|1zh|o
+DJH Jugendherberge Altena, Burg|ah|||Fritz-Thomee-Straße 80|58762||1ja|1co|o
+Hotel Gasthof Spelsberg|h|||Großendrescheid 15|58762||1bw|14q|o
+Hotel am Markt|h|||Kirchstraße 43|58762||1i1|1c9|o
+Zur Mühle|h|||Grüner Talstraße 400|||1qa|1i0|o
+Ferienwohnung Gasthof Spelsberg|ap|||Großendrescheid 10|58762||1bl|14k|mo
+Ferienwohnung »Elisabeth«|ap|||Lennestraße|58762||1ja|1ca|mo
+Naturfreundehaus Springer Höhe|ch|||In der Husstadt 4|58762||1k7|1tp|mo
+Pfadfinderheim Altena|ch|||Eggestraße 22|58762||1j7|1de|mo

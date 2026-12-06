@@ -1,0 +1,6 @@
+@de_ohringen|49.0|9.3|de|Öhringen
+Krone|h||15|Neuenstadter Straße 101|74613||1mc|1d7|o
+Bismarck Hostel|ah|||Bismarckstraße 8|||1jx|1kf|o
+Schillerplatz|h|||Schillerstraße 4|||1k1|1je|o
+Sporthotel|h||||||1hj|1es|o
+Württemberger Hof|h|||Karlsvorstadt 4|74613||1jv|1kv|o

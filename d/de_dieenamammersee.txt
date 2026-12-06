@@ -1,0 +1,19 @@
+@de_dieenamammersee|47.8|10.9|de|Dießen am Ammersee
+Strandhotel Dießen|h||17||||15b|1mo|o
+Ammerseehäuser - Haus Parkblick|h||||||1e0|1ih|o
+Ammerseehäuser Christliches Gästezentrum|h||||||1e5|1ih|o
+Ferienhaus Gut Stohrerhof|h|||Neuwiese 2|86911||1f7|1h2|o
+Ferienhof Birkenau|mh|||Birkenau 29|86911||153|vw|o
+Goldammer|h|||Bahnhofstraße 10|86911||15l|1lq|o
+Hotel Der KramerHof|h||||||1ey|1hf|o
+Hotel Maurerhansl|h|||Johannisstraße 7|86911||14x|1kh|o
+Hotel zum See|h|3||Bahnhofstraße 20|86911||15t|1lg|o
+MTV-Jugendübernachtungshaus|ah||||||14y|1n6|o
+Mara|h|||Wengen 28|86911||131|1d3|o
+Seefelder Hof|h|||Alexander-Koester-Weg 6|86911||15b|1ly|o
+Triebhof|mh||||||1k5|1gl|o
+Wilhelm–Präger–Haus|ah||||||1fn|1hq|o
+Sedlmeir|ap||2|Reitstege 3|86911||159|1lo|mo
+Ferienwohnung Roßmeier|ap|||Fischermartlstraße 5 b|86911||14s|1lk|mo
+Gästehaus Ziese|ap|||Reitstege 4|86911||158|1lp|mo
+Schleichhof|ch|||Wengen 30|86911||133|1cv|mo

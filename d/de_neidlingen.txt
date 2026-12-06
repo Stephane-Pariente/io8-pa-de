@@ -1,0 +1,3 @@
+@de_neidlingen|48.4|9.4|de|Neidlingen
+Alte Kass|h|||Gartenstraße 3|73272||1d1|1a1|o
+Gasthof Lamm|mh|||Weilheimer Straße 6|73272||1e4|19f|o

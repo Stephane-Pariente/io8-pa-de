@@ -1,0 +1,22 @@
+@de_sangerhausen|51.3|11.1|de|Sangerhausen
+Harzer Erlebnishof|h||||||1to|1ly|o
+Harzer Erlebnishof Grillenberg|mh|||Hühnerberg 1|06526||1tp|1lx|o
+Holli´s Raststätte|mo|||Am Plattenwerk 2|06526||15k|1k2|o
+Hotel-Pension Am Rosarium|h|||Finkenstraße 24|06526||1bo|1nu|o
+Pension & Cafe Waldblick|mh|||Harzstraße 25|06526||1s2|1ml|o
+Pension An der Gonna|mh|||An der Gonna 11|06526||1cw|1iz|o
+Pension Marktblick|mh|||Markt 18|06526||1c3|1iw|o
+Riestedter Hof|mo||||||1i5|219|o
+Rosen-Hotel|h|3||Juri-Gagarin-Straße 30|06526||16s|1iu|o
+Rüssel-Pub|mh||||||188|1g8|o
+Waldkasino Walkmühle|mh|||Walkberg 2|06526||1hu|1ne|o
+Allegretto|ap|||Kylische Straße 17|06526||1c7|1iy|mo
+Appartement touristique (nom non renseigné)|ap|||Ernst-Thälmann-Straße 33|06526||1d4|1h7|mo
+Appartement touristique (nom non renseigné)|ap||||||1d3|1j2|mo
+Appartement touristique (nom non renseigné)|ap|||Poststraße 6|06526||23r|1c1|mo
+Appartement touristique (nom non renseigné)|ap||||||1i2|1nf|mo
+Appartement touristique (nom non renseigné)|ap|||Fleckstraße 38|06526||24p|1dk|mo
+Ferienanlage Schweizer Haus|ap|||Waldstraße 12|06526||23r|1eu|mo
+Ferienhaus 'Schottes Park'|ap|||Dr.-Schotte-Straße 8|06526||232|1bs|mo
+Maison d'hôtes (nom non renseigné)|mh|||Walkberg 3|06526||1i0|1nf|mo
+No. 18|ap|||Alte Magdeburger Straße 18|06526||1cr|1jc|mo

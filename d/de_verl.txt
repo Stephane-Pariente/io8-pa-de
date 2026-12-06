@@ -1,0 +1,11 @@
+@de_verl|51.7|8.3|de|Verl
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gästehaus „St. Benedikt“|mh||28||||187|12i|o
+Zuhause auf Zeit|h||3|Körnerweg 2|33415||1du|1nr|o
+Boutique Hotel Kauers|h|||Wiedenbrücker Straße 6|33415||1cw|17f|o
+Deutsches Haus Verl|h|||Hauptstraße 26|33415||1f7|1lq|o
+Hof Rodenbeckenschnieder|pe|||Rodenweg 29|33415|||||1
+Hotel Haus Mutlu|h|||Fürstenstraße 49|33415||16s|20f|o
+Hotel Kampwirth|h|||Hauptstraße 10|33415||1et|1lu|o
+Papenbreer|h|||Gütersloher Straße 82|33415||1e2|1i8|o
+WunnersWat|h|4||Sender Straße 23|33415||1ff|1mm|o

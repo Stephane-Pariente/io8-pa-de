@@ -1,0 +1,4 @@
+@de_lobbach|49.2|8.7|de|Lobbach
+Seminarhotel in der Manfred-Sauer-Stiftung|h||48|Neurott 20|74931||1c2|1dh|o
+Die Küche|h|||Neurott 20|74931||1c3|1de|o
+Manfred-Sauer-Stiftung Pavillons|h|||Neurott 20|74931||1bx|1dc|o

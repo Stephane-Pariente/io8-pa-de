@@ -1,0 +1,18 @@
+@de_stadtlauringen|50.0|10.2|de|Stadtlauringen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Begegnungsstätte Schloss Craheim|h|||Craheim 1|97488||1jo|1n7|o
+Ehem. Schäferei|mh||||||1jm|1sq|o
+Gasthaus Stöhr|mh|||Schweinfurter Straße 12|97488||1fl|184|o
+CURCUMA (Weißes Tinyhaus)|ch|||Eichenweg 4|97488||155|1f5|mo
+Campingplatz "Zulls Camp Ellertshäuser See"|cp|||Birkenring 1|97488||||m|1
+Chalet (nom non renseigné)|ch|||Am Feldrain 3|97488||18d|1ad|mo
+Chalet (nom non renseigné)|ch|||Birkenring 49|97488||14y|1e3|mo
+Chalet (nom non renseigné)|ch|||Eichenweg 3|97488||155|1f3|mo
+Das Haus am See|ch|||Hasenweg 3|97488||14q|1f1|mo
+Ferienhaus Ellertshäuser See|ch|||Hasenweg 10|97488||14x|1f0|mo
+Ferienwohnung Bockelt|ap|||Dürnberg 1|97488||1jz|1q4|mo
+HAVANNA (Braunes Tinyhaus)|ch||||||156|1f5|mo
+SUNSHINE (Gelbes Tinyhaus)|ch||||||156|1f3|mo
+VERONA (Blaues Tinyhaus)|ch|||Eichenweg 2|97488||155|1f2|mo
+Villa Svenson|ch|||Hasenweg 4|97488||14t|1f8|mo
+Wohnmobilstellplatz Ellertshäuser See|cp|||Uferstraße 1|97488||||m|1

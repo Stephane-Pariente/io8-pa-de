@@ -1,0 +1,3 @@
+@de_marschacht|53.3|10.2|de|Marschacht
+ELBE19 Ferienwohnung|ap|||Achterhagen 19|21436||vo|17y|mo
+Gästehaus Marschacht|ap|||Rosenweg 3|21436||ux|1eo|mo

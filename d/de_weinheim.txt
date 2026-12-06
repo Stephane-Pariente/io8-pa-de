@@ -1,0 +1,13 @@
+@de_weinheim|49.4|8.5|de|Weinheim
+Ebert Park Hotel|h||||||154|11f|o
+Goldener Pflug|h|||Obertorstraße 5|69469||14l|1bn|o
+Gästehaus Linde|mh|||Sommergasse 31|69469||zb|18s|o
+Gästehaus “Alte Pfalz”|mh||||||yv|19z|o
+Hector Haus|mh|||Am Pilgerhaus 1|69469||10n|181|o
+Hotel Fuchs'sche Mühle|h||||||17b|1gm|o
+Hotel Ottheinrich|h|||Hauptstraße 126|69469||14k|1by|o
+NH Hotel Weinheim|h|4||Breslauer Straße 52|69469||13q|151|o
+Südtiroler Törggelestube|mh||||||y9|14y|o
+Tafelspitz|h|||Marktplatz 7|69469||14n|1bu|o
+Adelshof|ap|||Marktplatz 18|69469||14r|1bn|mo
+Hütte Jöste Andres|ch||||||vn|1kg|mo

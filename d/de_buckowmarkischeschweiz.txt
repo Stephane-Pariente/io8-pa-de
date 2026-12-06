@@ -1,0 +1,9 @@
+@de_buckowmarkischeschweiz|52.4|13.9|de|Buckow (Märkische Schweiz)
+Bergschlösschen|h|||Königstraße 38|15377||1ah|1e3|o
+Märkische Schweiz|h|||Hauptstraße 73|15377||19y|1cj|o
+Stobbermühle|h||||||1ax|1c2|o
+Strandhotel|h||||||1cc|1bh|o
+Strandhotel Vier Jahreszeiten|h|||Ringstraße 5-6|15377||1bg|1ai|o
+Ferienhäuser in Reichenberg Haus 1|ch||||||1mf|1nh|mo
+Ferienhäuser in Reichenberg Haus 2|ch||||||1me|1nk|mo
+Wanderhütte|ch||||||1bj|1cr|mo

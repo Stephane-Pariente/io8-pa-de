@@ -1,0 +1,8 @@
+@de_bendorf|50.3|7.4|de|Bendorf
+Abtei Sayn - Herberge - Events - Tagungen|h|||Abteistraße 130|56170||12d|1fo|o
+Bier-Schmiede|mh|||Hauptstraße 88|56170||y5|1dc|o
+Hotelpension Friedrichsberg|h|||Ritterweg 75|56170||13g|1ak|o
+Villa Sayn Hotel Restaurant|h|||Koblenz-Olper-Straße 111|56170||12d|1bb|o
+bestprice Hotel Rheinsteig Quartier|h|||Im Wenigerbachtal 15|56170||103|1gh|o
+besttime Hotel Bendorf|h|||Im Wenigerbachtal 11|56170||zl|1fz|o
+Engerser Waldheim|ch|||Im Sayntal|56170||17h|1es|mo

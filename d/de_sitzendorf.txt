@@ -1,0 +1,5 @@
+@de_sitzendorf|50.5|11.0|de|Sitzendorf
+Pension Bergmann|mh|||Hauptstraße 76a|07429||10w|1dt|o
+Pension Bergterrasse|mh|||Hauptstraße 101|07429||114|1cr|o
+Haus Wilfer|ch|||Bahnhofstraße 8a|07429||zk|183|mo
+Maison d'hôtes (nom non renseigné)|mh|||Hauptstraße 19|07429||10h|1al|mo

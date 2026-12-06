@@ -1,0 +1,5 @@
+@de_neukirchenbeisulzbachros|0|0|de|Neukirchen bei Sulzbach-Rosenberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Feriendomizil Villa Neidstein|ap|||Neidsteiner Straße 8|92259||||m|1
+Ferienwohnung Peuker|ap|||Hartenfelsblick 9|92259||||m|1
+Ferienwohnung Peuker|ap|||Hartenfelsblick 9|92259||||m|1

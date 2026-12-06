@@ -1,0 +1,6 @@
+@de_lilienthal|53.0|8.7|de|Lilienthal
+B & B Grünes Haus|h|||Wilhelm-Otten-Straße 12|28865||162|1n6|o
+Pension Klostermoor|mh|||Am Saatmoor 23-25|28865||1a2|1sp|o
+Rohdenburg|h|3||Trupermoorer Landstraße 28|28865||18t|1uh|o
+Schomacker|h|3||Heidberger Straße 27|28865||184|1yn|o
+fliegendes Perlhuhn|h|||Hauptstraße 1|28865||11g|1j2|o

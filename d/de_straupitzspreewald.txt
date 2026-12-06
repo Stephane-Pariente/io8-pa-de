@@ -1,0 +1,4 @@
+@de_straupitzspreewald|51.7|14.0|de|Straupitz (Spreewald)
+Spreewaldpension Winzer|mh||14||||1nc|uc|o
+Pension 5 Linden|mh|||Lutherweg 1|15913||1mw|ye|o
+Pension Straupitzer Buschmühle|mh|||Buschmühle 1|15913||1co|wu|o

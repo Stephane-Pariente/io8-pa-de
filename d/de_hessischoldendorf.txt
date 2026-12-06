@@ -1,0 +1,12 @@
+@de_hessischoldendorf|52.0|9.0|de|Hessisch Oldendorf
+Hotel Baxmann|h|||Segelhorster Straße 3|31840||1ay|1y6|o
+Hotel Papp-Mühle|h|||Pappmühle 1|31840||1g8|2f5|o
+Hotel am Stift|h|||Stiftstraße 3|31840||139|2b3|o
+Pension Hof Klostermann|mh|||Hintere Straße 5|31840||1c5|1ht|o
+Pension Sonnenblick|mh|||Pötzer Kirchweg 1|31840||141|2dw|o
+Weinschänke Rohdental|h|||Rohdental 20|31840||1ji|1xb|o
+fairträumt|ah|||Lange Straße 60|31840||1as|1wx|o
+FeWo Waldenburg|ap||4|Waldenburger Straße 6|31840||1ar|1z2|mo
+Ferienwohnung Blickweite|ap|||Auf der Worth 9|31840||17x|1il|mo
+Mühlenzauber|ap||||||14a|2bs|mo
+Süntelhof|ap|||Hannebreite 3|31840||1be|2ns|mo

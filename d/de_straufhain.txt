@@ -1,0 +1,6 @@
+@de_straufhain|50.2|10.5|de|Straufhain
+Café im Hof|mh|||Roßfelder Straße 10|98646||16h|1fm|o
+Landgasthof Stricker|mh|||Bedheimer Weg 34|98646||1f3|1j6|o
+Schippel|ap||2|Untere Marktstraße 15|98646||16a|1f0|mo
+Ferienwohnung  Holzbergschänke|ap|||Steinfelder Straße 9a|98646||181|1fs|mo
+Ferienwohnungen Hoffmann|ap|||Dresselgasse 1|98646||16d|1fc|mo

@@ -1,0 +1,3 @@
+@de_gochsheim|49.9|10.1|de|Gochsheim
+Hotel Gasthaus zur Krone|h|||Hauptstraße 17|97469||y1|1o0|o
+SWF Hotel|h|||Karl-Schöner-Straße 1a|97469||uz|1ei|o

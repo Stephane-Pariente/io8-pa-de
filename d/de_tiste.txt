@@ -1,0 +1,4 @@
+@de_tiste|53.1|9.4|de|Tiste
+Motel Ostetal Süd|mo|||Zur Autobahn 4a|27419||1j7|11m|o
+Ferienwohnung Burgsittensen|ap|||Eschenkamp 5|27419||1en|18o|mo
+Ferienwohnung Morgensonne|ch|||Tister Ziegeleiweg 1|27419||1gs|wf|mo

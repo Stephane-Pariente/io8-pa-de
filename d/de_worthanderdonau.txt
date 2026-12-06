@@ -1,0 +1,4 @@
+@de_worthanderdonau|48.8|12.2|de|Wörth an der Donau
+Gasthof & Metzgerei Butz|h|||Kirchplatz 3|93086||1jl|1jk|o
+Gästehaus Schmidbauer|mh|||Osserstraße 5|93086||1l8|1kj|o
+Hotel Gasthof Rosenhof|h|||Straubinger Straße 21|93086||1j9|1le|o

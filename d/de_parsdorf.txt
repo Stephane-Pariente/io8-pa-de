@@ -1,0 +1,4 @@
+@de_parsdorf|48.0|11.6|de|Parsdorf
+Best Western Plus Hotel Erb|h|4|124|Posthalterring 1|85599||13t|1fe|o
+Boutique Hotel Erb|h|3|28|Posthalterring 1|85599||13m|1fx|o
+Al Borgo|mh||||||13f|1g8|o

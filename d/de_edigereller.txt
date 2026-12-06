@@ -1,0 +1,21 @@
+@de_edigereller|49.9|7.0|de|Ediger-Eller
+Pension Rehschopp|mh||8|Kapellenstraße 13|56814||1hw|18l|o
+Friderichshof|mh||4|Paulusstraße 29|56814||1in|16x|o
+Haus Elvira|mh||3|Raiffeisenstraße 7|56814||1i1|182|o
+Erhard Pellio|mh|||Moselweinstraße 55|56814||1j6|14o|o
+Ferienweingut Peter Göbel|mh|||Paulusstraße 37|56814||1iq|16q|o
+Ferienweingut Probst|mh|||Brunnenstraße 9|56814||1je|150|o
+Gästehaus am Feuerberg|mh|||Pehrstraße 8|56814||1i7|18k|o
+Haus Moselliebe|h|||Moselweinstraße 54|56814||1j5|14q|o
+Hotel Feiden|h|||Moselweinstraße 22|56814||1i5|17h|o
+Hotel Garni & Café Moselterrasse|h|||Moselweinstraße 59|56814||1jb|14f|o
+Hotel Oster|h|3||Moselweinstraße 61-63|56814||1je|149|o
+Hotel Römerstube|h|||Moselweinstraße 9|56814||1ht|188|o
+Hotel-Restaurant St. Georg|h|||Moselweinstraße 10|56814||1ht|187|o
+Moselromantik-Hotel "Zum Löwen"|h|||Moselweinstraße 23|56814||1i8|17b|o
+Weingut Franz-Paul Schinnen "Schinnens Scheune"|mh|||Uckertstraße 1-3|56814||1jo|13z|o
+Weingut Hans-Georg Thiesen|mh|||Moselweinstraße 78|56814||1jt|13l|o
+Weinhaus Peter Andre|mh|||Moselweinstraße 11|56814||1hu|186|o
+Ferien-Weingut Kirch|ap|||Hochstraße 13|56814||1i6|187|mo
+Springiersbacher Hof|ap|||Oberbachstraße 30|56814||1ik|17m|mo
+Weingut-Brennerei Gutshof Zenz|ap|4||Hochstraße 29|56814||1id|17u|mo

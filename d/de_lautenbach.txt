@@ -1,0 +1,3 @@
+@de_lautenbach|48.4|8.0|de|Lautenbach
+Gasthaus Kreuz|h|||Hauptstraße 66|||xa|wf|o
+Restaurant & Hotel Sonnenhof|h|4|||||xl|w8|o

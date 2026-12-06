@@ -1,0 +1,13 @@
+@de_triftern|0|0|de|Triftern
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienhof Bimesmeier|ap|||Gärtnerweg 7|84371||||m|1
+Ferienhof Bimesmeier|ap|||Gärtnerweg 7|84371||||m|1
+Ferienwohnung Bauer|ap|||Anzenkirchener Str. 3|84371||||m|1
+Ferienwohnung Bauer|ap|||Anzenkirchener Str. 3|84371||||m|1
+Ferienwohnung Tropp|ap|||Köblöd 2|84371||||m|1
+Ferienwohnung Tropp|ap|||Köblöd 2|84371||||m|1
+Landhaus Angerer|ap|||Brunnederstr. 1|84371||||m|1
+Landhaus Angerer|ap|||Brunnederstr. 1|84371||||m|1
+Landhaus Surner / Ferienwohnung|ap|||Landstraße 13a|84371||||m|1
+Landhaus Surner / Ferienwohnung|ap|||Landstraße 13a|84371||||m|1
+Zum Stadlbauern|ap|||Fichtenstr. 6|84371||||m|1

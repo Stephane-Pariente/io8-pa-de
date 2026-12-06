@@ -1,0 +1,8 @@
+@de_elmstein|49.2|7.7|de|Elmstein
+Gasthaus Pension Waldesruhe|mh||10|36|67471||130|116|o
+Waldschänke Hornesselwiese|h||2||||xq|1u1|o
+Hotel Restaurant Waldschlössel|mh||||||15m|19u|o
+Naturfreundehaus|h||||||18q|1xo|o
+Ferienwohnung Marianne|ap|||Grünbergstraße 2|67471||15k|1un|mo
+Haus Mühleck|ch|||Mühlweg 3|67471||110|1mt|mo
+Haus Sonja Elmstein|ch|||Bahnhofstraße 61|67471||15n|1vb|mo

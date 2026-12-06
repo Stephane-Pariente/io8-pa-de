@@ -1,0 +1,4 @@
+@de_lichtenstein|48.3|9.1|de|Lichtenstein
+Adler|h||||||uv|18u|o
+Forellenhof Rössle|h|||Heerstraße 20|72805||uv|18n|o
+Stahlecker Hof|mh|||1|72805||147|1kq|o

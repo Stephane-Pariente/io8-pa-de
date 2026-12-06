@@ -1,0 +1,2 @@
+@de_ruppertsweiler|49.1|7.5|de|Ruppertsweiler
+Hotel Landgasthaus Ständenhof|h||24|Ständenhof 1|66957||sp|1if|o

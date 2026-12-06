@@ -1,0 +1,5 @@
+@de_regnitzlosau|50.1|11.9|de|Regnitzlosau
+Gasthof Raitschin|mh|||Raitschin 4|95194||1g8|1a5|o
+Landgasthof Grüner Baum|mh||||||1kf|14r|o
+Ferienhaus "Frank-und-Frei"|ch|||12|95194||1iu|1eq|mo
+Puchtas Ferienwohnung|ap||||||1kh|141|mo

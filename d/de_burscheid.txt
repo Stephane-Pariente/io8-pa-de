@@ -1,0 +1,4 @@
+@de_burscheid|50.9|7.0|de|Burscheid
+Hotel-Restaurant Gut Landscheid|h|||Haus Landscheid 1|51399||1ba|vc|o
+Steffens Hotel Restaurant Zur Heide|h||||||1lh|142|o
+Maison d'hôtes (nom non renseigné)|mh|||Kölner Straße 149|51399||1jg|16m|mo

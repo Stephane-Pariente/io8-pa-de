@@ -1,0 +1,7 @@
+@de_salzhemmendorf|51.9|9.4|de|Salzhemmendorf
+Pension am Vogelsang|mh||7|Vogelsang 34|31020||1ei|17s|o
+Ratskeller|h||5|Hauptstraße 43|31020||1a1|1gu|o
+Handwerkerwohnung bei Fam. Teichmann|mh|||Blumenstraße 7a|31020||1fx|1ku|o
+Naturfreundehaus Lauenstein|ah|||Vogelsang 53|31020||1g5|16l|o
+Ferienwohnung Hemmendorf|ap|||Blumenstraße 10|31020||1fw|1kz|mo
+Ferienwohnung in Salzhemmendorf|ap|||Hinterm Knick 6|31020||1fg|1k6|mo

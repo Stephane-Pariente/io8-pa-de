@@ -1,0 +1,4 @@
+@de_oberkramer|52.5|13.0|de|Oberkrämer
+Pension Am Dorfanger|h|||Breite Straße 5|16727||1cu|15p|o
+Zimmervermietung Hein|mh|||Dorfaue 75|16727||15t|13c|o
+Ferienwohnung Dany|ap|||Schwarzbärweg 6a|16727||1n4|15m|mo

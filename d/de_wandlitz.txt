@@ -1,0 +1,17 @@
+@de_wandlitz|52.5|13.3|de|Wandlitz
+DJH Jugendherberge Wandlitz|ah|3|50|Prenzlauer Chaussee 146|16348||1yl|1bk|o
+Barnimer Hof|h|4||Am Markt 9|16348||1nh|12x|o
+Café Petticoat|mh|||Fontanestraße 7|16348||1ob|125|o
+Gasthaus am Gorinsee|h|||Am Gorinsee 1|16348||1fr|1cq|o
+Gasthof Pension Bergquelle|mh||||||290|1dv|o
+Hotel & Restaurant am Liepnitzsee|h|||Wandlitzer Straße 12|16348||1za|1rn|o
+Jagdhotel am Strehlesee|h|||Prendener Dorfstraße 48|16348||28a|1yr|o
+Jugendherberge Liepnitzsee|ah|||Wandlitzer Straße 6|16348||1ze|1sc|o
+Kurhotel Seepark|h|||Kirchstraße 10|16348||1yt|163|o
+Pension Rosché|mh|||Oranienburger Chaussee 35|16348||1yh|x2|o
+Pension zu den Tannen|mh|||Bernauer Chaussee 6|16348||1w8|19w|o
+Seeschloß|h|||Am Obersee 6|16348||203|1ze|o
+Seeterrassen|h|||Thälmannstraße 93;94|16348||20m|1aj|o
+Waldhotel Wandlitz|h|||Bernauer Chaussee 28|16348||1vk|1cw|o
+Zur Dachsbaude|mo||||||1sf|14x|o
+Auberge de jeunesse (nom non renseigné)|ah||||||2cc|1fs|mo

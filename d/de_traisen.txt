@@ -1,0 +1,4 @@
+@de_traisen|49.7|7.7|de|Traisen
+Zur Rotenfelsstube|mh||11|Rotenfelser Straße 25|55595||xp|wq|o
+Buchenländerhof|mh||||||wc|va|o
+Weingut Beisiegel|ap|||Hauptstraße 8|55595||xd|we|mo

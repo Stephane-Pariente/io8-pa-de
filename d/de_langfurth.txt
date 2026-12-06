@@ -1,0 +1,4 @@
+@de_langfurth|49.0|10.3|de|Langfurth
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof „Grüner Baum“|mh|||Hauptstraße 29|91731||sa|16o|o
+Friedas Haus|x|||Dinkelsbühler Straße 15|91731||||m|1

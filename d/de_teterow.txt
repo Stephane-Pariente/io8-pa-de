@@ -1,0 +1,8 @@
+@de_teterow|53.6|12.4|de|Teterow
+Freie Jugendherberge Teterow|ah||22|Seebahnhof 7|17166||1ep|1d9|o
+"Zur Goldenen Krone"|mo|||Constantin-Kirchhoff-Straße 2|17166||1cz|199|o
+Golf und Wellnesshotel Schloß Teschow|h||||||1fq|1qc|o
+Hotel Blücher|h||||||1bf|1c7|o
+Zur Klause Gaststube & Pension|mh||||||1c7|1d6|o
+Ferienwohnungen Seewald|ap||||||1d0|1cy|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ec|177|mo

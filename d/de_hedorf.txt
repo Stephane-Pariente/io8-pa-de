@@ -1,0 +1,3 @@
+@de_hedorf|49.5|10.8|de|Heßdorf
+Aurora Hotel|h|3||Im Gewerbepark 24|91093||zk|xk|o
+Hotel & Restaurant Zur Post|h|||Im Zollstock 13|91093||zl|vh|o

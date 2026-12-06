@@ -1,0 +1,5 @@
+@de_niederwurschnitz|50.6|12.6|de|Niederwürschnitz
+Pension Andrea|mh||6||||132|15i|o
+Pension Eberle|mh|||Stollberger Straße 14|09399||xf|172|o
+Weinhaus & Hotel Vinum|h||||||yz|193|o
+Gästewohnung Engelmann Lugau|ch|||Südstraße 59|||110|12m|mo

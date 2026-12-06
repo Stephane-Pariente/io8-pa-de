@@ -1,0 +1,5 @@
+@de_wasserburgaminn|47.9|12.0|de|Wasserburg am Inn
+Hotel Paulanerstuben|h||14|Marienplatz 9|83512||18l|1su|o
+Pension Anni´s Nest|mh||12|Am Gewerbering 27|83533||18u|1be|o
+Gasthof Huberwirt am Kellerberg|h|||Salzburger Straße 25|83512||17y|1to|o
+Hotel Fletzinger|h|||Fletzingergasse 1|83512||18u|1t1|o

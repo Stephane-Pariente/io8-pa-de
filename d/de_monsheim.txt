@@ -1,0 +1,6 @@
+@de_monsheim|49.5|8.1|de|Monsheim
+Gästehaus Villa Fliedner|h|||Bornstraße 3|67590||11i|tv|o
+Rheinhessenstube|h|||Hauptstraße 92|67590||11l|va|o
+Wonnegauer Landgasthof|h|||Kriegsheimer Straße 17|||18l|169|o
+Ferienwohnung Dobberstein|ap|||Friedensstraße 10|67590||12m|yx|mo
+Ferienwohnung Warth|ap|||Burgunderstraße 8|67590||11n|wx|mo

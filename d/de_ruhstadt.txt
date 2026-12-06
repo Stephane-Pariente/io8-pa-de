@@ -1,0 +1,11 @@
+@de_ruhstadt|52.7|11.7|de|Rühstädt
+Genrich|mh||||||1pv|1bd|o
+Landgasthaus Storchenkrug|h|||Am Schloß 4|19322||1or|1ar|o
+Pension Zum Storchenhof|mh||||||1oy|1bj|o
+Schloßhotel Rühstädt|h|||Schloß 1|19322||1ov|1ah|o
+Wellnesshotel Legde|h|||Wittenberger Straße 1|||1oi|20h|o
+Altes Nachtwächterhaus|ch||2|Haverland 4|19322||1jj|1oo|mo
+Ferienhof Zander|ap|||Bälower Dorfstraße 11|19322||1uq|18g|mo
+Ferienwohnung Koberling|ap||||||1ss|17p|mo
+Storchenhaus Abbendorf|ch||||||1ji|1om|mo
+Urlaub up'n Dörp|ap||||||1u2|1ac|mo

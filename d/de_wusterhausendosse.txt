@@ -1,0 +1,9 @@
+@de_wusterhausendosse|52.7|12.3|de|Wusterhausen/Dosse
+Alte Schule|mh|||Kyritzer Straße 33|16866||20r|1eq|o
+Hotel am Untersee|h|||Dorfstraße 48|16868||1ug|161|o
+Mühlenhof|h|||Kyritzer Straße 31|16868||1hm|18j|o
+Novel Hotel|h||||||1gj|18u|o
+See-Idylle|h||||||1j7|16p|o
+Villa-Meehr|h|||Dorfstraße 24|16868||1t9|16b|o
+Ferienhof Siemer|ap|||Dorfstraße 27a|16868||1tg|16q|mo
+Teichblick|ch||||||1t6|16p|mo

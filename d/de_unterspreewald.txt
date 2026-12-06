@@ -1,0 +1,10 @@
+@de_unterspreewald|51.9|13.7|de|Unterspreewald
+Scheunen Herberge|h|||Berliner Chaussee 1|15910||1e2|1ho|o
+Seminar Spreewaldtor|h||||||1g6|1am|o
+Spreeparadies|mh|||Spreestraße 7|15910||1kx|1jw|o
+Zum goldenen Stern|h|2||Leibscher Hauptstraße 30|15910||1eb|1cq|o
+Appartement touristique (nom non renseigné)|ap||||||191|15g|mo
+Appartement touristique (nom non renseigné)|ap|||Wasserburger Straße 3|15910||1e7|1bu|mo
+Ferienhaus1 Ploch|ch||||||18m|1hu|mo
+Ferienhaus2 Ploch|ch||||||18l|1hp|mo
+Landhaus Neuendorf|ap|||Dorfstraße 45|15910||1li|1k1|mo

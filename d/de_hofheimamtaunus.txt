@@ -1,0 +1,13 @@
+@de_hofheimamtaunus|49.9|8.2|de|Hofheim am Taunus
+Hotel Dreispitz|h||24|In der Dreispitz 6|65719||1i5|1zv|o
+Hotel Grüner Wald|h||22|Johann-Philipp-Schleicher-Straße 2|65719||19k|1b9|o
+Hotel Alter Hof|h||20|Rathausstraße 6-8|65719||195|1bn|o
+Apartmenthaus am Zimmerplatz|h|||Am Hang 2|65719||1o0|1ox|o
+H+ Hotel Frankfurt Airport West|h|||Casteller Straße 106|65719||17y|1lz|o
+Hotel Agat|h|||Nassaustraße 6-8|65719||1a3|1g2|o
+Hotel Pause|h|3||Robert-Bosch-Straße 11|65719||19p|1go|o
+Hotel zur Sonne|h|||Oranienstraße 11|65719||1kj|1ii|o
+Landhotel Burkartsmühle|h|||Kurhausstraße 71|65719||1h8|1sp|o
+Pension Bender|mh|||Amselweg 4|65719||1cm|1tn|o
+Vital Hotel Frankfurt|h|||Niederhofheimer Straße 67|65719||1is|20l|o
+Hofreite Lorsbach|ap|||Alt Lorsbach 16|65719||1o1|1oo|mo

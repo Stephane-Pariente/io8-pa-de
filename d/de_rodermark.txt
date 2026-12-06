@@ -1,0 +1,11 @@
+@de_rodermark|49.8|8.6|de|Rödermark
+Odenwaldblick|h||25|Bulauweg 27|63322||1du|1dv|o
+City Hotel|h|||Robert-Bloch-Straße 22|63322||1bx|1j0|o
+Hotel "Villa Magnolia"|h||||||1fe|1kk|o
+Hotel Jägerhof|h|||Mühlengrund 18|63322||1d3|1jg|o
+Hotel Lindenhof|h|||Nieder-Röder-Straße 22a|63322||1f4|1qp|o
+Hotel Sterkel|h|||Darmstädter Straße 79|||1aj|1ht|o
+Parkhotel Rödermark|h|||Nieder-Röder-Straße 24|63322||1g8|1ut|o
+Pension Billiard Bistro|mh||||||1c5|1hc|o
+Urberacher Hof|h|||Konrad-Adenauer-Straße 86|63322||1ce|1g1|o
+Zuhause von Arbeit|ah|||Enggasse 6|63322||1do|1rp|o

@@ -1,0 +1,22 @@
+@de_badneustadtandersaale|50.2|10.1|de|Bad Neustadt an der Saale
+Da Rosario|h|||Schweinfurter Straße 4|97616||xm|uz|o
+Fränkischer Hof|h|||Spörleinstraße 3|97616||y8|wy|o
+Frühstückspension Haus Braungart|mh|||Bergstraße 23|97616||yr|134|o
+Garni Wiesenhof|h|||An der Stadthalle 13 1/2|97616||x7|v9|o
+Gasthof am Markt|h|||Marktplatz 21|97616||y2|w7|o
+Haus Auengrund|mh|||Löhriether Straße 25|97616||vg|yf|o
+Haus Dressel|mh|||Löhriether Straße 16|97616||vd|yc|o
+Hotel Haus am Park|h|||Brunnenweg 1|97616||w2|yd|o
+Kurpension Waldesruh|mh|||Kurhausstraße 20|97616||wc|yj|o
+Pension Edelstein|mh|||Kirchstraße 24|97616||ze|13e|o
+Pension May|mh|||Finkenweg 7|97616||yz|13w|o
+Pension Rhönstüble|mh|||Kirchstraße 24a|97616||zd|13g|o
+Rhönperle|h|||Spörleinstraße 18|97616||y7|wq|o
+Schlosshotel Bad Neustadt|h|||Schloßplatz 5|97616||x7|z0|o
+Schwan & Post Business Quarters|h|||Hohnstraße 35|97616||xo|vu|o
+Stadthotel Geis|h|||An der Stadthalle 6|97616||xd|v4|o
+Gästehaus Hohmann|ap|||Falltorstraße 20|97616||105|126|mo
+Gästehaus Sonnenhügel|ap|||Waldweg 1|97616||x6|za|mo
+Haus Eckert|ap|||Falltorstraße 13|97616||108|125|mo
+Haus Neugebauer|ap|||Kurhausstraße 10a|97616||w2|yi|mo
+Haus Prediger|ap|||Kurhausstraße 12|97616||w5|ye|mo

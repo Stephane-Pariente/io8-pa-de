@@ -1,0 +1,13 @@
+@de_schleusingen|50.4|10.6|de|Schleusingen
+Haus am See|h||||||v8|15e|o
+Pension "Steinbergsblick"|mh|||Ellerweg 17|98553||13r|1rd|o
+Pension Eichhorn|mh|||Alte Hauptstraße 44|98553||x1|1i1|o
+Stutenhaus|h|||Stutenhaus 1|98553||||o
+Wanderherberge „Alter Bahnhof“|mh|||Neue Hauptstraße 1b|98553||14a|1rc|o
+Zum Adlersberg|h|||Zum Vessertal 69|98553||123|1cp|o
+Zum goldenen Hirsch|h|||Untere Hauptstraße 29|98553||191|126|o
+Zur grünen Erle|h|3||Erlauer Hauptstraße 69|98553||13h|169|o
+Ferienhaus zur Waldauer Höhe|ch|||Stückgrubenweg 6|98553||x3|1jg|mo
+Ferienwohnung Hinternah|ch|||Alte Hauptstraße 11|98553||wj|1h1|mo
+Ferienwohnung Wagner|ap|||Waldauer Straße 6|98553||x9|1ix|mo
+Fewo Gleichmann|ap|||Zum Vessertal 28|98553||111|1bq|mo

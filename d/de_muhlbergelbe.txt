@@ -1,0 +1,7 @@
+@de_muhlbergelbe|51.3|13.1|de|Mühlberg/Elbe
+Zum Zwerghahn|ah||4||||11f|w6|o
+Bernd Schobranski|mh||3||||11o|v8|o
+Schobranski|mh||3||||11v|zw|o
+Herberge Alte Meisterey|h|||Herrenstraße 22|04931||11g|x1|o
+Kronprinz|h|||Herrenstraße 23|04931||11h|wt|o
+Pension Ambiente|mh|||Lindenstraße 7|04931||116|wt|o

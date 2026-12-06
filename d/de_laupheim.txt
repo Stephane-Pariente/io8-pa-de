@@ -1,0 +1,11 @@
+@de_laupheim|48.1|9.7|de|Laupheim
+Hotel Gasthaus zur Krone|h||14||||zu|1fk|o
+Nice|h||8|Kapellenstraße 40|88471||10t|1ex|o
+Gasthof zum Schützen|h|||Lange Straße 63|88471||ya|1fy|o
+Hotel Wyse|h|||Kapellenstraße 10|88471||10c|1f4|o
+Hotel Zeppelin|h|||Zeppelinstraße 27|88471||xw|1cg|o
+Hotel am Schlosspark|h|||Synagogenweg 1|88471||10j|1fb|o
+Laupheimer Hof|h|||Rabenstraße 13|88471||zq|1ew|o
+Motel Sechsacht|h|||Ehinger Straße 26|88471||12v|1d8|o
+Pension Schweizer|mh|||Zeppelinstraße 25|88471||xt|1cm|o
+Rothen Ochsen|h||||||10j|1ey|o

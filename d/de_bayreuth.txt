@@ -1,0 +1,28 @@
+@de_bayreuth|49.8|11.4|de|Bayreuth
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Rheingold|h||146|Austraße 2|95445||13x|1ao|o
+ibis Styles|h|3|96|Bürgerreuther Straße 6|95444||168|1dr|o
+ibis Budget|h|1|84|Bürgerreuther Straße 6|95444||165|1dr|o
+Bayerischer Hof|h|4|47|Bahnhofstraße 14|95444||15f|1dt|o
+Jugendherberge Bayreuth|ah||45|Universitätsstraße 28|95447||10q|1gl|o
+1A Auberge Hostel|ah|||Gravenreutherstraße 1|95445||17n|1e4|o
+ARVENA KONGRESS Hotel in der Wagnerstadt GmbH & Co. KG|h|4||Eduard-Bayerlein-Straße 5a|95445|||||1
+Apart-Hotel FirstBoarding|h||||||11b|1hl|o
+Arvena Kongresshotel|h|||Eduard-Bayerlein-Straße 5a|95445||15g|1b6|o
+B&B Hotel|h|2||Dilchertstraße 1|95444||13p|1e3|o
+BRK Hostel|ah||||||14j|192|o
+Goldener Anker|h|||Opernstraße 6|95444||13y|1dj|o
+Goldener Hirsch|h|||Bahnhofstraße 13|95444||15a|1dg|o
+Grunau Hotel|h|||Kemnather Straße 27|95448||11v|1ow|o
+Grüner Baum|mh|||Bernecker Straße 1|||17d|1gt|o
+Gästehaus Universität|mh|||Eichendorffring 5|95447||10t|1dk|o
+H4 Hotel Residenzschloss|h||||||13m|1a7|o
+Liebesbier Urban Art & Smart Hotel|h|||Andreas-Maisel-Weg 1|95445|||||1
+Liebesbier Urban Art Hotel, WM Hotel GmbH|h|||Andreas-Maisel-Weg 1|95445||14a|1ae|o
+Loft 25|mh|||Hohenzollernring 25|||14q|1do|o
+Lohmühle|h|||Badstraße 37|||140|1ev|o
+Pension Elfert|mh|||Gustav-Adolf-Straße 4|95444||12a|1ez|o
+Poseidon|h||||||141|1b3|o
+Waldhotel Stein|h|||Seulbitzer Straße 79|95448||13x|1yj|o
+Zum Edlen Hirschen|mh|||Richard-Wagner-Straße 75|95444||130|1fl|o
+Zum Herzog|mh||||||14r|19t|o

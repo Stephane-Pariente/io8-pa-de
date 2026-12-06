@@ -1,0 +1,21 @@
+@de_leverkusen|50.9|6.8|de|Leverkusen
+Hotel-Pension Schlafpunkt GmbH - Leverkusen|h||30|Porschestraße 7|51381||181|1pt|o
+Haus Reuschenberg|h||5|Alte Landstraße 225|51373||16i|1fk|o
+Altstadt Hotel|h|||Lichstraße 43|51373||zu|1fc|o
+Arkade|h|||Hauptstraße 104|51373||10e|1do|o
+Bayer Kasino|h|||Kaiser-Wilhelm-Allee 3|||vl|1ff|o
+Hotel Alscher|h|||Bogenstraße 1|51375||zl|1ug|o
+Hotel Fettehenne|h|||Berliner Straße 40|51377||13n|241|o
+Hotel Fück|h|||Kalkstraße 127|51377||zt|1qw|o
+Hotel Stay Inn Köln Leverkusen City|h|||Manforter Straße 29|51373||zl|1h1|o
+Kristallhotel FETTEHENNE|h|||Monheimer Straße 2b|51371||181|15y|o
+Leoso Hotel Leverkusen|h|||Am Büchelter Hof 11|51373||11q|1gd|o
+Nikii City Hotel|h|||Lichstraße 52|51373||zr|1ep|o
+Pension 2A|mh||||51379||1a8|1l1|o
+Pension Zwei A Altstadt|mh|||Altstadtstraße 13|51379||1aa|1k8|o
+Rheinischer Hof|h|||Unterstraße 39|51371||159|14j|o
+Rheinländer Seehotel|h|||Langenfelder Straße 168|51371||1b3|zi|o
+Villa Fürstenberg|h|||Fürstenbergplatz 1|51379||1bc|1ku|o
+hotel sechzehn|h|||Bahnhofstraße 16|51379||1a9|1kz|o
+Hôtel (nom non renseigné)|h|4|121|Bismarckstraße 118|51373||12n|1k4|mo
+Boarding House Leverkusen|ap|||Lützenkirchener Straße 341|51381||19p|1wv|mo

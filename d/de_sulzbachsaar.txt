@@ -1,0 +1,5 @@
+@de_sulzbachsaar|49.1|6.9|de|Sulzbach/Saar
+Hotel Dolfi|h|||Grühlingstraße 69|66280||1mj|18o|o
+Paul|h||||||1fn|1co|o
+Appartement touristique (nom non renseigné)|ap|||Bayernstraße 25|66280||1lb|1eb|mo
+Hôtel (nom non renseigné)|h||||||1p0|1gz|mo

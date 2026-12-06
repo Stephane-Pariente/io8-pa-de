@@ -1,0 +1,16 @@
+@de_stamsried|49.1|12.4|de|Stamsried
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Pusl|h||||||1ae|10i|o
+Zedernhof|h|||Marktplatz 6|93491||1ac|10j|o
+Zedernhof Gesundheits- & Wellnesshotel|h|||Marktplatz 6|93491|||||1
+Blockhaus Hedwig|ap|||Kürnburgstr. 8|93491||||m|1
+Blockhaus Hedwig Haus 10|ch||||||1bt|12k|mo
+Blockhaus Hedwig Haus 4|ch||||||1bw|12o|mo
+Blockhaus Noffke|ap|||Kürnburgstr.8|93491||||m|1
+Blockhütte Noffke Nr. 01|ch||||||1bw|12j|mo
+Blockhütte Noffke Nr. 24|ch||||||1bx|12i|mo
+Chalet (nom non renseigné)|ch||||||1bu|12i|mo
+Ferienhaus Loose|ap|||Kürnburgstr. 8|93491||||m|1
+Ferienhäuser Weil|ap|||Kürnburgstraße 8|93491||||m|1
+Villa Andreas|ap|||Lukas-Rauffer-Straße 9|93491||||m|1
+Ökoferienhaus|ap|||Kürnburgstr. 8|93491||||m|1

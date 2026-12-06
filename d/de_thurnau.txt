@@ -1,0 +1,5 @@
+@de_thurnau|49.9|11.2|de|Thurnau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Schloss Thurnau|h||||||yj|1ih|o
+Kaffee + Zeit|h|||Kirchplatz 8|95349||yq|1in|o
+Wohnmobilstellplatz Thurnau|x|||Jägerstrasse|95349||||m|1

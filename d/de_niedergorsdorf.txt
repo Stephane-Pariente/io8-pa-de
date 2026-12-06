@@ -1,0 +1,15 @@
+@de_niedergorsdorf|51.7|12.7|de|Niedergörsdorf
+EssLust|mh||6|Treuenbrietzener Straße 27|14913||2g4|29b|o
+Das Haus|ah||||||2dg|29h|o
+Fläming Pension Oehna|mh|||Straße der Einheit 1|14913||1rl|2no|o
+Gasthaus von Ernst Miething|mh|||Gölsdorf 41|14913||1yl|25m|o
+Pension Kiesling|mh|||Wittenberger Straße 12|14913||22f|2d7|o
+Pension Schiepe|mh|||Zellendorf 85|14913||1i6|2t4|o
+Pension-Schulze|mh|||Gölsdorf 18|14913||1yh|25e|o
+Schlafen im ex Feuerwehrwagen|mh|||Schönefeld 36|14913||25k|10g|o
+Shelter Albrecht|mh||||||2aw|2c2|o
+Wirtshaus "Zum Grafen Bülow"|mh||||||22x|2ee|o
+Ferienwohnung „Butterbirne“|ap||2|Schönefeld 25|14913||24m|z0|mo
+Appartement touristique (nom non renseigné)|ap||||||22u|2ex|mo
+Ferienwohnung Marg|ap|||Dorfstraße 12|14913||257|26q|mo
+Mennotel|ap||||||2dw|28v|mo

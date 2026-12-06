@@ -1,0 +1,3 @@
+@de_wusterwitz|52.2|12.2|de|Wusterwitz
+Residenz am See|h|||Hauptstraße 91|||1aa|1ff|o
+Haus am See|ap|||Am See 3|14789||194|1i4|mo

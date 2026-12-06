@@ -1,0 +1,10 @@
+@de_breitungenwerra|50.6|10.2|de|Breitungen/Werra
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel-Restaurant Waldhaus Wittgenthal|h||29|Wittgenthal 1|98597||19q|t0|o
+Jagdhaus Seeblick|h||4|Seeblick 1|98597||13n|y4|o
+Gasthaus Feldschlößchen|h||||||z6|16d|o
+Pension Spieker|h|||Hühngarten 10|98597||18o|116|o
+Campingplatz Strandbad Breitungen|cp|||Salzunger Straße 24a|98597||||m|1
+Honigwabe|ch||||||18k|wu|mo
+Schloss Herrenbreitungen|x|||Schloß 3|98597||187|12e|m|1
+Waldhaus Wittgenthal Breitungen|x|||Wittgenthal 1|98597||||m|1

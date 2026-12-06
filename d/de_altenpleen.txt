@@ -1,0 +1,4 @@
+@de_altenpleen|54.2|12.7|de|Altenpleen
+Anglerhütten am Grabow|mh|||Grabower Straße|18445||1en|1fx|o
+Gut Nisdorf|h|||Grabower Straße 14|18445||1f5|1gp|o
+Ferienhaus "Im Schlossgarten"|ch|||Im Schloßgarten 6|18445||1eu|1h0|mo

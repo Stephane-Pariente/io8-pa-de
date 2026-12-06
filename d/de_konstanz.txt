@@ -1,0 +1,68 @@
+@de_konstanz|47.5|9.0|de|Konstanz
+the niu|h||200|Line-Eid-Straße 6|78467||1c5|179|o
+Hampton by Hilton|h||183|Line-Eid-Straße 8|78467||1c9|173|o
+Rioca THE BRAZILIAN DESIGN HOTEL|h||157|Weberinnenstraße 4|78467||1bu|175|o
+B&B Hotel|h|2|100|Line-Eid-Straße 2|78467||1c0|17s|o
+47°|h||99|Reichenaustraße 17|78467||1bl|1ah|o
+Ibis Styles|h|3|83|Oberlohnstraße 5b|78467||1cb|17s|o
+Ibis Budget|h|1|76|Oberlohnstraße 5a|78467||1ca|17w|o
+Riva|h|5|64|Seestraße 25|78464||1ah|1g9|o
+Hotel Waldhaus Jakob|h|3|40|Eichhornstraße 84|78464||1aa|1ly|o
+Gästehaus Centro|h||32|Bahnhofplatz 4|78462||18b|1d3|o
+Hotel am Fischmarkt|h||19||||18z|1d1|o
+Hotel TheCorner|h|3|14||||17s|1bx|o
+Gerry's Backpacker|ah||5|Byk-Gulden-Straße 33|78467||1es|12l|o
+Nest City 3|ah||4||||1a8|1bg|o
+ABC Hotel|h|||Steinstraße 19|78467||1c8|1dl|o
+Alte Post|h|||Dammgasse 2|78462||18c|1d5|o
+Andys Hostel|ah|||Fürstenbergstraße 104|78467||1em|182|o
+Apartment Hotel Konstanz|h|||Steinstraße 21a|78467||1ce|1dc|o
+AppARTment Mainau|mh||||||1ee|1kc|o
+Aqua Hotel + Hostel|h|||Opelstraße 6g|78467||1d1|171|o
+Barbarossa Romantik Hotel / Restaurant|h||||||18s|1c4|o
+Bilger Eck|h|||Reichenaustraße 2|78467||1bb|1cq|o
+Boardinghouse HOME|h|||Fürstengutweg 4|78462||1a8|1ac|o
+Buff Medical Resort GmbH / Palü Suisse Klink|h|||Seestraße 13b|78464||1am|1et|o
+Burghof|h|||Burghofweg 50|78465||1z3|xd|o
+Campingplatz Klausenhorn|h|||Hornwiesenstraße 42|78465||1wf|151|o
+City Hotel|h|||Bahnhofstraße 10|78462||186|1cu|o
+Constantia|h|||Kreuzlinger Straße 13|78462||17s|1bk|o
+DJH Jugendherberge Otto-Moericke-Turm Konstanz|ah|3||Zur Allmannshöhe 16|78464||1g0|1kh|o
+Die Herberge Glückseeligkeit|ah||||||186|1c4|o
+Feriennest|mh|||Franz-Moser-Straße 11a|78465||1oe|1bh|o
+Gasthaus Pension Zur Kapelle|mh|||Bagnatosteig 10|78465||1rb|17o|o
+Gasthaus-Pension Seeschau|h|||Zur Schiffslände 11|78465||1ux|17r|o
+Gasthof zur Traube|h|||Fischerstraße 4|78464||1e1|1m2|o
+Gasthof-Hotel Anker|h|||Zur Schiffslände 5|78465||1ur|17l|o
+Goldener Sternen|h|1|||||17v|1cj|o
+Graf Zeppelin|h|||Sankt-Stephans-Platz 15|78462||18y|1c0|o
+Gästehaus Holzer|mh|||Fischerstraße 6|78464||1e3|1m6|o
+Gästehaus Linde|mh|||Radolfzeller Straße 27a|78467||1hb|14d|o
+HARBR. Hotel|h|||Hans-Sauerbruch-Straße 2|78467||1be|1c6|o
+Haus Seehang|h|||Seehang 20|78465||1wx|10r|o
+Hotel Augustiner Tor|h|||Bodanstraße 18|78462||17y|1ch|o
+Hotel Bella Vista|h|||Schiffstraße 12|78464||1eq|1l2|o
+Hotel Halm|h|||Bahnhofplatz 6|78462||187|1d1|o
+Hotel Hirschen|h|3||Bodanplatz 9|78462||17p|1ck|o
+Hotel Pension Graf|h|||Wiesenstraße 2|78462||17u|1cp|o
+Hotel Scheffelhof|h||||||17q|1bz|o
+Ko'Ono Hotel & Restaurant|h|||Martin-Schleyer-Straße 19|78465||1n7|1c3|o
+Landgasthof Kreuz|h|||Kapitän-Romer-Straße 1|78465||1t6|wg|o
+Landhotel Bodensee|h|||Uferstraße 40|78465||1wi|11l|o
+Landhotel Traube mit TrubeStube|h|||Kapitän-Romer-Straße 9b|78465||1te|we|o
+Rose|mh|||Wallhauser Straße 12|78465||1uy|161|o
+Schiff am See|h|||William-Graf-Platz 2|78464||1eh|1mo|o
+Stadthotel|h|||Bruderturmgasse 2|78462||185|1by|o
+Steigenberger Inselhotel Konstanz|h|5||Auf der Insel 1|78462||19m|1dl|o
+UnternehmensServices|mh||||||1as|1gl|o
+Villa Barleben am See|mh|||Seestraße 15|78464||1af|1fd|o
+Viva Sky|h||||||17z|1cs|o
+Volapük|h|||Im Loh 14|78465||1m8|1bn|o
+Wiesentäler Hof|h|||Zogelmannstraße 5|78462||17r|1c1|o
+ibis Konstanz|h|3||Benediktinerplatz 9|78467||1at|1d6|o
+Ferienwohnung Haidelmoos|ap||2|Hansjakobweg 19|78467||1eq|1ag|mo
+Appartement touristique (nom non renseigné)|ap|||Hornwiesenstraße 2a|78465||1v8|16l|mo
+Ferienwohnung Katein|ap||||||1gr|112|mo
+Ferienwohnung zum See|ap|4|||||1hz|13z|mo
+Ferienwohnungen Buchhaldenhof|ap|||Buchhaldenhof 3|78465||1pe|1av|mo
+Verein für Sport und Natur Konstanz e.V.|ch|||Rudolf-Diesel-Straße 30|78467||1ba|166|mo

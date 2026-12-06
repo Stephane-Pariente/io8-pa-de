@@ -1,0 +1,36 @@
+@de_tubingen|48.3|8.8|de|Tübingen
+ibis Styles Tübingen|h|3|126|Friedrichstraße 20|72072||1o9|20l|o
+Hotel Domizil|h||79|Wöhrdstraße 7-9|72072||1oo|202|o
+Hotel-Restaurant Kreuzberg|h|3|10|Vor dem Kreuzberg 23|72070||1qd|1qo|o
+Topp Apartments|mh||8|Paul-Lechler-Straße 20|72076||1si|20d|o
+Gästehaus Heart of Tübingen|mh||7|Wilhelmstraße 139|72074||1s1|24d|o
+Cloud Nº7 Studios|h|||Karlstraße 11/2|72072||1od|201|o
+Das Gästehaus|h|||Hoppe-Seyler-Straße 6|72076||1s8|1tr|o
+Gasthof Sonne|mh|||Schönbuchstraße 15|72074||20a|202|o
+Gasthof ’s Gräbele|h|||Römerstraße 8|72072||1en|1i1|o
+Hirsch|h|||Closenweg 4/2|72072||1gj|1oa|o
+Hotel Alte Krone|h|||Kreuzstraße 21|72074||1rt|25f|o
+Hotel Barbarina|h|||Wilhelmstraße 94|72074||1ry|22k|o
+Hotel Garni Sand|h|3||Schwalbenweg 17|72076||1tj|234|o
+Hotel Katharina garni|h|3||Lessingweg 2|72076||1rw|1y1|o
+Hotel Lamm|h|||Jesinger Hauptstraße 57|72070||1r0|1dt|o
+Hotel Metropol Apartment|ap|||Mühlstraße 1|||1p2|1zn|o
+Hotel Venezia|h|||Dieselstraße 2|72074||1rr|25m|o
+Hotel am Bad|h|||Am Freibad 2|72072||1mv|1uv|o
+Hotel am Kupferhammer|h|3||Westbahnhofstraße 57|72070||1pd|1uw|o
+Hotel am Schloss|h|||Burgsteige 18|72070||1p3|1y3|o
+Hotel am Schönbuchrand|h|||Klemsenstraße 3|72070||1qr|1ex|o
+Jugendherberge Tübingen|ah|||Hermann-Kurz-Straße 4|72074||1oo|20x|o
+Koncept Hotel Neue Horizonte|h|||Horemer 16|72076||1uv|1yf|o
+Krone|h|||Uhlandstraße 1|72072||1om|1zl|o
+La Casa|h|5||Hechinger Straße 59|72072||1mc|208|o
+Landhotel Hirsch|h|||Schönbuchstraße 28|72074||203|20e|o
+Marita|mh|||Fliederweg 5|||1i8|21b|o
+Meteora|h|||Weizsäckerstraße 1|72074||1ro|21t|o
+Metropol garni|h|||Reutlinger Straße 7|72072||1nw|20n|o
+Pension Binder|h|||Nonnengasse 4|72070||1po|1yx|o
+Gästewohnung|ap||3|Jakobsgasse 29|72070||1pf|1xf|mo
+Apartmenthaus Stadt Tübingen|ap|||Stuttgarter Straße 97|72072||1n3|23n|mo
+City Apartment Lustnau|ch||||||1s7|25z|mo
+Ferienwohnung Bez|ap|||Im Rotbad 27|72076||1sl|1zf|mo
+Ferienwohnungen Tübingen|ap|||Reutlinger Straße 14|72072||1nu|20n|mo

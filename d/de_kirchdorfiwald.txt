@@ -1,0 +1,3 @@
+@de_kirchdorfiwald|48.8|13.1|de|Kirchdorf i.Wald
+Hirtenwiese Gasthof und Pension|mh|||Schlag Siedlung 8|94261||10s|13o|o
+Berghaus Dürnau|ch|||Dürnau 1|94261||11f|15o|mo

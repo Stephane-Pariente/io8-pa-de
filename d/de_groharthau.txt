@@ -1,0 +1,6 @@
+@de_groharthau|50.9|13.9|de|Großharthau
+Kyffhäuser|h||26|Dresdener Straße 3|01909||1lt|1l8|o
+Urlaub auf dem Bauerhof|mh||||||1jv|12n|o
+Appartement touristique (nom non renseigné)|ap|||Hauptstraße 59|01909||1h0|1hz|mo
+Ferienwohnung Waldmann|ap|||Hauptstraße 24|01909||1ft|1bp|mo
+Hexenburg|ap|||Zur Hexenburg 1|01909||1e2|1ni|mo

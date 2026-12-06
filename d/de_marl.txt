@@ -1,0 +1,10 @@
+@de_marl|51.5|6.9|de|Marl
+Montana Parkhotel Marl|h|3|90|Eduard-Weitsch-Weg 2|45768||17a|1he|o
+Road Camp|mo||28|Neckarstraße 3|45768||17i|14e|o
+Mirena|h||17|Hochstraße 33|45768||14s|1fw|o
+Feierabendhaus|h|||Lipper Weg 201|45772||1dd|1kf|o
+Hotel & Gastropark Loemühle|h|3||Loemühlenweg 221|45770||174|1su|o
+Lipper Hof|h||||||1aj|1o8|o
+Pension Kühler|mh|||Schulstraße 33|45770||1ax|26o|o
+Zimmer- und Appartementvermietung Polsum|mh|||Schockenbrauk 20|45768||11g|12q|o
+mc motel.de|mo|||Marie-Curie-Straße 9|45772||1bo|1yp|o

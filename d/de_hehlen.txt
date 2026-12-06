@@ -1,0 +1,5 @@
+@de_hehlen|51.8|9.3|de|Hehlen
+Flower Power|h||13|Am Weserufer 8|37619||1g7|1ak|o
+Berghof Hohe|ap|||Hoher Pforte 9|37619||16a|19u|mo
+Ferienwohnung Zeddies|ap|||Untere Straße 5|37619||1g6|1ae|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1gn|1bt|mo

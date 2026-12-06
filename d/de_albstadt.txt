@@ -1,0 +1,26 @@
+@de_albstadt|48.1|8.8|de|Albstadt
+Hotel Post Italia|h||41|Goethestraße 27|||169|1on|o
+AL Hotel|mo||21|Lauterbachstraße 14|72459||vs|12q|o
+Zollersteighof|h|3|14|2|72461||1kd|1ef|o
+Zum Süßen Grund|h||12||||x4|1y8|o
+Alb-Appartement|h||10|Enzianweg 20|72458||wc|1fs|o
+B&B Hotel Albstadt-Hbf|h|||Gartenstraße 41-43|72458||v0|1qn|o
+Ferienwaldheim Ebingen|ah||||||xi|1tx|o
+Ferienwaldheim Tailfingen|ah|||Auf dem unteren Berg 2|72461||15g|1mi|o
+Grüne Au|h|||Hartmannstraße 176|72458||uf|1ht|o
+Haus Elke|mh|||Katharinenstraße 10|72461||16l|1n3|o
+Hotel Alt-Ebingen|h|||Langwatte 51|72458||we|1qr|o
+Hotel Blume Post|h|||Gerhardstraße 10|||15d|1oo|o
+Hotel Zur Breite|h|||Flandernstraße 97|72458||tb|1wl|o
+Krone|h||||||w0|17l|o
+Landhaus Post|h|||Im Gäßle 5|72459||136|10f|o
+Maria|h||||||x0|1pf|o
+Studio Spitzgiebel|ap||2|Untere Vorstadt 31|72458||v5|1rp|mo
+Alb Castel|ch||||||1dh|1kg|mo
+Auszeit am Allenberg|ch||||||1g7|1gu|mo
+Ferienhaus Albzeit|ch|||Eisbachstraße 101|72459||up|17e|mo
+Ferienwohnung Dorfblüte|ch||||||175|18v|mo
+Ferienwohnung Kulla|ch||||||17s|1ap|mo
+Heersberghütte|ch||||||zd|13b|mo
+Korn Apart|ap|4|||||uu|1vi|mo
+Naturfreundehaus Richard-Joner-Heim|ch|||Waldheim 2|72458||x5|1un|mo

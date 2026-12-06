@@ -1,0 +1,14 @@
+@de_wackersberg|47.6|11.3|de|Wackersberg
+Schusterpeter|mh||11|Kalkofenstraße 31|||v2|1zg|o
+Cafe-Pension Nirwana|mh|||151|83646||15h|1mq|o
+Gasthaus Zachschuster|h|||Lenggrieser Straße 48|||11c|230|o
+Gästehaus Goldner|mh||||||11b|1wd|o
+Landgasthof Fischbach|mh|||48|83646||1dm|1o1|o
+Landhaus am Arzbach|mh|||Alpenbadstraße 18|83646||u0|1xo|o
+Landhotel Benediktenhof|h|4||Alpenbadstraße 16|83646||u9|1y4|o
+Posthotel Hofherr|h|||Hauptstraße 31|||1nx|1ei|o
+Beindlhof|ch||2|6|83646||vu|1ty|mo
+Bocksleitnerhof|ch|3|||||14c|1zx|mo
+Ferienhaus – Zuhäusl (Landhaus Benediktenhof)|ch|||Kirchstraße 9a|||11r|1wg|mo
+Pferdepension-Reitschule-Turnierstall Grauburgerhof|ch|||31|83646||13w|1wb|mo
+Sonnershof|ap||||||154|1v0|mo

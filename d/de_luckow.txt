@@ -1,0 +1,8 @@
+@de_luckow|53.5|14.1|de|Luckow
+Gäste- und Gesundhaus Klatschmohn|mh|||Ahlbecker Weg 6|17375||1gc|16o|o
+Gästehaus Alte Schule Rieth|mh||||||1h1|172|o
+Landgasthof Orchidee|mh||||||1hm|17g|o
+Villa Rieth|mh||||||1hj|18f|o
+Haus am See|ap||||||1ie|1aa|mo
+Schloss Rieth|ap|||Schlossallee 1|17375||1hf|161|mo
+Traumhaff Ferienhäuser|ch|||Stiegerweg 3a|17375||1h1|167|mo

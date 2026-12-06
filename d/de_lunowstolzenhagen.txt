@@ -1,0 +1,5 @@
+@de_lunowstolzenhagen|52.8|14.0|de|Lunow-Stolzenhagen
+Speicher Gästehaus|ah|||Gutshof 2g|16248||151|t5|o
+Appartement touristique (nom non renseigné)|ap||||||1e7|wq|mo
+Ferienhaus Stolzenhagen|ch||||||15z|t8|mo
+Packeseltouren Brandenburg|ap|||Ernst-Thälmann-Straße 11|16248||15w|ss|mo

@@ -1,0 +1,4 @@
+@de_sanktoswaldriedlhutte|0|0|de|Sankt Oswald-Riedlhütte
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienwohnung Neuerer|ap|||Anton-Hilz-Str. 29|94566||||m|1
+Hotel-Restaurant-Cafe "Zum Friedl"|cp|||Kirchstrasse 28|94566||||m|1

@@ -1,0 +1,6 @@
+@de_ziltendorf|52.1|14.5|de|Ziltendorf
+Ferienwohnung Tischer|mh|||Bahnhofstraße 16|15295||ss|x0|o
+Gasthof zum Turm|ah||||||th|yq|o
+Pension Röser|mh|||Lindower Straße 12|15295||tv|w6|o
+Pension Schneider|ap|||Bahnhofstraße 35|15295||s3|wl|mo
+Zimmervermietung|ch|||Müllroser Straße 15|15295||ti|wb|mo

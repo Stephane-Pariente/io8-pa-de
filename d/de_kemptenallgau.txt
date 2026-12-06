@@ -1,0 +1,32 @@
+@de_kemptenallgau|47.6|10.1|de|Kempten (Allgäu)
+Goldene Steig|h||14||||z5|1nw|o
+Art Hotel Allgäu|h||||||x9|1n8|o
+B&B Hotels|h|||Königstraße 12|87435||yd|1nc|o
+Bayerischer Hof|h|4||Füssener Straße 96|87437||ys|1q5|o
+Bei den Birken|h|||Goethestraße 25|87435||x3|1lo|o
+Berg-Café|h||||||ym|1u0|o
+Bildungshaus Sankt Raphael|h|||Bischof-Freundorfer-Weg 24|87439||11c|1l3|o
+CityHotel|h|3||Kotterner Straße 72|87435||xs|1o1|o
+Fürstenhof|h|||Rathausplatz 8|87435||z3|1oo|o
+Gasthaus Goldene Traube|h||||||101|1mh|o
+Green Living Inn|h||||||vy|1o8|o
+Hotel Elia|h||||||zs|1lt|o
+Hotel Peterhof|h|||Salzstraße 1|87435||yi|1mh|o
+Hotel Waldhorn|h||||||uv|1in|o
+JUFA Kempten im Allgäu|ah|||Stadtbadstraße 5|87439||xk|1i2|o
+KemptenCityHost|mh||||||y0|1ml|o
+Landhotel Hirsch|h|||Lenzfrieder Straße 55|87437||zl|1un|o
+Parkhotel|h|4||Beethovenstraße 3-5|87435||ye|1nq|o
+Sonnenhang|h|||Mariaberger Straße 78-80|87439||10p|1hu|o
+St. Raphael im Allgäu|h|||Bischof-Freundorfer-Weg 24|87439||11c|1l1|o
+Studentenwohnheim "GreenLivingInn"|ah||||||wq|1ov|o
+Studentenwohnheim "Kemp40"|ah||||||wx|1oo|o
+Studentenwohnheim Sozialbau|ah||||||yg|1q0|o
+Studentenwohnheim Sozialbau|ah||||||vs|1ms|o
+Studentenwohnheim Sozialbau|ah||||||10d|1mg|o
+Studentenwohnheim Sozialbau|ah||||||yl|1oq|o
+Studentenwohnheim Sozialbau|ah||||||vc|1nc|o
+Städt. Schülerinnen- und Studentinnenwohnheim|ah||||||y1|1ld|o
+Zum Fuchs|mh||||||107|1mo|o
+bigBOX ALLGÄU Hotel|h|4||Kotterner Straße 62 – 64|87435||xf|1oa|o
+smart Motel|mo|||Edisonstraße 4|87437||14k|1qb|o

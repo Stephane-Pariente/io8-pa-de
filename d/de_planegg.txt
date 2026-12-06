@@ -1,0 +1,6 @@
+@de_planegg|48.0|11.3|de|Planegg
+CAMPUS AT HOME - IZB Residence|h||42|Am Klopferspitz 21|82152||tt|189|o
+Hotel Asemann Planegg|h|3||Gumstraße 13|82152||t9|xj|o
+La Terrazza|h||||||t1|wt|o
+Parkhotel Leiser|h|3||Bahnhofstraße 26|82152||sy|x3|o
+the Stay.residence|h|||Lochhamer Straße 6|82152||uk|16c|o

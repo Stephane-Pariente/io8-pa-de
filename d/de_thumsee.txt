@@ -1,0 +1,4 @@
+@de_thumsee|47.6|12.7|de|Thumsee
+Hotel Hubertus|h|||5|||xs|zf|o
+Hotel Seeblick|h|||10|||xs|111|o
+Öchsner|mh|||7|||xq|10j|o

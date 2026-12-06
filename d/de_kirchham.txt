@@ -1,0 +1,20 @@
+@de_kirchham|48.2|13.1|de|Kirchham
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Apartment Helma im Schloss Kirchham|h|||Pfarrer-Stirner-Straße 3|94148|||||1
+App. Erika|h|||Amselweg 1|94148|||||1
+Landhotel Larenzen|h|||Aigener Straße 6|94148||13j|199|o
+Schloss Kirchham|h|||Pfarrer-Stirner-Straße 3|94148||14b|18w|o
+App 21 Helga Baumeister Haus am Bach|ap|||Hofgarten 6a|94148||||m|1
+Appartement 1.10 im Haus Tassilo|ap|||Am Goldberg 22|94148||||m|1
+Appartement Gisela Ahrens|ap|||Am Steinbergerfeld 5|94148||||m|1
+Appartementhaus Ingrid|ap|||Kleinfeldstraße 11|94148||||m|1
+Appartementhaus Ulrike|ap|||Fasanenallee 20|94148||||m|1
+Appartment Englschallinger|ap|||Egglfingerstr.12/Kurwohnanlage am Golfplatz/App.15|94148||||m|1
+Ferienwohnung Gartenstraße|ap|||Gartenstraße 21|94148||||m|1
+Ferienwohnung-Appartement Kurz|ap|||Am Steinbergerfeld 9|94148||||m|1
+Gästehaus Straßer|ap|||Blumenstraße 12|94148||||m|1
+Haus am Bach App.12 Karl-Heinz Schaller|ap|||Hofgartenstrasse 6 a|94148||||m|1
+Haus am Bach App.24 Elfriede Wohlfahrt.|ap|||Hofgartenstrasse 6 a|94148||||m|1
+Senator Kur- & Ferienwohnanlage|ch|||Bad-Füssinger-Straße 24a|94148||15s|1c0|mo
+Sepps Holzhäusl|ap||||||15i|16y|mo
+TASSILO Appartement- und Ferienwohnungen|ap|||Am Goldberg 22|94148||||m|1

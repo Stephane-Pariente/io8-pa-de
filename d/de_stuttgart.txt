@@ -1,0 +1,196 @@
+@de_stuttgart|48.5|8.9|de|Stuttgart
+Maritim|h|4|555|Seidenstraße 34|70174||25z|220|o
+Mövenpick Hotel Stuttgart Airport|h|4|326|Flughafenstraße 50|70629||1h8|29j|o
+Wyndham|h||250|51|||1hj|29i|o
+ibis budget Stuttgart City Nord|h|1|211|Siemensstraße 28|70469||2ef|257|o
+Premier Inn|h||204|Strohgäustraße 11|70435||2lb|1zv|o
+ibis Styles Stuttgart Vaihingen|h|3|193|Ruppmannstraße 20|70565||1r7|1ob|o
+Jaz|h|4|175|Wolframstraße 41|70191||294|26f|o
+Best Western Hotel|h||167|Zazenhäuser Straße 106|70437||2lz|28a|o
+Hampton by Hilton Stuttgart City Centre|h|3|157|Wolframstraße 27|70191||28q|27c|o
+Motel One Stuttgart-Bad Cannstatt|h|2|145|Badstraße 20|70372||2cb|2fc|o
+Novum Hotel Bruy|h||125|Unterländer Straße 66-68|70435||2kd|22n|o
+Steigenberger Graf Zeppelin|h|5|117|Arnulf-Klett-Platz 7|70173||26s|25n|o
+Ibis Stuttgart Centrum|h||104||||218|22e|o
+Hetzel Hotel|h||90|Ulmer Straße 331-337|70327||23x|2n3|o
+Arthotel ANA Neotel|h|4|88||||1r4|1t5|o
+PLAZA INN Rieker Stuttgart Hauptbahnhof|h|3|67|Friedrichstraße 3|70174||26s|25f|o
+attimo Hotel Stuttgart|h||46|Wildunger Straße 5|70372||2by|2h0|o
+Christkönigshaus|h||45||||1m6|2ct|o
+Jugendherberge Stuttgart Neckarpark|ah||43|Elwertstraße 2|70372||2bh|2gl|o
+Max-Planck-Institute Gästehaus|mh||40|Heisenbergstraße 9|70569||1wm|1dy|o
+IB Gästehaus Stuttgart|h||27|Cottastraße 14|70180||226|23k|o
+Hotel Lamm|h||15|Karl-Schurz-Straße 7|70190||2ag|2dp|o
+Schiff AHOY|h||12||||27i|2jd|o
+Kunstpension Anna Ohno|mh||3|Reinsburgstraße 86 A|70178||22n|209|o
+A&O Hostel Stuttgart City|ah|||Rosensteinstraße 14-16|70191||29e|28t|o
+ACHAT Comfort Airport & Messe Stuttgart|h|||Vor dem Lauch 20|70567||1ls|22f|o
+ARCOTEL Camino Stuttgart|h|||Heilbronner Straße 21|||282|25w|o
+Abalon|h|||Zimmermannstraße 7|70182||234|26e|o
+Achat Comfort Hotel|h|||Wollinstraße 6|70439||2lw|1wr|o
+Adagio Stuttgart NeckarPark|h|||Lenore-Volz-Straße 15|70372||2aa|2i9|o
+Adina Apartment Hotel|h|||Moskauer Straße 3|70173||28o|26b|o
+Airport-Hotel Filderpost|h|3||Schoellstraße 4-6|70599||1ju|2fe|o
+Alex 30 Hostel|ah|||Alexanderstraße 30|70184||245|280|o
+Aloft|h|4||Heilbronner Straße 70|70191||28s|268|o
+Alpha|h||||||2e7|210|o
+Alpha & Omega|h||||||2jz|22y|o
+Apart Business Hotel|h|||Scharnhauser Straße 4|70599||1k6|2fi|o
+Aparthotel Cosy|h|||Neckarstraße 216|70190||29a|2bs|o
+Aparthotel Wangener Landhaus|h|2|||||247|2o6|o
+B&B HOTEL Stuttgart-Airport/Messe|h|||Zettachring 3|70567||1md|22w|o
+B&B Hotel|h|||Siemensstraße 58|70469||2ej|247|o
+B&B Hotel Stuttgart-Bad Cannstatt|h|||König-Karl-Straße 78|70372||2bq|2f4|o
+B&B Hotel Stuttgart-Neckarhafen|h|||Hedelfinger Straße 21|70327||22z|2oi|o
+B&B Hotel Stuttgart-Zuffenhausen|h|||Lorenzstraße 6|70435||2ka|1yh|o
+B&B-Hotel Stuttgart-Vaihingen|h|||Schockenriedstraße 33|70565||1qu|1pq|o
+Bavaria Hotel Münchner Hof|h|3||Neckarstraße 170|70190||28n|2ao|o
+Bellevue|h||||||26c|2fx|o
+Brita Hotel|h|||Augsburger Straße 671–673|70329||20z|2um|o
+Bügerstüble Zorbas Fremdenzimmer|mh||||||2ej|224|o
+Central Classic|h|3||Hasenbergstraße 49A|70176||23t|208|o
+Centro Hotel|h|||Büchsenstraße 24|70174||255|23y|o
+City-Hotel|h|||Uhlandstraße 18|70182||24d|27v|o
+Cityhotel Feuerbach|h|||Grazer Straße 32|70469||2e3|20a|o
+DORMERO Hotel|h|||Plieninger Straße 104|70567||1ps|213|o
+Der Zauberlehrling|h|||Rosenstraße 38|70182||244|26y|o
+Elha Hotel|h|||Ulmer Straße 216|70327||25b|2kc|o
+Elvira|h|||Hauptstraße 82|70563||1rx|1kh|o
+EmiLu Hotel|h|||Nadlerstraße 4|70173||248|24v|o
+Espenlaub|h|||Charlottenstraße 27|70182||244|27m|o
+Evangelische Diakonissenanstalt|mh||||||25z|20v|o
+Feuerbacher Hof|h|||Wilhelm-Geiger-Platz 8|70469||2en|1zt|o
+Flair Das Appartmenthaus|h||||||1jl|2fj|o
+Flora|h|3||Filderbahnstraße 43B|70567||1rh|1wa|o
+Fremdenzimmer Vuletic|ah||||||2jq|23c|o
+Garner Hotel Stuttgart City Centre by IHG|h|3||Ludwigstraße 18-20|70176||24h|21m|o
+Gasthaus zum Lamm|mh||||||1qi|1wg|o
+Gasthof Anker|h|||Vaihinger Straße 76|70567||1r7|1v6|o
+Gasthof Muckenstüble|h|||Solitudestraße 25|70499||2bj|1ix|o
+Gasthof Riedsee|h|||Elfenstraße 120|70567||1t4|1y9|o
+Gasthof zur Sonne|h|||Bernhauser Straße 9|70599||1jf|2fp|o
+Geissler|h|3||Waiblinger Straße 21|70372||2cf|2gt|o
+Gästehaus Andrea|h||||||1ps|2dp|o
+Gästehaus Münzmay|mh|||Rührbrunnenweg 19|70329||24b|2y0|o
+Gästehaus Sonne|h|||Bernhauser Straße 7|70599||1jh|2fo|o
+Gästehaus Wenninger|h||||||2k0|24o|o
+Gästehaus Ziegler|h|||Blumenstraße 29|70182||24a|280|o
+H23 Boarding Hotel|mh||||||1rt|1mc|o
+Hansa Hotel|h||||||24t|21i|o
+Harambe Afrika|ah|||Rembrandtstraße 190|70597||1uv|1ye|o
+Hola|h|||Marbacher Straße 18|||2k3|24q|o
+Holiday Inn|h|||Mittlerer Pfad 25-27|70499||2h8|1hw|o
+Hotel Adler|h|||Großglocknerstraße 25|70327||25y|2q7|o
+Hotel Astoria|h|||Hospitalstraße 29|70174||24s|23h|o
+Hotel Astoria am Urachplatz|h|||Rotenbergstraße 16|70190||27h|2be|o
+Hotel Astro|h|4||Wasenstraße 15|70327||23y|2nw|o
+Hotel Austria Stuttgart-City|h||||||27p|25o|o
+Hotel Azenberg|h|4||Seestraße 114-116|70174||286|21j|o
+Hotel BaWü|h||||||27o|25n|o
+Hotel Berg|h|||Karl-Schurz-Straße 16|70190||2a6|2dp|o
+Hotel Discovery|h||||||27h|2g3|o
+Hotel Domino|h|4||Freihofstraße 4|70439||2ox|1z5|o
+Hotel Filoxenia|h|||Großglocknerstraße 20|70327||25s|2q8|o
+Hotel Find|h|||Hauptstätter Straße 53B|70178||236|24y|o
+Hotel Freihof|h|||Freihofstraße 69|70439||2np|1zq|o
+Hotel Garni Keinath|h|||Spielberger Straße 24-26|70435||2lp|23w|o
+Hotel Garni Stuttgart Nord|h||||||2cd|1gz|o
+Hotel Gloria|h|3||Sigmaringer Straße 59|70567||1rg|1xv|o
+Hotel Hafner|h|||Straßburger Straße 15|||2jl|23w|o
+Hotel Hilton Garden Inn|h||||||29b|2jk|o
+Hotel Krone|h|||Zieglergasse 24|70372||2cj|2et|o
+Hotel Köhler|h|||Neckarstraße 209|70190||29d|2bq|o
+Hotel Lamm|h|||Amstetter Straße 8|70329||1zy|2qk|o
+Hotel Mautner|h|||Fenchelstraße 11|70619||1we|2kt|o
+Hotel Olgaeck|h|||Olgastraße 39|70182||246|27a|o
+Hotel Royal|h|4||Sophienstraße 35|70178||23x|23k|o
+Hotel Sautter|h|3||Johannesstraße 28|70176||24y|20v|o
+Hotel Spahr|h|3||Waiblinger Straße 63|70372||2cs|2ia|o
+Hotel Strobel|h|||Korntaler Straße 35|70439||2o4|1zd|o
+Hotel Stuttgart Zuffenhausen|h|3||Schützenbühlstraße 16|70435||2kz|20s|o
+Hotel Traube|h|||Kornwestheimer Straße 11|70439||2oy|1zh|o
+Hotel Unger|h|4||Kronenstraße 17|70173||26h|25b|o
+Hotel Vaihingen Garni|h|2||Heßbrühlstraße 57|70565||1px|1om|o
+Hotel Wartburg|h|||Lange Straße 49|70174||24v|23f|o
+Hotel Wirt am Berg|h|||Gaisburgstraße 12A|70182||24j|282|o
+Hotel Xenia|h|3||Rotebühlstraße 151|70197||22w|1yv|o
+Hotel Zur Weinsteige|h|3||Hohenheimer Straße 28-30|70184||23a|27q|o
+Hotel am Feuersee|h|3||Johannesstraße 2|70176||243|21g|o
+Hotel am Friedensplatz|h||||||27e|294|o
+Hotel am Wilhelmsplatz|h|||Wilhelmsplatz 9|70182||238|25g|o
+Hotel-Gasthof Adler|h|||Filderbahnstraße 25|70567||1r6|1wl|o
+IB-Hotel am Wallgraben|h|||Am Wallgraben 119|70565||1qd|1pz|o
+IB-Jugendgästehaus|ah|||Richard-Wagner-Straße 2|70184||23x|29o|o
+Internationales Studierendenhotel|h|||Neckarstraße 172|70190||28n|2as|o
+Jugendherberge Stuttgart International|ah|||Haußmannstraße 27|70188||25z|28t|o
+Jungle N°5|h|||Weberstraße 5a|70182||23j|25i|o
+Kongresshotel Europe|h|||Siemensstraße 26|70469||2ef|25f|o
+Krehl's Linde|h|3||Obere Waiblinger Straße 113|70374||2d7|2k7|o
+Krone|mh|||Alfdorfer Straße 40|70188||277|2g9|o
+Kronen-Hotel|h|4||Kronenstraße 48|70174||278|24e|o
+La Ferté|h|||Straßburger Straße 1|||2jl|248|o
+Le Méridien|h|5||Willy-Brandt-Straße 30|70173||26u|289|o
+Lilton Hotel|h|||Marbacher Straße 32|70435||2ka|24t|o
+Linde|h|2||Friesenstraße 2|70435||2jf|247|o
+Livisit|mh|||Poststraße 62|70190||29s|2es|o
+Luna Inn|h|||Friedhofstraße 21|70191||298|27p|o
+Maseven Suites|h|||Plieninger Straße 101|70567||1q8|20r|o
+McDreams Hotel Stuttgart|h|||Presselstraße 15|70191||2bn|271|o
+Mercure Hotel Stuttgart Airport Messe|h|||Eichwiesenring 1/1|70567||1my|21w|o
+Meri Boarding Europaplatz|h|||Europaplatz 20b|70565||1nb|208|o
+Messehotel Europe|h|4||Siemensstraße 33|70469||2ee|24s|o
+Mirage City Hotel|h||||||27o|25k|o
+Motel One Stuttgart Feuerbach|h|||Heilbronner Straße 325|70469||2fw|24u|o
+Motel One Stuttgart Hauptbahnhof|h|||Kriegsbergstraße 32|70174||26z|250|o
+Motel One Stuttgart-Mitte|h|||Lautenschlagerstraße 14|70173||26e|25g|o
+Moxy Stuttgart|h|||Steiermärker Straße 2|70469||2fh|22e|o
+Möhringer Hof|h|3||Hechinger Straße 64|70567||1pi|1w0|o
+Mövenpick Messe & Congress|h|||Flughafenstraße 43|70629||1hd|28v|o
+Neuwirtshaus|h|3|||||2mm|1v2|o
+Novum Hotel Boulevard|h|3||Marienstraße 3b|70178||23u|23w|o
+Numa|h||||||247|242|o
+Ochsen|h|4||Ulmer Straße 323|70327||241|2mv|o
+Park Inn Stuttgart|h|||Hauptstätter Straße 147|70178||21h|22z|o
+Pension Am Heusteig|mh|||Heusteigstraße 30|70180||233|25n|o
+Pension Linde|mh||||||256|2pl|o
+Premier Inn|h|||Moskauer Straße 11|70173||28n|26g|o
+Premier Inn|h|||Wolframstraße 29|70191||28s|27a|o
+Premier Inn|h|||Teinacher Straße 20|70372||2e2|2hb|o
+Premier Inn - Stuttgart Feuerbach Hotel|h|||Heilbronner Straße 321|70469||2fs|24w|o
+Pullman Stuttgart Fontana|h|||Vollmoellerstraße 5|70563||1qw|1mq|o
+Radisson Blu Hotel|h|||Leitzstraße 63|70469||2ee|25u|o
+Rasthaus Schwarz|mh||||||2nu|1t6|o
+Relax Hotel|h||||||26r|2gh|o
+Riehle|h|||Urbanstraße 46|70182||25l|27v|o
+Rioca Stuttgart Posto 6|h|||Schockenriedstraße 42|||1qg|1qt|o
+Rioca-Hotel Stuttgart Posto 4|h|||Salzwiesenstraße 7|70435||2l5|20t|o
+Ross Messe Hotel|h|||Dreifelderstraße|||1kd|2h1|o
+Ruby Hanna Hotel Stuttgart|h|||Sophienstraße 21|70178||23h|241|o
+Römerhof|h|3||Robert-Leicht-Straße 93|70563||1uc|1lf|o
+Scandic Stuttgart Europaviertel|h|||Heilbronner Straße 88|70191||29f|26e|o
+Sirrah|h||||||1q2|2dc|o
+Stadthotel am Wasen|h|||Schlachthofstraße 19|70188||27q|2gv|o
+Stern|h|||Neckarstraße 215A|70190||29g|2bv|o
+Traube|h|||Brabandtgasse 2|70599||1k1|2f5|o
+Vau|mh|||Welfenstraße 75|70599||1nx|2d7|o
+Vienna House Easy Mo. Stuttgart|h|||Hauptstraße 26|70563||1ry|1ls|o
+Waldhorn|h|||Epplestraße 41|70597||1w8|22v|o
+Waldhotel Stuttgart|h|||Guts-Muths-Weg 18|70597||1xm|293|o
+Wiesbadener Hof|h|||Wiesbadener Straße 23|70372||2cy|2hg|o
+Wirtshaus Garbe|h|||Filderhauptstraße 136|70599||1mk|2cc|o
+Wohnheim In der Au|ah||||||24p|2pf|o
+Wohnheim am Viadukt|ah|||Sichelstraße 33|70372||2es|2it|o
+attimo Gasthaus|h|3||Daimlerstraße 63|||2c0|2gx|o
+mk Hotel|h|||Bottroper Straße 8|70376||2g7|2ez|o
+relexa Waldhotel Schatten|h|||Magstadter Straße 2-4|70569||1ys|1g4|o
+the niu Form|h|3||Leitzstraße 50|70469||2el|25k|o
+the niu Kettle|h|3||Kupferstraße 3|70565||1rb|1os|o
+the niu Mesh|h|||Vor dem Lauch 16|70567||1lx|22b|o
+Ahlam|ap||||||2ds|2e4|mo
+Brera|ap|||Wernerstraße 10|70469||2fl|223|mo
+Das Edith|ap|||Heusteigstraße 34|70180||231|25j|mo
+Hôtel (nom non renseigné)|h|||Guts-Muths-Weg 18a|70597||1xj|298|mo
+Killesberg-Appartements|ap|||Am Kochenhof 60|70192||2av|226|mo
+Naturfreundehaus Am Roßhau|ch|||Roßhaustraße 61|70597||1vk|25a|mo
+Pension Weilimdorf|ap|||Wormser Straße 18|70499||2er|1oz|mo
+Stuttgart Lux Living|ap|||Hegelstraße 24|70174||26q|21v|mo

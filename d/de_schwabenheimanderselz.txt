@@ -1,0 +1,5 @@
+@de_schwabenheimanderselz|49.8|7.9|de|Schwabenheim an der Selz
+Christian Gartenhotel|h||||55271||tn|1ta|o
+Gästehaus Hochmann|mh||||||v6|1t6|o
+Pfaffenhofen|h|||Bubenheimer Straße 10|55270||z6|1hc|o
+Stadt Mainz|mh||||||10j|1in|o

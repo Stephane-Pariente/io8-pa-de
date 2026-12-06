@@ -1,0 +1,7 @@
+@de_legden|51.9|6.9|de|Legden
+Landhotel Hermannshöhe|h||55|Haulingort 30|48739||xp|1od|o
+Dorf Münsterland|h|||Haidkamp 1|48739||12p|1lf|o
+Gasthaus Reers|mh|||Brückenstraße 23|48739||171|1vp|o
+Hotel - Restaurant - Enseling|h|3||Heeker Straße 37|48739||18j|1vw|o
+Pension & Gästehaus|mh|||Am Friedhof 3|48739||10e|1ik|o
+Ferienwohnung Schiermann|ap||||||1a0|1u9|mo

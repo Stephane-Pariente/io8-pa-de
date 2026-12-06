@@ -1,0 +1,12 @@
+@de_mansfeld|51.4|11.1|de|Mansfeld
+Hotel & Gasthaus Rammelburg-Blick|h||15|Rammelburgblick 1|06343||1ln|1tg|o
+Bildungs & Erholungsstätte|h||||||13h|2p3|o
+Bildungsstätte|ah||||||13g|2p2|o
+Feriendorf Vatteröder Teich|mh||||||1jc|2ga|o
+Jugendherberge "Carl Wentzel" Gorenzen|ah|||Hagen 2-4|06343||18r|24b|o
+Leinemühle|h|||Leinemühle 3|06343||1v7|1ay|o
+Pension Schloßblick|ah|||Junghuhnstraße 4|06343||1hq|2q6|o
+Appartement touristique (nom non renseigné)|ap|||Am Teich 6|06343||1j5|2eq|mo
+Chalet (nom non renseigné)|ch|||Am Teich 8|06343||1j5|2f6|mo
+Ferienhaus Gorenzen|ch|||Am Stein 13|06343||19k|1zv|mo
+Ferienwohnung Fietkau|ap||||||1e7|2zw|mo

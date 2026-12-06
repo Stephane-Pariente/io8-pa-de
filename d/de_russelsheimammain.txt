@@ -1,0 +1,23 @@
+@de_russelsheimammain|49.8|8.2|de|Rüsselsheim am Main
+Achat Hotel Rüsselsheim Frankfurt|h|3|108|Eisenstraße 28|65428||1dd|1qe|o
+B&B HOTEL Rüsselsheim|h||106|Ferdinand-Stuttmann-Straße 10|65428||1h3|1ne|o
+DORMERO Hotel Rüsselsheim Airport-Frankfurt|h||87|Eisenstraße 54|65428||1dx|1sn|o
+Michel Hotel Rüsselsheim Frankfurt Airport|h|4|84|Eisenstraße 6-8|65428||1d4|1pf|o
+Arona Hotel Atrium Rüsselsheim|h|4|79|Marktstraße 2-4|65428||1i1|1n1|o
+AMEDIA Frankfurt-Rüsselsheim|h||72|Karlsbader Straße 37|65428||1k2|1ul|o
+Pension Philipp|mh||4|Darmstädter Straße 63|65428||1gh|1mz|o
+Bauschheimer Hof|h|||Am Weinfaß 133|65428||185|1bn|o
+Eichsfeld|h|||Rheinstraße 7|65428||1hb|1o4|o
+Gästehaus Schildgen|mh|||Eisenstraße 16|65428||1d6|1pw|o
+Hotel Adler|h|||Frankfurter Straße 6|65428||1ia|1na|o
+Hotel Europa|h|||Marktplatz 1|65428||1i1|1mp|o
+Höll am Main|h|||Mainstraße 17|65428||1ik|1mu|o
+Naturfreundehaus Rüsselsheim|ah|||Langseeweg 3|65428||1hl|1zs|o
+Pension Jyl|mh|||Brunnenstraße 43|65428||18j|1e6|o
+Pension Katharina|mh|||Brunnenstraße 8|65428||18e|1d5|o
+Stadthotel Rüsselsheim|h|||Marktstraße 22|65428||1hr|1n1|o
+mk / hotel rüsselsheim|h|||Mainstraße 4-6|65428||1ig|1mn|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1if|1rc|mo
+Hofreite 1725|ap|||Obergasse 22|65428||1a1|1x8|mo
+Hôtel (nom non renseigné)|h|||Karlsbader Straße 53|65428||1ke|1v7|mo
+Maison d'hôtes (nom non renseigné)|mh|||Neckarstraße 22a|65428||1gc|1n7|mo

@@ -1,0 +1,5 @@
+@de_rumbach|48.9|7.6|de|Rumbach
+Falkenmühle|mh|5||Falkenmühle|76891||1if|1l2|o
+Haus Waldeck|mh|2||Im Langental 75|||1hk|1d0|o
+Wirtshaus zum Salztrippler|mh|||Ortsstraße 13|76891||1if|1fn|o
+Landhaus Christina|ap|||Ortsstraße 20|76891||1ig|1fj|mo

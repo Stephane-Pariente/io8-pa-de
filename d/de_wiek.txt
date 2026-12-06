@@ -1,0 +1,11 @@
+@de_wiek|54.4|13.1|de|Wiek
+Herrenhaus Bohlendorf|h|||Bohlendorf 6|18556||1j1|1id|o
+Zur Mole|mh|||Bahnhofstraße 5|18556||1pi|1fw|o
+Zur Wittower Fähre|mh|||Wittower Fähre 9|18556||17z|151|o
+Alte Schusterei|ap||2|Küstermarkt 3|18556||1pb|1gr|mo
+Chalet (nom non renseigné)|ch||||||1pg|1is|mo
+Ferienwohnung Knuth|ap||||||1pq|1h1|mo
+Ferienwohnungen|ap|||Friedensplatz 9|18556||1pg|1h8|mo
+Maison d'hôtes (nom non renseigné)|mh|||Zürkvitzer Straße 1|||1mu|1eq|mo
+Sandorn|ch||||||1pz|1i0|mo
+Villa Poggenpuhl|ch|||Ahornweg 21|18556||1qo|1hz|mo

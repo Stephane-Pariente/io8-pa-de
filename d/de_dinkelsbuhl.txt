@@ -1,0 +1,43 @@
+@de_dinkelsbuhl|48.9|10.1|de|Dinkelsbühl
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Meiser Design Hotel|h|4|150|Neue Allee 4|91550||1at|1lq|o
+RELAXANS Wellness+Hotel|h||19|Zunftreigenstraße 2|91550||19s|1ls|o
+Sonnenhof Resort Dinkelsbühl|h||16|Sonnenstraße 4|91550||186|1rz|o
+Deutsches Haus|h|||Weinmarkt 3|91550||1b3|1os|o
+Ehemalige Sparkasse|h|||Schrannengasse 1|91550||1b8|1op|o
+Fränkischer Hof|h|||Nördlinger Straße 10|91550||1aq|1ph|o
+Gasthof Dinkelsbühler Hof|h|||Ellwanger Straße 5|91550||1ap|1n1|o
+Gockner|mh|||Veilchenweg 5|91550||19f|1ng|o
+Goldene Krone|h|||Nördlinger Straße 24|91550||1ah|1pq|o
+Goldene Rose|h||||||105|1bb|o
+Goldene Rose|h|||Marktplatz 4|91550||1ay|1ox|o
+Goldener Hirsch|h|||Weinmarkt 6|91550||1b6|1ox|o
+Goldenes Lamm|h|||Lange Gasse 26|91550||1al|1ov|o
+Haus Appelberg|h|3||Nördlinger Straße 40|91550||1ab|1pw|o
+Hezel Restaurant|h|||Segringer Straße 7|91550||1az|1os|o
+Hezelhof Hotel|h|||Segringer Straße 7|91550||1aw|1or||1
+Hotel Blauer Hecht|h|||Schweinemarkt 1|91550||1b6|1o5|o
+Hotel Haus Appelberg - Dinkelsbühl|h|||Nördlinger Straße 40|91550|||||1
+Hotel Luisenhof|h||||||1b7|1og|o
+Jugendherberge Dinkelsbühl|ah|||Koppengasse 10|91550||1b2|1nn||1
+Landgasthof Lustnau|mh||||||11w|1b6|o
+Meiser Altstadt Hotel Brasserie|h|||Weinmarkt 10|91550|||||1
+Meiser Design Hotel - Dinkelsbühl|h|||Neue Allee 4|91550|||||1
+Pension Baumeisterhaus|mh|||Schäfergäßlein 4|91550||1a7|1ps|o
+Pension Georg-Marschall-Haus|h|||Russelberggasse 12|91550||1bi|1od|o
+Piazza|h|||Segringer Straße 8|91550||1b0|1ol|o
+Reiterhof Fraunholz|ah|||5|91550||1h6|1rx|o
+Schlafzimmer Hezelhof|h|||Ellwanger Straße 23|91550||1a9|1m6|o
+Weib's Bräu|h|||Untere Schmiedgasse 13|91550||1ba|1oa|o
+Weißes Roß|h|||Steingasse 12|91550||1b3|1o8|o
+Zum Koppen|h|||Segringer Straße 38|91550||1az|1nx|o
+zurSonne|h||||||1ba|1oo|o
+Casa Wüstner|ap|||Bärengasse 10|91550||||m|1
+Feriendomizil Dinkelsbühl|x|||Segringer Straße 50|91550||||m|1
+Gasthof Goldenes Rössle - Dinkelsbühl|x|||Sinbronn 31|91550||||m|1
+Naturfreundehaus Elmar-Weber-Haus|ch|||Luitpoldstraße 10a|91550||1b2|1qc|mo
+Privathaus Feurer|ch|||Schelbuckring 33|91550||1d1|1s0|mo
+See Camping Dinkelsbühl|cp|||Kobeltsmühle 6|91550||||m|1
+Wohnmobilstellplatz Georg Engelhardt|x|||Weidelbach 29|91550||||m|1
+Wohnmobilstellplatz Larrieder Straße|x|||Larrieder Straße|91550||||m|1
+Wohnmobilstellplatz an der Breslauer Straße|x|||Breslauer Straße|91550||||m|1

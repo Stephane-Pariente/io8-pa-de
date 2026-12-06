@@ -1,0 +1,4 @@
+@de_fuldatal|51.2|9.4|de|Fuldatal
+Hotel Schönewald|h||23|Wilhelmstraße 17|34233||1bb|w9|o
+Frühstückspension "Zum Reinhardswald"|mh|||Mündener Straße 15|34233||1kf|1du|o
+Gasthaus "Zum kühlen Grund"|mh|||Osterbachstraße 10|34233||1in|16t|o

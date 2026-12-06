@@ -1,0 +1,7 @@
+@de_lastrup|52.6|7.7|de|Lastrup
+Hotel Knipper|h|||Hamstruper Straße 2|49688||1hy|18r|o
+Landhaus Lastrup|h||||||1it|1ai|o
+Appartement touristique (nom non renseigné)|ap||||||1is|19n|mo
+Ferienwohnung am Mühlendamm|ap|||Mühlendamm 4|49688||1lz|1p3|mo
+Gasthof Zumdohme|ap|||Hemmelter Straße 20|49688||1ey|1of|mo
+Kuhle Auszeit|ch||||||1kv|1zd|mo

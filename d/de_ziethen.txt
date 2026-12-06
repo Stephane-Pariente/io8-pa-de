@@ -1,0 +1,8 @@
+@de_ziethen|52.8|13.7|de|Ziethen
+Pension Heidekraut|mh||4|Zur Mühle 1|16247||17a|1jp|o
+Ferienwohnung Grumsinblick|ap||2|Dorfstraße 30|16247||19c|1t8|mo
+Am Weltnaturerbe|ap|||Kirchstraße 15|16247||18e|1he|mo
+Ferienwohnung auf dem Feldsteinhof|ap|||Zur Mühle 26|16247||189|1i7|mo
+Ferienwohnung „Uckermarkblick“|ap|||Zur Mühle 25|16247||18a|1i8|mo
+Plunzsee|ap||||||1ex|1ta|mo
+Remise am Seebruch|ap|||Zur Mühle 30|16247||18i|1i1|mo

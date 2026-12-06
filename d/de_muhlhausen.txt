@@ -1,0 +1,39 @@
+@de_muhlhausen|49.0|8.5|de|Mühlhausen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Landhotel Furthmühle|h||15|Bei der Furthmühle 11|99998||h6w|ftg|o
+Ammerscher Bahnhof|h|||Ammerstraße 83-85|99974||h34|f2l|o
+AntoniQ|ah|||Holzstraße 13|99974||h20|f25|o
+Brauhaus zum Löwen|h|||Felchtaer Straße 2-4|99974||h1d|f3o|o
+DJH Jugendherberge Mühlhausen|ah|1||Auf dem Tonberg 1|99974||h33|ezj|o
+Familienerholungs- und Tagungsstätte Sulzbürg|h|||Schloßberg 17|92360||1ei|mg1|o
+Gästehaus Hiltel|mh|||Hauptstraße 18|96172||5ta|hjh|o
+Hotel Wiesenhof|h|||Henningsgasse 152|99974||gx0|f0f|o
+Hotel an der Stadtmauer|h||||||h24|f4p|o
+Kraichgaustube|mh|||Uhlandstraße 36|69242||1wa|1pa|o
+La Villa|h|||Felchtaer Straße 33|99974||h15|f3i|o
+Landgasthof Brunnerwirt|pe|||Hauptstraße 21|92360|||||1
+Landgasthof Pension Weber|mh|||Oberdorf 28|99974||h1x|e39|o
+Landhotel Ritter-Post|h||||||1t7|247|o
+Leo|h|||Uhlandstraße 1a|69242||1wy|1qf|o
+Mühlhäuser Hof|h|4||Steinweg 65|99974||h1z|f4u|o
+Pension "Hinter der Harwand"|mh||||||h2t|f1p|o
+Pension Erika|mh|||Im Flarchen 81|99974||h25|fbo|o
+Pension Köhler|mh|||Alte Schulstraße 24|99998||guo|fgm|o
+Pension Sieber|mh||||||1za|1op|o
+Pension bei der Marienkirche|mh|||Bei der Marienkirche 14|99974||h1u|f37|o
+Pension „Alter Bauernhof”|mh|||Höngedaer Straße 11|99998||gyp|fo3|o
+Peterhof|mh|||Sankt Nikolai 203|99974||h1m|eg9|o
+Schlosshotel Lachers|h||||||1re|25y|o
+Trödelkeller|mh|||Rotenberger Straße 22|69242||1v0|1j4|o
+Weidenmühle|h|||Puschkinstraße 4|99974||h0m|f1x|o
+Weinbergschlößchen|h||||||h0z|f0e|o
+Apartment Am Bräuhaus|ap|||Am Bräuhaus 6|92360||yuo|way|m|1
+Aufgehoben - Aufgehoben|ch|||Goetheweg 58a|99974||gzh|f0h|mo
+Bürgermeisterei|ap|||Untermarkt 13|99974||h13|f4f|mo
+Chalet (nom non renseigné)|ch||||||gzh|f0h|mo
+Ferienhof Hainich-Zeit|ch|||Kreuzstraße 1|99974||h21|e40|mo
+Maison d'hôtes (nom non renseigné)|mh|||Allerheiligengasse 2|99974||h1u|f4y|mo
+Sternadels Hof - Ferienwohnung|ap|||Hauptstraße 39a|99998||h72|fq7|mo
+Villa Lindenbühl|ap|||Lindenbühl 35|99974||h0t|f5e|mo
+Zimmervermietung Ilona Jackl|ap||||||h4m|ew0|mo
+Zum Küsterhaus|ap|||Johann-Sebastian-Bach-Platz 3|99974||h12|f3x|mo

@@ -1,0 +1,9 @@
+@de_stuhr|52.8|8.5|de|Stuhr
+Hotel Zum Wiesengrund|h||39|Bremer Straße 116a|28816||1rt|2dn|o
+Dreimädelhaus|h||22||||177|1eh|o
+A1 Hotel|h||||||1mx|1ka|o
+Bremer Tor|h|||Syker Straße 4|28816||1mn|28a|o
+Meyerhof|h|||Heiligenroder Straße 72|28816||1e6|1m9|o
+Nickelodeon|h||||||1ma|27t|o
+Weinhof|h|||Eggeseer Straße 17|||1ef|1ge|o
+12 Monkeys|ap||||||1hk|1i1|mo

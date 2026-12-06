@@ -1,0 +1,7 @@
+@de_kirkel|49.1|7.1|de|Kirkel
+Achilles Grill|h|||Abstäberhof 9|66459||1i7|14y|o
+Fischerhütte|mh||||||1eb|115|o
+Gästehaus Grunder|h||||||1k7|1a9|o
+Hotel Bliesbergerhof|h|||Zweibrücker Straße 38|66459||1lu|1hx|o
+Pension Kessler|ah|||Ringstraße 4|66459||1lh|1fx|o
+Ressmann's Residence|h||||||1fh|zn|o

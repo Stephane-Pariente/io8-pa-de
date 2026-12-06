@@ -1,0 +1,15 @@
+@de_singenhohentwiel|47.6|8.7|de|Singen (Hohentwiel)
+Holiday Inn Express|h|3|90|Am Schloßgarten 5|78224||18w|10z|o
+Hotel Trezor|h||60||||16o|18v|o
+Da Sabino|h|||Alpenstraße 15|78224||194|13d|o
+Garni Auerhahn|h||||||193|159|o
+Hegau Tower|h||||||17i|12w|o
+Hotel Garni|h|||Alemannenstraße 7|78224||19j|11n|o
+Hotel Hohentwiel|h|||Hohentwiel 1|78224||1ai|x3|o
+Hotel Jägerhaus|h||||||19d|14o|o
+Hotel Lamm|h|4||Alemannenstraße|||19o|13f|o
+Hotel Relax|h|3|||||182|1c1|o
+Hotel Sternen|h|||Schwarzwaldstraße 6|78224||18o|12g|o
+Hotel Widerhold|h|||Schaffhauser Straße 58|78224||18m|yu|o
+Weinvilla Vollmayer|h||||||182|v2|o
+ibis styles Singen|h|||Maggistraße 11|78224||179|12z|o

@@ -1,0 +1,7 @@
+@de_anderschmucke|51.1|11.1|de|An der Schmücke
+Pension Kirschberg|mh||4|Heldrungener Straße 22|06577||1su|10c|o
+DJH Jugendherberge "Wasserburg" Heldrungen|ah|2||Schloßstraße 13|06577||1ja|ww|o
+Haus auf dem Berge|mh||||||1cs|1en|o
+Chalet (nom non renseigné)|ch||||||1k0|17a|mo
+Ferienhaus Forsthaus Langenthal|ch|||Heidelbergstraße 28|06577||1k0|176|mo
+Gutshaus von Bismarck|ch||||||1m2|14x|mo

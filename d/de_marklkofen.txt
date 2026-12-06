@@ -1,0 +1,4 @@
+@de_marklkofen|48.4|12.4|de|Marklkofen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienwohnung OTTER|ap|||Seeblick 5|84163||||m|1
+Vilstalsee-Camping|cp|||Milchstraße 55|84163||1ba|1c5|m|1

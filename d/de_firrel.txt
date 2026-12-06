@@ -1,0 +1,3 @@
+@de_firrel|53.2|7.5|de|Firrel
+Ferienwohnung "Lüttje Kamp"|ap|||Lüttje Kamp 3|26835||10d|17z|mo
+Haus am See|ap|||Firreler Straße 66|26835||11x|1es|mo

@@ -1,0 +1,32 @@
+@de_bautzen|51.0|14.3|de|Bautzen
+Best Western Plus Hotel|h|4|157|Wendischer Graben 20|02625||1ee|zo|o
+Garden Bautzen|h|3|23|Niederkainaer Straße 3|02625||1g9|15x|o
+Zum Handtuch|h||5||||1ee|yl|o
+Mühlbastei Bautzen|h||4|Burglehn 11a|02625||1ek|xd|o
+Alte Gerberei|h|||Uferweg 1|02625||1e3|xc|o
+ApartOne|h|||Schloßstraße 1|02625||1et|y2|o
+Brenzel|mh|||Schlachthofstraße 18|02625||1b8|11s|o
+City Pension|mh|||Dr.-Maria-Grollmuß-Straße 14|02625||1ex|zp|o
+Domeck|h|||Breitengasse 7|02625||1es|ym|o
+Fischer|mh|||Löhrstraße 19|02625||1bx|12u|o
+Goldener Adler|h|||Hauptmarkt 4|02625||1ef|y9|o
+Hotel Residence|h|||Wilthener Straße 32|02625||1aw|xp|o
+Jugendherberge Bautzen "Gerberbastei"|ah|4|||||1ez|ym|o
+Lausitz|mh|||Bahnhofstraße 16|02625||1ci|zs|o
+Le Petit|mh|||Steinstraße 35|02625||1eb|10h|o
+Moments Boutique Hotel|h|||Goschwitzstraße 27|02625||1dl|ze|o
+Pension Völkner|mh|||Martin-Hoop-Straße 18|||1ch|129|o
+Pension am Ziegelwall|mh||||||1f2|11s|o
+Schloss-Schänke|mh|||Burgplatz 5|02625||1er|xn|o
+Schullandheim|ah|||Nimschützer Straße 10|02625||1j9|18u|o
+Spree Hotel Bautzen|h|||An den Steinbrüchen 8|02625||1kb|19g|o
+Spreepension|h|||Fischergasse 6|02625||1ds|xp|o
+Stadtwall Bautzen|mh|||Flinzstraße 4a|02625||1f5|11c|o
+Tiroler Stuben|h|||Lessingstraße 1|02625||1dj|11c|o
+Villa Antonia|h|||Lessingstraße 1|02625||1dj|11c|o
+Zollhaus|mh|||Äußere Lauenstraße 62|02625||1d9|y5|o
+Zum Echten|mh|||Lauengraben 16|02625||1dv|yx|o
+am Schloß|mh|||Schloßstraße 11|02625||1eu|xv|o
+Chalet (nom non renseigné)|ch|||Hintergasse 4a|02625||1do|y3|mo
+Maison d'hôtes (nom non renseigné)|mh|||Neustädter Straße 72|02625||1by|s3|mo
+Strehlaer Hof|ap|||Czornebohstraße 12|02625||1ap|13r|mo

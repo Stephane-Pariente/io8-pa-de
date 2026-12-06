@@ -1,0 +1,9 @@
+@de_briesen|51.9|13.6|de|Briesen
+Amazonia Houses|ch|||Tropical-Islands-Allee 1|15910||12f|17b|mo
+Lodge-Zelte|ch||||||10p|10z|mo
+Nature Homes|ch||||||10t|128|mo
+Sunrise Homes|ch||||||11a|12n|mo
+Sunrise Homes|ch||||||11c|11p|mo
+Sunrise Homes|ch||||||11e|10x|mo
+Tipis|ch||||||10k|10w|mo
+Woodland Homes|ch||||||10g|11v|mo

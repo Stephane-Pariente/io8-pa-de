@@ -1,0 +1,5 @@
+@de_seeon|47.8|12.3|de|Seeon
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Haus Rufinus|h|3||Klosterweg 31|83370||1c0|141|o
+Kloster Seeon|h|||Klosterweg 1|83370||1ck|155|o
+Thomas Schroll|x|5||Staller 1|83370||||m|1

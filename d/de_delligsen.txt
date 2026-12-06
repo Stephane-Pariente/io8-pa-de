@@ -1,0 +1,6 @@
+@de_delligsen|51.8|9.6|de|Delligsen
+Lampes Posthotel|h||6|Obere Hilsstraße 1|31073||170|138|o
+Cafè Henze|h|||Schulstraße 10|31073||130|1jm|o
+Hotel Lorenzen|h|||Hilsstraße 22|31073||13s|1jg|o
+Hotel-Restaurant Bergcafé|h|||Blankeweg 1|31073||17u|14s|o
+Chalet (nom non renseigné)|ch|||Am Meeser Berg 9|31073||y1|1h8|mo

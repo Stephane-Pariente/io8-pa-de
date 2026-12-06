@@ -1,0 +1,9 @@
+@de_badbayersoien|47.5|10.8|de|Bad Bayersoien
+Parkhotel am Soier See|h|4|108|Am Kurpark 1|82435||1i5|1kh|o
+Bayersoier Hof|h|||Dorfstraße 35|82435||1hb|1hs|o
+Gastof zum Weißen Roß|h|||Dorfstraße 20|82435||1hd|1hh|o
+Landhaus Brigitte|mh|||Am Kurpark 3|82435||1ia|1kd|o
+Landhotel zum Metzgerwirt|h|||Dorfstraße 39|82435||1h8|1hw|o
+Parkhotel Bayersoien am See|h|||Kirmesauer Straße 19|82435||1i2|1kb|o
+Vital-Hotel-Garni Moosanger|h||||||1hb|1gn|o
+Appartement touristique (nom non renseigné)|ap|||Dorfstraße 62|82435||1gq|1it|mo

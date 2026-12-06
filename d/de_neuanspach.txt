@@ -1,0 +1,5 @@
+@de_neuanspach|50.1|8.3|de|Neu-Anspach
+Landhotel Zum Hessenpark|h|4|34|Laubweg 1|61267||1cz|1s7|o
+Pension Christine|mh||8|Wiesenau 25|61267||1it|1mk|o
+Der blaue Mond|ch|||Usastraße 9|61267||1h4|1lv|mo
+Jasmin|ch||||||1jq|1gl|mo

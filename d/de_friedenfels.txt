@@ -1,0 +1,19 @@
+@de_friedenfels|49.7|11.9|de|Friedenfels
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gästehaus am Steinwald|pe||6|Schönfußstraße 21|95688||1e3|1k0|o
+Bellas Mühlbachtal|h|||Steinwaldstraße 41|95688|||||1
+Gästehaus "Weißenstein"|mh|||Otto-Freundl-Straße 11|95688||1fa|1k4|o
+Gästehaus am Schlossberg|pe|||Gemmingenstr. 13|95688||1ej|1ke||1
+Mühlbachtal|h||||||1g7|1gy|o
+Wohnmobilstellplatz Friedenfels "zentral"|h|||Am Hammerweiher 3|95688|||||1
+Chalet (nom non renseigné)|ch||||||17i|1kv|mo
+Ferienwohnung Dostler|ap|||Gartenstraße 11|95688||||m|1
+Ferienwohnung Schuster|ap|||Bärnhöher Straße 32|95688||||m|1
+Ferienwohnung Steinwaldblick|ap|||Weißensteiner Weg 35|95688||||m|1
+Ferienwohnung Stock|ap|||Weißensteiner Weg 6|95688||||m|1
+Ferienwohnungen Familie Petrik|ap|||Bärnhöhe 6|95688||||m|1
+Ferienwohnungen Sonnleite GbR|ap|||Sonnleite 2|95688||||m|1
+Haus Nora|x|||Schusterbergstr. 10|95688||||m|1
+Haus am See|ap|||Weißensteiner Weg 14|95688||||m|1
+Natur Resort Steinwald|ch|||Erlenweg 10|||17k|1ky|mo
+Wohnmobilstellplatz Friedenfels "ruhig"|cp|||Weißensteiner Weg|95688||||m|1

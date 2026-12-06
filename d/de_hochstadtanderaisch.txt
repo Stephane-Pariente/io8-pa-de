@@ -1,0 +1,4 @@
+@de_hochstadtanderaisch|49.6|10.7|de|Höchstadt an der Aisch
+Brauerei Gasthaus Friedel|mh|||Höchstadter Straße 1|91315||18m|1i0|o
+Gasthaus Zur Post|h|||Hauptstraße 34|91315||t8|te|o
+Gästehaus Lorz|mh|||Nackendorf 33|91315||z9|sg|o

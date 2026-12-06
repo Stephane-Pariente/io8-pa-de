@@ -1,0 +1,17 @@
+@de_tambachdietharz|50.6|10.5|de|Tambach-Dietharz
+Her(r)bergskirche|ah||1||||1h7|u4|o
+Alte Schule|h|||Heinrich-Heine-Straße 42|99897||1gv|u1|o
+Berghotel Tambach|h|||Rödichenstraße 34|99897||1f5|tb|o
+DJH Jugendherberge Tambach-Dietharz|ah|||Oberhofer Straße 3|99897||1ib|wv|o
+Ferienpark und Gaststätte Sonnenhof|h|||An der Burg 15|99897||1ji|to|o
+Hotel und Restaurant "Landhaus Falkenstein"|h|||Bahnhofstraße 14|99897||1in|wc|o
+Jugendherberge Bungalows|ah||||||1if|wt|o
+Landhaus Falkenstein|h|||Bahnhofstraße 14|99897||1in|wc|o
+Zum Bären|mh|||Hauptstraße 69|99897||1hd|um|o
+Chalet (nom non renseigné)|ch||||||1gf|xi|mo
+Ferienhaus An der Burg|ch|||An der Burg 16|99897||1jn|u3|mo
+Feriensiedlung Alte Talsperre|ch|||Talsperrstraße 17a|99897||1gh|xg|mo
+Ferienwohnung Am Hög|ap|||Högstraße 27b|99897||1g8|t8|mo
+Finnhütten am Steiger|ch||||||1j2|19w|mo
+Monte Arturio|ch|||Oberhofer Straße 61c|99897||1hk|zg|mo
+Thüringer Waldbaude|ap|||Steigerstraße 70/1|||1il|11p|mo

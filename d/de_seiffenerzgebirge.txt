@@ -1,0 +1,6 @@
+@de_seiffenerzgebirge|50.5|13.3|de|Seiffen/Erzgebirge
+Erzalm|mh||||||146|157|o
+Hotel "Seiffener Hof"|h|3||Hauptstraße 31|09548||156|13o|o
+Appartement touristique (nom non renseigné)|ap|4||Alte Dorfstraße 2|09548||14t|185|mo
+Appartement touristique (nom non renseigné)|ap||||||146|15a|mo
+Rezeption & Wellness|ap|||Am Reicheltberg 10|09548||147|150|mo

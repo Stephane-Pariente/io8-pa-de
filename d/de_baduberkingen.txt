@@ -1,0 +1,6 @@
+@de_baduberkingen|48.4|9.6|de|Bad Überkingen
+Altes Pfarrhaus|h|||Otto-Neidhart-Platz 11|||1jw|1ir|o
+Bad Hotel|h|||Otto-Neidhart-Platz 1|73337||1jr|1ik|o
+Berghaus St. Michael|mh||||||1q0|1cc|o
+Hotel Hohe Schule|h|||Kirchgasse 10|73337||1jf|1it|o
+Kurcafe|mh||||||1jy|1iz|o

@@ -1,0 +1,10 @@
+@de_badfriedrichshall|49.1|9.0|de|Bad Friedrichshall
+Hotel Schloss Lehen|h||21|Hauptstraße 2|74177||yy|1ob|o
+Gästehaus Bauer|mh|||Wächterstraße 22|74177||ye|1ne|o
+Gästehaus Max & Moritz|mh|||Gartenstraße 18|74177||ya|1nt|o
+Hotel Adler|h|||Kirchbrunnenstraße 2|74177||ym|1oi|o
+Hotel Garni Alter Schacht|h|||Poststraße 6|74177||10y|1ii|o
+Hotel am Eck|h|||Hauptstraße 56|74177||xv|1nv|o
+Krone|h|||Mühlstraße 2|74177||yq|1o7|o
+Neckartreff - Schöne Aussicht|h|||Deutschordenstraße 2|74177||113|1ge|o
+Sonne Hotel Garni|h|||Deutschordenstraße 18|74177||10x|1hd|o

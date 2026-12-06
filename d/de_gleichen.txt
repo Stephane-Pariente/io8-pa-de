@@ -1,0 +1,9 @@
+@de_gleichen|51.3|9.8|de|Gleichen
+Freizeitheim Sattenhausen|ah|||Kirchgraben 4|37130||1ks|2b9|o
+Zum Bahnhof|mh|||Im Dörmke 24|37130||1gp|1k3|o
+Zum Pferdebrunnen|mh|1||Zur Gartequelle 10|37130||12q|2j7|o
+Appartement touristique (nom non renseigné)|ap||3|Lehmkuhle 5|37130||1eg|2do|mo
+Ferienwohnung "Die Insel"|ap|||Friedhofsweg 32|37130||1fk|1bp|mo
+Ferienwohnung Am Grünen Band|ap|||Im Tiefen Weg 1|||12y|2j4|mo
+Königsmann|ap|||Haspel 23|37130||15y|1vq|mo
+Schäferhaus Reinhausen|ap|||Waldstraße 6|37130||1ad|1ev|mo

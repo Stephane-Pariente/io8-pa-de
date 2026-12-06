@@ -1,0 +1,10 @@
+@de_schwieberdingen|48.7|8.9|de|Schwieberdingen
+Hotel zur Krone|h||27|Bahnhofstraße 77/79|71701||1bj|1bi|o
+Best Western|h|||Felsenbergweg 3|71701||1gc|1cs|o
+Ermis|h|||Daimlerstraße 25|71701||1es|1dc|o
+Hotel Keglerklause|h|2|||71701||1fo|1cq|o
+Pension Flech|mh|||Peter-von-Koblenz-Straße 23|71701||1dy|1c8|o
+RelaxHotel Park|h|||Wartburgweg 4|71701||1bd|1cm|o
+Schlosshof|h|||Bahnhofstraße 4|71701||1cy|1cc|o
+Zum Fuhrmann / Ristorante Pizzeria Deri|mh|||Brunnenstraße 2|71701||1d1|1ea|o
+Das Landhaus|ch|||Vaihinger Straße 30|71701||1d8|1bj|mo

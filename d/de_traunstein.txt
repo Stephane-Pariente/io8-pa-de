@@ -1,0 +1,9 @@
+@de_traunstein|47.7|12.5|de|Traunstein
+Frühstückspension Rosenegger und Ferienwohnungen|mh||4|Buchwaldstraße 17|83278||162|x6|o
+DEVA Parkhotel Traunstein|h|||Bahnhofstraße 11|83278||1ay|13q|o
+Hotel Rosenheimer Hof|h|||Rosenheimer Straße 58|83278||1al|12q|o
+Sailerkeller|h|||Herzog-Wilhelm-Straße 1|83278||1bz|128|o
+Appartement touristique (nom non renseigné)|ap|||Stadtplatz 25|83278||1b8|15m|mo
+Ederhof|ap|||1|83278||11k|1h4|mo
+Ferienwohnungen "Haus Ober"|ap|||Hochgernstraße 8|83278||18z|xy|mo
+Haus Reichenberger|ap|4||2|83278||11f|1h2|mo

@@ -1,0 +1,8 @@
+@de_kamplintfort|51.3|6.4|de|Kamp-Lintfort
+Casino im Park|h|3||Friedrich-Heinrich-Allee 54|47475||1ig|14c|o
+Gästehaus Ermen|mh|||Altfelder Straße 248|47475||1pa|x0|o
+Lintforter Hof|h||||||1jp|16v|o
+Wellings Parkhotel|h|4||Neuendickstraße 94|47475||1ks|11k|o
+nhà|ah||||||1kl|14a|o
+Ferienwohnung im Wald|ap|||Provinzialstraße 82|||1s2|1bp|mo
+Kamp-Lintfort|ch||||47475||1iv|105|mo

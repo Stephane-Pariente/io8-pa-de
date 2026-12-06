@@ -1,0 +1,8 @@
+@de_belm|52.1|8.0|de|Belm
+Festhalle und Hotel Residenz|h|||Industriestraße 42|49191||1k8|vo|o
+Landgasthaus Hotel H. Kortlüke|h|||Venner Straße 5|49191||1ud|143|o
+Meier|h|||Lindenstraße 125|49191||1jw|193|o
+Naturfreundehaus Vehrte|ah|||Engelriede 1|49191||1y4|160|o
+FeWo "Im Grünen"|ch|||Sandgrube 2|49191||1lr|197|mo
+FeWo Am Wellinger Berg|ch|||Am Wellinger Berg 20C|49191||1gj|1fo|mo
+Filia|ch|||Driehauser Weg 5|49191||1vf|186|mo

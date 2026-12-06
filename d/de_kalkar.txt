@@ -1,0 +1,42 @@
+@de_kalkar|51.6|6.1|de|Kalkar
+Barbara|h|||Griether Straße 110-120|47546||19q|1q9|o
+Bed and Breakfast "Haus Grieth"|mh|||Schloßstraße 19|47546||1gf|1nt|o
+Burg Boetzelaer|h|||Reeser Straße 247|47546||zr|1wx|o
+Charlotte|h|||Griether Straße 110-120|47546||19u|1q2|o
+Gästezimmer Schwalbennest|mh|||Weidenweg 38|47546||1gi|1j2|o
+Kernie's|h|||Griether Straße 110-120|47546||195|1qx|o
+Landhaus Beckmann|h|||Römerstraße 1|47546||tq|1p3|o
+Plaza|h|||Griether Straße 110-120|47546||19i|1qt|o
+Rosalie|h|||Griether Straße 110-120|47546||19i|1qh|o
+Stillleben|h|||Markt 25|47546||12h|1hi|o
+Wunderland Kalkar|h|||Griether Straße 110-120|47546||19i|1qh|o
+Kückstege1|ap||3|Kückstege 1|47546||11x|1hn|mo
+Altstadtnahe Ferienwohnung in Kalkar|ap|||Am Stadtpark 4|47546||11z|1gt|mo
+B&B Haus Rheinblick|ap|||Hansestraße 23|47546||1gz|1n4|mo
+Barrierefreie Ferienwohnung Brauer 'Kanonikerhaus'|ap|||Prostewardsweg 18|47546||1bi|1fq|mo
+Casa Markus|ch|||Schwäwelsweg 7|47546||15z|1sa|mo
+Ferienhaus "Kalkar"|ch|||Kemkesweg 13|47546||15v|1sk|mo
+Ferienhaus "Marie"|ch|||Am Pappelwäldchen 11|47546||19k|1h0|mo
+Ferienhaus "Seestern"|ap|||Am Tannenbusch 25|47546||195|1gb|mo
+Ferienhaus "van den Boom"|ap|||Birgelfeld 149|47546||14s|1xz|mo
+Ferienhaus am See|ap|||Am Pappelwäldchen 17|47546||19h|1gx|mo
+Ferienwohnung|ap|||Nelkenstraße 10a|47546||14i|24k|mo
+Ferienwohnung "Berendonk"|ap|||Monrestraße 55|47546||11y|1hw|mo
+Ferienwohnung "Beus"|ap|||Trompetweg 1|47546||yv|1jd|mo
+Ferienwohnung "Brücker"|ap|||Schwäwelsweg 8|47546||169|1r9|mo
+Ferienwohnung "H&W Jakobs"|ap|||Reeser Straße 165|47546||y4|1xn|mo
+Ferienwohnung "Haus Dünenblick"|ap|4||Dünenweg 67|47546||1b5|1hf|mo
+Ferienwohnung "Haus Lena"|ap|||Feldhuysenweg 11|47546||128|1ev|mo
+Ferienwohnung "Haus Änne"|ap|||Reeser Straße 167|47546||y5|1xp|mo
+Ferienwohnung "Hillmer"|ap|||Kerkpad 19|47546||y7|1wy|mo
+Ferienwohnung "Huypen"|ap|||Griether Straße 9|47546||15t|1sq|mo
+Ferienwohnung "Janßen"|ap|||Wallstraße 27|47546||12r|1gv|mo
+Ferienwohnung "Leukers-Thul"|ap|||Dorfstraße 33|47546||1c9|1gp|mo
+Ferienwohnung "Poorten"|ap|||Hochend 10|47546||14w|1tn|mo
+Ferienwohnung "Rose" und "Tulpe"|ap|||Friedrich-Ebert-Straße 22|47546||1ah|1h7|mo
+Ferienwohnung "Verweyen"|ap|||Xantener Straße 193|47546||w4|1p4|mo
+Ferienwohnung Hans und Ferienwohnung Marlis|ap|||Bruchweg 5|47546||tx|1ta|mo
+Ferienwohnung Kirchner "Kalkarberg"|ap|||Postweg 43|47546||103|1fu|mo
+Ferienwohnungen "Königsgut 1"|ap|4||Emmericher Straße 181|47546||1md|13e|mo
+Gästeappartements "Vreden"|ap|||Grabenstraße 111|47546||136|1hk|mo
+Jugendgästehaus Mühle Wissel|ap|||Dorfstraße 2a|47546||1ab|1fz|mo

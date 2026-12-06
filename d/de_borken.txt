@@ -1,0 +1,21 @@
+@de_borken|50.9|6.6|de|Borken
+Gästehaus Mariengarden|mh||45|Vennweg 6|46325||7rp|1dc|o
+Parkhotel Borken|h||42|Europaplatz 3|34582||154|koj|o
+Zur Sonne|mh||5|Frankfurter Straße 2|34582||19k|k73|o
+Hotel am Entenbrunnen & Ina's Bistro|mh||3|Bahnhofstraße 98|34582||14j|kpn|o
+Posthof Kerstenhausen|mh||3|Frankfurter Straße 4|34582||19l|k6y|o
+Achenbach, private Zimmervermietung|mh|||Dr.-von-Oy-Weg 3|46325||79p|26c|o
+Altes Gasthaus Niehoff|h|||Südlohner Straße 1|46325||7sf|1yv|o
+Einhaus|h||||||7aa|1ys|o
+Hotel Haus Fliederbusch|h|||Hohe Oststraße 20|46325||7b7|25x|o
+Hotel am Stadtpark|h|||Europaplatz 3|34582||153|koi|o
+Hotel-Restaurant Haus Waldesruh|h|3||Dülmener Weg 278|46325||7ba|2ag|o
+Hotel-Ristorante-Pizzeria "San Remo"|h|||Marktplatz 11|34582||14d|kph|o
+Landgasthof Wiegand|mh|||Steingasse 2|34582||yu|l1u|o
+Landhaus Lindenbusch|h|||Lindenbuschring 1|46325||7s5|1zo|o
+Stadthotel Borken|h||||||79b|1zq|o
+Burgblick|ap||2|Graf-Landsberg-Straße 6|46325||7fn|20s|mo
+Ferienwohnung Bayernkeller|ap|||Scheibenweg 15|34582||13i|kqs|mo
+Ferienwohnung Borken Gemen|ap|||Neustraße 9|46325||7f1|21a|mo
+Ferienwohnung Paus|ap||||||6ux|2dh|mo
+Waldbauernhof Schulze Beikel|ch|||Rhader Straße 16a|46325||6x0|2d8|mo

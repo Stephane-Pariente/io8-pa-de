@@ -1,0 +1,81 @@
+@de_burgspreewald|51.7|13.9|de|Burg (Spreewald)
+Parkpension Spreewald|mh||26|Am Bahndamm 12c|03096||11h|1vu|o
+Zum Holzpantoffelmacher|mh||6|Lindenstraße 5|03096||10f|1x7|o
+Schäfchenzählerei|mh||4|Penkeweg 13a|03096||13g|23v|o
+Badehaus Landhotel Burg im Spreewald|h||||||177|1li|o
+Bio-Hotel Kolonieschänke Burg|h|||Ringchaussee 136|03096||13o|1mi|o
+Bordmann's Scheune|mh|||Erste Kolonie 5|03096||13q|1ku|o
+Ferienhaus Spreewaldnostalgie|mh||||||1ap|1kw|o
+Ferienhof Spreewäldchen|mh|||Penkeweg 13|03096||13h|240|o
+Ferienidylle Harmony|mh||||||192|1hz|o
+Gasthaus und Pension Hafeneck|mh|||Am Hafen 7|03096||128|1wq|o
+Glück Auf|mh|||Ringchaussee 93|03096||15b|1u9|o
+Grüner Wald Spreewald Appartments|mh||||||1ap|1pr|o
+Heuhotel|ch||||||1ar|1kn|o
+Hotel Bleske|h|||Hauptstraße 43|03096||10z|1wv|o
+Hotel Fiedermannhof|h|||Erste Kolonie 13|03096||12y|1j6|o
+Hotel am Spreebogen in Burg (Spreewald)|h|||Ringchaussee 140|03096||13r|1ne|o
+Jugendherberge „Friedrich Ludwig Jahn“|ah|||Jugendherbergsweg 8|03096||13e|1tj|o
+Kräutermühle|mh|||Kurparkstraße 7b|03096||11d|1vv|o
+Landgasthof Ochseneck|mh|||Waldschlößchenstraße 2|03096||18l|1k4|o
+Landhotel Burg im Spreewald|h|||Ringchaussee 125|03096||17b|1lx|o
+Moeschk|mh||||||zm|1w7|o
+Pension Bier|mh|||Ringchaussee 107|03096||1a2|1qm|o
+Pension Block|mh|||Hauptstraße 16|03096||105|1x2|o
+Pension Schallmea|mh|||Kurparkstraße 7a|03096||10z|1vx|o
+Radlerscheune|mh||||||121|1ux|o
+Seehotel Burg im Spreewald|h|||Willischzaweg 69|03096||171|1w1|o
+Spree Balance|h|||Ringchaussee 154|03096||124|1un|o
+Spreeaue|mh|||Ringchaussee 48|03096||1ac|1mg|o
+Spreewald Thermenhotel|h|4||Ringchaussee 152|03096||12b|1u0|o
+Spreewaldhof Lukas|mh||||||1ap|1rv|o
+Spreewaldhotel zum Krabat|h|||Brandenburger Straße 20|03096||10e|1vs|o
+Spreewaldhotel zur Seerose|h|||Brandenburger Straße 1|03096||10l|1w4|o
+Steffis Spreewaldträume|mh|||Waldschlößchenstraße 43a|03096||19b|1fp|o
+Waldhotel Eiche|h||||||1di|1fu|o
+Waldschlösschen|h||||||19o|1gk|o
+Zum Erlkönig|mh||||||16b|1i5|o
+Zum Leineweber|h|||Am Waldrand 1a|03096||zo|1ws|o
+Zum Schlangenkönig|mh|||Waldschlößchenstraße 14|03096||192|1i9|o
+Zum alten Schulhaus|mh|||Kantorweg 14|03096||117|1wz|o
+Zur Bleiche Resort & Spa|h|||Bleichestraße 16|03096||13v|1qw|o
+"Am Gemüseck"|ch||||||14e|1m8|mo
+Appartement touristique (nom non renseigné)|ap||||||12s|1ir|mo
+Biberburg|ch||||||18d|1yq|mo
+Chalet (nom non renseigné)|ch||||||12s|1pi|mo
+Chalet (nom non renseigné)|ch||||||1a8|1m2|mo
+Christa Schulz|ap|3||Birkenweg 14|03096||14v|1n2|mo
+Duschka|ch||||||10q|1lc|mo
+Ferienhaus "Am Fließ"|ch|||Naundorfer Straße 12|03096||117|1lc|mo
+Ferienhaus Anita Troppa|ch|||Leineweberweg 4|03096||zi|1wf|mo
+Ferienhaus Emma|ch|||Schloßbergweg 6|03096||16n|205|mo
+Ferienhaus-Kauper|ch|||Ringchaussee 27|03096||14z|1kv|mo
+Ferienhof Bohg|ap|||Naundorfer Straße 14|03096||112|1ll|mo
+Ferienhof Landidyll|ch|||Dorfstraße 12|03096||vg|1st|mo
+Ferienwohnungen Ast|ap|||Nordweg 32|03096||1b4|1q7|mo
+Ferienwohnungen am Schiemenzfließ|ap|||Schwarze Ecke 34 a|03096||14y|1js|mo
+Ferienwohung Stoppa|ch|||Zweite Kolonie 38|03096||122|1no|mo
+Fotostudio Steffen|ch|||Am Hafen 2|03096||122|1wv|mo
+Grüne Farm|ch|||Willischzaweg 37|03096||19q|1sh|mo
+Hôtel (nom non renseigné)|h||||||13v|1qk|mo
+Hôtel (nom non renseigné)|h||||||170|1vt|mo
+Hôtel (nom non renseigné)|h||||||1ap|1rs|mo
+Irmgard Stoppa|ch||||||15d|1j6|mo
+Kauperhaus|ap|||Kauperinsel 45|03096||19o|1hp|mo
+Kauperhof|ch|||Ringchaussee 34|03096||15h|1km|mo
+Koloniehof - Ferienwohnungen|ap|||Zweite Kolonie 33|03096||122|1jt|mo
+LandHaus Stauensfließ|ch|||Schwarze Ecke 17|03096||13t|1dr|mo
+Louisenhof|ch|||Brandenburger Straße 19|03096||10g|1vg|mo
+Maison d'hôtes (nom non renseigné)|mh||||||161|1hq|mo
+Naturapartments Hideaway and Spa|ch|||Schwarze Ecke 17|03096||13t|1dr|mo
+Obstträume "Schlafen im Weinfass"|ap||||||13j|1m0|mo
+Penkehof im Spreewald|ch|||Penkeweg 15|03096||13u|21z|mo
+Pension Glatz|ch|||Wotschower Weg 6|03096||y8|1si|mo
+Privatvermietung Roggatz|ch|||Willischzaweg 6|03096||17q|1wr|mo
+Spreewald-chalet|ch|||Bleichestraße 10|03096||14h|1r4|mo
+Spreewaldhaus Budich|ch|||Waldschlößchenstraße 25|03096||19i|1hk|mo
+Spreewaldhaus Harmonie - Haus I|ch|||Willischzaweg 28|03096||19d|1ua|mo
+Spreewaldhaus Harmonie - Haus II|ch|||Willischzaweg 27|03096||19a|1ub|mo
+Spreewälder Ferienhäuser|ch|4|||||12u|1u0|mo
+Wassermann Apartments - Ferienhof am Badesee|ap|||Willischzaweg 29|03096||19g|1u5|mo
+Zur alten Schule|ap|||Weidenweg 8|03096||184|1mj|mo

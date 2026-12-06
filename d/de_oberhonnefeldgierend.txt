@@ -1,0 +1,3 @@
+@de_oberhonnefeldgierend|50.4|7.4|de|Oberhonnefeld-Gierend
+A3 Hotel|h|||Westerwaldpark 21|56587||18x|za|o
+Burschenhütte|ch||||||15s|123|mo

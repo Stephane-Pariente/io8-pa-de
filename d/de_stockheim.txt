@@ -1,0 +1,9 @@
+@de_stockheim|50.2|11.1|de|Stockheim
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Rebhan’s Business und Wellness Hotel|h||32|Ludwigsstädter Straße 99|96342||yt|1ex|o
+Gasthof Fillweber|h||||||xm|1ew|o
+Hotel - Gasthof Resi|h||||||xz|1f5|o
+Kaimar-Görg|mh||||||19o|1w5|o
+Pension Schwämmlein|mh|||Wolfersdorfer Straße 9|96342||u5|1f1|o
+Rebhan's Business und Wellness Hotel|h|4||Ludwigsstädter Straße 99|96342|||||1
+Rebhan's Klassik|h|||Ludwigsstädter Straße 97|96342||z0|1f8|o

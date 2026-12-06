@@ -1,0 +1,24 @@
+@de_amberg|49.3|11.6|de|Amberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Mariandl am Berg|h||126|Bahnhofstr. 10-12|92224||14j|20g|o
+Mariandl am Berg Haupteingang|h||126|Bahnhofstraße 10|92224||14k|20c|o
+Vienna House Easy Amberg|h||110|Schießstätteweg 10|92224||136|207|o
+Allee Parkhotel Maximilian|h|4|47|Pfalzgrafenring 1|92224||15a|1ze|o
+Hotel Brunner|h|3|45|Batteriegasse 3|92224||14v|20i|o
+Drahthammer Schlößl|h|4|43|Drahthammerstraße 30|92224||113|236|o
+Altstadt-Hotel|h|3|25|Batteriegasse 2|92224||14x|20k|o
+Hotel Fronfeste|h||24|Fronfestgasse 8|92224||152|1zc|o
+Bootshaus|h||||||13z|1zg|o
+Bootshaus Amberg|h|||Schiffbrückgasse 11|92224|||||1
+Eh'häusl|h|||Seminargasse 8|92224||148|1y7|o
+Erras Gasthaus|h||||||188|2a8|o
+Gasthof-Pension Zum bayrischen Brück'l|mh|||Karmensöldner Straße 6|92224||19z|1h0|o
+Hotel in|h|||Regensburger Straße 14|92224||13y|21t|o
+Pension Götz|mh||||||zs|1sr|o
+Pension Landgasthaus Schäflohe|mh|||Am Karlschacht 12|92224||18v|1mt|o
+Sterk Gasthaus|h||||||17z|2ab|o
+Abby|ap||||||1fe|1zn|mo
+Altstadtzauber Amberg|ap|||Paradiesgasse 10|92224||||m|1
+Ferienwohnung Fusi|ap|||Rosegger Straße 6|92224||||m|1
+Ferienwohnung Nella|ap|||Roseggerstr. 4|92224||||m|1
+Ferienwohnung Wallfahrer|ap||||||1dc|1jo|mo

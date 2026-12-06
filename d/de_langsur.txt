@@ -1,0 +1,4 @@
+@de_langsur|49.6|6.4|de|Langsur
+Gästehaus "Am Briel"|mh||14|Trierer Straße 26|54308||z6|w1|o
+Hotel Löwener Mühle|h|||Moselstraße 36|54308||vx|yu|o
+Ferienwohnung Erna|ap|||Uferstraße 29|||16b|sf|mo

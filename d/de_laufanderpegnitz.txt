@@ -1,0 +1,16 @@
+@de_laufanderpegnitz|49.3|9.1|de|Lauf an der Pegnitz
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Haus Dorith|mh||4||||6z1|110|o
+Gasthaus Adelmann|h|||Tauchersreuther Hauptstraße 3|91207||1wd|g9k|o
+Gasthaus Hallerschlösschen|h|||Nuschelberger Hauptstraße 1|91207||1u1|ggo|o
+Gästehaus Hummel|mh||||||6za|128|o
+Schmererhof|mh||||||1gh|h25|o
+Waldgasthof am Letten|h|||Letten 13|91207||1gh|gtt|o
+Waldgasthof am Letten Wittmann GmbH|h|||Letten 13|91207|||||1
+Zum wilden Mann|h||||||1mz|gu4|o
+Zur Post|h|3||Friedensplatz 8|91207||1mu|gt1|o
+FeWo Am Waldeck|ch||||||719|zt|mo
+Ferienhaus Schlenk|ap|||Nußleitenweg 7a|91207||||m|1
+Ferienwohnung Günther|ap|||Am Rudolfshof 29|91207||6ze|117|m|1
+Ferienwohnungen Schmitt|ap|||Kärntner Straße 45|91207||xh|2m4|m|1
+Tiererlebnishof Obermühle|ap||||||6ze|1fh|mo

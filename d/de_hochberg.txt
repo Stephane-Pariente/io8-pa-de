@@ -1,0 +1,4 @@
+@de_hochberg|49.6|9.7|de|Höchberg
+Gasthof Goldener Adler|h||||97204||1dp|1cp|o
+Hotel Lamm|h|3||Hauptstraße 76|97204||1e4|1cx|o
+Hotel Tari|h|3||Hauptstraße 3|97204||1f9|1f4|o

@@ -1,0 +1,6 @@
+@de_zirkow|54.2|13.4|de|Zirkow
+Himmelreich Rügen|h|||Darzer Weg 7|18528||1gz|12c|o
+Ferienwohnung „Im Grünen“|ap||4|Pantow 15|18528||1e7|1bm|mo
+Gästehaus "Svanvithe"|ch|||Nistelitz 3|18528||1ab|164|mo
+Gästehaus Birlibi|ch|||Nistelitz 3|18528||1aa|168|mo
+Landhaus Wildrose|ch|||16|18528||1e7|1bs|mo

@@ -1,0 +1,5 @@
+@de_pfahldorf|0|0|de|Pfahldorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Altmühltal erleben|h|4||Alte Hauptstraße 10|85110|||||1
+Entdecker Tage|h|4||Alte Hauptstraße 10|85110|||||1
+Pur Natur Tage|h|4||Alte Hauptstraße 10|85110|||||1

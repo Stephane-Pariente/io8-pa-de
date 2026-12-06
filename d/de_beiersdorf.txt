@@ -1,0 +1,7 @@
+@de_beiersdorf|50.9|14.4|de|Beiersdorf
+Naturresort Bieleboh|mh|||Bielebohstraße 18|02736||1e7|xv|o
+Ferienwohnung Brettmühle|ap|||Brettmühlstraße 3A|02736||19t|xe|mo
+Ferienwohnung Goßler|ap|||Zwenkestraße 1|02736||1bs|zk|mo
+Ferienwohnung Ludwig|ap|||Löbauer Straße 14|02736||1as|wi|mo
+Ferienwohnung Schmiedental|ap|||Schmiedentalstraße 11|02736||1aq|147|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1dk|zq|mo

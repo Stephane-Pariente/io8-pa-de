@@ -1,0 +1,37 @@
+@de_neustadtanderweinstrae|49.2|7.9|de|Neustadt an der Weinstraße
+Achat Premium|h|3|115||||160|1v0|o
+Weingut Glas|mh||6|Lachener Weg 2|67434||x1|1xd|o
+Gästehaus an der Weinstraßenmitte|mh||5|Weinstraße 612|67434||wj|1tc|o
+Gästehaus Müller-Pressler|mh||4|Mandelring 112|67433||1an|1ur|o
+Altes Weinhaus|h|||Breitenweg 7-9|67435||1az|24j|o
+Emmas Pension|mh|||Kiesstraße 11|67434||14t|1uu|o
+Gästehaus Almel|mh|||In der Almel 11|67434||13c|1q5|o
+Gästehaus Hanß|mh|||Enggasse 72|67434||120|1qg|o
+Gästehaus Oase|ah|||Flugplatzstraße 95|67435||y1|2i4|o
+Gästehaus Philipp|mh|||Jahnstraße 13|67434||15z|1sd|o
+Gästehaus Rebenhof|mh||||||xo|1pt|o
+Gästehaus Schlossblick|mh||||67434||y0|1qb|o
+Gästehaus am Herrenhof|mh|||Herrenhofstraße 15|67435||1aw|23b|o
+HGH - Hotel Garni Helbig|h|||Andergasse 43|67434||y0|1r0|o
+Haus Mandelblüte|mh|||Kurpfalzstraße 102|67435||1c2|215|o
+Historia Hotel & Restaurant|h||||||16j|1sj|o
+Hotel PalatinA|h|||Gartenstraße 8|67433||15u|1vs|o
+Hotel-Restaurant Hambacher Winzer|h|||Weinstraße 110|67434||123|1sa|o
+Kaltenbrunner Hütte|mh|||Kaltenbrunner Hütte 1|||13t|1f7|o
+Klohrer Winzerhof|mh||||||1b2|244|o
+Landgasthof Jägerstübchen|mh|3||Andergasse 84|67434||y0|1ps|o
+Maison Moushole|mh|||Karolinenstraße 43b|67434||15h|1sd|o
+Mediterraneo|h|||Theodor-Heuss-Straße 29|67435||y1|2ac|o
+Panorama Hotel|h|||Mußbacher Landstraße 2|67433||17s|1xf|o
+Pfalz-Jugendherberge|ah|||Hans-Geiger-Straße 27|67434||14a|1uu|o
+Steinhäuser Hof|h|||Rathausstraße 6a|67433||16v|1th|o
+Tenner|h|||Mandelring 216|67433||1as|1wf|o
+Weingut Platz|mh|||Kändlerweg 8|67434||10w|1v9|o
+Weingut Schäfer|mh|||Schießmauer 56|67435||19d|236|o
+Eulenhof|ap||||||18h|1ti|mo
+Ferienwohnung Jäger|ap||||||xm|1sv|mo
+Ferienwohnung Kruppenbacher|ap|||Andergasse 42|67434||y3|1qu|mo
+Ferienwohnung Rebenmeer|ap|||Von-Dalheim-Straße 21|67434||x3|1uq|mo
+Ferienwohnung Weingut Nickel|ap|||Andergasse 44|67434||y2|1qt|mo
+Haus Anneliese und Villa Rosa|ap|||Eichstraße 7|67434||zq|1rj|mo
+Hohe Loog Haus|ch||||||10w|1i4|mo

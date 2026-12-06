@@ -1,0 +1,10 @@
+@de_gleienberg|48.9|12.6|de|Gleißenberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Waldhaus|h||||||36o|11t|o
+Schullandheim Gleißenberg|ah|||Schullandheimstraße 14|93477||35w|111|o
+Ferienwohnung Bierl|ap|||Bergstr. 6|93477||190|3tw|m|1
+Ferienwohnung Seidl|ap||||||378|13o|mo
+Ferienwohnung Wiegental|ap|||Wiegentalstraße 30|93477||||m|1
+Haus Panoramablick|ap|||Bergstraße 16|93477||||m|1
+Landhaus Simon|ap|||Chamer Straße 19|93477||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||372|12j|mo

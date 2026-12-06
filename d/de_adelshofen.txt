@@ -1,0 +1,10 @@
+@de_adelshofen|49.3|10.0|de|Adelshofen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+ApARThotel Benji|mh|||Wiesenstraße 10|91587||12m|1d9|o
+Hotel Landhaus Zum Falken|h|3||Tauberzell 41|91587||152|w1||1
+Ferienhaus Gerlinde Weinmann|ch|||4|91587||14z|x3|mo
+Ferienhof und Weinbau Ott|x|||Großharbach 15|91587||||m|1
+Ferienhof/Weinbau Ott|ch|||15|91587||1bi|176|mo
+Rose Cottage - Ferienwohnung|ap|||45|91587||12u|12w|mo
+Weinbau Reinhold Müller|ap|||14|91587||14x|wp|mo
+Wohnmobilstellplatz Tauberzell, Adelshofen|x|||Tauberzell|91587||||m|1

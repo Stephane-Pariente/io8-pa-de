@@ -1,0 +1,17 @@
+@de_marktheidenfeld|49.7|9.3|de|Marktheidenfeld
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Zum Löwen|h||27|Marktplatz 3|97828||140|2be|o
+Stadthotel Marktheidenfeld|h||4|Luitpoldstraße 11|||141|2c3|o
+Am Marktplatz|mh||||||141|2bd|o
+Hotel Anker|h||||||14e|2bh|o
+Hotel Mainblick|h|||Mainkai 11|97828||146|2b1|o
+Landgasthof Tenne|h|||Baumhofstraße 147|97828||143|2jw|o
+Löwensteiner Haus|h||||||z6|205|o
+Pension|mh||||||160|1s4|o
+Pension|mh||||||15i|1hm|o
+Pension Fischerhof|mh|||Mainkai 15|97828||13y|2b0|o
+Spessarttor Villa Italia|h|||Michelriether Straße 38|97828||zj|1yg|o
+Talblick|h||||||18y|1qg|o
+Thessaloniki|mh|||Marktplatz 5|97828||141|2be|o
+Zur schönen Aussicht|h|||Brückenstraße 8|97828||14x|2bj|o
+ANNO DOMINI 1716 apARTments|x|4||Wagnergasse 9 + 11|97828||||m|1

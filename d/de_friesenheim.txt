@@ -1,0 +1,4 @@
+@de_friesenheim|48.2|7.7|de|Friesenheim
+Landhotel Mühlenhof|h|||Oberweierer Hauptstraße 33|77948||1d4|1jh|o
+Ochsen|h|||Adlerstraße 1|77948||1c8|1cm|o
+Ferienwohnung Kunz|ap||||||1de|1ku|mo

@@ -1,0 +1,3 @@
+@de_jettenbach|48.0|12.2|de|Jettenbach
+Obermeierhof|ah|||Dorfstraße 2|84555||19i|197|o
+Pension Wieserhof|ah|||Dorfstraße 19|84555||190|19u|o

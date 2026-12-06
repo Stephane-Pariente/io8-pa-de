@@ -1,0 +1,6 @@
+@de_elze|52.0|9.5|de|Elze
+1852 Landgasthof|mh||||||12c|1pw|o
+Cappuccino|h|||Hauptstraße 1|31008||xv|1tg|o
+Hotel Café Papenhof|h|||Papendahlweg 14|31008||z3|1sy|o
+Schökel's Hotel & Restaurant|h|||Alte Poststraße 35|31008||vw|1i0|o
+Stichwehs Hotel am Bahnhof|h|||Bahnhofstraße 60|31008||xa|1w6|o

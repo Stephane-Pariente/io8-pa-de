@@ -1,0 +1,4 @@
+@de_hohenwestedt|53.9|9.5|de|Hohenwestedt
+Landhaus|h|||Itzehoer Straße 39|24594||1g0|15a|o
+Zimmervermietung Eichenhof|mh|||Friedrichsruh 5|24594||1eg|195|o
+Eichenhof Grauel|ap||||||1c5|1ad|mo

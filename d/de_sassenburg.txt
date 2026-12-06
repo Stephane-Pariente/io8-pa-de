@@ -1,0 +1,19 @@
+@de_sassenburg|52.3|10.4|de|Sassenburg
+Heidekrug|mh||4|Dorfstraße 64|38524||1rf|1is|o
+BernsteinSee Hotel|h|||Bernsteinallee 7|38524||20a|22y|o
+Country Partner Hotel|h||||||20h|231|o
+Gasthof Neuhaus|h|||Neuhaus 1|38524||1is|1gv|o
+Gästehaus Wagner|mh|||Dorfstraße 21a|38524||1ox|1fs|o
+Zimmervermietung Reichl|mh|||Birkenweg 111|38524||1ue|2go|o
+Zum Landhaus|h|||Allerstraße 4|38524||1gp|1s8|o
+Blockhütten Hamster Huus|ch||3|Kastanienallee 703|38524||20n|249|mo
+Libelle am Bernsteinsee|ch|4|2|Uferstraße 605|38524||225|22z|mo
+Little Diamond Bungalow Ferienhaus Bernsteinsee|ch||1|Rotkäppchenweg 439|38524||22r|23v|mo
+Casa Romana|ch|||Fuchsweg 522|38524||22n|24e|mo
+Chalet (nom non renseigné)|ch|||Fuchsweg 532|38524||22p|24p|mo
+Ferienwohnung Gutshof Triangel|ap|||Gutshof 8|38524||1lm|1ft|mo
+Ferienwohnungen 18|ap|||Veilchenweg 325|38524||21t|23u|mo
+Haus am Bernsteinsee|ch||||||212|24g|mo
+Liberty Island|ch|||Schneewittchenweg 443|38524||22t|245|mo
+Privatzimmer und Ferienwohnungen Wöckener|ap|||Im Hägen 9|38524||1za|24c|mo
+The red House Bernsteinsee|ch|||Kastanienallee 725|38524||215|24c|mo

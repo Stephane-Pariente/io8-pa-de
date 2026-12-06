@@ -1,0 +1,32 @@
+@de_heimbach|50.5|6.3|de|Heimbach
+Art Hotel Eifel|h||10|Hengebachstraße 99|52396||10y|1en|o
+Astoria Hotel Heimbach|h|||Mariawalder Straße 1|52396||110|1e9|o
+Burg Hausen|h|||Hausener Straße 6-8|52396||168|1ht|o
+Büffel|h||||||xy|1vu|o
+Der Seehof|h|||Schwammenauel 10|52396||12z|13c|o
+Eifelblümchen|mh|||Schwammenaueler Straße 29|52396||11r|18l|o
+Eifelhof Weina|h|||Kermeterstraße 54|52396||xi|1vm|o
+Haus Diefenbach|mh|||Brementhaler Straße 44|52396||12v|166|o
+Haus am Giebel|h|||Am Giebel 9|52396||10w|1ed|o
+Hotel Hinter den Spiegeln|h|||In den Wingerten 6|52396||12m|18e|o
+Klein & Fein Pension|mh|||Hengebachstraße 67|||117|1dt|o
+Landhaus Weber|h|||Schwammenaueler Straße 8|52396||11r|19b|o
+Nationalpark Gästehaus|mh||||||wx|1uq|o
+Pension Dabrunz|mh|||Schwammenaueler Straße 30|52396||11x|18m|o
+Restaurant Haus Rurtal|h|||Hausener Straße 3|52396||16e|1hq|o
+Apartment Dependance am Rursee|ap|||Am Schmalscheidt 4|52396||zd|1b9|mo
+Blockhaus|ch|||Langerscheidt 4|52396||zu|194|mo
+Chalet (nom non renseigné)|ch||||||zw|19b|mo
+Eifelliebe|ch||||||zq|194|mo
+Ferienapartment An der Kunstakademie|ap|||Teichstraße 22a|52396||115|1e2|mo
+Ferienapartments Cafe Stilbruch|ap|||Hengebachstraße 26|52396||115|1do|mo
+Ferienhaus EifelOne|ch|||Hausener Straße 36|52396||15t|1gv|mo
+Ferienwohnung Rurtalblick|ap|||Zum Rodenbusch 8|52396||15k|1gq|mo
+Haus am See|ch||||||zv|19i|mo
+Seeblick|ch||||||zs|19r|mo
+Seeloft|ch||||||zu|198|mo
+Waldeck|ch||||||zp|196|mo
+Waldloft|ch||||||zo|199|mo
+Wellness-Chalet|ch||||||zr|195|mo
+Wildnishaus / gruppenhaus|ch|||Über Rur 100|52396||10b|1do|mo
+Zum Hirschen|ch||||||zr|19p|mo

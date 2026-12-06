@@ -1,0 +1,6 @@
+@de_meura|50.4|11.1|de|Meura
+Gasthof "Zum Haflinger"|mh|||Ortsstraße 81|98744||1f4|tt|o
+Gasthof "Zum Meuraberg"|mh|||Ortsstraße 59|98744||1ek|tu|o
+Gasthof Meurastein|mh|||Ortsstraße 9|98744||1fl|uo|o
+Haflinger Gestüt Meura|mh|||Ortsstraße 116|98744||1fb|t4|o
+Ferienhof "Haus am Wald"|ch|||Ortsstraße 59 B|98744||1dj|t8|mo

@@ -1,0 +1,7 @@
+@de_mittelnkirchen|53.4|9.5|de|Mittelnkirchen
+Apartmenthaus Blütenzauber|ap|||Dorfstraße 120|21720||13s|w2|mo
+Appartement touristique (nom non renseigné)|ap||||||14v|ue|mo
+Deichschatz|ap|||Dorfstraße 128|21720||13n|w7|mo
+Ferienwohnungen Fam. Bochdalofsky|ap|||Hohenfelde 54|21720||16m|tv|mo
+Fock|ap|||Hohenfelde 101|21720||147|vc|mo
+Obsthof Eberstein|ap|||Hohenfelde 82|21720||14z|uv|mo

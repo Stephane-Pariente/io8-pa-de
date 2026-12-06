@@ -1,0 +1,15 @@
+@de_elsterheide|51.3|14.0|de|Elsterheide
+Der Leuchtturm|h|||Zum Leuchtturm 1|02979||1h9|we|o
+Gasthof & Pension ´"Zur Einkehr"|h|||Dorfaue 12|02979||1qo|1qg|o
+Gästezimmer Bluno|mh|||Kirchstraße 26|02979||1qc|1qq|o
+Mareens Landhotel und Steakhaus|h|||Lindenstraße 1|02979||1fr|tk|o
+Haus Seeweg Geierswalde|ap||6|Landstraße 32|02979||1i2|y9|mo
+Appartement touristique (nom non renseigné)|ap|||Lindenstraße 59|02979||1f6|vp|mo
+Appartement touristique (nom non renseigné)|ap|||Wohnhafen Scado 17|||1in|y0|mo
+Chalet (nom non renseigné)|ch|||Landstraße 14|02979||1hd|xu|mo
+Chalet (nom non renseigné)|ch|||Gut Scado 6|02979||1lk|196|mo
+Chalet (nom non renseigné)|ch|||Gut Scado 12|02979||1l5|18y|mo
+Ferienhäuser Partwitzer See|ch||||||1r1|1am|mo
+Gut Scado|ch||||||1l4|196|mo
+Haus am See|ch|||Scadoer Straße 5|02979||1ib|xz|mo
+Schwimmendes Haus|ch|||Hohe Düne 3|||1ra|19r|mo

@@ -1,0 +1,4 @@
+@de_salach|48.5|9.6|de|Salach
+Gasthof Hotel Löwen|h||||73079||1df|169|o
+Gästehaus Hotel Löwen|h||||||1dp|161|o
+Schwarzbrenner|mh|||Eduardstraße 35|73084||1gd|12r|o

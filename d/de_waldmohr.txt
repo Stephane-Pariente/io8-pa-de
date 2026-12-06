@@ -1,0 +1,5 @@
+@de_waldmohr|49.2|7.2|de|Waldmohr
+Landhaus Waldziegelhütte|h|||Waldziegelhütte 35|66914||1iu|vs|o
+Serways Hotel Waldmohr|h|||Autobahnraststätte 1|66914||1c5|1ca|o
+Waldmohrer Hof|h|||Saarpfalzstraße 2|66914||1ed|106|o
+Waldoza|h|||Saarpfalzstraße 27|66914||1fn|10o|o

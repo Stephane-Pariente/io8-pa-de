@@ -1,0 +1,10 @@
+@de_hasselberg|54.6|9.8|de|Hasselberg
+Haus Ferienglück|mh||||||vy|1fm|o
+Hotel Gasthuus Spieskamer|h|||Hasselberg 3|24376||vy|1dh|o
+Pension Elisabeth|mh||||||vz|1fs|o
+Pension Tüxen|mh|||Eckeberg 1|24376||xm|19r|o
+Dat feine Huus|ch|||Marschal 1|24376||u0|1ei|mo
+Heimathafen Spackendorf|ap||||||un|1ea|mo
+Kastanienhof|ap|||Pugholz 8|24376||wg|1cz|mo
+Landliebe|ap|||Kieholmhof 1|24376||v3|175|mo
+Weitblick|ap|||Kieholmhof 1|24376||v9|174|mo

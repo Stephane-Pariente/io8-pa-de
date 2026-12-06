@@ -1,0 +1,56 @@
+@de_kevelaer|51.4|6.0|de|Kevelaer
+DJH Jugendherberge Kevelaer|ah||22|Am Michelsweg 11|47626||1hx|20i|o
+Apartmenthaus "Kühnen"|mh|||Basilikastraße 6|47623||1f5|1w7|o
+Bed & Breakfast "Reinders"|mh|||Rosenbroecksweg 32|47623||1gb|1xr|o
+Gaststätte & Pension Peters|h|||Dorfstraße 53|47624||16g|1nv|o
+Gelder Dyck|h|||Gelderner Straße 43|47623||1e0|1xo|o
+Hotel Goldener Löwe|h|||Amsterdamer Straße 13|47623||1fb|1va|o
+Hotel Klostergarten Kevelaer|h|3||Klostergarten 1|47623||1cy|1y2|o
+Hotel Zur Brücke|h|||Bahnstraße 44|47623||1f3|1xv|o
+Landhaus Voeskenshof|h|||Michelsweg 17-21|47627||1ma|217|o
+Parkhotel Kevelaer|h|||Neustraße 3-15|47623||1ew|1v8|o
+Privatquartier "Adamaschek"|mh|||Wember Straße 291|47623||1cp|1rf|o
+Privatquartier "Haus Maria"|mh|||Gelderner Straße 157|47623||1d5|1yz|o
+Privatquartier "Pleger"|mh|||Heiligenweg 62|47626||1if|27r|o
+Privatquartier "Willkommen bei den Machek's"|mh|||Sonnenstraße 25|47623||1ct|1xf|o
+Specht|h||||||1o4|2wy|o
+Sporthotel|h||||||1if|1yj|o
+Stadthotel am Bühnenhaus|h|||Bury St. Edmunds-Straße 13|47623||1e2|1we|o
+Weißes Kreuz|h|||Kapellenplatz 21|47623||1f3|1vi|o
+World House Wetten|h||||||1bq|2bb|o
+Zum Einhorn|h|||Twistedener Straße 285|47623||1bk|1sz|o
+elaya hotel kevelaer|h|||Hüls 19|47623||1d9|1tv|o
+Ferienwohnung "Twisteden“|ap||3|Martinistraße 22|47624||164|1mo|mo
+Alte Mühle Twisteden Ferienhaus "Altes Müllerhaus"|ch|4||Im Auwelt 16|47624||17u|1lh|mo
+Alte Mühle Twisteden Ferienwohnungen|ap|||Im Auwelt 16|47624||17s|1le|mo
+Am Balberger Ley|ch|||Sonsbecker Straße 38|||1rp|29i|mo
+Ferienhaus "Hartmann"|ch|||Weezer Straße 62|47623||1ge|1uy|mo
+Ferienhaus "Venhoven"|ch|||Ferienpark den Heyberg 39|47624||18s|1ft|mo
+Ferienhaus "Über Kopf"|ch|||Bahnhofstraße 26|47625||16f|26w|mo
+Ferienwohnung "Abenteuerferien"|ap|4||Stephan-Lochner-Straße 18|47623||1hz|1sp|mo
+Ferienwohnung "An der Niers"|ap|||In der Herrlichkeit 6|47626||1h7|1yh|mo
+Ferienwohnung "Andrea"|ap|||Kopperskamp 64|47627||1td|24d|mo
+Ferienwohnung "Apartment Rose"|ap|||Hegerathsweg 17|47623||1c5|1xo|mo
+Ferienwohnung "Blix"|ap|3||Gelder Dyck 12|47625||140|21y|mo
+Ferienwohnung "Doris"|ap|||Sonnenstraße 22|47623||1cd|1x7|mo
+Ferienwohnung "Frida"|ap|4||Am Alten Wasserwerk 20|47623||1fe|1s6|mo
+Ferienwohnung "Gielen"|ap|||Weezer Straße 26|47623||1g0|1v2|mo
+Ferienwohnung "Hendrix-Wynhoff"|ap|||Marktstraße 14|47626||1is|27q|mo
+Ferienwohnung "Hufschenhof"|ap|||Knechtenweg 1|47625||190|2fn|mo
+Ferienwohnung "Janssen's Kate"|ap|||Van Geysternstraße 16|47623||1ey|1oj|mo
+Ferienwohnung "Kevelaer"|ap|||Feldstraße 38|47623||1en|1yt|mo
+Ferienwohnung "Kleinholthof"|ap|||Kleinholzweg 5|47625||1a8|23u|mo
+Ferienwohnung "Niederrhein"|ap|||Gelderner Straße 201|47623||1cv|1zf|mo
+Ferienwohnung "Pempelforth"|ap|||Heidstraße 14|47627||1t4|24g|mo
+Ferienwohnung "Plankenhof"|ap|||Berendonker Weg 4|47625||154|25d|mo
+Ferienwohnung "Poczewski"|ap|||Quirinusstraße 3|47624||16m|1m3|mo
+Ferienwohnung "Sweet-home"|ap|||Wember Straße 121|47623||1eg|1sf|mo
+Ferienwohnung "Tildes Casa"|ap|4||Koxheidestraße 52|47623||1ca|1w8|mo
+Ferienwohnung "Versteeg am Winkelschen Busch"|ap|||Winkelscher Weg 14|47626||1f4|2rs|mo
+Ferienwohnung "de Jong"|ap|||Marienstraße 11|47623||1ey|1x6|mo
+Ferienwohnung "von Felbert"|ap|||Amsterdamer Straße 8|47623||1ff|1va|mo
+Ferienwohnung „Carpe Diem“|ap|||Beethovenring 18|47623||1c8|1v7|mo
+Ferienwohnung „Die zwei weißen Löwen“|ap|||Gerberweg 8b|47624||16t|1lu|mo
+Ferienwohnungen "Koenen"|ap|||Heideweg 11|47623||1en|1rg|mo
+Gästezimmer Dorfschänke Kanders|ap|||Hauptstraße 34|47623||1et|1wd|mo
+Mary's Ferienwohnung|ap|||Lindenstraße 18|47623||1fz|1vq|mo

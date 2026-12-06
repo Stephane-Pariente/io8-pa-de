@@ -1,0 +1,6 @@
+@de_gstadtamchiemsee|47.7|12.3|de|Gstadt am Chiemsee
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gästehaus Grünäugl|pe|||Seeplatz 7|83257||1f0|wx||1
+Pension Seeblick|mh|||Breitbrunner Straße 3|||1f9|wo|o
+Radlerhof|mh|||Waldstraße 2|83257||1fb|wx|o
+Ferienwohnung "Lieblingseck"|ap|5||Waldstraße 2a|83257||1ff|ws|mo

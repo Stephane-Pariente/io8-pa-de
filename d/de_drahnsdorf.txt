@@ -1,0 +1,4 @@
+@de_drahnsdorf|51.7|13.4|de|Drahnsdorf
+Gaststätte Görlich|mh||||||1c7|1gu|o
+Pension Auszeit|mh|||Alte Siedlung 10|15938||1og|1dj|o
+ProjektRaumDrahnsdorf|ch|||Dorfstraße 17|15938||1nw|1d5|mo

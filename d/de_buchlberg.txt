@@ -1,0 +1,10 @@
+@de_buchlberg|48.5|13.4|de|Büchlberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Das Stemp ****S Wellnessresort|h|||Goldener Steig 24|94124||16m|tn|o
+Gasthof Maier|mh||||||1ah|ye|o
+Hotel Beinbauer|h||||||1ae|uy|o
+Hotel Zur Post|h|||Marktplatz 6|94124||1am|us|o
+Ferienhof Gründinger|ch||||||167|u1|mo
+Ferienhof Hartl|x|||Bärnreuth 4|94124||||m|1
+Ferienhof Ritzer|ap|||8|94124||172|zm|mo
+Ferienwohnung Lentner|ap|||Kammgasse 4|94124||||m|1

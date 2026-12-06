@@ -1,0 +1,6 @@
+@de_birkenau|49.4|8.6|de|Birkenau
+Drei Birken|h||||||1b4|u8|o
+Landhotel Lammershof|h||||||160|124|o
+Schimbacher Hof|h|||Schimbacher Straße 1|69488||1c9|12h|o
+Zum Krug|mh|||Abtsteinacher Straße 12a|69488||15k|14q|o
+Maison d'hôtes (nom non renseigné)|mh|||Schimbacher Straße 15|69488||1bt|14m|mo

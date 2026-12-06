@@ -1,0 +1,3 @@
+@de_bernitt|53.7|11.6|de|Bernitt
+Der Elfenhof|h|||Lange Straße 27|18249||1ns|27n|o
+"Villa Misthaufen"|ch|||Untere Dorfstraße 23|18246||1e0|1ja|mo

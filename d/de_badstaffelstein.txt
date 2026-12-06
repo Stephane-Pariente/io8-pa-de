@@ -1,0 +1,41 @@
+@de_badstaffelstein|49.9|10.8|de|Bad Staffelstein
+Pension Fischer|mh||7|Kapellenweg 2|96231||1nf|1sf|o
+Pension am Krausenbach|mh||7|Krausenbachstraße 17|96231||1o0|1s1|o
+Adolphs Frühstückspension|mh||||||1o9|1ly|o
+Alte Mühle|mh||||||1ev|1ne|o
+Berggasthof Banzer Wald|h||||||1rg|1f2|o
+Berthold Josef Pension Brennerei|mh||||||1s4|1i1|o
+Brotzeit-Stadl|mh|||Bauersgasse 3b|96231||1kn|1k0|o
+Bräustübl|mh||||||1do|1q7|o
+Erich Rödiger|h|||Zur Hergottsmühle 2|96231||1lq|1i4|o
+Gasthof Maintal|mh|||Alte Bundesstraße 5|96231||1q0|1t4|o
+Grüner Baum|mh|||Bamberger Straße 33|96231||1jj|1j6|o
+Gästehaus Staffelbergblick|mh|||Löwentalweg 8|96231||1e3|1r0|o
+Haus Otte|mh||||||1iw|1h6|o
+Haus am Heubach|mh|||Nedensdorfer Straße 5|96231||1p7|1f7|o
+Hotel Vierjahreszeiten|h|||Annaberger Straße 1|96231||1m7|1ja|o
+Kurhotel an der Obermaintherme|h|4|||||1mb|1hl|o
+Landhaus Valentin|mh|||Sankt-Johannes-Ring 33|96231||1hb|1d6|o
+Landhotel Augustin|h|||Schwabthal 3|96231||19u|23d|o
+Meyer|mh|||Kunigundenweg 1|96231||1kr|1gk|o
+Pension Dinkel|mh||||||1db|1wu|o
+Pension Schöpke|mh|||4|96231||1ju|1sd|o
+Sonnenblick|h|||Uetzinger Straße 10|96231||1a1|23p|o
+Staffelsteiner Hof|h|||Horsdorfer Straße 15|96231||1jm|1jp|o
+Zum Kutscher|h|||Oberlangheimer Straße 4|96231||1fv|22z|o
+Zum Löwen|h|3||Schwabthal 5|96231||19w|23m|o
+Zur Scheune|mh|||Schwabthal 2|96231||19p|23d|o
+Am Turm|ap|||Bamberger Straße 19|96231||1jr|1j8|mo
+An der Steglitz|ap||||||1u8|164|mo
+Appartement touristique (nom non renseigné)|ap|||Stadtweg 19|96231||1i1|1dx|mo
+Birgit|ap|||Kaiser-Lothar-Straße 6|96231||1k7|1gv|mo
+Ferienwohnung Dietz|ap|||Am Kurpark 2|96231||1ma|1ia|mo
+Ferienwohnung Fischer|ap|||Pilgerweg 2|96231||1nf|1sr|mo
+Ferienwohnung Rebstöckel|ap|5||Dientzenhofer Straße 9|96231||1p5|1t8|mo
+Ferienwohnung Schönthal - Marita Zapf|ap||||||1pg|1tx|mo
+Ferienwohnung Wittmann|ch||||||1pq|1t8|mo
+Ferienwohnungen Hennig|ap|4||Kapellenweg 11|96231||1n9|1ry|mo
+Ferienwohnungen Höppel|ap|3||Dorfstraße 22|96231||1pm|1tz|mo
+Fischer|ap|||Frauendorfer Straße 7|96231||1dj|1vs|mo
+Ruppenstein|ap|||An der Döritz 6|96231||1d7|1w1|mo
+Zeck|ap|||An der Döritz 15|96231||1d2|1wg|mo

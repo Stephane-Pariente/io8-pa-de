@@ -1,0 +1,21 @@
+@de_eisfeld|50.2|10.8|de|Eisfeld
+Gästehaus Doering|mh||5|Bahnhofstraße 24|98673||1p7|tb|o
+Erdhäuser|h|||Zum Burgberg 1|98673||22h|xg|o
+Feriendorf Auenland|h|||Zum Burgberg 1|98673||22i|wn|o
+Gasthaus Werratal|mh||||||1x6|17r|o
+Gaststätte und Pension "Lindenhof"|mh|||Hauptstraße 26|98673||24o|ut|o
+Hotel Kranich|h|||Frankenblick 1-5|98673||23r|va|o
+Landcafé "Grünes Herz" und Pension|mh|||Gutsweg 17a|98673||1lw|vn|o
+Pension Hirschblick|mh|||Rennsteigstraße 24|98673||25e|1no|o
+Pension Horst Lindner|mh|||Gemeindestraße 15|98673||250|uy|o
+Pension Rennsteig|mh|||Rennsteigstraße 55|98673||258|1mn|o
+Schaumberger Hof|h|||Georgstraße 21|98673||1q3|tw|o
+Schlagerschloss Hotel|h|||Coburger Straße 501|98673||1iq|yb|o
+Veste Coburg Blick|ch||4|Ortsstraße|98673||22y|uc|mo
+Ferienhaus "Rennsteigidylle"|ch|||Rennsteigstraße 19|||25a|1nt|mo
+Ferienwohnungen Wilhelm|ap|||Hauptstraße 22|98673||24o|ur|mo
+Ferienzimmer "Wanderzimmer Dorfladen"|ch|||Rennsteigstraße 34|||25c|1nd|mo
+Hôtel (nom non renseigné)|h||||||229|wh|mo
+Pension und Gaststätte Arnika|ch|||Rennsteigstraße 4|98673||25f|1ol|mo
+Rennsteigblick|ch||||||25d|1nj|mo
+Wandererzimmer Renndtrigblick|ap|||Rennsteigstraße 28|||25e|1ni|mo

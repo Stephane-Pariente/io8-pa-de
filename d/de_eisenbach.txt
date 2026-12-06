@@ -1,0 +1,7 @@
+@de_eisenbach|47.8|8.1|de|Eisenbach
+Landhotel Fuchs|h||12|Mühleweg 1|79871||18s|1ao|o
+Bogensport hotel|h|||Hauptstraße 55|79871||19g|1bv|o
+Gasthof das Falkennest|mh|||Oberbränder Straße 85|||15b|1lb|o
+Hotel Charlott|h|||Höchstberg 16|79871||15e|186|o
+Waldhotel Auerhahn|h|3||Sommerberg 6|79871||1ag|1j3|o
+Haus Mariawald|ch||10||||17t|1zj|mo

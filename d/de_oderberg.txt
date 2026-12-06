@@ -1,0 +1,16 @@
+@de_oderberg|52.7|13.9|de|Oderberg
+Riverside Inn|h||10|Teufelsberg 5|16248||18p|tk|o
+Bahnhof Oderberg-Bralitz|mh||||||14u|10r|o
+Café, Pension & Restaurant "Seeblick"|mh|||Eberswalder Chaussee 20|16248||19j|104|o
+Grüne Aue|h|3||Hermann-Seidel-Straße 1|16248||19g|14b|o
+Marina Oderberg|h|||Altes Bruch 5|16248||19e|1bg|o
+Naturfreundehaus Eisguste|ah|||Eberswalder Chaussee 14|16248||19d|wy|o
+Der Oderberger Apartment|ap||||||19y|13i|mo
+Ferienhaus „Idylle“|ap|||Eberswalder Chaussee 24|16248||19q|113|mo
+Ferienwohnung Familie Fröscher|ap|||Brodowiner Straße 6|16248||1bk|11v|mo
+Ferienwohnung altes Steinlager|ap|||Am Friedenshain 28d|16248||1d7|16n|mo
+Ferienwohnung am Kanuverleih|ap|||Hermann-Seidel-Straße 45|16248||19d|14p|mo
+Fliedergarten Oderberg|ap|||Angermünder Straße 58|16248||1ab|143|mo
+Gästehaus Oderberg|ap|||Berliner Straße 26|16248||19v|138|mo
+Hanghaus der Villa Oderblick|ap|||Eberswalder Chaussee 18|16248||19h|z5|mo
+Haus am Berg der Villa Oderblick|ap|||Eberswalder Chaussee 18|16248||19j|z7|mo

@@ -1,0 +1,10 @@
+@de_alzey|49.6|8.0|de|Alzey
+Dorint Hotel|h||142|Karl-Heinz-Kipp-Straße 13|55232||143|12k|o
+Hotel Am Schloss|h|||Amtgasse 39|55232||14n|vz|o
+Hotel Weinstube Römer|h|||Rossmarkt 14|55232||14f|vg|o
+Landgasthof Hotel Rebe Alzey|h|||Antoniterstraße 47|55232||152|v5|o
+Pension Nibelungen|mh||||||15w|ye|o
+Raumühle|mh|||Am Rennweg 3|||159|16p|o
+Selzgold|h||||55232||14z|v0|o
+Weinhotel Kaisergarten|h|||Hospitalstraße 17|55232||14n|uu|o
+Winzerhotel Himmelacker|mh|||Westhofer Straße 1|55232||12g|14n|o

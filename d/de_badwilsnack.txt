@@ -1,0 +1,26 @@
+@de_badwilsnack|52.8|11.7|de|Bad Wilsnack
+Corso|mh||||||16q|1wx|o
+Deutscher Hof|h|||Dr.-Wilhelm-Külz-Straße 5|19336||18h|1y2|o
+Hotel an der Therme|h|3||Kählingstraße 1|19336||18v|1x5|o
+Pension Hanna|mh|||Töpferstraße 44|19336||173|1x0|o
+Schlösschen|h|||Kählingstraße 1|19336||18s|1xb|o
+ambiente|h|||Dr.-Wilhelm-Külz-Straße 5a|19336||18p|1y8|o
+Bauernhof Nickel|ap||3|An der Kirche 8|19336||19v|16j|mo
+Fereinwohnung Alter Speicher am Bahndamm|ap||||||18m|1xd|mo
+Ferienhaus Peetz am Kurpark|ap|||Dr.-Wilhelm-Külz-Straße 6|19336||18w|1yj|mo
+Ferienwohnung "Zur Blüte Nr.5"|ap|||Jahnstraße 5|19336||18c|1wt|mo
+Ferienwohnung Gappa|ap|||Glöwener Weg 5|19336||179|1z1|mo
+Ferienwohnung Heike Rosenau|ap|||Bahnstraße 23|19336||184|1wt|mo
+Ferienwohnung Kloeß|ap|||Weinbergstraße 16|19336||18p|1w8|mo
+Ferienwohnung Lenz|ap|||Am Deich 2|19336||19l|17i|mo
+Ferienwohnung Löbel|ap|||Plattenburger Straße 3|19336||173|1x8|mo
+Ferienwohnung M. Beier|ap|||Mühlenstraße 16|19336||18f|1vk|mo
+Ferienwohnung Neumann|ap|||Havelberger Straße 26|19336||16j|1wq|mo
+Ferienwohnung Plagens|ap|||Dorfstraße 113|19336||17g|1op|mo
+Ferienwohnung Post|ap|||Morgenweg 37|19336||16q|1vw|mo
+Ferienwohnung Seifert|ap|||Havelberger Straße 29|19336||16l|1ws|mo
+Ferienwohnung Streese|ap|||Lindenstraße 10|19336||17e|1vg|mo
+Ferienwohnung Zur breiten Karthane|ap|||An der Kirche 7|19336||19t|16h|mo
+Ferienwohnung am Waldrand|ap|||Glöwener Weg 19|19336||176|1z1|mo
+Ferienwohnungen "Dornröschen"|ap|||Wittenberger Straße 4a|19336||17e|1uo|mo
+Stadt Apartment Nr.1|ap|||Große Straße 2|19336||171|1wv|mo

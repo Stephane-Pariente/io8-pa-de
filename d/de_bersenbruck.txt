@@ -1,0 +1,4 @@
+@de_bersenbruck|52.4|7.8|de|Bersenbrück
+Heidekrug|h|||Neuenkirchener Straße 9|||174|18z|o
+Hotel Hilker|h|3||Bramscher Straße 58|49593||14h|15y|o
+Hotel Lange|h|3||Am Brink 1|49593||167|13a|o

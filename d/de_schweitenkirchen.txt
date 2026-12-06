@@ -1,0 +1,6 @@
+@de_schweitenkirchen|48.3|11.4|de|Schweitenkirchen
+Apart Boardinghaus Holledau Inn|h||||||1me|1ea|o
+Hotel Straßhof|h|||Siebenecken 1|||1ok|18r|o
+Hotel Thannhof|h|||Liebigstraße 2|85301||1mj|1e8|o
+Landgasthof Bernbeck|h|||Hauptstraße 36|85301||1l2|1lm|o
+Landgasthof Weiß|mo||||||1bl|1o8|o

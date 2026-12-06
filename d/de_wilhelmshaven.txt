@@ -1,0 +1,43 @@
+@de_wilhelmshaven|53.4|7.9|de|Wilhelmshaven
+Privatunterkunft Voltjes|mh||4||||108|1fr|o
+Apart-Hotel Seenelke|h|||Südstrand 120|26382||vg|1vn|o
+Apartments-nordseehotel-wilhelmshaven|ap||||||z8|1tx|o
+Arcona-Hostel on the water|ah||||||vv|1px|o
+Atlantic Hotel|h|4||Jadeallee 50|26382||v3|1nz|o
+B&B Hotel|h|||Jadeallee 100|26382||ub|1nw|o
+City Hotel Valois|h|||Valoisstraße 1|26382||ws|1o7|o
+Dormero Hotel Wilhelmshaven|h|||Rheinstraße 128|26382||wm|1n6|o
+Fliegerdeich Hotel & Restaurant|h|||Fliegerdeich 3|26382||ut|1s7|o
+Gästehaus Annchen|mh|||Schaarreihe 77|26389||11d|1cb|o
+Gästehaus Zemke|mh||||||12g|1gt|o
+Hotel Ammerland|h|||Flutstraße 274|26388||1ga|1ju|o
+Hotel Banter Hof|h|||Werftstraße 56|26382||wy|1ja|o
+Hotel Keil|h|3||Marktstraße 23|26382||xb|1oi|o
+Hotel Lachs|h|||Südstrand 114|26382||va|1ul|o
+Hotel Restaurant Rüstersieler Hof|h|||Rüstersieler Straße 112|26386||195|1l6|o
+Hotel Seerose|h|||Südstrand 112|26382||v8|1u8|o
+Nordseehotel Wilhelmshaven|h|3||Zum Ölhafen 205|26384||16l|1zt|o
+Pension Forke|mh|||Hauptstraße 49|26388||1hz|14f|o
+Residenzhotel "Ankerplatz"|h|4||Kopperhörner Straße 7|26384||zy|1nr|o
+Schöne Aussicht|h|||Rüstersieler Straße 85|26386||18g|1me|o
+Strandhotel Delfin|h|||Südstrand 118|26382||ve|1va|o
+Strandhotel Seestern|h|3||Südstrand 118|26382||vc|1uz|o
+Südstadt - Hotel Garni|h|||Rheinstraße 29|26382||wc|1sr|o
+Tide Hotel|h|||Friedrich-Paffrath-Straße 116|26389||150|1f9|o
+Wilhelmshavener Heuhotel|h|||Accumersiel 6|26389||ye|15v|o
+Zum Knurrhahn|h||||||1fy|1kl|o
+beans parc hotel jade|h|||Marktstraße 159|26382||xc|1jl|o
+home|h|||Börsenstraße 78-80|26382||xj|1lo|o
+tauwerk Hotel|h|||Ebkeriege 52|26389||yo|1cj|o
+Appartement touristique (nom non renseigné)|ap||||||109|1q8|mo
+Appartement touristique (nom non renseigné)|ap||||||xq|1kc|mo
+Chalet (nom non renseigné)|ch||||||u0|1mw|mo
+Chalet (nom non renseigné)|ch||||||tm|1lv|mo
+City Apartments Wilhelmshaven|ap||||||yv|1ky|mo
+Ferienwohnung Altengroden Süd|ap|||Beethovenstraße 84|26386||16x|1ik|mo
+Ferienwohnung Boldt|ap||||||vc|152|mo
+Ferienwohnungen Schmidt|ap||||||vh|14x|mo
+Gästehaus Eden|ch||||||11f|1b8|mo
+Hôtel (nom non renseigné)|h|||Accumersiel 6|26389||yd|15t|mo
+Möwenhus 1 und Möwenhus 2|ap|||Möwenstraße 60|26388||1cd|1kl|mo
+Signalturm|ch||||||x9|1zi|mo

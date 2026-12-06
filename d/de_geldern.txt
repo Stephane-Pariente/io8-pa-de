@@ -1,0 +1,41 @@
+@de_geldern|51.3|6.1|de|Geldern
+Ja Hotel|h|3|54|Südwall 4|47608||1nr|1qu|o
+Gästehaus "Altes Pfarrhaus"|mh|||Hartefelder Dorfstraße 46|47608||1j0|24a|o
+Gästehaus "Op de Bartelt"|mh|||Bartelter Weg 42|47608||1tf|1s2|o
+Gästezimmer "Kassel"|mh|||Lange Straße 21|47608||23g|218|o
+Gästezimmer "Richter"|mh|||Harttor 20|47608||1p4|1ok|o
+Haus Deckers GbR|h|||Walbecker Markt 1|47608||1ij|13f|o
+Heuhotel "Maas"|mh|||Vernumer Straße 220|47608||1fw|1zc|o
+Hotel Rheinischer Hof|h|||Bahnhofstraße 40|47608||1nj|1ou|o
+Hotel Schloss Walbeck|h|||Am Schloß Walbeck 31|47608||1ks|yk|o
+La Melis|h|||Beerenbrouckstraße 2|47608||1qk|202|o
+Landgasthof Luyven|mh|||An de Klus 40|47608||1th|13v|o
+Privatzimmer "Oppolzer/Schmitz"|mh|||Hartefelder Dorfstraße 33|47608||1jc|248|o
+Privatzimmer "Rossow"|mh|||Schmetsweg 20|47608||1jq|23u|o
+Privatzimmer Straßburger|mh|||Ivensstraße 4|47608||1iq|1yc|o
+Ratskeller|h||||||1o3|1qa|o
+See Park Janssen|h|||Danziger Straße 5|47608||1ro|1t2|o
+Turmzimmer "Schloss Haag"|mh|||Schloss Haag 8|47608||1tb|1p1|o
+Ferienhaus "Opheis-Keller"|ch|||Im Winkel 34|47608||1k0|1iw|mo
+Ferienwohnung "Alleblas"|ap|||Havelring 30|47608||1q9|1te|mo
+Ferienwohnung "Am Bergsteg"|ap|||Bergsteg 62|47608||1ik|10u|mo
+Ferienwohnung "Am Park"|ap|4||Egmondstraße 23|47608||1ph|1qx|mo
+Ferienwohnung "Am Rodenbusch"|ap|||Am Rodenbusch 11a|47608||1pj|1n9|mo
+Ferienwohnung "Am Ölberg"|ap|||Am Ölberg 23|47608||1mp|1so|mo
+Ferienwohnung "Apartment Geldern"|ap|||Steenhalensweg 6b|47608||1pb|1nz|mo
+Ferienwohnung "Bloemen"|ap|||An der Kat 4|47608||1qb|1he|mo
+Ferienwohnung "Bodem"|ap|||Hochstraße 5|47608||1ix|13w|mo
+Ferienwohnung "Fischer"|ap|||Prozessionsweg 26|47608||1ho|24o|mo
+Ferienwohnung "Gönn' dir was!"|ap|||Lessingstraße 20a|47608||1qm|1sn|mo
+Ferienwohnung "Haus Förster"|ap|||Jülicher Weg 85|47608||1se|107|mo
+Ferienwohnung "Haus Lambert"|ap|||Rochusweg 25|47608||1tf|12v|mo
+Ferienwohnung "Hauser"|ap|||An der Dondert 17|47608||1hy|1gw|mo
+Ferienwohnung "Kaspar"|ap|||Georgstraße 7|47608||238|22d|mo
+Ferienwohnung "Lessingstraße"|ap|||Lessingstraße 28|47608||1qj|1sr|mo
+Ferienwohnung "Niederrhein"|ap|||Tatemannsstraße 41|47608||1h2|1hm|mo
+Ferienwohnung "Veert"|ap|||Am Booshof 102|47608||1pp|1li|mo
+Ferienwohnung "Wagenknecht"|ap|||Am Goltenhof 13|47608||1m7|1md|mo
+Ferienwohnung "Walbecker Oase"|ap|||Gildenweg 5|47608||1i0|132|mo
+Ferienwohnung "Zur Boeckelt"|ap|||Mölleweg 17|47608||1ur|1yj|mo
+Ferienwohnung Familie Peters|ap||||||1sj|26i|mo
+Ferienwohnungen "Am Geesthof"|ap|||Am Geesthof 6|47608||1pm|1tt|mo

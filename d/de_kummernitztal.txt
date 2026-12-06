@@ -1,0 +1,5 @@
+@de_kummernitztal|53.1|12.0|de|Kümmernitztal
+Ferienscheune Kummernitztal|ah|||Hauptstraße 32|16945||1ag|1br|o
+FeWo Jach|ap||||||11a|xf|mo
+FeWo Klinger|ap||||||11c|xo|mo
+Landidylle Mertensdorf|ap||||||111|x7|mo

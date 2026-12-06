@@ -1,0 +1,6 @@
+@de_schonewalde|51.6|13.0|de|Schönewalde
+Landhotel Gasthaus Hagen|h|||Jugendstraße 3|04916||1vw|18a|o
+Parkhotel|h|||Am Park 2|04916||1n4|1oq|o
+Pension Eichelbaum|mh|||Kremitzstraße 32|04916||177|1lh|o
+Waldhaus Dubro|ah||||||197|2bp|o
+Zimmervermietung Schulz|mh||||||1nf|1s0|o

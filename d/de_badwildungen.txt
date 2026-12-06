@@ -1,0 +1,57 @@
+@de_badwildungen|50.9|8.9|de|Bad Wildungen
+Maritim Hotel Bad Wildungen|h||240|Dr.-Marc-Straße 4|34537||1ny|1l8|o
+Göbel's Hotel Quellenhof|h|4|114|Brunnenallee 54|34537||1nl|1md|o
+Göbel's Hotel AquaVita|h|4|87|Hauptstraße 4|34537||1n4|1dd|o
+Hotel Sofia|h|3|46|Brunnenallee 42a|34537||1nr|1n6|o
+Gästehaus Windhuk|mh||33||||1n8|1md|o
+Hotel Allee Schlößchen|h||16|Brunnenallee 11|34537||1oe|1o5|o
+Hotel Birkenstern|h|3|16|Goeckestraße 5|34537||1o3|1oj|o
+Hotel-Pension Mariann|mh||16|Wilhelm-Ortloff-Weg 6|34537||1p3|1m7|o
+Haus Evelyn|mh||15|Waldecker Straße 2|||1ne|1dt|o
+Haus Gockel|mh||14|Im Wölftegrund 5|34537||1mn|1c6|o
+Gästehaus Ahorn|mh|3|12|Ahornallee 8|34537||1mu|1dh|o
+Haus Orchidee|mh||12|Masurenallee 13|34537||1nx|1cx|o
+Pension & Appartementhaus Gimpel|mh||12|Ludwig-Konrad-Straße 13|34537||1p3|1ms|o
+Appartementhaus Delphin|mh||11|Ludwig-Konrad-Straße 11|34537||1p1|1mp|o
+Gästehaus Mozart|mh||8|Masurenallee 11|34537||1nt|1d3|o
+Gästehaus Sanssouci|mh|3|8|Fichtenstraße 10|34537||1nz|1dz|o
+Haus Café Seifart|mh||8|Waldecker Straße 4|||1nh|1dr|o
+Hotel Holzhauer|h|3|8|Odershäuser Straße 2|34537||1o5|1q3|o
+Hotel Prinz|h||8|Brunnenallee 20|34537||1o8|1o3|o
+Gästehaus Wollmert|mh||6|Kirchstraße 2|34537||1mz|1cz|o
+Pension Rothauge|mh||6|Ahornallee 12|34537||1mq|1dc|o
+Haus Hannelore|mh||5|Buchenstraße 6|34537||1o3|1db|o
+Pension Bitter|mh||5||||1mt|1cl|o
+Pension Haus Abendrot|mh|3|5||||1oc|1dd|o
+Haus Zug|mh||1|Brunnenfeldstraße 38a|34537||1lq|1kn|o
+Appart-Hotel Gaidzik|ap||||||1nt|1dq|o
+Bilstein|h|||Bilsteinstraße 47|||1qm|1ky|o
+Forsthaus-Cafe|mh|||An der Kolbenmühle 2|34537||14q|1ao|o
+Gästehaus Fleischer|mh||||||1n3|1cw|o
+Gästehäuser Schmidt|mh|||Reichhardtstraße 13a|34537||1lb|1lx|o
+Gästehäuser Schmidt|mh|||Eichendorffstraße 1|34537||1lb|1ms|o
+Göbel's Hotel Aqua Vita|h|||Hauptstraße 4a|34537||1n7|1d7|o
+Haus Beyer|mh|||Ziergartenstraße 3|34537||1mo|1d8|o
+Haus Helga|mh|||Waldecker Straße 7|||1nn|1di|o
+Haus am Walde|mh|||Kellerwaldstraße 40|34537||15q|1go|o
+Hotel Del Sol|mh|||Wallensteinstraße 1|34537||1ph|1n9|o
+Hotel Karat|mh|||Brunnenallee 11a|34537||1oh|1o3|o
+Landgasthof Knoche|mh|||Hundsdorfer Straße 3|34537||16d|19m|o
+Pension Wollmert|mh|||Ziergartenstraße 5|34537||1mi|1db|o
+Reinhardshäusle|mh|||Waldecker Straße 6|||1nk|1dp|o
+Wildunger Hof|h|||Langemarckstraße 23|34537||1my|1kz|o
+Zum Rosenschlösschen|mh|||Bahnhofstraße 2|||1p8|1r6|o
+Ferienwohnung & Apartment Haus Hyazinthe|ap||1|Hyazinthenweg 10|34537||1od|1da|mo
+Appartement touristique (nom non renseigné)|ap|||Dülfershöfer Weg 8|34537||1i5|wk|mo
+Das Nestchen|ap|||Kalkofenweg 7|34537||1ic|1on|mo
+Gästehaus Nöchel|ap||||||1nq|1dr|mo
+Gästehaus Waurich|ap|||Kalkofenweg 2|34537||1i6|1op|mo
+Haus Albrecht|ap||||||1ny|1ok|mo
+Haus Fernblick|ap|||Fichtenstraße 17|34537||1ob|1dk|mo
+Haus Gombert|ap||||||1o7|1oa|mo
+Haus Hollmann|ap||||||1np|1dv|mo
+Haus Michel|ch|||Hauptstraße 11|34537||1mt|1cu|mo
+Haus Royal|ap|||Buchenstraße 4|34537||1o0|1d8|mo
+SonnenNest|ap|||Kalkofenweg 7|34537||1ic|1on|mo
+Stilles Haus Gruenemei Retreat|ap|||Waldparkstraße 15|34537||164|1jh|mo
+Wandertalstation|ap|||Dülfershöfer Weg|34537||1i8|wm|mo

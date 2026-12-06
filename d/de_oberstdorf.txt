@@ -1,0 +1,1744 @@
+@de_oberstdorf|47.2|6.0|de|Oberstdorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Alpenhotel|h||87|Falkenstraße 15|87561||1p7|wot|o
+Fideliushaus|mh||24|Lorettostraße 26|87561||1jy|x0u|o
+Ambassador-Berlin-Grünau|h|3|14||||149i|1mhn|o
+Tiefenbacher Hof|mh||5|Im Winkel 3|87561||1ns|wot|o
+Alban|mh||||||1lw|x0u|o
+Alma Hotel|h|||Fellhornstraße 20|87561||1ly|wxj||1
+Almenhof|h||||||1t3|x32|o
+Alp-Hof Tauscher|h|||Reute 17|87561||1mi|wu0|o
+Alpenflora|mh||||||1m2|x1y|o
+Alpengasthof-Hotel Schwand|x|||Schwand 3|87561|||||1
+Alpenhof Oberstdorf Hotel & Spa|h|||Fellhornstraße 36|87561|||||1
+Alpenhorst|mh|||Reithallenweg 5|87561||1lw|wyn|o
+Alpenhotel Oberstdorf|x|||Falkenstraße 15|87561|||||1
+AlpinLifestyleHotel Löwen & Strauss|x|||Kirchstraße 1|87561|||||1
+Am Felsenkeller|h||||||57x|ddy|o
+Apartmenthotel Oberstdorf|x|||Clemens-Wenzeslaus-Straße 3|87561|||||1
+Appartment-Hotel Sibyllenbad|h||||||lgg|1dkf|o
+Auenhof Studios|h||||||1l8|wy7|o
+Berggasthaus Rohrmoos|h|||5|87561||1ln|w5o|o
+Berggasthof Einödsbach|mh|||Einödsbach 1|87561||w8|wx0|o
+Berggasthof Hochleite|mh|||Hochleite 1|87561||1ct|wuq|o
+Berggasthof Laiter|pe|||Laiter 5|87561|||||1
+Berggasthof Rohrmoos|pe|||Rohrmoos 5|87561||1ln|w5n||1
+Berggasthof Seeweg|pe|||Kornau-Wanne 9|87561||1jd|wrl||1
+Berggasthof Sesselalpe|pe|||Sesselweg 10|87561||1k5|wk6||1
+Berggasthof Spielmannsau|mh|||4|87561||14y|x7w|o
+Bergheimat|mh||||||1m4|x1t|o
+Blatterhaus|mh|||Oststraße 37|||1ky|x23|o
+Boutiquehotel Gams|x|||Weststraße 49|87561||1m5|wxn||1
+Brunnenhof|h|||Rohrmooser Straße 10|87561||1p2|wp9|o
+Christliches Freizeitheim – Gästehaus Krebs|mh|||Am Faltenbach 28|87561||1kx|x3m|o
+Christliches Gästehaus Bergfrieden|mh|||Oytalstraße 4|87561||1jq|x4i|o
+Creativ-Hof von der Werth|mh||||||qu7|143r|o
+Das Freiberg Romantik Hotel|h|||Freibergstraße 21|87561||1l0|wyd||1
+Die Clus|h||||||zm6|u92|o
+Elements Oberstdorf Hotel Christlessee|h|||Christlessee 3|87561|||||1
+Ferienhotel Luitpold|x|||Ludwigstraße 18|87561||1kx|wzc||1
+Ferienwohnung Hotel Mohren|h|||Marktplatz 5|87561||1lr|x0w||1
+Freibergseeblick|pe|||Freibergsee 3|87561|||||1
+Fuggerhof|h|||Speichackerstraße 2|87561||1kd|wz2|o
+Gasthaus Seeblick|mh|||Freibergsee 3|87561||1f4|wy3|o
+Geldernhaus Hotel garni|h|||Lorettostraße 16|87561||1kh|x0v||1
+Grafenhof Ferienwohnung|mh||||||f17|fuc|o
+Gruben|h||||87561||1gb|x4z|o
+Grüntenblick|mh||||||1m5|x1j|o
+Gästehaus Alpensonne|mh||||||1lw|x23|o
+Gästehaus Birgit|mh|||Wiesackerstraße 2|87561||1mg|wy6|o
+Gästehaus Brigitte|mh|||Wannackerstraße 4|87561||1kf|x06|o
+Gästehaus Buchenberg|mh|||Lorettostraße 6|87561||1l0|x13|o
+Gästehaus Fricker|mh|||Am Egg 9|87561||1zs|x4r|o
+Gästehaus Gessler|mh|||Am Egg 13|87561||1zs|x4x|o
+Gästehaus Hahnenköpfle|h||||||1m0|wyk|o
+Gästehaus Kapeller|mh||||||1lu|x23|o
+Gästehaus Rupper|mh||||||1mv|x21|o
+Gästehaus Silesia|mh|||Brunnackerweg 3|87561||1m0|wxu|o
+Gästehaus Thea|mh|||Prinzenstraße 11|87561||1kh|x0f|o
+Gästehaus Übelhör|mh||||||1mh|wz3|o
+Gästhaus Sinz|mh||||||1m7|wz1|o
+Haus Alexine|mh||||||1mq|wxz|o
+Haus Bergvagabund|mh|||33|87561||1ku|wqa|o
+Haus Bollwein|mh|||1 a|87561||1nb|wv0|o
+Haus Drachenfels|mh|||Spielhahnstraße 5|87561||1ll|wyl|o
+Haus Fichtel|mh|||Clemens-Wenzeslaus-Straße 1|87561||1l6|wz0|o
+Haus Margarethe|mh||||||1m0|wyn|o
+Haus Remonte|mh||||||1mm|wy2|o
+Haus Romana|mh||||||1m4|wyu|o
+Haus Scheurer|mh||||||1m0|x1o|o
+Haus Starlet|mh||||||1nb|x05|o
+Hotel Adler|h|||Fuggerstraße 1|87561||1ls|wzp||1
+Hotel Alpenruhe|h|||Lorettostraße 19|87561||1jw|x0z||1
+Hotel Barbara|h||||||lov|18ut|o
+Hotel Berghof am Paradies|h||||||2ok|uul|o
+Hotel Bergruh|h|||Im Ebnat 2|87561|||||1
+Hotel Exquisit|h|||Lorettostraße 20|87561||1k5|x0p||1
+Hotel Filser|h|||Freibergstraße 15|87561||1la|wyq||1
+Hotel Franks|h|5||Sachsenweg 11|87561||1ko|x0o||1
+Hotel Fuggerhof Oberstdorf|h|||Speichackerstraße 2|87561|||||1
+Hotel Garni Bergland|h|||Oberstdorfer Straße 10|87561||1sv|x2z|o
+Hotel Garni Steinacker|h||||||1mr|wya|o
+Hotel Hahnenköpfle|h|||Finkenstraße 11|87561|||||1
+Hotel Kühberg|h|||Oytalstraße 2|87561|||||1
+Hotel Liberia|h|||Alpenrosenstraße 3|87561|||||1
+Hotel Menning|h|||Öschlesweg 18|87561|||||1
+Hotel Mohren|h|4||Marktplatz 6|87561||1lq|x0g||1
+Hotel Müggelturm|h|||Waltenbergerstraße 6|87561||1mh|x24|o
+Hotel Naturhof Stillachtal|h|||Faistenoy 1|87561|||||1
+Hotel Oberstdorf|h|4||Reute 20|87561|||||1
+Hotel Tannhof|h|||Stillachstraße 12|87561|||||1
+Hotel Traube|h|4||Hauptstraße 6|87561||1m2|x08||1
+Hotel Trettach|h|||Oststraße 42|87561||1kt|x28||1
+Hotel Viktoria|h|||Riedweg 5|87561||1ss|x31||1
+Hotel Weinklause|h|||Prinzenstraße 10|87561||1ks|x0a||1
+Hotel garni Bergidyll|h|||Freibergstraße 17|87561||1l5|wyh||1
+Hotel garni Engel|h|||Trettachstraße 4|87561|||||1
+Hotel garni Gerberhof|h|3||Zweistapfenweg 7|87561|||||1
+Hotel garni Hubert|h|||Lorettostraße 21|87561|||||1
+Hotel garni Kappeler-Haus|h|||Am Seeler 2|87561||1ky|x0s||1
+Hotel garni Liberia|h|||Alpenrosenstraße 3|87561|||||1
+Hotel garni Regina|h|||Metzgerstraße 7|87561|||||1
+Hotel garni Rubihaus|h|||Gartenstraße 1|87561||1lv|x1f||1
+Hotel garni Schellenberg|h|||Schellenbergerstraße 2|87561||1n0|x04||1
+Hotel garni Tannhof|h|||Stillachstraße 12|87561|||||1
+Hotelapartments Alphorn|ap||||||1p1|wq5|o
+Hölting|mh|||Lorettostraße 23|87561||1jm|x0x|o
+Jugendherberge Oberstdorf|ah|||Kornau 8|87561|||||1
+Jugendherberge Oberstdorf-Kornau|ah|||8|87561||1lh|ws0|o
+Knapp-Hof|mh||||||j0c|lp5|o
+Kreuzeck|mh|||Nebelhornstraße 63|87561||1l1|x29|o
+Kurhotel Pyramide|h|4|||||lgf|1dk0|o
+Kurparkhotel Oberstdorf|h|||Prinzenstraße 1|87561||1l9|x0c|o
+Löwen & Strauss|h||||||1lw|x0f|o
+MONDI-HOLIDAY HOTEL Oberstaufen|h|4|||||2oi|uz6|o
+Maxheim|mh|||Bachstraße 2|87561||1ls|x0x|o
+Mountain Hostel|ah|||3|87561||14y|x7s|o
+Mountain Hostel Spielmannsau|ah|||Spielmannsau 3|87561|||||1
+Mühlengrund|mh||||||f0x|fxu|o
+Naturfreundehaus Freibergsee|ah|||Höllwiesenweg 2|87561||1gr|wts|o
+Naturhotel Waldesruhe|h|||Alte Walserstraße 20|87561||1l6|wuz|o
+Naturhotel Waldesruhe Oberstdorf|x|||Alte Walserstraße 20|87561|||||1
+Nebelhornblick|h|||49|87561||1kf|wq9|o
+Oberstdorf Hostel|ah|||Mühlbachstraße 12|87561|||||1
+Panorama Hotel|h||||||2ov|uxk|o
+Pension Berghof|h|||Falkenstraße 16|87561||1pf|wok|o
+Pension Christel|mh||||||1n1|x1q|o
+Pension Lederle|pe|||Oberstdorfer Straße 17|87561|||||1
+Pension Vogler|h|||Im Winkel 10|87561||1nv|wps|o
+Pizzeria Ristorante Hotel Sonne|h||||||593|dd3|o
+Ringhotel Nebelhornblick|x|||Kornau 49|87561|||||1
+Ron’s Guest House|mh|||Ludwigstraße 5|87561||1l7|x0t|o
+Rosenblüh|mh|||Nebelhornstraße 35b|87561||1lo|x1n|o
+SCHÜLE'S Hotel & Spa|h|||Ludwigstraße 37-41a|87561|||||1
+Schoene Aussicht|mh||||||olq|1e5a|o
+Sonnwink'l|mh|||Kirschbaumweg 9|||2zz|14zl|o
+Sporthotel Menning|h|||Öschlesweg 18|87561||1k8|x1c|o
+Stillachtal|h|3|||||16t|wwu|o
+elements Hotel Oberstdorf|h|||Christlessee 3|87561||19j|x6l|o
+stuub|h||||||597|dcr|o
+Ferienwohnungen am Schlossberg|ap||11|Schloßstraße 32|||2pp|uzm|mo
+Haus Söllerblick|ap|3|5||||1m9|x1g|mo
+Ferienhaus Iris|ch||4|Rothenfelser Straße 1|87561||1nj|wzy|mo
+Ferienwohnung Bodenseewelle|ap||4||||3no|qx4|mo
+Ferienwohnung Traumzeit|ap||2|Trettachstraße 9|87561||1mg|x10|mo
+A & F Haus Eltrich|x|||Walserstraße 4|87561||||m|1
+A & F Haus Eltrich|x|||Walserstraße 4|87561||||m|1
+A & F Haus Hanni|x|||Förderreutherstraße 5|87561||||m|1
+A & F Sonniges 4-Jahreszeiten|x|||Förderreutherstraße 3|87561||||m|1
+A1|ch||||||iy4|llv|mo
+A10|ch||||||iy4|lmj|mo
+A11|ch||||||iy4|lms|mo
+A12|ch||||||iy3|lmt|mo
+A2|ch||||||iy3|llw|mo
+A3|ch||||||iy3|lly|mo
+A4|ch||||||iy3|lm0|mo
+A5|ch||||||iy4|lm2|mo
+A6|ch||||||iy4|lmc|mo
+A7|ch||||||iy3|lme|mo
+A8|ch||||||iy3|lmg|mo
+A9|ch||||||iy3|lmh|mo
+AHORN Ferienhaus|x|||Grundmannstraße 1|87561||||m|1
+ALPENHAUS Chalet|x|||Am Dummelsmoos 39 a|87561||||m|1
+ALPENHAUS Oberstdorf|x|||Am Dummelsmoos 39|87561||||m|1
+Abler Elisabeth|x|||Obere Stillachstraße 7 a|87561||||m|1
+Adler-Landhaus Birgsau|x|||Birgsau 8|87561||||m|1
+Adlerhorst|x|||Fuggerstraße 1 a|87561||||m|1
+Adlernest|x|||Schützenstraße 3|87561||147q|1mgf|m|1
+Adula Klinik|x|||In der Leite 6|87561||||m|1
+Albrecht|ap|||Mühlenstraße 14|87561||213|x4d|mo
+Albrecht Christine|x|||Buchenhainweg 9|87561||||m|1
+Alfred Albrecht|x|||Der Winkelweg 1|87561||||m|1
+Allgäu Haus|ap|||Weststraße 7 / 9;7-9|87561||1lt|wzy|mo
+Allgäu Sonne|x|||Im Weidach 18|87561||2ph|uys|m|1
+Allgäuer Bergbad|x|||Jauchen 17|87561||||m|1
+AllgäuerUrlaubsParadies|x|||An der Walserbrücke 4|87561||||m|1
+Allgäuhaus Benne|x|||Weststraße 7-9|87561||||m|1
+Allgäuhaus Brehler|x|||Weststraße 7-9|87561||||m|1
+Allgäuhaus C. Benne|x|||Weststraße 7-9|87561||||m|1
+Allgäuhaus Glaser|x|||Weststraße 7-9|87561||||m|1
+Allgäuhaus Harasiuk Schulz|x|||Weststraße 7-9|87561||||m|1
+Allgäuhaus Hassenpflug|x|||Weststraße 7-9|87561||||m|1
+Allgäuhaus Hieber|x|||Weststraße 7-9|87561||||m|1
+Allgäuhaus Hillgruber|x|||Weststraße 7-9|87561||||m|1
+Allgäuhaus M. Simbeck|x|||Weststraße 7-9|87561||||m|1
+Allgäuhaus Paulus|x|||Weststraße 7-9|87561||||m|1
+Allgäuhaus S. Blattner|x|||Weststraße 7-9|87561||||m|1
+Allgäuhaus Schmid|x|||Weststraße 7-9|87561||||m|1
+Allgäuhaus Schweizer|x|||Weststraße 7-9|87561||||m|1
+Allgäuhaus Weigele|x|||Weststraße 7-9|87561||||m|1
+Allgäuhaus Winkel|x|||Weststraße 7-9|87561||||m|1
+Almenhof Ferienwohnungen|x|||Oberstdorfer Straße 18|87561||||m|1
+Almenhöfle Ferienwohnungen|x|||Kapellenweg 2|87561||||m|1
+Almfried|x|||Sonnenstraße 14|87561||1lj|x04|m|1
+Alp-Hof Tauscher S.|x|||Reute 17|87561||||m|1
+AlpStern Oberstdorf|x|||Wurzergasse 8|87561||||m|1
+AlpSuites Oberstdorf|x|||Sonthofener Straße 9|87561||||m|1
+Alpchalet Oberstdorf|x|||Gartenstraße 26|87561||||m|1
+Alpe Dornach|x|||Sesselweg 16|87561||||m|1
+Alpe Huberlesschwand|x|||Huberlesschwand 1|87561||1eg|wtd|m|1
+Alpe Oberstdorf|x|||Kornau-Wanne 10|87561||1ja|wrh|m|1
+Alpenblick|x|||Oberstdorfer Straße 26|87561||||m|1
+Alpenchalet Hüttenzauber|x|||Clemens-Wenzeslaus-Straße 6|87561||||m|1
+Alpenhof Apartments|x|||Fellhornstraße 26|87561||1le|wxw|m|1
+Alpenhäusl|x|||Am Faltenbach 5|87561||2zx|14zp|m|1
+Alpenhütte Oberstdorf|x|||Hermann-von-Barth-Straße 5|87561||||m|1
+Alpenkönig Whg. Dorner|x|||Öschlesweg 7 b|87561||||m|1
+Alpenkönig Whg. Moskopp|x|||Öschlesweg 7 b|87561||||m|1
+Alpenkönig Whg. Weingärtner|x|||Öschlesweg 7 b|87561||||m|1
+Alpenland|x|||Im Haslach 5|87561||||m|1
+Alpenlodge|x|||Obere Stillachstraße 6|87561||||m|1
+Alpennest|x|||Obere Stillachstraße 1a|87561||||m|1
+Alpentraum Oberstdorf|x|||Im Haslach 15|87561||||m|1
+Alpenzauber|x|||Walserstraße 7|87561||1mb|wzv|m|1
+Alpgau Ferienwohnungen|x|||Alpgaustraße 9|87561||||m|1
+Alpglück|ap|||Weststraße 39|87561||1m3|wy7|mo
+Alpglück Ferienwohnungen|x|||Weststraße 39|87561||||m|1
+Alphons Matthies|x|||Am Dummelsmoos 3|87561||||m|1
+Alphorn, Bayer|x|||Lochbachstraße 4|87561||||m|1
+Alphorn, Hamann|x|||Lochbachstraße 4 a|87561||||m|1
+Alphorn, Lemmen u. Brettmann|x|||Lochbachstraße 4 a|87561||||m|1
+Alpin Lifestyle Lodges|x|||Am Burgbichl 9|87561||||m|1
+Alpin Supreme|x|||Schellenbergerstraße 20|87561||||m|1
+Alpine Chalet Haus Sonnenbichl|x|||Stillachstraße 2|87561||||m|1
+Alpvilla Bietsch|x|||Sonnenkopfweg 6|87561||||m|1
+Alpwelt|x|||Fuggerstraße 14|87561||1ld|wz3|m|1
+Alte Glaserei Ferienhaus|x|||Oststraße 3|87561||||m|1
+Am Buchenhain|x|||Buchenhainweg 17|87561||||m|1
+Am Dorfplatz|x|||Oberstdorfer Straße 13|87561||||m|1
+Am Fuggerpark Eckert-Turley|x|||Fuggerstraße 19|87561||||m|1
+Am Fuggerpark Rust|x|||Fuggerstraße 19|87561||||m|1
+Am Gartenweg|x|||Gartenstraße 22|87561||||m|1
+Am Kohlplätzle Borkes|x|||Nebelhornstraße 49 a|87561||||m|1
+Am Kohlplätzle Jursitzky|x|||Nebelhornstraße 49|87561||||m|1
+Am Kohlplätzle Posse|x|||Nebelhornstraße 49 a|87561||||m|1
+Am Kohlplätzle Röder|x|||Nebelhornstraße 49 a|87561||||m|1
+Am Kohlplätzle S. Blattner|x|||Nebelhornstraße 49|87561||||m|1
+Am Kohlplätzle, Henke|x|||Nebelhornstraße 49 a|87561||||m|1
+Am Kohlplätzle, Vollhardt|x|||Nebelhornstraße 49|87561||||m|1
+Am Krappberg|x|||Dienersberger Weg 5a|87561||||m|1
+Am Mühlbach Charles|x|||Mühlenstraße 9|87561||||m|1
+Am Mühlbach Eacrett|x|||Mühlenstraße 9|87561||||m|1
+Am Mühlbach Nuding|x|||Mühlenstraße 9|87561||||m|1
+Am Mühlbach Stöckmann|x|||Mühlenstraße 9|87561||||m|1
+Am Mühlbach Weber|x|||Mühlenstraße 9|87561||||m|1
+Am Mühlenweg|x|||Lorettostraße 7|87561||||m|1
+Am Rosacker|x|||Kornau 33 a|87561||||m|1
+Am Roßbichlbach|ap|||Am Dummelsmoos 15|87561||1nf|x3h|mo
+Am Sachsenweg, Strumm|x|||Sachsenweg 3|87561||||m|1
+Amselhaus|x|||Burmentengässle 7|87561||1lo|wy9|m|1
+An der Schanze|x|||Am Faltenbach 17|87561||||m|1
+An der Stillach|x|||Stillachstraße 1|87561||||m|1
+Anatsstein|x|||Anatswald 4|87561||142|wx0|m|1
+Andi Bauer - Landhaus Bauer|x|||Sonthofener Straße 7 a|87561||||m|1
+Andreashof|x|||Kirchbichl 2|87561||3fo|u6m|m|1
+Apartment Alpenwiese|x|||Enzenspergerweg 5 b|87561||||m|1
+Appartementhaus Nebelhorn Andersen|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Boland|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Degen|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Eckert-Röhl|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Eggensberger|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Eller|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Fischer|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Grundler|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Helwerth|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Hentschel-Aust|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Krüger|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Liese|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Maunoury|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Nobis|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Overhoff|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Posse|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Reich|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Russ/Schäfer|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Sandmann|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Scholz|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Schwab/Schulz|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Schwarzer|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Seiberth|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Sirey|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Steinbach|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Stoltze|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Straubová|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Tepferdt-Miccio|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Triska|x|||Nebelhornstraße 44|87561||||m|1
+Appartementhaus Nebelhorn Volkmer|x|||Nebelhornstraße 44|87561||||m|1
+Appartmenthaus Nebelhorn, Scherf|x|||Nebelhornstraße 44|87561||||m|1
+Auberge de jeunesse (nom non renseigné)|ah||||||1kk|wpv|mo
+Auf der Flachsröste|x|||An der Flachsröste 10|87561||1lq|x3q|m|1
+Auszeit|x|||Sigismundstraße 4|87561||||m|1
+Auszeit im Dorf|ap|||Sigismundstraße 4|87561||1lb|wz2|mo
+Auszeit im Grünen|ap|||Lorettostraße 32a|87561||1jm|x0n|mo
+B1|ch||||||iy5|lly|mo
+B10|ch||||||iy5|lmk|mo
+B11|ch||||||iy5|lmm|mo
+B12|ch||||||iy4|lmo|mo
+B13|ch||||||iy4|lmq|mo
+B2|ch||||||iy4|lm0|mo
+B3|ch||||||iy5|lm4|mo
+B4|ch||||||iy4|lm6|mo
+B5|ch||||||iy4|lm8|mo
+B6|ch||||||iy5|lma|mo
+B7|ch||||||iy5|lmd|mo
+B8|ch||||||iy5|lmf|mo
+B9|ch||||||iy5|lmh|mo
+Bachtelhaus|x|||Breitachstraße 17|87561||1np|wsr|m|1
+Baldauf Ulrike|x|||Am Dummelsmoos 11|87561||||m|1
+Baldauf´s Alpchalet|x|||Kornau 21|87561||||m|1
+Bartl Heidi|x|||Schellenbergerstraße 8|87561||||m|1
+Bechteler Michael|x|||Bachstraße 18|87561||||m|1
+Beim Hiesinger|x|||Weststraße 22|87561||||m|1
+Beim Seffar|x|||Reichenbach 22|87561||||m|1
+Beim Wildar|x|||Poststraße 21|87561||||m|1
+Beim Wolfganger|x|||Windgasse 4|87561||||m|1
+Bergbauernhof Petrar|ap|||Anatswald 5|87561||14h|wxc|mo
+Bergbauernhof Serafin|x|||Anatswald 2|87561||154|wwx|m|1
+Bergblick|ap||||||1l4|wyk|mo
+Bergesgrün|x|||Kratzerstraße 6 a|87561||||m|1
+Bergesgrün, Karst|x|||Kratzerstraße 6 a|87561||||m|1
+Berggasthof-Ferienwohnungen Riefenkopf|x|||Dietersberg 8|87561||||m|1
+Berghaus Weber|x|||Im Ebnat 7|87561||||m|1
+Berghaus am Söller|x|||Kornau-Wanne 21|87561||1e8|wq4|m|1
+Berghof Hansbauer|x|||Kornau 13 a|87561||||m|1
+Berghof Kiechle|x|||Bichlweg 20|87561||||m|1
+Berghof Kornau|x|||Kornau 47|87561||||m|1
+Berghof Rietzler|x|||Falkenstraße 16|87561||||m|1
+Berghof Schönblick|ch||||||2ok|utp|mo
+Bergkranz Holzenberger|x|||Wannackerstraße 8|87561||||m|1
+Bergkranz, Bergner|x|||Wannackerstraße 8|87561||||m|1
+Bergkranz, Bopp|x|||Wannackerstraße 8|87561||||m|1
+Bergkranz, Cicala|x|||Wannackerstraße 6|87561||||m|1
+Bergkranz, J. Albertz|x|||Wannackerstraße 8|87561||||m|1
+Bergkranz, Knechtel|x|||Wannackerstraße 8|87561||||m|1
+Bergkranz, Knetsch|x|||Wannackerstraße 6|87561||||m|1
+Bergkranz, Knothe|x|||Wannackerstraße 8|87561||||m|1
+Bergkranz, Kolb|x|||Wannackerstraße 6|87561||||m|1
+Bergkranz, Lorenz|x|||Wannackerstraße 6|87561||||m|1
+Bergkranz, Pfaundler|x|||Wannackerstraße 8|87561||||m|1
+Bergkranz, Trautmann|x|||Wannackerstraße 6|87561||||m|1
+Bergkranz, Wappenschmidt|x|||Wannackerstraße 6|87561||||m|1
+Bergkranz, Wilde|x|||Wannackerstraße 6|87561||||m|1
+Bergkranz, Wolff|x|||Wannackerstraße 8|87561||||m|1
+Bergkristall|x|||Höllwiesenweg 1|87561||2nz|uvw|m|1
+Bergliebe|x|||Am Otterrohr 17|87561||1n5|wyo|m|1
+Bergverliebt|x|||Reichenbach 38|87561||||m|1
+Bergzeit Ferienwohnungen|x|||Baumannstraße 39|87561||||m|1
+Besler Erika|x|||Buchenhainweg 7|87561||||m|1
+Bestle Konrad|x|||Fellhornstraße 2|87561||||m|1
+Bichl 4 - Ferienwohnung|x|||Bichlweg 4|87561||||m|1
+Birgsau|x|||Birgsau 9|87561||||m|1
+Bizzi|x|||Wiesackerstraße 2|87561||||m|1
+Blattnerhaus|x|||Oststraße 37|87561||||m|1
+Britta's Ferienwohnungen|x|||Obere Stillachstraße 6|87561||1ms|ww2|m|1
+Brutscher Alwine|x|||Zollstraße 2|87561||||m|1
+Buhl's Häusle|x|||Schellenbergerstraße 3|87561||1n6|x06|m|1
+Buhl's Hüs|x|||Am Dummelsmoos 32|87561||||m|1
+Burkart|ch|||11a|||1j4|wrt|mo
+Burlefinger Joachim|x|||Reichenbach 50|87561||||m|1
+Busert Sascha u. Kerstin|x|||Walserstraße 5|87561||||m|1
+Busies Petra|x|||Baumannstraße 31|87561||||m|1
+Campingplatz Oberstdorf|cp|||Rubinger Straße 16|87561||||m|1
+Casa Claudia|x|||Klammstraße 17|87561||o2o|71u|m|1
+Casa Emilio|x|||An der Walserbrücke 3|87561||||m|1
+Casatina|x|||Nebelhornstraße 31|87561||||m|1
+Chalet (nom non renseigné)|ch||||||1kx|wyd|mo
+Chalet (nom non renseigné)|ch|||35 a|87561||1ku|wq4|mo
+Chalet (nom non renseigné)|ch||||||1m0|wy6|mo
+Chalet Alpenlicht|x|||Reute 26|87561||||m|1
+Chalet Alpin|x|||Im Steinach 17|87561||||m|1
+Chalet Gipfelstürmer|x|||Grundmannstraße 8|87561||||m|1
+Chalet Gretl|x|||Alpgaustraße 30 a|87561||||m|1
+Chalet Nordic|x|||Anton-Henkel-Straße 8|87561||||m|1
+Chalet am Frohmarkt|x|||Frohmarkt 2|87561||1lf|x0z|m|1
+Chalets Alpglück|x|||Weststraße 39|87561||||m|1
+Christlessee|ap|||Christlessee 1|87561||1a9|x6o|mo
+Christliches Freizeitheim - Gästeh. Krebs|x|||Am Faltenbach 28|87561||||m|1
+Cilli|ap||||||1kj|x20|mo
+CuraMed Privatklinik Stillachhaus|x|||Alte Walserstraße 15|87561||||m|1
+Das Ferienhaus Oberstdorf|x|||Gerberstraße 10 d|87561||||m|1
+Das Stillach|x|||Stillachstraße 4 a|87561||1mk|ww5|m|1
+Das Stillach|x|||Stillachstraße 4 a|87561||1mk|ww5|m|1
+Das Stillach|x|||Stillachstraße 4 a|87561||1mk|ww5|m|1
+Das Stillach, Schmitz|x|||Stillachstraße 4 a|87561||||m|1
+Das kleine Landhaus|x|||Rohrmooser Straße 8|87561||||m|1
+Der Landhof Menning|ch|||Birgsauer Straße 8|87561||1hq|x11|mo
+Dorf Suites|x|||Ludwigstraße 26|87561||1kt|wyt|m|1
+Dorfhütte|x|||Sigismundstraße 3|87561||||m|1
+Dressel Erich|x|||Wannackerstraße 4 b|87561||||m|1
+Edelraute - A. Sollacher|x|||Lorettostraße 34|87561||||m|1
+Edelraute - Erbengemeinschaft & Martin Rees|x|||Lorettostraße 34 a|87561||||m|1
+Edelraute - Erbengemeinschaft Rees|x|||Lorettostraße 34 a|87561||||m|1
+Edelraute-Bronnenmayer|x|||Lorettostraße 34 a|87561||||m|1
+Edelraute-Sollacher C.|x|||Lorettostraße 34|87561||||m|1
+Edelraute-Sollacher M.|x|||Lorettostraße 34|87561||||m|1
+Edelweiss/M.Ramspott|x|||Kornau 9|87561||||m|1
+Eva Pinter|x|||Seilergasse 16|87561||||m|1
+FS Angela Simnacher|x|||Obere Bahnhofstraße 6 a|87561||||m|1
+FW - Am Mühlacker|x|||Am Mühlacker 6|87561||||m|1
+FW F. und P. Ogger|x|||Weststraße 15|87561||||m|1
+FW Margaritenklause|x|||Alter Steinachweg 1|87561||||m|1
+Falkenberg Reifenberg|x|||Dorfstraße 5|87561||||m|1
+Falkenhof|x|||Falkenstraße 5|87561||||m|1
+Faltenbach Ferienwohnungen|x|||Am Faltenbach 7|87561||1kx|x3c|m|1
+Familie Ronecker|x|||Seilergasse 9|87561||||m|1
+Fauser Matthias|x|||Luitpoldstraße 11|87561||||m|1
+FeWo B. Schmid|ap||||||1lt|x0b|mo
+Fehr's-Fewo|x|||Rettenberger Straße 37|87561||||m|1
+Fellhorn Ferienwohnungen|x|||Fellhornstraße 32|87561||||m|1
+Fellhornhaus|x|||Seilergasse 4|87561||||m|1
+Ferienappartement Carmen|x|||Freibergstraße 22|87561||1lb|wyk|m|1
+Ferienappartement Titzler|x|||Reithallenweg 8|87561||||m|1
+Ferienhaus "Auf der Heide"|ch||||||r4h|11ep|mo
+Ferienhaus Anger|x|||Faistenoy 2|87561||||m|1
+Ferienhaus Angermeier|x|||Rettenberger Straße 35 b|87561||||m|1
+Ferienhaus Arkadia|x|||Aurikelstraße 11|87561||||m|1
+Ferienhaus Arnika|x|||Plattenbichlstraße 2 a|87561||||m|1
+Ferienhaus Berchtold|x|||Im Weidach 7|87561||||m|1
+Ferienhaus Birkenweg|x|||Birkenweg 7|87561||||m|1
+Ferienhaus Fliegenpilz|x|||Prinzenstraße 30|87561||ogi|61k|m|1
+Ferienhaus Geiger|x|||Im Haslach 9|87561||||m|1
+Ferienhaus Gerberstraße|x|||Gerberstraße 2 b|87561||||m|1
+Ferienhaus Gretl|x|||Alpgaustraße 30 a|87561||||m|1
+Ferienhaus Im Winkl|x|||Reichenbach 18 b|87561||1vq|x4l|m|1
+Ferienhaus Jehle|ch||||||3nj|qxc|mo
+Ferienhaus Jost|x|||Ludwigstraße 45|87561||||m|1
+Ferienhaus Küpper|ap||||||570|da0|mo
+Ferienhaus Marie in den Bergen|x|||Alpenrosenstraße 2 a|87561||||m|1
+Ferienhaus Marina|x|||Am Sachsenweg 8|87561||||m|1
+Ferienhaus Matthias Große|x|||Jauchen 8 a|87561||||m|1
+Ferienhaus Mcelroy|x|||Weberstraße 6|87561||||m|1
+Ferienhaus Metzger|x|||Oststraße 50|87561||||m|1
+Ferienhaus Milka, Höner|x|||Am Burgbichl 33|87561||||m|1
+Ferienhaus Nobis-Häusle|ch|||Oytalstaße 8|87561||1jc|x3m|mo
+Ferienhaus Reiser|x|||Kornau 34 a|87561||||m|1
+Ferienhaus Röbiger|ch||||||ok2|1e2u|mo
+Ferienhaus Rössel|x|||Jauchen 12 a|87561||||m|1
+Ferienhaus Seelig|x|||Anton-Henkel-Straße 14|87561||||m|1
+Ferienhaus Sehrwind|x|||Oststraße 32|87561||||m|1
+Ferienhaus Thannheimer|ap|||45 a|87561||1ko|wpn|mo
+Ferienhaus Trettach|x|||Maximilianstraße 2|87561||||m|1
+Ferienhaus Viktoria|x|||Jauchen 2|87561||||m|1
+Ferienhaus Weinklause|x|||Alpenrosenstraße 2 b|87561||||m|1
+Ferienhaus Zeller|x|||Riedweg 9|87561||||m|1
+Ferienhaus Zobel|x|||Ehrenbergerstraße 14a|87561||||m|1
+Ferienhaus alpin-vital|x|||Reichenbach 24 a|87561||||m|1
+Ferienhaus am Dorfbrunnen|x|||Rubihornstraße 10|87561||||m|1
+Ferienhaus am Faltenbach|x|||Am Faltenbach 30|87561||||m|1
+Ferienhaus zum Illerursprung|x|||Rubinger Straße 7 c|87561||||m|1
+Ferienhof Schratt|x|||Am Talacker 1|87561||||m|1
+Ferienhof Titscher|x|||Gruben 2|87561||||m|1
+Ferienhütte Nobis-Häusle Junior|ch|||Oytalstraße 8|87561||1jc|x3l|mo
+Ferienwhg Schwegler/Villa ......|x|||Nebelhornstraße 36|87561||||m|1
+Ferienwhg. Illerhaus|x|||Trettachstraße 5|87561||||m|1
+Ferienwohnung "Im Süßtrunk"|ap||||||58f|ddu|mo
+Ferienwohnung "Weiherweg"|ap||||||58i|ddv|mo
+Ferienwohnung A. Bandey|x|||Förderreutherstraße 15|87561||||m|1
+Ferienwohnung A. Baumann|x|||Alpgaustraße 3|87561||||m|1
+Ferienwohnung A. Kölbel|x|||Maximilianstraße 8|87561||||m|1
+Ferienwohnung A. Veit|x|||Sonnenstraße 8 a|87561||||m|1
+Ferienwohnung Ahrens|x|||Hammerspitzweg 5|87561||1f58|p50|m|1
+Ferienwohnung Alfred Albrecht|x|||Der Winkelweg 1 a|87561||||m|1
+Ferienwohnung Alpenrose|x|||Sonnenkopfweg 11|87561||||m|1
+Ferienwohnung Altamirano|x|||Weststraße 17|87561||||m|1
+Ferienwohnung Am Rebberg|ap||||||56a|d8m|mo
+Ferienwohnung Amann|x|||Maximilianstraße 1|87561||||m|1
+Ferienwohnung Amann|x|||Weststraße 31|87561||||m|1
+Ferienwohnung Andrea Schmid|x|||Rubihornstraße 32|87561||||m|1
+Ferienwohnung Angele|x|||Baumannstraße 41|87561||||m|1
+Ferienwohnung Anger|x|||Lindenstraße 3|87561||||m|1
+Ferienwohnung Angermeier|x|||Rettenberger Straße 39|87561||||m|1
+Ferienwohnung Angermeyer|x|||Am Bannholz 26 a|87561||||m|1
+Ferienwohnung Anna|ap||||||592|dd7|mo
+Ferienwohnung Arenz|x|||Freibergstraße 1|87561||||m|1
+Ferienwohnung B. Huber|x|||Förderreutherstraße 12|87561||410|q9t|m|1
+Ferienwohnung Bacco|x|||Luitpoldstraße 11|87561||||m|1
+Ferienwohnung Bakker|x|||Schmittegasse 5|87561||||m|1
+Ferienwohnung Baldauf|x|||Weststraße 51|87561||||m|1
+Ferienwohnung Bartels|x|||Speichackerstraße 9|87561||||m|1
+Ferienwohnung Basten|x|||Trettachstraße 29|87561||ud6|1yk|m|1
+Ferienwohnung Bauer|x|||Lerchenstraße 12|87561||||m|1
+Ferienwohnung Bauer|x|||Oberstdorfer Straße 21|87561||||m|1
+Ferienwohnung Baukmeier|x|||Frohmarkt 10|87561||||m|1
+Ferienwohnung Baumann|x|||In der Leite 11|87561||||m|1
+Ferienwohnung Bayer|x|||Kornau 35 a|87561||lhv|1diy|m|1
+Ferienwohnung Beck|x|||Obere Bahnhofstraße 6|87561||||m|1
+Ferienwohnung Becke|x|||Stillachstraße 5|87561||||m|1
+Ferienwohnung Benkert|x|||Öschlesweg 12|87561||||m|1
+Ferienwohnung Benne|x|||Promenadestraße 2|87561||||m|1
+Ferienwohnung Berenbrinker|x|||Bienengasse 1|87561||||m|1
+Ferienwohnung Berenbrinker-Pollmeier|x|||Bienengasse 1|87561||||m|1
+Ferienwohnung Bergglanz|x|||Baumannstraße 21|87561||||m|1
+Ferienwohnung Berkmann|x|||Holzerstraße 24|87561||||m|1
+Ferienwohnung Bernhardt u. Steinberg|x|||Wiesackerstraße 7|87561||||m|1
+Ferienwohnung Beuing|x|||Reute 26|87561||||m|1
+Ferienwohnung Bickel Martin|x|||Reichenbach 12|87561||||m|1
+Ferienwohnung Biel-Hahn|x|||Edelweißstraße 7|87561||||m|1
+Ferienwohnung Binder|x|||Reiserstraße 7|87561||fpg|146l|m|1
+Ferienwohnung Birk|x|||Unterer Winkelweg 2|87561||||m|1
+Ferienwohnung Blank|x|||Jauchen 11|87561||||m|1
+Ferienwohnung Blumör|x|||Alpgaustraße 3|87561||||m|1
+Ferienwohnung Bockwoldt|x|||Schmittegasse 5|87561||||m|1
+Ferienwohnung Bohnau|x|||Weststraße 17|87561||||m|1
+Ferienwohnung Bolay|x|||Plattenbichlstraße 54|87561||||m|1
+Ferienwohnung Borkes|x|||Obere Bahnhofstraße 7|87561||||m|1
+Ferienwohnung Boxler|x|||Lorettostraße 29|87561||||m|1
+Ferienwohnung Brandenburger|x|||Reithallenweg 8|87561||||m|1
+Ferienwohnung Braxmair|x|||Falkenstraße 19 a|87561||||m|1
+Ferienwohnung Brecker|x|||Trettachstraße 9|87561||||m|1
+Ferienwohnung Breitkopf|x|||Öschlesweg 12|87561||||m|1
+Ferienwohnung Brey|x|||Im Ebnat 6|87561||||m|1
+Ferienwohnung Brill|x|||Freibergstraße 1|87561||||m|1
+Ferienwohnung Brodbeck|x|||Bachstraße 5|87561||||m|1
+Ferienwohnung Brosius|x|||Nebelhornstraße 39|87561||||m|1
+Ferienwohnung Brähler|x|||Wittelsbacherstraße 6|87561||||m|1
+Ferienwohnung Brückner|x|||Reithallenweg 10|87561||||m|1
+Ferienwohnung Buchert|x|||Schmittegasse 3 a|87561||||m|1
+Ferienwohnung Burghardt|x|||Schellenbergerstraße 12|87561||||m|1
+Ferienwohnung Burkart|x|||Kornau-Wanne 11 a|87561||||m|1
+Ferienwohnung Burkhardt|x|||Jauchen 11|87561||||m|1
+Ferienwohnung Busies|x|||Baumannstraße 31|87561||||m|1
+Ferienwohnung Bärenbad|ap||||||56n|d9c|mo
+Ferienwohnung Böhmig|x|||Öschlesweg 14|87561||||m|1
+Ferienwohnung C. Broghammer|x|||Obere Bahnhofstraße 6 a|87561||||m|1
+Ferienwohnung C. Klatt|x|||Naglergasse 6|87561||||m|1
+Ferienwohnung C. Riedel|x|||Bachstraße 5|87561||||m|1
+Ferienwohnung C. Wörz|x|||Sigismundstraße 6|87561||||m|1
+Ferienwohnung C. u. I. Haenisch|x|||Maximilianstraße 8|87561||||m|1
+Ferienwohnung Catta-Kurzweil|x|||Alpgaustraße 3|87561||||m|1
+Ferienwohnung Celebi|x|||In der Leite 11|87561||||m|1
+Ferienwohnung Chevailler|x|||Poststraße 26|87561||||m|1
+Ferienwohnung Christian Killer|x|||Zollstraße 5|87561||||m|1
+Ferienwohnung Claus Schenk|x|||Bahnhofstraße 2|87561||||m|1
+Ferienwohnung Cord|x|||Frohmarkt 10|87561||||m|1
+Ferienwohnung Creutz|x|||Baumannstraße 1|87561||||m|1
+Ferienwohnung D. Könnes|x|||In der Leite 8 a|87561||||m|1
+Ferienwohnung D. Schultz|x|||Bachstraße 3|87561||1ldu|1knp|m|1
+Ferienwohnung Dahlmann|x|||Ludwigstraße 11|87561||||m|1
+Ferienwohnung Dalchow|x|||Ludwigstraße 11|87561||||m|1
+Ferienwohnung Decker|x|||Reithallenweg 11|87561||||m|1
+Ferienwohnung Deiner|x|||Luitpoldstraße 11|87561||||m|1
+Ferienwohnung Delp|x|||Nebelhornstraße 39|87561||||m|1
+Ferienwohnung Deters|x|||Hammerspitzweg 5|87561||||m|1
+Ferienwohnung Di Renzo|x|||Lochbachstraße 21|87561||||m|1
+Ferienwohnung Dick|ap||||||pfp|1i6p|mo
+Ferienwohnung Dickhoff-Alt|x|||Hermann-von-Barth-Straße 38|87561||||m|1
+Ferienwohnung Diebold|x|||Maximilianstraße 6|87561||||m|1
+Ferienwohnung Diedrich|x|||Maximilianstraße 6|87561||||m|1
+Ferienwohnung Dittlinger|x|||Wiesackerstraße 7|87561||||m|1
+Ferienwohnung Dobner|x|||Maximilianstraße 6|87561||||m|1
+Ferienwohnung Dodel|x|||Speichackerstraße 17|87561||||m|1
+Ferienwohnung Donderer|x|||Am First 6|87561||||m|1
+Ferienwohnung Doris Sansoni|x|||Baumannstraße 31|87561||||m|1
+Ferienwohnung Dortants|x|||Luitpoldstraße 11|87561||||m|1
+Ferienwohnung Dr. Braun|x|||Ludwigstraße 15|87561||||m|1
+Ferienwohnung Dr. Kraus|x|||Dorfstraße 2|87561||||m|1
+Ferienwohnung Dr. Neubauer|x|||Alpgaustraße 3|87561||||m|1
+Ferienwohnung Dr. Schmidt|x|||Lorettostraße 36|87561||||m|1
+Ferienwohnung Dr. Schmidt|x|||Am Dummelsmoos 33|87561||||m|1
+Ferienwohnung Dr. Schömig|x|||Am First 11 b|87561||||m|1
+Ferienwohnung Drabas|x|||Weberstraße 14|87561||||m|1
+Ferienwohnung Dyckmans|x|||Weststraße 40|87561||||m|1
+Ferienwohnung Dännart|x|||Schmittegasse 3 a|87561||||m|1
+Ferienwohnung Ebbert|x|||Lerchenstraße 12|87561||||m|1
+Ferienwohnung Eberle|x|||Marktplatz 4|87561||||m|1
+Ferienwohnung Ebert|x|||Am Otterrohr 1|87561||||m|1
+Ferienwohnung Effler|x|||Bachstraße 20|87561||||m|1
+Ferienwohnung Ehmig|x|||Weststraße 5|87561||||m|1
+Ferienwohnung Eickeler|x|||Alpgaustraße 3|87561||||m|1
+Ferienwohnung Eiden|x|||Seilergasse 9|87561||iqf|4bu|m|1
+Ferienwohnung Elisabett|x|||Schützenstraße 3|87561||||m|1
+Ferienwohnung Endlich|x|||Kratzerstraße 11|87561||||m|1
+Ferienwohnung Engel|x|||Obere Bahnhofstraße 6|87561||||m|1
+Ferienwohnung Epp|x|||Heuländerweg 2|87561||||m|1
+Ferienwohnung Erlmann|x|||Marktplatz 5|87561||||m|1
+Ferienwohnung Ernst|x|||Reute 26|87561||im9|18rn|m|1
+Ferienwohnung Ernst u. Angelika Thannheimer|x|||Frauenschuhstraße 14|87561||||m|1
+Ferienwohnung Esch|x|||Schmittegasse 3 a|87561||||m|1
+Ferienwohnung Ewers|x|||Ludwigstraße 15|87561||||m|1
+Ferienwohnung F. Stempfle|x|||Rechbergstraße 7|87561||||m|1
+Ferienwohnung Falter|x|||Maximilianstraße 8|87561||||m|1
+Ferienwohnung Fam. Ewers|x|||Schmittegasse 3|87561||||m|1
+Ferienwohnung Familie Hoiß|x|||Rohrmooser Straße 21 b|87561||||m|1
+Ferienwohnung Fehr|x|||Baumannstraße 26|87561||||m|1
+Ferienwohnung Fekete|x|||Weststraße 27|87561||||m|1
+Ferienwohnung Fischböck|x|||Am Dummelsmoos 33|87561||||m|1
+Ferienwohnung Fischer|x|||Marktplatz 5|87561||||m|1
+Ferienwohnung Folger|x|||Promenadestraße 9 a|87561||||m|1
+Ferienwohnung Frank Füglein|x|||Seilergasse 6|87561||||m|1
+Ferienwohnung Frasch|x|||Poststraße 20|87561||||m|1
+Ferienwohnung Freitag|x|||Baumannstraße 41|87561||||m|1
+Ferienwohnung Frey|x|||Freibergstraße 1|87561||||m|1
+Ferienwohnung Friedrich|x|||Fellhornstraße 2|87561||||m|1
+Ferienwohnung Friedrich|x|||Schmittegasse 3|87561||||m|1
+Ferienwohnung Frohwein|x|||Unterer Winkelweg 2|87561||||m|1
+Ferienwohnung Fröhling|x|||Marktplatz 4|87561||||m|1
+Ferienwohnung Fröhlke|x|||Am Dummelsmoos 29|87561||||m|1
+Ferienwohnung Fuchs|x|||Schraudolphstraße 6|87561||||m|1
+Ferienwohnung Fuchs|x|||Rohrmooser Straße 23|87561||||m|1
+Ferienwohnung Fuhrmann-Krebs|x|||Promenadestraße 2|87561||||m|1
+Ferienwohnung Füglein|x|||Seilergasse 6|87561||||m|1
+Ferienwohnung Fürst|x|||Zollstraße 5|87561||4mi|m6y|m|1
+Ferienwohnung Fürst u. Benz|x|||Kornau 35 a|87561||||m|1
+Ferienwohnung G. Keller|x|||Maximilianstraße 6|87561||||m|1
+Ferienwohnung Gabriel|x|||Stillachstraße 17|87561||tx4|xdr|m|1
+Ferienwohnung Gabriela|x|||Plattenbichlstraße 28|87561||||m|1
+Ferienwohnung Gams|x|||Fellhornstraße 9|87561||||m|1
+Ferienwohnung Gante|x|||Wannackerstraße 8|87561||||m|1
+Ferienwohnung Gebele|x|||Aurikelstraße 10|87561||||m|1
+Ferienwohnung Gebele|x|||Gartenstraße 4|87561||||m|1
+Ferienwohnung Gebhardt|x|||Poststraße 11|87561||||m|1
+Ferienwohnung Gehrmann|x|||Stillachstraße 6 b|87561||||m|1
+Ferienwohnung Geisel|x|||Weststraße 38 b|87561||||m|1
+Ferienwohnung Gensler|x|||Holzerstraße 2|87561||||m|1
+Ferienwohnung Georg Späth|x|||Walserstraße 8 a|87561||||m|1
+Ferienwohnung Gerhard|x|||Trettachstraße 17|87561||||m|1
+Ferienwohnung Gessler|x|||Blumengasse 2|87561||||m|1
+Ferienwohnung Gicklhorn|x|||Enzenspergerweg 5 d|87561||||m|1
+Ferienwohnung Gollnick|x|||Marktplatz 4|87561||||m|1
+Ferienwohnung Gossen|x|||Jauchen 15|87561||||m|1
+Ferienwohnung Graupner|ap||||||oir|1dvq|mo
+Ferienwohnung Grünewald 1|x|||Baumannstraße 41|87561||||m|1
+Ferienwohnung Grünewald 3|x|||Schmittegasse 9|87561||||m|1
+Ferienwohnung Grünwald|x|||Kratzerstraße 7|87561||154p|1qjn|m|1
+Ferienwohnung Gänsler u. Berk|x|||Schellenbergerstraße 12|87561||||m|1
+Ferienwohnung Göckeritz|x|||Trettachstraße 9|87561||pft|1i7n|m|1
+Ferienwohnung Göttle|x|||Im Steinach 7|87561||||m|1
+Ferienwohnung H. Ramminger|x|||Kornau 43|87561||||m|1
+Ferienwohnung Haendly|x|||Luitpoldstraße 11|87561||||m|1
+Ferienwohnung Haenisch|x|||Maximilianstraße 8|87561||||m|1
+Ferienwohnung Hafe|x|||Schmittegasse 3 a|87561||||m|1
+Ferienwohnung Hahner|x|||Trettachstraße 24|87561||||m|1
+Ferienwohnung Hainz|x|||Dorfstraße 2|87561||||m|1
+Ferienwohnung Halder|x|||Maximilianstraße 6|87561||||m|1
+Ferienwohnung Haller|x|||Fuggerstraße 10|87561||||m|1
+Ferienwohnung Haller|x|||Reithallenweg 12|87561||||m|1
+Ferienwohnung Hasselberger|x|||Bahnhofplatz 1 c|87561||||m|1
+Ferienwohnung Haus Castell|x|||Fuggerstraße 12|87561||||m|1
+Ferienwohnung Hay|x|||Weststraße 40|87561||||m|1
+Ferienwohnung Heigel|x|||Reithallenweg 11|87561||||m|1
+Ferienwohnung Heimbeck|x|||Stützlestraße 9 b|87561||||m|1
+Ferienwohnung Heitz|ap||||||589|ddt|mo
+Ferienwohnung Henke|x|||Jauchen 15|87561||qwl|11xn|m|1
+Ferienwohnung Hennecke-Nitsche/Nitsche|x|||Prinzenstraße 16|87561||||m|1
+Ferienwohnung Heppekausen|x|||Öschlesweg 12|87561||||m|1
+Ferienwohnung Herbers|x|||Trettachstraße 33|87561||||m|1
+Ferienwohnung Heuser|x|||Weberstraße 5|87561||||m|1
+Ferienwohnung Heyde|x|||Trettachstraße 24|87561||||m|1
+Ferienwohnung Heymann-Rüffler|x|||Schmittegasse 5|87561||||m|1
+Ferienwohnung Hiesinger|x|||Fuggerstraße 22|87561||||m|1
+Ferienwohnung Hildebrandt|x|||Baumannstraße 33|87561||zu4|1dkp|m|1
+Ferienwohnung Hirsch|x|||Fuggerstraße 10|87561||||m|1
+Ferienwohnung Hirschvogel|x|||Bachstraße 5|87561||||m|1
+Ferienwohnung Hoeveler|x|||Jauchen 11|87561||||m|1
+Ferienwohnung Hoff|x|||Reithallenweg 8|87561||||m|1
+Ferienwohnung Hofmann|x|||Heuweg 6|87561||||m|1
+Ferienwohnung Hornetz|x|||Trettachstraße 22|87561||||m|1
+Ferienwohnung Huber|x|||Poststraße 18|87561||410|q9t|m|1
+Ferienwohnung Huber|x|||Rettenberger Straße 31|87561||410|q9t|m|1
+Ferienwohnung Hupperich|x|||Rettenberger Straße 39|87561||||m|1
+Ferienwohnung Huss|x|||Baumannstraße 41|87561||||m|1
+Ferienwohnung Härdtner|x|||Bachstraße 5|87561||||m|1
+Ferienwohnung Höhn-Schmidt|x|||Reithallenweg 12|87561||||m|1
+Ferienwohnung Idler|x|||Stützlestraße 2|87561||||m|1
+Ferienwohnung Immenhof|x|||Im Haslach 7|87561||||m|1
+Ferienwohnung Immler - Haus Hanni|x|||Förderreutherstraße 5|87561||||m|1
+Ferienwohnung Ingeborg Müller|ap||||74206||fob|oby|mo
+Ferienwohnung Irene Kraus|x|||Poststraße 22|87561||1n5|wz6|m|1
+Ferienwohnung Jacobi|x|||Clemens-Wenzeslaus-Straße 9|87561||||m|1
+Ferienwohnung Jacoby|x|||Fellhornstraße 2|87561||||m|1
+Ferienwohnung Jahn|x|||Sachsenweg 3|87561||||m|1
+Ferienwohnung Jensen|x|||Marktplatz 5|87561||||m|1
+Ferienwohnung Joachim Ulrich|x|||Waldburgstraße 4|87561||||m|1
+Ferienwohnung Jobst|x|||Naglergasse 6|87561||||m|1
+Ferienwohnung Juchheim|x|||Ludwigstraße 9|87561||||m|1
+Ferienwohnung Juerss|x|||Gartenstraße 6|87561||||m|1
+Ferienwohnung Jung|x|||Rubinger Straße 9|87561||17ix|eo6|m|1
+Ferienwohnung Junger u. Finzelberg|x|||Schellenbergerstraße 12|87561||||m|1
+Ferienwohnung Juraschek|x|||Lerchenstraße 12|87561||||m|1
+Ferienwohnung Jülly|x|||Zollstraße 5|87561||||m|1
+Ferienwohnung K44|x|||Fellhornstraße 14|87561||||m|1
+Ferienwohnung Kaboth|x|||Reithallenweg 12|87561||||m|1
+Ferienwohnung Keil|x|||Fellhornstraße 2 a|87561||ury|jdp|m|1
+Ferienwohnung Kellner|x|||Reute 27|87561||||m|1
+Ferienwohnung Kerle|x|||Marktplatz 5|87561||||m|1
+Ferienwohnung Killer|x|||Zollstraße 5|87561||||m|1
+Ferienwohnung Kinzel|x|||Nebelhornstraße 44|87561||||m|1
+Ferienwohnung Kirchbihler|x|||Reichenbach 7|87561||1vf|x4p|m|1
+Ferienwohnung Kirmizi u. Moussa|x|||Gelbe Buind 5|87561||||m|1
+Ferienwohnung Klatt|x|||Fuggerstraße 7 a|87561||58j|dc3|m|1
+Ferienwohnung Klatt|x|||Kapellenweg 5|87561||58j|dc3|m|1
+Ferienwohnung Klein|x|||Schmittegasse 3 a|87561||||m|1
+Ferienwohnung Klofat|x|||Fuggerstraße 10 a|87561||||m|1
+Ferienwohnung Klotz XXL|x|||Weststraße 13|87561||||m|1
+Ferienwohnung Klähne|x|||Zweistapfenweg 9|87561||||m|1
+Ferienwohnung Knetsch|x|||Lerchenstraße 6|87561||||m|1
+Ferienwohnung Knoll|x|||Baumannstraße 37|87561||||m|1
+Ferienwohnung Knothe|x|||Walserstraße 25|87561||||m|1
+Ferienwohnung Knothe 1|x|||Fellhornstraße 14|87561||||m|1
+Ferienwohnung Knothe 2|x|||Fellhornstraße 2|87561||||m|1
+Ferienwohnung Knümann|x|||Am Dummelsmoos 31|87561||||m|1
+Ferienwohnung Kober|x|||Fellhornstraße 2|87561||||m|1
+Ferienwohnung Kochsiek|x|||Öschlesweg 9 a|87561||||m|1
+Ferienwohnung Koerver|x|||Weststraße 53 a|87561||||m|1
+Ferienwohnung Kohler|x|||Unterer Winkelweg 2|87561||||m|1
+Ferienwohnung Krahforst|x|||Holzerstraße 28|87561||||m|1
+Ferienwohnung Krause|x|||Fuggerstraße 10|87561||||m|1
+Ferienwohnung Krause Harms|x|||Weststraße 7-9|87561||||m|1
+Ferienwohnung Kremmeter|x|||Im Haslach 15|87561||||m|1
+Ferienwohnung Kreß|x|||Weststraße 45|87561||||m|1
+Ferienwohnung Krüger/Beck|x|||Weberstraße 16 b|87561||||m|1
+Ferienwohnung Kubecka|x|||Rettenberger Straße 31|87561||||m|1
+Ferienwohnung Kuijpers|x|||Trettachstraße 22|87561||||m|1
+Ferienwohnung Kunkel|x|||Stützlestraße 11 b|87561||||m|1
+Ferienwohnung Kuschmann|x|||Poststraße 16|87561||||m|1
+Ferienwohnung Kögler|x|||Lochbachstraße 8 a|87561||||m|1
+Ferienwohnung König|x|||Kratzerstraße 11|87561||||m|1
+Ferienwohnung Könnes|x|||Maximilianstraße 6|87561||||m|1
+Ferienwohnung Kühn|x|||Seilergasse 6|87561||r50|11dz|m|1
+Ferienwohnung Kühny|x|||Reute 27|87561||||m|1
+Ferienwohnung Küpper|x|||Fellhornstraße 5|87561||||m|1
+Ferienwohnung Küpper|x|||Walserstraße 25|87561||||m|1
+Ferienwohnung L. Ptack|x|||Stillachstraße 6|87561||||m|1
+Ferienwohnung Lafrentz|x|||Förderreutherstraße 9|87561||||m|1
+Ferienwohnung Lang|x|||Wiesackerstraße 9|87561||||m|1
+Ferienwohnung Laub|x|||Zweistapfenweg 9|87561||||m|1
+Ferienwohnung Lauter|x|||Nebelhornstraße 40|87561||||m|1
+Ferienwohnung Laux|x|||Förderreutherstraße 9|87561||||m|1
+Ferienwohnung Leber|ap||||||303|14zs|mo
+Ferienwohnung Lempp|x|||Schmittegasse 5|87561||||m|1
+Ferienwohnung Lentfer|x|||Poststraße 16|87561||||m|1
+Ferienwohnung Lewald|x|||Amselweg 2|87561||||m|1
+Ferienwohnung Lieber|x|||Alpgaustraße 3|87561||||m|1
+Ferienwohnung Lindengärten|ap||||||58i|dc4|mo
+Ferienwohnung Link|x|||Trettachstraße 24|87561||k1s|woj|m|1
+Ferienwohnung Lipp|x|||Falkenstraße 7|87561||||m|1
+Ferienwohnung Lippert|x|||Am Schelmenhag 5|87561||p4z|nko|m|1
+Ferienwohnung Lohr|x|||Weststraße 5|87561||w75|1ctt|m|1
+Ferienwohnung Loth|x|||Bahnhofstraße 4|87561||||m|1
+Ferienwohnung Lott|x|||Seilergasse 6|87561||||m|1
+Ferienwohnung Ludwig|x|||Öschlesweg 9 c|87561||||m|1
+Ferienwohnung Lueg|x|||Schmittegasse 5|87561||||m|1
+Ferienwohnung Luik|x|||Schrofengasse 21|87561||||m|1
+Ferienwohnung Lässig|x|||Ahornstraße 9|87561||||m|1
+Ferienwohnung M. Broghammer|x|||Obere Bahnhofstraße 6 a|87561||||m|1
+Ferienwohnung M. Ramminger|x|||Kornau 43|87561||||m|1
+Ferienwohnung M. Veit|x|||Sonnenstraße 8 a|87561||||m|1
+Ferienwohnung Marzeller|x|||Rechbergstraße 8|87561||1lh|x1i|m|1
+Ferienwohnung Math|x|||Ahornstraße 7|87561||||m|1
+Ferienwohnung Matthias Große|x|||In der Leite 9|87561||||m|1
+Ferienwohnung Maurus|x|||Finkenstraße 3 a|87561||||m|1
+Ferienwohnung Maus|x|||Schmittegasse 11|87561||||m|1
+Ferienwohnung Mausberg|x|||Ludwigstraße 9|87561||||m|1
+Ferienwohnung May|x|||Maximilianstraße 8|87561||||m|1
+Ferienwohnung Mayer|x|||Alpgaustraße 32|87561||||m|1
+Ferienwohnung Mayer-Dolpp|x|||Lorettostraße 23 a|87561||||m|1
+Ferienwohnung Mayrock|x|||Schellenbergerstraße 12|87561||||m|1
+Ferienwohnung Meckelburg|x|||Schraudolphstraße 6|87561||||m|1
+Ferienwohnung Meckelburg 2|x|||Fellhornstraße 14|87561||||m|1
+Ferienwohnung Mendel|x|||Am Schelmenhag 5|87561||||m|1
+Ferienwohnung Merath|x|||Wasachstraße 34 a|87561||||m|1
+Ferienwohnung Merkur|ap||||||3o2|qy6|mo
+Ferienwohnung Mertner|x|||Weberstraße 5|87561||||m|1
+Ferienwohnung Meyer|x|||Hammerspitzweg 3|87561||||m|1
+Ferienwohnung Meyer-Rath|x|||Gartenstraße 6|87561||||m|1
+Ferienwohnung Michael Müller|x|||Nebelhornstraße 38|87561||||m|1
+Ferienwohnung Milz|x|||Rettenberger Straße 7|87561||||m|1
+Ferienwohnung Milz II|x|||Weststraße 38 b|87561||||m|1
+Ferienwohnung Mirbach|x|||Reithallenweg 12|87561||||m|1
+Ferienwohnung Mittmann|x|||Dorfstraße 5|87561||||m|1
+Ferienwohnung Moldan|x|||Fuggerstraße 7c|87561||||m|1
+Ferienwohnung Moser u. Raasch|x|||Bahnhofstraße 20|87561||||m|1
+Ferienwohnung Munsch|x|||Gartenstraße 20|87561||||m|1
+Ferienwohnung Mäusle|x|||Sachsenweg 3|87561||||m|1
+Ferienwohnung Möller|x|||Rettenberger Straße 33|87561||19v9|13ve|m|1
+Ferienwohnung Mühlenbach|ap||||||585|ddr|mo
+Ferienwohnung Müller|x|||Hammerspitzweg 3|87561||dx0|sdz|m|1
+Ferienwohnung Müller|x|||Maximilianstraße 1 a|87561||dx0|sdz|m|1
+Ferienwohnung Münch|x|||In der Leite 11|87561||qbm|28v|m|1
+Ferienwohnung Münter|x|||Stillachstraße 27|87561||||m|1
+Ferienwohnung Nau|x|||Luitpoldstraße 11|87561||||m|1
+Ferienwohnung Neuser|x|||Trettachstraße 17|87561||||m|1
+Ferienwohnung Nguyen|x|||Schmittegasse 11|87561||||m|1
+Ferienwohnung Niess|x|||Lochbachstraße 15|87561||||m|1
+Ferienwohnung Nietmann|x|||Am First 11 c|87561||||m|1
+Ferienwohnung Nobis|x|||Hammerspitzweg 7|87561||||m|1
+Ferienwohnung OB5|x|||Obere Bahnhofstraße 5|87561||||m|1
+Ferienwohnung Oberhofer|x|||Sonthofener Straße 17|87561||||m|1
+Ferienwohnung Oberholz|x|||Ahornstraße 9|87561||||m|1
+Ferienwohnung Oberkirch|ap||||||59k|dao|mo
+Ferienwohnung Oberstdorf|x|||Reute 10|87561||||m|1
+Ferienwohnung Oberwinster|x|||Poststraße 20|87561||||m|1
+Ferienwohnung Ohmayer|x|||Oststraße 19|87561||||m|1
+Ferienwohnung Orlob|x|||Fellhornstraße 2 a|87561||zlt|2zv|m|1
+Ferienwohnung Ottmann-Weil|x|||Fellhornstraße 14 a|87561||||m|1
+Ferienwohnung Overdick|x|||Ludwigstraße 15|87561||||m|1
+Ferienwohnung Pampus|x|||Trettachstraße 22|87561||||m|1
+Ferienwohnung Patzwaldt|x|||Edelweißstraße 7|87561||||m|1
+Ferienwohnung Pauliner|x|||Trettachstraße 7 a|87561||||m|1
+Ferienwohnung Pehl|x|||Reithallenweg 10|87561||||m|1
+Ferienwohnung Peitgen|x|||Gartenstraße 6|87561||||m|1
+Ferienwohnung Pfefferle|x|||Zollstraße 5|87561||||m|1
+Ferienwohnung Pflüger|x|||Weststraße 53 a|87561||||m|1
+Ferienwohnung Placht|x|||Rothenfelser Straße 4|87561||||m|1
+Ferienwohnung Popp|x|||Jauchen 15|87561||||m|1
+Ferienwohnung Pothoven|x|||Wannackerstraße 2|87561||||m|1
+Ferienwohnung Pürschel|x|||Bachstraße 5|87561||||m|1
+Ferienwohnung Raimann|ap||||||588|ddw|mo
+Ferienwohnung Ramershoven Schwab|x|||Rettenberger Straße 31|87561||||m|1
+Ferienwohnung Raps|x|||Lerchenstraße 7|87561||||m|1
+Ferienwohnung Rehm|x|||Sachsenweg 3|87561||||m|1
+Ferienwohnung Rehmet|x|||Dorfstraße 5|87561||||m|1
+Ferienwohnung Reinacher|x|||Holzerstraße 2|87561||||m|1
+Ferienwohnung Reiser|x|||Stillachstraße 14|87561||23c|12sw|m|1
+Ferienwohnung Reisigl herzlich|x|||Marktplatz 4|87561||||m|1
+Ferienwohnung Reissinger/Ferstl|x|||Wannackerstraße 8|87561||||m|1
+Ferienwohnung Rengstorf|x|||Am First 11 c|87561||||m|1
+Ferienwohnung Reuter|x|||Fellhornstraße 2|87561||||m|1
+Ferienwohnung Reyher|x|||Kratzerstraße 7|87561||||m|1
+Ferienwohnung Richt|x|||Holzerstraße 24|87561||||m|1
+Ferienwohnung Richter|x|||Fellhornstraße 2 a|87561||||m|1
+Ferienwohnung Rieck|x|||Stützlestraße 9 b|87561||||m|1
+Ferienwohnung Riedel|x|||Ludwigstraße 15|87561||||m|1
+Ferienwohnung Rieger|x|||Poststraße 16|87561||||m|1
+Ferienwohnung Ringelstein|x|||Kratzerstraße 22 a|87561||||m|1
+Ferienwohnung Roisch|x|||Holzerstraße 2|87561||||m|1
+Ferienwohnung Rosendahl|x|||Schmittegasse 5|87561||||m|1
+Ferienwohnung Roseneck|x|||Reiserstraße 9|87561||||m|1
+Ferienwohnung Rosshöfle|x|||Rainweg 5|87561||||m|1
+Ferienwohnung Roßbach|x|||Obere Bahnhofstraße 6 a|87561||||m|1
+Ferienwohnung Rubyn-Mayer|x|||Naglergasse 3a|87561||||m|1
+Ferienwohnung Rubyn-von Löwis|x|||Naglergasse 3 a|87561||||m|1
+Ferienwohnung Ruhe|x|||Wittelsbacherstraße 6|87561||||m|1
+Ferienwohnung Rundumblick|x|||Ludwigstraße 21|87561||||m|1
+Ferienwohnung Rychetsky|x|||Lochbachstraße 18 a|87561||||m|1
+Ferienwohnung Räse|x|||Zweistapfenweg 9|87561||||m|1
+Ferienwohnung Röck|x|||Maximilianstraße 1 a|87561||||m|1
+Ferienwohnung Rösning|x|||Reute 27|87561||||m|1
+Ferienwohnung Rößner|x|||Förderreutherstrasse 8|87561||||m|1
+Ferienwohnung Saile|x|||Gelbe Buind 5|87561||||m|1
+Ferienwohnung Sandvoß|x|||Jauchen 15|87561||||m|1
+Ferienwohnung Sawo|x|||Lindenstraße 10|87561||||m|1
+Ferienwohnung Sawo II|x|||Baumannstraße 34|87561||||m|1
+Ferienwohnung Sawo III|x|||Fellhornstraße 2|87561||||m|1
+Ferienwohnung Schaal|x|||Fellhornstraße 2|87561||||m|1
+Ferienwohnung Schaar|x|||Im Haslach 13|87561||||m|1
+Ferienwohnung Schanzenblick|x|||Stillachstraße 25|87561||||m|1
+Ferienwohnung Schauer-Hunold|x|||Holzerstraße 2|87561||||m|1
+Ferienwohnung Scheele|x|||Nebelhornstraße 36|87561||||m|1
+Ferienwohnung Schenk|x|||Trettachstraße 13|87561||3nr|qyj|m|1
+Ferienwohnung Schindler|x|||Roßbichlstraße 22|87561||ol8|1e4h|m|1
+Ferienwohnung Schleifenbaum|x|||Stillachstraße 3|87561||||m|1
+Ferienwohnung Schleip|x|||Marktplatz 5|87561||||m|1
+Ferienwohnung Schloms|x|||Poststraße 20|87561||||m|1
+Ferienwohnung Schlosser|x|||Sonnenstraße 8|87561||||m|1
+Ferienwohnung Schmelzer|x|||Poststraße 18|87561||||m|1
+Ferienwohnung Schmidt|x|||Öschlesweg 10|87561||||m|1
+Ferienwohnung Schmitz/Weber|x|||Oberstdorfer Straße 8|87561||||m|1
+Ferienwohnung Schmollinger u. Mecner|x|||Am First 6|87561||||m|1
+Ferienwohnung Schneichel|x|||Speichackerstraße 7|87561||||m|1
+Ferienwohnung Schneichel 2|x|||Gartenstraße 8|87561||||m|1
+Ferienwohnung Schneider|x|||Gartenstraße 6|87561||||m|1
+Ferienwohnung Schneider|x|||Försterstraße 5|87561||||m|1
+Ferienwohnung Schneider|x|||Promenadestraße 2|87561||||m|1
+Ferienwohnung Schneider|x|||Lerchenstraße 12|87561||||m|1
+Ferienwohnung Schnelle|x|||Obere Bahnhofstraße 7|87561||||m|1
+Ferienwohnung Schorner|x|||Stillachstraße 17|87561||||m|1
+Ferienwohnung Schorner u. Schuster|x|||Stillachstraße 17|87561||||m|1
+Ferienwohnung Schröpfer|x|||Schmittegasse 3 a|87561||||m|1
+Ferienwohnung Schulte|ap||||||57w|ddo|mo
+Ferienwohnung Schulz|x|||Kornau 35 a|87561||||m|1
+Ferienwohnung Schulz|x|||Edelweißstraße 7|87561||||m|1
+Ferienwohnung Schuster|x|||Hochstiftstraße 1|87561||||m|1
+Ferienwohnung Schwarz|x|||Baumannstraße 31 a|87561||||m|1
+Ferienwohnung Schwegler|x|||Nebelhornstraße 34|87561||||m|1
+Ferienwohnung Schweisgut|x|||Alpgaustraße 3|87561||||m|1
+Ferienwohnung Schwendinger|x|||Speichackerstraße 15|87561||||m|1
+Ferienwohnung Schädler|x|||Walserstraße 24|87561||||m|1
+Ferienwohnung Schäfer|x|||Weststraße 38 b|87561||||m|1
+Ferienwohnung Schöll|x|||Reithallenweg 12|87561||1hc4|1ntg|m|1
+Ferienwohnung Schübert|x|||Reichenbach 38|87561||||m|1
+Ferienwohnung Schüller|x|||Weststraße 17|87561||||m|1
+Ferienwohnung Schütt|x|||Schmittegasse 3 a|87561||||m|1
+Ferienwohnung Sehrwind|x|||Oststraße 32|87561||||m|1
+Ferienwohnung Seidel|x|||Fuggerstraße 28|87561||poq|1j12|m|1
+Ferienwohnung Siegmann|x|||Reithallenweg 8|87561||foj|ob0|m|1
+Ferienwohnung Siegmund|x|||Dorfstraße 2|87561||||m|1
+Ferienwohnung Siepmann|x|||Förderreutherstraße 9|87561||||m|1
+Ferienwohnung Silberhorn|x|||Obere Bahnhofstraße 6 a|87561||||m|1
+Ferienwohnung Simnacher|x|||Freibergstraße 16 a|87561||||m|1
+Ferienwohnung Sink|ap||||||56j|d9k|mo
+Ferienwohnung Sirch|x|||Grundmannstraße 4|87561||8vw|10x2|m|1
+Ferienwohnung Sonja und Hans Müller|ap||||||3hx|ty7|mo
+Ferienwohnung Sosna|x|||Dorfstraße 5|87561||||m|1
+Ferienwohnung Sosnowski|x|||Prinzenstraße 16|87561||||m|1
+Ferienwohnung Spahr|x|||Enzenspergerweg 5 b|87561||||m|1
+Ferienwohnung Speck|x|||In der Leite 11|87561||||m|1
+Ferienwohnung Sperling|x|||Ludwigstraße 15|87561||||m|1
+Ferienwohnung Sprenger|x|||Fuggerstraße 19|87561||zh1|ub2|m|1
+Ferienwohnung Spröde|x|||Unterer Winkelweg 2|87561||||m|1
+Ferienwohnung Stein|x|||Reute 26|87561||mpn|9ch|m|1
+Ferienwohnung Steingröver|x|||Reithallenweg 2|87561||||m|1
+Ferienwohnung Steinke|x|||Fellhornstraße 12 b|87561||||m|1
+Ferienwohnung Stempfle|x|||Walserstraße 1|87561||||m|1
+Ferienwohnung Stephanie Geiger|x|||Poststraße 11|87561||||m|1
+Ferienwohnung Stoll|x|||Edelweißstraße 7|87561||||m|1
+Ferienwohnung Stoll|x|||Ahornstraße 9|87561||||m|1
+Ferienwohnung Stowasser|x|||Im Haslach 15|87561||||m|1
+Ferienwohnung Strobel|x|||Luitpoldstraße 5|87561||10y8|1s1q|m|1
+Ferienwohnung Strässer-Strobel|x|||Baumannstraße 34|87561||||m|1
+Ferienwohnung Stärz|x|||Lerchenstraße 12|87561||||m|1
+Ferienwohnung Stüve-Beißmann|x|||Holzerstraße 2|87561||||m|1
+Ferienwohnung Sylvia Hartmann|x|||Im Ebnat 6|87561||||m|1
+Ferienwohnung Säbele|x|||Fuggerstraße 10 a|87561||||m|1
+Ferienwohnung Söder|x|||Fuggerstraße 10 a|87561||||m|1
+Ferienwohnung Söllereck|x|||Kornau-Wanne 10 a|87561||||m|1
+Ferienwohnung Tanneberger|x|||Obere Stillachstraße 5|87561||||m|1
+Ferienwohnung Tettenborn|x|||Ludwigstraße 15|87561||||m|1
+Ferienwohnung Thannheimer|ap|3||33 b|87561||1kr|wqc|mo
+Ferienwohnung Thessel|x|||Holzerstraße 2|87561||||m|1
+Ferienwohnung Thies|x|||Fuggerstraße 7 b|87561||||m|1
+Ferienwohnung Thomas|x|||Poststraße 11|87561||1n1|wzh|m|1
+Ferienwohnung Thot|x|||Zweistapfenweg 13|87561||||m|1
+Ferienwohnung Titscher|ap|||Windgasse 5|87561||1me|wz9|mo
+Ferienwohnung Tobisch|x|||Bahnhofstraße 14|87561||||m|1
+Ferienwohnung Toni|x|||Förderreutherstraße 10|87561||||m|1
+Ferienwohnung Trojan|x|||Küferstraße 2|87561||||m|1
+Ferienwohnung Töpfer|x|||Reithallenweg 11|87561||||m|1
+Ferienwohnung Untersten-Westen|x|||Baumannstraße 31 a|87561||||m|1
+Ferienwohnung Urban|x|||Amselweg 2|87561||||m|1
+Ferienwohnung V. Schmidt|x|||Maximilianstraße 8|87561||||m|1
+Ferienwohnung Vetrovetz|x|||Förderreutherstraße 8|87561||||m|1
+Ferienwohnung Viktoria|x|||Oberstdorfer Straße 12|87561||||m|1
+Ferienwohnung Vocke|x|||Weststraße 40|87561||||m|1
+Ferienwohnung Vogelsang|ap||||||40x|qa6|mo
+Ferienwohnung Vogg|x|||Baumannstraße 31|87561||||m|1
+Ferienwohnung Vogler|x|||Im Steinach 5|87561||||m|1
+Ferienwohnung Vogler|x|||Lochbachstraße 32|87561||||m|1
+Ferienwohnung Vollminghoff|x|||Wiesackerstraße 5|87561||||m|1
+Ferienwohnung Volz|x|||Reithallenweg 12|87561||||m|1
+Ferienwohnung Vormann|x|||Öschlesweg 8|87561||||m|1
+Ferienwohnung Voss Meißner|x|||Stillachstraße 17|87561||||m|1
+Ferienwohnung W. Kölbel|x|||Maximilianstraße 8|87561||||m|1
+Ferienwohnung W. Ptack|x|||Stillachstraße 6|87561||||m|1
+Ferienwohnung Wacker|x|||Plattenbichlstraße 21|87561||||m|1
+Ferienwohnung Walpert|x|||Zweistapfenweg 9|87561||||m|1
+Ferienwohnung Weber|x|||Sachsenweg 3|87561||||m|1
+Ferienwohnung Weiblen|x|||Reithallenweg 11|87561||||m|1
+Ferienwohnung Weidach|x|||Breitachstraße 1|87561||||m|1
+Ferienwohnung Weigand|x|||Poststraße 20|87561||||m|1
+Ferienwohnung Weinhardt|x|||Kornau 22|87561||||m|1
+Ferienwohnung Weiss|x|||Weststraße 53 a|87561||||m|1
+Ferienwohnung Weiß u. Schmitt|x|||Maximilianstraße 3|87561||||m|1
+Ferienwohnung Welp|x|||Stützlestraße 9 a|87561||||m|1
+Ferienwohnung Welsch-Pitzius|x|||Nebelhornstraße 39|87561||||m|1
+Ferienwohnung Werner|x|||Holzerstraße 2|87561||1g14|1r5c|m|1
+Ferienwohnung Wesan|x|||Plattenbichlstraße 29|87561||1ms|x38|m|1
+Ferienwohnung Wettlaufer|x|||Clemens-Wenzelaus-Straße 9|87561||||m|1
+Ferienwohnung Wetzel|x|||Naglergasse 5|87561||yyk|zk9|m|1
+Ferienwohnung Weyland|x|||Obere Bahnhofstraße 6|87561||||m|1
+Ferienwohnung Wiedemann|x|||Sachsenweg 3|87561||||m|1
+Ferienwohnung Wienhardt|x|||Gelbe Buind 5|87561||||m|1
+Ferienwohnung Wiese|x|||Stillachstraße 6|87561||||m|1
+Ferienwohnung Wietek|x|||Walserstraße 25|87561||||m|1
+Ferienwohnung Wihl|x|||Schmittegasse 3 a|87561||||m|1
+Ferienwohnung Wilburger|x|||Pfarrstraße 3|87561||||m|1
+Ferienwohnung Willemsen|x|||Fellhornstraße 3|87561||||m|1
+Ferienwohnung Willert|x|||Maximilianstraße 23|87561||1i5r|11mw|m|1
+Ferienwohnung Willert|x|||Trettachstraße 26|87561||1i5r|11mw|m|1
+Ferienwohnung Willert|x|||Fuggerstraße 10|87561||1i5r|11mw|m|1
+Ferienwohnung Willert|x|||Trettachstraße 22|87561||1i5r|11mw|m|1
+Ferienwohnung Willert|x|||Seilergasse 9|87561||1i5r|11mw|m|1
+Ferienwohnung Windisch|x|||Schmittegasse 5|87561||||m|1
+Ferienwohnung Winkelmann|x|||Weststraße 51|87561||uas|1h8|m|1
+Ferienwohnung Wolf|x|||Schmittegasse 5|87561||sm0|1k5t|m|1
+Ferienwohnung Wolter|x|||Wannackerstraße 6|87561||xwu|z8t|m|1
+Ferienwohnung Wurl|x|||Schmittegasse 3 a|87561||||m|1
+Ferienwohnung Wöll|x|||Reithallenweg 8|87561||||m|1
+Ferienwohnung Wörle|x|||Schellenbergerstraße 12|87561||||m|1
+Ferienwohnung Wörz|x|||Im Haslach 10|87561||||m|1
+Ferienwohnung Zabel-Henseler|x|||Maximilianstraße 1 a|87561||||m|1
+Ferienwohnung Zagst|x|||Edelweißstraße 3|87561||||m|1
+Ferienwohnung Zapf|x|||Trettachstraße 24|87561||||m|1
+Ferienwohnung Zellhuber|x|||Schmittegasse 3 a|87561||||m|1
+Ferienwohnung Zhang|x|||Schmittegasse 8|87561||||m|1
+Ferienwohnung Ziemek|x|||Jauchen 15|87561||||m|1
+Ferienwohnung Zimmermann|x|||Försterstraße 3|87561||||m|1
+Ferienwohnung Zintel|x|||Fellhornstraße 14 a|87561||||m|1
+Ferienwohnung Zitron|x|||Obere Bahnhofstraße 6 a|87561||||m|1
+Ferienwohnung Zobel|x|||Walserstraße 36|87561||1d7t|588|m|1
+Ferienwohnung Zuber|x|||Ludwigstraße 9|87561||||m|1
+Ferienwohnung am Delleberg|x|||Rubinger Straße 2|87561||||m|1
+Ferienwohnung in Rohrmoos|ap|||10|87561||1lh|w5i|mo
+Ferienwohnung mit Pfiff|ap||||||58y|ddj|mo
+Ferienwohnung von Löw|x|||Weststraße 23 a|87561||||m|1
+Ferienwohnung von Stackelberg|x|||Trettachstraße 33|87561||||m|1
+Ferienwohnung von Willmann|x|||Rettenberger Straße 33|87561||||m|1
+Ferienwohnung Übelhör|x|||Reiserstraße 6|87561||||m|1
+Ferienwohnung Übelhör|x|||Wurzergasse 5|87561||||m|1
+Ferienwohnungen "Haus Antonius"|ap|||Wiesackerstraße 1|87561||1md|wy6|mo
+Ferienwohnungen "Haus Johannes"|ap|||Weststraße 42|87561||1mc|wy0|mo
+Ferienwohnungen Alpenhorst|x|||Reithallenweg 3|87561||||m|1
+Ferienwohnungen Alpenland|ap||||||1kj|x00|mo
+Ferienwohnungen Alpensonne|x|||Maximilianstraße 22|87561||||m|1
+Ferienwohnungen Am Rosacker|ap|||33 a|87561||1kq|wq9|mo
+Ferienwohnungen Andreas Titscher|x|||Windgasse 5|87561||||m|1
+Ferienwohnungen Anna|x|||Oberstdorfer Straße 15|87561||||m|1
+Ferienwohnungen Bach|x|||Reute 26|87561||||m|1
+Ferienwohnungen Baumgartner|ap||||||1mk|wy8|mo
+Ferienwohnungen Becherer|x|||Ludwigstraße 1|87561||||m|1
+Ferienwohnungen Bechteler|x|||Alpgaustraße 31|87561||||m|1
+Ferienwohnungen Bergheimat|x|||Dienersberger Weg 2|87561||24i|y1u|m|1
+Ferienwohnungen Bergidyll|x|||Freibergstraße 17|87561||||m|1
+Ferienwohnungen Berwanger|x|||Illerweg 14|87561||||m|1
+Ferienwohnungen Boxler|x|||Obere Bahnhofstraße 6 a|87561||||m|1
+Ferienwohnungen Brigitte|x|||Wannackerstraße 4|87561||e4v|1jpx|m|1
+Ferienwohnungen Brunnenhof|x|||Rohrmooser Straße 10|87561||||m|1
+Ferienwohnungen Brühl|x|||Im Ebnat 4|87561||||m|1
+Ferienwohnungen Burlefinger|x|||Riedweg 4|87561||||m|1
+Ferienwohnungen Christlessee|x|||Christlessee 1|87561||||m|1
+Ferienwohnungen Christlessee|x|||Christlessee 1|87561||||m|1
+Ferienwohnungen Claudia Klatt|x|||Rechbergstraße 7|87561||||m|1
+Ferienwohnungen Cordula Thannheimer|x|||Kornau 38 a|87561||||m|1
+Ferienwohnungen Donderer|x|||Am First 10|87561||||m|1
+Ferienwohnungen Dünßer|x|||Rechbergstraße 11|87561||||m|1
+Ferienwohnungen Ess|x|||Am Weiher 4|87561||||m|1
+Ferienwohnungen Fink|x|||Lindenstraße 28|87561||1pc|x0g|m|1
+Ferienwohnungen Freiwald|x|||Montfortstraße 2|87561||||m|1
+Ferienwohnungen Fricker|x|||Am Egg 9|87561||||m|1
+Ferienwohnungen Gentiana|x|||Fuggerstraße 17|87561||||m|1
+Ferienwohnungen Gerlach|x|||Freibergstraße 30|87561||1l5|wyb|m|1
+Ferienwohnungen Grüntenblick|x|||Maximilianstraße 14|87561||||m|1
+Ferienwohnungen Gästehaus Luise|ap|||19|87561||1vh|x4d|mo
+Ferienwohnungen Hauptmann|x|||Dorfstraße 20|87561||||m|1
+Ferienwohnungen Haus Fiala|x|||Am Dummelsmoos 22|87561||||m|1
+Ferienwohnungen Haus Kutschenreuter|x|||Grundmannstraße 6|87561||||m|1
+Ferienwohnungen Haus Rudow|ap||||||1n1|x1j|mo
+Ferienwohnungen Heisig|x|||Rohrmooser Straße 31|87561||||m|1
+Ferienwohnungen Hornblick|x|||Söllengasse 5|87561||||m|1
+Ferienwohnungen Hornik|x|||Burgstallsteig 2|87561||||m|1
+Ferienwohnungen Huber|x|||Rettenberger Straße 11 a|87561||k5k|e8n|m|1
+Ferienwohnungen Huber|x|||Blumengasse 3 a|87561||k5k|e8n|m|1
+Ferienwohnungen Husak|x|||Rohrmooser Straße 27|87561||||m|1
+Ferienwohnungen Hünten|x|||Stützlestraße 11 a+11 b|87561||||m|1
+Ferienwohnungen Illerhaus|x|||Trettachstraße 5|87561||||m|1
+Ferienwohnungen Im Haslach|ap|||Im Haslach 9|87561||1kk|wzu|mo
+Ferienwohnungen Inselmann|x|||Naglergasse 5|87561||||m|1
+Ferienwohnungen Jasmin|x|||Öschlesweg 5|87561||||m|1
+Ferienwohnungen Kaiser "Haus im unteren Markt"|ap|||Weststraße 34|87561||1m9|wy9|mo
+Ferienwohnungen King|x|||Trettachstraße 23|87561||1ms|x1m|m|1
+Ferienwohnungen Kirsch|x|||Schattenbergweg 10|87561||||m|1
+Ferienwohnungen Klauser|x|||Fischerstraße 7|87561||||m|1
+Ferienwohnungen Klotz|ap|||Nebelhornstraße 29|87561||1ls|x18|mo
+Ferienwohnungen Koch|x|||Stützlestraße 2|87561||||m|1
+Ferienwohnungen Kopp|ap||||||1k6|wzs|mo
+Ferienwohnungen Kruse|x|||Waldburgstraße 7|87561||||m|1
+Ferienwohnungen Landhaus in d'r Wies|ap||||||1m7|wxa|mo
+Ferienwohnungen Latscha|x|||Marktplatz 5|87561||||m|1
+Ferienwohnungen Liegmann|x|||Öschlesweg 9 c|87561||||m|1
+Ferienwohnungen Lind|x|||An der Flachsröste 6|87561||1lm|x3r|m|1
+Ferienwohnungen Lindauer|x|||Obere Stillachstraße 3|87561||||m|1
+Ferienwohnungen Lingg|x|||Speichackerstraße 3+5|87561||1kh|wz7|m|1
+Ferienwohnungen Lässig|x|||Roßbichlstraße 14|87561||||m|1
+Ferienwohnungen Markus Nitsch|ap||||||pgb|1i7q|mo
+Ferienwohnungen Matthias Große|x|||Am First 25|87561||||m|1
+Ferienwohnungen Matthias Große|x|||Zweistapfenweg 9 a|87561||||m|1
+Ferienwohnungen Milz|x|||Weststraße 38 b|87561||||m|1
+Ferienwohnungen Müggelberge|x|||Weststraße 28|87561||||m|1
+Ferienwohnungen Mühlenstädt|x|||Kornau 22|87561||||m|1
+Ferienwohnungen Müller Hanspeter|x|||Reichenbach 8 a|87561||||m|1
+Ferienwohnungen Peters|x|||Speichackerstraße 7|87561||||m|1
+Ferienwohnungen Rebstöckle|x|||Freiherr-von-Brutscher-Straße 3|87561||||m|1
+Ferienwohnungen Relax|x|||Wiesackerstraße 2|87561||||m|1
+Ferienwohnungen Rubyn-Eß|x|||Naglergasse 3|87561||||m|1
+Ferienwohnungen Rößle|x|||Ehrenbergerstraße 7|87561||||m|1
+Ferienwohnungen Scheer|x|||Schlosserstraße 11|87561||1mh|x29|m|1
+Ferienwohnungen Scheibenhaus|x|||Scheibenstraße 1|87561||1hq|x1c|m|1
+Ferienwohnungen Schenkl|x|||Weststraße 40|87561||||m|1
+Ferienwohnungen Scherm|x|||Am Dummelsmoos 40|87561||||m|1
+Ferienwohnungen Scheuern|x|||Freibergstraße 24|87561||||m|1
+Ferienwohnungen Schmid|x|||Kirchstraße 1 a|87561||||m|1
+Ferienwohnungen Scholze|x|||Waldburgstraße 2|87561||||m|1
+Ferienwohnungen Schugg|ap|||Nebelhornstraße|87561||1lz|x0u|mo
+Ferienwohnungen Schultz|x|||Bachstraße 3|87561||||m|1
+Ferienwohnungen Schulz|x|||Poststraße 22|87561||||m|1
+Ferienwohnungen Schwartges|x|||Dorfstraße 8|87561||||m|1
+Ferienwohnungen Schwendinger|x|||Schlappoldweg 2|87561||||m|1
+Ferienwohnungen Schöne|ap||||||1m5|wvu|mo
+Ferienwohnungen Sonnenheim|x|||Holzerstraße 21|87561||||m|1
+Ferienwohnungen Sternfeld|x|||Fellhornstraße 25|87561||||m|1
+Ferienwohnungen Stumpf|x|||Kornau 22|87561||||m|1
+Ferienwohnungen Titscher|x|||Naglergasse 10|87561||||m|1
+Ferienwohnungen Toni|x|||Reiserstraße 12|87561||||m|1
+Ferienwohnungen Uhlmann u. Mertin|x|||Sachsenweg 4|87561||||m|1
+Ferienwohnungen Vogler|ap|||Lochbachstraße 32|87561||1py|wpm|mo
+Ferienwohnungen Vogler|ap|||21|87561||1vn|x4x|mo
+Ferienwohnungen Walk|x|||Weststraße 8|87561||||m|1
+Ferienwohnungen Weidach|x|||Breitachstraße 1|87561||||m|1
+Ferienwohnungen Weidachhof|ap|||Breitachstraße 2|87561||1ng|wqc|mo
+Ferienwohnungen Weiler|x|||Birgsauer Straße 12|87561||||m|1
+Ferienwohnungen Wirth|x|||Weststraße 14|87561||||m|1
+Ferienwohnungen Wörz|ap||||||1ko|wzu|mo
+Ferienwohnungen Zint-Spiegl|x|||Wiesackerstraße 1|87561||||m|1
+Ferienwohnungen Zobel|x|||Obere Bahnhofstraße 2|87561||||m|1
+Ferienwohnungen am Frohmarkt|x|||Frohmarkt 4|87561||1ld|x13|m|1
+Ferienwohnungen am Marktplatz 5|x|||Marktplatz 5|87561||||m|1
+Ferienwohnungen dorfhaus|x|||Fischerstraße 2|87561||||m|1
+Ferienwohung Oelkers|x|||Freibergstraße 14 c|87561||||m|1
+Finkennest|x|||Baumannstraße 6|87561||||m|1
+Fischer's Ferienwohnung|x|||Poststraße 15|87561||1n1|wza|m|1
+Fluh-Hütte|x|||Rautweg 2|87561||||m|1
+Franz Dornach|x|||Rohrmooser Straße 44|87561||||m|1
+Freudig & Jung|x|||Reichenbach 16|87561||||m|1
+GMT Ferienwohnung|x|||Gartenstraße 4|87561||||m|1
+Gambeck's Hüs|x|||Rechbergstraße 4 a|87561||1le|x1m|m|1
+Gasthaus Breitachklamm|ch|||Klammstraße 45|87561||1k6|wmw|mo
+Gasthof Spielmannsau|x|||Spielmannsau 4|87561||||m|1
+Geiger A. und Ch.|x|||Weststraße 32|87561||||m|1
+Geigers Ferienhaus|x|||Klammstraße 14|87561||||m|1
+Gemütlich wohnen in Messenähe, Feenzian|ap||||||3nk|qw2|mo
+Georg Mayer Haus|x|||Hauptstraße 2|87561||1lw|x09|m|1
+Goldbrunn|x|||Brunnackerweg 3|87561||||m|1
+Graf Franz|x|||Am Dummelsmoos 27|87561||||m|1
+Greiss H. und R.|x|||Weberstraße 16|87561||||m|1
+Groll Bernd|x|||Buchenhainweg 10|87561||||m|1
+Gschwendar Hüs|x|||Gaisalpe 1|87561||||m|1
+Gschwenderhaus|ap|||Wiesenweg 21|87561||1qj|wpv|mo
+Gschwenderhaus - Ferienwohnungen|x|||Wiesenweg 21|87561||||m|1
+Guesthouse Bärenbad|ap||||||56m|d9c|mo
+Gästehaus Alpenblick|x|||Am Weiher 13|87561||||m|1
+Gästehaus Alpenhorst|x|||Reithallenweg 5|87561||||m|1
+Gästehaus Alpin|x|||Walserstraße 21|87561||1mh|wyf|m|1
+Gästehaus Alraune|x|||Aurikelstraße 9|87561||||m|1
+Gästehaus Anita|x|||Rubihornstraße 30|87561||flr|kjz|m|1
+Gästehaus Anja|x|||Schrofengasse 9|87561||||m|1
+Gästehaus Anna|x|||Walserstraße 10|87561||||m|1
+Gästehaus Bach|x|||Rubihornstraße 12|87561||||m|1
+Gästehaus Bader|x|||Reute 5 a|87561||||m|1
+Gästehaus Baumgartner|x|||Zu den Höfen 9|87561||||m|1
+Gästehaus Bechteler|x|||Alpgaustraße 36|87561||||m|1
+Gästehaus Besler|x|||Nebelhornstraße 57|87561||1lb|x27|m|1
+Gästehaus Binz|x|||Bachstraße 14|87561||1m2|x02|m|1
+Gästehaus Birkenhof|x|||Alpenrosenstraße 7|87561||||m|1
+Gästehaus Brutscher|x|||Rubihornstraße 17|87561||||m|1
+Gästehaus Böck|ap|||Rubihornstraße 31|87561||20o|x4y|mo
+Gästehaus Bühler|x|||Rohrmooser Straße 28|87561||||m|1
+Gästehaus Carola|x|||Heimenhofenstraße 1|87561||1ng|x0l|m|1
+Gästehaus Clemens|ap||||||58z|d9s|mo
+Gästehaus Dodel|x|||Hans-Besler-Straße 5|87561||1l7|x1u|m|1
+Gästehaus Dornach|x|||Mühlenstraße 4|87561||||m|1
+Gästehaus Elvia|x|||Wagnergasse 5|87561||1kx|x19|m|1
+Gästehaus Ender|x|||Rubinger Straße 21|87561||||m|1
+Gästehaus Ender|x|||Rubingerstraße 21|87561||||m|1
+Gästehaus Engel|x|||Rubihornstraße 29|87561||20m|x4v|m|1
+Gästehaus Familie Regel|x|||Prinzenstraße 13|87561||||m|1
+Gästehaus Fideliushaus|x|||Lorettostraße 26|87561||||m|1
+Gästehaus Frimmer|x|||Schellenbergerstraße 4 b|87561||||m|1
+Gästehaus Gaymann|x|||Am Stiegele 5|87561||1lj|wyb|m|1
+Gästehaus Geiger|x|||Frohmarkt 5|87561||||m|1
+Gästehaus Gerber|x|||Ehrenbergerstraße 9|87561||||m|1
+Gästehaus Geßler|x|||Am Egg 13|87561||||m|1
+Gästehaus Gottenried|x|||Gottenried 2|87561||||m|1
+Gästehaus Greiter|x|||Mühlenstraße 4 a|87561||||m|1
+Gästehaus Gruben|x|||Gruben 1 a|87561||||m|1
+Gästehaus Grüntenblick|x|||Maximilianstraße 12|87561||||m|1
+Gästehaus Hammerspitz|x|||Maximilianstraße 13|87561||||m|1
+Gästehaus Heidler|x|||Lorettostraße 38|87561||||m|1
+Gästehaus Hilbrand|x|||Clemens-Wenzeslaus-Straße 9|87561||1l7|wyr|m|1
+Gästehaus Hilbrand|x|||Clemens-Wenzeslaus-Straße 9|87561||1l7|wyr|m|1
+Gästehaus Hindelang|x|||Gartenstraße 18|87561||||m|1
+Gästehaus Hofacker|x|||Walserstraße 12|87561||||m|1
+Gästehaus Huber|x|||Walserstraße 11|87561||1j6|wy1|m|1
+Gästehaus Immenhof|x|||Im Haslach 18|87561||iu9|ll4|m|1
+Gästehaus Karin|x|||Spielhahnstraße 8|87561||15wb|13zh|m|1
+Gästehaus Katharina|x|||Kratzerstraße 4|87561||3dx|1blo|m|1
+Gästehaus Kreuzeck|x|||Nebelhornstraße 63|87561||36d|1i09|m|1
+Gästehaus Lissy|ap|3|||||1nc|x00|mo
+Gästehaus Luise|x|||Reichenbach 19|87561||||m|1
+Gästehaus Margarethe|x|||Reithallenweg 4|87561||||m|1
+Gästehaus Mariandl|x|||Hammerspitzweg 4|87561||e3e|1g3a|m|1
+Gästehaus Mariella|ap||||||1mu|wyc|mo
+Gästehaus Marlies|x|||Stützlestraße 4|87561||1my|wyc|m|1
+Gästehaus Martina|x|||Walserstraße 12 a|87561||||m|1
+Gästehaus Math|x|||Naglergasse 1|87561||||m|1
+Gästehaus Maxheim|x|||Bachstraße 2|87561||||m|1
+Gästehaus Melanie|x|||Walserstraße 28|87561||1mk|wyj|m|1
+Gästehaus Metz|x|||Trettachstraße 15|87561||||m|1
+Gästehaus Monika|ap||||||2ol|uui|mo
+Gästehaus Moritzar|x|||Ahornstraße 9|87561||||m|1
+Gästehaus Möserhof|x|||Karatsbichl 2|87561||1jk|wvq|m|1
+Gästehaus Neidhart|x|||Rubihornstraße 5|87561||||m|1
+Gästehaus Ortlieb|ap||||||56o|d9o|mo
+Gästehaus Renn|x|||Waldburgstraße 5|87561||||m|1
+Gästehaus Rohrmoser|x|||Reichenbach 5|87561||||m|1
+Gästehaus Rosenblüh|x|||Nebelhornstraße 35 b|87561||||m|1
+Gästehaus Schraudolf|x|||Reute 14|87561||||m|1
+Gästehaus Sebastian|x|||Zu den Höfen 1|87561||23k|12so|m|1
+Gästehaus Sirch|ap|||Lorettostraße 30|87561||1jn|x0p|mo
+Gästehaus Socher|x|||Am Egg 5|87561||||m|1
+Gästehaus Stein|x|||Baumannstraße 12|87561||qx3|13wu|m|1
+Gästehaus Söllerblick|x|||Maximilianstraße 11|87561||||m|1
+Gästehaus Tauser|x|||Reichenbach 59|87561||||m|1
+Gästehaus Tepferdt|x|||Hans-Besler-Straße 3|87561||||m|1
+Gästehaus Thannheimer|x|||Lorettostraße 3|87561||||m|1
+Gästehaus Vogler|x|||Kornau 24|87561||f0x|ftz|m|1
+Gästehaus Waibel|ap|||Oststraße 29|87561||1l5|x1s|mo
+Gästehaus Waibel, Fam. Schraudolf|x|||Oststraße 29|87561||||m|1
+Gästehaus Weller|x|||Fellhornstraße 22|87561||||m|1
+Gästehaus Winkelhof|x|||Rohrmooser Straße 37|87561||||m|1
+Gästehaus zur Färbe|x|||Lorettostraße 8|87561||1l0|x0z|m|1
+Hahnenköpfle Lodge|x|||Finkenstraße 14|87561||||m|1
+Hamm Thea|x|||Reithallenweg 5 d|87561||||m|1
+Hamm Ulrich|x|||Freibergstraße 12|87561||||m|1
+Hanneslars Hüs|x|||Prinzenstraße 12|87561||||m|1
+Hansjörg's Hüs|x|||Rubinger Straße 17|87561||||m|1
+Happy Valley|x|||Hermann-von-Barth-Straße 50|87561||||m|1
+Haseltopf|x|||Dietersberg 3|87561||||m|1
+Haus 18|x|||Reichenbach 18|87561||||m|1
+Haus AHORN|x|||Grundmannstraße 1|87561||||m|1
+Haus Abendsonne|x|||Schrofengasse 3|87561||3ow|1dwe|m|1
+Haus Akelei|x|||Weberstraße 12|87561||||m|1
+Haus Alber|ap||||||2ok|uu5|mo
+Haus Alexandra|x|||Maximilianstraße 20|87561||||m|1
+Haus Allgayer|x|||Am Dummelsmoos 25|87561||||m|1
+Haus Almfrieden|x|||Illerweg 12|87561||||m|1
+Haus Alpenflora|x|||Maximilianstraße 19|87561||||m|1
+Haus Alpenherz|x|||Am Gstad 6|87561||||m|1
+Haus Alpenhof|ap||||||1me|x0n|mo
+Haus Alpenhof-Bröll/Roth|x|||Obere Bahnhofstraße 9|87561||||m|1
+Haus Alpenhof-H. Bröll|x|||Obere Bahnhofstraße 9|87561||||m|1
+Haus Alpenlicht|x|||Reute 26|87561||3ow|1dws|m|1
+Haus Alpenpanorama|ap|||Am Burgbichl 9|87561||1oc|wy4|mo
+Haus Alpgaustraße|x|||Alpgaustraße 30|87561||||m|1
+Haus Alpheimat|x|||Schmittegasse 2|87561||||m|1
+Haus Alstetter|ap|||Hauptstraße 14|87561||1me|x08|mo
+Haus Alte Messerschmiede|ap||||||579|de0|mo
+Haus Altstetter|x|||Hauptstraße 14|87561||||m|1
+Haus Am Sonnenbichl|x|||Sonnenkopfweg 7|87561||||m|1
+Haus Am Weinberg|ap||||||55l|d8q|mo
+Haus Am Wiesengrund|x|||Öschlesweg 7 c|87561||||m|1
+Haus Anamone|ap||||||1na|x0c|mo
+Haus Anatswald|x|||Anatswald 1|87561||||m|1
+Haus Andrea|x|||Weststraße 27 b|87561||||m|1
+Haus Anemone|x|||Gelbe Buind 1|87561||||m|1
+Haus Angela|x|||Blumengasse 1a|87561||1m7|wyl|m|1
+Haus Anke|ap||||||55o|d92|mo
+Haus Anli|x|||Wittelsbacherstraße 11|87561||1l2|wyj|m|1
+Haus Annemarie: Ferienwohnungen|ap|||Fellhornstraße 26|87561||1ln|wxg|mo
+Haus Antonius|x|||Wiesackerstraße 1|87561||||m|1
+Haus Antonius, Schwarz M.|x|||Reichenbach 45|87561||||m|1
+Haus Barbara|ch|||Ahornstraße 3|87561||1pa|x00|mo
+Haus Bartl|ap||||||1n6|x0b|mo
+Haus Baum|x|||Baumannstraße 17|87561||||m|1
+Haus Bellevue|x|||Riedweg 10|87561||||m|1
+Haus Bergblick|x|||Wittelsbacherstraße 12|87561||||m|1
+Haus Bergblick|x|||Reichenbach 6|87561||||m|1
+Haus Bergblick, Heyde|x|||Lochbachstraße 15|87561||||m|1
+Haus Bergblümle|x|||Baumannstraße 29|87561||||m|1
+Haus Bergblümle|x|||Baumannstraße 29|87561||||m|1
+Haus Bergesruh|x|||Meyersoygasse 2|87561||||m|1
+Haus Bergfreund|x|||Zweistapfenweg 3|87561||||m|1
+Haus Bergheimat|x|||Dienersberger Weg 2|87561||||m|1
+Haus Bergkranz - Depenau|x|||Wannackerstraße 8|87561||||m|1
+Haus Berktold|x|||Hessenwinkel 2|87561||||m|1
+Haus Berlin|x|||Stillachstraße 15|87561||||m|1
+Haus Bettina|x|||Hans-Besler-Straße 8|87561||||m|1
+Haus Birken Winkel|x|||Reiserstraße 5|87561||||m|1
+Haus Blattner|x|||Oststraße 36 a|87561||||m|1
+Haus Brandsch|ap||||||58c|dd3|mo
+Haus Brutscher|x|||Jauchen 7|87561||||m|1
+Haus Brutscher|x|||Bienengasse 6 a|87561||||m|1
+Haus Buchenberg|x|||Lorettostraße 6|87561||||m|1
+Haus Buhl-Schratt|x|||Kirchstraße 5|87561||||m|1
+Haus Castell|x|||Fuggerstraße 12|87561||||m|1
+Haus Central|x|||Pfarrstraße 1|87561||1lm|x0n|m|1
+Haus Christina|ap|||Fuggerstraße 28|87561||1kx|wyy|mo
+Haus Christina, Eißer|x|||Fuggerstraße 28|87561||||m|1
+Haus Cilli|x|||Am Mühlacker 8|87561||||m|1
+Haus Clara|x|||Lorettostraße 17|87561||ld8|eml|m|1
+Haus Dentler|x|||Alpgaustraße 27|87561||1oc|wzo|m|1
+Haus Dold|x|||Roßbichlstraße 17|87561||||m|1
+Haus Dorfblick|x|||Reute 13|87561||||m|1
+Haus Doris|x|||Sonnenstraße 10 a|87561||6dd|jia|m|1
+Haus Edelraute - WKR|x|||Lorettostraße 34 a|87561||||m|1
+Haus Edelweiss|x|||Freibergstraße 7|87561||1lk|wz2|m|1
+Haus Einsle R.Jaster|x|||Reiserstraße 15|87561||||m|1
+Haus Elisabeth|x|||Dietersberg 9|87561||||m|1
+Haus Elisabeth|x|||Trettachstraße 37|87561||||m|1
+Haus Elite|x|||Maximilianstraße 12 a|87561||||m|1
+Haus Ellen|x|||Bahnhofstraße 8|87561||||m|1
+Haus Engenkopf|x|||Sesselweg 7|87561||1kc|wkt|m|1
+Haus Er und Sie|ap||||||58o|ddu|mo
+Haus Falkenberg, Bender|x|||Dorfstraße 5|87561||||m|1
+Haus Falkenberg, Bingöl|x|||Dorfstraße 5|87561||||m|1
+Haus Falkenberg, Dr. Beck|x|||Dorfstraße 5|87561||||m|1
+Haus Falkenberg, Esterle|x|||Dorfstraße 5|87561||||m|1
+Haus Falkenberg, Hatz Gisela|x|||Dorfstraße 5|87561||||m|1
+Haus Falkenberg, Holland|x|||Dorfstraße 5|87561||||m|1
+Haus Falkenstein, Fuchs Hubert|x|||Falkenstraße 25|87561||||m|1
+Haus Fichtl|x|||Clemens-Wenzeslaus-Straße 1|87561||||m|1
+Haus Fritz Christian|x|||Reichenbach 26|87561||||m|1
+Haus Frölich|ap||||||55l|d8x|mo
+Haus Fuchs|x|||An der Walserbrücke 10|87561||||m|1
+Haus Geibel|x|||Dienersberger Weg 10|87561||||m|1
+Haus Gipfelzauber|x|||Rechbergstraße 11|87561||||m|1
+Haus Gottenried|ap|||Gottenried 2|87561||1ae|x7n|mo
+Haus Götzberger|x|||Am Dummelsmoos 12|87561||||m|1
+Haus Hackenberg|x|||Alter Steinachweg 4|87561||||m|1
+Haus Hagl|ap||||||3oa|1dwh|mo
+Haus Hanni, Wolf|x|||Förderreutherstraße 5|87561||||m|1
+Haus Hasselberger|x|||Windgasse 3|87561||||m|1
+Haus Heidi|x|||Gelbe Buind 3|87561||||m|1
+Haus Heimenhof|x|||Heimenhofenstraße 6|87561||||m|1
+Haus Henze-Greiss|x|||Gerberstraße 13|87561||||m|1
+Haus Huber|x|||Klammstraße 7|87561||||m|1
+Haus Huber|x|||Faistenoy 5|87561||||m|1
+Haus Höfats|ap|||Freibergstraße 20a|87561||1lf|wyj|mo
+Haus Imminger|x|||Weststraße 47|87561||||m|1
+Haus Jahreszeiten|x|||Meyersoygasse 2a|87561||||m|1
+Haus Joachim|ch||||||1k3|x03|mo
+Haus Jocham|x|||Reichenbach 57|87561||||m|1
+Haus Johanna|x|||Kirchplatz 4|87561||||m|1
+Haus Johannes|x|||Weststraße 42|87561||||m|1
+Haus Karpowitz|ap||||||55m|d8u|mo
+Haus Katharina|x|||Prinzenstraße 9|87561||1kj|x0j|m|1
+Haus Kirsch|ap|||Schattenbergweg 10|87561||1l5|x3o|mo
+Haus Kling|x|||Weststraße 41|87561||||m|1
+Haus Korbinian|ap|||An der Flachsröste 12|87561||1lt|x3r|mo
+Haus Kähle|ap||||||58u|dbx|mo
+Haus Kündahl|ap||||||59i|db6|mo
+Haus Lang|x|||Reithallenweg 13|87561||||m|1
+Haus Leuchtenberg|ap||||||1n8|x0a|mo
+Haus Lug ins Land|x|||Plattenbichlstraße 7|87561||||m|1
+Haus Luise|x|||Auf der Höhe 3|87561||||m|1
+Haus Lupfer|x|||Reithallenweg 5 a|87561||||m|1
+Haus Löwenzahn|x|||Schützenstraße 5|87561||8uh|1kfq|m|1
+Haus Manuela|x|||Rohrmooser Straße 4|87561||ywz|zih|m|1
+Haus Maria|x|||Am Schelmenhag 26|87561||||m|1
+Haus Marie Luise|ap||||||1n1|wzc|mo
+Haus Math|x|||Bachstraße 16|87561||||m|1
+Haus Math|x|||Bachstraße 16|87561||||m|1
+Haus Maximilian, Huber|x|||Maximilianstraße 23|87561||||m|1
+Haus Maximilian, Kober|x|||Maximilianstraße 23|87561||||m|1
+Haus Maximilian, Windorf|x|||Maximilianstraße 23|87561||||m|1
+Haus Morath|x|||Finkenstraße 9|87561||1lz|wyq|m|1
+Haus Morgensonne|x|||Obere Stillachstraße 2|87561||||m|1
+Haus Murmele|x|||Rettenberger Straße 30|87561||||m|1
+Haus Mussack|x|||Am Faltenbach 13 a|87561||||m|1
+Haus Oss|x|||Reiserstraße 2|87561||1mj|wz0|m|1
+Haus Partale|x|||Seilergasse 5|87561||||m|1
+Haus Plattenbichlstraße|x|||Plattenbichlstraße 40|87561||||m|1
+Haus Pletzer|x|||Freiherr-von-Brutscher-Straße 2|87561||1lk|wzz|m|1
+Haus Ramminger|x|||Kornau 43|87561||||m|1
+Haus Rappenkopf|x|||Walserstraße 23|87561||||m|1
+Haus Rosemarie|x|||Am Otterrohr 7 a|87561||||m|1
+Haus Rotspitze|x|||Nebelhornstraße 41 a|87561||||m|1
+Haus Rudow|x|||Gerberstraße 8 b|87561||||m|1
+Haus Rupert|ch||||||1k5|wzv|mo
+Haus Rädlein|x|||Am Otterrohr 16|87561||||m|1
+Haus Rähmer|x|||Roßbichlstraße 11|87561||||m|1
+Haus Rösch|x|||Lochbachstraße 24|87561||||m|1
+Haus Rünzler|x|||Windgasse 3 a|87561||||m|1
+Haus Sabine/C. Strede|x|||Baumannstraße 37|87561||||m|1
+Haus Sabine/R. Strede|x|||Baumannstraße 37|87561||||m|1
+Haus Sabine/Schulte|x|||Baumannstraße 37|87561||||m|1
+Haus Schelb|ap||||||58d|dce|mo
+Haus Schraudolf|x|||Spielhahnstraße 20|87561||1la|wyb|m|1
+Haus Schutzbach|ap||||||56f|d9b|mo
+Haus Schwarz|x|||Schützenstraße 4|87561||lop|18u7|m|1
+Haus Schweiger|x|||Im Steinach 13|87561||||m|1
+Haus Schwendinger|x|||Seilergasse 3|87561||||m|1
+Haus Schöll|x|||Reichenbach 58|87561||||m|1
+Haus Senta|x|||Am Faltenbach 6|87561||||m|1
+Haus Sinz|x|||Küferstraße 1|87561||||m|1
+Haus Sonnenhut|x|||Trettachstraße 11|87561||||m|1
+Haus Sonneninsel|ap|||Reute 11|||1mm|wu7|mo
+Haus Sonnenkopf|x|||Heimenhofenstraße 2|87561||||m|1
+Haus Span|x|||Gelbe Buind 8|87561||||m|1
+Haus Speiser|x|||Kornau 30|87561||1kw|wq7|m|1
+Haus Sport Alpin, Fuchs|x|||Lochbachstraße 14|87561||||m|1
+Haus Staible|ap||||||561|d8p|mo
+Haus Stefanz|x|||Plattenbichlstraße 48|87561||||m|1
+Haus Steiger|x|||Im Steinach 15|87561||||m|1
+Haus Steinacker|x|||Am Otterrohr 3|87561||||m|1
+Haus Steiner|x|||Hermann-von-Barth-Straße 47|87561||||m|1
+Haus Steiner|x|||Am Dummelsmoos 2|87561||||m|1
+Haus Stockmayer|ap||||||56l|da2|mo
+Haus Sylvest|x|||Fellhornstraße 30|87561||1lj|wxj|m|1
+Haus Thaddäus|x|||Blumengasse 5|87561||||m|1
+Haus Theresa|x|||Buchenhainweg 5|87561||3oi|1dwq|m|1
+Haus Traufberg|x|||Lorettostraße 22|87561||||m|1
+Haus Traufberg Ferienwohnungen|ap|||Lorettostraße 22|87561||1k2|x0s|mo
+Haus Uhlenhorst|x|||Auf der Höhe 1|87561||||m|1
+Haus Vogler|x|3||Reichenbach 21|87561||||m|1
+Haus Wagner|x|||Rubinger Straße 11|87561||||m|1
+Haus Waldmann|x|||Im Steinach 3|87561||||m|1
+Haus Walter|x|||Reichenbach 56|87561||||m|1
+Haus Weber|ap||||||567|d8u|mo
+Haus Wiese|ap||||||1mh|ww2|mo
+Haus Wiese, H. Klomp|x|||Stillachstraße 6|87561||||m|1
+Haus Wiesenblick|x|||Am Otterrohr 11|87561||ypu|10dw|m|1
+Haus Wiesenruh|x|||Oibweg 10|87561||||m|1
+Haus Wiesenruh|x|||Oibweg 10|87561||||m|1
+Haus Wildegund|x|||Stillachstraße 13|87561||||m|1
+Haus Wildegund|x|||Stillachstraße 13|87561||||m|1
+Haus Willi|x|||Wiesenweg 9|87561||||m|1
+Haus Willy|ap||||||579|dbc|mo
+Haus Wörz, Ferienwohnungen|x|||Sigismundstraße 6|87561||||m|1
+Haus Zengerle|x|||Am Weiher 9|87561||||m|1
+Haus Zita|x|||Weststraße 35|87561||||m|1
+Haus Zuflucht|x|||Heuweg 2|87561||1ke|wyx|m|1
+Haus Zufriedenheit|x|||Alter Steinachweg 7|87561||||m|1
+Haus am Gaisalpbach|x|||Oberstdorfer Straße 3|87561||||m|1
+Haus am Oberöschle|x|||Öschlesweg 15|87561||||m|1
+Haus am Rank|x|||Rubihornstraße 6|87561||1zk|x55|m|1
+Haus am Teich|x|||Scheibenstraße 5|87561||1gvm|sua|m|1
+Haus am Wiesacker|x|||Weststraße 44|87561||||m|1
+Haus am Winkelberg|x|||Im Winkel 10|87561||||m|1
+Haus im Grünen|x|||Spielhahnstraße 3|87561||1lq|wym|m|1
+Haus unterm First|x|||An der Flachsröste 14|87561||||m|1
+Haus unterm First|x|||An der Flachsröste 14|87561||||m|1
+Haus Übelhör|x|||Walserstraße 14|87561||||m|1
+Hehl Luise|x|||Oststraße 33|87561||||m|1
+Heide's Hues|x|||Schustergasse 6|87561||||m|1
+Heides Hüs|x|||Schustergasse 6|87561||||m|1
+Heimatblick Ferienwohnungen|x|||Bichlweg 2|87561||||m|1
+Heisig Ferienwohnungen|x|||Im Steinach 34|87561||||m|1
+Heitz|ap||||||588|ddu|mo
+Helmut Schratt|x|||Rubihornstraße 34|87561||||m|1
+Hemars Hues|x|||Söllengasse 4|87561||||m|1
+Hemerhof|x|||Kirchbichl 1|87561||||m|1
+Herzog's Hüs|x|||Hochstiftstraße 12|87561||||m|1
+Hindelang|ap|||Am Dummelsmoos 36|87561||1n2|x3l|mo
+Hindelang Gertrud u. Jakob|x|||Am Dummelsmoos 34|87561||||m|1
+Hindelang Otto u. S.|x|||Reichenbach 54|87561||||m|1
+Hislar's Hüs|x|||Am Dummelsmoos 16|87561||||m|1
+Hochland, Familie Rehahn|x|||Wittelsbacherstraße 6|87561||||m|1
+Hochstift 4|x|||Hochstiftstraße 4|87561||||m|1
+Hoiss|x|||Lochbachstraße 14|87561||||m|1
+Horle Barbara|x|||Amselweg 3|87561||||m|1
+Horle Sonja|x|||Lerchenstraße 10 a|87561||||m|1
+Huber Josef|x|||Meyersoygasse 17|87561||||m|1
+Hubertushof|x|||Rubihornstraße 23|87561||||m|1
+Hundehütte Oberstdorf|x|||Kirchstraße 3|87561||||m|1
+Häckelsmiller Maria-Luise|x|||Wurzergasse 2|87561||||m|1
+Hörmann Ludwig|x|||Walserstraße 20|87561||||m|1
+Ihle Huimat|x|||Gerberstraße 4 a|87561||||m|1
+Im unteren Markt, Thomas Kaiser|x|||Weststraße 34|87561||||m|1
+Immenhof|ch||||||1kq|wz8|mo
+Immenhof Komfort-Ferienwohnungen|ap||||||1kl|x0b|mo
+In den Höfen|x|||Weststraße 38 b|87561||||m|1
+Jagdhaus Stillachtal|x|||Birgsau 5|87561||||m|1
+Jäger Ursula|x|||Jauchen 15|87561||||m|1
+Kappelerhof|x|||Illerweg 16|87561||||m|1
+Kassner Christa|x|||Stillachstraße 4|87561||||m|1
+Khrättemachars Hüüs|x|||Walserstraße 22|87561||||m|1
+Klinik Hohes Licht|x|||Kratzerstraße 20|87561||||m|1
+Klopfer Haus Oberstdorf|x|||Am Burgbichl 14|87561||||m|1
+Klotz Bettina|x|||Nebelhornstraße 29|87561||||m|1
+Kohlar's Hüs|x|||Rubihornstraße 11|87561||||m|1
+Kolb Günther|x|||Ehrenbergerstraße 10|87561||||m|1
+Kornauer Stuben|ch|||22|87561||1l4|wqg|mo
+Kornauer Stuben, Laubengaier|x|||Kornau 22|87561||||m|1
+Kornauer Stuben, Schär|x|||Kornau 22|87561||||m|1
+Kornauer Stuben, Töltl|x|||Kornau 22|87561||||m|1
+Kornauer Stuben, Werner|x|||Kornau 22|87561||||m|1
+Kornauer Stuben, Ziemek|x|||Kornau 22|87561||||m|1
+Krone Chalet|x|||Lorettostraße 32 a|87561||||m|1
+Kuhn's Alpenrose|x|||Edelweißstraße 2|87561||1mi|x3c|m|1
+Lacher Else|x|||Schelchwangweg 16|87561||||m|1
+Landgasthof zum Augustiner|x|||Bachstraße 4-6|87561||||m|1
+Landhaus Alban|x|||Pfarrstraße 8|87561||||m|1
+Landhaus Allgaier|x|||Jauchen 3 b|87561||||m|1
+Landhaus Alpenflair|x|||Sonnenstraße 10|87561||||m|1
+Landhaus Alpenflair|x|||Sonnenstraße 10|87561||||m|1
+Landhaus Alpensee|x|||Trettachstraße 12|87561||||m|1
+Landhaus Alpensee 2|x|||Am Schelmenhag 6 a|87561||1lm|x27|m|1
+Landhaus Anatswald|x|||Anatswald 3|87561||14s|wwt|m|1
+Landhaus Barbara|x|||Wittelsbacherstraße 2|87561||1l2|wz3|m|1
+Landhaus Becherer|ap|||Ludwigstraße 1|87561||1la|x0t|mo
+Landhaus Bergfreund|x|||Weststraße 57b|87561||||m|1
+Landhaus Bergfreund|x|||Weststraße 57 a|87561||||m|1
+Landhaus Bergfreund|x|||Weststraße 57 a|87561||||m|1
+Landhaus Bergkristall|x|||Illerweg 8|87561||||m|1
+Landhaus Bergleben|x|||Im Weidach 14|87561||||m|1
+Landhaus Berktold|x|||Birgsauer Straße 9|87561||||m|1
+Landhaus Bickel|x|||Birgsauer Straße 2 b|87561||1ie|x0y|m|1
+Landhaus Blattner|x|||Sigismundstraße 1|87561||||m|1
+Landhaus Boxler|x|||Am Dummelsmoos 37|87561||||m|1
+Landhaus C. Alt|x|||Oibweg 16|87561||||m|1
+Landhaus Caroline|x|||Ahornstraße 5|87561||||m|1
+Landhaus Christine|x|||Lorettostraße 17 b|87561||||m|1
+Landhaus Christine|x|||Lorettostraße 17 b|87561||||m|1
+Landhaus Claudia|x|||Weststraße 38|87561||1m9|wy4|m|1
+Landhaus Deiser|ap|||Heimenhofenstraße 9|87561||1no|x0e|mo
+Landhaus Deiser Ferienwohnungen|x|||Heimenhofenstraße 7|87561||||m|1
+Landhaus Deiser Ferienwohnungen|x|||Heimenhofenstraße 9|87561||||m|1
+Landhaus Dietersberg|x|||Dietersberg 4|87561||1d9|x6d|m|1
+Landhaus Dobler|x|||Karatsbichlweg 3|87561||1kv|wy1|m|1
+Landhaus Dodel|x|||Speichackerstraße 17|87561||1ka|wzu|m|1
+Landhaus Drei Birken|x|||Kornau 36|87561||||m|1
+Landhaus Eberle|x|||Buindgasse 1|87561||1m7|wyx|m|1
+Landhaus Ela|x|||Weststraße 48|87561||1m9|wxp|m|1
+Landhaus Enzian|x|||Kapellenweg 9|87561||||m|1
+Landhaus Falkenstein|x|||Reithallenweg 9|87561||1lr|wyi|m|1
+Landhaus Fliegenpilz|x|||Prinzenstraße 28|87561||||m|1
+Landhaus Fuhrmann|x|||Oststraße 28|87561||||m|1
+Landhaus Gambeck|x|||Rechbergstraße 4|87561||||m|1
+Landhaus Geborgenheit|x|||Kornau 32|87561||||m|1
+Landhaus Gemsle|x|||Hermann-von-Barth-Straße 34|87561||||m|1
+Landhaus Gerlach|x|||Lerchenstraße 9|87561||||m|1
+Landhaus Gerti|x|||Obere Stillachstraße 3a|87561||||m|1
+Landhaus Glaab|x|||Reichenbach 8|87561||||m|1
+Landhaus Gutermann|x|||Obere Stillachstraße 9|87561||1ml|ww1|m|1
+Landhaus Herz|x|||Am Egg 2|87561||||m|1
+Landhaus Hochfeichter|x|||Zollstraße 4|87561||1ml|wzv|m|1
+Landhaus Huber|x|||Blumengasse 3|87561||||m|1
+Landhaus Julia|x|||Lorettostraße 27 a|87561||1jf|x0w|m|1
+Landhaus Kienberg|x|||Oytalstraße 2 a|87561||||m|1
+Landhaus Kiesel|x|||Karatsbichlweg 6 a|87561||1ko|wxc|m|1
+Landhaus Kopp|x|||Speichackerstraße 14|87561||||m|1
+Landhaus Käufler|x|||Metzgerstraße 6|87561||||m|1
+Landhaus König|x|||Birgsauer Straße 11|87561||1h0|x1b|m|1
+Landhaus Leising|x|||Rechbergstraße 6|87561||||m|1
+Landhaus Maetzler|x|||Reichenbach 35a|87561||||m|1
+Landhaus Magdalena|x|||Reichenbach 55|87561||||m|1
+Landhaus Mandy|x|||Fuggerstraße 28 a|87561||||m|1
+Landhaus Math|x|||Unterer Winkelweg 15|87561||||m|1
+Landhaus Mayer|x|||Gelbe Buind 2|87561||1zy|wyq|m|1
+Landhaus Mayr|x|||Ludwigstraße 14|87561||||m|1
+Landhaus Menz|x|||Krappberg 1 a|87561||||m|1
+Landhaus Minikus|x|||Meyersoygasse 4 a|87561||||m|1
+Landhaus Müller|x|||Kornau 44|87561||||m|1
+Landhaus Ohrwumslar|x|||Rettenberger Straße 29|87561||||m|1
+Landhaus Panorama|x|||Stillachstraße 23|87561||1ll|wvl|m|1
+Landhaus Rietzler|x|||Rohrmooser Straße 30|87561||||m|1
+Landhaus Rohrmoser|x|||Baumannstraße 41a|87561||||m|1
+Landhaus Schmetterling|x|||Jauchen 1 a|87561||||m|1
+Landhaus Schmid|x|4||Kornau 34|87561||1kx|wpz|m|1
+Landhaus Schmid|x|||Kornau 34|87561||1kx|wpz|m|1
+Landhaus Schorsch|x|||Im Weidach 20|87561||||m|1
+Landhaus Schraudolf|x|||Riedweg 23|87561||||m|1
+Landhaus Schwand|x|||Schwand 4|87561||||m|1
+Landhaus Sonnenschein|x|||Spielhahnstraße 12|87561||||m|1
+Landhaus Spielmannsau|x|||Spielmannsau 6|87561||||m|1
+Landhaus Stefanie|x|||Maximilianstraße 2 a|87561||gfp|bae|m|1
+Landhaus Stefanie|x|||Maximilianstraße 4|87561||gfp|bae|m|1
+Landhaus Steinbock|x|||Weststraße 50 a|87561||||m|1
+Landhaus Steiner Christl|x|||Falkenstraße 6|87561||||m|1
+Landhaus Stoß|x|||Rubihornstraße 26|87561||||m|1
+Landhaus Tauscher|x|||Rettenberger Straße 21|87561||||m|1
+Landhaus Theresa|x|||Jauchen 3 a|87561||1nl|wuv|m|1
+Landhaus Titscher-Frick|x|||Weststraße 25|87561||||m|1
+Landhaus Viktoria|x|||Oberstdorfer Straße 10|87561||3nz|1dxq|m|1
+Landhaus Wirth|x|||Am Dummelsmoos 1|87561||||m|1
+Landhaus Zobel|x|||Walserstraße 19|87561||||m|1
+Landhaus am Bichl|x|||Plattenbichlstraße 5|87561||||m|1
+Landhaus am Bächle|x|||Kornau 42|87561||1ks|wpq|m|1
+Landhaus am Fellhorn|x|||Faistenoy 6|87561||||m|1
+Landhaus am Plattenbichl|x|||Plattenbichlstraße 13|87561||||m|1
+Landhaus am Schelmenhag|x|||Am Schelmenhag 13 a|87561||||m|1
+Landhaus am Schelmenhag|x|||Am Schelmenhag 13 a|87561||||m|1
+Landhaus an der Sonne|x|||Kornau 26|87561||1l0|wq9|m|1
+Landhaus im oberen Markt|x|||Nebelhornstraße 26|87561||||m|1
+Landhaus in d'r Wies|x|||Weststraße 50|87561||||m|1
+Leos Alpenblume|x|||Lochbachstraße 2|87561||||m|1
+Leos Alpenchalet|x|||Rohrmooser Straße 22|87561||||m|1
+Leos Bergwelt|x|||Im Weidach 22|87561||||m|1
+Lexar Hüs|x|||Oststraße 25|87561||||m|1
+Liebes!Loretto|x|||Lorettostraße 20 a|87561||||m|1
+Liebewein Barbara|x|||Fellhornstraße 14 a|87561||||m|1
+Lindenmaier Martha|x|||Plattenbichlstraße 36|87561||||m|1
+Lipka Barbara|x|||Maximilianstraße 17|87561||||m|1
+Lippar's Huimat|x|||Schraudolphstraße 2|87561||||m|1
+Litjens St. u. B.|x|||Scheibenstraße 3|87561||||m|1
+Loretto|x|||Lorettostraße 23|87561||||m|1
+Luxusapartments Am alten Rathaus|x|||Marktplatz 7|87561||||m|1
+Luxusapartments am Fuggerpark|x|||Fuggerstraße 20|87561||1l5|wz2|m|1
+Maison d'hôtes (nom non renseigné)|mh||||||148e|1mht|mo
+Maison d'hôtes (nom non renseigné)|mh||||||149d|1mi6|mo
+Maison d'hôtes (nom non renseigné)|mh|||6|87561||14t|x7x|mo
+Marianne Böck|x|||Rubihornstraße 31|87561||||m|1
+Marie-Theres|x|||Buindgasse 3|87561||||m|1
+Markushaus|ap|||Nebelhornstraße 47|87561||1lg|x20|mo
+Mathilde Distler|x|||Rettenberger Straße 33|87561||||m|1
+Melanie Gästehaus|x|||Walserstraße 28|87561||||m|1
+Menzel Karsten|x|||Förderreutherstraße 12|87561||||m|1
+Meschgbu, Fewo Allgäublick|x|||Speichackerstraße 7|87561||||m|1
+Michelar's Hüs|x|||Windgasse 6 a|87561||||m|1
+Milz Michael|x|||Rettenberger Straße 9|87561||||m|1
+Montana Haus, Arnold|x|||Trettachstraße 17|87561||||m|1
+Montana Haus, Berenfänger|x|||Trettachstraße 17|87561||||m|1
+Montana Haus, Bäcker|x|||Trettachstraße 17|87561||||m|1
+Montana Haus, Diss|x|||Trettachstraße 17|87561||||m|1
+Montana Haus, Dörfler|x|||Trettachstraße 17|87561||||m|1
+Montana Haus, Eickhoff|x|||Trettachstraße 17|87561||||m|1
+Montana Haus, Eisenhut|x|||Trettachstraße 17|87561||||m|1
+Montana Haus, Fritz|x|||Trettachstraße 17|87561||||m|1
+Montana Haus, Günther|x|||Trettachstraße 17|87561||||m|1
+Montana Haus, Hahn|x|||Trettachstraße 17|87561||||m|1
+Montana Haus, Heinzelmann|x|||Trettachstraße 17|87561||||m|1
+Montana Haus, Hettler|x|||Trettachstraße 17|87561||||m|1
+Montana Haus, Homann|x|||Trettachstraße 17|87561||||m|1
+Montana Haus, Huth|x|||Trettachstraße 17|87561||||m|1
+Montana Haus, Kautz|x|||Trettachstraße 17|87561||||m|1
+Montana Haus, Kohler|x|||Trettachstraße 17|87561||||m|1
+Montana Haus, Kraus|x|||Trettachstraße 17|87561||||m|1
+Montana Haus, Köllner|x|||Trettachstraße 17|87561||||m|1
+Montana Haus, Lang|x|||Trettachstraße 17|87561||||m|1
+Montana Haus, Manske|x|||Trettachstraße 17|87561||||m|1
+Montana Haus, Meißner|x|||Trettachstraße 17|87561||||m|1
+Montana Haus, Randelzofer|x|||Trettachstraße 17|87561||||m|1
+Montana Haus, Siedenberg|x|||Trettachstraße 17|87561||||m|1
+Montana Haus, Stark|x|||Trettachstraße 17|87561||||m|1
+Montana Haus, Thull|x|||Trettachstraße 17|87561||||m|1
+Moorbad Winterbetrieb|x|||Am Rauhen 3|87561||||m|1
+Murmeleshütte|ch|||2|87561||14x|x7p|mo
+Möller|ap|||Hauptstraße 44|||qzk|13mn|mo
+Müller Katja|x|||Am Bannholz 28|87561||||m|1
+Müller's Landhaus|x|||Schellenbergerstraße 9|87561||1ne|x0j|m|1
+N6|x|||Nebelhornstraße 6|87561||||m|1
+Naturferienwohnungen Geiger|x|||Birgsauer Straße 4|87561||||m|1
+Nebelhorn Appartementhaus|ap|||Nebelhornstraße 44|87561||1l4|x23|mo
+Neidhart Sofie|x|||Öschlesweg 4 a|87561||||m|1
+Nobis-Häusle|x|||Oytalstraße 8|87561||||m|1
+Nobis-Häusle Junior|x|||Oytalstraße 8|87561||||m|1
+Ob den zwei Stapfen|x|||Ludwigstraße 29|87561||||m|1
+Oberstdorf Ehrenamt|x|||Prinzregenten-Platz 1|87561||||m|1
+Oberstdorf Testbetrieb|x||||87561||||m|1
+Oberstdorfer BergLodge|x|||Freibauernstraße 12|87561||||m|1
+Oberstdorfer Dampfbierbrauerei|x|||Bahnhofplatz 8|87561||||m|1
+Oberstdorfer Einkehr|x|||Pfarrstraße 9|87561||||m|1
+Oberstdorfer Ferienwelt|x|||Ludwigstraße 19|87561||1kt|wze|m|1
+Oberstdorfer Huimat|x|||Nebelhornstraße 33 b|87561||||m|1
+Oberstdorfer Residenz|ap|||Wittelsbacherstraße 9|87561||1l1|wyn|mo
+Oberstdorfer Residenz 1|x|||Wittelsbacherstraße 8|87561||||m|1
+Oberstdorfer Residenz 2|x|||Wittelsbacherstaße 10|87561||||m|1
+Oberstdorfer Residenz 3|x|||Wittelsbacherstraße 9|87561||||m|1
+Oberstdorfer Traumblick|x|||Reute 11|87561||1mm|wu9|m|1
+Ohmayer Marianne|x|||Oststraße 17|87561||||m|1
+Patricia Rietzler|x|||Dietersberg 8 a|87561||||m|1
+Ponyhof Jachame Hüs|x|||Rubihornstraße 13|87561||||m|1
+Popp Ferienwohnung|x|||Sonnenstraße 12|87561||||m|1
+Quido|ap|||Quittelsdorf 6|||qy3|143x|mo
+Rappenkopf Ferienwohnungen|ap||||||1mi|wyc|mo
+Raps|ap|||Lerchenstraße 7|87561||1lu|wy4|mo
+Rehahn Klaus u. Marion|x|||Obere Stillachstraße 8|87561||||m|1
+Riefenhaus|x|||Maximilianstraße 7|87561||||m|1
+Ron's Guest House|x|||Ludwigstraße 5|87561||||m|1
+Rosemarie Zettler|x|||Poststraße 20|87561||||m|1
+Rotzler Peter|x|||Schelchwangweg 14|87561||||m|1
+Ruben 15|x|||Oberstdorfer Straße 1|87561||||m|1
+Rubi-Camp|x|||Rubinger Straße 34|87561||1q0|x0k|m|1
+Rubihaus Chalet|x|||Gartenstraße 1|87561||1lu|x1j|m|1
+SCHÜLE'S Chalet|x|||Ludwigstraße 39 a|87561||||m|1
+SCHÜLE'S Gesundheitsresort|x|||Ludwigstraße 37-41a|87561||1ko|wyk|m|1
+SCHÜLE'S Gesundheitsresort & Spa|x|4||Ludwigstraße 37 - 41 a|87561||1ko|wyk|m|1
+Sascha's Kachelofen|x|||Kirchstraße 3|87561||||m|1
+Scharl's Hüs|x|||Am Faltenbach 23|87561||||m|1
+Schittlerhaus Ferienwohnungen|x|||Sonnenkopfweg 4|87561||||m|1
+Schleich Franz|x|||Oststraße 34|87561||||m|1
+Schlummer Alp|x|||Rankgasse 1|87561||||m|1
+Schmid Ludwig|x|||Kornau 11|87561||||m|1
+Schraudolph Ludwig|x|||Schützenstraße 1|87561||||m|1
+Schraudolph Monika|x|||Schützenstraße 1+1a|87561||||m|1
+Schwalbennest|x|||Spielhahnstraße 22|87561||1l8|wyd|m|1
+Schweizerhaus|x|||Gartenstraße 10|87561||||m|1
+Schöll Silvia|x|||Reichenbach 30|87561||||m|1
+Schöne Ferienwohnungen|x|||Stillachstraße 9|87561||||m|1
+Schöne Zeit|ap||||||3np|qxi|mo
+Sesselalpe|x|||Sesselweg 10|87561||1k5|wk6|m|1
+Snowy Haus, Layer|x|||Reute 23|87561||||m|1
+Snowy Haus, Pfeiffer|x|||Reute 23|87561||||m|1
+Sonnenbichl, Koloska|x|||Dorfstraße 2|87561||||m|1
+Sonnenbichl, Pauls|x|||Dorfstraße 2|87561||||m|1
+Sonnenbichl, Schuth Ludwig|x|||Dorfstraße 2|87561||||m|1
+Sonnenbichl, Wagner|x|||Dorfstraße 2|87561||||m|1
+Sonnenheim Appartementhaus|ap|||Prinzenstraße 30|87561||1jp|x0n|mo
+Sonnenhof|ch|3||48|87561||1kf|wpz|mo
+Sonnenhof Blattner|x|||Fuggerstraße 30|87561||||m|1
+Sonnenhof Bode|x|||Fuggerstraße 30|87561||||m|1
+Sonnenhof Mues|x|||Fuggerstraße 30|87561||||m|1
+Sonnenhof Plaschnick|x|||Fuggerstraße 30|87561||||m|1
+Sonnenhof S. Blattner|x|||Fuggerstraße 30|87561||||m|1
+Sonnenhof Sattler|x|||Fuggerstraße 30|87561||||m|1
+Sonnenhof Schauermann|x|||Fuggerstraße 30|87561||||m|1
+Sonnenhof Schleifer|x|||Fuggerstraße 30|87561||||m|1
+Sonnenhof Waibel|x|||Schelchwangweg 15|87561||||m|1
+Sonnenhof Weber|x|||Fuggerstraße 30|87561||||m|1
+Sonnenhof Wegner|x|||Fuggerstraße 30|87561||||m|1
+Sonnenhof Wider-Horn|x|||Fuggerstraße 30|87561||||m|1
+Sonnenhof, Ochs|x|||Fuggerstraße 30|87561||||m|1
+Sonneninsel|x|||Reute 11|87561||1d9k|577|m|1
+Sonntag Anna|x|||Ehrenbergerstraße 2|87561||||m|1
+Sprecher Helga|x|||Rettenberger Straße 19|87561||||m|1
+Steffis Nest|x|||Brunnackerweg 6|87561||||m|1
+Steinbock|x|||Trettachstraße 6-8|87561||||m|1
+Steinbocknest|x|||Zu den Höfen 6|87561||||m|1
+Stockerhäusl|ch|||Reichenhaller Straße 76|83483||3qd|1hjf|mo
+Studio im Loft|x|||Ludwigstraße 7|87561||||m|1
+Suntheim Hermann|x|||Am Bannholz 22|87561||||m|1
+T13 Ferienwohnungen Schenk|x|||Trettachstraße 13|87561||||m|1
+Tannheimer Anton|x|||Söllengasse 1|87561||||m|1
+Tannheimer Laurentia|x|||Söllengasse 1|87561||||m|1
+Test-Haus Alpenblick|x|||Weststraße 30|87561||||m|1
+Thannheimer Andrea|x|||Kornau 45 a|87561||||m|1
+Thannheimer Andreas|x|||Kornau 33 b|87561||||m|1
+Thannheimer Bettina|x|||Trettachstraße 22|87561||||m|1
+Thannheimer Häusl|x|||Im Weidach 16|87561||1ne|wps|m|1
+Thannheimer Jörg|x|||Kornau 33 c|87561||||m|1
+Thaumiller Stefan|x|||Reichenbach 14|87561||||m|1
+Titscher-Frick|ap|||Weststraße 25|87561||1m2|wz3|mo
+Titzler Rosi|x|||Weststraße 40|87561||||m|1
+Trautmann Rosemarie|x|||Baumannstraße 31|87561||||m|1
+Unterm First|ap||||||1lv|x3p|mo
+Viktoria Appartements|x|||Oberstdorfer Straße 16|87561||1ss|x31|m|1
+Viktoria Chalet|x|||Oberstdorfer Straße 10a|87561||||m|1
+Viktoria Ferienhaus|x|||Oberstdorfer Straße 16|87561||||m|1
+Viktörle-Hüs|x|||Rechbergstraße 9|87561||1li|x1f|m|1
+Villa Alpjuwel|x|||Ludwigstraße 30|87561||||m|1
+Villa Arosa|x|||Wittelsbacherstraße 1 a|87561||||m|1
+Villa Aura|x|||Plattenbichlstraße 14|87561||||m|1
+Vogg G. und W.|x|||Stützlestraße 11 b|87561||||m|1
+Vogler Rita|x|||Klammstraße 43|87561||||m|1
+Voglerhaus|x|||Klammstraße 43|87561||1kh|wmy|m|1
+Waldgut|x|||Schwand 2|87561||||m|1
+Waldhäusle|x|||Kornau 5|87561||6iy|gfq|m|1
+Waldvogel Siegfried|x|||Am Dummelsmoos 13|87561||||m|1
+Weidachhof|x|||Breitachstraße 2|87561||||m|1
+Weis Maria|x|||Reithallenweg 2|87561||||m|1
+Werner Ottilia|x|||Dorfstraße 10|87561||||m|1
+Wesan Ute|x|||Plattenbichlstraße 27|87561||||m|1
+Wiederkehr|x|||Nebelhornstraße 27 a|87561||||m|1
+Wiesenhäusl|x|||Burmentengässle 4|87561||3pz|1hib|m|1
+Wiesner Hans-Joachim|x|||Schmittegasse 5|87561||||m|1
+Winter Helga|x|||Lindenstraße 4|87561||||m|1
+Wittelsbacher Hof|x|||Prinzenstraße 24|87561||1k7|x0e|m|1
+Wohnmobilstellplatz Oberstdorf|x|||Hermann-von-Barth-Straße 9|87561||||m|1
+Wohnung Klein|x|||Reithallenweg 12|87561||||m|1
+Woljas Körbele|x|||Naglergasse 12|87561||||m|1
+Zirkuswagen Zurell|ap||||||41h|q84|mo
+berglieb Ferienwohnung|x|||Im Weidach 19|87561||||m|1
+das Volks|x|||Baumannstraße 23 a|87561||||m|1
+der Landhof|x|||Birgsauer Straße 8|87561||||m|1
+Özkurt-2|ap||||||3nb|qxi|mo
+Übelhör Waltraud|x|||Gerberstraße 15|87561||1n4|x1v|m|1

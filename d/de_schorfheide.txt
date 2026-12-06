@@ -1,0 +1,15 @@
+@de_schorfheide|52.7|13.3|de|Schorfheide
+Auberge|h|||Magistrale 1|16244||152|30f|o
+Bed and Breakfast|ah|||Ernst-Thälmann-Straße 22|16244||1mp|1tg|o
+Cafe Wildau|h|||Wildau 19|16244||1li|2pe|o
+EJB Werbellinsee|ah||||||1q2|3ap|o
+Fontane Hotel|h|||Am See 7|16244||1n8|35e|o
+Haus Arton|mh||||||1n3|35u|o
+Hotel Gut Sarnow|h|||Eichhorster Chaussee 5|16244||1lp|28z|o
+Naturfreundehaus Üdersee|ah|||Üdersee Süd 111|16244||19w|2u0|o
+Omas Speisekammer|h||||||1ap|3gp|o
+Pension / Kaffeestube "An der Eiche"|mh||||||1g6|2kt|o
+Pension Altermann|mh|||Liebenthaler Weg 31|16244||1kn|1r5|o
+Pension Märkische Bauernstube|mh|||Eberswalder Straße 5|16244||1a6|3gu|o
+Kapitänshaus Zerpenschleuse|ch||||||158|1ty|mo
+Schluftis Waldvilla|ch|||Alte Schulstraße 8|16244||1w2|1a6|mo

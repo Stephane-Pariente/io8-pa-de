@@ -1,0 +1,17 @@
+@de_straelen|51.2|6.1|de|Straelen
+Gasthof Zum Siegburger|h|||Annastraße 13|47638||1v8|1a8|o
+Gaststätte Pension Schaffers|mh|||Dorfstraße 2|47638||1m8|19g|o
+Straelener Hof|h|||Annastraße 68|47638||1ui|1a3|o
+"Ferien in Kastanienburg"|ap|||Veenweg 40|47638||1lt|vq|mo
+Appartement touristique (nom non renseigné)|ap|||Kromsteg 52|47638||1x1|1g6|mo
+Ferienhaus "Uttas Lodge"|ch|3||Passerweg 16|47638||22n|1a7|mo
+Ferienwohnung "Borghs"|ap|||Nordwall 46|47638||1wf|1ac|mo
+Ferienwohnung "Casa MaLu Straelen"|ap|||Schillerstraße 7|47638||1vm|17y|mo
+Ferienwohnung "Casa Straelen"|ap|||Annastraße 46|47638||1uu|1a7|mo
+Ferienwohnung "Heide"|ap|||Heronger Straße 19|47638||1rh|1ax|mo
+Ferienwohnung "Hermans"|ap|||Walbecker Straße 21|47638||1wt|1ad|mo
+Ferienwohnung "Zand"|ap|||Zand 23|47638||1sn|1b5|mo
+Ferienwohnung in Straelen|ap|||Karl-Arnold-Straße 50|47638||1tp|197|mo
+Ferienwohnungen "Zur Alten Schmiede"|ap|4||Liebfrauenweg 1|47638||1fu|16a|mo
+Pension "Goumans"|ap|||Kiewittstraße 1|47638||1h8|17m|mo
+Pension "Horst"|ap|||Niederdorfer Straße 68a|47638||1g6|12g|mo

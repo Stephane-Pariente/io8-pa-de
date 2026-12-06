@@ -1,0 +1,4 @@
+@de_siebeldingen|49.1|7.9|de|Siebeldingen
+Gästehaus Lilo|mh|||Karl-Wolf-Straße 1|||u8|14x|o
+Landhotel Sonnenhof|h|||Mühlweg 2|76833||u8|14i|o
+Villa Königsgarten|h|||Bismarckstraße 1|76833||un|16r|o

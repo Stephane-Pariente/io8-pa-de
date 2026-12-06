@@ -1,0 +1,8 @@
+@de_hainichen|50.8|12.9|de|Hainichen
+Brauhofstube|mh||||||1c3|1qa|o
+Gasthof zu Oberrossau|ah||||||1hs|1dx|o
+Pension Roland Remke|h|||Gellertstraße 11|09661||1bb|1qf|o
+Pension Zieger|mh||||||1d3|2aa|o
+Zimmervermietung|mh||||||1hs|1c6|o
+Zimmervermietung  Graupner|mh||||||1aq|1qf|o
+Monteur- und Ferienwohnung Weber|ap|||Hauptstraße 35|09661||z2|20o|mo

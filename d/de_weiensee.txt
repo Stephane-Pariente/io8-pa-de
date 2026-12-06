@@ -1,0 +1,5 @@
+@de_weiensee|51.0|10.9|de|Weißensee
+Hotel am Fischhof|h||||||1it|19j|o
+Pension Auenhof Mänz|mh||||||1p3|1o7|o
+Pension Ratsgasse|mh|||Landgräfin-Jutta-Straße 48|99631||1ji|1a4|o
+Promenadenhof|h|||Promenade 16|99631||1jk|1bh|o

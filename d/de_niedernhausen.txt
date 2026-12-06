@@ -1,0 +1,8 @@
+@de_niedernhausen|50.0|8.2|de|Niedernhausen
+H+ Hotel Wiesbaden Niedernhausen|h|4|254|Zum Grauen Stein 1|65527||14p|zx|o
+Gasthaus zum Lindenkopf|mh|||Limburger Straße 6|65527||1bc|11x|o
+Hotel Engel Niedernhausen|h|||Wiesbadener Straße 43|65527||17p|wd|o
+Hotel Garni Niedernhausen|h|||Am Schäfersberg 2|65527||184|yf|o
+Altes Försterhaus|ap||||||1c2|123|mo
+Ferienwohnung-Stöhr|ap|||Imkerweg 13|65527||1b0|xc|mo
+Fewo Chris|ap|||Kreuzweg 12|65527||19w|xa|mo

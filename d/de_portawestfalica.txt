@@ -1,0 +1,16 @@
+@de_portawestfalica|52.0|8.7|de|Porta Westfalica
+Alt-Hausberge|h|||Hauptstraße|32457||1ua|1pl|o
+Alter Förster|h||||||1et|13r|o
+Bach Hotel|h|3||Zur Porta 14|32457||1xo|1sl|o
+Dorfkrug Beckert|h|||Eisberger Straße 75|32457||1rm|1yk|o
+Gasthof Prinsenhof|h|||Möllberger Straße 254|32457||1kr|1qs|o
+Hotel Restaurant WeserSchiffchen|h|||Unterloh 62|32457||1ln|195|o
+Jugendherberge Porta Westfalica|ah|||Kirchsiek 30|32457||1ub|1rv|o
+Landgasthaus Veltheimer Hof|h|||Ravensberger Straße 71|32457||1ia|1vk|o
+Landhaus Waldeslust|h|||Heerweg 16|32457||1qx|1oi|o
+Pension Körting|mh|||Ravensberger Straße 90|32457||1hu|1wf|o
+Pension Zum Angestellten|mh|||Hauptstraße 37|32457||1u7|1pj|o
+Waldhotel|h|||Findelsgrund 81|32457||1rl|1pw|o
+Hôtel (nom non renseigné)|h||||||1mk|1p9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1mk|1p9|mo
+Motel (nom non renseigné)|mo||||||1mi|1pa|mo

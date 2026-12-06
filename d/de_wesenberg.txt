@@ -1,0 +1,31 @@
+@de_wesenberg|53.1|10.4|de|Wesenberg
+Familotel Borchard's Rookhus|h|4|40|Am Labus 12|17255||1jz|jjw|o
+Rookhus|h|4|40|Am Labus 12|17255||1jv|jjt|o
+Altes Hospital|mh|||Vor dem Mühlentor 7|17255||1e3|juw|o
+Bed & Breakfast|ah|||Vor dem Wendischen Tor 35|17255||1ea|js6|o
+FamilyHus Appartements|mh|||Kohschietgang 1|17255||1ek|jtm|o
+Feriendorf Drewensee|mh||||17255||18k|kbx|o
+Hotel & Waldrestaurant Johannesruh|h|||Johannesruh 1|17255||143|jr0|o
+Kanu-Mühle|mh|||Havelmühle 1|17255||1dz|jy8|o
+Park Residenz Bei Wu|mh|||Am Weißen See 3|17255||1ge|jlm|o
+Seehotel & Restaurant "Zum Löwen"|h|3||Schleusengasse 11|17255||ti|k0z|o
+Zur Linde|h|||Dorfstraße 21|23858||5p2|174|o
+ars vivendi|mh|||Pelzkuhler Straße 17a|17255||tg|k0c|o
+Appartement touristique (nom non renseigné)|ap||||||1fj|jn0|mo
+Bauwagen|ch||||||13h|jp5|mo
+Café am Woblitzsee|ap|||Fischereihof 16|17255||1en|jwi|mo
+Chalet (nom non renseigné)|ch||||17255||18k|kc6|mo
+Chalet (nom non renseigné)|ch|||Am Drewensee 6|17255||181|kbw|mo
+Ferienhaus Strasen|ap||||||tk|k0s|mo
+Ferienhaus am Jägergraben|ch|||Ringstraße 39|17255||1ep|jsy|mo
+Ferienwohnung Am Heegesee|ap||||||13l|jp1|mo
+Ferienwohnung Straußenhof|ap|||Belower Straße 2|17255||1i3|k85|mo
+Ferienwohnung am Pälitzsee|ap|||Pelzkuhler Straße 11|17255||to|k0g|mo
+Ferienwohnungen|ap||||||1fd|jna|mo
+Old Well|ap|||Belower Straße 10|17255||1ix|k7a|mo
+Tante Polly Ferienhof|ap|||Pelzkuhler Straße 1|17255||u6|k0i|mo
+Tiny House 1|ch||||||13g|jp7|mo
+Tiny House 2|ch||||||13g|jp6|mo
+Tiny House 3|ch||||||13f|jp8|mo
+Villa Pusteblume|ap|||Burgweg 1|17255||1ed|juh|mo
+Wohnwagen|ch||||||13e|jp6|mo

@@ -1,0 +1,7 @@
+@de_egeln|51.8|11.3|de|Egeln
+Burgherberge|h|||Wasserburg 6|39435||140|126|o
+Carmens kleine Pension|h|||Magdeburger Chaussee 23|39435||187|131|o
+Gästewohnung Katharina|h|||Tarthuner Straße 21|39435||11y|111|o
+Hotel & Restaurant Weißer Schwan|h||||||14r|10w|o
+Pension Otto|mh|||Magdeburger Chaussee 4|39435||17p|11t|o
+Pension Zum Bauernhof|h|||Breiteweg 37|39435||13v|10j|o

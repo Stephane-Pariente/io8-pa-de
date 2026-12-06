@@ -1,0 +1,10 @@
+@de_damp|54.4|9.9|de|Damp
+Ostsee Resort|h||||||1ey|xy|o
+Albatros|ch|||Windrose 481|24351||1fj|vi|mo
+Ferienhaus Damp am Meer|ch|||Zum Wikinger 410|24351||1g4|wd|mo
+Ferienhaus Schindler|ch|||Zum Piraten 330|24351||1fj|wh|mo
+Ferienhaus in Damp|ch|||Hans-Damp-Straße 375|24351||1fp|w0|mo
+Haus Falster|ap|||Seeuferweg 4|24351||1ea|xa|mo
+Haus Fünen|ap|||Seeuferweg 3|24351||1e9|x8|mo
+Haus Langeland|ap|||Seeuferweg 5|24351||1ea|xe|mo
+Wikky|ch|||Zum Wikinger 444|24351||1g4|w0|mo

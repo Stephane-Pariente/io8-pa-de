@@ -1,0 +1,18 @@
+@de_warin|53.6|11.5|de|Warin
+Hotel "Am Wariner See"|h|||Wismarsche Straße 58|19417||1jy|1jd|o
+Pic|h|||Ziegelberg 13a|19417||1js|1ox|o
+Chalet (nom non renseigné)|ch|||Uferweg 2|19417||1ia|1j6|mo
+Chalet (nom non renseigné)|ch|||Schilfweg 3|19417||1lp|1lm|mo
+Feriendorf Warnabi|ch||||||1gp|1yq|mo
+Ferienhaus Engel 1|ch|||Uferweg 13|19417||1ib|1iy|mo
+Ferienhaus Engel 2|ch|||Uferweg 12|19417||1ic|1iz|mo
+Ferienhaus GlammSeeHase|ch|||Uferweg 4|19417||1i9|1j2|mo
+Ferienhaus Glammseeblick|ch|||Uferweg 5|19417||1i8|1j1|mo
+Ferienhaus Marie|ch|||Uferweg 8|19417||1ia|1j1|mo
+Ferienhaus Seenland|ch|||Uferweg 11|19417||1id|1j0|mo
+Ferienhaus Seewald am Glammsee|ch|||Uferweg 16|19417||1i9|1it|mo
+Ferienhaus Warin|ch|||Uferweg 1|19417||1ib|1j7|mo
+Glammseehaus|ch|||Uferweg 10|19417||1i9|1ix|mo
+Glammseehaus Ulla|ch|||Uferweg 6|19417||1ic|1j4|mo
+Haus ‚Landtraum im Traumland Mecklenburg‘|ap|||Pennewitt 19|19417||1ry|1v9|mo
+Seeteufelhaus|ch|||Uferweg 15|19417||1ia|1it|mo

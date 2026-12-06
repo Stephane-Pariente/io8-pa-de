@@ -1,0 +1,7 @@
+@de_ahrensbok|53.8|10.4|de|Ahrensbök
+Ahrensböker Hof|h|||Lübecker Straße 7|23623||1m7|1ca|o
+Kurhaus Ahrensbök|mh|||Lübecker Straße 127|23623||1jb|1dh|o
+Pension Mira|mh||||||1sl|1jp|o
+Ferienwohnung|ap|||Plöner Straße 25|23623||1nl|1bz|mo
+Ferienwohnung Buttermühle|ap|||Lübecker Straße 77|23623||1ku|1db|mo
+Ferienwohnung Ostsee Stern|ap|||Grevesmühlener Weg 8|23623||1kq|18y|mo

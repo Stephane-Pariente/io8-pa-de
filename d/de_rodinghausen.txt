@@ -1,0 +1,8 @@
+@de_rodinghausen|52.1|8.3|de|Rödinghausen
+Ferienwohnung|mh||2||32289||16x|1d2|o
+Haus Wiehenperle|mh||2|Sonnenwinkel 4|32289||16x|1dt|o
+DJH-Rödinghausen|ah|||Zum Nonnenstein 21|32289||17t|1bv|o
+Famillienbegegnungsstätte|ah|||Auf der Drift 25|32289||16m|1kn|o
+Ferienhof Quest|mh|||Vor den Bäumen 10|||16l|1wx|o
+Gasthof zum Nonnenstein|h|||Kapellenstraße 3|32289||16v|1dg|o
+Pension Panorama|mh|||Sonnenwinkel 7|32289||16w|1dy|o

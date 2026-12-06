@@ -1,0 +1,7 @@
+@de_ormont|50.2|6.3|de|Ormont
+Hotel Mooshaus|h||25||||to|t2|o
+Bei Lonnen|mh|||Kirchweg 2|54597||zb|13o|o
+Beim Schneider|ap|||Kirchweg 4|54597||za|13u|mo
+Chalet (nom non renseigné)|ch||||||to|t6|mo
+Ferienwohnung Eifel Ardennen "Altes Forsthaus"|ap||||||yj|148|mo
+Rosenhof|ch|||Kirchweg 10|54597||zl|14c|mo

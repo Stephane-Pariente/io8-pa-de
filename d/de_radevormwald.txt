@@ -1,0 +1,4 @@
+@de_radevormwald|51.1|7.2|de|Radevormwald
+DJH Jugendherberge Radevormwald|ah||28|Telegrafenstraße 50|42477||uk|15v|o
+M&M Park Hotel|h||15|Telegrafenstraße 18|42477||tc|16p|o
+M&M Löwen Hotel|h||12|Kaiserstraße 79|42477||sj|17y|o

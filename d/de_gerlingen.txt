@@ -1,0 +1,8 @@
+@de_gerlingen|48.6|8.9|de|Gerlingen
+DoblerGreen|h|3|167|Dieselstraße 31|70839||1ld|1bm|o
+Mercure Hotel Stuttgart Gerlingen|h|4|95|Dieselstraße 2|70839||1ka|1d0|o
+Hotel Toy|h|||Raiffeisenstraße 5|70839||1kl|1az|o
+Krone|h|||Hauptstraße 28|70839||1je|18t|o
+Kulinarium|h|||Mahdentalstraße 111|70569||17m|1ar|o
+bonjour Tagungshotel Stuttgart-Gerlingen|h|||Weilimdorfer Straße 70|70839||1kb|1br|o
+Hôtel (nom non renseigné)|h|||Max-Eyth-Straße 16|70839||1k5|1bw|mo

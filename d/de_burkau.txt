@@ -1,0 +1,5 @@
+@de_burkau|51.0|14.0|de|Burkau
+Gaststätte & Pension Jiedlitz|h|||Lindenstraße 9|01906||1lu|1oo|o
+JGH Panschwitz-Kuckau|ah||||||1t7|1h8|o
+Pension Wiesengrund|mh|||Straße der Jugend 6A|01906||1bw|1dv|o
+Ferienwohnung|ap|||Hauptstraße 156|01906||1fa|1ir|mo

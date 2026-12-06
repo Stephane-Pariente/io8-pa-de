@@ -1,0 +1,4 @@
+@de_vorra|49.4|11.3|de|Vorra
+Gasthof Stiegler|h|||32|91247||12b|1a8|o
+Heuhotel Fischbeck|mh|||Hauptstraße 27|91247||17w|1hq|o
+Falkenberghaus|ch|||Meinfelder Weg 5|91247||1cm|1jj|mo

@@ -1,0 +1,4 @@
+@de_neukirchenvormwald|48.5|13.3|de|Neukirchen vorm Wald
+Gasthaus-Pension Stoaberger Hof|h|||26|94154||1gn|12r|o
+Gasthof Kerschbaum - Diskothek Büchl|mh||||||1hp|ws|o
+Hôtel (nom non renseigné)|h|||1|94154||1g2|13x|mo

@@ -1,0 +1,8 @@
+@de_grafingbeimunchen|47.9|11.8|de|Grafing bei München
+Hasi’s Hotel|h|3|26|Griesstraße 5|85567||143|1a9|o
+Bauer|h||7|Hauptstraße 8|85567||13d|13q|o
+Aschauer Hof|mh|||Aßlinger Straße 6|85567||xn|1hs|o
+Pension Egglhof|mh|||Blumenstraße 10|85567||ys|1i8|o
+Appartement touristique (nom non renseigné)|ap||2||||143|1ag|mo
+Hanni|ap||2|Aiblinger Straße 3|85567||131|18h|mo
+Ferienwohnung Grafing|ap|||Attelstraße 8|85567||zj|1ft|mo

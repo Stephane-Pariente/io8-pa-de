@@ -1,0 +1,10 @@
+@de_mitterfels|48.8|9.4|de|Mitterfels
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Cafe-Pension Schwarz|pe|||Burgstraße 14|94360||13ih|ws||1
+Fischer Veri|mh|||Burgstraße 26|94360||1bm|pb1|o
+Gasthof "Zur Post"|pe|||Burgstrasse 22|94360|||||1
+Hotel Breitenburg|h||||||13d2|188|o
+Landgasthof Fischer Veri|h|||Burgstraße 24|94360|||||1
+Reiterhof Gürster|pe|||Scheibelsgrub 21|94360|||||1
+Jugendzeltplatz Mitterfels|cp|||Waldringstraße 21a|94360||||m|1
+Jugendzeltplatz Mitterfels|cp|||Waldringstraße 21 a|94360||||m|1

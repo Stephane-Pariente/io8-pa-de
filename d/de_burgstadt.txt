@@ -1,0 +1,9 @@
+@de_burgstadt|49.6|9.1|de|Bürgstadt
+Main-Vinotel|h||20|Bainweg 1|63927||xo|1bh|o
+Adler Landhotel|h||||||vv|1aw|o
+Centgraf|h|||Josef-Ullrich-Straße 11|||w0|19v|o
+Hoang Hotel & Restaurant|h|||Markt 23|09217||a6f|skt|o
+Hotel Stern|h||||||vw|1b1|o
+Landhotel Goldener Löwe|h|||Burkersdorfer Straße 122|09217||a9p|sl7|o
+Ferienwohnung Fam. Leis|ap|||Krummgasse 10|63927||vy|1a5|mo
+Main Boarding House|ap|||Am Stadtweg 5|63927||tk|193|mo

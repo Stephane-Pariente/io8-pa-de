@@ -1,0 +1,5 @@
+@de_sallgast|51.4|13.7|de|Sallgast
+Gästehaus Diana|mh|||Hauptstraße 29|03238||1lg|191|o
+Gästehaus am Lausitzring|h|||Hauptstraße 24|03238||1ao|17m|o
+Pension und Gaststätte Fuchsbau|mh|||Wormlager Straße 2a|03238||1by|1a5|o
+Chalet (nom non renseigné)|ch||||||1cd|1h2|mo

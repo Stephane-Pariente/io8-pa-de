@@ -1,0 +1,5 @@
+@de_geyer|50.5|12.8|de|Geyer
+Gruppenhaus Geyer|ah||||||zs|v7|o
+Pöhlbergblick|mh|||Greifenbachstraße 36|09468||103|124|o
+Zum Hammer|ah|||Anton-Günther-Weg 1|09468||zo|v2|o
+Ferienwohnung Haus Feig|ap|||Thumer Straße 13|09468||zh|wt|mo

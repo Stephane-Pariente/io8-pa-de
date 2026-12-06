@@ -1,0 +1,9 @@
+@de_eschau|49.6|9.1|de|Eschau
+Baumhaushotel Wipfelglück|h||||||1h6|1dn|o
+Hotel Schmitt|h|||Urbanusstraße 12|63933||1in|1c3|o
+Hubertus-Hof|h|||Bayernstraße 45|63863||1z3|1ds|o
+Landgasthof Rose|h|||Wintersbacher Straße 70|||211|1md|o
+Pension Zum Löwen|mh|||Mühlgasse 10|63863||1pg|17l|o
+Schullandheim Hobbach|ah|||Bayernstraße 4|63863||1zu|1fi|o
+Spessartfrieden|mh||||||1i5|194|o
+Maison d'hôtes (nom non renseigné)|mh||||||1i3|19q|mo

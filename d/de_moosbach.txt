@@ -1,0 +1,25 @@
+@de_moosbach|49.4|12.3|de|Moosbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof "Zum Weißen Roß"|pe|||Dorfstraße 1|92709|||||1
+Gasthof Brandstätter|pe|||Hauptstraße 6|92709|||||1
+Gasthof Krone|h||||||1h0|un|o
+Herbert-Kießling-Wanderheim|h|||Ödpielmannsberg 21|92709|||||1
+Landgasthof Zum Goldenen Löwen|pe|||Marktplatz 8|92709|||||1
+Landhotel "Zum Goldenen Kreuz"|h|3||Saubersrieth 12|92709||1bx|xg||1
+Ferienhaus Ingrid Bergmann|ap|||Frühlingsstraße 5|92709||||m|1
+Ferienwohnung Anna|ap|||Pfaffenrieth 1|92709||||m|1
+Ferienwohnung Beim Kellerbauern|ap|||Heumaden 9|92709||||m|1
+Ferienwohnung Beim Sägmüllner|ap|||Sägmühle 18|92709||||m|1
+Ferienwohnung Beugler|ap|||Raiffeisenstraße 5|92709||||m|1
+Ferienwohnung Forster|ap|||Tulpenweg 8|92709||||m|1
+Ferienwohnung Haus Erna|ap|||Steinling 26|92709||||m|1
+Ferienwohnung Haus Hanni|ap|||Nelkenweg 3|92709||||m|1
+Ferienwohnung Haus Inge|ap|||Saubersriether Straße 32|92709||||m|1
+Ferienwohnung Ozonhallenbad|ap|||Strehbergweg 21|92709||||m|1
+Ferienwohnung Putzer|ap|||Pfreimdhang 9|92709||||m|1
+Ferienwohnung Schwabl|ap|||Lerchenweg 14|92709||||m|1
+Ferienwohnung Schötz|ap|||Steinling 36|92709||||m|1
+Ferienwohnung Waldblick|ap|||Saubersrieth 19|92709||||m|1
+Haflingerhof Grünbauer|ap|||Ödbraunetsrieth 14|92709||||m|1
+Haus Heidi|ap|||Saubersriether Straße 3|92709||||m|1
+Hôtel (nom non renseigné)|h||||||1h5|ui|mo

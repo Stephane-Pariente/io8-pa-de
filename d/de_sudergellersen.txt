@@ -1,0 +1,3 @@
+@de_sudergellersen|53.1|10.2|de|Südergellersen
+Hotel Wassermühle|h|||Hauptstraße 3|21394||wy|131|o
+Pension Salt & City|mh||||||173|x3|o

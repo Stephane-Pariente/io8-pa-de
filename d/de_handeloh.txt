@@ -1,0 +1,10 @@
+@de_handeloh|53.1|9.7|de|Handeloh
+Buschburs Ferien und Reiterhof|mh|||Am Stühberg 17|21256||168|sp|o
+Gasthof Heidekrug|mh|||An der B3 10|21256||16v|tz|o
+Hotel Fuchs|h|||Hauptstraße 35|21256||13r|14k|o
+Krögers Gasthof|h|||Hauptstraße 33|21256||13w|145|o
+Baalshof Ferienwohnung|ap||||||143|10i|mo
+Ferienwohnung|ap|||Handeloher Straße 65a|21256||19c|15r|mo
+Ferienwohnung Johmshof|ap|||Wörmer Straße 7|21256||14q|11a|mo
+Jobenshof Ferienhaus|ch|||Im Seevegrund 1|21256||129|182|mo
+Schanzenhof Ferienwohnung|ap|||Zur Schanze 2|21256||142|102|mo

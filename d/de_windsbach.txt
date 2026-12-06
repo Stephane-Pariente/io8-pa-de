@@ -1,0 +1,7 @@
+@de_windsbach|49.1|10.7|de|Windsbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus Arnold|mh|||Veitsaurach K 1|91575||1gj|1fc|o
+Gasthaus Pension Rezatgrund|pe|||Retzendorf 19|91575|||||1
+Gasthaus zum goldenen Hirschen|h||||||1gi|1fb|o
+Landgasthof Schwarz|h|||Veitsaurach H H7|91575||1gm|1em|o
+Ferienwohnung Windsbach|ap|||Johann-Sebastian-Bach-Ring 61|91575||14p|122|mo

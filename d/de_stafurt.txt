@@ -1,0 +1,11 @@
+@de_stafurt|51.7|11.4|de|Staßfurt
+Aldo|h||||||15q|1i4|o
+Burgas|h|||Hohenerxlebener Straße 100|39418||15y|1gu|o
+Landhaus Förderstedt|mh|||Alte Üllnitzer Straße 2|39443||1iw|1we|o
+Paul Pension|mh|||Grabenstraße 3|39443||1oo|1jo|o
+Pension Am Bahnhof|mh||||||15r|1fw|o
+Salzland Center|h|||Hecklinger Straße 80|39418||15s|1dl|o
+Schloss Herberge Hohenerxleben|h|||Friedensallee 27|39443||16r|1z2|o
+Ferienhaus Christoph|ch|||Rathmannsdorfer Straße 61|39418||yu|1hy|mo
+Ferienhaus Kleine Kirche|ch|||Bornscher Weg 6|39443||1pn|1i7|mo
+Maison d'hôtes (nom non renseigné)|mh|||Karlstraße 1a|||15u|1gn|mo

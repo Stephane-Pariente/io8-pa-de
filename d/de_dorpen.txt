@@ -1,0 +1,5 @@
+@de_dorpen|52.8|7.2|de|Dörpen
+Hotel Borchers|h|3|||||199|13m|o
+Ferienwohnung Anni|ap||||||1bk|150|mo
+Ferienwohnung Rieka|ap|||Lange Berge 7|26892||19l|10j|mo
+Hôtel (nom non renseigné)|h||||||1a2|xs|mo

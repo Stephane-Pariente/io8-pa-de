@@ -1,0 +1,4 @@
+@de_zellammain|0|0|de|Zell am Main
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienwohnung Gartenblick|ap|||Dr. Bolza Ring 5|97299||||m|1
+Ferienwohnung Weinbergblick|ap|||Nordstraße 17|97299||||m|1

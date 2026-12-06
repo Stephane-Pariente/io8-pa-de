@@ -1,0 +1,23 @@
+@de_neuhausamrennweg|50.3|10.9|de|Neuhaus am Rennweg
+Hotel "Am Rennsteig"|h|2|18|Schmalenbuchener Straße 2|98724||1nx|1ws|o
+Gästezimmer Ulbrich|mh||2|Sonneberger Straße 78|98724||1l4|1vt|o
+Alte Porzelline|h|||Eisfelder Straße 16|98724||1md|1tt|o
+Boutique Hotel am Bahndamm|h|||Am Bahndamm 2|98724||1qn|2cq|o
+Café Pension Hutschenreuther|mh|||Hiftenberg 6|98724||1bf|16p|o
+Elkes Jägerstube|mh|||Neumannsgrunder Straße 6|98724||1cl|1be|o
+Gasthaus Pension "Alsbachberg"|mh|||Hauptstraße 15|98724||1dp|1al|o
+Gasthof Thomas Müntzer|mh|||Neumannsgrund 4|98724||18x|1a9|o
+Haus Rosenbaum|mh|||Hiftenberg 3|98724||1bl|16e|o
+Hotel Hirsch|h|||Sonneberger Straße 132|98724||1k6|1wx|o
+Hotel Schieferhof|h|||Eisfelder Straße 26|98724||1m0|1tb|o
+Hotel Thüringer Wald|h|||Straße des Friedens 7|98724||1mu|2fh|o
+Pension Zur Talsperre|mh|||Unterlandstraße 55|98724||1h0|176|o
+Reiterhof Kirchner|mh|||Kirchweg 54|98724||1nb|1vz|o
+Rennsteighotel Herrnberger Hof|h|||Eisfelder Straße 44|98724||1lb|1ry|o
+Rennsteigpension Trautwein|mh|||Am Rennsteig 1|98724||1d2|1b7|o
+Waldhotel Feldbachtal|h|||Schulweg 3|98724||1v2|275|o
+Zur Schwarzaquelle|h||||||1go|18f|o
+Ferienhaus Hellmich|ch|||Unterlandstraße 64|98724||1hb|16x|mo
+Haus Rennsteigrose|ap|||Alter Weg 1|98724||1ci|1be|mo
+Manuelas Urlaubsparadies|ap|||Unterlandstraße 68|98724||1hb|16r|mo
+Wanderhütten an der Rennsteigbaude|ch|||Bernhardsthal 2a|98724||1k4|1nv|mo

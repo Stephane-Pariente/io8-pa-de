@@ -1,0 +1,111 @@
+@de_sanktenglmar|47.4|7.0|de|Sankt Englmar
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Angerhof|h|||Am Anger 38|94379||4pc|rql||1
+Angerhof Sport- und Wellnesshotel|h|4||Am Anger 38|94379||cd1|1903|o
+Berghotel Maibrunn GmbH & Co.KG|h|||Maibrunn 1|94379|||||1
+Bio-, Naturland- und Erlebnisbauernhof Beim Angerbauer|pe|||Hienhartweg 35|94379|||||1
+Familotel "Beim Simmerl"|h|4||8|94379||cgq|18lu|o
+FeWo "Linde"|h||||||cgx|18ls|o
+FeWo Karlheinz Six|h||||||ch5|18mf|o
+Gasthof Buglhof|pe|||Glashütt 1|94379||cb6|190c||1
+Gasthof Reiner|h|||Grün 8|94379|||||1
+Haidberghof|mh|||Haidberg 1|94379||cl9|18th|o
+Haus Bayerweg|h||||||cd6|18xq|o
+Haus Tannenhof|h|||Hirschensteinweg 6|94379||cdu|191b|o
+Hotel Gut Schmelmerhof|h|||Rettenbach 24|94379||c53|195k||1
+Hotel Reinerhof|h|||Grün 9|94379||cfy|18oo||1
+Predigtstuhl Resort|h|3||Am Predigtstuhl 2|94379||cdp|190h|o
+Privatpension Bergschütz|h|||Maibrunn 13|94379||cgx|18m4|o
+Apartmán Petr|ap||1|Am Predigtstuhl 2|94379||cdb|1902|mo
+Alps Resorts - Englmar Chalets|ch|||Zipflwiesstraẞe 30|||ccv|190y|mo
+Apartment Abendsonne|x|||Am Predigstuhl 2|94379||fci|e8a|m|1
+Apartment Relaxoase|ap|||Am Predigtstuhl 2|94379||||m|1
+Apartment by Gabi|ap|||Am Predigtstuhl 2|94379||||m|1
+Apartmenthaus Schmelmer GbR|ap|||Rathausstr. 14|94379||||m|1
+Apartments Jäck|ap|||Am Predigtstuhl 2|94379||||m|1
+Appartement Heike|ap|||Am Predigtstuhl 2|94379||||m|1
+Appartement Honey|ap|||Am Predigtstuhl 2|94379||||m|1
+Appt. Donautalblick|ap|||Am Predigtstuhl 2|94379||||m|1
+Auszeit - Appartements|ap|||Echingerweg 8D|94379||||m|1
+Bayerwald Fewo Brinckmann|ap|||Am Predigtstuhl 4|94379||||m|1
+Beim Beckerbauern|ap|||Klinglbach 4a|94379||||m|1
+Bergerlebnis Natur pur|ap|||Am Predigtstuhl 2|94379||||m|1
+Berghaus Julia|ap|||Hienhartweg 43|94379||ccr|18zc|m|1
+Blockhaus 7 & 10 Zipflwiese|ap|||Hirschensteinweg 3|94379||||m|1
+Blue Wellness Apartment with Alpine View Balcony|ap|||Zipflwiesstraße 6|94379||cdf|190a|mo
+Edelweiss - Appartements & Cafe|ap|||Kapellenweg 2|94379||||m|1
+Eisvogelnest Appartments|ap|||Am Predigtstuhl 4|94379||||m|1
+Englmarer Hof|ap|||Echinger Weg 8|94379||||m|1
+Erlebnishof Reiner|ap|||Maibrunn 3|94379||ch8|18mp|m|1
+Ferienappartement Stella|ap|||Am Predigtstuhl 2|94379||||m|1
+Ferienappartements Alkov|ap|||Am Predigtstuhl 4|94379||||m|1
+Ferienhaus Am Kapellenweg|ap|||Kapellenweg 4|94379||||m|1
+Ferienhaus Birnbaum|ap|||Hirschensteinweg 3|94379||||m|1
+Ferienhaus Dr. Heigl|ap|||Glashütt 14|94379||||m|1
+Ferienhaus Kolbeck Nichtraucherhaus|ap|||Irlauweg 3|94379||||m|1
+Ferienhaus Yvonne|ap|||Viechtacher Str. 11|94379||1hu9|1d91|m|1
+Ferienhof Bindl|ap|||Grün 10|94379||||m|1
+Ferienstudios Weindl|ap|||Hermann-Plass-Str. 4|94379||||m|1
+Ferienwohnung Anna|ap|||Am Predigtstuhl 2|94379||||m|1
+Ferienwohnung Bergzeit|ap|||Am Predigtstuhl 2|94379||1ao|sib|m|1
+Ferienwohnung Edelweiß|ap|||Predigtstuhl 2|94379||1a2|sgv|m|1
+Ferienwohnung Feldmeier am Kurpark|ap|||Hermann-Plass-Straße 16|94379||||m|1
+Ferienwohnung Forstpanorama|ap|||Am Predigtstuhl 2|94379||||m|1
+Ferienwohnung Gipfelfreund|ap|||Am Predigtstuhl 2|94379||||m|1
+Ferienwohnung Grimm am Kurpark|ap|||Bayerweg 28|94379||||m|1
+Ferienwohnung Helga|ap|||Am Anger 22|94379||qv1|qn2|m|1
+Ferienwohnung Hüttenzauber|ap|||Am Predigtstuhl 2|94379||||m|1
+Ferienwohnung Lindenhof|ap|||Klingldorf 8|94379||1h67|cro|m|1
+Ferienwohnung Marion|ap|||Am Predigtstuhl 2|94379||||m|1
+Ferienwohnung Mecarda|ap|||Am Predigtstuhl 4|94379||||m|1
+Ferienwohnung Mia|ap|||Am Predigtstuhl 4|94379||vzu|11x|m|1
+Ferienwohnung Morgensonne|x|||Am Predigtstuhl 4|94379||||m|1
+Ferienwohnung NaturZeit|ap|||Maibrunn 10a|94379||||m|1
+Ferienwohnung Six|ap|||Maibrunn 14|94379||rgj|a1d|m|1
+Ferienwohnung Spindler|ap|||Am Anger 13|94379||||m|1
+Ferienwohnung Steinkirchnerhof|ap|||Glashütt 4|94379||||m|1
+Ferienwohnung WaldGLÜCK|ap|||Am Predigtstuhl 2|94379||||m|1
+Ferienwohnung Wallner Rosi|ap|||Am Predigtstuhl 2|94379||||m|1
+Ferienwohnung Winklworld|ap|||Am Predigtstuhl 4|94379||||m|1
+Ferienwohnung Winklworld 2|ap|||Am Predigtstuhl 2|94379||||m|1
+Ferienwohnung Zellwies|ap|||Zellwies 3|94379||||m|1
+Ferienwohnungen Bergglück|ap|||Kapellenweg 5|94379||||m|1
+Ferienwohnungen Dorfblick|ap|||Am Anger 8|94379||||m|1
+Ferienwohnungen Haus Wühr|ap|||Am Anger 11|94379||||m|1
+Ferienwohnungen Meinstorfer Hof|ap|||Meinstorf 1|94379||||m|1
+Ferienwohnungen Paukner|ap|||Münchszell 7|94379||||m|1
+Ferienwohnungen Predigtstuhl|ap|||Am Predigtstuhl 2|94379||||m|1
+Ferienwohnungen Primbs|ap|||Am Anger 20|94379||ccv|18zc|m|1
+Ferienwohnungen Reiner|ap|||Hof 10a|94379||||m|1
+Ferienwohnungen Schedlbauer|ap|||Glashütter Str. 19|94379||||m|1
+Fewo Kleine Auszeit|ap|||Am Predigtstuhl 2|94379||1g59|e5o|m|1
+Fewo Tanja|ap|||Am Predigtstuhl 2|94379||||m|1
+Fuchshof|ap|||Rettenbach 13|94379||c5z|194r|m|1
+Golden Key Apartments|ap|||Am Predigtstuhl 4|94379||||m|1
+Green Wellness Apartment with Alpine View Terrace|ap|||Zipflwiesstraße 7|94379||cdd|1900|mo
+Gut Klinglbach|ap|||Klinglbach 18-19|94379||||m|1
+Gästeappartements Sonnenland|ap|||Glashütt 1|94379||||m|1
+Gästehaus Venus|x|||Rathausstraße 10a|94379||||m|1
+Haidberg-Hof|ap|||Haidberg 1|94379||||m|1
+Haus Glücksmoment|ap|||Hermann-Plass-Str. 19|94379||||m|1
+Haus Paradies Superior FEWO`S Loft/Terrasse, private Sauna|ap|||Knoglweg 24|94379||||m|1
+Haus Petzendorfer 1|ap|||Echingerweg 3|94379||||m|1
+Haus Petzendorfer 2|ap|||Schuhbauersteig 1|94379||||m|1
+Haus Predigtstuhl|x|||Hohenriedstraße 9|94379||||m|1
+Haus Sonnenhang|x|||Flurweg 2|94379||||m|1
+Haus Troiber|ap|||Bayerweg 48|94379||cd9|18y3|m|1
+Haus&nbsp;Bayerweg|ap|||Bayerweg 44|94379||||m|1
+Hirschs Dachstüberl|ap|||Am Predigtstuhl 2|94379||||m|1
+Holztraum Chalet|ap|||Hirschensteinweg 3|94379||||m|1
+Landhaus am Anger|ap|||Am Anger 18|94379||||m|1
+Landhaus in der Irlau|ap|||Irlauweg 9|94379||||m|1
+Luna & Stella Apartments|ap|||Am Predigstuhl 4|94379||||m|1
+Luxalps Resort St. Englmar|ap|||Zipflwiesstr. 30|94379||||m|1
+Naturfreundehaus Oberhaag|ch|||Oberhaag 1|94379||ck8|18lq|mo
+Rettenbacher Gästehaus|ap|||Rettenbach 18|94379||||m|1
+Romantik Appartements Glashütt|ap|||Glashütt 17A|94379||||m|1
+Romantik-Appartements Glashütt|ap|||Glashütt 17a|94379||||m|1
+Schießlhof|ap|||Glashütt 19|94379||||m|1
+Schötz am Kurpark|ap|||Bayerweg 30|94379||||m|1
+Sylva Apartment|ap|||Am Predigtstuhl 2|94379||||m|1
+Waldwipfel-Appartement|ap|||Am Predigtstuhl 2|94379||||m|1

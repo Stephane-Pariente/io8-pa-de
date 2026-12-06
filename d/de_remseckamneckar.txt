@@ -1,0 +1,4 @@
+@de_remseckamneckar|48.7|9.1|de|Remseck am Neckar
+Gästehaus Löckle|h|||Friedhofstraße 4|71686||1d8|1c9|o
+Hirsch|h|||Remstalstraße 29|71686||1b8|1ce|o
+panorama52|ap||1|Panoramaweg 52|71686||1fo|1d6|mo

@@ -1,0 +1,4 @@
+@de_schlehdorf|47.5|11.2|de|Schlehdorf
+Gästehaus Killer|mh|||Kocheler Straße|82444||17p|w5|o
+Klosterbräu|h|||Seestraße 2|82444||179|w8|o
+Chalet (nom non renseigné)|ch||||||16d|up|mo

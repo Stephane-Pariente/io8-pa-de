@@ -1,0 +1,13 @@
+@de_nettersheim|50.3|6.4|de|Nettersheim
+Haus Nikolaus|ah||15|Rohrer Straße 19|53947||1c1|2g1|o
+Nettersheimer Hof|h||7|Bahnhofstraße 5|53947||1hn|1se|o
+Gasthaus Mäder|mh|||Kölner Straße 72|53947||1dv|1dk|o
+Haus Resi Krämer|mh|||Keltenring 27|53947||1d4|1eh|o
+Jugendgästehaus Nettersheim|ah||||||1hc|1qu|o
+Pension Sonnenschein|mh|||Bahnhofstraße 60|53947||1gl|1qp|o
+Zum Genfbachtal|mh||||||1ib|24t|o
+Taverne|ch||3||||1g0|1ri|mo
+Eifel-Nest|ap|||Nordstraße 15|53947||1ij|1qc|mo
+Eifelspur|ch|||Zur Klosterquelle 19|53947||1hu|1p8|mo
+Em Buurehüsje|ch|||Römerplatz 6|53947||1gp|1ra|mo
+Haus Höhenblick|ap|||Höhenweg 26|53947||1hk|1qe|mo

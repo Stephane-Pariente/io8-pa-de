@@ -1,0 +1,13 @@
+@de_ilsfeld|48.9|9.1|de|Ilsfeld
+Landhaus Sturmfeder|h||15|Sturmfederstraße 3|74360||1af|w0|o
+Alabama Ilsfeld|h|||Steinbeisstraße 18|74360||17a|183|o
+BasicSleep|mh|||Pfahlhof 1|74360||11s|12k|o
+Hotel Mühlhof|h|||Im Mühlhof 8|74360||189|1dj|o
+Häußermann's Ochsen|h|3||König-Wilhelm-Straße 31|74360||173|14z|o
+Motel Streicher|mo|||Bruckwasenstraße 13|74360||165|13y|o
+Pension Ilsfeld|mh|||Auensteiner Straße 4|74360||17d|15w|o
+Zimmerwelt ilsfeld|h|||Riegelbachstraße 8|74360||198|18u|o
+Zum Lamm|h|3||Auensteiner Straße 4|74360||17b|15y|o
+Apartment - Auenstein Ferienwohnung zum Wohlfühlen|ap|||Eisenbahnstraße 9/1|74360||17v|1e0|mo
+Apartments Thomas Britsch|ap|||Renntalstraße 6|74360||19x|19f|mo
+Ferienwohnung Auenstein|ap|||Helfenberger Straße 19|74360||18c|1eo|mo

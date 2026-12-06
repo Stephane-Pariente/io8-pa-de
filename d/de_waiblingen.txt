@@ -1,0 +1,10 @@
+@de_waiblingen|48.7|9.1|de|Waiblingen
+Adler|h|||Kurze Straße 15|71332||10t|1of|o
+Gasthof Hirsch|h|||Hauptstraße 63|||17w|1j3|o
+Goldener Ochsen|h|||Beim Rathaus 9|71336||154|1pg|o
+Holiday Inn Express|h|3||Albert-Roller-Straße 6|71332||107|1nb|o
+Hotel-Restaurant Lamm|h|||Hauptstraße 35|71334||17q|1il|o
+Insel|mh||||||112|1ox|o
+Loginn Hotel Waiblingen|h|||Bahnhofstraße 81|71332||z8|1kn|o
+Kuckucksnest|ap|||Im Burgmäuerle 4|71334||172|1k0|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bügel 23|71336||14p|1p1|mo

@@ -1,0 +1,6 @@
+@de_neuhausenaufdenfildern|48.5|9.1|de|Neuhausen auf den Fildern
+Gasthof Pension Lamm|mh|||Bahnhofstraße 10|73765||1fa|1da|o
+Gästehaus Gaiser|mh|||Seestraße 5|73765||1f3|1di|o
+Hirsch|h|||Esslinger Straße 16|73765||1fh|1dn|o
+Messe Hotel Wanner|h|||Mörikestraße 56|||1fj|1aj|o
+Pension Gaiser|mh|||Bahnhofstraße 8|73765||1fb|1dd|o

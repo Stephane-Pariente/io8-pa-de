@@ -1,0 +1,6 @@
+@de_isen|48.0|11.9|de|Isen
+Gästehaus Storchenkeller|mh||9|Georg-Escherich-Straße 3|84424||1n1|17r|o
+Pension Grottenau|mh||8|Grottenau 1|84424||1n9|189|o
+Gasthof Klement|h|||Münchner Straße 3|84424||1ms|17k|o
+Gästehaus Seiler|mh|||Berzelfeldstraße 8|84424||1ka|10g|o
+Pension Lanzl|mh|||4|84424||1ai|18k|o

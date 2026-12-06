@@ -1,0 +1,9 @@
+@de_finnentrop|51.0|7.8|de|Finnentrop
+Haus Agatha|ah|||Ramscheid 6|57413||1kn|27g|o
+Hotel - Restaurant - Gasthof Steinhoff|h|3||Zur Schlerre 3|57413||1h2|1ky|o
+Im Stillen Winkel|h|3||Kapellenstraße 11|57413||1p0|17v|o
+Jugendherberge Finnentrop-Bamenohl|ah|||Herbergsweg 1|57413||1bv|1d8|o
+Zum Lindenbaum|h||||||19n|17p|o
+Schloss Bamenohl - Ferienwohnung|ap||2|Bamenohler Straße 19|57413||18w|1g0|mo
+Esloher Apartment|ap|||Esloher Straße 175|57413||1hp|1wx|mo
+Ferienhof Bieke|ap|||Bermeckestraße 12|57413||1hw|1p5|mo

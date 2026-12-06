@@ -1,0 +1,6 @@
+@de_ummendorf|47.9|9.7|de|Ummendorf
+Bräuhaus Ummendorf|h||10|Bachstraße 10|88444||19d|10w|o
+Adler|h|||Häuserner Straße 2|88444||19b|10b|o
+Hotel Gasthof Gaum|h||||||1a9|ww|o
+Pension "Zur Alten Post"|mh|||Eilslebener Straße 3|39365||wu8|bg6|o
+Pension "Zur Alten Post"|mh|||Wormsdorfer Straße 3A|39365||wtx|bfe|o

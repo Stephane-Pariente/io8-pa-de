@@ -1,0 +1,4 @@
+@de_klotze|52.5|11.0|de|Klötze
+Braunschweiger Hof|h|||Neustädter Straße 49|38486||yu|18c|o
+Hotel Cafe Restaurant "Alte Schmiede"|h||||||yr|18d|o
+Hotel Garni|h|||Lerchenweg 1a|38486||zz|1ec|o

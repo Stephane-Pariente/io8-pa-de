@@ -1,0 +1,11 @@
+@de_robach|50.4|7.2|de|Roßbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Strand-Café|h|||Neustadter Straße 9|53547||1df|1m9|o
+Hotel zur Post|h|3||Wiedtalstraße 55|53547||1co|1nu|o
+Chalet (nom non renseigné)|ch||||||1km|3q5|mo
+Ferienhaus Kumpfmühl|ap|||Kumpfmühl 3|94439||||m|1
+Ferienhaus Kumpfmühl|ap|||Kumpfmühl 3|94439||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1mf|45l|mo
+Maison d'hôtes (nom non renseigné)|mh|||Hauptstraße 34|56271||1ky|3ps|mo
+Rottaler Ferienhaus - Rottaler Oachkatzl|ap|||Haselbach 2|94439||||m|1
+Westerwald Appartements|ap||||||1iy|1it|mo

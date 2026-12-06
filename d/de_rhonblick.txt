@@ -1,0 +1,5 @@
+@de_rhonblick|50.4|10.1|de|Rhönblick
+Gasthaus & Pension "Zum grünen Baum"|mh|||Hauptstraße 54|||17n|1fo|o
+Gaststätte „Zum Hirsch”|mh|||Hermannsfelder Straße 56|98617||zl|1ga|o
+Kulturhaus Bettenhausen|mh|||Stedtlinger Straße 170|98617||16m|1fd|o
+Wanderklause|ah|||Kirchberg 23|||17g|1fb|o

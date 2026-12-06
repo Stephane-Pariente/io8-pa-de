@@ -1,0 +1,10 @@
+@de_nutheurstromtal|51.9|12.9|de|Nuthe-Urstromtal
+Bauernhofpension Klinkenmühle|mh||6|Klinkenmühle 1|14947||1u3|1fd|o
+Bed & Breakfast „The One“|mh|||Forststraße 1a|14947||22k|18t|o
+Haus am Bauernsee|mh||||||215|19j|o
+Konsolke´s Pension am Naturpark|mh|||Zinnaer Straße 18|14947||1gn|yu|o
+Märkisches Landhaus & Pension Bartsch|mh|||Berkenbrücker Dorfstraße 25|14947||1um|1o1|o
+Pension Berger|mh|||Alte Hauptstraße 34|14947||17g|2j7|o
+Schullandheim „Haus am See“|ah|||Weinbergstraße 30|14947||21u|16l|o
+Feriendorf "Am Weinberg"|ch|||Weinbergstraße 32-34|14947||220|162|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15h|2vy|mo

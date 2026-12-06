@@ -1,0 +1,5 @@
+@de_uettingen|49.6|9.6|de|Uettingen
+Fränkischer Landgasthof|h|||Marktheidenfelder Straße 3|97292||1i7|zt|o
+Wirtshaus & Hotel Zur Alten Brauerei Zapf|h|||Am Kirchplatz 2b|97292||1hz|zw|o
+Ferienwohnung im Aalbachtal|ap||2|Schillerstraße 5|97292||1ib|zb|mo
+Ferienwohnungen Kauschka|ap|||Am Steinbühl 10|97292||1i4|xt|mo

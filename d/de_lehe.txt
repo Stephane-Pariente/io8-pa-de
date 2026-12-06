@@ -1,0 +1,6 @@
+@de_lehe|52.9|7.2|de|Lehe
+Anglerstübchen|h|||Dorfstraße 47|26892||tc|zy|o
+Hotel Haus Lüssing|h|||Ostenstraße 1|26892||t3|13d|o
+Appartement touristique (nom non renseigné)|ap|||Rosenstraße 11|25774||b3h|e1i|mo
+Hôtel (nom non renseigné)|h||||||sh|143|mo
+Liebevoll hinterm Deich|ap|||Lundenerkoog 1|25774||b2d|dxg|mo

@@ -1,0 +1,8 @@
+@de_hatzfeldeder|50.8|8.4|de|Hatzfeld (Eder)
+Gasthof "Zum Edertal"|mh||9|Schulweg 1|35116||1me|1fq|o
+Landhaus Ederlust|mh|||Edertalstraße 63|35116||1en|16h|o
+Schwalbennest|ch||4|Albert-Wagner-Straße 30|35116||1gn|1la|mo
+Dahler Hütte|ch||||||1lf|164|mo
+Ferienhaus Sackpfeifenblick|ch|||Buche 18|35116||1iw|15s|mo
+Ferienhaus-Eder-Refugium|ch||||||1h3|1k7|mo
+Wallachei|ap||||||1oq|wy|mo

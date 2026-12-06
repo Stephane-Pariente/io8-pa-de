@@ -1,0 +1,8 @@
+@de_jachenau|47.4|11.2|de|Jachenau
+Gasthof zur Jachenau|h|||8 1/2|83676||1l4|1t9|o
+Gopperhof|mh||||||1jl|1r7|o
+Haus Kiefersauer|mh|||59|83676||1cf|12u|o
+Hotel im Sonnental|h||||||1l0|1sx|o
+Ferienhof Jörglbauer|ch|||Sachenbach 1|83676||1lo|1bh|mo
+Gästehaus Bergsonne|ap||||||1l6|1tf|mo
+Seppenbauernhof|ap||||||1li|1bh|mo

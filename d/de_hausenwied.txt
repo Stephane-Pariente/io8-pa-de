@@ -1,0 +1,4 @@
+@de_hausenwied|50.4|7.2|de|Hausen (Wied)
+Hotel zur Engelsburg|h||||||12t|1e0|o
+Seminar-& Tagungshaus Dorfschule Hesseln|ah||||||185|18j|o
+Appartement touristique (nom non renseigné)|ap||||||13k|1gk|mo

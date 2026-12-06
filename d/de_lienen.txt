@@ -1,0 +1,9 @@
+@de_lienen|52.0|7.8|de|Lienen
+Altes Farmhaus|h|||Zum Teich 1|49536||14o|1by|o
+Pension Luetkeschuemer|mh|||Lengericher Straße 36|49536||15r|16a|o
+Pension Sander|mh|||Am Ölmühlenbach 6|49536||150|18p|o
+Pension Schrecke|mh|||Friedhofstraße 9|49536||145|1cm|o
+Pension Utlaut|mh||||||178|1fs|o
+Waldschlösschen|h|||Holperdorper Straße 31|49536||178|1bm|o
+Wittmann|h||||||18d|vx|o
+Maison d'hôtes (nom non renseigné)|mh||||||1a9|1ed|mo

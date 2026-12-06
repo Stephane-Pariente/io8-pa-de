@@ -1,0 +1,15 @@
+@de_warburg|51.3|8.8|de|Warburg
+Hotel Zeitgeist|h||57|Paderborner Tor 115|34414||1go|2mf|o
+Pension Hanebeck|h||4||||1gh|25k|o
+Alt Warburg|h||||||1g9|2or|o
+Freizeitheim Birkenhof|mh|||Pflugweg 1|34414||1x8|1km|o
+Gasthof Rose|h|3||Briloner Straße 1|34414||1s2|1s7|o
+Haus Varlemann|h|||Blankenroder Straße 1|34414||1x6|1i3|o
+Hotel Wulff|h|||Wiggenbreite 3|34414||1s6|1si|o
+Kirchberghof Christliches Freizeitzentrum e.V.|ah|||Kirchberg 5|34414||1ay|33t|o
+Pension Famos|mh|||Kriminixstraße 24|34414||1hi|2qc|o
+Pension Franzbäcker|mh|||Bahnhofstraße 35|34414||1hi|2r4|o
+Warburger Hof|h||||||1h9|2qv|o
+Zum Schützenhof|mh|||Am Schützenhof 2|34414||1f7|2cj|o
+Zur Schönen Aussicht|mh||||||1zb|1z9|o
+ten Hoopen|h||||||1f4|2bf|o

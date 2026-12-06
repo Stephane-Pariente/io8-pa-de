@@ -1,0 +1,3 @@
+@de_altenberga|50.7|11.4|de|Altenberga
+Pension Burkhardt|mh|||Dorfstraße 18|07768||100|130|o
+Wiesenhof Altenberga|ap|||Dorfstraße 71|07768||103|z5|mo

@@ -1,0 +1,12 @@
+@de_betzenstein|49.5|11.2|de|Betzenstein
+Eibtaler Hof|h|3||8|91282||11l|1kq|o
+Gasthof-Pension Hutzerstub'n|mh|||26|91282||11x|1k0|o
+Hotel Berghof|h||||||10i|1mx|o
+Hotel Luca|h|||Hauptstraße 11|91282||1eu|1os|o
+Landgasthof Pension Fischer|h||||||1e9|1g1|o
+Laufer Hütte|ah|||Am Teufelsloch 19|91282||1ej|1q2|o
+Pension Windmühle|mh||||||1fi|1mw|o
+Schermshöhe|h|||1|91282||zx|1na|o
+Schlosshotel Betzenstein|h||||||1ey|1og|o
+Ferienwohnung Wunderwelt|ap|||35|91282||1ay|1kv|mo
+Refugium.betzenstein|ap||||||1dh|1pb|mo

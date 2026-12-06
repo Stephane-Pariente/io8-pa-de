@@ -1,0 +1,9 @@
+@de_schenklengsfeld|50.7|9.6|de|Schenklengsfeld
+Tafelhaus Steinhauer|mh||7|Hersfelder Straße 8|36277||wx|1vr|o
+Gästehaus Pension Weitz|mh||4|Solztalstraße 12|36277||13n|1re|o
+Gasthof zur Linde|mh|||An der Linde 11|36277||x3|1vv|o
+Reitsportferienanlage Weitz|mh|||Im Kessel 1|36277||13p|1sd|o
+Ferienhaus Alte Backstube|ch|||Wippershain 12. Straße 3|36277||10o|1bq|mo
+Ferienhaus Lana|ch|||Mörikestraße 10|36277||z0|1v3|mo
+Ferienhaus Waldhessen|ch|||Wippershain 13. Straße 2|36277||114|1b7|mo
+Haus am Weinberg|ch|||Am Weinberg 11|36277||xb|1vc|mo

@@ -1,0 +1,17 @@
+@de_reinhardtsdorfschona|50.7|14.0|de|Reinhardtsdorf-Schöna
+Panoramahotel|h||25|Zum Wolfsberg 102|01814||1g8|1fe|o
+Pension Schkade|mh||6|Dorfstraße 5|01814||1d0|17x|o
+Gasthaus Goldener Anker|mh||4|Hauptstraße 55b|01814||1gr|1if|o
+Ferienhof Richter|mh||||||1hg|1ij|o
+Gasthaus & Pension Zirkelstein|mh|||Hauptstraße 37b|01814||1eu|1nm|o
+Haus Hirschmühle|mh|||Elbradweg 39b|01814||1im|1pm|o
+Zirkelsteinhaus|h|||Am Zirkelstein 109b|01814||1d2|1px|o
+schöna urlaub Hotelappartments|ap||||||1fa|1n7|o
+Bauernhof Welde|ch|||Schrammsteinblick 62|01814||1hn|1i8|mo
+Die Burg Schöna|ch|||Hirschgrund 94|01814||1i2|1pw|mo
+Ferienhaus Luisa|ch|||Schulweg 1a|01814||1fv|1mo|mo
+Ferienhof Schrammsteinblick|ap|||Schrammsteinblick 56|01814||1gx|1ig|mo
+Ferienhäuser Heine|ch|||Marktweg 115|01814||1cc|1ms|mo
+Ferienwohnung Fernblick|ap|||Grundweg 64|01814||1fv|1lv|mo
+Waldhufenhaus Schöna|ap|||Bahnhofstraße 110|01814||1f1|1rw|mo
+ZirkelsteinResort Bungalowdorf|ch|||Am Zirkelstein 109b|01814||1cy|1pz|mo

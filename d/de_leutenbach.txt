@@ -1,0 +1,10 @@
+@de_leutenbach|49.5|11.0|de|Leutenbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Brauerei und Gasthof Drummer|mh|||Dorfstraße 10|91359||1mk|1c1|o
+Ferienhof Schau ins Land|mh|||129|91359||1d6|1gc|o
+Gasthaus zur Sonne|mh||||||1dw|1h9|o
+Appartement touristique (nom non renseigné)|ap|||Dr.-Kanzler-Weg 1|91359||1lr|1c6|mo
+Beim Franz|ap||||||1ln|1c6|mo
+Ferienhof Schauinsland|x|||Oberehrenbach 129|91359||||m|1
+Ferienwohnung Greif Veronika|x|||Ortspitz 75|91359||||m|1
+Ferienwohnung Walberlablick|ap|4||Kirchehrenbacher Straße 12|91359||1nc|1bx|mo

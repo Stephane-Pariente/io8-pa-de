@@ -1,0 +1,56 @@
+@de_rheinsberg|52.9|12.6|de|Rheinsberg
+Hotel Gutenmorgen|h||62|Zur Beckersmühle 103|16837||1xa|1kq|o
+Schlosshotel Rheinsberg|h||31||||1jr|28u|o
+Gast-& Logierhaus Am Rheinsberger See|mh||11|Seestraße 7|16831||1ny|203|o
+BergerTours Kanutouristik|mh|||Am Hellsee 2|16831||1ei|2cj|o
+DGB Jugendbildungsstätte|h|||Kirschallee 2|16837||1zd|1dg|o
+Der Seehof|h|||Seestraße 18|16831||1jq|28m|o
+Deutsches Jugendherbergswerk|ah||||||24m|27f|o
+Gasthof Endler|mh|||Mühlenstraße 14|16831||1j8|29b|o
+Haus Bikowsee|mh|||An der Junkerheide 1|16831||1wg|27h|o
+Haus am See|h|||Zechliner Straße 5|16831||1ys|246|o
+Holländer Mühle|mh|||Holländer Mühle 1|16831||1gl|291|o
+Hotel Am Birkenhain|h|||Sonnenweg 2|16837||24u|1n4|o
+Jugendherberge Prebelow|ah|||Prebelow 2|16831||24l|27q|o
+Keramik Hotel|h|||Friedrichzentrum 1|16831||1ke|29m|o
+KiEZ Prebelow|ah|||Prebelow 6-8|16831||25x|288|o
+Landhotel Lindengarten|ap|||Dorfstraße 33|16831||27p|2g3|o
+Lindengarten|h||||||27k|2g7|o
+Pension & Restaurant Steffen|mh|||Dorfstraße 49|16837||1r3|1lt|o
+Pension Am Rheinsberger Schloßpark|mh|||Fontaneplatz 2|16831||1i2|28n|o
+Pension Elfmeter|mh|||Menzer Straße|16831||1je|2d0|o
+Pension Vier Jahreszeiten|mh|||Rhinstraße 4|16831||1ir|29p|o
+Pension Zum Rheinsberger Leuchtturm|mh|||Schwanower Straße 20|16831||1fk|287|o
+Seehotel Rheinsberg|h|4||Donnersmarckweg 1|16831||1k6|28m|o
+Sunday Resort Hafendorf Rheinsberg|h|||Hafendorfstraße 1|16831||1nw|28g|o
+Sunday Resort Marina Wolfsbruch|h|4||Wolfsbruch 3|16831||25r|2b1|o
+Waldeck|h||||||1td|1fr|o
+Zechliner Hof|mh|||Wittstocker Straße 5|16837||1zp|1a5|o
+Zum Jungen Fritz|mh|||Schloßstraße 8|16831||1ja|29i|o
+Landhaus Rheinsberg|ap||5||||276|2e6|mo
+Chalet (nom non renseigné)|ch||2||||280|2gg|mo
+Strandbungalow|ap||2||||282|2gi|mo
+Anna|ch||||||2ap|2kz|mo
+Chalet (nom non renseigné)|ch||||||25v|2aj|mo
+Chalet (nom non renseigné)|ch||||||25g|2am|mo
+Chalet (nom non renseigné)|ch||||||25l|29r|mo
+Chalet (nom non renseigné)|ch|||Am Sonnenberg 16|16837||1y4|1kh|mo
+Chalet (nom non renseigné)|ch||||||2af|2kp|mo
+Chalet (nom non renseigné)|ch||||||2aq|2lb|mo
+Elsenhöhe|ap|||Strandweg 1|16837||20d|1cv|mo
+Ferienanlage Inselblick|ch||||||1x2|1kw|mo
+Ferienhaus Am Braminbach|ap|||Am Braminbach 6|16837||1wq|1jv|mo
+Ferienhof Repente|ap|||Repenter Straße 10|16837||227|1ov|mo
+Ferienland Luhme|ch|||Heegeseeweg 8-9|16837||23d|1qk|mo
+Ferienwohnungen Warenthin|ap|||Seestraße 6|16831||1o1|1zx|mo
+Finnhäuser am Kleinen Pälitzsee|ch||||||274|2lk|mo
+Forsthaus Boberow|ap|||Linowsee 6|16831||1n0|25p|mo
+Gartenlokal Seeblick|ap|||Rheinsberger Straße 21|16831||1y5|251|mo
+Komfortable Ferienwohnung|ap||||||27j|2f0|mo
+Lisa|ch||||||2aq|2l0|mo
+Lotus Lodge am See|ch||||||1rl|1mu|mo
+Marie|ch||||||2al|2kw|mo
+Naturfreundehaus Kossätenhof|ch|||Wittstocker Straße 20|16837||1zq|1am|mo
+Paula|ch||||||2al|2kw|mo
+Ritas Ferienwohnungen|ap||||||27v|2g2|mo
+Schwalbenhof Kagar|ch|||Dorfstraße 38|16837||1rq|1mu|mo

@@ -1,0 +1,7 @@
+@de_sachsenbeiansbach|49.1|10.5|de|Sachsen bei Ansbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus Kernstock|mh||||||1f2|11s|o
+Gasthaus Landisch|pe|||Hauptstraße 29|91623|||||1
+Hotel Ristaurante Il Giardino|h||||||19u|1b8|o
+Hotel Rossano|h|||Hauptstraße 30|91623||1ga|18z|o
+Rossano Boutique Hotel & Ristorante|h|||Hauptstraße 30|91623|||||1

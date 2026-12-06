@@ -1,0 +1,15 @@
+@de_treuchtlingen|48.8|10.7|de|Treuchtlingen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Stadthof|h||33|Luitpoldstraße 27|91757||168|1lt|o
+Altmühlhotel|h|||Bahnhofstraße 40|91757||17u|1m1|o
+Gasthof Zur Sonne|h|3||An der Rohrach 35|91757||1e6|1fu|o
+Hotel & Gasthof Zum Goldenen Lamm im Altmühltal|h|||Marktstraße 16|91757||1ej|1ep|o
+Naturfreundehaus Im Grüntälein|ah|||Grüntäleinstraße 70|91757||19o|1ir|o
+Pension Renate Feigl|mh|||Siedlungsstraße 1|91757||18n|1mk|o
+Pension/FeWo Elsa Tschernach|pe|||Siedlungsstr. 5|91757||18n|1mf||1
+Talstation Heumöderntal|mh|||Uhlbergstraße 54|91757||17e|1ip|o
+Via Vita|h||||||16k|1os|o
+zur Brücke|h|||Hauptstraße 51|||178|1na|o
+FeWo Held|ch|||Mühlstraße 27|91757||1es|1es|mo
+Ferienhof Weinbergshof|ap|||Weinbergshof 2|91757||19o|1q0|mo
+Haus Schambachtal|ap|||Schambachtal 21|91757||||m|1

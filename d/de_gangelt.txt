@@ -1,0 +1,23 @@
+@de_gangelt|50.8|5.8|de|Gangelt
+Bon Vert|mh||3||||1nr|1u7|o
+Fjordhof Heuter|mh|||Hauptstraße 37|52538||1l2|1r2|o
+Gästezimmer am Brunnen|mh|||Hauptstraße 58|52538||1kv|1rm|o
+Mercator Hotel-Restaurant|h|4||Burgstraße 6|52538||1h7|1is|o
+Pferdepension Horrichs|mh||||52538||1fk|1de|o
+Reitanlage + Reitsportgeschäft Houben|mh||||52538||1ss|1iu|o
+Reitanlage Rodebachtal|mh|||Lambert-Schlun-Weg 3|52538||1dt|1uy|o
+Restaurant DALMACIJA|h|||Bahnhofstraße 9|52538||1l6|1xe|o
+Ullas Reiterhof|mh|||Pilsstraße 21|52538||1kn|1qq|o
+Zur Tanke Zimmervermietung|mh|||Bundesstraße 152|52538||1gf|1sm|o
+Chalet (nom non renseigné)|ch|||Bundesstraße 147|52538||1g9|1so|mo
+Ferienhaus "Haus am Apfelhain"|ch|4||Hoferstraße 28|52538||1mh|1b1|mo
+Ferienwohnung "Am Kirchweg"|ap|||Kirchweg 19|52538||1fe|1t1|mo
+Ferienwohnung "Am Rodebach"|ap|||Zur Platzmühle 9|52538||1g3|1rq|mo
+Ferienwohnung "Heideroeschen"|ap||||||1gv|1kp|mo
+Ferienwohnung Palmen|ap||||||1o5|1rf|mo
+Ferienwohnung/Zimmer "Zur Tanke"|ap||||||1ge|1sr|mo
+Ferienwohnungen "Am Freibad"|ap|3||Am Freibad 6|52538||1g3|1iz|mo
+Ferienwohnungen "Haselrode"|ap|4||Hoferstraße 15|52538||1lf|1b6|mo
+Guesthouse At Home|ap||||||1i7|13r|mo
+Gästehaus Dahlmühle|ch|||Zur Dahlmühle 11|52538||1ft|1hd|mo
+Pension "Zum Stadttor"|ch|||Heinsberger Straße 20|52538||1hr|1j7|mo

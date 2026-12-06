@@ -1,0 +1,5 @@
+@de_biebelnheim|49.6|8.0|de|Biebelnheim
+Lenas Ferienzimmer|h||3|Bacchusring 8|55234||1iu|1a9|o
+Weingut Landhaus Pilgerhof|mh|||Obere Kirchgasse 10|55234||1iy|1bi|o
+Weinhof|mh||||||1id|19l|o
+Ferienwohnung|ap||||||1kx|1ij|mo

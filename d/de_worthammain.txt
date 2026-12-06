@@ -1,0 +1,8 @@
+@de_worthammain|49.6|9.0|de|Wörth am Main
+Goldene Krone|mh|||Landstraße 12|63939||1in|17u|o
+Main Pension Hostel|mh||||||1i2|16s|o
+Pension Anker|mh||||63939||1j8|17c|o
+Pension Gernhart|mh|||Limesstraße 5|63939||1h0|17n|o
+Altstadt Apartments|ap||||||1is|17m|mo
+Main Boardinghouse|ap|||Am Brückensteg 5|||1k6|16y|mo
+Maison d'hôtes (nom non renseigné)|mh|||Weberstraße 22|63939||1ie|17a|mo

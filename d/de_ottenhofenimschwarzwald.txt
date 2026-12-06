@@ -1,0 +1,13 @@
+@de_ottenhofenimschwarzwald|48.4|8.0|de|Ottenhöfen im Schwarzwald
+Deutsch|mh|||Ruhesteinstraße 93|||1al|16w|o
+Gasthaus Kreuz|mh|||Hagenbruck 1|||1ar|18v|o
+Hotel Gasthof Pflug|h|||Allerheiligenstraße 1|77883||1ah|16j|o
+Hotel-Pension Breig|mh|3||Zieselmatt 10|||1aq|17t|o
+Mühlenhof|mh|||Lauenbach 129|||1aq|12h|o
+Pension Heimat|mh|||Ruhesteinstraße 27|||1ak|14n|o
+Pension Knapp|mh|||Bergstraße 15|77883||1cu|12k|o
+Rebstock|h|||Dorfstraße 1|77883||1dw|11o|o
+Zum Sternen|h|||Hagenbruck 6|||1av|192|o
+Chalet (nom non renseigné)|ch||||||1cm|134|mo
+Feriendorf Kappelrodeck|ch||||||1dp|zz|mo
+Huber Xaveri-Hof|ch|||Zieselberg 16|||1b2|15v|mo

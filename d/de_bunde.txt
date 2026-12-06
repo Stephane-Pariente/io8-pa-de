@@ -1,0 +1,9 @@
+@de_bunde|52.0|7.1|de|Bünde
+Hotel Handelshof|h||19|Bahnhofstraße 79|32257||1jv|bd9|o
+Erdbrugger|mh||||||1f3|bd4|o
+Hotel Garni Am Lindenhof Bunde|h|||Neuschanzer Straße 53|26831||954|15d|o
+Hotel Sonnenhaus|h|||Borriesstraße 29|||1ks|bd1|o
+KDW Hotel Garni|h|||Wilhelmstraße 138|32257||1ii|b8x|o
+Pension Niedermeyer|mo|||Hansastraße 49|32257||1o2|b4h|o
+Shell Autohof Bünde|h|||Osnabrücker Straße 72|32257||1hk|b8r|o
+Up Oldebooms Warf|ch|||Ditzumerverlaat 10|26831||9pv|1af|mo

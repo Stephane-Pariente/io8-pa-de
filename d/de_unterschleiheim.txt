@@ -1,0 +1,19 @@
+@de_unterschleiheim|48.1|11.4|de|Unterschleißheim
+Victor´s Residenz Hotel München|h|4|220|Keplerstraße 14|85716||1es|1at|o
+Einstein-6 Wohnen auf Zeit|h||6|Einsteinstraße 6|85716||1fk|19l|o
+Bader Apartmenthotel|ap|||Südliche Ingolstädter Straße 57|85716||1d7|1gm|o
+Brauerei Hotel Lohhof|h|||Südliche Ingolstädter Straße 4|85716||1ga|1el|o
+Hotel Alarun Munich by Mayburgh|h|||Weihenstephaner Straße 2|85716||1fo|1fm|o
+Infinity|h|||Andreas-Danzer-Weg 1|85716||1f8|18q|o
+Lillys Hotel München|h|||Carl-von-Linde-Straße 14|85716||1fx|1cv|o
+SIS No. 6 - Das Boardinghouse|ah||||||1g8|1en|o
+1/2/sleep Boardinghouse Unterschleißheim|ap||||||1cc|1b5|mo
+Alltoom|ap||||||1dr|1cf|mo
+Appartement touristique (nom non renseigné)|ap||||||1cu|1dj|mo
+Appartement touristique (nom non renseigné)|ap||||||1c7|1fe|mo
+Carl-von-Linde Apartment|ap||||||1gi|1e7|mo
+Hôtel (nom non renseigné)|h||||||1g8|1eh|mo
+LTA - Wohlfühlapartment|ap||||||1bk|197|mo
+La Datcha|ap||||||1ax|1bk|mo
+Pension Christina|ap||||||1f4|1es|mo
+Viel Platz und Ruhe für 4 am Valentins-Park|ap||||||1ct|1dq|mo

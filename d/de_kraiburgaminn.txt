@@ -1,0 +1,4 @@
+@de_kraiburgaminn|0|0|de|Kraiburg am Inn
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Fürstenberger Hof|x|4||Flossinger Str. 2|84559||||m|1
+Wohnmobil-Stellplätze Kraiburg a. Inn|cp|||Marktplatz 1|84559||||m|1

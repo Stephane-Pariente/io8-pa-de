@@ -1,0 +1,36 @@
+@de_langelsheim|51.7|10.1|de|Langelsheim
+An der Laute|mh|||An der Laute 7|38685||1ax|1g1|o
+Barenberger Hof|h||||||289|1bg|o
+Berghotel Wolfshagen|h|||Heimbergstraße 1|38685||1nn|1qe|o
+Der Wolfshof|h|||Kreuzallee 22-26|38685||1m8|1mz|o
+Ferienhaus Burg Lutter|ah|||Auf der Burg 2|38729||27k|1bm|o
+Gästezimmer Haus Talblick|mh|||Am Bromberg 7|38685||1ah|1e2|o
+Hotel Berliner Bär|h|||Am Kurhaus 3-5|38685||1a4|1em|o
+Hotel Café Restaurant Bothe;Café Bothe|h|||Die Meine 5|38685||1mb|1p9|o
+Hotel Graber|h|||Spanntalstraße 15|||1n2|1ox|o
+Hotel Im Tannengrund|h|||Am Borbergsbach 80|38685||1kg|1rv|o
+Hotel Restaurant "Grüne Tanne"|h||||||1b1|1gb|o
+Hotel Restaurant Burghagen|h|||Burghagenstraße 14|38685||1me|1o8|o
+Hotel Zum Löwen|h|||Lange Straße 26|38685||1u2|1u0|o
+Hotel-Pension Berndt|mh||||||1aw|1fw|o
+Jugendheim|ah||||||2h5|1k9|o
+Pension am Wald|h|||Am Waldschlößchen 2|38685||18u|1dh|o
+Appartement touristique (nom non renseigné)|ap|||Kreuzallee 24|||1m6|1n4|mo
+Chalet (nom non renseigné)|ch|4||Am Waldschlößchen 16A|38685||18j|1ck|mo
+Chalet (nom non renseigné)|ch|||Hahnenkleer Straße 48d|38685||19n|1im|mo
+Ferienhaus Beutelsend|ch|||Krähenbergweg 5|38685||1ka|1qv|mo
+Ferienhaus Brennecke|ch|||Streittorstraße 9|38685||1ll|1q9|mo
+Ferienhaus Ebel|ch||||||1o9|1rg|mo
+Ferienhaus Pahl|ch|||Fuhrmannsweg 16|38685||1ls|1o9|mo
+Ferienhaus Pia|ch|||Westernbergweg 2|38685||1kg|1r6|mo
+Ferienhaus SILVA|ch|||Sommerbergweg 4|38685||1jq|1qs|mo
+Ferienhaus Völlers|ch|||Schäderweg 12|38685||1jx|1ql|mo
+Ferienhaus Werner|ch|||Borbergweg 3|38685||1jp|1qq|mo
+Ferienhaus Wiese|ch|||Schäderweg 34|38685||1jr|1q6|mo
+Ferienhaus „Liepold“|ch|||Am Mauerkamp 5|38685||1k6|1qt|mo
+Ferienwohnung Pahl|ap|||Kreuzallee 26|38685||1m3|1n7|mo
+Gruppenhaus "An der Laute"|ch|||Rathausplatz 7|38685||1aw|1fw|mo
+Haus Lautenblick|ch|||Hahnenkleer Straße 48b|38685||19o|1ii|mo
+MiKe's Bergthal|ch|||Hahnenkleer Straße 48c|38685||19n|1ik|mo
+Rosa|ap|||Neustadt 36|38729||1x4|wu|mo
+Stadtklause;Ferienwohnung Wicki|ap|||Mühlenstraße 20|38685||1u9|1s5|mo

@@ -1,0 +1,121 @@
+@de_wangerooge|53.6|7.7|de|Wangerooge
+Haus Ibbenbüren|ah||11|Anton-Günther-Straße 6|26486||1hh|1ib|o
+Aparthotel Anna Düne|ap|||Obere Strandpromenade 13|26486||1ho|1j0|o
+Bielefelder Haus|ah|||Fußweg zum Westen 5|||1hk|1gk|o
+DJH Wangerooge|ah||||26486||1f9|17u|o
+Elise Seedorf|mh|||Christian-Janßen-Straße 2|26486||1fv|1jt|o
+Ferienhaus an den Osterdünen|mh|||Am Wattenmeer 14|26486||1g9|1i5|o
+Freesenhoff|mh|||Christian-Janßen-Straße 16|26486||1fp|1ke|o
+Gutenbergheim|ah|||Von-Thünen-Straße 34|26486||1ff|16q|o
+Gästehaus Nordsee|mh|||Bahnhofstraße 3|26486||1gd|1j3|o
+Haus Achterdeck|mh|||Bootsweg 8|26486||1gt|1m9|o
+Haus Ankerplatz|mh|||Dorfplatz 8|26486||1go|1jf|o
+Haus Arnold|mh|||Elisabeth-Anna-Straße 26|26486||1hd|1jz|o
+Haus Blinkfuer|mh|||Elisabeth-Anna-Straße 22|26486||1he|1jr|o
+Haus Bruncken|mh|||Damenpfad 14|26486||1gt|1k9|o
+Haus Christa|mh|||Elisabeth-Anna-Straße 23|26486||1ha|1js|o
+Haus Cronemeyer|mh|||Friedrich-August-Straße 1|26486||1h2|1i9|o
+Haus Diana|mh|||Rösingstraße 14a|26486||1gl|1k9|o
+Haus Elisabeth-Anna-21|mh|||Elisabeth-Anna-Straße 21|26486||1ha|1jq|o
+Haus Fredeborg|mh|||Anton-Günther-Straße 14|26486||1h6|1ia|o
+Haus Huber|mh|||Bootsweg 6|26486||1gs|1m6|o
+Haus Jakobs|mh|||Elisabeth-Anna-Straße 29|26486||1h9|1k3|o
+Haus Kipp|mh|||Charlottenstraße 51|26486||1go|1lq|o
+Haus Kluntje|mh|||Christian-Janßen-Straße 10|26486||1fo|1k4|o
+Haus Martha|mh|||Am Wattenmeer 9|26486||1g6|1ij|o
+Haus Meike|mh|||Damenpfad 9|26486||1gu|1k0|o
+Haus Möller|mh|||Nikolausstraße 2|26486||1gt|1ip|o
+Haus Normannia|mh|||Elisabeth-Anna-Straße 31|26486||1h9|1k6|o
+Haus Rinelde|mh|||Am Wattenmeer 2|26486||1ga|1is|o
+Haus Silke|mh|||Damenpfad 3|26486||1gp|1jx|o
+Haus Sonnenschein|mh|||Am Wattenmeer 4|26486||1ga|1io|o
+Haus Tina|mh|||Damenpfad 10|26486||1gr|1k4|o
+Haus Troll|mh|||Elisabeth-Anna-Straße 25|26486||1ha|1jw|o
+Haus Wolfi|mh|||Robbenstraße 10|26486||1gt|1jb|o
+Haus Zum Damenpfad|mh|||Peterstraße 27|26486||1hf|1k8|o
+Haus am Wattenmeer|mh|||Am Wattenmeer 11|26486||1g6|1if|o
+Hotel Garni Atlantic|h|||Peterstraße 13|26486||1hi|1j2|o
+Hotel Hanken|h|||Zedeliusstraße 38|26486||1hh|1jd|o
+Inselheim Rüstringen|ah|||Im Westen 32|26486||1fj|166|o
+Inselheimverein Schalksmühle|ah|||Straße zum Westen 27|26486||1fo|16b|o
+Inselhus|h|||In den Osterdünen 2|26486||1gn|1ik|o
+Jugendgästehaus Westkap Wangerooge|ah|||Straße zum Westen 26|26486||1fz|15n|o
+Oldenburgisches Jugenderholungswerk Wangerooge|ah|||Siedlerstraße 40-46|26486||1go|1mk|o
+Parkhotel Wangerooge|h|4||Dorfplatz 16|26486||1gv|1jm|o
+Seehotel|h|||Elisabeth-Anna-Straße 14-16|26486||1hf|1j3|o
+Seerose|mh|||Zedeliusstraße 10|26486||1go|1j5|o
+Sonnenhof|mh|||Christian-Janßen-Straße 3|26486||1fs|1k2|o
+Strandhotel Gerken|h|||Obere Strandpromenade 21|26486||1hn|1js|o
+Villa Marie|mh|||Friedrich-August-Straße 6|26486||1h4|1in|o
+Villa Strandreich|mh|||Elisabeth-Anna-Straße 13|26486||1hc|1j1|o
+Westeroog|h|||Straße zum Westen 36|26486||1ff|176|o
+Am Alten Reitstall|ap||||||1fj|1lf|mo
+Anna Düne|ap|||Elisabeth-Anna-Straße 10|26486||1hf|1is|mo
+Dünenhaus|ap|||In den Osterdünen 3|26486||1gp|1id|mo
+Dünenschlößchen|ap||||||1hl|1kr|mo
+FeWo Nordsee|ch|||Siedlerstraße 9|26486||1g5|1k6|mo
+FeWo WoogeDiva|ap|||Zedeliusstraße 47|26486||1hk|1jm|mo
+FeWo WoogeQueen|ap|||Zedeliusstraße 47|26486||1hj|1jm|mo
+FeWo WoogeTraum|ap|||Obere Strandpromenade 37|26486||1hj|1kz|mo
+Ferien-Haus-Mittelpunkt|ap|||Rösingstraße 16b|26486||1gq|1ke|mo
+Ferienhaus Clemens|ap|||Zedeliusstraße 33|26486||1h7|1jj|mo
+Ferienhaus Mittelpunkt|ap|||Rösingstraße 16d|26486||1gq|1kd|mo
+Ferienwohnung von Uchtrup|ch|||Rösingstraße 16a|26486||1gq|1kf|mo
+Fregatte|ap|||Christian-Janßen-Straße 8|26486||1fp|1k1|mo
+Gästehaus Germania|ap|||Obere Strandpromenade 33|26486||1hl|1kk|mo
+Haithabu|ap|||Peterstraße 26c|26486||1hj|1k1|mo
+Haus Achterdiekt|ap|||Christian-Janßen-Straße 15a|26486||1fu|1kl|mo
+Haus Andrea|ap|||Charlottenstraße 15|26486||1h6|1ja|mo
+Haus Anne|ap|||Straße zum Westen 23|26486||1fq|164|mo
+Haus Dünenblick|ap|||Anton-Günther-Straße 4|26486||1hk|1ib|mo
+Haus Flora|ap|||Zedeliusstraße 16|26486||1gt|1j4|mo
+Haus Fresena|ap|||Zedeliusstraße 32|26486||1h9|1jf|mo
+Haus Gutenberg|ap|||Anton-Günther-Straße 8|26486||1he|1ib|mo
+Haus Helena|ap|||Bahnhofstraße 1|26486||1ga|1ix|mo
+Haus Iris|ap|||Friesenstraße 15|26486||1gs|1i7|mo
+Haus Kiwitt|ap|||Peterstraße 26a|26486||1hj|1jz|mo
+Haus Leuchtfeuer|ap|||Bahnhofstraße 11a|26486||1gd|1je|mo
+Haus Meeresluft|ap|||Peterstraße 22|26486||1hk|1jw|mo
+Haus Mittelpunkt|ch|||Rösingstraße 16c|26486||1gq|1ke|mo
+Haus Moby Dick|ap||||||1h0|1j8|mo
+Haus Monopol|ap|||Obere Strandpromenade 19|26486||1ho|1je|mo
+Haus Nautica|ap|||Peterstraße 20|26486||1hl|1jd|mo
+Haus Oldenburg|ap|||Charlottenstraße 17|26486||1h4|1jn|mo
+Haus Panorama|ap|||Obere Strandpromenade 37|26486||1hk|1kx|mo
+Haus Passat|ap|||Peterstraße 30|26486||1hj|1kc|mo
+Haus Poseidon|ap|||Peterstraße 18|26486||1hm|1ja|mo
+Haus Roland|ap|||Peterstraße 25c|26486||1hg|1k5|mo
+Haus Schöneck|ap|||Damenpfad 15|26486||1hc|1k8|mo
+Haus Seeblick|ap|||Peterstraße 11|26486||1hj|1iy|mo
+Haus Seeluft|ap|||Zedeliusstraße 36|26486||1he|1jg|mo
+Haus Skagen|ap|||Kapitän-Wittenberg-Straße 10|26486||1gl|1is|mo
+Haus Sonneck|ap|||Dorfplatz 2|26486||1gj|1jh|mo
+Haus Strandblick|ap|||Peterstraße 16|26486||1hm|1j6|mo
+Haus Strandluft|ap|||Westingstraße 3|26486||1h7|1kp|mo
+Haus Südwind|ap|||Peterstraße 32|26486||1hi|1ki|mo
+Haus Uwe|ap|||Friesenstraße 13|26486||1gs|1ia|mo
+Haus Windrose|ap|||Friesenstraße 17|26486||1gt|1i4|mo
+Hus lüttje Eiland|ap|||Dorfplatz 4|26486||1gl|1jg|mo
+Inselhaus Elsa|ch|||Im Dorfgroden 9a|26486||1g1|1k7|mo
+Inselliebe|ap|||Elisabeth-Anna-Straße 33a|26486||1h9|1kc|mo
+Inselzauber|ap|||Zedeliusstraße 11|26486||1gq|1j9|mo
+Kaiserhof Wangerooge|ap|||Obere Strandpromenade 27|26486||1hl|1k7|mo
+Key West|ap|||Zedeliusstraße 12|26486||1gq|1j4|mo
+Klippersteven|ap|||Peterstraße 21|26486||1hg|1jw|mo
+Küstenblick|ap|||Christian-Janßen-Straße 12|26486||1fo|1k8|mo
+Lagune am Wattenmeer|ap|||Am Wattenmeer 19|26486||1g4|1hz|mo
+Landhaus Heine|ap|||Rösingstraße 17e|26486||1gn|1kk|mo
+Lieblingszimmer Wangerooge|ap||||||1g9|1ko|mo
+Luechthus|ap|||Elisabeth-Anna-Straße 24|26486||1hd|1jv|mo
+Maison d'hôtes (nom non renseigné)|mh|||Christian-Janßen-Straße 6a|26486||1fp|1jy|mo
+Meerhus|ap|||Peterstraße 19|26486||1hh|1jt|mo
+Residenz Anna See "Utkiek"|ap|||Zedeliusstraße 47|26486||1hk|1jm|mo
+Residenz am Rosengarten|ap|||Charlottenstraße 23a;23b|26486||1h3|1k0|mo
+Residenz am alten Leuchtturm|ap|||Zedeliusstraße 7|26486||1gm|1ja|mo
+Strandvilla Marina|ap|||Obere Strandpromenade 29|26486||1hm|1ke|mo
+Villa Alexandra|ap|||Obere Strandpromenade 23|26486||1hm|1k1|mo
+Villa Petersen|ap|||Peterstraße 23|26486||1hf|1k0|mo
+Villa Puccini|ap|||Elisabeth-Anna-Straße 2|26486||1hh|1i8|mo
+Villa Rossini|ap|||Elisabeth-Anna-Straße 35|26486||1h9|1kg|mo
+Villa Sommerwind|ap|||Am Wattenmeer 7|26486||1g6|1in|mo
+Villa Vivaldi|ap|||Elisabeth-Anna-Straße 37|26486||1h8|1kk|mo

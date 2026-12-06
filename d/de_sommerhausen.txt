@@ -1,0 +1,25 @@
+@de_sommerhausen|49.5|9.9|de|Sommerhausen
+Zum Weinkrug|h||15|Steingraben 5|97286||1ln|xz|o
+Artur Steinmann - Hotel im Pastoriushaus|h||||||1kx|yb|o
+Gasthof Anker|h|||Maingasse 2|97286||1kx|xs|o
+Gästehaus Felshof|mh||||||1jn|11w|o
+Gästehaus Kirschberghof|mh||||||1jr|11f|o
+Gästehaus Mönchshof|mh|||Mönchshof 7|97286||1ku|ya|o
+Gästezimmer Fink|mh||||||1jd|z3|o
+Gästezimmer Jambrovic|mh||||||1l6|y2|o
+Ritter Jörg|h|||Maingasse 14|97286||1ky|yk|o
+Sonnenhöfle|h|||Hauptstraße 19|97286||1kz|yn|o
+Weinhotel Oechsle & Brix|h|||Maingasse 5|97286||1kz|y8|o
+Zum Goldenen Ochsen|h|||Hauptstraße 24|97286||1l1|yi|o
+Appartement touristique (nom non renseigné)|ap||||||1k1|yh|mo
+Emma Häusle|ch|||Casparigasse 8|||1l4|y7|mo
+Ferienhaus Gartentraum|ap||||||1l4|yf|mo
+Ferienwohnung "Alte Schule"|ap||||||1l9|yp|mo
+Ferienwohnung "Am Mönchshof"|ap||||||1kn|ye|mo
+Ferienwohnung "Anno 1564"|ap||||||1l2|yt|mo
+Ferienwohnung Familie Sommer|ap|||Ochsenfurter Straße 40|97286||1jr|yx|mo
+Ferienwohnung über der Alten Brennerei|ap||||||1j6|11v|mo
+Hutshäusle|ch|||Rathausgasse 24|||1l5|yz|mo
+Romantisches Torhaus|ap||||||1l2|yh|mo
+Weinbau Frank Schönig|ap||||||1l1|y9|mo
+Wiesenhof Schwarz|ap|||1|97286||1jb|12j|mo

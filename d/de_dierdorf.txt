@@ -1,0 +1,4 @@
+@de_dierdorf|50.4|7.5|de|Dierdorf
+Hotel Pizzeria Babylon|h|||Burgstraße 8|56269||14y|17a|o
+Pension-Dierdorf.de - Theis|h|||Ziegeleistraße 25|56269||154|15e|o
+Waldhotel|h|||Neuwieder Straße 47|56269||13v|11e|o

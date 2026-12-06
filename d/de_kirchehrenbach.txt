@@ -1,0 +1,6 @@
+@de_kirchehrenbach|49.6|11.0|de|Kirchehrenbach
+Brennerei, Wirtshaus und Hotel Sponsel "Zum Schwarzen Adler"|h|||Hauptstraße 45|91356||11c|14x|o
+Ferienwohnung Kirchehrenbach|ap||2|Lindenanger 13|91356||11m|16m|mo
+Ferienwohnung am Walberla|ap|||Bahnhofstraße 21|91356||11g|13n|mo
+Ferienwohnung by Bob|ap|||Hauptstraße 65|91356||11x|15s|mo
+Ferienwohnungen "Walberlablick"|ap|||Sportplatzstraße 16|91356||114|185|mo

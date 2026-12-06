@@ -1,0 +1,14 @@
+@de_horbamneckar|48.3|8.4|de|Horb am Neckar
+HAN Hotel|h||21|Pappelstraße 2|72160||1ad|23g|o
+Landgasthof Löwen|mh||14|Eutinger Straße 11|72160||1ae|2fn|o
+Gasthaus Greifen|h|2|9|Bildechinger Steige 8|72160||14h|28q|o
+Gasthaus zur Linde|h||||||zh|1hb|o
+Gasthof Adler|h|||Alte Straße 3|72160||w4|1sk|o
+Goldener Adler|h|3||Neckarstraße 5|72160||145|29a|o
+Gästehaus Rita|h||||||10b|1gs|o
+Haus Gugel|h||||||102|1h5|o
+Haus Götz|h|||Hochbergstraße 30|72160||105|1h1|o
+Hotel Steiglehof Horb am Neckar|h|||Steigle 35|72160||17a|29j|o
+Pension König|mh|||Osterhaldeweg 44|72160||12f|1yq|o
+Zum Schiff|h|||Marktplatz 21|72160||148|281|o
+Dettlinger Kräutergarten|ap||||||13p|1c4|mo

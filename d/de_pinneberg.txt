@@ -1,0 +1,7 @@
+@de_pinneberg|53.5|9.6|de|Pinneberg
+Hotel Quellental|h||20|Rethwiese 2|25421||163|1jh|o
+Hotel Cap Polonio|h|||Fahltskamp 48|25421||17u|1lg|o
+MYKY Hotel Pinneberg|h|||An der Raa 2|25421||145|1hn|o
+Maximo|h|||Haderslebener Straße 5|25421||1co|1kn|o
+Villa Göthe|h|||Thesdorfer Weg 196|25421||146|1l8|o
+puna pineberg|mh||||||14k|1ix|o

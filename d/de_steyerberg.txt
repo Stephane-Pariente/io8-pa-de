@@ -1,0 +1,4 @@
+@de_steyerberg|52.4|8.9|de|Steyerberg
+Heilehaus|mh||||||1fx|yp|o
+Steyerberger Hof|h|||Am Markt 5|31595||1ak|z1|o
+Waldhotel Süllhof|h|||Kirchstraße 41|31595||1b8|10s|o

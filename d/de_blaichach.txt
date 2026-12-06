@@ -1,0 +1,13 @@
+@de_blaichach|47.3|10.0|de|Blaichach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Kleiter’s Berglerhüs|h||8|8|87544||1x3|1uq|o
+Allgäuer Berghof|h|4||Alpe Eck 2|87544||1ln|1pj|o
+Bendehof|mh||||||1qo|1y6|o
+Bergheim Waibel|mh||||||1kt|1al|o
+Buhlsalpe|mh|||Ostertalweg 2|87544||1jg|1hl|o
+Gästehaus Schlegel|h|||Am Brand 9|87544||1p0|1rs|o
+Heubethof|h|||Heubet 7|87544||1kw|1h4|o
+Jugendhaus Elias|mh|||Seifriedsberg 12|87544||1rt|1xx|o
+Kühbergalp|h|||Kühberg 1|87544||1sd|1xd|o
+Pension Tannenhof|mh||||||1wq|1vm|o
+Outdoorzentrum Allgäu|x|||An der Marienbrücke 2|87544||||m|1

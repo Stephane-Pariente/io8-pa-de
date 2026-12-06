@@ -1,0 +1,19 @@
+@de_floha|50.7|12.9|de|Flöha
+Brauhof Niederwiesa|mh|||Dresdner Straße 21|09577||19l|y8|o
+Ferienhof Falkenau|mh|||Dorfstraße 19|09557||16h|1it|o
+Gewürzpension Augustusblick|mh|||Am Steinbruch 26|09557||19q|1as|o
+Hotel und Restaurant "Zur Falkenhöhe"|h|||Dresdner Straße 74|09557||17e|1m5|o
+Pension Agsten|mh|||Frankenberger Straße 1a|09557||1ai|166|o
+Pension Kuhl|mh|||Augustusburger Straße 27b|09557||17x|1aa|o
+Pension Manuela May|mh|||Steiler Weg 1c|09557||19t|186|o
+Pension „Da Ori“|mh||||||16r|1bx|o
+Privatzimmer Sabine Strohbach|mh|||Steiler Weg 1b|09557||19u|183|o
+Sportunterkunft des Fördervereins für Nachwuchssport e.V.|ah|||Turnerstraße 8|09557||18i|19j|o
+Chalet (nom non renseigné)|ch||||||18l|1f0|mo
+Ferien- und Gästewohnung Fam. Läßig direkt am Wald|ch|||Waldstraße 6c|09557||14t|1al|mo
+Ferienwohnung Bromba|ap|||Am Pfarrwald 21|09557||1ai|1ex|mo
+Ferienwohnung Heinrich|ap|||Augustusburger Straße 100|09557||153|1ds|mo
+Ferienwohnung Inge und Günter Streubel|ap|||Augustusburger Straße 104|09557||14y|1du|mo
+Gästewohnung Silvia Rümmler|ch|||Grüne Aue 3|09557||174|1bd|mo
+Haus Sonne|ap|||Schweddey 11|09557||14d|1gq|mo
+Pension und Ferienwohnung Anne Vogel|ap|||Steiler Weg 10|09557||1a3|17a|mo

@@ -1,0 +1,6 @@
+@de_itzehoe|53.8|9.4|de|Itzehoe
+Hotel Adler|h|||Lindenstraße 72|25524||10p|t1|o
+Hotel Mercator|h|||Hanseaten-Platz 2|25524||10j|z3|o
+Zum Griechen|h||||||11l|x5|o
+Zum Nesselblatt|h|||Sandberg 56|25524||ym|y3|o
+Hôtel (nom non renseigné)|h|||Dithmarscher Platz 8|25524||zg|va|mo

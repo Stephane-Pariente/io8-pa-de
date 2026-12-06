@@ -1,0 +1,5 @@
+@de_hagenburg|52.3|9.2|de|Hagenburg
+Dionyssos|h|||Altenhäger Straße 79|31558||12g|13s|o
+Ferienwohnung Fülling|ap|||Mühlenstraße 16|31558||11s|14a|mo
+Ferienwohnung Max und Moritz|ap|||Schloßstraße 15|31558||11e|xm|mo
+Ferienwohnung am Försterteich|ap|||Schützenstraße 17|31558||zt|wi|mo

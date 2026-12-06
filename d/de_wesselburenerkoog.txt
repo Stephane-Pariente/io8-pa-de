@@ -1,0 +1,9 @@
+@de_wesselburenerkoog|54.1|8.7|de|Wesselburenerkoog
+Zum Eiderdamm|mh|||Schülpersieler Straße 1|25764||12r|1d7|o
+Deichkoje|ch|||Eiderenten-Ring 15|25764||15q|140|mo
+Hauke Kruse|ap|||Schülpersieler Straße 12|25764||16n|1kn|mo
+Nordseelicht|ch|||An der Nordsee 1|25764||152|13x|mo
+Nordseenest am Deich|ch|||Eiderenten-Ring 7|25764||15l|149|mo
+Schlickrutscher|ch|||Eiderenten-Ring 24|25764||15s|140|mo
+Seabreeze|ch|||An der Nordsee 7|25764||155|13t|mo
+Seaside|ch|||An der Nordsee 5|25764||155|13w|mo

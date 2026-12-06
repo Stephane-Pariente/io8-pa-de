@@ -1,0 +1,15 @@
+@de_mainhardt|48.9|9.3|de|Mainhardt
+Gästehaus Isolde Schoch|h|||Mönchstraße 34|74535||1bw|1zg|o
+Hotel Café Restaurant Schoch|h|||Hauptstraße 40|74535||1dh|1z5|o
+Hotel Pension Vesperstube Waldblick|h|||Heilbronner Straße 51|74535||1cl|1yp|o
+Landgasthof Sonne|h||||||1fh|2er|o
+Pension Braun|mh|||Stuttgarter Straße 5|74535||1ff|2ej|o
+Evangelisches Freizeitheim|ch||||||1h2|1io|mo
+FeWo Haus an der Landhege|ap|||Hegenhäule 11|74535||1kk|27f|mo
+Ferienhof Schlär|ap|||Bäumlesfeld 15|74535||1b9|26b|mo
+Ferienwohnung Bauer|ap|||Im Unterweiler 20|74535||1hg|1pw|mo
+Ferienwohnung Böhringer|ap|||Brettachhöhe 43|74535||1f3|1zb|mo
+Ferienwohnung Hannemann|ap|||Mühlstraße 7|74535||1er|2ep|mo
+Ferienwohnung Kurzke|ap|||Hauptstraße 59|74535||1db|1z6|mo
+Ferienwohnung Köhler|ap|||Steinbühl 4|74535||1do|1z5|mo
+Ferienwohnung Mönchsberg|ap|||Mönchsberg 5|74535||18k|20x|mo

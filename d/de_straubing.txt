@@ -1,0 +1,26 @@
+@de_straubing|48.7|12.4|de|Straubing
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Boutique Hotel Villa|h|4|26|Bahnhofplatz 5b|94315||1di|1cc|o
+ASAM - Hotel & SPA|h|4||Wittelsbacherhöhe 1|94315||1cg|1ae||1
+Bed & Breakfast Bredl|mh|3||Steinweg 32|94315||1c1|1eq|o
+Donau Motel|mo||||||1bv|1ca|o
+Genusshotel Wenisch|h|||Innere Passauer Straße 59 - 61|94315||1dm|1ec|o
+Giamas|h|||Fraunhoferstraße 16|94315||1ey|1bh|o
+Gäubodenhof|h|||Theresienplatz 32|94315||1ej|1af|o
+Hotel Franziska|h|3||Regensburger Straße 42|94315||1e7|188|o
+Hotel Nothaft|h|3|||94315||1er|1ti|o
+Hotel Pension Falter|h|||Chamer Straße 34|94315||1gi|1cw|o
+Hotel Schedlbauer|h|||Landshuter Straße 78|94315||1bc|1c6||1
+Hotel Theresientor|h|||Theresienplatz 51|94315||1eb|19x||1
+Hotel-Gaststätte Röhrl|h|3||Theresienplatz 36|94315||1ei|1ab|o
+Hotel-Restaurant Seethaler|h|3||Theresienplatz 9|94315||1ee|1ay||1
+Landgasthof Reisinger|h|||Sossauer Platz 1|94315||1l8|191|o
+Landshuter Hof|h|||Landshuter Straße 36|94315||1cb|1c0|o
+Max Pflügl|mh|||Ringstraße 3|94315||1hx|18i|o
+Römerhof|h|3||Ittlinger Straße 136|94315||1f6|1k6|o
+Sport-Hotel Krüger|h|||Dornierstraße 51|94315||1fy|1sb|o
+Stadthotel Wenisch|h|||Innere Passauer Straße 59|94315|||||1
+Weisses Rössl|h|||Landshuter Straße 65|94315||1bi|1ca|o
+zur Sonne|h||||94315||1a7|1cb|o
+Campingplatz Straubing|cp|||Wundermühlweg 9|94315||||m|1
+donau lodge Premium Suiten|ap|||Am Platzl|94315||||m|1

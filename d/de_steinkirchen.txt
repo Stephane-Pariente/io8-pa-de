@@ -1,0 +1,4 @@
+@de_steinkirchen|53.4|9.5|de|Steinkirchen
+Ferienhaus Lühetraum|ap|||Am Hohen Deich 28|21720||1ac|v9|mo
+Haus Bellevue|ap|||Schützenstraße 19|21720||18c|se|mo
+Wohnung Erika|ap|||Bürgerei 15A|21720||199|ub|mo

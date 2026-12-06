@@ -1,0 +1,11 @@
+@de_waldershof|49.8|11.9|de|Waldershof
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferien- und Ponyhof Wegmann|mh|||7|95679||1dh|xu|o
+Gasthof Zum Hirschen|pe|||Rodenzenreuth 5|95679||1d9|xv||1
+Maison d'hôtes (nom non renseigné)|mh||6|Harder Weg 15|95679||104|1et|mo
+Apartment Apart Waldershof|ap|||Im engen Gassel 4|95679||||m|1
+Ferienwohnung Hyggelig|ap|||Hans-Böckler-Straße 5|95679||||m|1
+Ferienwohnung Kuchenreuther|ap|||Kirchgasse 9|95679||||m|1
+Ferienwohnung Steinwald Ausläufer mit Blick auf Kösseine|ap|||Stieglmühle 22|95679||||m|1
+Panoramahaus Fichtelzeit|ap|||Schloßstraße 21|95679||13u|1gh|mo
+Walbenreuther Mühle|ch||||||169|1c0|mo

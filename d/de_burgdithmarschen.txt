@@ -1,0 +1,6 @@
+@de_burgdithmarschen|53.8|9.1|de|Burg (Dithmarschen)
+Burger Fährhaus|h|||Hafenstraße 48|25712||1f5|1dc|o
+Gästehaus Burg|mh|||Große Bergstraße 4|25712||1id|19i|o
+Riedels Hotel|h|||Nantzstraße 3-5|25712||1ir|199|o
+Britta Bolls|ap|||Norderende 41|25712||1kk|189|mo
+Maison d'hôtes (nom non renseigné)|mh|||Paradiestal 1|25712||1go|15j|mo

@@ -1,0 +1,27 @@
+@de_flensburg|54.6|9.3|de|Flensburg
+Alte Post|h||73|Rathausstraße 2|24937||1fw|11u|o
+Hotel am Fjord|h||73|Wilhelmstraße 1|24937||1fw|12n|o
+Hotel Hafen Flensburg|h||69|Schiffbrücke 33|24939||1hg|111|o
+Hotel am Rathaus|h|3|35|Rote Straße 32-34|24937||1ed|11o|o
+Am Wasserturm|h||34|Blasberg 13|24943||1j9|15x|o
+Hotel Fruerlund|h||26|Glücksburger Straße 174|24943||1gy|18v|o
+Xenia|h||24|Süderfischerstraße 2|24937||1f9|12u|o
+Seewarte|h||11|Mürwiker Straße 164|24944||1lj|18d|o
+Boutiquehotel Petuh|h||||||1fu|12l|o
+Central Hotel|h|||Neumarkt 1|24937||1e1|11s|o
+Das James|h|||Fördepromenade 30|24944||1my|179|o
+Flensbed|ah|||Bahnhofstraße 28|24937||1dt|12a|o
+Gästehaus Lavendel|mh|||Große Straße 65a|24937||1gc|10k|o
+Hostel Flensburg|ah|||Zur Exe 23|24937||1di|z8|o
+Hotel Flensburger Hof|h|||Süderhofenden 38|24937||1f0|126|o
+Ibis Budget|h|||Süderhofenden 14|24937||1fi|122|o
+Jugendherberge Flensburg|ah|2||Fichtestraße 16|24943||1ki|167|o
+Maxbed|ah|||Rudolf-Diesel-Straße 7|24941||19i|129|o
+Nordig|h|||Mürwiker Straße 154|24944||1la|188|o
+Pension Hygge am Hafen|mh|||Wilhelmstraße 2|24937||1fw|12h|o
+Seemannsheim|ah||||||1hp|110|o
+Sunday Hotel Flensburg|h|3||Norderhofenden 6|24937||1g6|11r|o
+Appartement touristique (nom non renseigné)|ap||||||1iv|16v|mo
+Fewo1846|ap||||||1hj|10v|mo
+Käthe Lassen Huus|ap||||||1hj|10v|mo
+St. Johannismühle|ap|||Zur Johannismühle 1|24943||1ei|15i|mo

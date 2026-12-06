@@ -1,0 +1,19 @@
+@de_frohburg|50.8|12.4|de|Frohburg
+Burghotel|h||8|Burgstraße 3|04654||1on|1cr|o
+Pension Winkler|mh||4|Terpitz 3b|04654||1pu|1ow|o
+edel & gut - Träumen im Schäferwagen|mh||1|Linda 26|04654||1it|1p9|o
+Das Kleine Landhotel|h|||Dorfstraße 28|||2ce|1vw|o
+Gasthaus "Kohrener Land"|mh|||Kohrener Markt 23|04654||1ov|1kt|o
+Heubodenherberge Zwicker|mh|||Linda 30|04654||1j1|1ow|o
+Hotel Elisenhof|h|||Terpitz 27|04654||1qc|1px|o
+Pension Junghans|mh|||Bahnhofstraße 8|04654||1zf|183|o
+Pension Pappelhof|mh|||Kaisershainer Straße 20|04654||2ff|1nt|o
+Schönfelds Gasthof & Pension|mh|||Rodaer Dorfstraße 55|04654||1x2|1p1|o
+Ferienhaus Sliwanski|ch||4|Terpitz 18|04654||1pn|1pa|mo
+Ferienwohnung Heß|ap||2|Straße des Friedens 17|04654||2hw|1h3|mo
+Burgscheune Gnandstein|ch|||Burgstraße 11|04654||1os|1di|mo
+Chalet (nom non renseigné)|ch||||||1we|tr|mo
+Ferienwohnung "Zur Alten Eiche"|ap|||Syhraer Straße 2|04654||1x2|1p6|mo
+Ferienwohnung Familie Wilhayn|ap|||Rüdigsdorf 18|04654||1lt|1jh|mo
+Hofgut Altmörbitz|ap|||Altmörbitzer Hauptstraße 59|04654||1i4|1e9|mo
+Urlaub bei den Alpakas|ap|||Bockaer Straße 25|04654||1t8|wq|mo

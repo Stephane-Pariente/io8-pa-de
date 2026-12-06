@@ -1,0 +1,78 @@
+@de_boltenhagen|53.8|11.0|de|Boltenhagen
+Marebaltic|h|4|190|Baltische Allee 1|23946||1cg|1x6|o
+Ahornwohnung|mh||||||1gn|1hy|o
+Aparthotel Upstalsboom|h|||Ostseeallee 48|23946||1eo|1nh|o
+BEECH Resort Boltenhagen|h|||Mecklenburger Allee 1|23946||1cm|1yf|o
+Das Bauernhaus|h|||Dünenweg 5a|23946||1gx|1jh|o
+Ferienhaus Greder 57c|mh|||Urlauberdorf 57c|23946||1hd|1h7|o
+Gutshaus Redewisch|h||||||1g6|1d4|o
+Gästehaus Glander|mh||||||1ge|1ji|o
+Haus "Seeschlößchen"|h|||Strandpromenade 53|23946||1ep|1pq|o
+Haus Nele|mh|||Rudolf-Breitscheid-Straße 2|23946||1g6|1j9|o
+Hotel John Brinckman|h|||Mittelpromenade 24|23946||1fu|1lj|o
+Hotel/Herberge Wichernhaus|h||||||1hl|1j0|o
+Ostsee-Radlerpension Boltenhagen|mh||||||1k6|19h|o
+Ostseehotel Boltenhagen|h|||Am Reek 1a|23946||1e4|1pk|o
+Pension Cora|h|||Tarnewitzer Straße 7|23946||1cm|1u2|o
+Pension Kühne|mh|||Ostseeallee 92|23946||1dw|1rb|o
+Seehotel Grossherzog von Mecklenburg|h|||Ostseeallee 1|23946||1gd|1kd|o
+Sünnslag 84|h||||||1gn|1hy|o
+Tarnewitzer Hof|h|||Tarnewitzer Straße 15|23946||1cb|1ta|o
+Villa Seebach|h||||||1fp|1ly|o
+auszeit|h|||Tarnewitzer Chaussee 25|23946||1dj|1tp|o
+Windrose|ch|3|3|Steiluferring 9|23946||1jg|1gn|mo
+Godewind 4|ap||2||||1ej|1na|mo
+"Haus Ilse"|ap||||||1en|1ph|mo
+"Seute Deern"|ap||||||1eq|1pi|mo
+Achtern Dieck|ap|||Steiluferring 1|23946||1j1|1gn|mo
+Aerosa|ap|||Steiluferring 3a|23946||1j8|1go|mo
+Aida|ap|||Steiluferring 3b|23946||1ja|1gm|mo
+Am Strand|ch|||Strandpromenade 35b|23946||1f5|1nh|mo
+Appartement Boje|ap||||||1c7|1tf|mo
+Appartement Kaminzauber 1|ap||||||1c8|1tf|mo
+Appartement Kaminzauber 2|ap||||||1c7|1tf|mo
+Appartement Koje|ap||||||1c7|1tf|mo
+Appartement touristique (nom non renseigné)|ap||||||1gr|1jn|mo
+Austerfischer|ap|||Steiluferring 8|23946||1jg|1gd|mo
+Baltischer Hof|ap||||||1gu|1jl|mo
+Chalet (nom non renseigné)|ch||||||1e4|1r0|mo
+Chalet (nom non renseigné)|ch|||Steiluferring 5c|23946||1je|1gj|mo
+Chalet (nom non renseigné)|ch||||||1dm|1rh|mo
+Deutsches Haus|ch|||Strandpromenade 40|23946||1f0|1o6|mo
+Dwarslöper|ap|||Steiluferring 2|23946||1j4|1gj|mo
+FeWo Detlef Loy|ap|||Eichenweg 5|23946||1gr|1hu|mo
+Ferienhaus Arkona|ch|||Urlauberdorf 28b|23946||1gv|1hc|mo
+Ferienwohnung Adam|ap||||||1bz|1sm|mo
+Ferienwohnung Westphal|ap||||||1fq|1iq|mo
+Haus Haffblick|ap||||||1fo|1kt|mo
+Haus Hannah|ap||||||1ci|1t7|mo
+Haus Hubertus|ch|||Strandpromenade 34|23946||1f9|1nc|mo
+Haus Kastanie|ch||||||1ca|1th|mo
+Haus Oase|ch||||||1cg|1t5|mo
+Haus Waldfrieden|ch|||Strandpromenade 42|23946||1ex|1oi|mo
+Haus am Wald|ch|||Waldweg 19|23946||1f6|1n4|mo
+Janus (Minervapark)|ap|||Ostseeallee 21|23946||1fh|1m2|mo
+Muschel|ch||||||1fj|1ma|mo
+Nordstern|ap|||Steiluferring 3|23946||1j7|1gg|mo
+Ostseebungalows "Luv & Lee"|ap|||Ostseeallee 42b|23946||1f0|1mk|mo
+Papillon|ap|||Kastanienallee 24|23946||1h0|1i0|mo
+Residenz Seestern|ap|||Dünenweg 1d|23946||1gm|1jq|mo
+Residenz Seestern, Appartements 1.01 - 1.20|ap|||Dünenweg 1a|23946||1gl|1jm|mo
+Schwedenhaus 1|ap||||||1ce|1t6|mo
+Schwedenhaus 2|ap||||||1cf|1t7|mo
+Schwedenhaus 3|ap||||||1cg|1t7|mo
+Schwedenhaus 4|ap||||||1cg|1t9|mo
+Schwedenhaus 5|ap||||||1cg|1tb|mo
+Seewind|ch|||Steiluferring 10|23946||1ji|1ge|mo
+Silbermöwe|ch|||Steiluferring 12|23946||1jk|1gf|mo
+Steilküste|ch|||Steiluferring 11|23946||1jj|1gk|mo
+Strandhäuschen|ch|||Strandpromenade 32|23946||1fd|1n1|mo
+Strandvilla Scholle|ap||||||1eo|1pv|mo
+Sünnslag|ap|||Ahornweg 3-8|23946||1gh|1i1|mo
+Urlauberdorf|ap|||Urlauberdorf 25-55|23946||1gu|1hh|mo
+Urlauberdorf 30c|ch||||||1gp|1h9|mo
+Villa "Schwarzer Bär"|ap||||||1ep|1pn|mo
+Villa Höger|ch|||Mittelpromenade 26|23946||1fr|1lt|mo
+Villa Luise|ap|||Steiluferring 6|23946||1je|1gc|mo
+Villa Wagenknecht|ch||||||1ft|1lp|mo
+fewo-privat-boltenhagen.de|ch|||Eichenweg 10|23946||1gu|1i0|mo

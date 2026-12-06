@@ -1,0 +1,33 @@
+@de_oldenburg|53.0|7.9|de|Oldenburg
+DJH Jugendherberge Oldenburg|ah||64|Straßburger Straße 6|26123||14m|2ia|o
+Hotel Alexander|h||61|Alexanderstraße 105-107|26121||175|2dx|o
+Zum Lindenhof|h|3|26|Bloherfelder Straße 206|26129||137|1zi|o
+Hotel tafelfreuden|h||12|Alexanderstraße 23|26121||15m|2f3|o
+AWO Altenwohnzentrum Haus am Flötenteich|mh|||Nadorster Straße 298-302|26125||1an|2jh|o
+Altera Hotel|h|||Herbartgang 23|||13g|2em|o
+Antares|h|||Staugraben 8|26122||13i|2fr|o
+Aspire Acara|h|||Am Stadtmuseum 12|26121||144|2f8|o
+Aspire Oldenburg|h|4||Europaplatz 4-6|26123||156|2im|o
+B&B Hotels|h||||||158|2fc|o
+Best Western Hotel Heide|h|||Melkbrink 47-52|||17b|2cg|o
+Boardinghouse Oldenburg|h|||Lindenstraße 7|26123||155|2fr|o
+Etzhorner Krug|h|3||Butjadinger Straße 341|26125||1fv|2n7|o
+Gästewohnung Haarentor|mh|||Haarenfeld 10|26129||14f|27f|o
+HIIVE Oldenburg|h||||||13a|2gy|o
+Haus Blauregen|mh||||||15x|2is|o
+Hermes Hotel|h||||||13i|2i7|o
+Heu Hotel Oldenburg|mh|||Sackhofsweg 46|26127||1cd|2fj|o
+Hotel Sprenz|h|||Heiligengeiststraße 15|26121||150|2fi|o
+Hotel Wieting|h||||||11h|2gj|o
+Hotel Wöbken|h|||Hundsmühler Straße 255|26131||vb|28u|o
+Landhaus Friedrichsfehn|mh||||||yd|1ia|o
+Müggenkrug Hotel & Eventhaus|h|||Elsflether Straße 53|26125||1aq|2qo|o
+Patentkrug|h|||Wilhelmshavener Heerstraße 359|26125||1hy|2id|o
+Rosenbohm|h||||||14m|2el|o
+Stadthotel Oldenburg|h||||||111|2ar|o
+Universität Oldenburg - Gebäude W14|mh|||Drögen-Hasen-Weg 64|26129||15r|22i|o
+Villa Stern|h|||Bremer Straße 41|26135||10d|2i6|o
+Ferienhaus Buchholz|ap||3|Haakestraße 1|26125||1hi|2co|mo
+Ferienwohnungen Adrett|ap|||Melkbrink 31|26121||17d|2d0|mo
+Schlossblick Ferienwohnung|ap|||Schloßplatz 24|26122||126|2fp|mo
+Urlaub-in-Oldenburg.de|ap|4||Gertrudenstraße 14|26121||161|2e4|mo

@@ -1,0 +1,67 @@
+@de_sebnitz|50.8|14.0|de|Sebnitz
+"Steiger" Sebnitzer Hof|h||56|Markt 13|01855||1bx|23r|o
+Hotel Forsthaus|h|3|29|Kirnitzschtalstraße 26 a-b|01855||10k|1l5|o
+Hotel Berghof|h||27|Am Anger 3|01855||13r|1ub|o
+Mittelndorfer Mühle|mh|3|24|Kirnitzschtalstraße 21|01855||zy|1jx|o
+Hotel und Restaurant Brückenschänke|h||13|Schandauer Straße 62|01855||1b0|1z4|o
+Gasthof Lichtenhainer Wasserfall|h||12|Kirnitzschtalstraße 11|01855||zw|1vh|o
+Kräuterbaude "Am Wald"|mh||9|Hinteres Räumicht 18|01855||11b|2qe|o
+Gaststätte und Pension Tannenhof|mh||8|Oberdorf 30|01855||145|2kf|o
+Felsenmühle|mh||7|Kirnitzschtalstraße 8|01855||yy|24m|o
+Pension & Gasthaus Heiterer Blick|mh||7|Sebnitzer Straße 20|01855||11c|1dz|o
+Landpension Haupt|mh||6|Martin-May-Straße 7|01855||1ep|1t1|o
+Wachbergbaude|mh||6|Wachbergstraße 66|01855||14l|2ml|o
+Strohbach|mh||4|Hohnsteiner Straße 5|01855||1ai|1vc|o
+Zum Wanderstübel|mh||4|Nussgasse 3|01855||y7|2qz|o
+Buschmühle|mh||||||yn|282|o
+Fastenhaus Zum Kirnitzschtal|mh||||||14f|278|o
+Ferienhaus Rosalie|mh|||Untere Dorfstraße 8|01855||119|1ew|o
+Ferienhof Zur Linde|mh||||||12f|1l2|o
+Ferienquartier Laufer|mh|||Zum Hegebusch 4|01855||111|1fh|o
+Gasthof Hertigswalde|mh|3||Hertigswalde 29|01855||18l|27m|o
+Hotel Landidyll Hinterhermsdorf|h|||Schandauer Straße 1|01855||yv|2ry|o
+KiEZ „An der Grenzbaude“|ah|||Bergweg 28|01855||1as|26a|o
+Landgasthaus Saupsdorf|mh|||Niederdorfstraße 15|01855||12p|2jm|o
+Neumannmühle Berghütte|ah|||Kirnitzschtalstraße 4-5|01855||yd|271|o
+Ottendorfer Hütte|ah|||Arnsteiner Straße 17|01855||148|29q|o
+Pension "Am Weinberg"|mh|||Panoramastraße 22|01855||129|1kh|o
+Pension Bergblick|mh|||Bergblick 11|01855||14a|1v5|o
+Pension Dünnebier|mh||||||142|1u1|o
+Pension Lichtenhainer Hof|mh|||Hauptstraße 19|01855||13x|1ty|o
+Saupsdorfer Hütte|ah|||Hinteres Räumicht 1|01855||zk|2l7|o
+Villa Sonnenblick|mh|||Am Sonnenblick 23|01855||1dn|23n|o
+Waldpension - Obere Mühle|mh||||||z1|2yv|o
+Ferienhaus “Zur Ottendorfer Hütte”|ch||6||||13z|28c|mo
+Apartmenthaus zum Wildschütz|ap||5|Neudorfstraße 35|01855||xn|2tq|mo
+Maison d'hôtes (nom non renseigné)|mh||5|Kirnitzschtalstraße 2|01855||ym|280|mo
+Arnsteiner Hütte|ap||3|Loch-Räumicht 2|01855||13c|2b0|mo
+Altendorfer Vorwerk|ap|||Sebnitzer Straße 7a|01855||11t|1ek|mo
+Antonov im Garten|ap|||Obere Dorfstraße 1|01855||11i|1eq|mo
+Antons Ruh|ap|||Kirnitzschtalstraße 17|01855||zx|1n1|mo
+Appartement touristique (nom non renseigné)|ap||||||11k|1mo|mo
+Appartement touristique (nom non renseigné)|ap|||Hertigswalde 131|01855||174|2cy|mo
+Bergidylle|ap|||Am Anger 3 a|01855||13s|1ug|mo
+Chalet (nom non renseigné)|ch|||Obere Straße 7|01855||120|1ls|mo
+Chalet (nom non renseigné)|ch|||Wiesenweg 6a|01855||111|1ek|mo
+FeWo Noack|ch|||Siedlerstraße 11e|01855||1a2|1u3|mo
+Feriehaus an der alten Gärtnerei|ap||||||11m|1l5|mo
+Ferienhaus "Brunnenhaus"|ch||||||xk|2tv|mo
+Ferienhaus Conni|ap|||Sportplatzweg 11a|01855||13r|263|mo
+Ferienhaus Sahnehäubchen|ch|||Neudorfstraße 35|01855||xo|2to|mo
+Ferienhaus Stisch|ch|||Oberdorfweg 7|01855||yv|2s8|mo
+Ferienhaus an der alten Gärtnerei|ap|||Dorfstraße 11c|01855||11i|1la|mo
+Ferienhof Brückner|ap||||||13s|1w1|mo
+Ferienhof Kittan|ap|||Wustmanndörfel 1|01855||103|1a4|mo
+Ferienwohnung Gnauck|ap|||Martin-May-Straße 8a|01855||1ez|1sg|mo
+Ferienwohnung Kretschmar|ap|||Sportplatzweg 16|01855||13w|26h|mo
+Ferienwohnung am Wiesenweg|ap|||Zum alten Gasthof 3|01855||148|27k|mo
+Gästehaus Poppe|ap|||Mittelweg 2|01855||14f|27j|mo
+Hier & Jetzt|ch|||Talstraße 37|01855||13g|1wf|mo
+Landhaus "Zum Flößer"|ap|||Heideweg 1|01855||xj|2tu|mo
+Naturlounge Richter|ap||||||13w|1vx|mo
+Puttrichberg|ch|||Oberdorf 37|01855||14q|2l2|mo
+Richtermühle|ap|||An der Richtermühle 1|01855||14p|2g4|mo
+Waldhof-Ferienwohnungen|ap|||Sportplatzweg 7|01855||13i|26a|mo
+Weinberghaus Sächsische Schweiz|ap||||||12e|1j8|mo
+Winterbergblick|ch|||Neudorfstraße 6|01855||ye|2rv|mo
+Zur Dorfmühle|ap||||||12g|2aq|mo

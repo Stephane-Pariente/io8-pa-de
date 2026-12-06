@@ -1,0 +1,13 @@
+@de_bruckmuhl|47.7|11.7|de|Bruckmühl
+Heufelder Hof|h||20|Waldheimer Straße 6a|83052||1c4|231|o
+Großer Wirt|h||11|Am Griesberg 2|83052||1h7|1mr|o
+Waldschlößl|mh||5|Am Wald 10|83052||1bg|1zu|o
+Auerhof|mh||||||18l|1b3|o
+Gästehaus Dieterle|mh|||Sudetenstraße 3|83052||1dt|1p0|o
+Hotel Garni Demmel|h|||Rathausplatz 2|83052||1ep|1ou|o
+Lukashof am Bach|h|||Haunpoldstraße 23|83052||1hr|1nk|o
+Pension Demmel|mh|||Höglinger Straße 9|83052||1dt|1vn|o
+Stadtisches Schullandheim Maxhofen|ah|||Wertacher Straße 10|83052||1iw|1mx|o
+Binderhof|ap|||Am Bach 16|83052||19q|1wa|mo
+Ferienwohnungen Thaler|ap|||Adalbert-Stifter-Straße 7|83052||1e9|1na|mo
+Köpke-Hof|ap||||||1cs|1cw|mo

@@ -1,0 +1,14 @@
+@de_limbachoberfrohna|50.7|12.5|de|Limbach-Oberfrohna
+Schneiderlein Hotel & Restaurant|h||10|Oberer Gutsweg 17c|09212||18p|1um|o
+Bauernhof zum Silberbergwerk|mh|||Herrnsdorfer Straße 32|09212||1i7|190|o
+CS-Motel|mo|||Oststraße 17 a|09212||179|25l|o
+City Hotel Bauer|h|||Jägerstraße 11-13|||18c|20u|o
+Fichtigsthal|h||||||1ca|1x1|o
+Landhotel Goldener Becher|mo||||||165|28h|o
+Lay Haus|h|||Markt 3|09212||17s|221|o
+Pension Kühnert|mh||||||1et|1ss|o
+Pension Niedermühle|mh||||||1c2|1fy|o
+Schneiderlein|h||||||18q|1un|o
+Sport- und Ferienpark Hoher Hain|ah|||Mühlauer Weg 11|09212||1bh|21a|o
+Auszeithof|ap|5|||||1f6|1sq|mo
+Ferienwohnungen Wolkenburg|ap|||Kaufunger Straße 27|09212||1j2|1bx|mo

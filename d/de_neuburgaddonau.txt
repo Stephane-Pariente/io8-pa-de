@@ -1,0 +1,5 @@
+@de_neuburgaddonau|48.6|11.0|de|Neuburg a. d. Donau
+Das Acker Hotel|h||||||101|182|o
+Gasthof Neuwirt|h|||Färberstraße C 88|||116|1ej|o
+Hotel Bergbauer|h|||Fünfzehnerstraße 11|86633||110|1cy|o
+Living Neuburg Apartmenthaus|h|||Franz-Boecker-Straße 5|86633||z8|1hf|o

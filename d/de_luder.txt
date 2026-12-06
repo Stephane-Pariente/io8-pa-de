@@ -1,0 +1,3 @@
+@de_luder|52.7|10.5|de|Lüder
+Erlebnisbauernhof Mielmann|h|||Hauptstraße 28|29394||uc|1a7|o
+Landgasthof Lüder|mh|||Dorfplatz 2|29394||ux|1b3|o

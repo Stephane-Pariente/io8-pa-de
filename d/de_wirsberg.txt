@@ -1,0 +1,8 @@
+@de_wirsberg|50.0|11.4|de|Wirsberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+DJH Jugendtagungshaus Wirsberg|ah|||Sessenreuther Straße 31|95339||sq|1lh|o
+Gasthof Schicker|h||||||yg|17y|o
+Herrmann's Romantik Posthotel & Restaurant|h|2||Marktplatz 11|95339||tt|1lf|o
+Hotel Bellevue Spa & Resort Reiterhof Wirsberg|h|4||Sessenreuther Straße 50|95339|||||1
+Hotel Gasthof Hereth|h||||||ti|1l9|o
+Reiterhof Wirsberg|h|4||Sessenreuther Straße 50|95339||s2|1m8|o

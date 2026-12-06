@@ -1,0 +1,22 @@
+@de_riedenburg|48.8|11.5|de|Riedenburg
+Hotel Gasthof Zur Post|h||25|Marktplatz 3|93339||191|1eu|o
+Hotel-Gasthof zur Krone|h||25|Prunner Hauptstraße 13|93339||16k|1sn|o
+Gasthaus zum Himmelreich|mh||5|Thanner Straße 1|93339||1hg|zh|o
+Forsts Landhaus|h|||Mühlstraße 37b|93339||18d|1ev|o
+Gasthof Pension Schmid|mh|||Sandstraße 22|||1ip|111|o
+Gasthof zur Schmiede|mh|||8|93339||1ck|15j|o
+Landgasthof Kastlhof|h|||Pillhausen 1|93339||137|1z0|o
+Landhotel Schneider|h|||Kirchstraße 3|93339||13g|1mc|o
+Pension Ferstl|ah|||Hans-Wolf-Gasse 6|93339||190|1eo|o
+Schloß Eggersberg|h|||Obereggersberg 18|93339||1bs|15d|o
+Tachensteiner Hof - Pension garni|mh|3||Burgstraße 38|93339||18v|1cv|o
+Zur Linde|mh|||Obere Dorfstraße 4|93339||1gz|1ku|o
+Ferienwohnung Hanke|ap||3|Austraße 53|93339||1ca|1ey|mo
+Ferienhaus Ferstl|ch|||44|93339||1f0|1ak|mo
+Ferienhof Halbig|ap|||Zeller Straße 10|93339||1hd|yu|mo
+Ferienwohnung Koch|ap|||Austraße 55|93339||1cc|1f2|mo
+Ferienwohnung Riedel|ap|||Gartenstraße 42|93339||1a0|1gh|mo
+Ferienwohnungen Daubner|ap|||1|93339||1cd|15y|mo
+Ferienwohnungen Karch|ap|||2a|93339||1cg|16c|mo
+Maison d'hôtes (nom non renseigné)|mh||||||18z|1ek|mo
+Obermayer|ap||||||19l|1w4|mo

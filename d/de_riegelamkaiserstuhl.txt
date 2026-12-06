@@ -1,0 +1,4 @@
+@de_riegelamkaiserstuhl|48.0|7.6|de|Riegel am Kaiserstuhl
+Art-be-and-b|mh|||Leopoldstraße 30|79359||17c|17m|o
+Kopf|h|||Hauptstraße 30|79359||162|15k|o
+Riegeler Hof|h|||Hauptstraße 69|79359||154|14n|o

@@ -1,0 +1,28 @@
+@de_hildesheim|52.0|9.8|de|Hildesheim
+Berghotel Brockenblick|h|3|14|Am Brockenblick 1|31141||11p|1i9|o
+1891 Boutique Hotel|h|||Leunisstraße 16|31137||18q|160|o
+B&B Hotel|h|||Pepperworth 6|||187|16z|o
+DJH Jugendherberge Hildesheim|ah|||Schirrmannweg 4|31139||14k|ug|o
+Gästehaus Klocke|h||||||145|143|o
+Heidekrug|h|||Heidekrug 55|31139||uk|102|o
+Hey Lou Hildesheim|h|||Zingel 26|31134||16s|17p|o
+Hildesheimer Hof|h||||||1gd|1b7|o
+Hotel Bürgermeisterkapelle|h|||Rathausstraße 8|||16b|16t|o
+Hotel Klosterturm|h||||||187|uk|o
+Hotel am Steinberg|h||||||zq|13i|o
+Intercity Hotel|h|||Bahnhofsplatz 2|31134||18f|16v|o
+Jugendwanderheim|ah|||An den Mühlen 2|31139||v6|x8|o
+Lindemann Hotel|h|3||Kruppstraße 5|31135||1am|1cc|o
+Lüchtenhof|h||||||14u|162|o
+M & A City Hotel|h|3||Hindenburgplatz 6|31134||15l|16r|o
+Marheineke|h||||||1co|199|o
+Meyer|h||||||1cs|194|o
+Milano|h||||||1bq|1gn|o
+Moltkestraße 89|mh|||Moltkestraße 89|31135||16i|19j|o
+Novotel|h|||Bahnhofsallee 38|31134||17a|17q|o
+Parkhotel Berghölzchen|h|4||Am Berghölzchen 1|31139||14c|z9|o
+Schlafladen Hildesheim|h|||Am alten Wasserwerk 1|31135||16l|1bu|o
+Stadtresidenz|h|4||Steingrube 4|31141||16j|18f|o
+Van der Valk Hotel Hildesheim|h|4||Markt 4|31134||16l|166|o
+Zum Osterberg|h|||Silberfinderstraße 4|||19s|vb|o
+Maison d'hôtes (nom non renseigné)|mh||||||166|11y|mo

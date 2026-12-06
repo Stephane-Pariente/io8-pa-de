@@ -1,0 +1,4 @@
+@de_schlobockelheim|49.7|7.6|de|Schloßböckelheim
+Weingut und Gästehaus Wagner|mh||7|Zum Felsenberg 3|55596||th|141|o
+Landhotel Niederthäler Hof|h|||1|55596||sa|13u|o
+Gästehaus Bohn|ap|||Schloßstraße 22|55596||tn|145|mo

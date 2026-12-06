@@ -1,0 +1,10 @@
+@de_barenstein|50.3|12.9|de|Bärenstein
+Landhaus Bergidyll|mh||19|Niederschlag 20|09471||1c8|w7|o
+Berghotel Bärenstein|h|||Bergstraße 18|09471||1lt|x7|o
+Erlebnishotel Fichtenhäusel Am Pöhlagrund|h|||Königswalder Straße 20|09471||1o0|137|o
+Frankys Cafe|mh|||Niederschlag 10b|09471||1ab|wp|o
+Pension Waldesruh|h|||Waldstraße 11|09471||1hl|wv|o
+Pension zur Alten Schule|mh|||Niederschlag 18c|09471||1bx|x1|o
+Ferienwohnung Schmiedel|ap||3|Bergstraße 14|09471||1kt|xl|mo
+Haus Wiesenbaude|ch|||Königswalder Straße 12|09471||1ni|13a|mo
+Waldzauber|ap||||||1hd|x7|mo

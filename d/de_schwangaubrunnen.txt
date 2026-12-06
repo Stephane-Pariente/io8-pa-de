@@ -1,0 +1,20 @@
+@de_schwangaubrunnen|47.4|9.4|de|Schwangau-Brunnen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Landhotel Huberhof|h||23|Seestr. 67|87645|||||1
+Hotel Huberhof|h||||||1i1|abz|o
+Gästehaus Stefanie|x||15|Seestr. 65|87645||1hy|ac2|m|1
+Gästehaus garni Seeklause|x||14|Seestr. 75|87645||||m|1
+Ferienhaus Haußmann|x|4|12|Seestr. 61|87645||||m|1
+Bauernhof Kotz|x||7|Seestr. 74|87645||||m|1
+Landhaus am See|x|5|6|Forggenseestr. 121|87645||||m|1
+Ferienhaus Cosima|x||5|Seestraße 79|87645||||m|1
+Haus Helmer Seppi|x||4|Seestr. 59|87645||1hs|ac4|m|1
+Beim Domela|x||3|Seestr. 55|87645||1hn|ac9|m|1
+Ferienhaus Hohenadl|x||3|Seestraße 77|87645||||m|1
+Ferienwohnung Mielich|x|4|2|Rechenmacherweg 4|87645||||m|1
+Allgäustüble am See|x|5|1|Seestr. 58|87645||||m|1
+Ferienwohnung Alpenglück de Luxe|x|5|1|Seestr. 58|87645||||m|1
+Ferienwohnung Landliebe|x|5|1|Seestr. 58|87645||zk0|15s|m|1
+Ferienwohnung Seestadel|x|5|1|Seestr. 60|87645||||m|1
+Landlust am See|x||1|Seestr. 58|87645||||m|1
+Schwangauer Ferienhaus|x|4|1|Rechenmacherweg 4|87645||||m|1

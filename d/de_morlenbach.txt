@@ -1,0 +1,10 @@
+@de_morlenbach|49.4|8.5|de|Mörlenbach
+Waldschenke Fuhr|h||18|Auf der Juhöhe 25|69509||1qd|1j6|o
+ALTE BUX Zimmervermietung|mh||||||1ki|21r|o
+Landgasthof Pension Zur Mühle|mh|||Hauptstraße 129|69509||1e8|23c|o
+Lindenhof|ah|||Rohrbach 6|69509||18e|1y9|o
+Pension Rapp|mh|||Heppenheimer Straße 25|69509||1qc|1iq|o
+Zur schönen Aussicht|mh|||Hauptstraße 54|69509||1gb|21l|o
+Haus Höfle|ap||6|Auf der Juhöhe 52|69509||1pv|1ik|mo
+Ferien-Appartements "Haus Höfle"|ap|||Auf der Juhöhe 52a|69509||1pr|1in|mo
+Ferienwohnung Seelig|ap|||Auf der Juhöhe 15|69509||1q6|1iv|mo

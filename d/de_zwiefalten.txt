@@ -1,0 +1,6 @@
+@de_zwiefalten|48.1|9.3|de|Zwiefalten
+Gasthof Post|h|||Hauptstraße 44|88529||109|19d|o
+Gästehaus Bauer am Bach|mh||||||vp|1o9|o
+Hotelpension Haus Forellental|mh|||Mühlweg 1|88529||13q|160|o
+Radlerherberge|mh|||Talweg 12|88529||ye|1df|o
+Ferienwohnung Mößlang|ap||||||11i|1oj|mo

@@ -1,0 +1,17 @@
+@de_sonneberg|50.2|11.0|de|Sonneberg
+Spielzeug Hotel Sonneberg|h||31|Wiesenstraße 4|96515||184|1a4|o
+Am Rennsteig|mh|||Obere Sonneberger Straße 2|96515||29p|1z1|o
+Berggasthof Blockhütte|mh|||Waldstraße 60|96515||19w|1gh|o
+Gasthaus & Pension "Peterhänsel"|mh|||Obere Sonneberger Straße 21|96515||29e|1y4|o
+Gasthof „Krug zum grünen Kranz“|mh|||Schöne Aussicht 1|96515||190|1dz|o
+Hotel & Restaurant "Schöne Aussicht"|h|||Schöne Aussicht 24|96515||18i|1e7|o
+Hotel Garni Am Markt|h||||||ze|yc|o
+Hotel Hüttensteinach|h|||Steinacher Straße 118|96515||19f|1lu|o
+Hotel Waldblick|h|||Mönchsberger Straße 13a|96515||16h|1pd|o
+Outdoor Inn|ah|||Sternwartestraße 18f|96515||1c9|1h6|o
+Pfadfinderzentrum "Schleifenberghütte"|ah|||Am Schleifenberg 36|96515||1eq|1eh|o
+Zum Grünen Baum|h|||Neustadter Straße 195|96515||148|14u|o
+Berggasthof Brand - Finnhütten & Ferienhäuser "Am Rennsteig"|ch|||Am Brand|96515||2aa|1r3|mo
+Ferienwohnung Am Steinbach|ap|||Friedensstraße 17|96515||17b|1oa|mo
+Ferienwohnung Waldversteck|ap|||Brunnengasse 8|96515||17l|1ke|mo
+Maison d'hôtes (nom non renseigné)|mh||||||19z|1gl|mo

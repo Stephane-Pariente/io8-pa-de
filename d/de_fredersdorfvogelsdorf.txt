@@ -1,0 +1,4 @@
+@de_fredersdorfvogelsdorf|52.3|13.6|de|Fredersdorf-Vogelsdorf
+B1-Motel|mo|||Frankfurter Chaussee 35A|15370||1jk|118|o
+Hotel A10|h|||Frankfurter Chaussee 54|15370||1i3|16u|o
+Hôtel (nom non renseigné)|h||||||1nq|117|mo

@@ -1,0 +1,9 @@
+@de_nieblum|54.5|8.3|de|Nieblum
+Ernst-Schlee-Schullandheim|ah|||Jens-Jacob-Eschel-Straße 1|25938||1hg|1i7|o
+Friesenhof|h|||Jens-Jacob-Eschel-Straße 2|25938||1hk|1if|o
+Gästehaus Osterheide - Hotel Garni|mh|||Heidweg 18|25938||1fv|1fk|o
+Jacobsen|mh|||Brukswai 2|25938||1h9|18l|o
+Altes Standesamt|ap|||Strandstraße 10|25938||1h4|1gl|mo
+Landhaus Nieblum|ap|||Drunken-Manns-Stieg 5|25938||1hq|1i6|mo
+Senhoog|ch|||Gartenstraße 10|25938||1gp|1h8|mo
+Witthüs|ap|||Strandstraße 13|25938||1gt|1gr|mo

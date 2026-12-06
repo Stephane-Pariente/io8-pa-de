@@ -1,0 +1,116 @@
+@de_essen|51.2|6.8|de|Essen
+ATLANTIC Congress Hotel Essen|h|4|248|Messeplatz 3|45131||1sc|1j9|o
+Sheraton|h||206|Huyssenallee 55|45128||1w3|1md|o
+Hotel Handelshof|h||198|Am Handelshof 2|45127||1y7|1nc|o
+Premier Inn Essen City Centre|h||193|Am Hauptbahnhof 3|45127||1y1|1ns|o
+Four Points Flex by Sheraton|h||174|Hachestraße 63|45127||1xt|1lh|o
+Spark by Hilton Essen City Centre|h|3|168|Hachestraße 10|45127||1y0|1mf|o
+Moyo - Essen|h|3|137|Lindenallee 4|||1yb|1mz|o
+Garner Hotel Essen -Messe by IHG|h||88|Rüttenscheider Straße 149|45130||1t2|1ky|o
+New Work Hotel|h|3|60|Heinickestraße 31|45128||1x8|1ob|o
+Am Brinkerplatz, Hotel|h||53|Scheidtmanntor 11|45276||1x7|24i|o
+DJH Jugendherberge Essen|ah||48|Pastoratsberg 2|45239||1f2|1kt|o
+Jugendherberge Essen|ah||48|Pastoratsberg 2|45239||1ez|1kt|o
+Haus am Turm|ah||28|Am Turm 7|45239||1e0|1ki|o
+Linuxhotel|h||15|Antonienallee 3|45279||1s3|2et|o
+Hoffmann|h|2|11|Hedwigstraße 5|45130||1tx|1lr|o
+Heinrich-Rabbich-Haus|ah||8|Geilinghausweg 10|45239||1b6|1iz|o
+Ruhrfrosch|mh||4|Ruhrstraße 32|45219||190|12h|o
+Zimmervermietung Ruth Schläger|mh||2|Am Wildbach 7|45219||16i|11s|o
+Alexei's Hotel|h|||Hafenstraße 21|45356||262|1dm|o
+Am Kreuz|h|||Ernestinenstraße 116|45141||22z|1vw|o
+Ambassador|h|||Viehofer Straße 22|45127||1zw|1nb|o
+An der Gruga|h|||Eduard-Lucas-Straße 17|45131||1rm|1jc|o
+Art Hotel Körschen|h|||Hindenburgstraße 6|45127||1y2|1lo|o
+Atelier|h|||Niederstraße 13|45141||214|1ju|o
+B&B Hotel Essen|h|||Helmut-Käutner-Straße 4|45127||1z6|1jb|o
+B&B Hotel Essen-Nord|h|||Am Lichtbogen 1|45141||247|1g8|o
+B&b|h|||Hollestraße 50|45127||1y8|1op|o
+Bildungshotel im Bildungspark|h|||Blücherstraße 1|45141||23c|1nr|o
+BonnaNotte|h|||Donnerstraße 110|45357||27b|12x|o
+Brunnen Hotel|h|||Friederikenstraße 40|45130||1un|1n7|o
+Businessappartment Am Rüttenscheider Kreuz|h|||Alfredstraße 98|45131||1t0|1k2|o
+Böll|h|||Altenessener Straße 311|45326||28l|1m1|o
+Center Hotel Essen|h|||Hachestraße 30|45127||1xy|1lx|o
+City Hotel Essen|h|||Viehofer Platz 5|45127||20v|1n1|o
+Das Lola|h||||||1pb|1kj|o
+Diening|h||||||1a1|12t|o
+Essener Hof|h|4||Am Handelshof 5|45127||1y9|1nn|o
+FOUR Essen City Centre|h|||Frohnhauser Straße 6|45127||1zb|1kq|o
+Flowers|h|||Frohnhauser Straße 55|45127||1yx|1k7|o
+Fortuna|h|||Rubensstraße 4|45147||1v1|1g5|o
+Georges|h||||||1r1|1jj|o
+Gimken Landhaushotel|h|3||Schloßstraße 182|45355||22z|11t|o
+Goalfever|mh|||Heßlerstraße 37|45329||2e0|1n0|o
+Grugapartment|h|||Joseph-Lenné-Straße 21|45131||1rf|1jh|o
+Gästearpartment Dahl|h|||Steeler Straße 126|45139||1y8|1qm|o
+Hotel Astoria City Resort|h|||Wilhelm-Nieswandt-Allee 175|45326||2bk|1m4|o
+Hotel Boutique Essen City|h|||Hoffnungstraße 19|45127||1yu|1l9|o
+Hotel Bredeney|h|||Theodor-Althoff-Straße 5|45133||1op|1er|o
+Hotel Fabritz|h|||Klarastraße 68|45130||1uh|1mx|o
+Hotel Franz|h|3||Steeler Straße 259|45138||1wz|1um|o
+Hotel Frohnhauser Hof|h|||Lise-Meitner-Straße 28|45144||1y1|1fx|o
+Hotel Fürstenberg|h|||Frintroper Straße 107|45359||20u|11v|o
+Hotel Gastgeb|h||||||1f9|1rm|o
+Hotel Hohenstein|h||||||1eu|1jx|o
+Hotel Luise|h|||Dreilindenstraße 96|45128||1wg|1lt|o
+Hotel Restaurant Heimliche Liebe|h|||Baldeney 33|||1mr|1qe|o
+Hotel Restaurant Jägerhof|h|||Hauptstraße 23|45219||192|13u|o
+Hotel Rüttenscheider Stern|h|3||Almastraße 7 - 9|45130||1un|1ln|o
+Hotel Schmidt|h|||Humboldtstraße 211|45149||1r9|196|o
+Hotel Töff-Töff|h||||||1zz|25d|o
+Hotel Wilhelmshöhe Rudolf Romeike|h|||Im Wulve 2-4|45359||21k|zw|o
+Hotel am Schloss Borbeck|h|||Borbecker Straße 180|45355||234|14z|o
+Hotel am Schlosspark|h|||Borbecker Straße 183|45355||234|158|o
+Just Stay|h|||Wehmenkamp 1|45131||1sw|1km|o
+Landhaus Knappmann|h|||Ringstraße 198|45219||17m|10d|o
+Leckebusch GmbH|h||||||27q|1b2|o
+Lindenhof|h|||Logenstraße 18|45127||1zd|1lk|o
+Lorenz|h|||Rüttenscheider Straße 187|45131||1sh|1kp|o
+Maximilian|h|||Manfredstraße 10|45131||1qd|1jp|o
+McDreams|h|||Altendorfer Straße 220|45143||20b|1fa|o
+Mercure Plaza|h|4||Bismarckstraße 48|45128||1vt|1l4|o
+Mintrop's Stadt Hotel Margarethenhöhe|h|||Steile Straße 46|45149||1so|1d2|o
+Mintrops Concierge Hotel Essen|h|||Eduard-Lucas-Straße 11|45131||1rp|1je|o
+Mintrops Land Hotel|h|||Schwarzensteinweg 81|45289||1od|2io|o
+Motel One|h|||Kennedyplatz 3|45127||1z0|1mo|o
+Moxy|h|||Gildehofstraße 10|45127||1yf|1nw|o
+NH Hotel|h|4||Am Porscheplatz 9|||1zq|1nf|o
+Neue Insel|ah||||||1uh|20r|o
+Nordstern|h|||Stoppenberger Straße 20|45141||21h|1on|o
+Palla|h|||Eppinghofer Straße 31|45143||21r|1ai|o
+Parkhaus Hügel|h|3|||||1kk|1ln|o
+Parkhotel|h|||Alfredstraße 118|45131||1sn|1jz|o
+Pension am Zollverein|mh|||Gelsenkirchener Straße 122|45309||26v|1vr|o
+Petul Apart Hotel "Residenz"|h|||Essener Straße 69|45141||23w|1sq|o
+Petul Apartment|h|||Steeler Straße 489|45276||1wf|20u|o
+Petul Hotel "An der Zeche"|h|||Distelkamp 1|45141||24c|1u1|o
+Potthostel|ah|||Breloher Steig 1|45279||1t2|2b3|o
+Premier Inn|h||||||1zs|1jn|o
+Premier Inn Limbecker Platz|h|||Thea-Leymann-Straße 11|45127||1zp|1jo|o
+Ramada by Wyndham Essen|h|||Schützenbahn 58|45127||208|1nt|o
+Rheinischer Hof|h|||Hedwigstraße 11|45130||1ts|1lt|o
+Ruhrtropolis Hostel|ah|||Kastanienallee 16|45127||20e|1mx|o
+Rutherbach, Hotel|h|3||Ruhrtalstraße 215|||1ch|18k|o
+Schlosshotel Hugenpoet|h|5|||||18y|wj|o
+Schmachtenbergshof|h|||Schmachtenbergstraße 157|45219||1b7|16o|o
+Sengelmannshof|h|||Sengelmannsweg 35|45219||1bu|11p|o
+Stay Hotel|h|||Hindenburgstraße 8|45127||1y4|1lo|o
+Sun-Hotel|h|||Krawehlstraße 42|45130||1uk|1jn|o
+Südtiroler Stuben|mh|||Freiherr-vom-Stein-Straße 280a|45133||1l1|1nv|o
+The Bunk Hostel|ah|||Juliusstraße 12|45128||1x5|1mz|o
+Tierpsychologie- und Schulungs Centrum|mh|||Meistersingerstraße 76|45307||1z4|28h|o
+Trip Inn|h|||Kruppstraße 30|45128||1wu|1kg|o
+Unperfekthotel|h|||Friedrich-Ebert-Straße 24 - 26|45127||1zy|1ln|o
+WG-Hotel im Unperfekthaus|h|||Friedrich-Ebert-Straße 18|45127||1zw|1ln|o
+Webers|h|||Huttropstraße 60|45138||1vo|1sw|o
+Zur Flora|h|||Landsberger Straße 87a|45219||18w|ze|o
+Zur Guten Quelle|h||||||1z1|253|o
+hotel friends Zeche Zollverein Essen|h|||Martin-Kremmer-Straße 1|45327||28p|1vo|o
+hotel petul|h|||Katzenbruchstraße 7|45141||22x|1nt|o
+the niu Cobbles|h|3||Friedrichstraße 43|45128||1ww|1k2|o
+Ferienwohnung Henning|ap||3|Zur Alten Fähre 27|45219||18i|11j|mo
+Appartment 58|ap|||Horster Straße 58|45279||1s6|2b0|mo
+Ferienwohnung LöwenTal|ap|||Im Löwental 43|45239||1fa|1it|mo
+Frankes Lodge|ap|||Dattenberg 2|45257||1f9|2ey|mo
+Residence Inn|ap|||Gildehofstraße 10|45127||1yb|1nu|mo

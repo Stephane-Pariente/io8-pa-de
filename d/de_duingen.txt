@@ -1,0 +1,4 @@
+@de_duingen|51.9|9.5|de|Duingen
+Pöttjerkrug|h|||Sohnreystraße 1|31089||sc|1g2|o
+Ratskeller Duingen|mh|||Töpferstraße 10|31089||t6|1jr|o
+Waldhotel Humboldthof|h||||||ut|12t|o

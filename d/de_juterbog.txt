@@ -1,0 +1,20 @@
+@de_juterbog|51.8|12.9|de|Jüterbog
+Hotel Bergschlößchen|h||17||||1kc|1ft|o
+Hotel Fuchsbau|h||16|Dennewitzer Straße 23a|14913||1fs|1ay|o
+Goldener Anker|h||11|Pferdestraße 12|14913||1gq|1d1|o
+Am Bad|h|||Teichstraße 1|14913||1gv|1an|o
+Azur|mh|||Hauptstraße 2|14913||1gu|1i7|o
+Bertuch|mh|||Jüterboger Straße 20|14913||1q0|1k2|o
+Damm 119|mh||||||1fs|1an|o
+Landgasthof Jüterbog|h||||||1me|1qm|o
+Landhaus Heinrichshof|mh|||Hauptstraße 55|14913||1gv|1ib|o
+Manulitas Hof|mh|||Fröhdener Siedlung 20|14913||1cs|23c|o
+Zimmervermietung|mh|||Am Dammtor 23|14913||1gu|1c1|o
+Zum Goldenen Stern|h|3|||||1h1|1ea|o
+Zum Klosterhof|h|||Klosterstraße 13|14913||1qd|1kc|o
+lalü Jüterbog|ah|||Schützenstraße 4j|14913||1hs|1g7|o
+Die Alte Stadtmühle|ap|||Klosterstraße 1|14913||1qe|1jx|mo
+Die alte Fleischerei|ap||||||1hc|1ee|mo
+Ferienwohnung Knack|ap||||||1jn|1e1|mo
+Ferienwohnungen Bahnhof Werder|ap|||Weg nach Neuhof 36|14913||1pw|1qq|mo
+Hôtel (nom non renseigné)|h|||König-Friedrich-Platz 7|14913||1pw|1kg|mo

@@ -1,0 +1,6 @@
+@de_schlusselfeld|49.6|10.5|de|Schlüsselfeld
+Gasthof Krone|h|||Marktplatz 34|96132||17l|xg|o
+Hotel Herderich|h||||||14r|11e|o
+Hotel Panorama|h|||3|96132||15a|104|o
+Sternbräu|h|||Braugasse 2|96132||13a|1aa|o
+Zum Storch|h|3||Marktplatz 20|96132||17i|x5|o

@@ -1,0 +1,4 @@
+@de_thannhausen|48.1|10.3|de|Thannhausen
+Hotel Barbarahof|h|||Hölderlinstraße 2|86470||1gj|1a1|o
+Hotel Sonnenhof|h|||Messerschmittstraße 1|86470||1dl|18p|o
+Jugendübernachtungshaus Hühnerhof|ah|||Augsburger Straße 28|86470||1fm|1f7|o

@@ -1,0 +1,8 @@
+@de_scharnebeck|53.1|10.3|de|Scharnebeck
+DAS Scharnebecker Gästehaus|mh|||Hauptstraße 18|21379||1gt|1kv|o
+Hotel Europa|h|||Adendorfer Straße 38|21379||1hc|1i4|o
+Pension Harms|mo|||Im Ort 7|||1fr|1sz|o
+Bei Familie Jahneke|ch||||||1im|1i4|mo
+Ferienwohnung Familie Jahn|ap|||Finkenweg 2|21379||1id|1hz|mo
+Gästehaus Kruse|ch|||Hauptstraße 12|21379||1gg|1kq|mo
+Haus Waldblick|ch|||Duvenbornsweg 21|21379||1gc|1i6|mo

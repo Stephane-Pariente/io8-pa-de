@@ -1,0 +1,4 @@
+@de_kronshagen|54.2|9.9|de|Kronshagen
+Königstein|h||31|Kieler Straße 2|24119||zw|1i7|o
+Ghotel|h|3||Eckernförder Straße 213-215|24119||12a|1kx|o
+Gartenblick|ch||||||15b|1iv|mo

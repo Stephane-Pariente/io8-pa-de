@@ -1,0 +1,6 @@
+@de_haslachimkinzigtal|48.1|7.9|de|Haslach im Kinzigtal
+Stadthotel Haslach|h||31|Hauptstraße 3|77716||1d6|1fp|o
+Gasthaus Storchen|mh|||Hauptstraße 35|77716||1db|1g9|o
+Gasthaus zur Blume|h|||Schnellinger Straße|77716||1fe|1e8|o
+Oberer Strickerhof|mh||||||1ew|1az|o
+Ferienwohnung Schlossberghof|ap|||Am Schloßberg 15|77716||1fv|1fr|mo

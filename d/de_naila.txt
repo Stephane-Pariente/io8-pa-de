@@ -1,0 +1,6 @@
+@de_naila|50.2|11.5|de|Naila
+Gleis Eins|h||6|Bahnhofsplatz 1|95119||100|1mw|o
+Grüner Baum|h|3||Marktplatz 5|95119||zx|1lx|o
+Pension Zur Mühle|h|||Zur Mühle 6|95119||s8|1a8|o
+Ferienhof Lang|ap||||||113|1eb|mo
+Hôtel (nom non renseigné)|h||||||zu|1lu|mo

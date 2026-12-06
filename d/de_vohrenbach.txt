@@ -1,0 +1,8 @@
+@de_vohrenbach|47.8|8.0|de|Vöhrenbach
+Friedrichshöhe|h||17|Villinger Straße 30|78147||1zc|2hk|o
+Kalte Herberge|mh||13|Urachtalstraße 50|78147||1jk|1ig|o
+Landgasthof Waldrast|mh||11||||1rx|2gd|o
+Gasthaus-Pension Bernreutehof|h||10|Bregenbach 3|78147||1m4|2hu|o
+Gasthof zum Ochsen|mh|||Kälbergäßle 5|78147||1wc|2ca|o
+Kreuz|mh||||||1w7|2cc|o
+Steinhäusle (Apartm.)|mh||||||1ma|2hk|o

@@ -1,0 +1,4 @@
+@de_grode|54.5|8.6|de|Gröde
+Halligflieder|ap||3|3|25869||10k|wr|mo
+Haus Mommsen|ap|||1|25869||10n|wk|mo
+Haus Nommensen|ap|||2|25869||10n|wp|mo

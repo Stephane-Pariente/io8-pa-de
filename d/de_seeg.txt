@@ -1,0 +1,13 @@
+@de_seeg|47.5|10.5|de|Seeg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel und Restaurant Landhaus Grobert|h|3||Im Laich 3|87637|||||1
+Landhaus Grobert|mh||||||19a|xh|o
+Landhotel Seeg|h|||Wiesleutener Straße 9|87637||16l|vk|o
+Pension Hirsch|mh|||Kirchplatz 3|87637||16q|t4|o
+Sonnenhof Seeg|ap||18|19|87637||14y|125|mo
+Ferienhaus Guggemos|ap||2|23|87637||14u|12c|mo
+Ferienhof Martin|ap||||||18l|yt|mo
+Ferienhof Reichart|ap||||||149|sl|mo
+Ferienhof Schmid|ap||||||1cv|uz|mo
+Ferienwohnung Angerer|ap||||||18w|wx|mo
+Ferienwohnung Dopfer|ap||||||17h|vz|mo

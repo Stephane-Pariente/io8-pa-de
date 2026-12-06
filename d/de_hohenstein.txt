@@ -1,0 +1,10 @@
+@de_hohenstein|48.2|7.9|de|Hohenstein
+Hofgut Georgenthal|h|3|40|1|65329||fb4|1xf|o
+Brauerei Gasthof Lamm|h|||Im Dorf 5|72531||158|bdx|o
+Landgasthof Wiesenmühle|h|||Aarstraße 3|65329||feq|16h|o
+Gutshaus Baumann|ap||10|Platz|99755||pmv|kpm|mo
+Ferienhof Baumann|ap||6|Platz 8|99755||pn2|kpm|mo
+Burg-Hohenstein|ap|4|||||fcw|17i|mo
+Die 12 im Harz|ch|||Südharzstraße 12|99755||pwc|l2p|mo
+Die Post|ch|||Liebenroder Kirchstraße 17|99755||pte|l31|mo
+Ferienhaus Steinsee|ch|||Steinsee 6|99755||prj|lac|mo

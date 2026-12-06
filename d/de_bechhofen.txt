@@ -1,0 +1,8 @@
+@de_bechhofen|49.0|10.4|de|Bechhofen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Stern|h|||Münsterstraße 17|91572||14j|12b|o
+Landgasthof Zur Linde|h|3|||||14h|12i|o
+Appartement touristique (nom non renseigné)|ap|||9a|91572||1hm|1b5|mo
+Ferienwohnung Heumann|ap|||9|91572||1hk|1b3|mo
+Ferienwohnung Pale|x|||Birkach 26|91567||||m|1
+Zum goldenen Engel - Bechhofen|x|||Goethestraße 13|91572||||m|1

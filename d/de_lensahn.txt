@@ -1,0 +1,12 @@
+@de_lensahn|54.0|10.7|de|Lensahn
+Casa Paula Ostseehostel & Eventdorf|mh|||Friedrich-August-Straße 24|23738||1oo|1fc|o
+Ferienhof Burmeister|ch||6|1|23738||1rt|1lk|mo
+Ferienhaus Jacobs|ch|4|5|Hofweg 15|23738||1m3|17r|mo
+Ferienoase Dieck|ap|||Lütjenburger Straße 7|23738||1p1|1d5|mo
+Ferienwohnung Hüttmann|ap|||Friedrich-August-Straße 20|23738||1oq|1fj|mo
+Ferienwohnung Kelm|ap|||Wiesenweg 6|23738||1no|1fg|mo
+Ferienwohnung Milbrodt|ap|||Sven-Husted-Andersen-Weg 4|23738||1qm|1fh|mo
+Ferienwohnung Seegler|ap|3||Manhagener Weg 6|23738||1nz|1im|mo
+Ferienwohnung Suhr|ap|||Hofweg 25|23738||1ll|17q|mo
+Kramershof|ap|||Wahrendorfer Straße 23|23738||1hc|yf|mo
+Margrit Resthöft|ap|||Oldenburger Straße 16|23738||1y3|1cy|mo

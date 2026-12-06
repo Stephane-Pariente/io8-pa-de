@@ -1,0 +1,6 @@
+@de_eningenunterachalm|48.3|9.1|de|Eningen unter Achalm
+Loftstyle Hotel|h|3|103|Mühleweg 7|72800||1dm|16b|o
+Hotel Restaurant Eninger Hof|h||16|Am Kappelbach 24|72800||1ec|16k|o
+Hotel am Arbach|h||4|Arbachtalstraße 20/1|72800||1cn|175|o
+Appartement touristique (nom non renseigné)|ap||||||1gw|18s|mo
+Naturfreundehaus Am Lindenplatz|ch|||Paul-Jauch-Weg 40|72800||1eb|1by|mo

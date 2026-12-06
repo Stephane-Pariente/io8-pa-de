@@ -1,0 +1,4 @@
+@de_marienthal|51.0|11.3|de|Marienthal
+Familie Werner|mh||||||1cf|xp|o
+Schloss Marienthal|mh|||Kastanienallee 15|06648||13i|1r0|o
+Zum Henninger|mh||||||1cx|xa|o

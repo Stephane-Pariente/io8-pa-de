@@ -1,0 +1,7 @@
+@de_lowenstein|48.9|9.2|de|Löwenstein
+Landgasthof Hotel Roger|h|||Heiligenfeld 56|74245||1n0|1b7|o
+Landhaus Hohly|h|||Friedhofweg 5|||1i5|1eq|o
+Weingut Koppenhöfer|mh|||Sulmstraße 40|74245||1k1|1bk|o
+Ferienhaus Scheuermann|ap|||Hofgartenweg 20|74245||1hv|1fd|mo
+Ferienwohnung Weller|ap||||||1c6|1b0|mo
+Hôtel (nom non renseigné)|h|||Heiligenfeld 56|74245||1n0|1b8|mo

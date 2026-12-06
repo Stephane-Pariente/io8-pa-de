@@ -1,0 +1,6 @@
+@de_wiesenfelden|0|0|de|Wiesenfelden
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Berghütte und Naturcampingplatz Binder|cp|||Wullendorf 4|94344||||m|1
+Ferienwohnung Pietzavka|ap|||Auenzell 10|94344||||m|1
+Haus Räß|ap|||Birkenstraße 3|94344||||m|1
+Naturcamping am Bauernhof|cp|||Wullendorf 4|94344||||m|1

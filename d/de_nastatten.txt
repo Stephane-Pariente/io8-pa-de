@@ -1,0 +1,5 @@
+@de_nastatten|50.0|7.7|de|Nastätten
+Tannenhof-Waldschlösschen|h||8|Tannenhof 1|56355||1gk|18g|o
+Landgasthaus Nassauer Hof|mh||6||||1do|1jw|o
+Waldgasthof im Schwall|h|||Feriendorf 1|56355||1eo|1d0|o
+Appartement touristique (nom non renseigné)|ap||||||1j9|1h8|mo

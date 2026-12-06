@@ -1,0 +1,8 @@
+@de_haan|51.0|6.8|de|Haan
+Stadtquartier Haan|h||87|Neuer Markt 23|42781||1hu|1m6|o
+Home Hotel Haan|h||51|Schallbruch 15|42781||1l5|1qq|o
+Bed&Breakfast|mh|||Düsseldorfer Straße 103|42781||1fe|1fo|o
+Haaner Hof|h|||Elberfelder Straße 239|42781||1nl|1u2|o
+Hotel Sohn|h|||Neustraße 11|42781||1hs|1kr|o
+Hotel im Park|h|||Nordstraße 26-28|42781||1je|1nk|o
+Kiwano|h||||||1ku|1b1|o

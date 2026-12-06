@@ -1,0 +1,6 @@
+@de_biederitz|52.0|11.6|de|Biederitz
+Zur Alten Oberförsterei|h||12|Harnackstraße 24|39175||17b|vp|o
+Hotel "Zwei Eichen"|h|||Königsborner Straße 17B|39175||127|13c|o
+Pension Richter|mh|||Lindenstraße 8|39175||1cy|15v|o
+Villa Winzig|mh|||Leninstraße 10|39175||1e0|13x|o
+Apartment vor Magdeburg|ap|||Straße des 1. Mai 7|39175||1d0|141|mo

@@ -1,0 +1,14 @@
+@de_werdum|53.5|7.6|de|Werdum
+Kurhotel Werdumer Hof|h|||Edenserlooger Straße 4|26427||18h|vx|o
+Ennenhof|ch|||Erichswarfen 2|26409||12r|zx|mo
+Ferien- und Reiterhof „Historisches Altwerdumer Grashaus“|ap|||Altwerdumer Grashaus 2|26427||15x|16l|mo
+Ferienhaus am Kurpark|ch|||Im Gastfeld 1|26427||183|wm|mo
+Ferienhof Mittag|ap|||Altwerdumer Grashaus 3|26427||15n|181|mo
+Ferienwohnungen Heyken|ap|||Edenserlooger Straße 37|26427||18o|yj|mo
+Ferienwohnungen am Haustierpark|ap||||||181|wd|mo
+Haus Friesentraum|ap|||Am Mühlenstrich 2|26427||18l|wc|mo
+Haus Karo|ch|||Gastriege 37|26427||186|xn|mo
+Haus Kirchblick|ch|||Edenserlooger Straße 6b|26427||18c|wq|mo
+Haus Osthörn|ap|||Osthörn 2|26427||17o|w5|mo
+Haus Werdum|ch|||Gastriege 42|26427||17y|y4|mo
+Huus Olde Reent|ap|||Olde Reent Straße 2|26427||187|xx|mo

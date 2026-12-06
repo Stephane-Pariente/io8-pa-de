@@ -1,0 +1,16 @@
+@de_aulendorf|47.8|9.5|de|Aulendorf
+Hotel Arthus|h|3|30|Radgasse 1|88326||16f|12g|o
+Dobelmühle|ah|||Dobelmühle 24|88326||zq|ws|o
+Engel Hotel|h|||Hauptstraße 21|88326||16x|12z|o
+Hofgut Tiergarten|mh||||||18a|166|o
+Reck|mh||||||16n|133|o
+Schönstatt-Zentrum|mh|||Marienbühlstraße 10|88326||16y|103|o
+Thermal-Hotel Aulendorf|h|||Ebisweilerstraße 5|||17g|11z|o
+Vita Wellnesshotel|h|4||Ebisweilerstraße 20|88326||17u|11o|o
+Auszeitgarten|ch||2|Tannhauser Straße 75|88326||16g|1bm|mo
+Appartement touristique (nom non renseigné)|ap|||Bergstraße 24|||12v|150|mo
+Ferienwohnung Christa Kuchel|ap|||Blumenstraße 15|88326||14i|11h|mo
+Ferienwohnung Holder|ap|||Am Sonnenbühl 7|88326||16g|z9|mo
+Ferienwohnung Villa-Eden|ap|||Safranmoosstraße 44|88326||16q|zz|mo
+Ferienwohnung Weih|ap|||Birkenweg 4|88326||15h|10i|mo
+Haus Christine|ap|||Eschenweg 6|88326||151|10c|mo

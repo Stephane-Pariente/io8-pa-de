@@ -1,0 +1,3 @@
+@de_wehingen|48.0|8.6|de|Wehingen
+Hotel Heuberger Hof|h|3|25|Bahnhofstraße 5|78564||14z|1he|o
+Schlossberg Hotel|h|||Daimlerstraße 2|78564||15c|1ft|o

@@ -1,0 +1,15 @@
+@de_blaubeuren|48.3|9.6|de|Blaubeuren
+BLB Hotel|h|||Württemberger Straße 32|89143||sc|1fg|o
+Forellenfischer|h|||Aachtalstraße 5|89143||t1|1aa|o
+Haus Lauter|h|||Hessenhöfe 37|89143||10z|1cc|o
+Jugendherberge Blaubeuren|ah|||Auf dem Rucken 69|89143||ut|1gi|o
+König Karl|h|||Karlstraße 25|89143||un|1fo|o
+Löwen|h||||||vd|1ez|o
+Naturfreundehaus Im Ried|ah|||Riedweg 21|89143||ti|1id|o
+Ochsen|h|||Marktstraße 4|89143||va|1ew|o
+Tagungszentrum Blaubeuren|h|||Hessenhöfe 33|89143||10x|1c3|o
+Waldhorn|h||||||vt|1ez|o
+Ferienwohnungen & Appartements Ohm|ap|||Gerbergasse 21|89143||vg|1fl|mo
+Ferienwohnungen Albhof|ap||||||y6|15d|mo
+Lamm|ch||||||12p|1oj|mo
+Uli-Wieland-Hütte|ch|||Günzelburgstraße 29|89143||tj|1ap|mo

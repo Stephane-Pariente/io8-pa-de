@@ -1,0 +1,15 @@
+@de_ketzinhavel|52.3|12.7|de|Ketzin/Havel
+Fischerhütte|mh||||||1ft|z9|o
+Gutshof Havelland|h|||Potsdamer Allee 30a|14669||1jl|1pv|o
+Gutshof Ketzin|h|||Rathausstraße 3|14669||1dm|13y|o
+Haus Brückenkopf|mh|||Brandenburger Chaussee 1|14669||1fo|z8|o
+Haus Froschkönig|mh||||||1fr|z9|o
+Lietzenhaus|mh||||||1fq|za|o
+Pension "Zum Ketziner"|mh||||||1er|14m|o
+Pension No. 12|mh|||Rathausstraße 12|14669||1d9|13d|o
+Pension Stefan Gehse|mh|||Albrechtstraße 2|14669||1cv|13u|o
+Villa Seerose|mh||||||1fs|z9|o
+Ferienhof Havelblick|ch||2|Fischerstraße 8|14669||1c8|13c|mo
+Alte Fischerei|ap|||Fischerstraße 4|14669||1cb|13l|mo
+Chalet (nom non renseigné)|ch|||Uferweg 16|14669||1a0|16t|mo
+anundaufderhavel|ap|||Lerchenweg 12|14669||1a8|16l|mo

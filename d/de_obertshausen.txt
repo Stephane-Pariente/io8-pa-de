@@ -1,0 +1,5 @@
+@de_obertshausen|49.9|8.7|de|Obertshausen
+i-Motel Obertshausen|h||75|Birkenwaldstraße 46|63179||1cu|1d2|o
+Abant Hotel|h|||Robert-Schumann-Straße 2|63179||1b0|139|o
+Hotel Dornheim|h|||Bieberer Straße 141|63179||1a9|119|o
+Hotel Main|h|||Feldstraße 49|63179||1e4|1cd|o

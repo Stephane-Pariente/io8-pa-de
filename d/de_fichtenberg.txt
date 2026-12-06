@@ -1,0 +1,4 @@
+@de_fichtenberg|48.8|9.6|de|Fichtenberg
+Hotel Rosenbühl|h||13|Hirschgasse 6|74427||1fv|uv|o
+Ferienwohnung Weller|ap|||Talweg 20|74427||1fq|145|mo
+Kastanienhof|ap|||2-3|74427||1jf|tg|mo

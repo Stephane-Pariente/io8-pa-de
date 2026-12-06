@@ -1,0 +1,4 @@
+@de_pinzberg|49.5|11.0|de|Pinzberg
+Gasthaus Eger|mh|||Hauptstraße 9|91361||1h1|s5|o
+Gasthaus Weisel|mh|||Gosberger Straße 2|91361||1ks|vu|o
+Landgasthof Schrüfer|mh|||Hauptstraße 27|91361||1hc|sy|o

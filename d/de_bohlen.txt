@@ -1,0 +1,4 @@
+@de_bohlen|51.1|12.2|de|Böhlen
+"Zur Eiche"|mh|||Bahnhofstraße 1|04564||sf|1fq|o
+Pension "Zum Bergmann"|mh|||Bahnhofstraße 11a|04564||se|1es|o
+Honimoon Hostel & Apartments|ap|||Zeschwitzer Straße 6 - 8|04564||104|1en|mo

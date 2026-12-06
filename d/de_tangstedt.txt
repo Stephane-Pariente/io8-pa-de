@@ -1,0 +1,5 @@
+@de_tangstedt|53.5|9.7|de|Tangstedt
+Herzstykke|h|||Mühlenstraße 95|25499||1ia|15w|o
+Sellhorn's Gasthof|h|3||Dorfstraße 118|25499||1e1|165|o
+Tangstedter Mühle|h|||Hauptstraße 96|22889||1sx|2z9|o
+Gästehaus Tangstedt|ap||||||1vo|2ui|mo

@@ -1,0 +1,27 @@
+@de_lorch|48.6|7.6|de|Lorch
+Gästehaus Michael Rößler|mh||14|Rheinstraße 22|65391||b4k|1ly|o
+Ferienwohnung Apartment 541|mh||1|Am Rebenhang 79a|65391||b5y|1hy|o
+Arnsteiner Hof|h|||Schwalbacher Straße 8|65391||b5e|1kj|o
+Burghotel|mh|||Bleichstraße 8|65391||b5a|1je|o
+Casa LamBa|mh|||Lorcher Straße 14|73547||1gf|fq6|o
+China Garden|mh||||||1ip|fem|o
+Comforthaus Ambiente|mh|||Teckstraße 62|73547||1j9|fve|o
+Ferienhaus Familie Heinz|mh|||Eichenweg 6|65391||bo5|2cc|o
+Ferienwohnung Kunz mit Rheinblick|mh|||Am Rebenhang 77|65391||b61|1hs|o
+Gästehaus Mittendrin|mh|||Schaar 4|65391||b53|1kh|o
+Gästezimmer "Am Rebenhang"|mh|||Am Rebenhang 67|65391||b67|1hh|o
+Hotel Im Schulhaus|h|3||Schwalbacher Straße 41a|65391||b62|1l3|o
+Hotel Krone|h|||Rheinstraße 27|65391||b4n|1lq|o
+Hotel Muckensee|h||||||1h3|g85|o
+Hotel-Restaurant Sonne|h||||||1ir|g3v|o
+Lebensraum Mittelrheintal|mh|3||Römerberg 2|65391||b56|1ku|o
+Pension Knauss|mh||||||1ew|g2k|o
+VillA GarniX|mh|||Otto-Korn-Straße 9|65391||bo6|2db|o
+Villa LamBa|mh|||Hohgartenstraße 3|73547||1jg|g4w|o
+zum Schmidt´e Richard|mh|3||Gewerbepark Wispertal 6a|65391||b6y|1pa|o
+Ferienwohnung Birkenhof|ap|||Sauerbornsweg 1a|65391||bnw|2aj|mo
+Ferienwohnung Breitbach|ap|||Am Rebenhang 39|65391||b6q|1go|mo
+Ferienwohnung Hummel|ap|||Forstweg 5|73547||1je|g6m|mo
+Ferienwohnung Pohl|ap|||Langgasse 46|65391||b5m|1ku|mo
+Ferienwohnungen Espenhof|ap||||||bnl|2cm|mo
+Haus am Rhein|ch|5||Rheinallee 6|65391||b7i|1ex|mo

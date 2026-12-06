@@ -1,0 +1,6 @@
+@de_mittelherwigsdorf|50.8|14.6|de|Mittelherwigsdorf
+Chalet (nom non renseigné)|ch|||Kleine Seite 32a|02763||y2|1aa|mo
+Ferienhaus Gutekunst|ch|||Hainewalder Straße 19|02763||wu|13c|mo
+Ferienwohnung Geisler|ap|||Oberdorfstraße 144|02763||ys|1cb|mo
+Ferienwohnung Mandau Insel|ap|||Mandauufer 11|02763||xo|14m|mo
+Mühlenhof Oberseifersdorf|ch|||Löbauer Straße 1|02763||142|1he|mo

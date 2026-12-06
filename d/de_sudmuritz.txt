@@ -1,0 +1,12 @@
+@de_sudmuritz|53.2|12.5|de|Südmüritz
+Gutshaus Solzow|h|||Lange Straße 21|17209||14w|159|o
+Romantikhotel Gutshaus Ludorf|h|||Rondell 2|17207||1dv|1b6|o
+Rotmurhof|mh|||Ausbau 1|17207||17v|19m|o
+Seehotel Zielow|h|||Seeufer 11|17207||16t|1h0|o
+Appartement touristique (nom non renseigné)|ap||||||11u|1f4|mo
+Appartement touristique (nom non renseigné)|ap||||||1dy|1b3|mo
+Fischerhof|ch|||Lange Straße 2|17209||13j|1ce|mo
+Haus an den Linden|ch|||Lange Straße 23a|17209||14r|15i|mo
+Landferienhof Müritzufer|ap|||Seeufer 3|17207||16w|1gj|mo
+ZielowCamp|ap|||Seeufer 1|17207||170|1gl|mo
+Zur Alten Stellmacherei - Ferienwohnung Wißler|ap||||||1dp|1ay|mo

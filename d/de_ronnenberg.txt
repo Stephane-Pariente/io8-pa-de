@@ -1,0 +1,7 @@
+@de_ronnenberg|52.2|9.5|de|Ronnenberg
+Amplidi|h|||Carl-Buderus-Straße 2|||15i|18m|o
+Hotel Benther Berg|h|||Vogelsangstraße 18|30952||133|yh|o
+Hotel Restaurant Kückenmühle|h|||Kückenmühle 1|30952||vb|1eb|o
+Hotel Restaurant Öhlers|h|||Nenndorfer Straße 64|30952||13m|197|o
+Landhaus|mo||||||137|ye|o
+Gästehof Schild|ap|||Teichstraße 5|30952||t6|1cr|mo

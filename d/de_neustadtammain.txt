@@ -1,0 +1,5 @@
+@de_neustadtammain|49.8|9.4|de|Neustadt am Main
+Zum Engel|h|||Hauptstraße 1|97845||10d|1bb|o
+Maintalhof - Haus 1|ch||||||yk|1de|mo
+Maintalhof - Haus 2|ch||||||yl|1dh|mo
+Maintalhof - Haus 3|ch||||||yo|1dg|mo

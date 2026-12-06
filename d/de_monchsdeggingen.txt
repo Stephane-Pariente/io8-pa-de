@@ -1,0 +1,4 @@
+@de_monchsdeggingen|48.6|10.4|de|Mönchsdeggingen
+Gasthaus-Pension Am Buchberg|mh||6|Albstraße 36|86751||1c9|1dh|o
+Biolandhof Strauß Radlerzimmer|mh|||21|86751||1fg|1fd|o
+Biolandhof Strauß|ap|||21|86751||1ff|1fe|mo

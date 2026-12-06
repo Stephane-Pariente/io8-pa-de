@@ -1,0 +1,14 @@
+@de_siegburg|50.6|7.0|de|Siegburg
+Kaspar|h|3|22|Elisabethstraße 11|53721||1iq|1l5|o
+Friendly Cityhotel Oktopus|h|3||Zeithstraße 110|53721||1kc|1oy|o
+GZ Hotel|h||||||1h4|1jk|o
+Hotel & Restaurant Siegblick|h|||Nachtigallenweg 1|53721||1i1|1rm|o
+Hotel Kaiserhof|h|||Kaiserstraße 80|53721||1jr|1lb|o
+Kasserolle|h|3|||||1jx|1q7|o
+Klosterhof|h||||||1ja|25r|o
+Koncept Hotel Benedikt|h|||Europaplatz 16|53721||1i3|1kg|o
+Kranz Parkhotel|h|4|||||1hz|1m4|o
+Serways Hotel Siegburg West|mo|2||Alte Poststraße 90|53721||1lr|1ot|o
+Villa Waldesruh|h|||Seligenthaler Straße 94|53721||1jm|25c|o
+ChillingHouse|ap||||||1h7|1ln|mo
+City Apartments Siegburg|ap|||Kaiser-Wilhelm-Platz 9|53721||1hl|1lv|mo

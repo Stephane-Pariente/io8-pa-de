@@ -1,0 +1,9 @@
+@de_buhlertal|48.5|8.0|de|Bühlertal
+Bergfriedel|h||15|Haabergstraße 23|77830||1ew|1g9|o
+Berghaus Hundseck|ah||||||144|1rp|o
+Bergheim Hundseck|ah|||Hundsbachstraße 1|77815||13y|1t8|o
+Edelfuchs-Lodge|h|||Hundsbachstraße 3|77830||140|1sx|o
+Hotel Gasthaus Adler|h|||Hauptstraße 1|77830||1ig|1cc|o
+Hotel Grüner Baum|h|||Hauptstraße 31|77830||1hu|1dl|o
+Pension Pfeifer|mh|||Hofmatt 5|77815||1jc|18q|o
+Wiedenbachhütte (DAV)|ch|||Wiedenbachweg 29|77830||1b9|1jp|mo

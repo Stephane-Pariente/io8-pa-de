@@ -1,0 +1,5 @@
+@de_friedewald|50.7|9.7|de|Friedewald
+Göbel's Schlosshotel Prinz von Hessen|h|5|92|Schlossplatz 1|36289||1e1|178|o
+Am Dreienberg|h|||Hauptstraße 3-5|36289||1ei|17o|o
+Pension Ernst Branka|mh|||Herfaer Straße 8|36289||1ev|1ac|o
+Zum Löwen|h|||Hauptstraße 17|36289||1eo|180|o

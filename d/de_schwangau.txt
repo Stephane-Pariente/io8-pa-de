@@ -1,0 +1,132 @@
+@de_schwangau|47.4|7.7|de|Schwangau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Weinbauer|h|3|47|Füssener Str. 3|87645||1d0|nfg||1
+Hotel Helmer|h|3|45|Mitteldorf 10|87645||1de|nfi||1
+Martha-Maria-Hotel Hohenschwangau|h||18|Pöllatweg 7|87645||180|nho|o
+Alpsteestube|mh|||Alpseestraße 25|87645||16s|nfi|o
+Bei Weirich|mh|||Füssener Straße 108|87645||1av|nb7|o
+Beim Blitz Ferienwohnungen|h|||Kröb 14|87645||1dx|nfg|o
+Café-Pension Gerlinde|mh|||Forggenseestraße 85|87645||1g1|ndl|o
+Garni Schlossblick|h|||Schwangauer Straße 7|87645||17y|ngc|o
+Hanselewirt|h|||Mitteldorf 13|87645||1d7|nff|o
+Haus Alpenrose|mh|||Sonnenweg 1|87645||19v|nct|o
+Helmerhof|h|||Frauenbergstraße 9|87645||1b5|nay|o
+Hotel & Restaurant Alpenstuben|h|||Alpseestraße 8|87645||17b|ngi|o
+Hotel König Ludwig-Wellnes&Spa Resort|h|4|||||1el|ne0|o
+Hotel Neuschwanstein|h|||Geblerweg 2|87645||1cl|nf7|o
+Hotel „Zur Post“|h|3||Münchener Straße 5|87645||1db|nfs|o
+Jägerstadl|h|||Frauenbergstraße 25|87645||1bs|nbe|o
+Landhaus Marie|h|||Martinstraße 13|87645||1fx|neh|o
+Seeklause|mh|||Seestraße 75|87645||1ib|ng6|o
+Campingplatz Bannwaldsee|cp|5|474||87645||||m|1
+Camping Brunnen|cp|5|312|Seestraße 81|87645||1iu|nfp|m|1
+Das König Ludwig Inspiration SPA|x|4|98|Kreuzweg 15|87645||||m|1
+Landgasthof Zur Post|x|3|30|Münchener Str. 5|87645||||m|1
+Das Schwanstein|x||28|Kröb 2|87645||1di|nfx|m|1
+Landgasthof Hanselewirt|x||14|Mitteldorf 13|87645||||m|1
+Haus Moni|x||12|Schloßstr. 8|87645||24f|xba|m|1
+Beim Blitz|x||11|Kröb 14|87645||||m|1
+Haus Tegelberg|x||9|Hiltepoltweg 2|87645||||m|1
+Haus Sonneneck|x||8|Am Jürgenfeld 20|87645||1ch|nde|m|1
+Augustinerhof|x||7|Füssener Str. 49|87645||1bp|ned|m|1
+Ferienhaus Guggemos-Velle|x||7|Mitteldorf 16|87645||1d9|nfc|m|1
+Gästehaus Apollo|x||6|Füssener Straße 70|87645||1bv|nd0|m|1
+Landhaus am Kurpark|x||6|Am Jürgenfeld 13|87645||1cq|nds|m|1
+Ferienhaus Madeleine|x||5|Hiltepoltweg 7|87645||||m|1
+Landhaus Köpf|x||5|Ahornweg 4|87645||||m|1
+Campingplatz Bannwaldsee/Fewo|cp||4|Münchener Str. 151|87645||||m|1
+Ferienhaus Abendrot|x|5|4|Am Jürgenfeld 21|87645||||m|1
+Ferienhaus Allgäu|x||4|Föhrenbergweg 2|87645||1cb|ndr|m|1
+Ferienwohnungen am Bullachberg|x||4|Bullachbergweg 34|87645||||m|1
+Haus Ambos|x||4|Füssener Str. 28|87645||1cp|net|m|1
+Landhaus Heel|x||4|Am Berg 2|87645||1e2|new|m|1
+Zum Gassenschmied|x|5|4|Tegelbergstr. 2|87645||||m|1
+Ferienhaus Ingeborg Köpf|x||3|Schmiedstr. 5|87645||||m|1
+Haus "Beim Baumoaster"|x|4|3|Schloßstr. 5|87645||||m|1
+Haus Gebler|x||3|Oberdorf 7|87645||1cs|ner|m|1
+Haus Lizzi|x||3|Münchener Straße 10|87645||||m|1
+Haus am Weiher|x||3|Osterhalde 1|87645||||m|1
+Haus beim Bäremang|x||3|Mitteldorf 21|87645||||m|1
+Uhl Hans|x||3|Schelleweg 2|87645||||m|1
+Beim Bergmayr|x||2|Osterhalde 10|87645||||m|1
+Ferienhaus Heidi|x||2|An der Dornzeile 32|87645||d4m|tw|m|1
+Ferienhaus Monika|x||2|König-Ludwig-Str. 24|87645||||m|1
+Ferienhaus Pfeiffer|x|5|2|Mitteldorf 4 a|87645||||m|1
+Ferienwohnung Velle|x||2|Gipsmühlweg 20|87645||1bn|nge|m|1
+Ferienwohnungen Anne|x||2|König-Ludwig-Str. 40|87645||||m|1
+Haus Beim Mahler|x||2|Gißhibl 8|87645||||m|1
+Haus Hanni|x||2|Am Jürgenfeld 31|87645||1c9|nd8|m|1
+Haus Pfeiffer|x||2|Mitteldorf 4b|87645||||m|1
+Haus Sonnenblume|x||2|Osterhalde 8|87645||||m|1
+Kur- und Ferienhaus Schweiger|x||2|Füssener Str. 38|87645||||m|1
+Säuling Appartements|x||2|Kurparkweg 8|87645||||m|1
+"Bleckenau" Ferienwohnung in Schwangau|x||1|Kreuzweg 17|87645||||m|1
+AUSZEIT in Schwangau|x||1|Hieblerstr. 4|87645||||m|1
+Beim Straußer|x|4|1|Mitteldorf 17|87645||||m|1
+Beim Wolf - Familie Decker|x||1|Kröb 20|87645||||m|1
+Ferienapartment Ottilia|x|5|1|An der Dornzeile 10|87645||||m|1
+Ferienhaus Astara|x|3|1|König-Ludwig-Str. 56 A|87645||||m|1
+Ferienhaus Schwangau|x||1|Kröb 18|87645||||m|1
+Ferienwohnung "Kleine Auszeit"|x||1|Füssener Str. 30|87645||||m|1
+Ferienwohnung "Philomena"|x||1|Ulrichstraße 2|87645||||m|1
+Ferienwohnung Alpenhirsch|x||1|Kröb 13|87645||||m|1
+Ferienwohnung Alpenrose|x||1|Tassiloweg 8|87645||||m|1
+Ferienwohnung Beim Bartlsepp|x||1|Münchener Str. 12|87645||||m|1
+Ferienwohnung Bella Vista|x||1|König-Ludwig-Str. 33|87645||||m|1
+Ferienwohnung Bergoase|x||1|Kreuzweg 17|87645||||m|1
+Ferienwohnung Bergsommer|x|4|1|Mitteldorf 28|87645||||m|1
+Ferienwohnung Bergwerk|x||1|Kreuzweg 17|87645||||m|1
+Ferienwohnung Bergzeit|x||1|Wittelsbacherweg 10|87645||1ao|n3v|m|1
+Ferienwohnung Forggenseeblick|x||1|Kreuzweg 17|87645||||m|1
+Ferienwohnung Griabig|x||1|Mitteldorf 17|87645||||m|1
+Ferienwohnung Harald Grotz|x|4|1|Jackeleweg 5|87645||||m|1
+Ferienwohnung Hiltepolt|x||1|Hiltepoltweg 4|87645||||m|1
+Ferienwohnung Jung|x|3|1|Ahornweg 1|87645||15zd|1jy|m|1
+Ferienwohnung Karrasch|x||1|Kreuzweg 17 (im Haus Straußberg)|87645||||m|1
+Ferienwohnung Kimmel|x||1|Hiltepoltweg 3|87645||||m|1
+Ferienwohnung Kirmaier|x||1|Kreuzweg 18a|87645||||m|1
+Ferienwohnung Kleiner Schlossblick|x|4|1|Am Jürgenfeld 6|87645||||m|1
+Ferienwohnung Lisa|x||1|Paumgarterweg 2|87645||1k15|h72|m|1
+Ferienwohnung Mari|x|4|1|Pankraz-Pfeiffer-Str. 8|87645||||m|1
+Ferienwohnung Marie|x|4|1|Am Jürgenfeld 6|87645||||m|1
+Ferienwohnung Markus Hofer|x||1|Kreuzweg 17|87645||||m|1
+Ferienwohnung Menrad|x|4|1|Am Jürgenfeld 3|87645||||m|1
+Ferienwohnung Schwanenfeder|x||1|Kreuzweg 17|87645||||m|1
+Ferienwohnung Schäder|x||1|König-Ludwig-Str. 56 b|87645||||m|1
+Ferienwohnung Shangri La|x||1|Ahornweg 4|87645||||m|1
+Ferienwohnung Tobias Schweiger|x|4|1|Am Jürgenfeld 19|87645||||m|1
+Ferienwohnung Vera|x||1|Kreuzweg 17|87645||||m|1
+Ferienwohnung Vormann|x||1|Kreuzweg 17|87645||||m|1
+Ferienwohnung am König Ludwig Resort|x||1|Kreuzweg 17|87645||||m|1
+Flora's FeWo|x|5|1|Am Jürgenfeld 6|87645||||m|1
+Haus Bella|x||1|Truchseßweg 11|87645||||m|1
+Haus Franziska|x||1|Unterdorf 8|87645||||m|1
+Haus Lory|x||1|Am Jürgenfeld 2|87645||||m|1
+Haus Magnolia|x||1|Welfenweg 2|87645||||m|1
+Haus Rietzler|x||1|Schelleweg 3|87645||||m|1
+Haus Straußberg/ Whg. 16|x||1|Kreuzweg 17|87645||||m|1
+Haus Straußberg/ Whg. 34|x||1|Kreuzweg 17|87645||||m|1
+Haus Straußberg/Whg. 19|x||1|Kreuzweg 17|87645||||m|1
+Haus Straußberg/Whg. 20|x||1|Kreuzweg 17|87645||||m|1
+Haus Straußberg/Whg. 23|x||1|Kreuzweg 17|87645||||m|1
+Haus Straußberg/Whg. 24|x||1|Kreuzweg 17|87645||||m|1
+Haus Straußberg/Whg. 25|x||1|Kreuzweg 17|87645||||m|1
+Haus Straußberg/Whg. 27|x||1|Kreuzweg 17|87645||||m|1
+Haus Straußberg/Whg. 32|x||1|Kreuzweg 17|87645||||m|1
+Haus Säuling/Whg. 12|x||1|Kreuzweg 17|87645||||m|1
+Haus Säuling/Whg. 15|x||1|Kreuzweg 17|87645||||m|1
+Haus Säuling/Whg. 6|x||1|Kreuzweg 17|87645||||m|1
+Haus Säuling/Whg. 8|x||1|Kreuzweg 17|87645||||m|1
+Haus Säuling/Whg. 9|x||1|Kreuzweg 17|87645||||m|1
+Landhaus Velle|x||1|Schloßstr. 7|87645||1cx|nfn|m|1
+Apart Schön|ap|||Am Jürgenfeld 18|87645||1cj|ndf|mo
+Ferienhaus Hilde|ch|||Sebastianweg 1|87645||1e1|nft|mo
+Ferienhaus Kiefer|ap|||Kreuzweg 16|87645||1ex|ndy|mo
+Ferienhäuser Flerlage|ap||||||1602|1js|mo
+Ferienwohnung|ap|||Füssener Straße 30|87645||1cn|ner|mo
+Ferienwohnung Franziska|ap|||Unterdorf 8|87645||1dq|ngb|mo
+Ferienwohnung Grotz|ap||||||1d6|nfd|mo
+Ferienwohnung Tobias|ap||||||1ck|ndm|mo
+Haus beü der Linden|ap|||Füssener Straße 112|87645||1ar|nb2|mo
+Jägerhof|ap|||Frauenbergstraße 26|87645||1bt|nba|mo
+Landhaus Lang|ap||||||1b2|nas|mo

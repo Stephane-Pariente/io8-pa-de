@@ -1,0 +1,13 @@
+@de_wolgast|53.9|13.6|de|Wolgast
+Alte Molkerei|h||||||17c|1ba|o
+City Hotel|h|||Chausseestraße 8|17438||16e|1c3|o
+Der Speicher|mh|||Hafenstraße 22|17438||170|1e9|o
+Hotel Pension Kirschstein|mh|||Schützenstraße 25|17438||15i|1cy|o
+Meinke|mh|||Werftstraße 26|17438||169|1dc|o
+Peenebrücke|h|||Burgstraße 2|17438||16o|1dt|o
+Porto Fino|mh|||Hafenstraße 9-10|17438||16n|1f0|o
+Postel|ah|||Breite Straße 26|17438||16j|1cf|o
+Schilfhaus|h|||Am Fischmarkt 7|17438||17e|1db|o
+Weidehof|h|||Tannenkampweg 52b|17438||1e8|1dc|o
+Maison d'hôtes (nom non renseigné)|mh||||||17f|1b9|mo
+Schmidt|ch|||Straße der Freundschaft 42a|||17y|1ke|mo

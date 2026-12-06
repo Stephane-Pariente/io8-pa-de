@@ -1,0 +1,15 @@
+@de_gersthofen|48.3|10.7|de|Gersthofen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Asgard|h||90|Augsburger Straße 130|86368||v7|1dy|o
+Ibis budget Augsburg Gersthofen|h||68|Senefelderstraße 17|86368||119|1ab|o
+Arthotel ANA Petite|h|4|46|Bahnhofstraße 6|86368||yu|1db|o
+Hotel Römerstadt|h||43|Donauwörther Straße 42|86368||101|1cy|o
+Augsburg-Hotel Sonnenhof|h|3||Henleinstraße 31|86368||13x|1cc|o
+Gasthof Kaiserkrone|h|||Augsburger Straße 29|86368||xl|1dm|o
+Gasthof Stern|h|||Kirchplatz 10|86368||zj|1dt|o
+Gersthofer Auszeit - Hotel & Apartments|h|||Schulstraße 16|86368||z1|1df|o
+Hotel Roemerstadt|h|4||Donauwörtherstrasse 42|86368|||||1
+Villa Toscana Hotel Gersthofen|h|||Donauwörther Straße 9|86368||z4|1du|o
+Welzhofer|mh||||||19l|1ba|o
+Wohnheim Augsburg|mh|||Fliederweg 6|||10k|104|o
+ibis budget|h||||||119|1ab|o

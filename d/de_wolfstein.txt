@@ -1,0 +1,4 @@
+@de_wolfstein|49.4|7.5|de|Wolfstein
+DJH Königsland-Jugendherberge|ah|||Röther Weg 24|67752||1dh|t7|o
+Hotel Königsberg|h||||||1f7|th|o
+Schwanenhof|mh||||||1e1|vr|o

@@ -1,0 +1,12 @@
+@de_holle|51.9|10.0|de|Holle
+Forsthaus|ah||||||18r|174|o
+Haus Wohldenberg|ah||||||18k|176|o
+Jugendbildungsstätte Wohldenberg|ah||||||18n|178|o
+Kutscherstuben|h||||||1lr|19f|o
+Landgasthof Oheberg|h|||Ohebergstraße 2|31188||1lo|19r|o
+Baumwipfelhaus|ch||||||1c7|12a|mo
+Drachenburg|ch||||||1c7|129|mo
+Dschungelhaus|ch||||||1c9|12n|mo
+Hexenhaus|ch||||||1ca|12n|mo
+Sternenhaus|ch||||||1c9|12n|mo
+Villa Kunterbunt|ch||||||1c8|128|mo

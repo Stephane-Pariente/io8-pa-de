@@ -1,0 +1,4 @@
+@de_soyen|47.9|12.1|de|Soyen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Schellenberger Hof|mh|||Kitzberg 2|83564||1jj|tr|o
+Kerns-Hoamat|x|||Alleestraße 17|83564||||m|1

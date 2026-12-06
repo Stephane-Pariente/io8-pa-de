@@ -1,0 +1,3 @@
+@de_simmozheim|48.6|8.7|de|Simmozheim
+Gasthaus Lamm|mh|||Hauptstraße 41|75397||15s|um|o
+Rössle Hotel|h||||||zb|16a|o

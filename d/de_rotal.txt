@@ -1,0 +1,19 @@
+@de_rotal|49.2|10.7|de|Roßtal
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gästehaus Vogel|mh||3|Am Alten Schlag 2|90574||1d2|1h1|o
+Bambini Events|mh||1|Gundekarstraße 34|90574||1gx|1h8|o
+Weißes Lamm|mh|||Marktplatz 6|90574||1iv|1ff|o
+Ferienwohnung im Hasensprung|ap||4|Hasensprung 6|90574||1hb|1hx|mo
+Ferienwohnung Schroedel|ap||1|Tannenweg 8|90574||1le|16x|mo
+Maison d'hôtes (nom non renseigné)|mh||1|Sudetenstraße 16|90574||1jv|1h9|mo
+Maison d'hôtes (nom non renseigné)|mh||1|Furtenbachweg 2|90574||1i1|1fn|mo
+Maison d'hôtes (nom non renseigné)|mh||1|Eibenstraße 33|90574||1l2|1kd|mo
+Apartmenthaus Zum Birnbaum|x|||Felsenstraße 12|90574||||m|1
+Appartement touristique (nom non renseigné)|ap|||Felsenstraße 12|90574||1ih|1eh|mo
+FeWo Ingrid Strobel|x|||Furtenbachweg 2|90574||||m|1
+Ferienwohnung Elisabeth Ferner|x|||Büttnersgasse 3|90574||||m|1
+Ferienwohnung Familie Röger|x|||Dorfstr. 10|90574||||m|1
+Ferienwohnung Familie Schrödel|x|||Tannenweg 8|90574||||m|1
+Gasthof Kapellenhof|x|||Fürther Str. 10|90574||1jg|1fx|m|1
+Lebererhof Apartments|x|||Dorfstr. 3|90574||||m|1
+Maison d'hôtes (nom non renseigné)|mh|||Büttnersgasse 3|90574||1if|1fq|mo

@@ -1,0 +1,3 @@
+@de_wabern|50.9|9.2|de|Wabern
+Gasthaus "Zur Krone"|mh|||Kurfürstenstraße 4|34590||1kj|14w|o
+anorak21|ah|||Jugendherberge 1|34590||194|1iw|o

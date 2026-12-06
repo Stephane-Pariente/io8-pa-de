@@ -1,0 +1,6 @@
+@de_kaufungen|51.1|9.5|de|Kaufungen
+Hotel Starna|h||||||1fd|ty|o
+Hotel am Steinertsee|h|||Am Steinertsee 1|34260||1fs|wm|o
+Jugendheim Belgerkopf|ah||||||162|xd|o
+Mitteltalhof|ch|||Im Hain 7|34260||1ie|14g|mo
+Naturfreundehaus Lossetalhaus|ch|||Freiheiter Straße 47-49|34260||1co|10l|mo

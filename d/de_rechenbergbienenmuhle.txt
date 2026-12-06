@@ -1,0 +1,19 @@
+@de_rechenbergbienenmuhle|50.6|13.4|de|Rechenberg-Bienenmühle
+Fischerbaude|h||22|Ringelstraße 4|09623||x9|1gr|o
+Berghotel Talblick|h|||Alte Straße 144|09623||z8|1gv|o
+Cafestübl und Pension "Eschenhof"|mh||||||115|1bv|o
+Erbgerichtsgasthof|mh|||Alte Straße 95|09623||119|1fm|o
+Ferienhaus Glöckner|mh||||||yp|1hg|o
+Gasthaus & Pension Schweizerhof|mh|||Hauptstraße 16|09623||130|xh|o
+Naturhotel Lindenhof|h|||Bergstraße 4|09623||11g|1g1|o
+Pension "Schmidt"|mh||||||y2|1i4|o
+Pension Muldental|h|||Muldentalstraße 48|09623||11k|1dk|o
+Pension Teichhaus|mh|||5|09623||yj|1pa|o
+Pension Torfhaus|mh|||Ringelstraße 6|09623||w7|1ld|o
+Restaurant Holzhau|mh|||Bergstraße 10|09623||10j|1gz|o
+Zimmer Goldene Höhe|mh|||Goldene Höhe 6|09623||11m|161|o
+Appartement touristique (nom non renseigné)|ap|||Bergstraße 9|09623||10m|1gz|mo
+Chalet (nom non renseigné)|ch|||Ringelstraße 5|09623||x7|1gm|mo
+Ferienhaus Bergblick Holzhau|ap||||||yh|1h6|mo
+Ferienwohnung Erzhütte|ap||||||12g|11h|mo
+Goldene Höhe|ap|||Goldene Höhe 17|09623||118|15i|mo

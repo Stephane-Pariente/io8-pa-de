@@ -1,0 +1,6 @@
+@de_billerbeck|51.8|7.1|de|Billerbeck
+Domschenke|h||29|Markt 6|48727||1dd|1h0|o
+Zur Berkelquelle|mh||4|Nottulner Straße 10|48727||1bo|1ks|o
+Billerbecker Hof|h|||Schmiedestraße 20|48727||1dj|1hm|o
+Thumanns Mühle|mh|||Temming 34|48727||1n6|2ee|o
+Weissenburg|h|||Gantweg 18|48727||1i5|1fj|o

@@ -1,0 +1,18 @@
+@de_remagen|50.4|7.0|de|Remagen
+Haus Rigomagus|h|||Seelenstraße 24|53424||1d6|1sg|o
+Hotel Pinger|h|2||Geschwister-Scholl-Straße 1|53424||1d9|1s4|o
+Hotel-Restaurant Rhein-Ahr|h|||Quellenstraße 67|53424||18e|22x|o
+Pension Koch-Ruland|mh||||||1eh|1vh|o
+Pension Vanoli|mh||||||1cs|1ts|o
+Rhein Inn|h|||Rheinallee 24|53424||19h|240|o
+RheinHotel ARTE|h||||||18z|24a|o
+RheinVilla ARTE|h||||||18x|24c|o
+Ringhotel Haus Oberwinter|h|3||Am Unkelstein 1a|53424||1jr|1lz|o
+Schleitzer Hof|mo||||||1le|17i|o
+StadtHotel ARTE|h|||Bahnhofstraße 22|53424||1di|1si|o
+Zum Birgeler Kopf|h|||Rheinhöhenweg 20|53424||1l4|1l3|o
+Appartement touristique (nom non renseigné)|ap|||15|||14d|1tz|mo
+Ferienwohnung Wilhelmshof|ap||||||15t|1t6|mo
+Forsthaus Erlenbusch|ap||||53424||1b6|1l7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17w|1ps|mo
+Pension zum Ahrblick|ap|||Pestalozzistraße 1|||15g|1yc|mo

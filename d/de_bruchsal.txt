@@ -1,0 +1,12 @@
+@de_bruchsal|48.9|8.4|de|Bruchsal
+PLAZA INN Bruchsal|h||110|Am Mantel 1a|76646||1ub|19v|o
+Gasthaus Zum Weißen Lamm|h||15|Schulstraße 6|76646||1ff|16v|o
+Centrum|h||||||1pk|1gk|o
+Gasthof Graf Kuno|mh||||||1p8|1lk|o
+Hotel Garni Schneider|h||||||1gq|16l|o
+Hotel Maurer|h|||Weingartener Straße 6|76646||1fm|16l|o
+Hotel Restaurant Ratskeller|h|||Kaiserstraße 68|76646||1q6|1j3|o
+Hotel Scheffelhöhe|h|||Adolf-Bieringer-Straße 20|76646||1qr|1kk|o
+Hotel Wallhall|h|||Kübelmarkt 8|76646||1px|1j9|o
+Pension Ariane|mh|||Dresdener Straße 16|76646||1ha|144|o
+Pension Hirsch|mh|||Hörenbergweg 3|76646||1ca|1gl|o

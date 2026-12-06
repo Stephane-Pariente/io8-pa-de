@@ -1,0 +1,24 @@
+@de_blaibach|49.0|12.7|de|Blaibach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Eckl Ingrid|pe|||Untergschaidt 10|93476|||||1
+Fischerstüberl A. Höcherl|mh|||Pulling 12|93476||18e|10d|o
+Gasthof Pension Fischerstüberl|pe|||Pulling 12|93476|||||1
+Hotel Schlossgasthof Rösch|h|||Kirchplatz 8-10|93476|||||1
+Hotel-Schloßgasthof Rösch|h|||Kirchplatz 8-10|||1a4|ue|o
+Landgasthof Wieser|h|||Kirchplatz 1|||1a3|tu|o
+Pension Penzenstadler|pe|||Schulstraße 14|93476|||||1
+Appartement Helga|ap|||Schlossleiten 8|93476||||m|1
+Ferienhaus Lieblingsplatz|ap|||Oberes Dorf 30|93476||||m|1
+Ferienhaus Winter|ap|||Kolmberg 15|93476||||m|1
+Ferienhaus in Gsteinet|ap|||Bergstraße 6|93476||||m|1
+Ferienwohnung Nagl Hans|ap|||Unteres Dorf 4|93476||||m|1
+Ferienwohnung Pullinger Fliegenfischerschule|ap|||Unteres Dorf 26|93476||||m|1
+Ferienwohnung Rank|ap|||Bergstraße 21|93476||||m|1
+Ferienwohnung Weideblick Gänsberg|ap|||Kolmberg 40a|93476||||m|1
+Ferienwohnung und Zimmer "do is schee"|ap|||Oberes Dorf 18|93476||||m|1
+Ferienwohnungen Malz|ap|||Steinhauerweg 3|93476||||m|1
+Ferienwohnungen Pittoni Brigitte|ap|||Gsteinetstraße 1|93476||||m|1
+Ferienwohnungen Schellein|ap|||Kronbichl 1|93476||||m|1
+Haus Christine Rädlinger|ap|||Chamerstraße 3|93476||||m|1
+Kanu & Camping aqua hema|cp|||Oberes Dorf 7|93476||18k|uf|m|1
+aqua hema - Kanu & Camping Blaibach|cp|||Oberes Dorf 7|93476||||m|1

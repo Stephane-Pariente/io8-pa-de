@@ -1,0 +1,3 @@
+@de_mertingen|48.5|10.7|de|Mertingen
+Alte Brauerei Mertingen|h||19|Hilaria-Lechner-Straße 21|86690||16r|sv|o
+Hotel Donau-Ries|h|||Gewerbepark Ost 15A|86690||18z|yw|o

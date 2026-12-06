@@ -1,0 +1,5 @@
+@de_alpen|51.4|6.4|de|Alpen
+Burgschänke|h|||Burgstraße|46519||1d1|vp|o
+Burgschänke Alpen|h||||||1d0|vm|o
+Haus Gretchen Alpen|mh|||Weseler Straße 116|46519||1ir|131|o
+Ferienwohnung Unikat|ap||||||1od|102|mo

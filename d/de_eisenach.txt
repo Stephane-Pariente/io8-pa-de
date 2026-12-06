@@ -1,0 +1,57 @@
+@de_eisenach|50.8|10.0|de|Eisenach
+B&B Hotel Eisenach|h||114|Georgenstraße 28|99817||1cw|2g2|o
+Logotel|h||48|Karl-Marx-Straße 30|99817||1dp|2gu|o
+Alte Fliegerschule|h|4||Am Weinberg 1|99817||1fy|2v2|o
+Apart-Hotel Suites MITTE|h|||Kleine Löbergasse 2|99817||1c4|2i0|o
+Auenblick|mh|||Oberlandstraße 36|99817||1gq|21b|o
+B&S Hotel Am Bachhaus|h|||Marienstraße 7|99817||1bm|2hz|o
+Berghotel Eisenach|h|||An der Göpelskuppe 1|99817||1a1|2l0|o
+Bindel|mh|||Mühlstraße 34|99817||1l8|1s6|o
+Boutique-Hotel Villa Anna|h|||Fritz-Koch-Straße 12|99817||19l|2gu|o
+Carl.22 City Appartements|h|5||Karlsplatz 22|||1cr|2il|o
+City Hotel|h|||Bahnhofstraße 25|99817||1d0|2ji|o
+DJH Jugendherberge Eisenach|ah|||Mariental 24|99817||194|2fd|o
+FeWo "Villa Fuchs"|mh|||Wartburgallee 72|99817||1bc|2i7|o
+Flieder|mh|||Siedlerweg 13|99817||1km|2s5|o
+Gasthaus & Pension Sankt Peter|mh|||Am Petersberg 7|99817||1d8|2nt|o
+Glockenhof|h|4||Grimmelgasse 4|99817||1bo|2ia|o
+Gästehaus WOHNGUT|mh|||Hermannstraße 25|99817||1dr|2lr|o
+Göbel's Sophien Hotel|h|4||Sophienstraße 41|99817||1d3|2h5|o
+Haus Hainstein|h|||Am Hainstein 16|99817||1ax|2fy|o
+Hohe Sonne|h|||Hohe Sonne 1|99817||10l|2gi|o
+Hotel "An der Linde"|mh|||Zum Wehr 2|99817||1gw|2yc|o
+Hotel & Pension "Alte Brauerei"|h|||Wartburgallee 25a|99817||1bw|2ie|o
+Hotel Hennesburg|mh|||Kleine Neustadt 12|99817||1cq|2e4|o
+Hotel Klostergarten|h|||Am Klosterholz 23|99817||1cv|2av|o
+Hotel am Markt|h|||Markt 10|99817||1c7|2gq|o
+Hotel und Gasthof "Zum Löwen"|mh|||Mühlhäuser Chaussee 34|99817||1ko|2fh|o
+Ibis|h|||Am Grundbach 1|99817||1i6|2w0|o
+Kaiserhof|h|||Wartburgallee 2|99817||1ct|2it|o
+Karolineneck|mh|||Karolinenstraße 49|99817||1f1|2km|o
+Landhaus Mehrbach|mh|||Hauptstraße 20|99817||1ku|2ev|o
+Lutherhotel Eisenacher Hof|h|||Katharinenstraße 13|99817||1cv|2f3|o
+Mahret´s Puppenstube|mh|||Neustadt 30|99817||1ct|2eo|o
+Pension "Metilstein"|mh||||||1cr|2df|o
+Pension Kleine Wartburg|mh|||Mariental 15|99817||1aa|2h0|o
+Pension Michelangelo|h||||99817||1cx|2i6|o
+Pension Tor zum Rennsteig|mh||||||1lg|1rg|o
+Pension Zum Burschen|h||||||1az|2k1|o
+Pension am Rennsteig|mh|||Eisenacher Weg 19|99817||1iy|1oi|o
+Pension im Park|mh|||Mariental 42|99817||17z|2e5|o
+Pentahotel Eisenach|h|||Weinbergstraße 5|99817||1gq|22s|o
+Sophienaue|h|||Mariental 40|99817||184|2e8|o
+Stadthaus Klein Venedig|mh|||Bahnhofstraße 5g|99817||1cz|2j0|o
+Sängerwiesenhütte|mh||||||17c|2cn|o
+Vienna House Thüringer Hof|h|||Karlsplatz 11|99817||1cs|2i8|o
+Villa Bomberg|h|||Kapellenstraße 10|99817||19o|2hg|o
+Villa Marie Louise|mh|||Wartburgallee 88|99817||1ay|2ht|o
+Wanderpension Storchenturm|mh|||Georgenstraße 43q|99817||1cv|2fj|o
+Zur Alten Schule|mh|||Lauchröder Straße 9|99817||1hx|1gu|o
+Zur Krone|mh|||Hauptstraße 17|99817||1kx|2em|o
+Villa von Boyneburgk|ap||7|Hopfental 2|99817||1he|20i|mo
+Apartments am Storchenturm|ap|||Katharinenstraße 9a|99817||1ct|2ff|mo
+Hôtel (nom non renseigné)|h|||Albrechtstraße 1|99817||1c0|2oi|mo
+Leischnerhof|ap|||Hörscheler Straße 6a|99817||1j9|1ng|mo
+Saphir|ap|||Hermannstraße 22|99817||1dv|2ls|mo
+Villa Weitblick|ch|||Richard-Wagner-Straße 3|99817||1bh|2gg|mo
+Zum Kutscher|ap|||Waldstraße 13|99817||1i7|1nj|mo

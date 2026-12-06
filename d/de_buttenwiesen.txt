@@ -1,0 +1,4 @@
+@de_buttenwiesen|48.5|10.5|de|Buttenwiesen
+Breisachmühle|mh||||||11k|z4|o
+Hotel Ristorante Ristomassimo|h|||Louis-Lamm-Platz 10|86647||tg|1pc|o
+Schloss Kalteneck|h||||||17e|17b|o

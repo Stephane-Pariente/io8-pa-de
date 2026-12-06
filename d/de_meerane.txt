@@ -1,0 +1,10 @@
+@de_meerane|50.7|12.3|de|Meerane
+Gasthof "Waldsachsen"|h|||Hauptstraße 39|08393||11u|10l|o
+Hotel Annet|h|||Pestalozzistraße 16|08393||15e|18x|o
+Hotel Meerane|h|||An der Hohen Straße 3|08393||11f|165|o
+Parkhotel Meerane|h|||Martinstraße 54|08393||14s|176|o
+Pension & Pferdehof Schnabel|h||||||11d|z9|o
+Pension Baar|mh||||||156|197|o
+Pension Feldschlößchen|mh|||Hohe Straße 6B|08393||13j|143|o
+Pension zum Bauernstüb'l|h|||Äußere Crimmitschauer Straße 3|08393||150|18l|o
+Romantik Hotel Schwanefeld & Spa|h||||||16m|152|o

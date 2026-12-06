@@ -1,0 +1,11 @@
+@de_selach|50.0|10.7|de|Seßlach
+Fränkische Landherberge|h|||Hans-Reiser-Straße 33|96145||1h6|153|o
+Landgasthof Roter Ochse|mh||||||1g1|13j|o
+Pension Resch|mh||||||1qy|t6|o
+Privatpension Winkler|mh|||Luitpoldstraße 33|96145||1g0|13w|o
+Pörtnerhof|mh|||Luitpoldstraße 15|96145||1g4|13v|o
+Altstadthof Sesslach|ap|||Flenderstraße 39|96145||1g2|13p|mo
+Ferien in der Mühle|ap|||Lensergasse 4|96145||1ny|y1|mo
+Ferienwohnung Maximiliansplatz|ap|||Maximiliansplatz 102|96145||1g5|13h|mo
+Ferienwohnungen Storchennest|ap||||||1g6|13a|mo
+Gästezimmer Förtsch|ap||||||1g0|13l|mo

@@ -1,0 +1,7 @@
+@de_groruckerswalde|50.5|12.9|de|Großrückerswalde
+Freizeitheim Altes Gut|mh||9|Marienberger Straße 64a|09518||zf|1nc|o
+Landgasthof Wemmer|h|3||Marienberger Straße 171|09518||10h|1qk|o
+Oberdorfer Bierstübel|mh|||Oberdorf 82|09518||ye|1u0|o
+Pensiion Am Wolfsberg|mh|||Wolfsberg 5|09518||15m|1p8|o
+Ferienhaus am Hofteich|ch||||||zy|1js|mo
+Ferienwohnung Sprunk|ap|||Dorfgasse 8|09518||z2|1br|mo

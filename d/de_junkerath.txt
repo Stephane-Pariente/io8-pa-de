@@ -1,0 +1,11 @@
+@de_junkerath|50.2|6.4|de|Jünkerath
+Franz-von-Sales-Haus|ah||||||14c|19g|o
+Hostel an der Kyll|ah|||Bahnhofstraße 32|54584||13t|1eo|o
+Auberge de jeunesse (nom non renseigné)|ah||||||14d|199|mo
+Blockhaus Bärenbüsch|ch|||Feusdorfer Straße 33|54584||134|1hy|mo
+Blockhaus Wolfsbüsch|ch|||Feusdorfer Straße 33|54584||137|1i1|mo
+Chalet (nom non renseigné)|ch|||Birbachtal 7|54584||163|1bu|mo
+Ferienwohnung Berg-Aussicht|ap||||||174|1ap|mo
+Glaadter Hütte|ch|||Glaadter Straße 17|54584||161|19n|mo
+Landlächeln Vulkaneifel|ch|||Auf den Eichen 8|54584||16p|19d|mo
+Omas Häuschen|ch|||Mühlengasse 6|54584||15m|1bj|mo

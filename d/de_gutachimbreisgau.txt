@@ -1,0 +1,6 @@
+@de_gutachimbreisgau|48.0|7.8|de|Gutach im Breisgau
+Gasthof Pension zum Bären|mh|||Talstraße 17|79261||11f|1ep|o
+Schwarzwaldhotel Silberkönig|h|||Silberwaldstraße 24|79261||106|1n0|o
+Stefanshof|mh||||||18p|1cg|o
+Stollen|h||||||y9|1hu|o
+Klausenhof|ap|||Riedern 10|79261||vu|1jf|mo

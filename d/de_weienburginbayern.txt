@@ -1,0 +1,16 @@
+@de_weienburginbayern|48.9|10.8|de|Weißenburg in Bayern
+Am Ellinger Tor|h|3|27|Ellinger Straße 7|91781||10r|1bl|o
+Hotel Restaurant Schwarzer Bär|h||11|Marktplatz 13|91781||104|1bt|o
+Andreas Stuben|mh||4|Rosenstraße 18|91781||10l|1bj|o
+Schiffla|mh||1|Nördliche Ringstraße 20|91781||109|1d2|o
+Gasthof zum Casino|mh|||Nürnberger Straße 25|91781||11m|1bl|o
+Goldener Adler|h|||Marktplatz 5|91781||10a|1bv|o
+Hotel-Restaurant-Goldene-Rose|h|||Rosenstraße 6|91781||10h|1bs|o
+Wittelsbacher Hof|h|||Friedrich-Ebert-Straße 21|91781||zt|1bc|o
+Ferienwohnung König|ap||3|Seeweihermauer 19|91781||zs|1ct|mo
+Alte Brennerei|ap|||Huttergasse 2|91781||zy|1c0|mo
+Alte Gerberei|ap||||||zy|1c1|mo
+Alte Kutscherei|ap|||Judengasse 14|91781||102|1c7|mo
+Altstadt-Refukium|ap|||Huttergasse 6|91781||zy|1c2|mo
+Historischer Pferdestall|ap|||Judengasse 14b|91781||101|1c7|mo
+Villa Kunnibunt|ap||||||10n|2am|mo

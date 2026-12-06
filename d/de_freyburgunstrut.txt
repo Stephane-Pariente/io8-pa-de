@@ -1,0 +1,21 @@
+@de_freyburgunstrut|51.0|11.6|de|Freyburg (Unstrut)
+Weinberghotel Edelacker|h|4|83|Schloß 25|06632||1mv|1d3|o
+Zur Weintraube|mh||7|Mühlstraße 43|06632||1mb|1bc|o
+Alt Freyburg|h|||Oberstraße 39|06632||1nk|1b8|o
+Altdeutsche Weinstube zum Künstlerkeller|h|3||Breite Straße 14|06632||1n7|1ar|o
+Hotel Unstruttal|h|3||Markt 11|06632||1n0|1az|o
+Landhotel Grober's Reiterhof|h||||||1ge|1fs|o
+Landhotel Weingut Schulze|h|||Mühlstraße 26|06632||1ld|1c5|o
+Pension und Weinhaus "ZurSonnenuhr"|h|||Ehrauberge 13|06632||1k2|1dg|o
+Rebschule|h|3||Ehrauberge 33|06632||1kn|1fo|o
+Schleusenblick|mh|||Wasserstraße 22|06632||1mh|1b5|o
+Schloss Balgstädt|ah||||||1lc|11f|o
+Unstrutpromenade|mh||||||1lv|1b2|o
+Weinhotel Freylich Zahn|h|||Schützenstraße 9|06632||1nh|1bq|o
+Weinpension|mh||||||1g8|1gn|o
+Zur Neuenburg|mh|||Wasserstraße 27|06632||1mj|1b5|o
+Zur Traube|h|3||Oberstraße 47|06632||1ne|1b5|o
+Altes Fotohaus|ap||5||||1nf|1bt|mo
+Ferienhaus Freyburg, Fam. Geske|ch|||Kleine Oberstraße 21|06632||1nd|1b3|mo
+Ferienwohnung im Weingut Deckert|ap|||Schützenstraße 5|06632||1n3|1br|mo
+Jägerhaus|ap|||Schloß 2|06632||1lr|1cv|mo

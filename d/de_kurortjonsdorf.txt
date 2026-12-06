@@ -1,0 +1,2 @@
+@de_kurortjonsdorf|50.7|14.5|de|Kurort Jonsdorf
+Gondelfahrt|h|3||Großschönauer Straße 38|02796||15s|1gb|o

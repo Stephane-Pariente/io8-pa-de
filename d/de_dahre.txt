@@ -1,0 +1,6 @@
+@de_dahre|52.7|10.7|de|Dähre
+Die Kleine Frühstückspension|mh||||||166|1f6|o
+Haus am Hang mit Garten|mh|||Siedendolsleben 15|||wg|1q9|o
+Herberge am kleinen Weingarten|mh||||||13o|1aw|o
+Reit- und Ferienhof Dahrendorf|mh|||Dahrendorf 18|29413||13s|1a6|o
+Ferienhof Bornhuse|ap||||||175|1mw|mo

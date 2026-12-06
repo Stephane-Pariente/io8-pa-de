@@ -1,0 +1,23 @@
+@de_markranstadt|51.1|12.1|de|Markranstädt
+SeensWERT – Das Wirtshaus am See|mh||5|Albersdorfer Straße 25|04420||1hk|15h|o
+Pension Grüner Zweig|mh||3|Lützner Straße 41|04420||1j2|w7|o
+Hotel Rosenkranz|h|||Markt 4|04420||1k5|xf|o
+Bungalow 1|ch||||||1mx|17a|mo
+Bungalow 10|ch||||||1mn|172|mo
+Bungalow 11|ch||||||1mm|171|mo
+Bungalow 12|ch||||||1ml|170|mo
+Bungalow 2|ch||||||1mw|17a|mo
+Bungalow 3|ch||||||1mv|179|mo
+Bungalow 4|ch||||||1mu|178|mo
+Bungalow 5|ch||||||1ms|177|mo
+Bungalow 7|ch||||||1mq|175|mo
+Bungalow 8|ch||||||1mp|174|mo
+Bungalow 9|ch||||||1mo|173|mo
+Ferienhaus 1|ch||||||1mk|16z|mo
+Ferienhaus 2|ch||||||1mj|16y|mo
+Ferienhaus 3|ch||||||1mi|16x|mo
+Ferienhaus 4|ch||||||1mh|16v|mo
+Ferienhaus 5|ch||||||1mg|16u|mo
+Ferienhaus 6|ch||||||1mf|16t|mo
+Ferienhaus 7|ch||||||1me|16s|mo
+Ferienhaus 8|ch||||||1mr|176|mo

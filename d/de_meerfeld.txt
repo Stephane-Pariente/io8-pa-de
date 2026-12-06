@@ -1,0 +1,3 @@
+@de_meerfeld|49.9|6.6|de|Meerfeld
+Gasthaus Brunnenstübchen|mh|||Brunnenstraße 15|54531||1i3|171|o
+NaturPur Hotel Maarblick|h|||Meerbachstraße 52|54531||1i5|185|o

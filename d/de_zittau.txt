@@ -1,0 +1,24 @@
+@de_zittau|50.7|14.6|de|Zittau
+Hotel Riedel|h||40|Friedensstraße 23|02763||1fz|1nn|o
+Hotel Sonne|h|4|15|Markt 9|02763||1ie|1lg|o
+Hotel Zittauer Hof|h|3|10|Neustadt 28|02763||1im|1mj|o
+Ambiente|mh|||Dr.-Brinitzer-Straße 10|02763||1if|1jk|o
+Bloo Tomato|mh|||Äußere Weberstraße 71|02763||1ja|1ge|o
+Dresdner Hof|h|3||Äußere Oybiner Straße 12|02763||1i0|1iq|o
+Goldene Höhe|mh|||Geschwister-Scholl-Straße 41|02763||1mt|1n9|o
+Gästezimmer Naak|mh|||Löbauer Straße 50|02763||1m5|1l3|o
+Hotel - Dreiländereck|h|||Bautzner Straße 9|02763||1j1|1l3|o
+Pension Am Oder-Neiße-Radweg|mh|||Zittauer Straße 52|02788||1vb|26c|o
+Pension Sterz|mh|||Komturgasse 7|02788||1w6|27h|o
+Pension Zahr|mh|||Theodor-Korselt-Straße 10|02763||1jr|1ln|o
+Richnow's Bett & Bike|mh|||An der B 99 1|02788||1o6|1xa|o
+Schullandheim Domino Camp|ah|||Ziegelstraße 15b|02763||1f6|1n0|o
+Schwarzer Bär|h|||Ottokarplatz 12|02763||1hm|1mh|o
+Stadthotel König Albert|h|||Albertstraße 6|02763||1i6|1m0|o
+Stadtpension Dresdner Hof|mh|||Neustadt 22|02763||1ik|1mj|o
+Weberhof|h|3||Äußere Weberstraße 46|02763||1jc|1h8|o
+Wellness Oase|mh|||Hauptstraße 41|02788||1te|1xc|o
+Salzhaus Apartment|ap||3||||1j7|1mr|mo
+Chalet (nom non renseigné)|ch||||||1r6|1kx|mo
+Gästezimmer Sperling|ap|||Zittauer Straße 27|02788||1v5|26f|mo
+Hôtel (nom non renseigné)|h|||Äußere Weberstraße 73|02763||1ja|1ga|mo

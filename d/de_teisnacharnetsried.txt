@@ -1,0 +1,4 @@
+@de_teisnacharnetsried|0|0|de|Teisnach -Arnetsried
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Beim Wartner - CHALETS & SUITEN|ap|||Busmannsrieder Str. 9|94244||||m|1
+Landhaus Schreiner|ap|||Busmannsriederstraße 1|94244||||m|1

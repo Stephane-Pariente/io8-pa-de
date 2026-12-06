@@ -1,0 +1,7 @@
+@de_stuhlingen|47.6|8.2|de|Stühlingen
+Hotel Krone|h||22|Stadtweg 2|79780||14e|1vz|o
+Gasthaus Kreuz|h||18|Ehrenbachstraße 70|79780||1dq|21b|o
+Geng's Linde|h|||St.-Gallus-Straße 37|79780||13a|1gn|o
+Hotel Rebstock Gästehaus|h|||Schloßstraße 10|79780||13h|1uf|o
+Landgasthof-Hotel Rebstock|h|||Schloßstraße 10|79780||13e|1uf|o
+Pension Gysi|mh|||An der Steig 12|79780||153|1wb|o

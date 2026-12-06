@@ -1,0 +1,8 @@
+@de_dillingensaar|49.2|6.6|de|Dillingen/Saar
+Bawelsberger Hof|h|||Dillinger Straße 5a|66763||1b5|174|o
+Dieffler Tor|h|||Werderstraße 174|66763||18r|12m|o
+Gasthaus Hector Leinen|mh||||||17f|uz|o
+Meilchen|h|||Hüttenwerkstraße 31|66763||175|103|o
+Saarland Hotel|h||||||183|103|o
+Zum Saardom|h|||Weinligstraße 21|66763||174|ys|o
+Hôtel (nom non renseigné)|h|||Dillinger Straße 8|66763||1ax|16x|mo

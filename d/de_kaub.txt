@@ -1,0 +1,6 @@
+@de_kaub|49.9|7.6|de|Kaub
+Baumstammhaus|mh|||Rheinuferstraße 2|56349||1ad|1dc|o
+DJH Jugendherberge Kaub|ah|||Zollstraße 46|56349||1fw|19m|o
+Deutsches Haus|h|2||Schulstraße 1|56349||1gb|18x|o
+Hotel Zum Turm|h|||Zollstraße 50|56349||1fy|19k|o
+Zur Traube|h|||Schulstraße 22|56349||1gk|18o|o

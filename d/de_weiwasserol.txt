@@ -1,0 +1,5 @@
+@de_weiwasserol|51.4|14.5|de|Weißwasser/O.L.
+Hotel Kristall|h|4|40|Karl-Liebknecht-Straße 34|02943||ss|11w|o
+Waldhaus|mh||5|Waldhausstraße 118|02943||u5|1bc|o
+Gasthof Alte Schmiede|mh|||Berliner Straße 104|02943||tw|y5|o
+Oneo Plaza|ap|||Schmiedestraße 2|02943||t8|13j|mo

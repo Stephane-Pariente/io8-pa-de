@@ -1,0 +1,10 @@
+@de_hellenthal|50.2|6.2|de|Hellenthal
+DJH Jugendherberge Hellenthal - Erlebnispädagogik- und Outdoor-Zentrum|ah||49|Platiß 3|53940||25f|1qa|o
+Balter's Landgasthof|h|||Prümer Straße 55|53940||16h|1ff|o
+Berghof|h||||||29m|1t5|o
+Hollerather Hof|h|||Luxemburger Straße 44|53940||1z8|1i4|o
+Landhaus Eifelsicht|mh|||Luxemburger Straße 46|53940||1yv|1hd|o
+Senioren-Park carpe diem - Ferienappartement|mh|||Kölner Straße 70|53940||28q|1v0|o
+Freizeitheim Hollerath|ch||5|Luxemburger Straße 61|53940||1yw|1fb|mo
+Ferienwohnung Hellenthal|ch|||Im Kohlseiffen 5|53940||2a2|1tz|mo
+Im Auel|ap|||Im Äuelchen 31|53940||1ul|227|mo

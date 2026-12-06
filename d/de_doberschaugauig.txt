@@ -1,0 +1,7 @@
+@de_doberschaugauig|51.0|14.2|de|Doberschau-Gaußig
+Gut Sommereichen|mh|||Gut Sommereichen 1|02692||12n|zk|o
+Landhotel Zur guten Einkehr|h||||||19j|1fv|o
+Schloss Gaußig|h|||An der Kirche 2|02692||118|w7|o
+Schlosshotel Gaußig|h|||An der Kirche 2|02692||119|w6|o
+Gutshof Doberschau|ap||4|Friedrich-Engels-Straße 10|02692||160|1ij|mo
+Wohnen im Landhaus|ap|||Karl-Liebknecht-Straße 11|02692||16q|1j2|mo

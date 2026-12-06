@@ -1,0 +1,68 @@
+@de_badoeynhausen|52.0|8.6|de|Bad Oeynhausen
+Hotel & Apartmenthaus APART W³|h||56|Am Wiesental 3a|32545||1ie|1iu|o
+Open Homes Apartements|mh||2|Piepers Busch 2|32545||1gg|1hb|o
+Akzent Hotel Hahnenkamp|h|3||Alte Reichsstraße 4|32549||1p7|1pa|o
+Appartement Am Herz- und Diabeteszentrum|mh||||||1hp|1i6|o
+Appartement Am Wiesental|mh||||||1fw|1jg|o
+Appartement Christel|mh||||||1jh|1g1|o
+Appartement Dr. Henning|mh||||||1h2|1i2|o
+Appartement Gästehaus Althans|mh||||||1i8|1k8|o
+Appartement Haus Merlin|mh||||||1jc|1fz|o
+Appartement Haus Osterbach|mh||||||1jj|1fw|o
+Appartement Jörg Bickel|mh||||||1iu|1k6|o
+Appartement Requardt|mh|||Luisenstraße 13|32545||1j6|1gm|o
+Appartement Stemme|mh||||||1h3|1mw|o
+Appartement Ulbrich|mh||||||1gk|1kk|o
+Appartement-Haus Meinert|mh||||||1gu|1is|o
+Appartement-Haus Meinert|mh||||||1iy|1k7|o
+Appartementhaus Bea|mh||||||1jd|1fy|o
+Appartementhaus Kaiserstraße|mh||||||1kd|1k2|o
+Appartementhaus Schulten|mh||||||1j7|1ga|o
+Berghotel Lutternsche Egge|h|||Zur Lutternschen Egge 85|32549||202|1kx|o
+Boardinghouse by M&K|h|||Weststraße 29|32545||1jp|1g1|o
+Cityapartment Bad Oeynhausen|mh||||||1jx|1ge|o
+Cityhotel Bosse|h|||Herforder Straße 40|32545||1k7|1gs|o
+Dependance Kortenhof|h|||Kortenweg 9|32549||1w3|1nr|o
+Ferienappartement Christ|mh||||||1i7|1o5|o
+Ferienappartement Judt|mh||||||1h8|1ji|o
+Gästehaus Frentrup|mh||||||1kp|1hl|o
+Gästehaus Opitz|mh||||||1j0|1gw|o
+Gästehaus Rust|mh||||||1i8|1fm|o
+Gästehaus Sonntag|mh||||||1ih|1i1|o
+Gästehaus Walther|mh||||||1h3|1ie|o
+Haus Frese|mh||||||1j0|1gx|o
+Haus Gabriele|mh||||||1k3|1g4|o
+Haus Grünwald|mh|||Roonstraße 5|32545||1jq|1k0|o
+Haus Knollmann|mh||||||1km|1h9|o
+Haus Linnenbröker|mh||||||1gc|1hw|o
+Haus Sonnenkuppe|mh||||||1vm|1v5|o
+Haus Steinmann|mh||||||1ib|1ie|o
+Haus Villa Paula|mh|4|||||1kc|1fm|o
+Haus am Großen Weserbogen|mh||||||1pm|1q0|o
+Helmut Hempelmann|mh||||||1g8|1hl|o
+Hotel Arador-City|h|||Brunnenstraße 8|32545||1ks|1h8|o
+Hotel Mercure Bad Oeynhausen City|h|3|||||1kz|1jd|o
+Hotel Weinhaus Möhle - Garni|h|||Weinstraße 38|32549||1uz|1ic|o
+Hotel Wittekindsquelle|h|||Bergkirchener Straße 476|32549||22n|1cc|o
+Hotel-Pension Friesenmädel|mh||||||1in|1k2|o
+Hotel-Restaurant Trollinger Hof|h||||||1gn|1k4|o
+Hotelpension Am Sültebrunnen|mh||||||1kc|1j7|o
+Pension Birke|mh||||||1jk|1m9|o
+Privatzimmer Streppel|mh||||||1h2|1hy|o
+Privatzimmer Thiele|mh||||||1id|1lk|o
+Privatzimmer Többen|mh||||||1jk|1n3|o
+Rerienwohnung Rosenpflanzer|mh||||||1cq|1sm|o
+Residenz-Café-Pension|mh||||||1jz|1gg|o
+Stickdorn|h|3||Wilhelmstraße 17|32545||1kg|1ge|o
+Vienna House Easy by Wyndham Bad Oeynhausen|h|3||Morsbachallee 1|32545||1j0|1it|o
+Baumann's Ferienwohnung|ap|2|||||1hv|1k9|mo
+Ferienwohnung "Wöhren"|ap|||Wöhrener Straße 45|32549||1tc|1l8|mo
+Ferienwohnung Eggersmann|ap||||||1pn|1m1|mo
+Ferienwohnung Farchmin / Hasenburg|ap||||||1gz|1ig|mo
+Ferienwohnung Gabriele Pech|ap|2|||||1k4|1fl|mo
+Ferienwohnung Garmenov|ap||||||1hg|1l8|mo
+Ferienwohnung Karin Gießelmann|ap|3|||||1ei|1kt|mo
+Ferienwohnung Karin Schumann|ap||||||1eg|1kr|mo
+Ferienwohnung Peters|ap||||||1j1|1jt|mo
+Ferienwohnung Wiele|ap|||Handwerkerstraße 44|32549||1rf|1bk|mo
+Lindemann Ferienwohnung|ap||||||1hc|1me|mo

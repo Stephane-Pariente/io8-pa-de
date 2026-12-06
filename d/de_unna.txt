@@ -1,0 +1,8 @@
+@de_unna|51.3|7.5|de|Unna
+Gut Höing|h|||Ligusterweg 1|59425||1ww|1jw|o
+Gästehaus Brüggemann|h|||Kamener Straße 32|59425||1zd|1et|o
+Haus Becker|mh||||||1fz|13v|o
+Hotel Heidehof|h|||Massener Heide 22|59427||1ly|140|o
+Hotel Katharinenhof|h|||Bahnhofstraße 49|59423||1u8|1hj|o
+Hotel Nachtwächter|h|||Schulstraße 1|59423||1tc|1gg|o
+Maringer Rooms|mh|||Lönsstraße 1a|59423||1re|1i9|o

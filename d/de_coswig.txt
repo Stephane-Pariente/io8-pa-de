@@ -1,0 +1,17 @@
+@de_coswig|51.0|13.4|de|Coswig
+Pension Birkas|mh||10|Dresdner Straße 159|01640||zo|169|o
+Alt-Coswiger Hof|mh|||Hauptstraße 25|01640||zj|1e1|o
+Am alten Rathaus|mh|||Hauptstraße 24-26|01640||zg|1ec|o
+Börse Coswig|h|||Hauptstraße 29|01640||zn|1e0|o
+Forsthaus|h|||Weinböhlaer Straße 64|01640||129|1cr|o
+Gauernitzer Hof|mh||||||ui|1b2|o
+Kötitz|mh|||Seestraße 2|01640||x3|1ci|o
+Landhotel Försters Stammlokal|h|||Zaschendorfer Straße 15|01640||12m|xz|o
+Neumanns Dampfschiff|h|||Dresdner Straße 290|01640||11s|yq|o
+Pension Weingut Schuh|mh|||Dresdner Straße 314|01640||123|xn|o
+Spitzgrundmühle|h|||Am Spitzberg 2|01640||13f|1j5|o
+Ferienwohnung Doris Grunze|ap|||Kötitzer Straße 37a|01640||xb|1ch|mo
+Ferienwohnung Feske|ap|||Naundorfer Straße 93|01640||wc|1bz|mo
+Ferienwohnung Haase|ap|||Brockwitzer Straße 13|01640||wj|1bf|mo
+Ferienwohnung Voll|ap|||Kötitzer Straße 44|01640||wt|1by|mo
+Maison d'hôtes (nom non renseigné)|mh|||Am Talkenberger Hof 13|01640||109|1jx|mo

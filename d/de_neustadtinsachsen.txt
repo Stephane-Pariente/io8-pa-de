@@ -1,0 +1,12 @@
+@de_neustadtinsachsen|50.8|14.0|de|Neustadt in Sachsen
+Parkhotel Neustadt - Hotel Sächsische Schweiz|h|||Johann-Sebastian-Bach-Straße 20|01844||1qk|1mg|o
+Pension Hommel|mh|||Sebnitzer Straße 38|01844||1q0|1ro|o
+Pension Voigt|mh||||||1qv|1om|o
+Pension Wauer|mh||||||1fk|1is|o
+Wirtshaus zum Raupenberg|mh||||||1ow|213|o
+Pension Kroll|ap||3|Hauptstraße 9|01844||1hi|1k6|mo
+Ausflugsgaststätte & Pension Ungerberg|ch|||Ungerbergstraße 1|01844||1io|1rq|mo
+Chalet (nom non renseigné)|ch||||||1ir|1rw|mo
+Fam. Karsch|ap||||||1gq|1jc|mo
+Ferienhaus Buschmann|ch|4||An der Lohe 22|01844||1xm|1qn|mo
+Ungerhütte|ch||||||1if|1rf|mo

@@ -1,0 +1,30 @@
+@de_langdorf|48.9|13.0|de|Langdorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Berggasthof Waldmann|pe|||Waldmann 3|94264|||||1
+Familienferienhof Wenighof|pe|||Schwarzach 23|94264|||||1
+Gasthof Pension Wölfl|pe|||Hauptstraße 27|94264|||||1
+Gaststube Camping dahoam|mh|||Nebelberg 26|||y5|17v|o
+Landgasthof Brandtner Wirt|pe|||Brandten 8|94264|||||1
+Musikhotel Tonihof|h|||11|94264||10y|15i|o
+Natur & Wellnesshotel Tonihof|h|||Brandten 11|94264|||||1
+Pension Ernst|pe|||Degenbergstr. 10|94264|||||1
+Pension Glöckl|pe|||Hauptstr. 12|94264|||||1
+Pension Haus Waldeck|pe|||Zum Eichenbühl 12|94264|||||1
+Wohlfühlhotel zur Post|h|4||Regener Str. 2|94264||vz|14m||1
+Bauernhof Bauernwagner-Hof|ap|||Hauptstr. 35|94264||||m|1
+FeWo Franziska|ap|||Hofwiesweg 8|94264||||m|1
+FeWo Hagengruber|ap|||Schöneck 6|94264||||m|1
+FeWo Hörmann|ap|||Pointenstr. 25|94264||||m|1
+FeWo Schaffer Konrad|ap|||Regener Straße 19|94264||||m|1
+FeWo Sperl|ap|||Pointenstr. 23|94264||||m|1
+FeWo-Bauernhof Kagerbauer Hel.|ap|||Brandten 6|94264||||m|1
+Ferienhaus Brunnbauer|ap|||Regenerstraße 11|94264||||m|1
+Ferienhaus Mader|ap|||Gartenstr. 10|94264||||m|1
+Ferienhaus Tonihof|ap|||Brandten 14|94264||||m|1
+Ferienhof Ellerbeck|ap|||Hauptstr. 37|94264||||m|1
+Ferienhof Kagerbauer|ap|||Schöneck 36|94264||||m|1
+Ferienwohnung Angela|ap|||Hauptstr. 50|94264||h0y|4p0|m|1
+Ferienwohnung Emma mit Balkon|ap|||Degenbergstr. 18 / Wohnung 5|94264||||m|1
+Ferienwohnungen Auszeit Klaffermühle|ap|||Klaffermühle 1|94264||||m|1
+Hans-Girgl-Hof|ap|||Brandten 1|94264||||m|1
+Kraushof|ap|||Schöneck 25|94264||w5|zm|mo

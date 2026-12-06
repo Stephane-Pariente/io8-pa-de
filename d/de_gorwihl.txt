@@ -1,0 +1,6 @@
+@de_gorwihl|47.5|7.9|de|Görwihl
+Gasthof-Pension Lamm|mh|2|17|147|79733||zz|1c1|o
+Hotel Landgasthof Kranz|h||8|17|79733||18m|zl|o
+Alde Hotz|h|||Hauptstraße 72|79733||143|1e7|o
+Schwarzwald Escape|ap||4|Rotzingen 1|79733||19d|1cz|mo
+Ferienwohnung Malzacher|ap|||Oberwihl 46|79733||xa|15f|mo

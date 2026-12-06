@@ -1,0 +1,7 @@
+@de_badkleinen|53.6|11.3|de|Bad Kleinen
+Haus Gallentin|mh|||Am Damm 3|23996||17t|15c|o
+Seeblick|mh|||Uferweg 24b|23996||1ad|1ce|o
+Ulis Kinderland|ah|||Alte Dorfstraße 7|23996||188|162|o
+Auberge de jeunesse (nom non renseigné)|ah||||||12z|10p|mo
+Ferienwohnung Seeurlaub|ap|||An der Brücke 21|23996||1c0|1ek|mo
+Villa Inselblick|ap|||Am See 5|23996||17h|16d|mo

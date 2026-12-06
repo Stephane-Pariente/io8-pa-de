@@ -1,0 +1,22 @@
+@de_neustrelitz|53.1|12.9|de|Neustrelitz
+Hotel Haegert|h||18|Zierker Straße 44|17235||228|17u|o
+Alter Kornspeicher|h|||Am Stadthafen 5|17235||21o|173|o
+Bootshaus|h|||Useriner Straße 1|17235||20x|168|o
+Hotel Schlossgarten|h||||||208|19o|o
+Hotel Villa am Stadthafen|h||||||21s|170|o
+Landhotel Prälank|h|||Prälank-Kalkofen 4|17235||1zj|ty|o
+Li|mh|||Markt 6|17235||211|18t|o
+Luisenstube|mh||||||210|181|o
+Pension Seeblick|h|||Dorfstraße 20|17235||1ir|1cj|o
+Schlosshotel|h|||Parkstraße 9|17235||1z5|16t|o
+The Royal Inn Park Hotel Fasanerie|h|||Karbe-Wagner-Straße 59|17235||1y2|1eb|o
+Triskele Haus|mh|||Alte Mühlenstraße 14|17235||1ru|1ig|o
+basiskultur.fabrik|h|||Sandberg 3A|17235||22e|180|o
+fabrik.gästehaus|mh||||||22f|181|o
+fabrik.öko-hotel|ch||||||22k|17x|o
+3 Seen Haus|ch||||||1lr|1vy|mo
+Appartement touristique (nom non renseigné)|ap|||Dorfstraße 24|17235||1in|1cf|mo
+Ferien am See|ap||||||1kt|1wx|mo
+Ferienhaus Susanna|ap|||Seestraße 25|17235||213|17o|mo
+Gästehaus|ap||||||22o|16x|mo
+Slube Stadthafen Neustrelitz|ap|||Am Stadthafen 4|17235||21t|17i|mo

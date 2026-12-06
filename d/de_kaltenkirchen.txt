@@ -1,0 +1,7 @@
+@de_kaltenkirchen|53.7|9.8|de|Kaltenkirchen
+Arena Hotel|h||||||sw|1az|o
+Holstenhof|h||||||1cw|1g2|o
+Hotel Kleiner Markt|h|||Königstraße 7|24568||12g|18u|o
+Schlafhütte|mh|||Feldstraße 1|24568||x4|1ci|o
+The Great North|h|||Norderstraße 6|24568||12n|13y|o
+Ulmenhof|ah|||Hüttbleker Weg 1|||xc|1uh|o

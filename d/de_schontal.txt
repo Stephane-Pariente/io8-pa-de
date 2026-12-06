@@ -1,0 +1,7 @@
+@de_schontal|49.2|9.4|de|Schöntal
+Bildungshaus Kloster Schöntal|h|||Klosterhof 6|74214||zq|tc|o
+Gästehaus Zeller|mh|||Honigsteige 21|74214||zl|tw|o
+Lamm|mh|||Jagsttalstraße 27|74214||17c|1bk|o
+Waldschulheim|ah|||Klosterhof 14|74214||zj|sy|o
+Zum Ochsen|mh|||Rathausweg 10|74214||13n|18y|o
+Jagstblick|ap|||Großer Garten 2|74214||10p|tl|mo

@@ -1,0 +1,5 @@
+@de_herbsleben|51.0|10.7|de|Herbsleben
+An der Linde|mh|||Rosa-Luxemburg-Straße 1|99955||ws|10t|o
+Landpension Minna|mh|||Anger 1|99955||wy|13d|o
+Pension Mühlrad|mh||||||xq|12v|o
+Wanderherberge Herbsleben|ah|||Am Sportplatz 2|99955||ww|xw|o

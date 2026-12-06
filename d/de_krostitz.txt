@@ -1,0 +1,4 @@
+@de_krostitz|51.3|12.3|de|Krostitz
+Pension Schröter|mh|||Zur Klause 7|04509||14j|xs|o
+Ferienwohnung Zschölkau|ap|||Rackwitzer Straße 36|04509||12m|te|mo
+Maison d'hôtes (nom non renseigné)|mh|||Dübener Landstraße 19|04509||13u|ws|mo

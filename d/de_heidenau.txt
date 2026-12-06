@@ -1,0 +1,9 @@
+@de_heidenau|50.8|9.5|de|Heidenau
+Gasthaus Burmester|h|||Everstorfer Straße 7|21258||jex|13y|o
+Hotel Ausspann|h||||||1eg|xiq|o
+Hotel Heidenauer Hof|h|||Hauptstraße 23|21258||jeg|15z|o
+Hotel Mühlenhof|h|||Mühlenstraße 4-6|01809||1cx|xq6|o
+Hotel Reichskrone|h|||Dresdner Straße 84|01809||1fs|xmp|o
+Pension Eichenhain Höper|mh|||Bruchweg 1|21258||jfe|13l|o
+Pension Nussschale|mh|||Wölkauer Straße 6a|||1e8|xi9|o
+Pension Villa Else|mh|||Pirnaer Straße 39|01809||1aa|xu4|o

@@ -1,0 +1,5 @@
+@de_kustrinervorland|52.4|14.3|de|Küstriner Vorland
+Haus Wendland|mh||3|Straße der Freundschaft 9|15328||17u|1ys|o
+Gasthaus und Pension Wagner|h||||||1dg|1gm|o
+Pension Weiß|mh|||Anger|15328||16n|21e|o
+Kandi's Ferienhaus|ch||||||1m9|1nu|mo

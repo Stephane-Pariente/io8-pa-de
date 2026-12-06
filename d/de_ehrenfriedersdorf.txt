@@ -1,0 +1,7 @@
+@de_ehrenfriedersdorf|50.5|12.8|de|Ehrenfriedersdorf
+Greifenbachmühle|mh||5|Geyersche Straße 27|09427||zm|14c|o
+Berghotel Greifensteine|h|||Greifensteinstraße 42|09427||15c|zw|o
+DJH Kurt Richter (geschlossen)|ah|||Greifensteinstraße 46|09427||15y|zt|o
+Gaststätte & Pension Sommerfrische|mh|||Seifentalstraße 39|||14r|1f4|o
+Hotel am Markt|h||||||14o|1be|o
+Villa Panther|ch|||Chemnitzer Straße 41 A|09427||15w|1b7|mo

@@ -1,0 +1,6 @@
+@de_wendelstein|49.2|11.0|de|Wendelstein
+Cafe Hotel am Ludwigskanal|h|||Alte Salzstraße 12|90530||19n|1b6|o
+Café am Rathaus|h|||Hauptstraße 19|90530||178|13u|o
+Gasthof Kohlbauer|h|||Rangaustraße 19|90530||14s|vc|o
+Hotel Kübler|h|||In der Lach 2|90530||1a5|1an|o
+Hotel Wendelstein|h|||Südring 13|90530||15g|172|o

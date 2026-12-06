@@ -1,0 +1,34 @@
+@de_olsberg|51.1|8.3|de|Olsberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Sauerlandhütte Bruchhausen|ah||8|Zur Schanze 2|59939||1n2|1tt|o
+Gutscafé am Blütengarten|mh||3|Gaugreben'scher Weg 1|59939||1pc|1ry|o
+Bauerhof Pension Ziggelnhof|mh||||||1bk|149|o
+Dorfkammer|mh|||Kirchstraße 10-12|59939||1z0|1h5|o
+Elpe Apartments Hochsauerland|mh||||||1d8|13p|o
+Ferienhaus Kleine Villa|mh|||Elpetalstraße 22a|59939||1cv|14t|o
+Gasthof Kettler|mh|||Bruchhauser Straße 1|59939||1l6|1kp|o
+Gasthof Plitt-Schepers|h|||Am Knapp 2|59939||1nf|1gd|o
+Gasthof Rath|h|||Kreisstraße 28|59939||1xo|13h|o
+Gasthof Susewind|mh||||||23y|1a7|o
+Haus Keuthen|h||||||1tx|1vz|o
+Hochsauerlandhaus|ah||||||1g0|zd|o
+Hof von Holland|h|||Pommerstraße 3|59939||1n5|1go|o
+Hotel Bigger Hof|h|||Jahnplatz 1|59939||1zm|1bk|o
+Hotel Haus Erlen|h|||Im Erlen 10|59939||1kz|1jr|o
+Hotel Schettel|h|||Hauptstraße 52|59939||1zp|1bk|o
+Landgasthof Schöttes|h|||Winterberger Straße 30|59939||1gb|1kj|o
+Restaurant und Waldhotel Schinkenwirt|h|||Eisenberg 2|59939||21f|1pb|o
+Romantik Ferienhaus 1854|mh||||||1fy|zk|o
+Schlosshotel Gevelinghausen|h|||Schloßstraße 2|59939||1xe|11w|o
+Sternrodt|h|||Am Medebach 98|59939||1fp|1v3|o
+Ferienwohnung Auszeitoase|ap||4|Am Knochen 3a|59939||1tx|1vb|mo
+Ambiente-Schmidt|ap|||Steinacker 20|59939||1g2|1kc|mo
+Appartement touristique (nom non renseigné)|ap|||Schloßweg 1|59939||1zp|19i|mo
+Appartement touristique (nom non renseigné)|ap|||Schloßhof 2|59939||1p8|1s2|mo
+Elim|ap||||||1zr|1fx|mo
+FeWo Wulmi|ap|||Bergstraße 7|59939||1mb|1ft|mo
+Ferienhaus Alte Schüre|ch|||Zur Halsmecke 5|59939||1ck|155|mo
+Ferienhaus Mörkens Hütte|ch|||Hirtenweg 4|59939||1cu|15c|mo
+Ferienhäuser Valmetal|ch||||||1da|uo|mo
+Ferienwohnanlage Olsberg|ap||||||1zv|1j7|mo
+Ferienwohnung Berg Zeit|ap|||Tannenweg 15|59939||||m|1

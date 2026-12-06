@@ -1,0 +1,112 @@
+@de_badschandau|50.7|14.0|de|Bad Schandau
+Hotel Elbresidenz an der Therme Bad Schandau|h||211|Marktplatz 1-11|01814||1od|16l|o
+Hotel Erbgericht|h||74|Bächelweg 4|01814||1mj|1av|o
+Hotel Garni Grundmühle|h||43|Friedrich-Gottlob-Keller-Straße 69|01814||1l0|19l|o
+Lindenhof|h||41|Rudolf-Sendig-Straße 11|01814||1oj|17j|o
+Jugendherberge Bad Schandau|ah||37|Dorfstraße 14|01814||1po|1cp|o
+Apparthotel Steiger Bad Schandau|h|4|27|Elbstraße 6|01814||1ov|15k|o
+Hotel Helvetia|h|4|22|Schmilka 11|01814||1hy|1rb|o
+Ostrauer Höhe|mh||12|Falkensteinstraße 4|01814||1pf|1d4|o
+Villa Waldfrieden|h||12|Schmilka 10|01814||1i4|1r7|o
+Hotel Albergo Toscana|h||11|Rudolf-Sendig-Straße 17|01814||1o8|185|o
+Pension & Apartment Menge|mh||11|Badallee 12/13|01814||1pj|188|o
+Hotel Dekorahaus|h||10|Kirnitzschtalstraße 87|01814||1qt|19v|o
+Hotel Sigl's|h||10|Kirnitzschtalstraße 17|01814||1oz|17f|o
+Kurparkstübl|mh|3|9|Badallee 14|01814||1pl|18a|o
+Zum Bären|h||9|Zaukenstraße 10|01814||1ow|167|o
+Erbgericht Porschdorf|mh||8|Hauptstraße 31|01814||1va|yu|o
+Pension Rauschenstein|mh||8|Schmilka 30|01814||1h9|1sb|o
+Hotel Gasthaus Zur Eiche|mh||7|Bächelweg 10|01814||1mf|1ai|o
+Pension Forsthaus|mh||7|Schmilka 37|01814||1hd|1sl|o
+Elbgarten|mh||6|Dresdner Straße 9|01814||1ov|14z|o
+Waldhäus'l|mh||6|Kirnitzschtalstraße 89|01814||1ql|1e1|o
+Pension Ostrauer Mühle|mh|4|5|Kirnitzschtal|01814||1ro|1h9|o
+Landgasthaus Ziegelscheune|h||4|Elbweg 22|01814||1m4|1e8|o
+Pension Elbblick|mh||4|Elbufer 29|01814||1n9|1c3|o
+Pension Sonnenheim|mh||4|Schmilka 9|01814||1i8|1r2|o
+Villa Anna|mh||4|Kirnitzschtalstraße 85|01814||1qq|19g|o
+Wanderherberge Dora|mh||4|Kirnitzschtalstraße 85|01814||1qr|19x|o
+Hönel-Hof|mh||3|Friedrich-Gottlob-Keller-Straße 15|01814||1mp|1a4|o
+Kopprasch's Bierstüb'l|mh||3|Kirchstraße 10|01814||1om|171|o
+Haus Friebel|mh||2|Elbufer 73|01814||1my|1dg|o
+Haus Grit|mh||2|Elbufer 35|01814||1n6|1cg|o
+Privatzimmer Haus Elbfrieden|mh||2|Elbufer 35|01814||1n7|1cc|o
+Aktivhof Porschdorf|ah|||Hauptstraße 2|01814||1ve|yz|o
+Apartmenthaus Saxonia|mh|||Kirnitzschtalstraße 53|01814||1pp|181|o
+Bed & Bike|mh|||Gründelweg 12|01814||1so|v0|o
+Elbhotel|h|||An der Elbe 2|01814||1of|163|o
+Falkenstein Hütten|mh|||Falkensteinstraße 9|01814||1pu|1gh|o
+Familie Förster|mh|||Sebnitzer Straße 52|01814||1pz|16s|o
+Ferienhaus Hamisch|ah|||Ringweg 33e|01814||1v5|y7|o
+Ferienwohnung Burkhäusel|mh|||Talstraße 12|01814||1rm|wu|o
+Ferienwohnung Nikolaus|mh|||Ostrauer Ring 20c|01814||1od|1al|o
+Ferienwohnung Villa Caggiati|mh|||Kirnitzschtalstraße 43|01814||1pi|17t|o
+Fuhrmann's Elb-Cafe|mh|||Schmilka 31|01814||1hb|1sa|o
+Haus Daheim|mh|||Pflanzengartenweg 20|01814||1qk|19u|o
+Haus Hohe Liebe|mh|||Ostrauer Ring 4|01814||1of|1c1|o
+Hausweimar|mh|||Kirnitzschtalstraße 81|01814||1qm|196|o
+Hotel Elbpromenade|h|3||Elbufer 10|01814||1nj|1b2|o
+Hotel Karola|h|4||Alter Schulweg 5|01814||1pg|1cd|o
+Hotel zur Mühle|h|||Schmilka 36|01814||1he|1si|o
+Parkhotel Bad Schandau Residenz Elbblick|h|4||Rudolf-Sendig-Straße 12|01814||1nw|192|o
+Pension Bergfriede|mh|||Schmilka 63|01814||1h9|1se|o
+Pension Grenz-Eck|mh|||Schmilka 23|01814||1h9|1s6|o
+Pension Hillehof|mh|||Ostrauer Ring 1|01814||1p0|1cq|o
+Pension Illmentalbaude|mh|||Schmilka 47|01814||1hk|1t1|o
+Schrammsteinbaude|mh|||Zahnsgrund 5|01814||1oa|1fz|o
+Stiller Fritz|mh|||Liliensteinstraße 22|01814||1wz|ti|o
+Strohbach|mh|||Sebnitzer Straße 5|01814||1p4|160|o
+Villa Carolahöhe|mh|||Berghangweg 4|01814||1mh|1b6|o
+Wanderhütte Waltersdorf|mh|||Liliensteinstraße 14|01814||1xh|te|o
+Zum Roten Haus|h|||Marktstraße 10|01814||1oo|16i|o
+Appartement touristique (nom non renseigné)|ap||10|Kirnitzschtalstraße 85|01814||1qr|19n|mo
+Ferienwohnung Jahn|ap||3|Kirnitzschtalstraße 69a|01814||1q5|18i|mo
+Ferienwohnung Liane Heide|ap||3|Kirnitzschtalstraße 33|01814||1pc|17o|mo
+Kraxlerhof|ap||2|Ringweg 39|01814||1uv|yz|mo
+Albrechtsburg|ch|||Kirnitzschtalstraße 13|01814||1ow|17b|mo
+Appartement touristique (nom non renseigné)|ap|||Ostrauer Ring 16|01814||1o9|1av|mo
+Chalet (nom non renseigné)|ch|||Sebnitzer Straße 62|01814||1qv|17d|mo
+Connys Ferienwohnung|ap||||||1p7|164|mo
+Edelweißhütte|ch|||Berghangweg 9|01814||1m6|1b0|mo
+Elbufer 97|ch|||Elbufer 97|01814||1mp|1el|mo
+Ferienappartements Elbaussicht - Krippen|ap|||Elbweg 7|01814||1ms|1b4|mo
+Ferienhaus "Am Klüftel"|ch|||Klüftelweg 9|01814||1np|1fd|mo
+Ferienhaus Bad Schandau|ch|||Wolfsgraben 3|01814||1nm|1bb|mo
+Ferienhaus Bredner|ch|||Schanzenweg 14|01814||1op|198|mo
+Ferienhaus Montana|ch|||Elbufer 73|01814||1mz|1d6|mo
+Ferienhaus Mühlchen|ch|||Schmilka 36|01814||1he|1sk|mo
+Ferienhaus Richter|ch|||Am Hang 15|01814||1pi|1bv|mo
+Ferienhaus Strandhaus|ch|||Schmilka 6|01814||1ij|1qq|mo
+Ferienhof Lilienstein|ch|||Ringweg 33f|01814||1v3|ym|mo
+Ferienklause Fuchsbau|ap|||Püschelweg 1|01814||1lm|1aq|mo
+Ferienwohnung Alter Bahnhof|ap|||Am Bahnhof 58|01814||1vl|12f|mo
+Ferienwohnung Am Aufzug|ap|||Rudolf-Sendig-Straße 23|01814||1o5|18t|mo
+Ferienwohnung Am Elbufer|ap|||Elbufer 27|01814||1na|1by|mo
+Ferienwohnung Am Kurpark|ap|||Falkensteinstraße 1|01814||1p4|1cu|mo
+Ferienwohnung Ehrlich|ap|||Talstraße 12a|01814||1ro|wr|mo
+Ferienwohnung Familie Deinert|ap|||Rudolf-Sendig-Straße 25|01814||1o5|191|mo
+Ferienwohnung Friebel|ap|||Elbufer 111|01814||1mh|1fm|mo
+Ferienwohnung Hille|ap||||||1rn|17x|mo
+Ferienwohnung Lesche|ap|||Falkensteinstraße 3a|01814||1p6|1d3|mo
+Ferienwohnung Ocheleck|ap|||Am Bahnhof 57|01814||1vm|124|mo
+Ferienwohnung Schindler Bad Schandau|ap|||Elbufer 8|01814||1ni|1ay|mo
+Ferienwohnung Schumann|ap|||Friedrich-Gottlob-Keller-Straße 14a|01814||1ms|19p|mo
+Ferienwohnung am Lachsbach|ap||||||1ua|zt|mo
+Ferienwohnungen Endler|ap||||||1os|15j|mo
+Ferienwohnungs Stys|ap|||Schmilka 28|01814||1h8|1sa|mo
+Fährmannhaus|ap|||Elbweg 4|01814||1mv|1b0|mo
+Gästehaus Ostrauer Hof|ap|||Dorfstraße 6|01814||1pf|1cm|mo
+Gästehaus am Kurpark|ap|||Badallee 15|01814||1pm|18b|mo
+Haus Hohlfeld - Aparments mit Schrammsteinblick|ap|||Schmilka 7|01814||1ih|1qt|mo
+Haus Schrammsteinblick|ch|||Klüftelweg 7|01814||1o4|1er|mo
+Haus am Wald/Ferienwohnung Kurze|ap|||Schmilka 54|01814||1hg|1t4|mo
+Krippener Hütte - DAV-ASD|ch||||01814||1m7|1b8|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kleinhennersdorfer Straße 8|01814||1kf|19b|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ostrauer Ring 5|01814||1oe|1bz|mo
+Ostrauer Hof|ap||||||1pc|1d3|mo
+Umgebinde 1657|ap|||Berghangweg 17|01814||1m2|1ah|mo
+Villa Emma|ap|||Kirnitzschtalstraße 83|01814||1qo|19b|mo
+Villa Falkenstein|ch|||Niederweg 6|01814||1qd|1b9|mo
+Villa Thusnelda|ap|||Schmilka 24|01814||1h7|1s4|mo
+Winkler|ap||||||1og|1ao|mo
+ferienbungalow-lachsbach.de|ch||||||1v1|115|mo

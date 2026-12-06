@@ -1,0 +1,22 @@
+@de_schoneckvogtl|50.2|12.1|de|Schöneck/Vogtl.
+Bergheim Drop|mh||1|Hohe Reuth 9|08261||1fo|1v7|o
+Bergheim Flat|mh||1|Hohe Reuth 9|08261||1fo|1v6|o
+Bergheim Flow|mh||1|Hohe Reuth 9|08261||1fp|1v8|o
+DJH Jugendherberge Schöneck|ah|||Am Stadtpark 52|08261||1hd|1vt|o
+Ferienhof Vogtland|mh|||Hohe Reuth 3|08261||1gb|1uw|o
+Ferienhotel Haus am Ahorn|h|||Hämmerling 12|08261||1dm|2bh|o
+IFA Schöneck Hotel & Ferien Park|h|3||Hohe Reuth 5|08261||1gf|1w2|o
+Pension Rosenhof|mh|||Hauptstraße 2|08261||1ho|1s5|o
+Tannenhaus|h|||Klingenthaler Straße 19|08261||1gu|1yc|o
+Zur Brauschänke|mh|3||Klingerstraße 17|08261||1gx|1rc|o
+Bergheim Tiny Holiday|ch||||||1fp|1v8|mo
+Die Welt zu Hause - Holzhaus Schöneck|ch|||Am Stadtpark 51|08261||1hf|1v6|mo
+Ferienhaus Hoffmann|ch|||Am Stadtpark 31|08261||1h3|1uu|mo
+Ferienhaus Hühler|ch|||Oelsnitzer Straße 20|08261||1ke|1ev|mo
+Ferienwohnung Bangert|ap|||Neue Schulstraße 6|08261||1hu|1t1|mo
+Ferienwohnung Heinze|ap|||Adorfer Straße 4|08261||1gw|1qy|mo
+Ferienwohnung Polster-Roth|ap|||Am Stadtpark 33|08261||1h5|1ux|mo
+Ferienwohnung Schöneck|ap|||Bahnhofstraße 15|08261||1il|1v1|mo
+Ferienwohnung Spitzmühle|ap|||Dorfstraße 51|08261||1n7|1ff|mo
+Ferienwohnung Zill|ap|||Wiesenstraße 3|08261||1is|1u4|mo
+Ferienwohnung am Stadtpark|ap|||Am Stadtpark 40|08261||1hb|1v8|mo

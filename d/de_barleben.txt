@@ -1,0 +1,8 @@
+@de_barleben|52.0|11.3|de|Barleben
+Hotel Sachsen-Anhalt|h|3|118|An der Backhausbreite 1|39179||1iy|2e3|o
+Hotel Bördehof|h||60|Magdeburger Straße 42|39179||1eu|24l|o
+B&B Hotel Magdeburg-Barleben|h|||Lindenallee 16|39179||1hj|2g4|o
+Hotel Courtyard by Marriott Magdeburg|h|4||Olvenstedter Straße 2A|39179||1dy|23s|o
+Naturcamp Volkersdorf|ah||||||1ps|1j8|o
+Pension Gutshof|mh|||Neue Bahnhofstraße|39179||1mt|202|o
+Pension Neubert|mh|||Zur Mühle 2A|39179||1lx|21w|o

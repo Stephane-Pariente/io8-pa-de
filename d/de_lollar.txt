@@ -1,0 +1,10 @@
+@de_lollar|50.5|8.5|de|Lollar
+Gasthaus Hotel Mühlenhof|h||26|Kirchstraße 14|35457||14i|1k3|o
+Hotel Esmer|h||22|Marburger Straße 75|35457||16n|1m9|o
+Freizeitgelände Kirchvers|ah||14||||1g0|xv|o
+Pension Sitte|mh||10|Marburger Straße 6|35457||15o|1l9|o
+Hotel San Remo|h|3||Marburger Straße 40|||15x|1l9|o
+Pension Vroni|mh|||Hellenbergstraße 14|35457||19n|1lg|o
+Ferienwohnung Koch|ap|||Am Steinnörrn 18|35457||1es|1hj|mo
+Ferienwohnungen Loftalive|ap|||Fronhäuser Straße 1|35457||1ef|1gz|mo
+Zimmer zu vermieten|ap|||Rabenauer Straße 9|35457||16d|1mf|mo

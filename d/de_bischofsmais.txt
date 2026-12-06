@@ -1,0 +1,37 @@
+@de_bischofsmais|48.7|12.1|de|Bischofsmais
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Am Hermannsbachl|pe|||Dorfstraße 22|94253|||||1
+Berghof Plenk Pension und Ferienwohnungen|pe|||Oberdorf 18|94253|||||1
+Familotel Wastlsäge|h|||Lina-Müller-Weg 3|94253||1q7|7gx|o
+Gasthof Alte Post|pe|||Dorfstraße 2|94253|||||1
+Landgasthof Hirmonshof|mh||||||1ol|7kx|o
+Pension Berghof|h|||Oberdorf 18|94253||1pt|7jd|o
+Pension König|mh|||Hüttenweg 1|94253||1vc|78s|o
+Pension Sonnenhof|pe|||Hartwachsriederweg 2|94253||1vc|799||1
+Schäfflerhof|mh||||||1vc|793|o
+1|ch||||||1fy|7pp|mo
+7 Sentidos|ch|||Großbärnbacher Straße 50|94253||1ng|7jo|mo
+Bachoase Bischofsmais|ap|||St. Hermann Weg 3|94253||||m|1
+FeWo Elisabeth - Urlaub für`s Herz|ap|||Ginselsrieder Str. 22|94253||||m|1
+Ferien im Kühbergstadl|ap|||Gau-Algesheimer Str. 17a|94253||||m|1
+Ferienappartements mit Herz|ap|||Hartwachsriederweg 23|94253||||m|1
+Ferienhaus Evi|ap|||Oberdorf 3|94253||1ph|7k6|mo
+Ferienhaus Killian|ap|||Oberfeld 6|94253||||m|1
+Ferienhaus Marschollek|ch|||Ginselsrieder Straße 6|94253||1oo|7lh|mo
+Ferienhäuser In der Waldperle|ap|||Birkenweg 1|94253||1vw|79l|m|1
+Ferienwohnung Hintermair|ap|||Ginselsried 7|94253||1ob|7ne|mo
+Ferienwohnung Petra|ap|||Ortsstraße 1a|94253||||m|1
+Ferienwohnungen Brunnbauer|ch|||Ortsstraße 7|||1vs|78q|mo
+Ferienwohnungen Ebner|ap|||Pfarrer-Aigner-Straße 14|94253||||m|1
+Ferienwohnungen König|ap|||Hüttenweg 1|94253||c65|11g|m|1
+Fewo Hintermair|ap|||Ginselsried 7|94253||||m|1
+Fewo Konstandin|ap|||Ginselsried 24|94253||||m|1
+Fewos Alter Wirt|ap|||Ortsstraße 7|94253||||m|1
+Haus 2 - Siebenschläfer|ch||||||1fy|7px|mo
+Haus Probst|ap|||Dürrwieser Straße 3|94253||||m|1
+Histor. Waldferiendorf Dürrwies|ap|||Dürrwies 19|94253||||m|1
+Historisches Waldferiendorf Dürrwies|ap||||94253||1g3|7qh|mo
+Landhaus Keller 5*|ap|||Schochertweg 3|94253||||m|1
+Landhaus Maria|ap|||Burggrafenried 3|94253||||m|1
+Naturchalets 7 SENTIDOS|ap|||Großbärnbacher Straße 50|94253||||m|1
+Naturfreundehaus Landauer Berghütte|ch||||94253||1oc|754|mo

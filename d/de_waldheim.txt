@@ -1,0 +1,4 @@
+@de_waldheim|50.9|12.8|de|Waldheim
+Richzenhainer Hof|h|||Güterreihe 15|04736||1e5|1gn|o
+Villa Goldene Höhe|h|||Auf der Goldenen Höhe 22|04736||1a1|1qa|o
+ALPAKAHOF Gaias Garten|ap||||||13f|20c|mo

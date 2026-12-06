@@ -1,0 +1,29 @@
+@de_meschede|51.1|8.0|de|Meschede
+Dickel|mh||15|Am Hübbelsberg 1|59872||1u0|27b|o
+Bauernhof / Ferienhof Wullenweber|mh|||1|59872||1ld|1x9|o
+Ferienbauernhof "Alte Kastanie"|mh||||||1ib|1ye|o
+Gruppenherberge Meschede|ah|||Zur Jugendherberge 1|59872||232|27b|o
+Haus Mertens|mh|||Olper Straße 27|59872||1td|198|o
+Hennedamm Hotel|h|||Am Stadtpark 6|59872||1tx|24k|o
+Hennetaler Hof|h||||||1ev|20y|o
+Hochstein|mh|||Im Westhof 15|59872||1y7|2j2|o
+Holländer Hof|h|||Ohlstraße 4|59872||1k8|10d|o
+Hotel Lindenhof|h|||Mittelstraße 15|59872||21m|2la|o
+Hotel Pension Abshoff|h||||||1wc|28w|o
+Landhof Grewen Mühle|h|||Auf'n Mühlenwiesen 18|59872||1tw|1ly|o
+Landhotel Donner|h|||Zur Alten Schmiede 4|59872||1ks|2c7|o
+Landhotel Hütter|h||||||1ze|1av|o
+Matthias-Claudius-Haus|mh|||Matthias-Claudius-Weg 1|59872||25q|2no|o
+Naturfreundehaus Stimm Stamm|ah|||Warsteiner Straße 99|59872||28c|2bn|o
+Pension & Reiterhof Dunker|mh||||||1to|tx|o
+Waldhaus Ulmecke|mh||||||1rr|26v|o
+Welcome Hotel Hennesee Residenz|h|4||Am Hennesee 4|59872||1u4|22n|o
+von Korff's rest & relax Hotel|h|||Le-Puy-Straße 19|59872||1x6|25j|o
+Appartement touristique (nom non renseigné)|ap||||||1l5|2j4|mo
+Chalet (nom non renseigné)|ch||||||1sb|18m|mo
+Chalet (nom non renseigné)|ch|||Grimlinghauser Straße 4|59872||1ww|2m7|mo
+Conzen Hof am Hennesee|ap||||||1jz|20p|mo
+Ferienhaus Zur Bergeshöhe|ap|||Zur Bergeshöhe 2|59872||1y1|11p|mo
+Ferienhof Kotthoff|ap|||Mielinghausen 2|59872||1jj|1zb|mo
+Ferienpark Hennesee|ch||||||1kf|215|mo
+Johannes Neun|ap|||Von-Westphalen-Straße 9|59872||1zm|24b|mo

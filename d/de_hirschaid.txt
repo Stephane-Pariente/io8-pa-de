@@ -1,0 +1,10 @@
+@de_hirschaid|49.6|10.8|de|Hirschaid
+Center Hotel|h||||||1pb|1jx|o
+Gasthaus Wurm|h|3|||||1js|yn|o
+Gasthof Wichert|h|||Sassanfahrter Hauptstraße 9|96114||1lr|1ed|o
+Hotel Göller|h|||Nürnberger Straße 98|96114||1mn|1jb|o
+Jagdhaus|h||||||1ny|1gd|o
+Landgasthof Rittmayer|h||||||142|193|o
+Pension Deinhardt|h||||||1n3|1ig|o
+Roppelt|ch|||Am Hoch 11|96114||1fc|18f|mo
+Schnaid im Glück|ap||||||1bq|15c|mo

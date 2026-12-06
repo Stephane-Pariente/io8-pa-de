@@ -1,0 +1,26 @@
+@de_berg|47.5|6.8|de|Berg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gästehaus Weiler|mh||38|Ettishofener Straße 2|88276||2lt|lkh|o
+Augustiner in Berg|h|||Seestraße 17|82335||3na|z48|o
+Bauern Schmtiz|mh||||||nje|10t|o
+Gasthaus Hirsch|mh||||||2m5|lkl|o
+Haus Vierländereck|h||||||mfw|12dd|o
+Hochthürmer Blick|h|3|||||nge|tc|o
+Hotel Manthaler|h|||Manthalstraße 1|82335||3rv|zac|o
+Hotel Schloss Berg|h|||Ölschlag 9|82335||3n8|z4k|o
+Hotel Schloss Berg am Starnberger See|h|||Ölschlag 9|82335|||||1
+Hotel-Gasthof Knör Am Platzl|h|||Hauptstraße 4|92348|||||1
+Hotel-Gasthof Lindenhof|h|||Rosenbergstraße 13|92348||e5f|zsi||1
+Landgasthof Pension „zum Ross“|pe|||Kaltenbachstr. 7|92348|||||1
+Marche|h||||||ml5|12jn|o
+Meister BÄR Hotel Frankenwald|h|||Panoramastr. 2|95180||mg3|12ds||1
+Märchenmühle Pension Reiterhof|pe|||Hs-Nr. 2|92348|||||1
+Naturfreundehaus Berg|ah|||Naturfreundeweg|53505||nj5|152|o
+Pension Sonnenblick|h|||Buchhofstraße 33|||3v1|zbc|o
+In der Vischel|ch||3|Dorfstraße 3b|53505||ngz|1a6|mo
+Ferienhof Wolfrum|x||2|Schieferbruchweg 2|95180||mdl|12jb|m|1
+"Krinnerhof"|ap|||5|||tn|zne|mo
+Appartments und Ferienwohnungen Leitner|ap||||||3x4|zio|mo
+Campingplatz Berg|cp|||Hausheimer Str. 31|92348||||m|1
+Landhausgarten Bunzmann|ap|||Tiefengrüner Straße 7|95180||mdt|12jp|mo
+Schullandheim Freisheim|ch|||St.-Rochus-Straße 40|53505||njd|10y|mo

@@ -1,0 +1,56 @@
+@de_gottingen|51.4|9.7|de|Göttingen
+Hotel Rennschuh|h||110|Kasseler Landstraße 93|37081||zn|1hj|o
+B&B Hotel Göttingen-City|h||102|Maschmühlenweg 21|37073||133|1rw|o
+BoxHotel|ah||47|Weender Landstraße 3-5|37073||12q|1ss|o
+Lockemann|h||23|Im Beeke 1|37075||12o|27o|o
+AS Hotel|h|||Kasseler Landstraße 64|37081||10h|1j8|o
+Adesso Hotel Schweizer Hof|h|||Kasseler Landstraße 118-120|37081||zy|1hg|o
+Astoria|h|||Hannoversche Straße 51-53|37075||172|1s6|o
+Berliner Hof|h|||Weender Landstraße 43|37075||13r|1sh|o
+Best Western Am Papenberg|h|||Hermann-Rein-Straße 2|37075||16j|1uk|o
+DJH Jugendherberge Göttingen|ah|||Habichtsweg 2|37075||13l|1yu|o
+Eden Hotel|h|||Reinhäuser Landstraße 22a|37083||z6|1u7|o
+FREIgeist Nordstadt|h|||Weender Landstraße 100|37075||156|1sc|o
+Four Points Flex|h|||Bahnhofsallee 1a|37081||11q|1pw|o
+Frau Ganser|ah|||Fliederweg 10|37079||16r|1lf|o
+Freigeist|h|||Berliner Straße 30|37073||116|1qs|o
+Freizeit In|h|4||Dransfelder Straße 3|37079||y3|1bz|o
+GDA Hotel Göttingen|h|||Charlottenburger Straße 19|37085||v5|23n|o
+Gasthaus Wille|h|||Lenglerner Straße 37|37079||197|1g8|o
+Geismarburg|h|||Reinhäuser Landstraße 200|37083||ui|1ua|o
+Holtzendorff Hotel Garni|h|||Ernst-Ruhstrat-Straße 4|37079||14j|1k6|o
+Hotel Beckmann|h|||Ulrideshuser Straße 44|37077||18r|262|o
+Hotel Central|h|||Jüdenstraße 12|37073||118|1tp|o
+Hotel Schiffer|h|||Königsallee 28b|37081||12d|1om|o
+Hotel Stadt Hannover|h|||Goethe-Allee 21|37073||11j|1rr|o
+Jugendgästehaus Göttingen|ah|||Herberhäuser Stieg 2|37085||125|21r|o
+Lang Bed & Breakfast|mh|||Am Rischen 78|37083||u5|1x1|o
+Leinehotel|h|||Groner Landstraße 55|37081||11k|1o5|o
+Naturfreundehaus An der Springmühle|ah|||An der Springmühle 30|37079||10a|1d8|o
+Novo Premium Hotel  by AS|h|||Kasseler Landstraße 25d|37081||10i|1k4|o
+Onkel Toms Hütte|h|||Am Gewende 10-11|37083||w0|1vm|o
+Park Inn by Radisson|h|4||Kasseler Landstraße 25c|37081||10c|1k9|o
+Pension am Klosterpark|mh|||Reinhard-Rube-Straße 12|37077||198|1qm|o
+Premier Inn Göttingen|h|||Carl-Zeiss-Straße 1|37081||11q|1p7|o
+Romantik-Hotel Gebhards|h|||Goethe-Allee 22-23|37073||11k|1rk|o
+The Halftone Hotel|ap||||||10b|1su|o
+Urban Living unter den Dächern der Göttinger Altstadt|ah||||||10i|1sv|o
+Weender Hof|h|||Hannoversche Straße 150|37077||19q|1sh|o
+Zum Drakenberg|h|||Lange Straße 43|37077||17j|2dl|o
+Zum Stresemann|h|||Stresemannstraße 27|37079||14y|1kv|o
+Studio Esch|ch||3||||1a5|1t4|mo
+Appartement touristique (nom non renseigné)|ap|||Im Wiesengrund 2|37079||19d|1g0|mo
+Bleiberei|ap|||Dransfelder Straße 9|37079||xt|1at|mo
+FREIgeist Homes|ap|||Weender Landstraße 94|37075||14y|1se|mo
+FeWo Göttingen|ap|||Bebelstraße 26|37081||12g|1nr|mo
+Ferienhaus Schiffer|ap|||Schmaligweg 13|37079||19p|1eo|mo
+Fledermaus|ap|||Wiesenstraße 20|37073||zw|1ri|mo
+Grone-Haus|ap|||Garbenstraße 32|37081||11o|1h1|mo
+Gäste-Liesel|ap|||Weender Landstraße 88|37075||14q|1sc|mo
+Gästehaus Esch|ch|||Am Weendespring 12a|37077||1a5|1t6|mo
+Gästehaus Im Kolke 2|ap|||Im Kolke 2|37083||ul|1z2|mo
+Gästehaus Roddert|ap|||Obere-Masch-Straße 17|37073||11n|1s6|mo
+Sgodda|ap|||Geismar Landstraße 59|37083||xx|1xl|mo
+Smart In Göttingen|ap|||Elbinger Straße 10|37083||yg|1v9|mo
+campus apartments|ap|||Weender Landstraße 49|37075||13y|1sf|mo
+hestlehomes Stadtvilla an der Leine|ap|||Groner Landstraße 37|37081||11i|1p6|mo

@@ -1,0 +1,8 @@
+@de_milmersdorf|52.9|13.4|de|Milmersdorf
+Gästehaus Ahlimbsmühle|mh|||Ahlimbsmühle 3|17268||1ca|1pp|o
+Helianthus Apartments|mh|||Petersdorf 13|17268||1ga|1k1|o
+Maiks Hofwirtschaft|mh|||Petersdorf 8a|17268||1gy|1k4|o
+Ferienhaus Petersdorf UCK 121|ch|||Petersdorf 15|17268||1g3|1jl|mo
+Ferienhaus Petersdorf UCK 321|ch|||Petersdorf 10|17268||1gn|1k3|mo
+Ferienhaus Tabbert|ch|||Dorfstraße 21|17268||1nj|1v9|mo
+Waldhaus|ch|||Petersdorfer Siedlung 1b|17268||1jy|1ep|mo

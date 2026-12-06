@@ -1,0 +1,5 @@
+@de_oberteuringen|47.6|9.3|de|Oberteuringen
+Am Obstgarten|h||33|Am Obstgarten 1|88094||12b|18t|o
+Gasthof Adler|h|||Kornstraße 1|88094||137|1ex|o
+Ferienhof Kramer|ch|||St.-Georg-Straße 8/1|88094||12t|1bt|mo
+Landhaus Hoher Bitzenhofen|ch|||Gehrenbergstraße 35|88094||11u|18f|mo

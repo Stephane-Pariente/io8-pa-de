@@ -1,0 +1,9 @@
+@de_dabel|53.5|11.7|de|Dabel
+Feriendorf Storchennest|h|||Lindenstraße 13a|19406||1b1|1g7|o
+Kur- & Landhotel Borstel-Treff|h|||Am Mattenstieg 6|19406||180|1k2|o
+Chalet (nom non renseigné)|ch|||Lindenstraße 13a|19406||1aw|1g3|mo
+Chalet (nom non renseigné)|ch||||||1ba|1fz|mo
+Ferienhaus "Am blauen See"|ch|||Dorfstraße 5|19406||1cu|1cv|mo
+Ferienhaus am Holzendorfer See|ch|||Dorfstraße 5a|19406||1cv|1cq|mo
+Ferienhäuschen "Am blauen See"|ch||||||1cq|1ct|mo
+Ferienwohnung Holzendorfer See|ap|||Dorfstraße 2|19406||1ct|1de|mo

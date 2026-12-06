@@ -1,0 +1,30 @@
+@de_loxstedt|53.3|8.4|de|Loxstedt
+Bathmann|h|||Bremerhavener Straße 30|||wt|1s0|o
+Bexhöveder Hof|h|||Bundesstraße 19|27612||1ey|26w|o
+Hotel Haus am See|h|||Schulstraße 75|27612||12y|1hi|o
+Nordsee-Reiterferien|ah|||Eichenallee 72|27612||13z|1uq|o
+Pension Westermann|mh|||Torfdamm 64|||zv|1sn|o
+Pension Zur Post|mh||||||153|1jm|o
+Ferienwohnung Rohlfs|ap||3|Ringstraße 62|27612||1bj|2dm|mo
+Ferienwohnung im "Alten Stall"|ap||3|Deelwaterweg 10|27612||1d9|1j6|mo
+Apartment im Stall|ap||1|Deelwaterweg 10|27612||1da|1j8|mo
+Annette Erbst|ap||||||yn|18r|mo
+Appartement touristique (nom non renseigné)|ap|||Bahnhofstraße 53|27612||1b2|1x5|mo
+Eva Kramer|ap||||||170|1ov|mo
+FeWo Johnen|ch|||An der Lehmkuhle 21|27612||18d|1ms|mo
+Ferienhausvermietung Markus Heinz|ch||||||1bw|2gh|mo
+Ferienwohnung Thielen|ap||||||19n|24f|mo
+Ferienwohnungen Loxstedter Weinscheune|ap|||Bahnhofstraße 101|27612||196|1tn|mo
+Gerda Heusmann|ap||||||1lc|27u|mo
+Hans und Maria Johnen|ap|||An der Lehmkuhle 21|27612||18c|1ms|mo
+Heinrich Sulik|ap||||||1dr|1xv|mo
+Hof Glieshamm|ap||||||147|1w6|mo
+Hof Schafdamm|ap||||||16s|23q|mo
+Horst Grotheer|ap||||||1b8|1xi|mo
+Inge Gerkens|ap||||||1c2|1ub|mo
+Jürgen Batke|ap||||||1c1|1t5|mo
+Landhaus Sommer|ap||||||1cy|1wu|mo
+Patrick Brinkies & Dr. Dörte Etzrodt|ap||||||14h|1lw|mo
+Rainer Stöwing|ap||||||17g|1pb|mo
+Sabine Klaustermeyer|ap||||||149|1vn|mo
+Strandkorb Brenneis|ap|||Helmut-Neynaber-Straße 12|27612||1d5|1z9|mo

@@ -1,0 +1,7 @@
+@de_frankenbergsa|50.7|12.9|de|Frankenberg/Sa.
+Akzent Hotel Frankenberg|h|||Dammplatz 3|09669||1n8|104|o
+Hotel Am Rittergut|h||||||1nu|11c|o
+Pension Altmann|mh|||Kirschallee 2|09669||1lp|1p3|o
+Reinhardt's Landhaus|h|||Dittersbacher Weg 2|09669||1v0|12x|o
+Schullandheim Kinderbauerngut Lindenhof|ah|||Landstraße 5|09669||1j2|1se|o
+Pension Bischoff|ap|||Dorfstraße 2|09669||1pb|1ay|mo

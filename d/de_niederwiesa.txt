@@ -1,0 +1,4 @@
+@de_niederwiesa|50.7|12.8|de|Niederwiesa
+Schloßgasthaus Lichtenwalde|h||10|Schloßallee 5|09577||1ex|1ls|o
+Hotel am Schlosspark Lichtenwalde|h|||August-Bebel-Straße 1|09577||1f5|1l8|o
+Blockhaus 1|ch||||||19t|1hi|mo

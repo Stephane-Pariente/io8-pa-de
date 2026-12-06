@@ -1,0 +1,10 @@
+@de_uedem|51.5|6.1|de|Uedem
+Gästehaus im Grünen|mh||5||||17q|1i7|o
+Gästezimmer "Schneiershof"|mh|||Bünnert 73|47589||1cz|193|o
+Ferienwohnung "Gästehaus Friedland"|ap|||Pastor-Frankeser-Straße 14|47589||19m|198|mo
+Ferienwohnung "Keppeln"|ap|||Rickenwiese 15|47589||1g5|19n|mo
+Ferienwohnungen "Gisela und Hans"|ap|3||Friedhofsweg 20|47589||1gq|18o|mo
+Ferienwohnungen "Gästehaus im Grünen"|ap|||Uedemerfelder Weg 32|47589||17q|1ib|mo
+Gästeappartement "Kübel"|ap|||Mosterstraße 10|47589||1ai|1bm|mo
+Gästehaus "Adamus"|ap|||Marienstraße 49|47589||1bq|1cu|mo
+Poenenhof|ap|||Kirsel 111|47589||1ev|1gv|mo

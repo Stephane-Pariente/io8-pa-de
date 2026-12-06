@@ -1,0 +1,12 @@
+@de_arendseealtmark|52.7|11.3|de|Arendsee (Altmark)
+Deuschle|h|||Salzwedeler Straße 52|39619||1d6|1af|o
+Deutsches Haus|h||||||1en|1gl|o
+Haus am See|h|||Lindenstraße 28|39619||1gd|1k4|o
+Pension & Ferienfahrschule Meyer|mh||||||1gg|1ki|o
+Pferde- und Freizeitparadies|h|||Dorfstraße 49g|39619||1m9|1hc|o
+Seeterrassen|mh|||Am See 2|39619||1ei|1dh|o
+Stadt Arendsee|h||||||1er|1h3|o
+Wolfshotel am Arendsee|h|||Klädener Dorfstraße 10|39619||1as|12j|o
+Zur Wildgans|mh|||Zießau 8|39619||1k2|1ax|o
+Bannis|ap||||||1ju|1al|mo
+Haus Paul|ap|||Thielbeer 22|39619||14q|1eb|mo

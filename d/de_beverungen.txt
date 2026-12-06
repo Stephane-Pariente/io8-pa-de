@@ -1,0 +1,21 @@
+@de_beverungen|51.5|9.1|de|Beverungen
+Gasthaus und Pension Kirchhoff|mh||14|Drenker Straße 1|37688||1mp|1vt|o
+Gasthaus Zur Fähre|mh||10|Fährstraße 5|37688||13r|2gj|o
+Alte Linde|mh||||||14c|2g5|o
+Betten-Paradies & Pension Schübeler|mh||||||19o|241|o
+Bevertal Hotel|h|||Jahnweg 1a|37688||18d|231|o
+Forsthof|mh||||||14l|2g5|o
+Gasthof Soethe|mh||||||z4|1gz|o
+Gästehaus Reichmann|mh||||||1as|248|o
+Hotel Asado|h|||Weserstraße 27|37688||19m|24r|o
+Hotel Pension Resi|h|||Am Kapellenberg 17|37688||19w|211|o
+Hotel Stadt Bremen|h|||Lange Straße 13|37688||19e|23p|o
+Hotel of Rock|h|||Marksfeld 1|37688||14h|2k8|o
+Landhotel Weserblick|h||||||1he|26v|o
+Pension 'Zum Mönchsgarten'|mh|||Mönchsgarten 2|37688||1n0|28h|o
+Pension Fisch|mh|||Herrenbruchstraße 2|37688||1mv|27n|o
+Pension Hake|mh|||In den Eichen 4|37688||1i1|27e|o
+Pension Haus Rosenheim|mh|||Von-Droste-Hülshoff-Straße 10|37688||1m0|27u|o
+Bauernhof-Pension Wüllner|ap|||Am Bastenberg 1|37688||1lz|1u8|mo
+Ferienwohnung Tillmanns|ap|||Am Bastenberg 3|37688||1lx|1u4|mo
+Fischerhaus Herstelle|ap||||||13h|2fx|mo

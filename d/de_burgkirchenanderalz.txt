@@ -1,0 +1,7 @@
+@de_burgkirchenanderalz|48.0|12.5|de|Burgkirchen an der Alz
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Tettmann|mh|||Gartenstraße 6|84508||1ca|1ox|o
+FeWo Bergmann|ap|||Hiebl 69|84508||143|1gh|mo
+Gästezimmer|x|||Hiebl 69|84508||||m|1
+Obermaierhof|x|||Schönberg 53|84508||||m|1
+Tafernwirtschaft Höresham|x|||Hörseham 24a|84508||||m|1

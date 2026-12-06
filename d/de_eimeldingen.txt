@@ -1,0 +1,6 @@
+@de_eimeldingen|47.5|7.4|de|Eimeldingen
+Das Gästehaus Eimeldingen|mh|||Haltinger Weg 3|79591||zy|1io|o
+Gasthaus zur Krone|mh||||||ys|1ea|o
+Hotel Garni|h||||||zx|1ic|o
+Löwen|h|||Hauptstraße 23|79591||zt|1i7|o
+Schlafstadt|h||||||yp|1k2|o

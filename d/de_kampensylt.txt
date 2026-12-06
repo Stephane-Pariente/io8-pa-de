@@ -1,0 +1,13 @@
+@de_kampensylt|54.8|8.2|de|Kampen (Sylt)
+Hotel Ahnenhof|h|||Kurhausstraße 8|25999||17o|12p|o
+Hotel Reethüs|h|||Hauptstraße 18|25999||17u|13p|o
+Hotel Rungholt|h||||||17m|10w|o
+Jugendseeheim Kreis Kassel|ah|||Lister Straße 9|25999||1g0|19c|o
+Klappholttal - Akademie am Meer|mh||||||1hh|181|o
+Landhaus Südheide|h|||Sjip-Wai 4|25999||16g|14e|o
+Schullandheim Haus Vogelkoje|ah|||Lister Straße 333|25999||1cs|17g|o
+Haus Margarethe|ap||||||175|14h|mo
+Norderhof|ap|||Kurhausstraße 39|25999||17s|10d|mo
+Seepferdchen|ch|||Hauptstraße 16|25999||17r|13k|mo
+Süderhof|ap|||Kurhausstraße 37|25999||17h|10a|mo
+Westerhof|ap|||Kurhausstraße 38|25999||17m|108|mo

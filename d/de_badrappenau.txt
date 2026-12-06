@@ -1,0 +1,15 @@
+@de_badrappenau|49.1|8.9|de|Bad Rappenau
+PLAZA INN Bad Rappenau|h||97|Buchäckerring 42|74906||v7|1de|o
+B&B Hotel|h|||Buchäckerring 42|74906||v6|1dk|o
+Bett+Bike Hotel Adler (RadServiceStation)|h||||||12v|1jd|o
+Haus Bruns|mh|||Prof.-Meisinger-Weg 7|74906||12d|1lo|o
+Häffner Bräu|h|||Salinenstraße 24|74906||12c|1mx|o
+Motel am Fürfelder Schloss|mo|||Wilhelm-Hauff-Straße 52/3|74906||un|1aj|o
+Pension Feil|mh|||Bonfelder Straße 20|74906||un|18b|o
+Saline 1822|h|||Salinenstraße 33|74906||12f|1me|o
+Spatzennest Pension & Gaststätte|mh|||Gundelsheimer Straße 34|74906||18p|1xe|o
+Wilddieb|h|||Heinsheimer Straße 32|74906||137|1lj|o
+Wirtshaus zum Wilddieb|mh||||||138|1lj|o
+Ferienappartements Ries|ch|||Kurstraße 5|74906||11d|1n3|mo
+Ferienhausvermietung Heinrich Lang|ch||||||11b|1n2|mo
+Ferienwohnung Freundlich|ap|4||Karl-Rausch-Straße 8|74906||11x|1mb|mo

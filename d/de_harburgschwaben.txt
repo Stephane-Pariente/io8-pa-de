@@ -1,0 +1,9 @@
+@de_harburgschwaben|48.6|10.5|de|Harburg (Schwaben)
+Landgasthof Weberhans|h||12|Westenstraße 15|86655||1k4|1uz|o
+Burgschenke Harburg|h||||||1fe|1ft|o
+Goldenes Lamm|h|||Marktplatz 15|86655||1fw|1go|o
+Hotel Zum Straußen|h|||Marktplatz 2|86655||1fz|1gh|o
+Pension Moserhaus|mh||||||1g0|1gl|o
+Zur gemütlichen Einkehr|mh|||13|86655||1i2|1fz|o
+Ferienwohnung Stumpf|ap||5|7a|86655||1hy|1gi|mo
+Appartement Burgblick|ap||1|Birkenweg 1|86655||1fh|1jt|mo

@@ -1,0 +1,33 @@
+@de_rinchnach|47.5|9.4|de|Rinchnach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Rinchnacher Hof|pe|||Hofmark 9|94269||b6s|tbh||1
+Gasthof Zur Linde|pe|||Kasberg 30|94269|||||1
+Gästehaus Rut`n Wirt|pe|||Guntherstr. 2|94269|||||1
+Haus am Berg|h|||Oberasberg 2|94269||bbf|tg6||1
+Landgasthof Zum Gunthersteig|pe|||Hofmark 7|94269|||||1
+Natur- & Wanderhotel - Gasthof Mühle|h|||Zimmerau 10|94269|||||1
+Pension Riedstein|pe|||Ried 37|94269|||||1
+Pension Rut'n Wirt|mh||||||b7a|tbr|o
+St. Gunther|h|||Am Käserhügel 18|94269||b77|tae|o
+Wellness u.Wohlfühlhotel St. Gunther|h|||Regener Str. 7|94269|||||1
+Pfefferhof|ap||9|Großloitzenried 8|94269||b1v|t27|mo
+Bauernhof Binder|ap||||||arg|t5v|mo
+Chalet (nom non renseigné)|ch||||||b6w|t5n|mo
+FeWo Loibl /Bauernhof|ap|||Stadl 1|94269||||m|1
+Ferienbauernhof Hödl|ap|||Schönanger 15|94269||||m|1
+Ferienhaus Fuchs|ap|||Zimmerstr. 3|94269||||m|1
+Ferienhaus König|ap|||Unterasberg 26|94269||bc2|tcn|m|1
+Ferienhaus Schneider|ap|||Oberasberg 19|94269||||m|1
+Ferienhaus Zum Gunthersteig|ap|||Zwieseler Str. 5|94269||||m|1
+Ferienwohnung Elena|ap|||Johannesstr. 7|94269||1d5|1ix|m|1
+Ferienwohnung Lang|ap|||Panoramaweg 6|94269||||m|1
+Ferienwohnung Rettenberger|ap|||Am Käserhügl 2|94269||||m|1
+Ferienwohnung Schäfer|ap|||Schönanger 4|94269||||m|1
+Ferienwohnung Stryck|ap||||||1ep|1i3|mo
+Ferienwohnung Süß (Bauernhf.)|ap|||Voggenried 3|94269||||m|1
+Haus Hönigsgrub|ap|||Hönigsgrub 19|94269||b9o|t5n|m|1
+Haus Stefan|ap|||Johannesstr. 38|94269||||m|1
+Köpplhof|ap|||Kapfham 4|94269||||m|1
+Landhaus Jany|ap|||Lindenstr. 35|94269||||m|1
+Urlaub am Sonnenhügl|ap|||Am Sonnenhügl 18|94269||||m|1
+Waldesruh|ch|||Zimmerau 15|||bbf|tmc|mo

@@ -1,0 +1,22 @@
+@de_aurich|53.3|7.3|de|Aurich
+Sporthotel Middelpunkt|h||64|Westerlooger Straße 1|26607||1tp|2as|o
+Seminarhotel KreisVolkshochschule Aurich|h|3|40|Grüner Weg 2|26605||19m|1ax|o
+Alte Schmiede|h|3|26|Esenser Straße 295|26607||1uh|2aq|o
+Hochzeitshaus|h||14|Bahnhofstraße 4|26603||1b6|1d9|o
+Alleehotel Eschen|h||||||1dl|1g7|o
+Altstadthotel Twardokus|h|||Kirchstraße 6|26603||1b6|1e3|o
+DJH Jugendherberge Aurich|ah|||Am Ellernfeld 14|26603||19g|1e3|o
+Gaststätte zum Sandkrug|mh|||Egelser Straße 176|26605||19d|1xi|o
+Gästehaus Sobottka|mh|||Alter Heerweg 22|26607||1to|2h2|o
+Hotel Alte Kantorei|h|||Kirchstraße 5|26603||1b8|1dz|o
+Hotel Am Pferdemarkt|h|||Am Pferdemarkt 5|26603||1c7|1ef|o
+Hotel Stadt Aurich|h|||Hoheberger Weg 17|26603||1cc|1g4|o
+Hotel Waldquelle|h|||Egelser Straße 161|26605||1ai|1r0|o
+Hotel am Schloss|h|||Bahnhofstraße 1|26603||1b1|1d3|o
+Köhlers Forsthaus|h|||Hoheberger Weg 192|26605||1dw|1ot|o
+Landgasthof Fecht|h|||Am Sandkrug 6|26605||193|1y9|o
+Privatzimmer Schmitz|mh|||Am Edelstein 11|26603||19h|1i4|o
+Ferienhaus An der Allee|ch|||Rudolf-Eucken-Allee 4|26603||1cj|1fa|mo
+Hafenapartments Aurich|ap||||||19o|1co|mo
+Maison d'hôtes (nom non renseigné)|mh||||||10o|21d|mo
+Nordsicht Lindenhof|ap|||Schwarzer Weg 7|26607||1u5|2co|mo

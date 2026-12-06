@@ -1,0 +1,4 @@
+@de_haarbach|48.3|13.0|de|Haarbach
+Gutshof Brunnwies|h|||5|94542||1g4|1ae|o
+Gutshof Uttlau|h|||Am Dorfplatz 3|94542||1ei|1by|o
+Landgasthof Höng|h|||4|94542||1f9|189|o

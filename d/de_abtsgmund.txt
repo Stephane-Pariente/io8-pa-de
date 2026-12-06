@@ -1,0 +1,9 @@
+@de_abtsgmund|48.7|9.7|de|Abtsgmünd
+Adler|h|||Hauptstraße 35|73453||1hw|2cw|o
+Gasthof Lamm|h|||Haller Straße 2|73453||1or|1hb|o
+Grüner Wald|mh|||Rötenbach 8|73453||1pj|1q1|o
+Landgasthof Albblick|mh|||Lange Straße 66|73453||1tg|29s|o
+FerienHOFer - Katrin Hofer|ap|||Straßdorf 17|73453||1sf|1xd|mo
+Ferienwohnung Oker|ap|||Hardtstraße 12|73453||1sn|29t|mo
+Ferienwohnung Rettenmaier|ap|||Einsteinweg 3|73453||1fj|29t|mo
+Ferienwohnung Salat|ap|||Schumannweg 8|73453||1g1|2bi|mo

@@ -1,0 +1,118 @@
+@de_rothenburgobdertauber|49.2|10.0|de|Rothenburg ob der Tauber
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Rappen|h||104|Vorm Würzburger Tor 10|91541||1dx|1fg|o
+Agnes Stüberl (Hotel Eisenhut)|h|4|78|Herrngasse 3-5,7|91541||1d4|1df|o
+Hotel Eisenhut|h|4|78|Herrngasse 3-5,7|91541||1d4|1dh|o
+Hotel Tilman Riemenschneider|h||57|Georgengasse 11|91541||1dh|1dx|o
+Akzent Hotel SCHRANNE|h||46|Schrannenplatz 6|91541||1dx|1dy|o
+Hotel & Restaurant Reichsküchenmeister - Das Herz von Rothenburg|h||45|Kirchplatz 8|91541||1df|1dp|o
+Jugendherberge Rothenburg ob der Tauber|ah||40|Mühlacker 1|91541||1bw|1dt|o
+Hotel Merian Rothenburg|h|3|32|Ansbacher Straße 42|91541||1cn|1he|o
+Glocke Weingut und Hotel|h|3|23|Plönlein 1|91541||1cg|1e3|o
+Burg-Hotel|h||15|Klostergasse 3|91541||1dd|1cr|o
+Hotel Schwarzer Adler|h||15|Klingengasse 12|91541||1dp|1d8|o
+Hotel am weißen Turm|h||15|Georgengasse 2|91541||1df|1dw|o
+Vito|h||15|Georgengasse 2|91541||1df|1dw|o
+Hotel-Gasthof Goldener Greifen|h||14|Obere Schmiedgasse 5|91541||1d3|1dw|o
+Gasthof Butz|h||12|Kapellenplatz 4|91541||1de|1dy|o
+Hotel zum Breiterle|h||12|Rödergasse 30|91541||1d5|1ey|o
+Hotel Gotisches Haus|h|4|11|Herrngasse 13|91541||1d3|1d9|o
+Boutiquehotel Goldene Rose|h||9|Spitalgasse 28|91541||1bz|1e3|o
+Herrnschlösschen|h||8|Herrngasse 20|91541||1d6|1d0|o
+Hotel Altfränkische Weinstube|h||6|Klosterhof 7|91541||1dn|1d3|o
+Hotel "Am Siebersturm"|h||5|Spitalgasse 6|91541||1c8|1e2|o
+Pension Freund|mh||3|Spitalgasse 39|||1bs|1e8|o
+Haus Karin|mh||1|Hans-Sachs-Straße 26|91541||1f2|1e5|o
+AKZENT Hotel Schranne - Rothenburg ob der Tauber|h|||Schrannenplatz 6|91541|||||1
+Bed and breakfast Fröhlich|mh|||Deutschherrngasse 3|91541||1do|1dh|o
+Bezold|h|||Vorm Würzburger Tor 11|91541||1e3|1fh||1
+Boutiquehotel Goldene Rose - Rothenburg o. d. Tauber|h|||Spitalgasse 28|91541|||||1
+Das farbenfrohe Haus|mh||||||1f2|1dy|o
+Don Gallo (Hotel Roter Hahn)|h|||Obere Schmiedgasse 21|91541||1cv|1dz|o
+Dorfmühle|mh||||||1g1|1a4|o
+Gasthaus Tauberstube|h|||15|91541||1fx|1au|o
+Gasthof Rödertor|h|||Ansbacher Straße 7|91541||1d0|1fj|o
+Gasthof Zum Ochsen|mh|||Galgengasse 26|91541||1dn|1ek|o
+Glocke Weingut und Hotel - Rothenburg ob der Tauber|h|||Plönlein 1|91541|||||1
+Glocke Weingut und Hotel - Rothenburg ob der Tauber|h|3||Plönlein 1|91541|||||1
+Goldenes Fass|h|3||Ansbacher Straße 39|91541||1cr|1h7|o
+Guckloch 38|mh|||Klingengasse 38|91541||1e0|1d2|o
+Gästehaus Eberlein|mh|||Winterbachstraße 4|91541||1cj|1h3|o
+Gästehaus Raidel|mh|||Wenggasse 3|91541||1cq|1e5|o
+Gästehaus Viktoria (Edelzimmer Rothenburg)|mh|||Klingengasse 8|91541||1dn|1d9|o
+Gästehaus am Heckenacker|mh|||Heckenackerstraße 31|91541||1fu|1e0|o
+Gästehaus am Plönlein|mh|||Kobolzeller Steige 10|91541||1cd|1dy|o
+Hotel - Gasthof Post|h|||Ansbacher Straße 27|91541||1cw|1gd|o
+Hotel Altes Brauhaus, Garni|h|||Wenggasse 24|91541||1cr|1ed||1
+Hotel Burggartenpalais|h|||Herrngasse 26|91541||1d7|1cu|o
+Hotel Eisenhut - Rothenburg o.d.T.|h|||Herrngasse 3-5/7|91541|||||1
+Hotel Gerberhaus|h|||Spitalgasse 25|91541||1bz|1e7|o
+Hotel Goldener Hirsch|h|||Untere Schmiedgasse 16|91541||1cm|1dx|o
+Hotel Hocher|h|||Galgengasse 39|91541||1dt|1eq|o
+Hotel Klingentor Garni|h|||Mergentheimer Straße 14|91541||1ej|1cv|o
+Hotel Rappen - Rothenburg ob der Tauber|h|||Vorm Würzburger Tor 10|91541|||||1
+Hotel Rappen Rothenburg ob der Tauber GmbH & Co. KG|h|||Vorm Würzburger Tor 10|91541|||||1
+Hotel Rappen Rothenburg ob der Tauber GmbH & Co. KG|h|||Vorm Würzburger Tor 10|91541|||||1
+Hotel Reichsküchenmeister - Rothenburg ob der Tauber|h|||Kirchplatz 8|91541|||||1
+Hotel Restaurant Café Uhl|h|||Plönlein 8|91541||1cd|1e1|o
+Hotel Restaurant Klosterstüble|h|||Heringsbronnengäßchen 5|91541||1d1|1cu|o
+Hotel Schwarzes Lamm - Rothenburg ob der Tauber|h|||Detwang 21|91541|||||1
+Hotel Sonne|h|||Hafengasse 11|91541||1d7|1e3|o
+Hotel Tilman Riemenschneider - Rothenburg ob der Tauber|h|||Georgengasse 11/13|91541|||||1
+Hotel und Restaurant Bayerischer Hof Rothenburg o.d.T.|h|||Ansbacher Straße 21|91541||1cx|1g4|o
+Hotel-Gasthof Alter Ritter|h|||Bensenstraße 1|91541||1c1|1g9|o
+Hotel-Gasthof Goldener Greifen - Rothenburg ob der Tauber|x|||Obere Schmiedgasse 5|91541|||||1
+Hotel-Gasthof Rödertor - Rothenburg ob der Tauber|h|||Ansbacher Str. 7|91541|||||1
+Hotel-Gasthof Schwarzes Lamm|h|||21|91541||1fw|1ao|o
+Kreuzerhof Hotel Garni|h|||Millergasse 4,6|91541||1ct|1em|o
+Lindörfer|mh|||16b|91541||1fw|1as|o
+Lotus|h|||Eckele 2|91541||1dk|1dp|o
+Mittermeiers Alter Ego|h|||Würzburger Straße 1|91541||1e5|1fi|o
+Oberberger|mh|||17|91541||1fy|1au|o
+Pension Becker|mh|||Rosengasse 23|91541||1dl|1ev|o
+Pension Birgit|mh|||Wenggasse 16|91541||1cp|1e8|o
+Pension Elke|mh|||Rödergasse 6|91541||1d4|1eh|o
+Pension Fuchsmühle|mh|||Taubertalweg 103|91541||1d4|1az|o
+Pension Gerlinger  (Gästehaus an der Weht)|mh||||||1dz|1e5|o
+Pension Herrnmühle|mh|||Taubertalweg 54|91541||1c8|1d1|o
+Pension Heß - Das Lädle|mh|||Spitalgasse 18|91541||1c4|1e2|o
+Pension Hofmann-Schmölzer|mh|||Rosengasse 21|91541||1di|1ex|o
+Pension Hofmann-Schmölzer - Rothenburg ob der Tauber|pe|||Rosengasse 21|91541|||||1
+Pension Markert|mh|||Johannitergasse 8b|91541||1d0|1gd|o
+Pension Pöschel|mh|||Wenggasse 22|91541||1cq|1ec|o
+Pension Schrenker|mh|||Taubertalweg 58|91541||1cd|1d2|o
+Prinzhotel Rothenburg|h|||Hofstatt 3|91541||1dd|1f3|o
+Restaurant Alter Keller|mh|||Alter Keller 8|91541||1d1|1e8|o
+Restaurant Ehmanns (Hotel Sonne)|h|||Hafengasse 11|91541||1d7|1e3|o
+Restaurant Goldenes Lamm|mh|||Markt 2|91541||1db|1dt|o
+Restaurant Landsknechtstübchen|mh|||Galgengasse 21|91541||1do|1eg|o
+Romantik Hotel Markusturm|h|||Rödergasse 1|91541||1d7|1ee||1
+Stadt Sterne|mh|||Alter Stadtgraben 31|91541||1d5|1ed|o
+TauberChalet|mh|||Taubertalweg 28b|91541||1aj|1ei|o
+Uhl|mh||||||1cb|zi|o
+Villa Mittermeier|h|||Vorm Würzburger Tor 9|91541||1e2|1ff|o
+Wildbad Rothenburg o.d.T.|h|||Taubertalweg 42|91541|||||1
+Wildbad Rothenburg odT|h|3||Taubertalweg 42|91541|||||1
+Zur Linde|h|||Vorm Würzburger Tor 12|91541||1e0|1fo|o
+Appartement touristique (nom non renseigné)|ap||||||1ck|1ej|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Spitalhof 6|91541||1bp|1dy|mo
+Camping Rothenburg Tauber-Idyll|cp|||Detwang 28|91541||||m|1
+Campingplatz Tauberromantik|cp|||Detwang 39|91541||1gg|1af|m|1
+Campingwiese Landhaus Rothenburg, Bettenfeld|x|||Bettenfeld 17|91541||||m|1
+Chalet (nom non renseigné)|ch|||Creglinger Straße 2|91541||1io|1ad|mo
+F 710. das ferienhaus|ch|||Judengasse 5|91541||1dq|1de|mo
+Ferienwohnung Muss|ap|||Klingengasse 21|91541||1dt|1d3|mo
+Ferienwohnung Rothenburg o.d.T.|ap|||Scharffstraße 4|91541||1eo|1i2|mo
+Ferienwohnung „Am Burgtor“|ap|||Herrngasse 38|91541||1d4|1cn|mo
+Ferienwohnung/Pension Herrnmühle - Rothenburg o. d. Tauber|x|||Taubertalweg 54|91541||||m|1
+Ferienwohnungen am Klingentor|ap|||Klingengasse 28b|91541||1dy|1d7|mo
+Gasthof Butz - Rothenburg ob der Tauber|x|||Kapellenplatz 4|91541||||m|1
+Gasthof Grüner Baum - Rothenburg ob der Tauber|x|||Bettenfeld 33|91541||||m|1
+Gasthof Zum Ochsen - Rothenburg ob der Tauber|x|||Galgengasse 26|91541||||m|1
+Gästehaus Liebler|ap|||Pfäffleinsgäßchen 10|91541||1cx|1dj|mo
+Gästehaus Liebler|ap|||Rödergasse 15|91541||1d8|1ep|mo
+Gästehaus Prien|ap|||Klingenschütt 6|91541||1e0|1dc|mo
+Gästehaus am Heckenacker - Rothenburg ob der Tauber|x|||Heckenackerstr. 31|91541||||m|1
+HERRNMÜHLE - Pension & Ferienwohnungen|ap|||Taubertalweg 54|91541||||m|1
+Landhaus Rothenburg - Rothenburg ob der Tauber - Bettenfeld|x|||Bettenfeld 17|91541||||m|1
+Stellplatz am Luftsprung Rothenburg o. d. Tauber|x|||Am Luftsprung 7|91541||||m|1

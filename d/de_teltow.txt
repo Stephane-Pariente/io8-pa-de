@@ -1,0 +1,7 @@
+@de_teltow|52.2|13.1|de|Teltow
+Grimm's Berlin-Potsdam|h||85|Gonfrevillestraße 2|14513||1if|1ar|o
+Diana|h||||||1k5|188|o
+Ginn Hotels|h|||Warthestraße 20|14513||1k5|12w|o
+Hammers Landhotel|h|||Genshagener Straße 1|14513||1cf|197|o
+Hoteltow|h|||Potsdamer Straße 53|14513||1k1|188|o
+Pension Teltow|mh|||Potsdamer Straße 5|14513||1ie|13h|o

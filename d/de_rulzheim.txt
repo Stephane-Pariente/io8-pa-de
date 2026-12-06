@@ -1,0 +1,4 @@
+@de_rulzheim|49.0|8.1|de|Rülzheim
+Gästehaus Mendel|mh|||Max-Planck-Straße 2|76761||163|1ix|o
+Hotel Apart|h|||Keplerstraße 1|76761||15u|1io|o
+Hotelpension Eulenburg|h|||Mittlere Ortsstraße 68|76761||17m|1hk|o

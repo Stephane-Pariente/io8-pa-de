@@ -1,0 +1,4 @@
+@de_kreuztal|50.8|7.8|de|Kreuztal
+Landgasthof Merje|mh||19|Kredenbacher Straße 18|57223||19b|1uf|o
+Hotel-Restaurant Keller|h|||Siegener Straße 33|57223||17c|1i3|o
+Zum Anker|h|||Hagener Straße 290|57223||1hp|17k|o

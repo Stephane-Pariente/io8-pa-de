@@ -1,0 +1,5 @@
+@de_munchweileranderalsenz|49.4|7.7|de|Münchweiler an der Alsenz
+Haus Pfahler|h||||||162|16v|o
+Klostermühle|h|3||Mühlstraße 19|67728||158|1ez|o
+Zum Hirsch|mh|||Hauptstraße 8|67728||15p|1fi|o
+Ferienwohnung Heinzental|ap||||||z1|1kp|mo

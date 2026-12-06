@@ -1,0 +1,5 @@
+@de_harsewinkel|51.8|8.1|de|Harsewinkel
+Amadis|h|||Münsterstraße 2|33428||18v|yx|o
+Haus Bergmann|h|||Gütersloher Straße 31|33428||186|10x|o
+Poppenborg|h|||Brockhäger Straße 9|33428||199|zb|o
+Poppenborgs Stübchen|h|||Brockhäger Straße 9|33428||19a|zd|o

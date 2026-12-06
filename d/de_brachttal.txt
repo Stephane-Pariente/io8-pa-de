@@ -1,0 +1,6 @@
+@de_brachttal|50.1|9.1|de|Brachttal
+Hotel Zum Bäcker|h||||||1nz|1sp|o
+Pension Zur Linde|mh|||Mittelstraße 30|63636||1nh|1fq|o
+Ferienwohnung Spritzenhaus|ap|||Spielberger Straße 1|63636||1pw|17x|mo
+Ferienwohnungen Sandkaute & Altes Sandwerk|ap|||Sandwerkstraße 29|63636||1qi|1j8|mo
+Sauna-Scheune|ch||||||1ji|1je|mo

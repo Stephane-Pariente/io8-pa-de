@@ -1,0 +1,4 @@
+@de_heidenrod|50.0|7.8|de|Heidenrod
+Gasthaus "Klauser Mühle"|mh||11|Dorfstraße 20|65321||1jc|10u|o
+Waldblick|mh||4|Berndrother Straße 7|65321||1nr|1h5|o
+Ride In|mo|||Lindenallee 1a|65321||yk|15e|o

@@ -1,0 +1,5 @@
+@de_segnitz|49.5|10.0|de|Segnitz
+Gernet|mh||2||||1bl|13w|o
+Gasthof Zum Goldenen Anker|h|||Mainstraße 8|97340||1bg|13v|o
+Hotel Zum Schiff|mh|||Hans-Kesenbrod-Straße 10|97340||1bi|13n|o
+Scheune Segnitz|ap|||Kirchstraße 5a|97340||1bw|13q|mo

@@ -1,0 +1,3 @@
+@de_zeitlofs|50.1|9.5|de|Zeitlofs
+Fränkischer Hof|mh||3||||18m|1bs|o
+SchlossRoßbach|ap|||Rhönstraße 34|97799||139|1go|mo

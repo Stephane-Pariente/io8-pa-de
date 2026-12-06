@@ -1,0 +1,23 @@
+@de_lennestadt|50.9|7.8|de|Lennestadt
+Bauernhofpension Wiebelhaus-Mester|mh||||||22o|27g|o
+Gasthaus Pension Mester|mh|||Hunold-Rump-Straße 87|57368||24q|2hp|o
+Haus Rameil|h|||Winterberger Straße 49|57368||1ok|2u0|o
+Hotel Bilstein|h|||Freiheit 40|57368||1i1|1p0|o
+Hotel Haus Hilmeke|h||||||1qs|2zt|o
+Hotel Rameil - Flurschütz|h|||Auf der Jenseite 11|57368||1o4|2u3|o
+Hotel Schweinsberg|h||||||1n8|2eu|o
+Hotel zum Teifenhagen|h|||Tiefenhagen 10|57368||1o4|1pu|o
+Jugendherberge Bilstein, Burg|ah|||Von-Gevore-Weg 10|57368||1ig|1oo|o
+Landhaus im Grund|h|||Zum Grund 23|57368||1n2|2cl|o
+Landhotel Laarmann|h|||Westfälische Straße 52|57368||1gq|1iw|o
+Pension Allebrodt|mh|||Werth 9|57368||1hv|1ow|o
+Pension Gastreich|mh|||Winterberger Straße 40|57368||1og|2u4|o
+Pension Kuhlmann|mh|||Sonnenweg 3|57368||1og|2na|o
+SILONCE Hotel Bilstein|h|||Freiheit 24|57368||1id|1pn|o
+Voss|h|||Winterberger Straße 36|57368||1oe|2to|o
+Auf'm Hühnerstall|ap||||||1ve|20u|mo
+Auf'm Kornboden|ap||||||1vg|20s|mo
+Bauernhofpension & Ferienwohnungen Pohl|ap|||Kählingstraße 15|57368||1nr|36s|mo
+Bauwagen unter'm Birnbaum|ap||||||1va|20f|mo
+Maison d'hôtes (nom non renseigné)|mh|||Schützenstraße 17|57368||209|28k|mo
+Naturfreundehaus Burbecke|ch||||||1xm|2f9|mo

@@ -1,0 +1,15 @@
+@de_alar|50.4|8.3|de|Aßlar
+Hotel Asslar|h|||Geisenhöll 16|35614||1i3|165|o
+Hotel-Pension Arnau|h|||Bei der Arnau 10|35614||1gk|wk|o
+Pension Klaus Pötz|mh|||Falltorstraße 1B|35614||1eb|19z|o
+Zum Schützenhof|mh|||Schützenstraße 1|35614||1qh|15g|o
+ADAPT Apartments Mittelhessen GmbH|ap|||Hermannsteiner Straße 100|35614||1f9|1cr|mo
+Appartement touristique (nom non renseigné)|ap|||Friedrich-Wilhelm-Straße 5|35614||1gg|19c|mo
+Dat rode Huus|ap|||Nordring 40|35614||1l4|xt|mo
+Ferienhaus Asslar|ch|||Freiherr-vom-Stein-Straße 20|35614||1i9|18j|mo
+Ferienwohnung "Captains Koje"|ap|||Kantstraße 34|35614||1id|18x|mo
+Ferienwohnung "Renate" am Brombachsee|ap|||Loherstraße 11|35614||1gm|1dx|mo
+Ferienwohnung Ebeling|ap|||Lessingstraße 18|35614||1gz|1bm|mo
+Ferienwohnung Monteurzimmer Wetzlar|ap|||Nordring 22|35614||1kq|yj|mo
+Ferienwohnung Wetzlar Lahn Hessen|ap|||Rosenweg 2A|35614||1ik|xa|mo
+Monteurzimmer / Appartement Werdorf|ap|||Pfarrstraße 1|35614||1jk|wl|mo

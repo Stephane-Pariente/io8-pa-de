@@ -1,0 +1,4 @@
+@de_sinzingsaxberg|48.8|11.8|de|Sinzing/Saxberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Fänderl|h||||||19o|1l3|o
+Naturcamping - Camping mit Aussicht|cp|||Zum Kirchholz 7|93161||1al|198|m|1

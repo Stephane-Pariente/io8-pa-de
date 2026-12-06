@@ -1,0 +1,9 @@
+@de_penzberg|47.6|11.2|de|Penzberg
+K33 Hotel & Lodge|h||18|Karlstraße 33|82337||165|1cw|o
+Bartlbauer Hof|h|||Rain 1|82377||138|1nx|o
+Höllfeichtlhof|mh||||||1la|1dg|o
+Landhotel Hoisl-Bräu|h|||Promberg 1|82377||1h8|1g5|o
+Otthof|mh||||||1l1|1cy|o
+Stadthotel Berggeist|h|||Bahnhofstraße 47|82377||173|1de|o
+Ferienwohnung Auer|ap||||||19t|1gb|mo
+Ferienwohnung Buchner|ap||||||19l|1g9|mo

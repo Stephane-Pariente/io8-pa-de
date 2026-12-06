@@ -1,0 +1,5 @@
+@de_bansin|53.8|14.0|de|Bansin
+Pension Heimchen|mh||||||1az|12y|o
+Aquamarina|ap|||Seestraße 14a|||1b4|132|mo
+Villa Anorma|ap|||Seestraße 14|17429||1b6|138|mo
+Villa Ute|ap|||Seestraße 70|||1b7|131|mo

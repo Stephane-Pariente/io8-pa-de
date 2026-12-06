@@ -1,0 +1,13 @@
+@de_sierksdorf|53.9|10.6|de|Sierksdorf
+Apparthotel Seehof|h|||Gartenweg 30|23730||19v|1bd|o
+Gästehaus & Pension Sierksdorf|mh|||Bergweg 6|23730||199|19u|o
+Hof Sierksdorf|h|||Am Strande 32|23730||182|17r|o
+Nautic Strandhotel|h|||Professor-Haas-Straße 21|23730||19z|19i|o
+Pohnsdorfer Mühle|mh|||Pohnsdorfer Straße 11|23730||1g6|1de|o
+Appartement touristique (nom non renseigné)|ap||||||1ck|1f9|mo
+Chalet (nom non renseigné)|ch||||||1co|1fd|mo
+Chalet (nom non renseigné)|ch||||||1c9|1fl|mo
+Haus Bergfried|ch|||Bergfried 3|23730||19w|18z|mo
+Panoramic Appartments|ch||||||1bo|1cd|mo
+Schäferkate|ch|||Vogelsang 28|23730||1b3|1c9|mo
+Strandpark Sierksdorf H047|ch||||||1ce|1fk|mo

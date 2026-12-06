@@ -1,0 +1,6 @@
+@de_elmenhorstlichtenhagen|54.0|11.9|de|Elmenhorst/Lichtenhagen
+Pension Elmenhorst|h||||||17t|t7|o
+Pension Kerstin|h|||Hauptstraße 118|18107||17i|z3|o
+Pension Küstenbrise|mh||||||16x|vs|o
+FeWo an der Küste|ap|||Hauptstraße 119|18107||17j|z7|mo
+Maison d'hôtes (nom non renseigné)|mh|||Hauptstraße 118|18107||17i|z4|mo

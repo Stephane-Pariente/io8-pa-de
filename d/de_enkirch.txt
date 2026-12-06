@@ -1,0 +1,35 @@
+@de_enkirch|49.8|7.0|de|Enkirch
+Hotel Neumühle|h||50|Großbachtal 29|56850||1ex|142|o
+Hotel Loosen|h||40|Bahnhofstraße 6|56850||1fb|y6|o
+Landgasthof Zur Sonne|mh||18|Sonnenstraße 1|56850||1ej|yv|o
+Hotel Dampfmühle|h|3|15|Am Steffensberg 80|56850||1eu|11n|o
+Weinhaus Sponheimer Hof|h||14|Sponheimer Straße 19-23|56850||1ev|102|o
+Zum Weinstock|mh||6|Weingasse 5|56850||1f1|yl|o
+Gertrud Mohr|mh||4|Backhausstraße 10|56850||1ev|zj|o
+Gästehaus Alte Weinstube|mh||4|Backhausstraße 4|56850||1ew|zl|o
+Gästehaus Römer|mh||4|Zum Herrenberg 61|56850||1e3|z7|o
+Gästehaus Ute|mh||4|Am Steffensberg 66|56850||1f5|10k|o
+Kurt Haußmann|mh||4|Bahnhofstraße 4|56850||1fa|y6|o
+Weingut Gerd Kettermann|mh||4|Am Steffensberg 43|56850||1fb|zy|o
+Weingut Gästehaus Tempelhof|mh||4|Tempelstraße 5|56850||1ed|yo|o
+Weingut Immich-Herberts|mh||4|Königstraße 14a|56850||1eg|zb|o
+Weingut Stiftshof|mh|3|4|Am Wallgraben 22|56850||1ee|zg|o
+Weingut Spier|mh||2|Am Steffensberg 71|56850||1ew|121|o
+Haus der Haasen|mh|3||Am Steffensberg 13|56850||1fa|yj|o
+Weingut Sauer-Kettermann|mh|||Berliner Straße 11|56850||1h0|x2|o
+Weingut Wagner-Abrath;Zum Rebstock|mh|||Am Steffensberg 25|56850||1fb|z3|o
+Zum Weinkrug|mh||||||1ep|zn|o
+Ferienweingut Conrad|ap||1|Am Steffensberg 12|56850||1f9|yr|mo
+Apartment Lollo|ap|||Zum Herrenberg 38|56850||1eo|ym|mo
+Appartement touristique (nom non renseigné)|ap|||Backhausstraße 7|56850||1ew|zo|mo
+Appartments Stiftshof|ap|||Hostertweg 11|56850||1ec|zi|mo
+Backhaus Obczernitzki|ap|||Zum Herrenberg 52|56850||1ei|yr|mo
+Chalet (nom non renseigné)|ch|||Bahnhofstraße 32|56850||1g6|xd|mo
+Die Werkstatt|ch|||Zum Herrenberg 36|56850||1eo|yk|mo
+Ferienhaus Atelier|ch|||Im Alten Tal 5|56850||1f4|yf|mo
+Ferienweingut Rebenhof|ap|||Berliner Straße 5|56850||1gn|x4|mo
+Ferienwohnung Fröhlich|ch|||Im Alten Tal 7|56850||1f5|yi|mo
+Ferienwohnungen Bucher|ap|||Reuschelweg 13|56850||1ea|zv|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bahnhofstraße 13|56850||1fb|y0|mo
+Wein- und Gästehaus Renate und Werner Hill|ap|||Priesterstraße 4|56850||1ez|z5|mo
+Weingut & Sekthaus Immich-Anker|ap|||Am Steffensberg 19|56850||1fc|ys|mo

@@ -1,0 +1,17 @@
+@de_oberreute|47.4|9.8|de|Oberreute
+JMS Holiday Allgäu|h|||Hochgratstraße 314|88179||173|175|o
+Krone|h|||Hauptstraße 40|88179||195|13i|o
+Landhaus Ayurvedicus|h||||||19x|11k|o
+Chalet (nom non renseigné)|ch|||1|88179||134|175|mo
+Ferienhof Wanderstüble|ap||||||1aj|1cw|mo
+Ferienwohnungen Sonnhalde|ap|||Sonnhalde 8|88179||18w|13r|mo
+Gästehaus Behmann|ap||||||1br|16i|mo
+Gästehaus Brestrich|ap|||Hirschbergstraße 5|88179||18p|13m|mo
+Gästehaus Einkehr|ap||||||1cq|14h|mo
+Hof Bergsicht|ap|||Staufner Straße 5|88179||19t|149|mo
+Hôtel (nom non renseigné)|h||||||174|16m|mo
+Im Röckle|ap||||||15k|179|mo
+Landgut Ihlingshof - Reiterhof|ap||||||1cv|16x|mo
+Landhaus Edith|ch||||||16e|11r|mo
+Landhaus Mugrauer|ch||||||16x|16o|mo
+Malteser Gästehaus|ap||||||1aa|17v|mo

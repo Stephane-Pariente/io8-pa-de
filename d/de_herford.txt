@@ -1,0 +1,30 @@
+@de_herford|52.0|8.5|de|Herford
+Aappartel|h|||Mindener Straße 1|32049||ww|1da|o
+Apart GO 25|h||||||y7|1ao|o
+Gästehaus Janzen|h|||Löhner Straße 157|32049||171|1e6|o
+Hotel Hansa|h||||||vu|1c6|o
+Hotel Pfenningskrug|h|||Engerstraße 82|32051||xr|15l|o
+Hotel Vivendi|h|||Paracelsusstraße 14|32049||yi|1ll|o
+Hotel Waldesrand Herford|h|||Zum Forst 4|32049||yk|1pb|o
+Hotel zur Fürstabtei|h|||Elisabethstraße 9|32052||vy|1be|o
+IntercityHotel Herford|h|||Luisenstraße 6|32052||xs|1ae|o
+Münchner Hof|h|||Berliner Straße 29|32052||wp|1cx|o
+Porto Lagos|h|||Ortsieker Weg 8|32049||yx|1fw|o
+Robrooks|h||||||11e|18n|o
+Ferienwohnung Heckermann|ap||||||wk|1eh|mo
+Ferienwohnung Hof Große-Wortmann|ap||||||15y|1q0|mo
+Ferienwohnung Neige|ap||||||z7|1fs|mo
+Ferienwohnung Pierenkemper|ap||||||u6|1bl|mo
+Ferienwohnung Pietzko|ap||||||v9|t7|mo
+Ferienwohnung Schalt|ap||||||v9|t6|mo
+Ferienwohnung Spilker|ap||||||y1|148|mo
+Ferienwohnung Söchtig|ap||||||uf|1db|mo
+Ferienwohnung Wittekind|ap||||||z6|1fc|mo
+Ferienwohnung Wollnin|ap||||||y0|1et|mo
+Gästeappartement Lerchenstraße|ch||||||102|1jd|mo
+Gästewohnung Dieselstraße 17|ch||||||x1|13n|mo
+Gästewohnung Dieselstraße 19|ch||||||x2|13m|mo
+Gästewohnung Hermannstraße|ch||||||uh|1c7|mo
+Gästewohnungen Alter Postweg|ch||||||10l|1ia|mo
+Gästewohnungen Nachtigalstraße|ch||||||11k|1fc|mo
+Haus Christel|ch||||||zr|zk|mo

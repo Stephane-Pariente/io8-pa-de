@@ -1,0 +1,61 @@
+@de_gorlitz|50.9|14.8|de|Görlitz
+Via Regia|h|4|40|Jauernicker Straße 15/16|02826||1w3|1c8|o
+Gästehaus Lisakowski|mh||27|Landeskronstraße 23|02826||1xp|1bl|o
+Obermühle|h||13|An der Obermühle 5|02826||1vs|1hy|o
+Pension Gründer|mh||6|Rotdornweg 5|02827||1vt|y3|o
+Pension zur Wartburg|mh||5||||1yi|1hz|o
+Pension Wielsch|mh||3|Büttnerstraße 6|02826||1ze|1gj|o
+Alex|mh||||||1sl|12w|o
+Alt Görlitz|h|||Konsulstraße 4|02826||1xo|1g6|o
+Am Alten Waschhaus|mh|||Große Wallstraße 5|02826||20a|1h5|o
+Brauhaus Obermühle|ah|||An der Obermühle 5|02826||1vr|1hx|o
+DJH Jugendherberge Görlitz "Altstadt"|ah|||Peterstraße 15|02826||1zf|1hc|o
+Dein Gutshof|h|||Neißetalstraße 53|02828||2cr|1k3|o
+Dreibeiniger Hund|h|||Büttnerstraße 13|02826||1zj|1gm|o
+Emmerich Hotel|h|||Untermarkt 1|02826||1z6|1h7|o
+GR Hotel|h|||Gottlieb-Daimler-Straße 10|02828||272|18o|o
+Goldene Feder|mh|||Handwerk 12|02826||1z4|1hr|o
+Goldener Engel|mh|||Hugo-Keller-Straße 1|02826||1zh|1gf|o
+Gut am See|h||||||1b1|14z|o
+Herberge Peregrinus|mh|||Langenstraße 37|02826||1z8|1g2|o
+Herberge zum 6.ten Gebot|mh||||||1zg|1gz|o
+Hotel Am Goldenen Strauss|h|||Struvestraße 1|02826||1ya|1g8|o
+Hotel Bon Apart|h|||Elisabethstraße 41|02826||1yf|1gc|o
+Hotel Börse|h|||Untermarkt 16|02826||1za|1h0|o
+Hotel Europa|h|3||Berliner Straße 2|02826||1xv|1fe|o
+Hotel Frenzelhof|h|||Untermarkt 5|02826||1z5|1h0|o
+Hotel Italia|h|3||Brüderstraße 2|02826||1z3|1gk|o
+Hotel Meridian|h|||Bismarckstraße 21|02826||1xz|1go|o
+Hotel Schellergrund|h|||Martin-Opitz-Straße 2|02826||1ub|1fm|o
+Hotel Silesia|h|4||Biesnitzer Straße 11|02826||1vn|1cj|o
+Jugendherberge Görlitz-Altstadt|ah||||||1zf|1h7|o
+Kreissl|mh||||||1ym|1ew|o
+Loensches Gut|mh|||Kastanienallee 23|02827||1ry|18h|o
+Menzels Pension Drehscheibe|mh|||Landeskronstraße 26|02826||1xu|1bh|o
+Neundorfer Hof|mh|||Rothenburger Landstraße 237|02828||2ez|1k1|o
+Parkhotel|h|||Bolko-von-Hochberg-Straße 2|02826||1y5|1j0|o
+Paul Otto|h|||Nikolaistraße 5|02826||1zp|1gv|o
+Pension Alte Molkerei|mh|||Emmerichstraße 55|02826||1wk|1gb|o
+Pension Hartmann|mh|||Alte Nieskyer Straße 6|02828||210|1bu|o
+Pension Hoffmann Zum letzten Sechser|mh|||Alte Nieskyer Straße 3|02828||20w|1bv|o
+Pension Kästner|mh|||Weberstraße 21|02826||1z4|1h8|o
+Pension Zaremba|mh|||Büttnerstraße 8|02826||1zg|1gk|o
+Picobello|mh|||Hotherstraße 18|02826||1zs|1hp|o
+Schwibbogen|h|||Obermarkt 34|02826||1yz|1gj|o
+Tuchmacher- Schneider Stube|h|||Peterstraße 8|02826||1zn|1h6|o
+Villa Ephraim|ah|||Goethestraße 17|02826||1u7|1ex|o
+Villa Vita|mh|||Mühlweg 19a|02826||1xc|1h9|o
+Zum Antonschen Haus|mh|||Langenstraße 43|02826||1z9|1gf|o
+Zum Grünen Tor|mh||||||1xa|1er|o
+Zum Hothertor|h|||Große Wallstraße 1|02826||208|1hc|o
+Zum Klötzelmönch|h|3||Fleischerstraße 3|02826||1z7|1gc|o
+Ferienwohnung Alte Seilerei|ap||5||||1ys|1f4|mo
+Alte Brennerei|ch|||Kirchplatz 17|02827||1as|14j|mo
+Appartement touristique (nom non renseigné)|ap|||Grüner Graben 6|02826||1z7|1f9|mo
+Görlitzer Ferienhaus|ch|||Rothenburger Landstraße 345|02828||2hm|1kg|mo
+Hôtel (nom non renseigné)|h||||||1ck|182|mo
+Kretscham Tauchritz|ch|||Kirchplatz 20|02827||1ap|14d|mo
+Maison d'hôtes (nom non renseigné)|mh|||Hospitalstraße 31|02826||1xo|1ej|mo
+VIA’s - Appartements am Postplatz|ap|||Konsulstraße 1|02826||1xs|1g6|mo
+VIlla Larix|ch||||||1ih|1d0|mo
+Villa Ilex|ch||||||1ii|1d0|mo

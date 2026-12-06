@@ -1,0 +1,50 @@
+@de_wuppertal|51.0|6.9|de|Wuppertal
+Spark by Hilton Wuppertal City Centre|h||172|Döppersberg 50|42103||1z2|1xz|o
+Vienna House Easy Wuppertal|h|4|130|Auf dem Johannisberg 1|42103||1yf|1v4|o
+B&B Hotel|h||100|Am Wunderbau 11|42103||1zf|206|o
+Ibis Budget Wuppertal Oberbarmen|h||77|Gabelsbergerstraße 1|42279||2c0|2pm|o
+Arcade|h|3|40||||1z9|1w7|o
+DJH Jugendherberge Wuppertal|ah||26|Obere Lichtenplatzer Straße 70|42287||213|2bb|o
+Haus Sondermann|h||11||||2cd|1pi|o
+Aal-Kate|h||||||2en|2oz|o
+Appartementhaus Sudberg|h|||Teschensudberger Straße 3|42349||1e6|1ua|o
+B&B Wuppertal City|h|||Hofaue 4|42103||1za|1z9|o
+Bildungsstätte Begegnung BIB|mh|||Zur Kaisereiche 25|42349||1qv|1pu|o
+Central-Hotel|h|||Poststraße 4|42103||1zo|1wp|o
+Cvjm|ah|||Walbrecken 7|42399||1re|312|o
+Dorfschenke|h|||Alte Dorfstraße 68|42327||1ua|1ih|o
+Fachwerk Hotel|h|||Mühlenweg 39|42275||243|2bv|o
+Haus Kemna|h||||||1yw|2t3|o
+Haus Wünsche|h||||||24f|2y5|o
+Haven Hotels|h|||Fischertal 21|42287||22l|2av|o
+Holiday Inn Express|h|||Wall 39|42103||1z3|1wk|o
+Hotel Amical|h|||Rauental 24-28|||23t|2j2|o
+Hotel Astor|h|||Schloßbleiche 4|42103||1z5|1wz|o
+Hotel Hanseatic|h|||Friedrich-Ebert-Straße 116a|42117||1y6|1s8|o
+Hotel Horather Schanze|h||||||2am|22i|o
+Hotel Neuenhof|h|||Schwelmer Straße 246-248|42389||25e|2vg|o
+Hotel zur Post|h|||Hauptstraße 51a|42349||1lm|1sp|o
+Imperial|h|||Heckinghauser Straße 10|42289||232|2cu|o
+Internationales Ev. Tagungszentrum Wuppertal GmbH "Auf dem heiligen Berg"|mh||||||21o|236|o
+Langerfelder Hof|h||||||20d|2kw|o
+Leimberghof|ah|||Schönefelder Weg 55|42111||27t|1k4|o
+McDreams Hotel Wuppertal-City|h|||Friedrich-Ebert-Straße 131c|42117||1xl|1rm|o
+Neue Welt|h|||Neue Welt 1|42279||28s|2mq|o
+Park Villa|h||||||1ub|2b4|o
+Pension Hoffmann|mh||||||201|235|o
+Postboutique Hotel Wuppertal|h|3||Platz am Kolk 3|42103||1zp|1x3|o
+Premier Inn|h|||Neumarktstraße 48|42103||1zh|1v6|o
+Residenz Hotel Wuppertal|h|||Wittensteinstraße 223|42283||21i|279|o
+Rubin|h|||Paradestraße 59|42107||20j|1x2|o
+Scarpati|h|||Scheffelstraße 41|42327||1ue|1fd|o
+Schliepershäuschen|h|||Düsseldorfer Straße 115|42115||1z3|1ha|o
+Schwaferts|h|||Sonnborner Straße 63|42327||1u6|1j8|o
+Silivio Gesell Tagungsstätte|mh|||Schanzenweg 86|42111||2ao|1lp|o
+Waldhotel Eskeshof|h|||Krummacherstraße 251|42115||20j|1l8|o
+Westfalenkrug|h|||56|42279||2en|2ot|o
+Zur Rutenbeck|h|||Sonnborner Straße 128|42327||1u7|1j1|o
+also-Hotel an der Hardt|h|||Gronaustraße 31|42285||21k|243|o
+home2be-apartments|h|||Rauental 26|42289||23t|2j2|o
+Appartements am Kleeblatt|ap|||Kleeblatt 2a|42119||1y7|1w5|mo
+Kinderheim Luise Winnacker|ch|||Rutenbecker Weg 159|42329||1rn|1ks|mo
+Naturfreundehaus Am Hülsberg|ch|||Greuel 27|42349||1ig|1qo|mo

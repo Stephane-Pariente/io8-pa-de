@@ -1,0 +1,8 @@
+@de_schonwaldeglien|52.4|12.9|de|Schönwalde-Glien
+Hotel Diana|h||12|Berliner Allee 16|14621||1jg|1uz|o
+Pension zur Kastanie|mh||5||||1ul|1h9|o
+Schlossgut Schönwalde|h||||||1pj|1qu|o
+Zimmervermietung Brigitte und Peter Müller|mh|||Schulwinkel 5|14621||1ux|1gp|o
+Zimmervermietung Herms|mh|||Bötzower Straße 40b|14621||1ph|1tn|o
+Maison d'hôtes (nom non renseigné)|mh||||||1tp|13z|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1uc|147|mo

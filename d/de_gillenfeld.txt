@@ -1,0 +1,9 @@
+@de_gillenfeld|50.0|6.7|de|Gillenfeld
+Apartment Romantika|mh|||Ginsterweg 4|54552||128|1cd|o
+Landhotel Gillenfelder Hof|h|||Am Markt 1|54558||ze|1l2|o
+Schetzenhaus|mh||||||zp|1kb|o
+Chalet (nom non renseigné)|ch||4|Hinterm Pulvermaar 21|54558||11q|1ro|mo
+Appartement touristique (nom non renseigné)|ap||||||xv|1k4|mo
+Ferienanlage Villa Maare|ap|4||In der Lunn 16|54558||xx|1k4|mo
+Ferienhaus Pulvermaar|ch|||Hinterm Pulvermaar 10|54558||11l|1rh|mo
+Strohballenferienhaus|ch|||Hinterm Pulvermaar 18|54558||11n|1rr|mo

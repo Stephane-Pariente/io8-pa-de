@@ -1,0 +1,7 @@
+@de_waakirchen|47.6|11.5|de|Waakirchen
+Hotel Margarethenhof|h||32|Gut Steinberg 1-3|83666||15i|1he|o
+Altwirt|mh||||||1kq|13f|o
+Christlwirt|mh|||Schaftlacher Straße 7|83666||1bu|1ch|o
+Neuwirt|mh||||||1l9|13w|o
+San Martino|mh|||Schaftlacher Straße 9|83666||1bw|1ch|o
+Zum Höher|mh||||||1by|19u|o

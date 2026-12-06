@@ -1,0 +1,27 @@
+@de_ratingen|51.1|6.7|de|Ratingen
+Leonardo Hotel Düsseldorf Airport - Ratingen|h|4|199|Broichhofstraße 3|40880||1hd|th|o
+Hotel Inn Ratingen - City|h|4|134|Calor-Emag-Straße 7|40878||1iy|187|o
+DJH Jugendherberge Ratingen|ah||46|Götschenbeck 8|40882||1n3|13e|o
+Hotel Haus Kronenthal|h|3|30||||1ho|1dy|o
+Astoria|h|3|27|Mülheimer Straße 72|40878||1kc|178|o
+Hotel zum Barbarossa|h||18|Poststraße 68|40878||1ic|18b|o
+B&B Düsseldorf-Lintorf|h|||Lintorfer Weg 69|40885||1yl|173|o
+B&B Hotel Düsseldorf-Ratingen|h|||Lintorfer Weg 79|40885||1y8|177|o
+Bergischer Hof|h|||Hochstraße 1|40878||1j8|16s|o
+Best Western Hotel Breitbach|h|||Stadionring 1|40878||1hx|13k|o
+Centralhotel|h||||||1gd|10p|o
+ESSGOLD Hotel|h|||Dorfstraße 33|40882||1j6|1p3|o
+Europäischer Hof|h|||Mülheimer Straße 13|40878||1jc|16o|o
+Four Points Flex Rat. DUS Airport|h|||Am Schimmersfeld 9|40880||1k5|10j|o
+Friends Hotel Ratingen|h||||||1h9|tv|o
+Hotel Am Düsseldorfer Platz|h||||||1i8|157|o
+Hotel JustStay|h||||||1io|175|o
+Hotel Jägerhof|mh|||Jägerhofstraße 1|40880||1n6|xh|o
+Lili Living|h||||||1ss|zk|o
+Mercure Ratingen|h||||||1xn|19q|o
+Ramada by Wyndham Duesseldorf Ratingen|h|||Am Sondert 2|40885||1u7|1bc|o
+Serways Hotel Hösel Ost|h|||Allscheidt 13|40883||1qo|1hh|o
+Tibet HOTEL am Airport|h|||Christinenstraße 22|40880||1ko|zn|o
+am Hallenbad|h||||||1sm|129|o
+relexa hotel Airport Düsseldorf-Ratingen|h|||Berliner Straße 95-97|40880||1hl|ux|o
+Hôtel (nom non renseigné)|h|||Am Schimmersfeld 9|40880||1k4|10k|mo

@@ -1,0 +1,19 @@
+@de_osterodeamharz|51.6|10.0|de|Osterode am Harz
+Hotel Sauerbrey|h|4|31|Friedrich-Ebert-Straße 129|37520||16t|29a|o
+Hotel Harzer Hof|h||26|Bahnhofstraße 26|37520||104|1vy|o
+Hotel-Pension Garni Börgener|h|3|20|Hoelemannpromenade 10a|37520||z7|1zf|o
+Dernedde|mh||16|Lasfelder Straße 93|37520||14u|1pw|o
+Biker-Pension BH29|mh|||Lange Wiese 27-29|37520||189|30f|o
+Cafe & Pension Sonneneck|mh|||Untere Herrentalstraße 1|37520||16q|2zo|o
+Gasthaus Petershütte|mh|||Am Groschenbrink 8|37520||12f|1ra|o
+Gästehaus Bündge|mh|||Lange Wiese 15|37520||18j|30e|o
+HarzHold|h|||Friedrich-Ebert-Straße 40-43|37520||180|2d5|o
+Haus der Jugend|ah|||Scheerenberger Straße 34|37520||zc|216|o
+Hotel/Restaurant Tiroler Stuben|mh|||Scheerenberger Straße 45|37520||zj|224|o
+Landhaus Meyer|h|3||Sösetalstraße 23|37520||16f|2wy|o
+Schwarzer Bär|h|||Förster Straße 98|||131|1e8|o
+Zum Röddenberg|h|3||Steiler Ackerweg 6|37520||10o|1vt|o
+Ferienhof Renziehausen|ch||||||zh|1pb|mo
+Kaufel|ap|||Aegidienstraße 28|37520||zn|1xv|mo
+Lindnerhof|ap|||Hüttenbrink 1|37520||157|28u|mo
+Osterode am Harz|ch|||Im Himmelreich 41|37520||11w|1y8|mo

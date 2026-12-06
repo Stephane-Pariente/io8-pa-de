@@ -1,0 +1,13 @@
+@de_neukirchenbhlblut|47.2|10.1|de|Neukirchen b. Hl. Blut
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Berghaus Schönblick|pe|||Hohenbogen 1|93453||1eg|132||1
+Ferienhotel Hohenbogen|h|||Hohenbogenstraße 49|93453||fuf|m4h|o
+Klosterhof|h|||Marktstraße 49|93453||fx6|m4q|o
+Rank Roswitha|mh||||||fv7|mlq|o
+Schmidhanslhof|mh|||Böhmerwaldstraße 3|93453||ftz|mpy|o
+Sport- & Wellnesshotel Waldschlößl|h|||Waldschlößlstraße 12|93453||fn7|m55|o
+Altmann"s Ferienwohnungen|ap|||Kühberg 1|93453||||m|1
+Ferienhof J. Wurm|ap|||9|93453||fx6|mr6|mo
+Ferienwohnung Drexler|ap|||Unterkaltenhofstraße 28|93453||fow|mah|mo
+Iglhaut Elfriede|ap|||Tanneneckstraße 36|93453||||m|1
+Klöpflhof|ap|||Vorderbuchberg 23|93453||||m|1

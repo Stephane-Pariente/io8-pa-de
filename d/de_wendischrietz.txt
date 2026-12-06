@@ -1,0 +1,34 @@
+@de_wendischrietz|52.0|13.9|de|Wendisch Rietz
+Fischhaus Wendisch Rietz|h|||Am Kleinen Glubigsee 31|15864||1jv|wh|o
+Hotel Einklang|h|3||Strandstraße 6|15864||1nu|ub|o
+Andi|ch|||Am Schilfhaus 4|15864||1ne|vg|mo
+Apartmenthaus Scharmützelsee|ap|||Ulmenstraße 14|15864||1o1|us|mo
+Chalet (nom non renseigné)|ch||||||1ng|v4|mo
+Chalet (nom non renseigné)|ch||||||1hn|tu|mo
+Chalet (nom non renseigné)|ch||||||1p5|wl|mo
+Chalet (nom non renseigné)|ch|||Seerosenweg 52|15864||1nv|vt|mo
+Chalet (nom non renseigné)|ch|||Luisenaue 1A|15864||1oh|vr|mo
+Chalet (nom non renseigné)|ch|||Am Schilfhaus 49|15864||1n4|us|mo
+Familienerholung Buchwald|ch|||Heideweg 15|15864||1im|11d|mo
+Ferienpark am Glubigsee|ch||||||1gn|s4|mo
+Ferienpark am Glubigsee|ch||||||1hl|tt|mo
+Fp 58|ch|||Seerosenweg 58|15864||1nu|vg|mo
+Jette|ch|||Am Schilfhaus|15864||1nd|ve|mo
+Kajüte 1a|ch||||||1nn|uu|mo
+Kajüte 2|ch||||||1nm|ux|mo
+Kajüte 3|ch||||||1nl|v0|mo
+Kajüte 4|ch||||||1nk|v4|mo
+Katrin|ch|||Am Schilfhaus|15864||1nb|vd|mo
+Luca|ch|||Am Schilfhaus|15864||1na|vc|mo
+Max|ch|||Am Schilfhaus|15864||1n8|vb|mo
+Paula|ch|||Am Schilfhaus|15864||1n6|v8|mo
+Pirat 33|ch|||Am Schilfhaus 33|15864||1ng|va|mo
+Pirat 34|ch|||Am Schilfhaus 34|15864||1nf|va|mo
+Pirat 35|ch|||Am Schilfhaus 35|15864||1nf|va|mo
+Pirat 36|ch|||Am Schilfhaus 36|15864||1ne|v9|mo
+Pirat 37|ch|||Am Schilfhaus 37|15864||1ne|v9|mo
+Pirat 38|ch|||Am Schilfhaus 38|15864||1nc|v8|mo
+Pirat 39|ch|||Am Schilfhaus 39|15864||1nc|v8|mo
+Pirat 40|ch|||Am Schilfhaus 40|15864||1nb|v7|mo
+Pirat 41|ch|||Am Schilfhaus 41|15864||1na|v7|mo
+Pirat 42|ch|||Am Schilfhaus 42|15864||1na|v7|mo

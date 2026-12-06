@@ -1,0 +1,4 @@
+@de_dedelstorf|52.5|10.3|de|Dedelstorf
+Hotel Dierks|h|||Celler Straße 6|29386||1m7|1t1|o
+Ristorante Da Mario|mh|||Marktstraße 12|||1gu|tb|o
+Nurda (Ferienhaus)|ch||||||21m|15p|mo

@@ -1,0 +1,39 @@
+@de_aalen|48.7|9.9|de|Aalen
+TASTE Hotel Limes Thermen Aalen|h|4|147|Osterbucher Platz 1|73431||x4|1d4|o
+Best Western Plus Aalener Römerhotel|h||70|Bodenbachstraße 8/1|73433||1bq|181|o
+Das Goldene Lamm (Haupthaus)|h||50|Kocherstraße 8|73432||wo|1r7|o
+Hotel Habana|h||10||||yh|1bt|o
+Adler|h||||||yh|2cv|o
+Alte Linde|h|3||Albstraße 121|73432||xv|2cs|o
+B&B Hotel|h|||Bahnhofstraße 2|73430||12f|1i9|o
+DJH Schubart-Jugendherberge Aalen|ah|||Stadionweg 8|73430||13a|1cj|o
+Das Goldene Lamm (Landhaus)|h|||Bockgasse 10|73432||wl|1qx|o
+Dormero Hotel Aalen|h|||Stuttgarter Straße 45 - 47|73430||11c|1h9|o
+Ferienfischer|h|||Roßackerweg 3|73433||17r|1qj|o
+Gasthof "Weißes Rössle"|h|||Ettenbergstraße 21|73432||103|22b|o
+Gasthof Kellerhaus|h|||Nördlinger Straße 1|73433||1f2|1t4|o
+Gasthof Liederhalle|h|||Dorfstraße 42|73433||1db|1nw|o
+Hotel Eichenhof|h|||Stadionweg 1|73430||12r|1c3|o
+Hotel Estilo|h|||Gartenstraße 30|73430||11n|1gf|o
+Hotel Grauleshof|h|||Ziegelstraße 155|73431||144|1pu|o
+Hotel Restaurant Vogthof|h|||Bergbaustraße 28/1|73433||17j|1qo|o
+Hotel Scholz|h|||Aalener Straße 80|73432||ye|1ph|o
+Hotel Villa Rad|h|||Hugo-Closs-Straße 13|73431||12o|1j8|o
+Hotel zum Weissen Ochsen|h|||Bahnhofstraße 47|73430||13i|1hz|o
+Kochertal Pension|h||||||z7|1o7|o
+Landgasthof Falken|h||||||1ii|1dk|o
+Landgasthof Läuterhäusle|h||||||wh|1vi|o
+Piazza Hotel und Restaurant|h|||Hugo-Theurer-Straße 6|73431||13o|1iu|o
+Wanderheim Welland|ah|||Rotfeldstraße 21|73434||1b3|10x|o
+Wilder Mann|h||||||18i|1kg|o
+ibis styles|h|||Friedrichstraße 7|73430||11r|1h1|o
+limehome|h||||||12c|1i4|o
+Ferienwohnung Meiß in Aalen-Wasseralfingen|ap||2||||1bv|1kl|mo
+Apartmenthaus Renz|ap||||||1af|1nt|mo
+Appartement touristique (nom non renseigné)|ap|||Alter Rathausplatz 3|73432||rv|26i|mo
+Appartement touristique (nom non renseigné)|ap|||Unterkochener Straße 5/1|73432||su|26l|mo
+Bude 23|ap|||Vogtlandstraße 21|73431||z0|1j0|mo
+Ferienwohnung Haag|ap|||Lange Straße 42|73432||ss|26g|mo
+Ferienwohnungen Prinz|ap|||Ortsstraße 44|73432||13b|23h|mo
+Guest Apartments|ap||||||1d4|1ma|mo
+Haag Zimmervermietung|ap|||Unterkochener Straße 5|73432||sv|26n|mo

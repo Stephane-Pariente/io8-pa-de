@@ -1,0 +1,5 @@
+@de_gotthun|53.3|12.4|de|Gotthun
+Gasthof & Pension "Zur Schamper Mühle"|mh|||Röbeler Straße 2|17207||vj|1cv|o
+Hotel Grüner Baum|h|3||Dorfstraße 6|17207||wb|1h1|o
+Müritzblick|mh|||Reitweg 4|17207||wv|1hn|o
+Pension Müritzwiese|mh|||Müritzweg 11|17207||xl|1he|o

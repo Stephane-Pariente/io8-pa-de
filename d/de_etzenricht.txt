@@ -1,0 +1,5 @@
+@de_etzenricht|49.5|11.9|de|Etzenricht
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Gasthof Riebel|pe|||Weidener Str. 30|92694||10p|1hl||1
+Ferienhaus Beutner|ap|||Weidener Straße 31|92694||||m|1
+Maison d'hôtes (nom non renseigné)|mh|||Gartenstraße 3|92694||yg|1h0|mo

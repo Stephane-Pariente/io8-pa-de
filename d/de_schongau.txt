@@ -1,0 +1,7 @@
+@de_schongau|47.7|10.7|de|Schongau
+Hotel Holl|h|3|25|Altenstadter Straße 39|86956||wo|1fw|o
+Ferienwohnung Refugio Schongau|mh||2|Bauerngasse 27|86956||w0|1ig|o
+Hotel Alte Post|h|||Marienplatz 19|86956||v1|1ip|o
+Hotel Blaue Traube|h|||Münzstraße 10|86956||ve|1ir|o
+Hotel Rössle|h|||Christophstraße 49|86956||v8|1i8|o
+Ferienwohnung Wolgschaft|ap|||Gebatstraße 19 a|86956||vv|1he|mo

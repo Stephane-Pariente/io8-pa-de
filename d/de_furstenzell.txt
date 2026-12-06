@@ -1,0 +1,9 @@
+@de_furstenzell|48.4|13.2|de|Fürstenzell
+DasFürstenzell|mh||7|Pilzweg 3|94081||vg|sg|o
+71 Nyhavn Hotel|h|||7|94081||118|uh|o
+Alte Schule|h|||45|94081||14p|109|o
+AquaQuell Bad Pilzweg Hotel & SPA|h|||Pilzweg 4|94081||ve|sk|o
+Gasthaus Breitengern|h|||1|94081||105|14u|o
+Gasthaus zur Platte|mh|||10|94081||176|146|o
+Pension Fürstenzell|mh|||Bahnhofstraße 34a|94081||wp|xy|o
+Jagdhof Scheuereck Monteurzimmer|ap|||17|94081||12a|ue|mo

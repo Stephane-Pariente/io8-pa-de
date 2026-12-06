@@ -1,0 +1,3 @@
+@de_riepsdorf|54.1|10.8|de|Riepsdorf
+Heu-Herberge|h||||||10r|1aa|o
+Ferienhof Frank|ap|||Bäderstraße 25|23738||xp|1cr|mo

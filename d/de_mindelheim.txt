@@ -1,0 +1,10 @@
+@de_mindelheim|47.9|10.3|de|Mindelheim
+Life Style|h||95|Industriestraße 26|87719||13u|1kk|o
+MN-Hotel Mindelheim|h||21|Rubihornstraße 6a|87719||116|1kl|o
+Hotel am Inselweg|h||20|Westernacher Straße 7|87719||15i|1fk|o
+Alte Post|h|||Maximilianstraße 39|87719||14m|1ga|o
+GS Hotel Geiger|h|||Allgäuer Straße 13|87719||13s|1kr|o
+Gasthof Deutsches Haus|mh|||Apfeltracher Straße 7 a|87719||10i|1hx|o
+Gasthof zur Laute|h|||Lautenstraße 8|87719||14x|1gc|o
+Hotel Stern|h|||Frundsbergstraße 17|87719||14a|1gf|o
+RiKu-Hotel|h|||Hermelestraße 19|87719||157|1ff|o

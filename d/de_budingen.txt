@@ -1,0 +1,9 @@
+@de_budingen|50.1|8.9|de|Büdingen
+DJH Jugendherberge Büdingen|ah||28|Richard-Schirrmann-Weg 1|63654||1jl|1qv|o
+Hotel Bleffe|h||10||||1h9|1o6|o
+Gästehaus zur Post|mh||7|Rinderbüger Hauptstraße 15|63654||1o1|28b|o
+Hotel Saline|h||||||1ff|1m0|o
+Hotel Schloss Büdingen|h||||||1hh|1ov|o
+Apartment Schaack|ap||7|Rinderbüger Hauptstraße 5|63654||1ob|282|mo
+Im Höhlchen|ch||4|Im Höhlchen 27|63654||1cq|16f|mo
+Gästehaus Iwwerdorfer Hof|ap|||Untergasse 2|63654||1gi|109|mo

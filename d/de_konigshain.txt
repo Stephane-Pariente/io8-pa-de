@@ -1,0 +1,8 @@
+@de_konigshain|51.0|14.7|de|Königshain
+Hochsteinbaude|mh|||Dorfstraße 146|02829||1i1|11j|o
+Hotel "Zum Firstenstein"|h|||Dorfstraße 222|02829||1ed|1aa|o
+Aubrac-Biohof Königshainer Berge|ap|||Dorfstraße 184|02829||1ew|17b|mo
+Ferienwohnung Altmann|ap|||Dorfstraße 305|02829||1dx|1gi|mo
+Ferienwohnung Mühle|ap|||Dorfstraße 307c|02829||1e4|1gn|mo
+Ferienwohnung Oschatz|ap|||Dorfstraße 269|02829||1ei|1e8|mo
+Königshainer Windmühlenhof|ap||||||1en|1fz|mo

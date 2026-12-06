@@ -1,0 +1,94 @@
+@de_ilmenau|50.4|10.7|de|Ilmenau
+Berg- & SPA Hotel Gabelbach|h|4|91|Am Gabelbach 1|98693||1z8|1fa|o
+ILM Hotel|h||21|Langshüttenweg 3|98693||25c|1uf|o
+Am Wald|mh|||Stadtilmer Landstraße 12|98693||2ez|25h|o
+B&B Concordia|mh|||Schleusinger Straße 118|98694||1sv|17b|o
+City-Pension Morgentau|mh|||Zwetschenberg 3|98693||27g|1mp|o
+Gasthaus Waldfrieden|mh|||Nordstraße 71|98694||1g9|18a|o
+Gasthof "Zum Reifberg"|mh|||Dr.-G.-Barthels-Straße 23|98694||1s5|179|o
+Gästehaus am Waldschlößchen|mh|||Schleusinger Allee 14|98693||26d|1gg|o
+Haus "Linde"|mh|||Fraubachtal 2-4|98694||1ep|188|o
+Hotel "Am Tränkbachtal"|h|||Nordstraße 79|98694||1gk|18b|o
+Hotel "Drei Kronen"|h|||Südstraße 18|98694||1e9|18g|o
+Hotel Garni am Kirchplatz|mh|||Fachgraben 6|98693||27i|1nz|o
+Hotel Mara|h|||Krohnestraße 5|98693||27e|1ph|o
+Hotel Tanne|h|3||Lindenstraße 38|98693||26g|1m7|o
+Hotel Thüringer Wald|h|3||Schmücker Straße|98693||21s|16m|o
+Hütte Stützerbach|h||||||1pc|1ey|o
+Ilmenauer Hof|h||||||28e|1lr|o
+Jugendherberge Ilmenau|ah|||Am Stollen 49|98693||253|1rd|o
+Landpension Risch|mh|||Ilmenauer Straße 42|98693||2e9|24h|o
+Neuschwander|mh|||Lindenstraße 37|98693||26g|1mm|o
+Pension "Am Waldrand"|mh|||Berggrabenweg 52|98693||23c|16v|o
+Pension "Rennsteighütte" Frauenwald|mh|||Nordstraße 121|98694||1hr|17y|o
+Pension Anne|mh|||Ahornallee 23|98693||2b1|1ri|o
+Pension Held|mh|||Leihde 3|98694||1q8|2an|o
+Pension Korn|mh|||Neue Straße 6|98694||1pk|2a4|o
+Pension Teichmühle|mh|||An der Teichmühle|98693||22e|183|o
+Pension Waldidyll|mh|||Auerhahnstraße 48|98694||1t9|1c0|o
+Riverdam Hotel & Steakhouse|h|||An der Talsperre 1|98693||2mm|1z8|o
+Schöffenhaus Waldgasthof|mh|||Schöffenhausstraße 1|98693||28h|19d|o
+Schülerfreizeitzentrum|ah|||Am Großen Teich 2|98693||287|1t4|o
+Sharma's Hotel|h|||Untere Marktstraße 11|98694||1xc|2cg|o
+Waldhotel "Rennsteighöhe"|h|||Am Rothenberg 1|98694||1lm|153|o
+Waldhotel Schobsetal|h|3||Schobsetalstraße 83|98694||1vx|227|o
+Zum Steinbruch|mh|||Großbreitenbacher Straße 18|98694||1vk|2bw|o
+Zur Post|mh|||Mühltor 6|98693||272|1o6|o
+Zur Sonne|h|||Am Markt 2|98693||27u|1nl|o
+kid´s life e.V.|ah||||||2ak|1f4|o
+Ferienhaus Ratsmühle|ch||6|1|98694||1qp|1zr|mo
+Antoinettes-Ferienwohnung|ap|4||Berggrabenweg 2c|98693||26m|19u|mo
+Appartement touristique (nom non renseigné)|ap|4|||||1tj|1ak|mo
+Appartement touristique (nom non renseigné)|ap|||Kammerberg 40|98693||251|187|mo
+Appartement touristique (nom non renseigné)|ap||||||26n|1ru|mo
+Carl-Marien-Höhe|ch|||Carl-Marien-Höhe 3|98694||1ws|27r|mo
+Chalet (nom non renseigné)|ch|||Rasen 20|98693||27s|1m6|mo
+Chalet (nom non renseigné)|ch||||||24k|22p|mo
+Chalet (nom non renseigné)|ch|||Goetheallee 12|98693||25w|1l8|mo
+Chalet (nom non renseigné)|ch||||||23a|16t|mo
+Ferienhaus "Vier Jahreszeiten"|ch|||Promenade 58|98694||1h9|18c|mo
+Ferienhaus Allzunah 2 a|ch|||Allzunah 2 A|98694||1l5|19h|mo
+Ferienhaus Familie Licht|ch|||Promenade 17|98694||1ev|18y|mo
+Ferienhaus Kahl|ch|||Schöffenhausstraße 55|98693||273|197|mo
+Ferienhaus Kuhnt|ch|||Berggrabenweg 2a|98693||26q|19v|mo
+Ferienhaus Naturkraft|ch|||Alte Chaussee 2|98694||1q6|29z|mo
+Ferienhaus Nr. 1|ch||||||1ut|156|mo
+Ferienhaus Nr. 2|ch||||||1us|154|mo
+Ferienhaus Refugium Frauenwald|ch|||Zum Riesenhaupt 1a|98694||1e7|17v|mo
+Ferienhaus Remdt|ch|||Harzhüttengrund 5b|98693||268|17e|mo
+Ferienhaus Rennsteig|ch|||Vorderer Rosenkopf|98694||1ut|15b|mo
+Ferienhaus Rosenkopf|ch|||Vorderer Rosenkopf 33|98694||1uu|15g|mo
+Ferienhaus Schneekopf|ch|||Vorderer Rosenkopf 34|98694||1uv|15j|mo
+Ferienhaus Sendel|ch|||Nordstraße 60|98694||1g9|186|mo
+Ferienhaus Sonnenblick|ch|||Am Rosenkopf 26|98694||1uu|152|mo
+Ferienhaus Taubachtal|ch|||Vorderer Rosenkopf|98694||1uz|15s|mo
+Ferienhaus Thüringer Wald|ch|||Am Rosenkopf 36|98694||1up|14p|mo
+Ferienhaus am Wiesengrund|ch|||Brunnenstraße|98693||2bs|1t8|mo
+Ferienwohnung "Battige"|ap|||Südstraße 52|98694||1d7|183|mo
+Ferienwohnung "Blaurock"|ap|||Südstraße 32|98694||1e1|18d|mo
+Ferienwohnung "Braun"|ap|||Kleiner Wiesenweg 12|98694||1dx|18k|mo
+Ferienwohnung "Erika"|ap|||Zur Laura 3|98694||1fn|187|mo
+Ferienwohnung "Fröschlein"|ch|||Pfortenstraße 8|98693||27r|1ml|mo
+Ferienwohnung "Haus Silberblick"|ap|||Promenade 2|98694||1dk|18o|mo
+Ferienwohnung "Haus am Hirsch"|ap|||Nordstraße 110|98694||1hn|17r|mo
+Ferienwohnung & Zimmer "Haus Monika"|ap|||Promenade 5|98694||1dw|18t|mo
+Ferienwohnung Gundermann|ap|||Nordstraße 26|98694||1f6|188|mo
+Ferienwohnung Haus Hohenbuchen|ap|||Promenade 40|98694||1gi|18k|mo
+Ferienwohnung Hermannsteinblick|ap|||Berggrabenweg 60a|98693||23b|176|mo
+Ferienwohnung Hille|ap|3||Kammerberg 26|98693||25b|18f|mo
+Ferienwohnung Lessingpark|ap|||Goetheallee 2|98693||25y|1lq|mo
+Ferienwohnung Machold|ap|||Am Bahnhof|98693||263|198|mo
+Ferienwohnung Manebach|ap|||Schmücker Straße 102|98693||228|17d|mo
+Ferienwohnung Sauerbrey|ap|||Schöffenhausstraße 30|98693||26e|18f|mo
+Ferienwohnung Spindler|ap|||Allzunah 5|98694||1l4|192|mo
+Ferienwohnung allzunah9|ap|||Allzunah 9|98694||1kp|18h|mo
+Ferienwohnung „Schöne Aussicht“|ap|||Zum Bäckerberg 9|98694||1ff|18h|mo
+Ferienwohnungen "Altes Forsthaus"|ap|||Südstraße 29|98694||1dz|186|mo
+Ferienwohnungen Familie Kühn|ap|||Am Moosbach 10|98693||21u|165|mo
+Haus Vogelrod|ch|||Eisengasse 9|98693||25v|16k|mo
+Keynhaus|ch||||||1tp|1mp|mo
+MiaVojo GmbH|ch|||Frauenwälder Straße 22|98693||1zh|1u6|mo
+Renate Rost|ch|||Goethestraße 24|98693||25k|17v|mo
+Rennsteig-Ferienwohnung|ap|||Rasenwiese 2|98694||1dd|18n|mo
+Villa Frübing|ch|||Goetheallee 18|98693||25w|1ky|mo
+Willy Balden|ch|||Pfortenstraße 26|98693||27u|1n1|mo

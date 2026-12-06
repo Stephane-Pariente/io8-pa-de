@@ -1,0 +1,12 @@
+@de_zweibrucken|49.1|7.2|de|Zweibrücken
+Hasengarten|h||||||17t|1ip|o
+Hotel Restaurant Erika|h|||Rosengartenstraße 5|66482||15s|193|o
+Hotel Rosengarten|h|||Rosengartenstraße 60|66482||16d|1cr|o
+Rosen-Hotel|h|||Von-Rosen-Straße 2|66482||14q|19r|o
+Kleine Stadtvilla|ap||3|Denisstraße 23|66482||14q|1cm|mo
+Appartement touristique (nom non renseigné)|ap|||Froelichstraße 12|66482||156|1ep|mo
+Ferienhaus "An der Schließ"|ap|||Geschwister-Scholl-Allee 13|66482||16m|1d0|mo
+Ferienwohnung Böhme|ap||||||165|182|mo
+Ferienwohnung Fischer|ap||||||13o|1cn|mo
+Ferienwohnung Kehl|ap|||Hengstbacher Straße 115|66482||vv|xm|mo
+Ferienwohnung Klühspies|ap|||Junkersstraße 5|66482||17z|127|mo

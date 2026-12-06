@@ -1,0 +1,17 @@
+@de_solms|50.4|8.3|de|Solms
+Da Fulvio|mh|||Georgshüttenstraße 19|35606||13g|u1|o
+Pension Waldblick|mh|||Schöne Aussicht 9|35606||10w|tg|o
+Apartment Lahntal-& Schlossblick|ap|||Hohe Straße 7|35606||ye|w1|mo
+Appartement touristique (nom non renseigné)|ap|||Rosenweg 16|35606||120|s3|mo
+Ferienhaus Burgsolms|ap|||Lindenstraße 21|35606||12l|t8|mo
+Ferienwohnung Büttner|ap|||Krimlingsweg 3|35606||16k|yc|mo
+Ferienwohnung Hofmann|ap|||Egerlandstraße 8|35606||x4|uv|mo
+Ferienwohnung Homberger|ap|||Mühlseite 11|35606||172|111|mo
+Ferienwohnung Lahnzeit|ap|||Tunnelweg 6|35606||12m|u8|mo
+Ferienwohnung Luko|ap|||Am Kahlen Berg 19|35606||yd|vo|mo
+Ferienwohnung Oberndorf|ap|||Jahnstraße 15a|35606||yx|v4|mo
+Ferienwohnung Solms Albshausen|ap|||Grüner Weg 26|35606||13v|13l|mo
+Ferienwohnung Solmsbachtal|ap|||Auf der Schanz 18|35606||yd|va|mo
+Ferienwohnung Solmser-Blick|ap|||Hohe Straße 30|35606||y3|vs|mo
+Ferienwohung Heinrich Heine|ap|||Heinrich-Heine-Straße 15|35606||zt|w1|mo
+Gästehaus Schönwetter|ap|||Stadionstraße 20|35606||11g|ut|mo

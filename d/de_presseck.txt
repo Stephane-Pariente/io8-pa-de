@@ -1,0 +1,9 @@
+@de_presseck|50.1|11.4|de|Presseck
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus-Pension Birgid|mh||||||14z|19c|o
+Gasthof Berghof / Restaurant Ursprung|pe|||Wartenfels 85|95355|||||1
+Köstenschmölz|mh||||||16l|yv|o
+Lorchenmühle|mh||||||1g8|18q|o
+Chalet (nom non renseigné)|ch|||4|95355||151|199|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16i|12y|mo
+Veitenhof|ap|||Reichenbacher Straße 15|95355||ze|15b|mo

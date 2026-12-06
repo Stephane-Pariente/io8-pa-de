@@ -1,0 +1,29 @@
+@de_mehring|48.0|6.7|de|Mehring
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Zum Moseltal|h||19|Peter-Schröder-Platz 1|54346||duw|z7|o
+Pension Blees|mh||13|Neustraße 4|54346||dv2|yt|o
+Hotel zum Fährturm|h||11|Peter-Schröder-Platz 2|54346||duy|zd|o
+Gästehaus "Alt Mehring"|mh||10|Linterstraße 3|54346||dv6|yc|o
+Gästehaus Josef Reis|mh|4|9|Neustraße 8|54346||dv4|yy|o
+Classisches Weingut & Gästehaus Hoffranzen|mh||7|Schulstraße 22|54346||dvd|yh|o
+Gästehaus Bausch|mh||7|Im Ganggarten 20|54346||dvo|wt|o
+Gästehaus Sebastiani|mh||6|Neustraße 10|54346||dv6|z5|o
+Hotel-Metzgerei & Landgasthaus Müller|h||6|Bachstraße 35|54346||dv2|yg|o
+Weingut Schmittchens Klosterhof|mh||6||||dvf|yk|o
+Gästehaus Heimfarth|mh||4|Medardusstraße 26|54346||duk|yj|o
+Gästehaus Linster|mh||4|Moselstraße 15|54346||dur|z2|o
+Gästehaus Albert Mathey|mh||3|Im Blumengarten 40|54346||dvq|10n|o
+Gästehaus Marlies Kollmann|mh||3|Bachstraße 1|54346||dui|xp|o
+Gästehaus Bach|mh||2|Neustraße 15|54346||dv9|z6|o
+Wein & Gästehaus Winfried Schmitt|mh||2|Moselstraße 22|54346||dv4|zm|o
+Weingut & Gästehaus Kühner - Adams|mh||2|Maximinstraße 17|54346||dum|x2|o
+Gästehaus Familie Regneri|mh|||Brückenstraße 4|54346||dvd|yo|o
+Hotel Gasthof Schwarz|h|3||Hohenwart 10|84561||1hq|1avd||1
+Weingut Aparthotel Olinger|ap|4||Am Rebenhang 13|54346||dvw|z2|o
+Weinstube Kanzlerhof|mh||||||duw|15a|o
+Appartement touristique (nom non renseigné)|ap|||Moselweinstraße 4|54346||duc|wu|mo
+Ferienwohnung|ap|||Im Blumengarten 1|54346||dvk|z5|mo
+Ferienwohnung Gasper|ap|||Schulstraße 4|54346||dux|yw|mo
+Ferienwohnung Margret Lonien|ap|||Im Blumengarten 5|54346||dvk|z7|mo
+Landhaus Eller|ap||||||dsa|14q|mo
+Welter|ap||||||dvv|z7|mo

@@ -1,0 +1,29 @@
+@de_hattingen|51.2|7.0|de|Hattingen
+Haus Friede|ah||58|Schreppingshöhe 3|45527||1by|1fp|o
+Avantgarde|h||48||||1l3|1ho|o
+Ruhr Inn Hotel & Hostel|h|3|40|Eickener Straße 39|45525||1iu|1ca|o
+Landhaus Grum|h|4|29|Ruhrdeich 8a|45525||1kw|1ck|o
+Hotel Zur Alten Krone|h||14|Steinhagen 8|45525||1iv|1fc|o
+Ruhrhotel Birschel-Mühle|h||12|Schleusenstraße 8|45525||1kg|1by|o
+Gästehaus am Hattinger Rathaus|mh||5|August-Bebel-Straße 20|45525||1k1|1er|o
+An de Krüpe|h|||Dorfstraße 27|45527||1hy|1oy|o
+An der Kost|h|||An der Kost 18|45527||1ob|1li|o
+Freizeitheim|ah||||||1c1|1fy|o
+Hauptgebäude|ah||||||1bx|1fp|o
+Haus Niggemann|h||||||1b8|1eb|o
+Hotel-Restaurant „Westfälischer Hof“|h||||||1jd|1e8|o
+Jugendbildungsstätte Welper|ah|||Rathenaustraße 59a|45527||1mq|1ox|o
+Jugendhof|ah||||||1c4|1fv|o
+Landhaus Preuß|h|||Am Stuten 29|45529||17x|1ik|o
+Pavillion|ah||||||1c4|1fx|o
+Waldhaus|ah||||||1bz|1fn|o
+Wegermann|h|||Wodantal 62|45529||1bu|1ch|o
+Zum Hackstück|h|||Hackstückstraße 123|45527||197|1qy|o
+2–Blau – Ferienwohnung mit Geschichte|ap|||Steinhagen 21|45525||1io|1fl|mo
+3–Rot – Ferienwohnung mit Geschichte|ap|||Steinhagen 21|45525||1io|1fl|mo
+5–Grün – Ferienwohnung mit Geschichte|ap|||Steinhagen 21|45525||1io|1fl|mo
+Ferienwohnung Hiby|ap|||Dorfstraße 2|45527||1i0|1ms|mo
+Ferienwohnung Thiemann|ap|||Ruhrhöhenweg 10|45527||1fg|1mi|mo
+Thiemann|ch||||||1ff|1mi|mo
+Waldhof|ap|||Elfringhauser Straße 155|45529||173|1d1|mo
+Waldklang|ap|||In der Aar 10|45529||1ml|17k|mo

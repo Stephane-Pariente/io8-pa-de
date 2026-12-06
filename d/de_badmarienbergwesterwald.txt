@@ -1,0 +1,12 @@
+@de_badmarienbergwesterwald|50.5|7.7|de|Bad Marienberg (Westerwald)
+Fernblick|mh|||Wilhelmstraße 3|56470||160|1z3|o
+Hotel Hubertusklause|h|||Europastraße 2|56470||16g|1yz|o
+Landhotel Kristall|h||||||15x|1v6|o
+Neuhochstein|h||||||y0|1ww|o
+Schullandheim|ah||||||1aq|1gf|o
+Schullandheim|ah||||||14s|1ny|o
+Westerwald-Jugendherberge Bad Marienberg|ah|||Erlenweg 4|56470||17y|1z5|o
+Westerwälder Hof|h|||Wilhelmstraße 21|56470||15z|1y5|o
+Wildpark Hotel|h||||||15o|1t3|o
+Flurhof Fischer|ap|||Flurhof 1|56470||133|1r9|mo
+Hôtel (nom non renseigné)|h||||||xz|1x3|mo

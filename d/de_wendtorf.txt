@@ -1,0 +1,7 @@
+@de_wendtorf|54.3|10.1|de|Wendtorf
+Slow Down Bottsand Hotel & Spa|h||111|Ostseepromenade 30|24235||wv|1go|o
+Ferienhof Lamp|ch||||||tz|1i4|mo
+Flying Dutchman|ap|||Palstek 4|24235||wp|1fu|mo
+Haus Drachen|ap|||Palstek 6|24235||wp|1fg|mo
+Haus Optimist|ap||||||ws|1f3|mo
+Haus Zugvogel|ap|||Palstek 2|||wp|1g3|mo

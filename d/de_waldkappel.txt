@@ -1,0 +1,8 @@
+@de_waldkappel|51.0|9.7|de|Waldkappel
+Zum Stern|h|||Thüringer Straße 20|37284||x0|113|o
+Aha|ap|||Am Sportplatz 16|||139|1bp|mo
+Brandau|ap|||Am Wehrberg 29|||15q|1aj|mo
+Dobrowolsky|ap|||Friedrich-Ebert-Straße 42|||12s|1bi|mo
+Ferienhaus am Waldpark|ap||||||13k|1db|mo
+Kulchhof|ap|||Holunderstraße 15|||w0|1bv|mo
+Wolke|ap|||Leipziger Straße 16|||14b|1df|mo

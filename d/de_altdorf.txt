@@ -1,0 +1,18 @@
+@de_altdorf|48.4|11.9|de|Altdorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Apartimo|mh|||Äußere Parkstraße 7|84032||151|1mo|o
+Boardinghaus Wadenspanner|h|3||Kirchgasse 2|84032||17p|1li|o
+Gasthof Hotel „Drei Tannen“|h|||Hauptstraße 75|84032|||||1
+Gasthof Huberwirt Gstaudach|pe|||Gstaudach 3|84032|||||1
+Gästehaus Elisabeth|mh|||Bernsteinstraße 40|84032||14y|1hp|o
+Gästezimmer Schmittnerhof|mh||||||17n|1me|o
+Hotel 37|h|||Bernsteinstraße 37a|84032||14r|1he|o
+Hotel-Restaurant „Nürnberger Hof“|h|||Unterer Markt 6|90518|||||1
+Huberwirt Gstaudach|pe|||Gstaudach 3|84032|||||1
+Kastanienhof|mh|||Pfeffenhausener Straße 18|84032||1cc|1dg|o
+Privatzimmer Aich|mh||||||194|1jd|o
+Schmittnerhof|pe|||Hauptstraße 31|84032|||||1
+Hôtel (nom non renseigné)|h||||||1ca|1l9|mo
+Kastanienhof Pfettrach|ap|||Pfeffenhausener Straße 18|84032||||m|1
+Landhaus Finest|ap|||Höhenweg 6|90518||||m|1
+Wasmayr Hof Apartments|ap|||Aich 4|84032||19j|1i2|m|1

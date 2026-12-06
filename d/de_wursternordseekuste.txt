@@ -1,0 +1,97 @@
+@de_wursternordseekuste|53.5|8.3|de|Wurster Nordseeküste
+Landhaus Wremer Deel|h||13|In der Langen Straße 20|27639||15p|1lx|o
+Café und Restaurant Möwenstübchen|mh||7|Strandstraße 13|27639||15k|1ld|o
+Cuxland Hotel|h|||Sieltrift 37|27639||1t1|1qd|o
+Deichhotel Grube|h|||Am Neuen Deich 2|27639||1ty|1ow|o
+Deichpension|mh|||Dorumer Altendeich 9|27639||1rq|1sr|o
+Der Marschenhof|h|||In der Hofe 16|27639||13e|1k8|o
+Deutsches Haus|h||||||1gi|22i|o
+Ferienheim am Deich|mh||||||1hd|1h9|o
+Haus Wattläufer|mh|||Deichweg 56|27639||27l|1ya|o
+Hotel Deutsches Haus|h|||Wremer Straße 139|27639||15t|1ms|o
+Hotel Eymers|h||||||277|1zw|o
+Hotel Wattenschipper|h|||Cappel-Neufelder Sieltrift 28|27639||20p|1w6|o
+Residenz Hansekogge|h|||Cappel-Neufelder Sieltrift 24|27639||20s|1vw|o
+Sporthotel Dorum|h||||||1hw|21m|o
+Upleven|h|4||Strandstraße 54|27639||14j|1i7|o
+Zum grünen Walde|h||||||260|29u|o
+Der Deichhof|ap||10|In der Hofe 27|27639||13n|1jr|mo
+Appartement touristique (nom non renseigné)|ap||5|In der Hofe 27|27639||13l|1jr|mo
+Ferienwohnung Diekkieker|ch||3|Rolf-Dircksen-Weg 31|27639||14g|1j2|mo
+Ferienwohnung am Deich|ch||3|Rolf-Dircksen-Weg 31|27639||14f|1j3|mo
+Am Deich|ap||||||rz|1rq|mo
+Apartmentpark Nordsee|ap|||Kajediek 4|27639||1th|1pi|mo
+Appartement touristique (nom non renseigné)|ap||||||218|1v2|mo
+Aurora|ch|||Lerchenweg 6|27639||1te|1oo|mo
+B&b|ch|||Deichweg 122|27639||20c|1tp|mo
+Brandt's Ferienwohnungen Nordseebad Wremen|ap|||Wremer Straße 88|27639||14c|1ls|mo
+Chalet (nom non renseigné)|ch||||||13h|1jh|mo
+Chalet (nom non renseigné)|ch||||||1s7|25u|mo
+Cuxland Ferienpark Wremen|ch||||||12w|1k6|mo
+Cuxland Ferienwohnungen|ap|||Sieltrift 37|27639||1t0|1qe|mo
+Die Scheune|ap|||In der Langen Straße 31|27639||15x|1mb|mo
+Dünenoase|ch|||Oxstedter Straße 176|||2gh|292|mo
+Familienhaus|ch|||Am Deichwehl 7|27639||140|1kh|mo
+Ferien- und Appartemenhaus Krabbe|ap|||Wremer Straße 120|27639||15h|1mf|mo
+Ferienapartments Vitamar|ch|||Lerchenweg 2|27639||1t8|1og|mo
+Ferienhaus "Mellumplate 5"|ch|||Mellumplate 5|27639||1s4|1qx|mo
+Ferienhaus Bello|ch|||Storchenweg 37a|27639||1sp|1oh|mo
+Ferienhaus Blockhaus am Meer|ch|||Kormoranweg 28|27639||1sn|1pe|mo
+Ferienhaus Eisbär|ch|||Kiebitzstieg 18|27639||1t3|1p1|mo
+Ferienhaus Finja|ch|||Kormoranweg 24|27639||1sl|1pg|mo
+Ferienhaus Greifenberg #HA17|ch|||Hans Albers 17|27639||12l|1jz|mo
+Ferienhaus Gudrun|ch|||Kormoranweg 39|27639||1sy|1ox|mo
+Ferienhaus Lausberg|ch||||||26y|1yd|mo
+Ferienhaus Leonie|ch|||Kiebitzstieg 14|27639||1t1|1p4|mo
+Ferienhaus Meerglück|ch||||||26v|1yl|mo
+Ferienhaus Mellumplate 4|ch|||Mellumplate 4|27639||1s7|1qz|mo
+Ferienhaus Nordseebrise|ch|||Kormoranweg 33|27639||1su|1p0|mo
+Ferienhaus Renner|ch||||||276|1y7|mo
+Ferienhaus Robbe|ch|||Schwalbenstieg 3|27639||1so|1oe|mo
+Ferienhaus Sardischer Sommer|ch|||Kirchstraße 25|27639||25a|2lj|mo
+Ferienhaus Seeluft|ch|||Neuer Weg 4|27639||15b|1nh|mo
+Ferienhaus Solar|ch|||Kormoranweg 26|27639||1sm|1pf|mo
+Ferienhaus Strandkorb|ch|||Kormoranweg 41|27639||1sz|1ov|mo
+Ferienhaus beim Krabbenfischer|ch|||Fischersiedlung 10|27639||1sz|1r3|mo
+Ferienhaus zum Kutterhafen|ch|||Sieltrift 30a|27639||1t1|1pv|mo
+Ferienhaus zum Seepferdchen|ch|||Mellumplate 6|27639||1s8|1qx|mo
+Ferienhof Schönort|ap|||Schönort 16|27639||280|22l|mo
+Ferienpark Freizeit Domizil|ch|||Lührentrift 28|27639||1sp|1oy|mo
+Ferienwohnung|ap|||Sieltrift 72|27639||1sa|1r6|mo
+Ferienwohnung|ap|||Cappeler Altendeich 47|27639||1uw|1vu|mo
+Ferienwohnung Cornelia Taubert|ap|||Strandstraße 18|27639||15f|1k6|mo
+Ferienwohnung Deich & mehr|ap|||Deichweg 123|27639||207|1tq|mo
+Ferienwohnung Die Klöper|ap|||Deichweg 203|27639||1uz|1q4|mo
+Ferienwohnung Haus Sonnenstrahl|ap|||Kormoranweg 16|27639||1sj|1pi|mo
+Ferienwohnung Kröger|ap|||Deichweg 206|27639||1uv|1pu|mo
+Ferienwohnung Neumann|ap|||Sieltrift 65|27639||1sa|1re|mo
+Ferienwohnung Schmitter|ap|||Auf dem Büttel 8|27639||157|1mt|mo
+Ferienwohnung Strandbüro|ap|||Deichweg 115|27639||20p|1u5|mo
+Ferienwohnung Strandgut|ap|||Muschelweg 23|27639||1sy|1rc|mo
+Ferienwohnung Struhz sin Hus|ap|||Deichweg 120|27639||20e|1tv|mo
+Ferienwohnung Wrede-Hof|ap|||Cappeler Niederstrich 11|27639||1wh|1zn|mo
+Fewo Cordes|ap|||Kajediek 6|27639||1ti|1pm|mo
+Fewo am Schwarzen Wehl|ap|||Dorumer Altendeich 7|27639||1rl|1sf|mo
+Friesenpark (Nr. 10)|ch||||||279|1yw|mo
+Friesenpark (Nr. 8)|ch||||||27a|1ys|mo
+Grube Ferienwohnungen|ap|||Am Neuen Deich 2|27639||1tz|1ov|mo
+Haus Elke|ch|||Deichweg 137a|27639||1z8|1sz|mo
+Haus Strandläufer|ch||||||26q|1yi|mo
+Haus Zimmas|ap|||Kormoranweg 37a|27639||1sw|1ox|mo
+Haus am Wattenmeer|ap|||Deichweg 142|27639||1yy|1ss|mo
+Helgoländer Unterland und Oberländer|ch|||Am Deichwehl 4|27639||13y|1kl|mo
+Helios|ch|||Lerchenweg 8|27639||1ti|1oq|mo
+Kahrs Ferienwohnung am Deich|ap|||Deichweg 194|27639||1vg|1qt|mo
+Klein Eden|ch|||Am Lilienberg 11|27639||1td|2i7|mo
+Maison d'hôtes (nom non renseigné)|mh|||Deichweg 146|27639||1yp|1sl|mo
+Mühlenferienhaus|ch|||Kormoranweg 11|27639||1si|1pd|mo
+Resort Deichgraf|ap||||||14i|1ix|mo
+Rosenferienhaus|ch|||Kormoranweg 9|27639||1sh|1pe|mo
+Sandbar|ch||||||27b|1yk|mo
+Saunahaus|ch|||Am Deichwehl 11|27639||13w|1kf|mo
+Schleusenhof|ap||||||29x|228|mo
+Silbermöwe|ch|||Lührentrift 30a|27639||1ss|1ov|mo
+Stella Mare|ch|||Kiebitzstieg 7|27639||1sz|1p1|mo
+Villa Maiwaldo|ch||||||26w|1yg|mo
+Wremer Fischerstube Ferienwohnung|ap|||Am Wremer Tief 4|27639||15c|1ih|mo
+Zollhaus Cuxland|ch||||||28l|1z7|mo

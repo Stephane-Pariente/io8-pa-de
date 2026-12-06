@@ -1,0 +1,3 @@
+@de_insingen|0|0|de|Insingen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Brühlhof - Ferienwohnungen|x|||Am Brühl 2|91610||||m|1

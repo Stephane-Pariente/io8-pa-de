@@ -1,0 +1,950 @@
+@de_berlin|52.2|13.0|de|Berlin
+Estrel Berlin|h|4|1125|Sonnenallee 225|12057||240|3jg|o
+Park Inn by Radisson Berlin-Alexanderplatz|h||1012|7|10178||2ho|36o|o
+Motel One Berlin-Alexanderplatz|h||708|Grunerstraße 11|10179||2gu|36l|o
+Hilton Berlin|h|5|601|Anton-Wilhelm-Amo-Straße 30|10117||2ep|311|o
+Motel One|h||582|Kantstraße 163-165|10623||2cq|2kj|o
+Scandic Berlin Potsdamer Platz|h||563||||2cn|2w8|o
+Crowne Plaza Berlin City Centre|h|4|423|Nürnberger Straße 65|10787||2cf|2mn|o
+DoubleTree by Hilton Berlin Ku'damm|h||420|Los-Angeles-Platz 1|10789||2c3|2l6|o
+Maritim proArte Hotel Berlin|h||403|Friedrichstraße 151|10117||2ge|2zn|o
+Hampton by Hilton Berlin City Centre Alexanderplatz|h|3|344|Otto-Braun-Straße 69|10178||2i8|38c|o
+Grand Hyatt Berlin|h|5|342|Marlene-Dietrich-Platz 2|10785||2dm|2vh|o
+Hotel Berlin Alexanderplatz by Leonardo Hotels|h||336|Karl-Liebknecht-Straße 32b|10178||2ig|377|o
+nhow Berlin|h|4|304|Stralauer Allee 3|10245||2bn|3h8|o
+Hotel Riu Plaza Berlin|h|4|300|Martin-Luther-Straße 1|10777||2bg|2od|o
+Meininger Berlin Hauptbahnhof|ah|3|296|Ella-Trebe-Straße 9|10557||2i2|2u5|o
+Leonardo Smart Hotel Berlin Alexanderplatz|h||288|Karl-Liebknecht-Straße 32a|10178||2id|374|o
+Hampton by Hilton Berlin City East Side Gallery|h|3|254|Mildred-Harnack-Straße 15|10243||2cr|3el|o
+Motel One Berlin-Ku'Damm|h|2|249|Kantstraße 10|10623||2cw|2jk|o
+Meininger Hotel Berlin East Side Gallery|ah||245|Am Postbahnhof 4|10243||2dn|3d7|o
+Waldorf Astoria Berlin|h|5|232|Hardenbergstraße 28|10623||2cw|2kh|o
+Hotel Steglitz International|h|4|221|Albrechtstraße 2|12165||1z7|2h8|o
+Holiday Inn Berlin - City East Side|h||217|Wanda-Kallenbach-Straße 2|10243||2co|3fi|o
+Hollywood Media Hotel|h|4|217|Kurfürstendamm 202|10719||2bs|2h9|o
+Mercure Hotel Berlin Tempelhof|h||216|Hermannstraße 214-216|12049||25d|3ah|o
+Hampton by Hilton Berlin City West|h|3|214|Uhlandstraße 188-189|10623||2cq|2im|o
+Titanic Gendarmenmarkt Berlin|h||208|Französische Straße 30|10117||2fh|31n|o
+relexa hotel Stuttgarter Hof Berlin|h|4|208|Anhalter Straße 8-9|10963||2cp|2z0|o
+Hotel MOA Berlin|h|4|196|Stephanstraße 41|10559||2ka|2np|o
+PLAZA Premium Berlin Kurfürstendamm|h||194|Kurfürstendamm 203-205|10719||2bu|2hm|o
+B&B Hotel Berlin-Tiergarten|h|2|186|Englische Straße 1-4|10587||2fc|2k2|o
+Holiday Inn Express Alexanderplatz|h||186|Stralauer Straße 45|10179||2fp|36f|o
+Loginn Hotel Berlin Airport|h||180|Schützenstraße 33|12526||1j5|46c|o
+Capri by Fraser Hotel|h||177|Scharrenstraße 22|10178||2f7|34i|o
+Victor's Residenz Hotel Berlin-Tegel|h||177|Holländerstraße 31|13407||2sp|2ql|o
+Müggelseeperle|h||176|Müggelheimer Damm 145|12559||1qs|4y2|o
+City Green Berlin|h||166|Bruno-Taut-Straße 6|12524||1nc|4e5|o
+B&B Hotel Berlin-Alexanderplatz|h||161|Voltairestraße 3a|10179||2g6|37c|o
+25hours Hotel Bikini Berlin|h||149|Budapester Straße 40|10787||2cw|2lv|o
+Lindner Hotel Berlin Am Ku'damm|h|4|146|Kurfürstendamm 24|10719||2cf|2ji|o
+Gat Point Charlie|h||145|Mauerstraße 81-82|10117||2ds|2zu|o
+Hotel de Rome|h|5|145|Behrenstraße 37|10117||2fq|31h|o
+Azimut Hotel Berlin Kurfürstendamm|h|3|135|Joachimsthaler Straße 39-40|10623||2cn|2k8|o
+Adagio Berlin Kurfürstendamm|h||133|Lietzenburger Straße 89a|10719||2b3|2ha|o
+Victor's Residenz-Hotel Berlin Mitte|h|4|133|Am Friedrichshain 17|10407||2jd|3b4|o
+Catalonia Berlin-Mitte|h||131|Köpenicker Straße 80-82|10179||2ej|37i|o
+Ginn City & Lounge Yorck Berlin|h||121|Möckernstraße 49|||29c|2xb|o
+Comfort Hotel Lichtenberg|h||120|Rhinstraße 159|10315||2kn|3zr|o
+ibis Berlin Airport|h||114|Schwalbenweg 47|12526||1j7|46k|o
+Novum Hotel Gates|h|3|107|Knesebeckstraße 8-9|10623||2e0|2hn|o
+Hotel am Borsigturm|h|4|105|Am Borsigturm 1|13507||2yj|27s|o
+Grimm's|h||104|Flottwellstraße 45|10785||2c7|2vk|o
+B&B Hotel|h||100|Brandenburgische Straße 11|10713||28b|2fx|o
+Sorat Hotel Berlin|h||100|Bayreuther Straße 44|10787||2cd|2nq|o
+acama|ah||99|Tempelhofer Ufer 8-9|10963||2as|2zd|o
+martas Hotel Albrechtshof Berlin|h|3|99|Albrechtstraße 8|10117||2hg|2yq|o
+Businesshotel Berlin|h||95||||303|3bq|o
+Waldhotel am See Berlin-Schmöckwitz|h||95|Schmöckwitzer Damm 1G|12527||1ay|50v|o
+Amo by Amano|h||93||||2ij|2zr|o
+Park Plaza Berlin|h||91|Lietzenburger Straße 85|10719||2b9|2hm|o
+Citylight Hotel|h|2|90|Böttgerstraße 23|13357||2oz|2y8|o
+Industriepalast Hostel|ah||90|Warschauer Straße 43|10243||2cg|3gb|o
+Come Inn Berlin Kurfürstendamm Opera|h|3|84|Kurfürstendamm 180|10707||2bd|2eq|o
+June Six|h||84|Knesebeckstraße 80|10623||2cn|2hn|o
+Lux 11|h||72|Rosa-Luxemburg-Straße 11-13|10178||2i6|35u|o
+Good Morning Berlin City West|h|3|70|Kögelstraße|13403||2u7|2jx|o
+Gold Palais Hotel|h||69|Greifswalder Straße 6|10405||2jg|3a7|o
+Hotel Ludwig van Beethoven|h|3|67|Hasenheide 14|10967||27x|38x|o
+martas Hotel Berlin-Mitte|h|3|63|Auguststraße 82|10117||2in|311|o
+St Christopher's Berlin Alexanderplatz Hotel|h||61|Bernhard-Weiß-Straße 8|10178||2hx|37m|o
+Quentin Berlin am Kurfürstendamm|h||60|Xantener Straße 4|10707||2b1|2dv|o
+Zarenhof|h|4|60|Schönhauser Allee 140|10437||2n2|36e|o
+Space Night|ah||50|Leipziger Straße 45|10117||2e8|329|o
+Apple City Hotel|h||48|Wilhelmshavener Straße 71|10551||2iu|2ms|o
+Hotel Neuer Fritz Berlin|h|3|45|Friedrichstraße 105-106|10117||2hn|2zv|o
+Aspria Spa + Sporting Club + Hotel|h||42|Karlsruher Straße 20|10711||2bi|29r|o
+Flottwell Berlin Hotel & Residenz am Park|h||40|Flottwellstraße 18|10785||2be|2uy|o
+Dämeritz Seehotel|h|4|37|Kanalstraße 39|12589||1qj|5lp|o
+Hotel Grenzfall|h|3|36|Ackerstraße 136|13355||2la|302|o
+Erlanger Hof|h|3|33|Erlanger Straße 4|||26c|3bo|o
+Columbia|h||30||||279|2yy|o
+Hotel Rossi|h||28|Lehrter Straße 66|10557||2j5|2t3|o
+Hotel Vivaldi|h|3|28|Knesebeckstraße 29|10623||2cf|2he|o
+Lazarus Gästehaus|h||27||||2l7|2zf|o
+Hotel Obergfell|h||26|Lichtenrader Damm 32-34|12305||1ml|33x|o
+Hotel Atlas|h||25|Bernhardstraße 9|10715||25b|2jt|o
+City Pension Berlin|h||20||||2cx|2cf|o
+Hotel Forsthaus Wannsee|h|3|20|Stölpchenweg 45|14109||1l0|134|o
+Meininger Hotel Berlin Tempelhofer Ufer|ah|3|19|Tempelhofer Ufer 10|10963||2at|2z9|o
+Hommage à Magritte|h||18||||2cd|2hz|o
+Hotel Stadtgut Berlin-Buch|h||18|Alt-Buch 45-51|13125||3da|3v2|o
+Seminar- und Gästehaus Flussbad Gartenstraße|ah||15|Gartenstraße 46-48|12557||1uy|4g0|o
+Hotel garni Aaberna|h||14|Wilhelmshavener Straße 37|10551||2ks|2mw|o
+Hotel-Restaurant Alt Karow|h||12|Alt-Karow 2|13125||35p|3pt|o
+Madflats|h||10|Rheinstraße 61|12159||234|2kx|o
+Hotel Novalis|h|2|9|Novalisstraße 5|10115||2ja|301|o
+Regenbogenfabrik Hostel|ah||9|Lausitzer Straße 21a|10999||2aa|3ae|o
+Hotel Molks|h||8|Marzahner Straße 8|13053||2o4|3xy|o
+Hotel-Pension Mendau|h||6|Stillerzeile 42|12587||1z6|4pv|o
+MM:NT Berlin Lab|h||6|An der Spandauer Brücke 11|10178||2hk|348|o
+Pension Brinn|h||6||||2ef|2gi|o
+Projekt-& Begegnungsstätte (PBS)|ah||6|Krimnitzer Weg 25|12527||1fl|4y0|o
+qnorke|h||6|Am Maselakepark 12|13587||2qu|1m9|o
+Minimal No. 43|ah||4||||29p|3a3|o
+Smartloft Apartments & Art|mh||4||||2kc|34x|o
+Landleben|mh||3||||1y4|tk|o
+Minimal No. 41|ah||3||||29n|3a7|o
+Pension Friedrich-Wilhelm|mh||3||||1zv|2wv|o
+Berlin Mitte Apartment|mh||1|Gipsstraße 16|10119||2im|33v|o
+Hotel Transit Loft|h||1|Immanuelkirchstraße 14A|10405||2k2|3a4|o
+12Monkeys|ah||||||2c2|2cz|o
+1a pension apartment berlin|h|||Milastraße 6|10437||2nw|36c|o
+36 Rooms|ah|||Spreewaldplatz 8|||2ax|3br|o
+A&O Berlin Friedrichshain|h|||Boxhagener Straße 73|10245||2da|3m9|o
+A&O Berlin Hauptbahnhof|ah|||Lehrter Straße 12-15|10557||2jh|2t7|o
+A&O Berlin Kolumbus|h|||Genslerstraße 18|13055||2m8|3ud|o
+A&O Hotel and Hostel Berlin Mitte|ah|||Köpenicker Straße 127-129|10179||2ds|39t|o
+ABRI Apartments Berlin-Mitte|h|||Charlottenstraße 78|10117||2dm|30w|o
+AC Hotel Berlin Humboldthain Park|h|||Hochstraße 3|13357||2p3|2yq|o
+ADAPT APARTMENTS Berlin GmbH|h|||Erich-Thilo-Straße 3|12489||1sp|43u|o
+AMANO Home|h|||Torstraße 52|10119||2j9|35u|o
+AWO Refugim (Flüchtlingsheim)|h|||Nordufer 28|13351||2mx|2j4|o
+Abacus Tierpark Hotel|h|4||Franz-Mett-Straße 3-9|10319||2bg|40l|o
+Abenteuerzentrum im Grunewald|ah|||Eichhörnchensteig 3|14193||23u|238|o
+Abion Villa|h|||Kirchstraße 13|10557||2hn|2od|o
+Adam|h|2||Kaiser-Friedrich-Straße 51|10627||2d3|2bx|o
+Adele Designhotel|h|||Greifswalder Straße 227|10405||2jl|3a1|o
+Adina Apartment Hotel Berlin Checkpoint Charlie|h|4||Krausenstraße 35-36|10117||2e2|32g|o
+Adina Apartment Hotel Berlin Hackescher Markt|h|||An der Spandauer Brücke 11|10178||2hj|349|o
+Adina Apartment Hotel Berlin Mitte|h|||Platz vor dem Neuen Tor 6|10115||2j9|2ww|o
+Adlon Kempinski|h|5||Unter den Linden 77|10117||2fo|2xn|o
+Agata|mh||||||2jk|11k|o
+Air in Berlin|h|||Ansbacher Straße 6|10787||2ci|2n2|o
+Airporthotel Berlin - Adlershof|h|3||Rudower Chaussee 14|12489||1sm|44f|o
+Akademie Berlin-Schmöckwitz|h|4||Wernsdorfer Straße 43|12527||1c1|5de|o
+Albergo City Hotel|h|||Hohenzollerndamm 33|10713||28k|2el|o
+Alecsa Hotel am Olympiastadion|h|||Glockenturmstraße 30|14055||2ee|1pc|o
+Alex Hotel|h|||Greifswalder Straße 3|10405||2jb|3a0|o
+Alexander Plaza|h|||Rosenstraße 1|10178||2hc|349|o
+Alfa Hotel Berlin|h|||Ufnaustraße 1|10553||2jf|2g5|o
+Allee-Hotel Berlin|h|||Köpenicker Allee 60-62|10318||27i|44k|o
+Almansi Hostel|ah|||Eldenaer Straße 60|10247||2h4|3jc|o
+Alper Hotel am Potsdamer Platz|h||||||2cb|2tm|o
+Alte Dorfaue|mh||||||1n0|2to|o
+Am Seddinsee|mh|||Seddinpromenade 2|12527||1cs|52t|o
+Amadeus Central|h|||Hohenzollerndamm 57-58|14199||27l|2al|o
+Amanda Hostel|mo||||||31u|2oo|o
+Amano|h|||Stralauer Platz 31|10243||2dz|3bs|o
+Amano Grand Central|h|||Heidestraße 62|10557||2iw|2uw|o
+Amary City Residence|h||||||2e5|2bx|o
+Amaryl City-Hotel am Kurfürstendamm|h|||Lietzenburger Straße 76|10719||2bd|2i1|o
+Amaya Motel|mo|||Silbersteinstraße 5-7|12051||229|3ef|o
+Ameron Hotel Abion Spreebogen Berlin|h|||Alt-Moabit 99|10559||2hr|2o5|o
+Amstel House Berlin|ah||||||2j8|2lj|o
+Anna 1908|h|||Büsingstraße 1|12161||21r|2in|o
+Aparion Apartments Berlin|h||||||1rt|2bn|o
+Aparotel Berlin|h|3||Osnabrücker Straße 7|10589||2im|2bl|o
+Apart Hotel Residenz Am Deutschen Theater|h||||||2ho|2ye|o
+Apart-Hotel Ferdinand|h||||||2ne|3xa|o
+Apart-Pension Gilka|mh|||Winsstraße 34|10405||2ln|3b2|o
+ApartHotel Landhaus Lichterfelde|h|||Drakestraße 60|12205||1ue|2bj|o
+Aparthotel Christie|h||||||2be|2pv|o
+Aparthotel Thüringer Hof|h|||Neckarstraße 2|||25w|3cu|o
+Apartment Hotel Dahlem|h|||Clayallee 148;150|14195||1yi|23u|o
+Apartment Rosenthal Residence|h|||Rosenthaler Straße 71|10119||2jg|33o|o
+Apartmenthaus Petunie|h|||Petunienweg 142|12357||1s3|3sf|o
+Appartements Eisemann|h|||Bäumerplan 25|12101||24x|2wc|o
+Appartments und private Zimmervermietungen B. Jahn|h|||Prühßstraße 44|12105||1vj|2yx|o
+Arabel Design|h|||Potsdamer Straße 89|10785||2bu|2td|o
+Arco Hotel|h|3||Geisbergstraße 30|10777||2an|2m5|o
+Arcotel John F Berlin|h|||Werderscher Markt 11|10117||2fk|32h|o
+Arcotel Velvet Berlin|h|||Oranienburger Straße 52|10117||2ij|2zv|o
+Arcus Hotel garni|h|||Heerstraße 339-341|13593||2g2|1cs|o
+Arena Inn|h|||Müllerstraße 163|13353||2nf|2sy|o
+Arena Rooms Mitte|h|||Habersaathstraße 40a-42|10115||2k8|2x3|o
+Arktur City Hotel|h|||Otto-Suhr-Allee 74|10585||2fw|2ed|o
+Art Hotel Charlottenburger Hof|h|||Stuttgarter Platz 14|10627||2ct|2bt|o
+Art Nouveau|h|||Leibnizstraße 59|10629||2c5|2f0|o
+Arte Luise Kunsthotel|h|3||Luisenstraße 19|10117||2hd|2xf|o
+Artus Apartments Berlin|h|||Kantstraße 130|10625||2d0|2f4|o
+Axel Hotel|h|||Lietzenburger Straße 15-18|10789||2b9|2n0|o
+Ağa's Hotel|h|||Rhinstraße 42|12681||2fu|40f|o
+B&B HOTEL Berlin-Adlershof|h|||Groß-Berliner Damm 71|12487||1wf|3z5|o
+B&B HOTEL Berlin-Kreuzberg|h|||Dennewitzstraße 44|10785||2ba|2v1|o
+B&B Hotel Berlin City-Ost|h|||Frankfurter Allee 57-59|10247||2fg|3li|o
+B&B Hotel Berlin-Mitte|h|||Albrechtstraße 25|10117||2hy|2yn|o
+B&B Hotel Berlin-Potsdamer Platz|h|2||Potsdamer Straße 90|10785||2c3|2te|o
+B&B Hôtel|h|||Fuggerstraße 13|10777||2b0|2oc|o
+B&B Hôtel|h|||Kaiserdamm 117|14057||2e9|2a9|o
+BackpackerBerlin|ah|||Knorrpromenade 10|10245||2ds|3kf|o
+Bella|h|||Ludwigkirchstraße 10A|10719||2aq|2i8|o
+Bellman Hotel|h|||Karl-Marx-Straße 283|12057||21c|3ff|o
+Berlin Marriott Hotel|h|||Inge-Beisheim-Platz 1|10785||2ef|2wh|o
+Berlin Surf Hostel|ah||||||28o|2wq|o
+Berlin accommo|mh|||Bonhoefferufer 2|||2hl|2bp|o
+Berliner City Pension|mh|||Proskauer Straße 13|10247||2ga|3kb|o
+Berliner bed & breakfast|mh|||Langenscheidtstraße 5a|10827||28e|2sh|o
+Berlinlofts.com|mh|||Stephanstraße 60|10559||2ku|2pp|o
+Bernstein|h|||Nürnberger Straße 46|10789||2bi|2ll|o
+Best Western Hotel Kantstraße Berlin|h|||Kantstraße 111|10627||2d6|2cz|o
+Bett & Buch|h|||Rudower Straße 1|12557||1vt|4e0|o
+Big City Hostel|ah||||||22o|2z0|o
+Big Mama|h|||Koloniestraße 24|13359||2ri|2xm|o
+Birth City Hotel|h||||||2d2|2bx|o
+Bleibtreu Berlin|h|||Bleibtreustraße 31|10707||2be|2gr|o
+Bob W.|h|||Köpenicker Straße 92|10179||2el|36x|o
+Bonverde am Wannsee|h|||Kronprinzessinnenweg 251-252|14109||1pg|1dn|o
+Bornholmer Hof|h|||Bornholmer Straße 92|10439||2q0|36m|o
+Boutique Hotel Fährhaus|h|||Aalemannufer 31|13587||2vo|1q1|o
+Boutique Hotel Kerlin|h|3||Pariser Straße 37|10707||2aw|2g3|o
+Brandies Hotel Berlin Messe|h|3||Kaiserdamm 27|14057||2e6|261|o
+Brauhaus Spandau|h|||Neuendorfer Straße 1|13585||2mp|1lf|o
+Buntzel Bettchen|mh|||Schulzendorfer Straße 104|12526||1kr|4g2|o
+Bärlin|h|||Scharnweberstraße 17-20|13405||2ta|2j0|o
+Bärliner Pension|mh|||Frankfurter Allee 282|10317||2e9|3vw|o
+Bölsche Hotel|h|||Bölschestraße 126|12587||1x2|4tb|o
+CVJM - Haus Schöneberg|ah|||Karl-Heinrich-Ulrichs-Straße 10|10787||2bq|2qb|o
+CVJM Hostel - Jugend Gästehaus Kaulsdorf|ah|||Mädewalder Weg 65|12621||2eh|4j2|o
+Café-Hotel M68|h|||Mauerstraße 68|10117||2e9|2zf|o
+Calma Berlin Mitte|h|||Linienstraße 139-140|10115||2io|30d|o
+Candlewood Suites by IHG|h|||Franklinstraße 25|10587||2gv|2io|o
+Carolinenhof|h|3||Landhausstraße 10;10a|10717||28g|2j8|o
+Casa Chabeli|mh|||Boothstraße 18|12207||1tb|2hk|o
+Central|ah||||||2na|3du|o
+Central Hotel|h|||Holzhauser Straße 2|13509||2wf|2a3|o
+Central Inn|h|||Alt-Moabit 126|10557||2hs|2rm|o
+Centro Park Hotel Berlin Neukölln|h|4||Buschkrugallee 60|12359||1zq|3gd|o
+Chill Inn Berlin|ah||||||2bt|3s9|o
+Château Royal|h|||Mittelstraße 3|10117||2g9|2z7|o
+Citadines|h|||Olivaer Platz|10707||2b3|2ew|o
+City Guesthouse Pension Berlin|h|||Gleimstraße 24|10437||2oh|368|o
+City Hotel am Kurfürstendamm|h|3||Kurfürstendamm 173-174|10707||2bc|2e2|o
+City Pension Sanader|h||||||1wz|2yx|o
+City Stop Berlin|mh|||Potsdamer Straße 118|10785||2be|2sr|o
+City-Apartment Berlin|mh|||Barbarossastraße 43|10779||296|2n3|o
+City-Inn Berlin|mh|||Hauptstraße 113-115|10827||26b|2oz|o
+Cityblick|h|||Kantstraße 71|10627||2da|2be|o
+Clipper City Home|h||||||2fq|30c|o
+Coffee Inn Hostel|ah|||Pallasstraße 35|10781||29q|2s2|o
+Comebackpackers|ah|||Adalbertstraße 97|10999||2bc|382|o
+Corner Hostel|ah|||Driesener Straße 17|10439||2q8|34s|o
+Cortina|h|||Kantstraße 140|10623||2cy|2gm|o
+Cosmo|h|||Spittelmarkt 13|10117||2el|33h|o
+Courtyard by Marriott Berlin Mitte|h|||Axel-Springer-Straße 55|10117||2e2|32z|o
+Cube Lodges|h||||||2kp|2yq|o
+DJH Berlin International|ah|||Kluckstraße 3|10785||2cp|2sv|o
+DJH Berlin-Wannsee|ah|||Badeweg 1|14129||1sm|1fg|o
+Das Andere Haus VIII|h||||||29k|3qu|o
+Die Botschaft|h|||Treskowallee 92|10318||26x|422|o
+Die Fabrik|ah|||Schlesische Straße 18|10997||2b0|3fw|o
+Don-Bosco-Zentrum Berlin|ah|||Otto-Rosenberg-Straße 1|12681||2ph|47q|o
+Dori's 108|mh|||Wünsdorfer Straße 108|12307||1g2|31o|o
+Dorint Adlershof|h|3||Rudower Chaussee 15|12489||1sc|44l|o
+Dorint Kurfürstendamm|h|||Augsburger Straße 41|10789||2c1|2k6|o
+Dormero Berlin Ku'damm|h|||Eislebener Straße 14|10789||2bg|2kt|o
+Down Town Motel Berlin|mo|||Müggelheimer Damm 273|12559||1na|53r|o
+Dream Apartments|h|||Hohenzollerndamm 11|10717||29x|2il|o
+East Side Hotel|h|||Mühlenstraße 6|10243||2ca|3fr|o
+East West Hostel|ah||||||2mi|2xw|o
+East West Hotel|ah|||Köpenicker Straße 85|12683||2ax|4ck|o
+EastSeven Berlin Hostel|ah|||Schwedter Straße 7|10119||2kn|363|o
+Eastener Hostel|ah|||Novalisstraße 14|10115||2j5|2zy|o
+Eastpax Hostel|ah|||Freienwalder Straße 16|13055||2n3|3ut|o
+Eberty|h|||Ebertystraße 13|||2i5|3hp|o
+Eckstein|h|||Schildhornstraße 72|12163||21c|2g2|o
+Eigenart Appartements|h|||Neue Hochstraße 53|13347||2m1|2wa|o
+Elba|mh|||Bleibtreustraße 26|10707||2bg|2gn|o
+Elifim|h|||Staakener Straße 87|13583||2lf|1gs|o
+EnergieHotel|h|3||Wielandstraße|10625||2cv|2fn|o
+Estrel Hotel|h|4|||||23v|3jp|o
+Europa City|h|||Konstanzer Straße 60|10707||2aq|2ep|o
+Eurostars Berlin|h|||Friedrichstraße 99|10117||2h0|305|o
+Evangelische Bildungsstätte auf Schwanenwerder|mh||||14129||1x4|1av|o
+Excellent Apartments|h|||Zwinglistraße 25|10555||2if|2jf|o
+FEZ-Berlin, Bungalowdorf Nord|ah|||An der Wuhlheide 209|12459||21z|47y|o
+FeWo Berlin in grün|mh|||Kaunstraße 10|14163||1td|1sf|o
+Ferienwohnung Gerke|mh||||||1s7|21i|o
+Ffa62|mh||||||2fb|3lj|o
+Fjord Hotel Berlin|h|||Bissingzeile 13|10785||2c9|2uw|o
+Flow|ah|||Schönhauser Allee 133a|10437||2np|36i|o
+Flower's Boardinghause|h|||Mulackstraße 1|10119||2iv|359|o
+Frosch-Hostel|ah||||||2pi|34m|o
+Garden Living|h|||Invalidenstraße 101|10115||2jl|2xo|o
+Garner Checkpoint Charlie|h|||Hedemannstraße 11/12|10969||2c6|306|o
+Garner Hotel|h|||Albrecht-Achilles-Straße 57|10709||2a6|2cd|o
+Garner Hotel Berlin - Gendarmenmarkt by IHG|h|||Charlottenstraße 66|10117||2ea|30s|o
+Garner Hotel Berlin - Spandau by IHG|h|||Freiheit 5|13597||2ke|1md|o
+Garner Hotel Berlin Mitte|h|4||Zimmerstraße 88|10117||2dh|2zw|o
+Gasteiner Hof|h|||Gasteiner Straße 8|10717||27w|2hv|o
+Generator Berlin Alexanderplatz|ah|||Otto-Braun-Straße 65|10178||2hy|383|o
+Generator Berlin Mitte|ah|||Oranienburger Straße 65|10117||2ib|30q|o
+Generator Berlin Prenzlauer Berg|ah|||Storkower Straße 160|10407||2jl|3ik|o
+Gikon|ah|||Beusselstraße 52|10553||2k4|2j7|o
+Goldmarie|h||||||2dy|3hg|o
+Good Morning+ Berlin City East|h|3||Ruschestraße 45|10367||2he|3qs|o
+Goodman's Living|h|||Wilmersdorfer Straße 36|10585||2eq|2cp|o
+Grand Hostel Berlin Classic|ah|||Tempelhofer Ufer 14|10963||2ax|2yt|o
+Grand Hostel Berlin Urban|ah|3||Sonnenallee 6|12047||27v|3aa|o
+Grand Inn Hotel Weißensee|h|||Berliner Allee 39|13088||2ou|3hg|o
+Green Eggs and Ham|ah|||Novalisstraße 2|10115||2j5|303|o
+Green-Hostel|ah|||Berliner Allee 41|13088||2ou|3hg|o
+Grimm's Hotel|h||||||2dn|34i|o
+Gunia|h|||Eisenacher Straße 10|10777||2ap|2p1|o
+Gäste-Etage|mh|||Osloer Straße 12|13359||2r0|2z3|o
+Gästehaus|h||||||2dz|2ss|o
+Gästehaus Axel Springer|h|||Föhrer Straße 14|13353||2mt|2oj|o
+Gästehaus Daehn|mh|||Weinmeisterhornweg 163|13593||2fj|18v|o
+Gästehaus L’Aiglon|mh|||Kurt-Schumacher-Damm 123|||2rm|2fe|o
+Gästehaus PaPa|mh||||||2zb|2rk|o
+Gästehaus Pumpe|ah|||Lützowstraße 42|10785||2cu|2rn|o
+Gästehaus Rosemarie Reichwein|ah|||Kranzallee 36|14055||2d0|1t2|o
+Gästehaus der Humboldt-Universität zu Berlin|mh|||Tucholskystraße 13a|10117||2ht|30u|o
+Gästezimmer Gudrun|mh|||Bleibtreustraße 17|10623||2c8|2gr|o
+H+ Hotel Berlin Mitte|h|||Chausseestraße 118|10115||2jk|2yl|o
+H10 Berlin Ku'damm|h|4||Joachimsthaler Straße 31-32|10719||2bw|2k2|o
+H24 Hotel DXC - Gästehaus DONG XUAN|h|||Herzbergstraße 138;139|10365||2is|3rg|o
+HCS holiday home|mh||||||28z|35v|o
+HOLI Hostel & Hotel|ah|||Wönnichstraße 69,71|10317||2ck|3u7|o
+HSH Hotel Apartments Mitte|h|||Invalidenstraße 32-33|10115||2jz|2yn|o
+HW Hotel "Haus am Niederfeld"|h|||Am Niederfeld 21|12621||2c8|4ie|o
+Habyt - The Waterfront|h|||Hauptstraße 2-3|10317||2bp|3nr|o
+Hansablick Garni|h|3||Flotowstraße 6|10555||2g7|2ll|o
+Happy Hotel Berlin|ah|||Grunewaldstraße 33|10823||28d|2oc|o
+Happy go Lucky|ah|||Stuttgarter Platz 17|10627||2cs|2bl|o
+Haus Bismarck|h|||Bismarckallee 3|14193||28x|26r|o
+Haus Gotland|h||||||1ta|2kk|o
+Haus Kreisau|ah|||Sakrower Kirchweg 79|14089||1w7|10q|o
+Haus Pro-social|h|||Blumberger Damm 12|12683||2j1|4dm|o
+Heart of Gold Hostel Berlin|ah|||Johannisstraße 11|10117||2i5|30u|o
+Hecker's Hotel|h|||Grolmanstraße 35|10623||2cb|2i1|o
+Henri Hotel Berlin|h|||Meinekestraße 9|10719||2bm|2jb|o
+Herberge Fritz-Lesch-Straße|ah||||||2nc|3nw|o
+High Park|h|||Gabriele-Tergit-Promenade 21|10963||2ce|2w1|o
+Holiday Inn Berlin City Center East - Prenzlauer Allee|h|||Prenzlauer Allee 169|10409||2om|3ay|o
+Holiday Inn Berlin City West|ah||||||2ml|20v|o
+Holiday Inn Express Hotel Berlin City Centre|h|||Stresemannstraße 49|10963||2bv|2z1|o
+Homaris Westside|h|||Bundesallee 31a|10717||28n|2jt|o
+Honigmond Hotel|h||||10115||2jj|303|o
+Hostel Ballhaus Berlin|ah|||Chausseestraße 102|10115||2k9|2xl|o
+Hostel Classic Plus|ah|||Neuköllnische Allee 128|12057||216|3m3|o
+Hostel Delisa|ah||||||2f9|4id|o
+Hostel Pfefferbett|ah|||Christinenstraße 18-19|10119||2k3|364|o
+Hostel am Kurti|ah||||||2tb|2is|o
+Hostel am Kurtti|ah||||||2t9|2ix|o
+Hotel "Alte Feuerwache"|h|||Waldowstraße 1|13053||2o3|3ta|o
+Hotel & Restaurant Plovdiv|h||||||1ji|4a8|o
+Hotel - Pension Bregenz|h||||||2aq|2f0|o
+Hotel - Pension Schäfer|h|3||Schnellerstraße 36|12439||1yp|3zf|o
+Hotel 103|h|||Schönhauser Allee 103|10439||2q3|36z|o
+Hotel 26|h||||||2ep|3hc|o
+Hotel 38|h|||Oranienburger Straße 38|10117||2if|30r|o
+Hotel 4 Youth|h|||Bernauer Straße 45|10435||2md|33o|o
+Hotel AI Königshof|h|||Stuttgarter Platz 7|10627||2cx|2cl|o
+Hotel Abendstern|h||||||2cx|2ci|o
+Hotel Adelante|h||||||2j8|30p|o
+Hotel Albertin|h||||||2oz|3je|o
+Hotel Alibaba|mh|||Mainzer Straße 4|12053||26y|3ap|o
+Hotel Alte Galerie|h|||Leibnizstraße 48|10629||2c0|2f3|o
+Hotel Alter Markt|h||||||1w2|4gn|o
+Hotel Altstadt Spandau|h|||Wasserstraße 4|13597||2lj|1ld|o
+Hotel Am Wasserturm|h|||Staakener Straße 23|13581||2le|1dy|o
+Hotel Amano|h|||Auguststraße 43|10119||2j7|33w|o
+Hotel Ambert|h||||||29v|2dw|o
+Hotel Ambiente|h|||Gossowstraße 11|10777||2ad|2on|o
+Hotel Amelie|h|3||Reinhardtstraße 21|10117||2hs|2yo|o
+Hotel Amelie|h|||Kaiserdamm 29|14057||2e5|25s|o
+Hotel Aquino|h|||Hannoversche Straße 5b|10115||2iv|2yv|o
+Hotel Arche|mh||||||2d6|2cf|o
+Hotel Arrival|h|||Lietzenburger Straße 30|10789||2ba|2kw|o
+Hotel Aster an der Messe|h|3||Reichsstraße 105|14052||2ea|22z|o
+Hotel Astrid am Kurfürstendamm|mh|||Bleibtreustraße 20|10623||2by|2gp|o
+Hotel Atlantic|h|||Zadekstraße 1a|12351||1tx|3kg|o
+Hotel Augusta|h|||Fasanenstraße 22|10719||2bz|2iw|o
+Hotel Azur|h||||||2e9|4ka|o
+Hotel B1|h|||Am Niederfeld 7|12621||2c8|4ho|o
+Hotel B1 Tourist|h|||Alt-Kaulsdorf 18|12621||2cq|4hl|o
+Hotel Bel Air|h|3|||||35y|3nu|o
+Hotel Bellevue|h|||Emser Straße 19|10719||2aa|2gz|o
+Hotel Benn|h|||Ritterstraße 1a|13597||2lz|1ko|o
+Hotel Berlin Mitte by Campanile|h|||Invalidenstraße 98|10115||2ji|2xh|o
+Hotel Berlin Potsdamer Platz|h|||Hallesche Straße 10|10963||2bs|2yf|o
+Hotel Berlin, Berlin|h|||Lützowplatz 17|10785||2cd|2pp|o
+Hotel Berliner Bär|h|3||Ringbahnstraße 6-8|12099||221|31p|o
+Hotel Birgit|h|||Schwedter Straße 15|10119||2kt|35n|o
+Hotel Bolgerini Inn|h|||Proskauer Straße 38|10247||2fq|3ju|o
+Hotel Bongard|h|||Holzhauser Straße 180|13509||2za|2gt|o
+Hotel Bristol Berlin|h|||Kurfürstendamm 27|10623||2cd|2iv|o
+Hotel Buchholz|h|3||Bucher Straße 17|13127||374|3ej|o
+Hotel Buckow|h||||||1q8|3e1|o
+Hotel Casa Camper Berlin|h|||Weinmeisterstraße 1|10178||2ii|349|o
+Hotel Castell Berlin|h|||Wielandstraße 24|10707||2be|2ff|o
+Hotel Christophorus|h|||Schönwalder Allee 26/3|13587||2uc|1ia|o
+Hotel City B|h|3||Potsdamer Straße 129|10783||2am|2sn|o
+Hotel Comenius|h|2||Grünberger Straße 22|10243||2es|3h5|o
+Hotel Dada Art Berlin|h|||Alfred-Kowalke-Straße 34|10315||2d0|3zu|o
+Hotel Delta|h|||Pohlstraße 58|10785||2bn|2st|o
+Hotel Dietrich-Bonhoeffer-Haus|h|||Ziegelstraße 30|10117||2hw|30d|o
+Hotel Eden am Zoo|h|||Uhlandstraße 184|10623||2ch|2ih|o
+Hotel Enzian|h||||||1wu|2cs|o
+Hotel Friedenau, Das Literaturhotel Berlin|h|||Fregestraße 68|12159||231|2lt|o
+Hotel Garni Wilhelmsruher Damm|h|||Wilhelmsruher Damm 166|13435||325|2ob|o
+Hotel Gendarm|h||||||2ej|30r|o
+Hotel Gendarm nouveau|h|||Charlottenstraße 61|10117||2el|30q|o
+Hotel Graf Pückler|h|||Schönwalder Straße 21|13347||2mw|2vc|o
+Hotel Grand Inn|h|||Marzahner Chaussee 200|||2i2|44v|o
+Hotel Grüner Baum|h|||Alt-Gatow 6|14089||288|1e4|o
+Hotel Guzulka|h|||Alt-Rudow 1|12357||1po|3ru|o
+Hotel Hackescher Markt|h|||Große Präsidentenstraße 8|10178||2hs|33h|o
+Hotel Haubach|h|||Haubachstraße 22|10585||2fo|2cc|o
+Hotel Hauptstadtperle|h|||Kreutzigerstraße 20|10247||2f1|3jv|o
+Hotel Herbst|h|||Moritzstraße 20|13597||2lv|1k8|o
+Hotel Hildebrandt|h|||Chemnitzer Straße 143|12621||29h|4g6|o
+Hotel Ibis Berlin Spandau|h|||Klosterstraße 4|13581||2kl|1j1|o
+Hotel Indigo|h|||Mühlenstraße 13-19|10243||2cp|3ek|o
+Hotel Indigo Berlin Ku'damm|h|||Hardenbergstraße 15|10623||2dj|2j3|o
+Hotel Johann|h|||Johanniterstraße 8|10961||2a6|334|o
+Hotel Kaiser|h||||||2ee|29d|o
+Hotel Karlshorst|h|||Treskowallee 89|10318||26z|429|o
+Hotel Klassik Berlin|h|3||Revaler Straße 6|10245||2dq|3hg|o
+Hotel Kubrat an der Spree|h|||Freiheit 10-11|12555||1wr|4gs|o
+Hotel Landhaus Alpinia|h|||Säntisstraße 32|12107||1pf|30w|o
+Hotel Landhaus Schlachtensee|h|||Bogotastraße 9|14163||1uh|1rr|o
+Hotel Larat|h|||Ollenhauerstraße 111|13403||2um|2jk|o
+Hotel Leonardo|h|||Kurfürstendamm 35|10719||2c1|2hz|o
+Hotel Lindenufer|h|||Breite Straße 36|13597||2ly|1li|o
+Hotel Luc, Autograph Collection|h|||Charlottenstraße 50-52|10117||2fd|30m|o
+Hotel Lützow|h|2||Keithstraße 38|10787||2d1|2os|o
+Hotel M-Pire|h|||Rudower Straße 160|12351||1sk|3n8|o
+Hotel MANI by AMANO|h|3||Torstraße 136|10119||2jh|330|o
+Hotel Maison am Adenauerplatz|h|3||Brandenburgische Straße 37|10707||2aw|2dc|o
+Hotel Nest|h||||||1rx|3os|o
+Hotel Nova|h|||Weitlingstraße 15|10317||2dx|3ud|o
+Hotel Oderberger|h|||Oderberger Straße 57-59|10435||2lw|362|o
+Hotel Palacina|h|||Winterfeldtstraße 3|10781||2a7|2s3|o
+Hotel Pension Arta|h|||Kaiser-Friedrich-Straße 63|10627||2dq|2c1|o
+Hotel Pension Blumenbach|h||||||2ms|4a1|o
+Hotel Pension Cannaletto|mh|||Burgemeisterstraße 2|12099||1ze|2za|o
+Hotel Pension Delta|h|||Belziger Straße 1|10823||285|2rf|o
+Hotel Pension Elegia|h|||Niebuhrstraße 74|10629||2ci|2ft|o
+Hotel Pension Fasanen Haus|h|||Fasanenstraße 73|10719||2by|2iz|o
+Hotel Pension Margrit|h|||Brandenburgische Straße 24|10707||2ae|2do|o
+Hotel Pension Reiter|ah|||Palisadenstraße 53|10243||2gi|3e6|o
+Hotel Pension Spree|h|||Trautenaustraße 19|10717||29d|2jk|o
+Hotel Pension Streuhof|mh||||||2oq|3gj|o
+Hotel Petit|h|||Königstraße 10|14109||1p5|197|o
+Hotel Potsdamer Hof Berlin Am Potsdamer Platz|h|||Potsdamer Straße 68|10785||2cn|2tv|o
+Hotel Potsdamer Inn|h|3||Potsdamer Straße 145|10783||2ab|2sh|o
+Hotel Prens|h|||Kottbusser Damm 102|||29z|38y|o
+Hotel Pullman Berlin Schweizerhof|h|||Budapester Straße 25|10787||2cz|2nl|o
+Hotel Queen’s Residenz|h|||Am Schlangengraben 16|13597||2kh|1nc|o
+Hotel Ravenna|h|||Grunewaldstraße 8-9|12165||1zu|2g0|o
+Hotel Romy by Amano|h|||Invalidenstraße 53A|10557||2it|2ur|o
+Hotel Sachsenhof|h|||Motzstraße 7|10777||2ay|2pm|o
+Hotel Schulz|h|||Stralauer Platz 36|10243||2dq|3cj|o
+Hotel Schöneberg|h|3||Hauptstraße 135|10827||276|2qh|o
+Hotel Sedes|h|||Prenzlauer Promenade 48|13089||2sp|3aw|o
+Hotel Seifert|h|||Uhlandstraße 162|10719||2b7|2ia|o
+Hotel Siemensstadt|h|||Jugendweg 4|13629||2lt|21x|o
+Hotel Spreewitz|h|||Kantstraße 104|10627||2d6|2cc|o
+Hotel St.-Michaels-Heim|h|||Bismarckallee 23|14193||283|250|o
+Hotel Stern|mh||||||2d1|2bx|o
+Hotel Sylter Hof|h||||||2cb|2ok|o
+Hotel Süden|h||||||1rk|3p8|o
+Hotel Tagungshaus Tiergarten|h|||Körnerstraße 1|10785||2c0|2u4|o
+Hotel Tiergarten|h|3||Alt-Moabit 89|10559||2ib|2ni|o
+Hotel Transit|h|||Hagelberger Straße 53|10965||28x|2z1|o
+Hotel VITA Berlin|h|||Heerstraße 12-14|14052||2dy|22d|o
+Hotel Villa Kastania Berlin|h|||Kastanienallee 20|14052||2e7|22h|o
+Hotel Waldzeit|h|||Kablower Weg 87|12526||1kf|4ip|o
+Hotel ZOE|h|||Große Präsidentenstraße 6-7|10178||2hr|33e|o
+Hotel Zoo|h|||Kurfürstendamm 25|10719||2cc|2je|o
+Hotel Zu Hause|h|||Kleiststraße 35|10787||2be|2p2|o
+Hotel am Buschkrugpark|h|2|||||1yp|3hd|o
+Hotel am Hermannplatz|h|||Kottbusser Damm 24|10967||28j|39p|o
+Hotel am Schloss Köpenick|h|||Grünauer Straße 17-21|12557||1vf|4ec|o
+Hotel am Zwickauer Damm|h||||||1q2|3qx|o
+Hotel an der Weide|h|||Alt-Mahlsdorf 21|12623||2ct|4od|o
+Hotel artim|h|||Fuggerstraße 20|10777||2b3|2ns|o
+Hotel de France|h|3|||||2rj|2m9|o
+Hotel ibis Berlin Mitte|h|||Prenzlauer Allee 4|10405||2jf|385|o
+Hotel und City-Camping Berlin Siemensstadt|h||||||2ov|1za|o
+Hotel und Rasthof Grunewald|h|3|||||1t2|1h0|o
+Hotel-Engelke|h|||Adersleber Weg 3|12685||2lb|4bm|o
+Hotel-Pension Charlottenburg|h|||Pfalzburger Straße 87|10719||2b8|2hs|o
+Hotel-Pension Dahlem|h|||Unter den Eichen 89a|12205||1vs|28l|o
+Hotel-Pension Draheim|h|||An der Schule 38|12623||2dv|4qv|o
+Hotel-Pension Funk|h|||Fasanenstraße 69|10719||2bn|2iy|o
+Hotel-Pension Waizenegger|mh|||Mommsenstraße 6|10629||2c7|2gk|o
+Hotel-Pension am Savignyplatz|mh|||Kantstraße|10623||2d0|2h7|o
+Hyperion Hotel Berlin|h|||Prager Straße 12|10779||29n|2km|o
+Hôtel Atrium Charlottenburg|h|3||Kaiser-Friedrich-Straße 53|10627||2d0|2by|o
+Hüttenpalast|h|||Hobrechtstraße 66|12047||28d|3ag|o
+IB Wohnheim|ah|||Trachenbergring 71-83|12249||1rg|2v0|o
+INNSiDE Berlin Mitte|h|4||Chausseestraße 33|10115||2ki|2xs|o
+Ibis Berlin Hauptbahnhof|h|||Invalidenstraße 53|10557||2iv|2ut|o
+Ibis Berlin Kurfuerstendamm|h|||Bayreuther Straße 39|10787||2c2|2nq|o
+Ibis Berlin Messe|h|||Messedamm 10|14057||2da|25t|o
+Ibis Budget|h|||Anhalter Straße 6|10963||2co|2yu|o
+Ibis Budget|h||||||2c5|2nq|o
+Ibis Hotel|h|3||Jahnstraße 13|12347||20i|3fh|o
+Il Castello|h|||Karower Straße 1|13125||3cu|3ur|o
+Inn Berlin|ah|||Prinzenallee 49|13359||2rw|2zd|o
+Insel Rügen|mh|||Pariser Straße 39|10707||2au|2ga|o
+Insor Berlin|mh|||Samariterstraße 15|10247||2gf|3lj|o
+InterContinental Berlin|h|||Budapester Straße 2|10787||2dd|2ny|o
+IntercityHotel Berlin Hauptbahnhof|h|4||Katharina-Paulus-Straße 5|10557||2hw|2tv|o
+IntercityHotel Berlin Ostbahnhof|h|3||Am Ostbahnhof 5|10243||2e6|3cd|o
+Intervarko|mh|||Greifswalder Straße 225|10405||2jq|3a5|o
+Ivbergs Hotel|h|||Heerstraße 5|14052||2dt|22y|o
+JETpak ALTERNATIVE|ah||||||2a6|3f5|o
+JW Marriott Hotel Berlin|h|||Stauffenbergstraße 26|10785||2de|2t3|o
+Jetpak|ah||||||21s|238|o
+Jugendbegegnungsstätte Spreeinsel|ah||||||28l|3ph|o
+Jugendbildungsstätte Kaubstraße|ah||||||27z|2ec|o
+Jugenddorf am Müggelsee|ah|||Fürstenwalder Damm 838|12589||1wt|55b|o
+Jugendgästehaus Falkenberg|mh|||Dorfstraße 12|13057||2ui|460|o
+Jugendgästehaus Köpenicker Kanusportclub|ah|||Weiskopffstraße 15|12459||1zg|465|o
+Jugendgästehaus Lichterfelde|ah|||Osdorfer Straße 121|12207||1oi|2ff|o
+Jugendgästehaus Mitte|ah|||Antwerpener Straße 40|13353||2oe|2pq|o
+Jugendgästehaus Schwanenwerder|ah||||||1x9|1bj|o
+Jugendherberge Berlin-Ostkreuz|ah|||Marktstraße 9-12|10317||2ch|3mw|o
+KPM Hotel & Residences|h|||Englische Straße 6|10587||2fo|2kb|o
+Kallmeyer|h|||Seegefelder Straße 75|13583||2ls|1fs|o
+Karibuni|h||||||25q|3bz|o
+Karl Marx Hostel|ah||||||248|3e7|o
+Kastanien Pension|mh|||Ridbacher Straße 21|12623||2fo|4pb|o
+Kastanienhof|h|||Kastanienallee 65|10119||2kz|34t|o
+Kiez Hostel Berlin|ah|||Marchlewskistraße 88|10243||2e2|3ga|o
+Kiez Pension|h|||Jungstraße 41|10247||2f7|3lw|o
+Kima|h|||Wielandstraße 27|10707||2bf|2fj|o
+Kinder- und Jugenderholungsstätte Teufelssee|ah||||||297|1u6|o
+Kinder-, Jugend- und Gästehaus am Wannsee|mh|||Badeweg 7|14129||1t7|1e2|o
+Kleist|h|||Darmstädter Straße 7|10707||2an|2g9|o
+Kolo 77|h|||Koloniestraße 77|13359||2tw|2yr|o
+Kurfürst|mh|||Bleibtreustraße 34|10707||2bl|2gr|o
+Landmark eco Hotel Berlin|h||||||2bx|2ak|o
+Lebensquelle|h||||||2dk|32w|o
+Lekkerurlaub|ah|||Graefestraße 89|10967||29w|38h|o
+Leonardo Berlin Mitte|h|4||Bertolt-Brecht-Platz 4|10117||2hn|2ze|o
+Leonardo Hotel|h|||Rudower Straße 80|12351||1tx|3kn|o
+Leonardo Hotel Berlin|h|3|||||2ew|2cm|o
+Leonardo Royal Hotel Berlin Alexanderplatz|h|||Otto-Braun-Straße 90|10249||2ix|39m|o
+Les Nations|h|3||Zinzendorfstraße 6|10555||2hu|2k8|o
+Lette 'm Sleep|ah|||Lettestraße 7|10437||2ng|38b|o
+Limehome|h||||||21d|2yw|o
+Limehome|mh|||Sybelstraße 14|10629||2by|2d2|o
+Lindemann's|h||||||29m|2se|o
+Linnen|h|||Eberswalder Straße 35|10437||2mv|35m|o
+Living Hotel Berlin-Mitte|h|4||Neue Roßstraße 13|10179||2ep|35f|o
+Living Hotel Großer Kurfürst|h|4||Neue Roßstraße 11-12|10179||2eq|35k|o
+Living Hotel Weißensee|h|4||Parkstraße 87|13086||2qf|3j1|o
+Living in the box|ah||||||2eq|37s|o
+Locke at East Side Gallery|h|||Mühlenstraße 61-63|10243||2cz|3dl|o
+Lodgecity Berlin|ah|||Storkower Straße 118|10407||2l1|3h3|o
+Lotti|mh||||||2el|3go|o
+Louisas Place|h|||Kurfürstendamm 160|10709||2b6|2cr|o
+Lulu Guldsmeden|h|3||Potsdamer Straße 67|10785||2ca|2tr|o
+Main Station Hotel & Hostel|ah|||Quitzowstraße 110|10559||2kv|2ns|o
+Majesty|mh|||Mommsenstraße 55|10629||2c8|2ep|o
+Mark Apart Hotel|h|3|||||2bd|2hs|o
+Marubang Pension|mh|||Hauptstraße 113-115|10827||26a|2oz|o
+Matzbach|h|||Marheinekeplatz 15|||28c|31v|o
+Max Brown|h|||Uhlandstraße 49|10719||2ah|2hy|o
+Me and All Hotel Berlin East Side|h|3||An der Schillingbrücke 2|10243||2e4|3bc|o
+Meininger|h|||Schönhauser Allee 19|10435||2kh|36r|o
+Meininger Berlin Airport|h|||Alexander-Meißner-Straße 1|12526||1in|465|o
+Meininger Hotel Berlin Tiergarten|h|||Turmstraße 25|10559||2io|2nn|o
+Meininger Hotel Tiergarten|h|||Turmstraße 25|||2ir|2nm|o
+Meininger Hotels|ah|||Oranienburger Straße 67-68|10117||2i9|30z|o
+Melarose|h|||Greifswalder Straße 199|10405||2kt|3bi|o
+Meliá Berlin|h|4||Friedrichstraße 103|10117||2h9|2zx|o
+Mercure Berlin Wittenbergplatz|h|||Wittenbergplatz 3|10789||2bm|2n5|o
+Mercure Hotel + Residenz Berlin Checkpoint Charlie|h|4||Schützenstraße 11|10117||2dq|31a|o
+Mercure Hotel Berlin City|h|||Invalidenstraße 38|10115||2ju|2xz|o
+Mercure Hotel Berlin City West|h|||Ohmstraße 4-6|13629||2l9|23u|o
+Mercure Hotel Berlin Zentrum|h|||Fuggerstraße 8|10777||2b5|2on|o
+Mercure Hotel Chateau|h|||Knesebeckstraße 38-49|10719||2bk|2ha|o
+Metropol Hostel|ah|||Mehringdamm 32|||29m|2zr|o
+Michelberger Hotel|h|||Warschauer Straße 39-40|10243||2cm|3gg|o
+Midel Hostel|ah|||Lückstraße 1-2|10317||2bz|3rb|o
+Midi Inn|h|||Veteranenstraße 10|10119||2ki|33l|o
+Midi-Inn City West|h||||||2be|2fj|o
+Miles Hotel Berlin|h|||Jungfernstieg 7A|12207||1s5|2ja|o
+Miniloft|h|||Friedrichstraße 23|10969||2c9|311|o
+Miniloft Mitte Apartment Hotel|h|||Hessische Straße 5|10115||2jf|2xl|o
+Minimal hostel|ah|||Schlesische Straße 22|10997||2at|3g4|o
+Mit-Mensch|h|||Ehrlichstraße 48|10318||26a|3zr|o
+Morgenland|h|||Finckensteinallee 23-27|12205||1sg|2cr|o
+Motel Blue Messe|h|||Kaiserdamm 82|14057||2dz|25b|o
+Motel Home Berlin|mo||||||21b|37y|o
+Motel One Berlin-Bellevue|h|||Paulstraße 21|10557||2gx|2qz|o
+Motel One Berlin-Hackescher Markt|h|||Dircksenstraße 36|10179||2hs|35i|o
+Motel One Berlin-Hauptbahnhof|h|||Invalidenstraße 54|10557||2ii|2tl|o
+Motel One Berlin-Mitte|h|||Prinzenstraße 40|10969||2ci|36b|o
+Motel One Berlin-Spittelmarkt|h|||Leipziger Straße 50|10117||2eb|33d|o
+Motel One Berlin-Tiergarten|h|||An der Urania 12|10787||2c1|2om|o
+Motel One Potsdamer Platz|h|||Leipziger Platz 12|10117||||o
+Motel Plus Berlin|h|||Silbersteinstraße 30-34|12051||228|3df|o
+Moxy Berlin Humboldthain Park|h|||Hochstraße 2|||2p6|2yu|o
+Moxy Berlin Ostbahnhof|h|3||Andreasstraße 76-78|10243||2ee|3bg|o
+Myer's Hotel|h|4||Metzer Straße 26|10405||2k1|383|o
+Märkischer Hof|h|||Linienstraße 133|10115||2ip|2zt|o
+Müggelseepension|mh||||||1wb|4tu|o
+NH Berlin Alexanderplatz|h|||Landsberger Allee 26|10249||2hp|3dc|o
+NH Berlin Kreuzberg|h|4||Heinrich-Heine-Platz 11|10179||2d1|37j|o
+NH Berlin Kurfürstendamm|h|||Grolmanstraße|10623||2ch|2i2|o
+NH Berlin Potsdamer Platz|h|||Stresemannstraße 47|10963||2bs|2z4|o
+NH Collection|h|||Friedrichstraße 96|10117||2gs|301|o
+NH Collection Berlin Mitte am Checkpoint Charlie|h|||Leipziger Straße 106-111|||2e9|302|o
+NYX Hotel Berlin Köpenick by Leonardo Hotels|h|||Grünauer Straße 1|12557||1vp|4ea|o
+Nena Hostel|ah||||||2sq|2wy|o
+Nena Hostels|ah||||||2sp|2wy|o
+Neohostel|h|||Grünauer Straße 192|12557||1s8|4en|o
+Neu-Helgoland|h|||Neuhelgoländer Weg 1|12559||1rl|59k|o
+New Berlin|h|4||Petersburger Straße 24|10249||2i3|3gk|o
+New Hostel|ah||||||2sc|2wp|o
+Nikolai Residence|h|||Am Nußbaum 5|10178||2g4|34x|o
+Nook|h|||Große Hamburger Straße 23|||2hy|331|o
+Novi Sad|h||||||1np|3u2|o
+Novotel Berlin Mitte|h|||Fischerinsel 12|10179||2f0|34k|o
+Novotel Suites Berlin City Potsdamer Platz|h|||Anhalter Straße 2|10963||2cm|2yh|o
+Novum Aldea Berlin Zentrum|h|4||Bülowstraße 20-22|10783||2ao|2s4|o
+Novum Hotel Kronprinz Berlin|h|4||Kronprinzendamm 1|10711||2al|27p|o
+Novum Style Hotel Aldea|h||||||2ar|2s1|o
+Nu Wave Hotel|h|3||Gubener Straße 46|10243||2ep|3gq|o
+Numa|h|||Alte Schönhauser Straße 2|10119||2j9|35l|o
+Numa Berlin Friedrichshain|h|||Scharnweberstraße 21-22|10247||2ex|3lj|o
+Numa Vonder|h||||||2cw|2xn|o
+Nürnberger Eck|mh|||Nürnberger Straße 24a|10789||2bn|2ll|o
+OYO Hotel Bohemia|h|||Karl-Marx-Straße 262|12057||21r|3et|o
+Ocak Hotel|h|||Jülicher Straße 15|13357||2pf|30z|o
+Odin Pension Berlin|h|||Roelckestraße 167|13086||2pm|3f0|o
+Old Town Hostel|ah||||||2nm|37l|o
+Old Town Hotel|h|||Greifswalder Straße 211|10405||2kc|3ao|o
+On Hostel 24|ah||||||2t9|2wy|o
+Ootel.com Hotel & Hostel|ah|||Allee der Kosmonauten 34|12681||2ib|43e|o
+Orania|h|||Oranienstraße 40|10999||2bx|37u|o
+Over Night|mh||||||2q0|35j|o
+PLAZA INN Berlin-Charlottenburg|h|||Sömmeringstraße 24-26|10589||2hv|2d4|o
+PREMIUM Hostel|ah||||||2t4|2hq|o
+Palace Berlin|h|5||Budapester Straße 45|10787||2cp|2m4|o
+Pankow|h|||Pasewalker Straße 14-15|13127||2z0|3b3|o
+Panorama Apartment Berlin City Centre|mh||||||2hj|34i|o
+Parkhotel Marzahn|h|3||Blumberger Damm 156|12685||2nu|4eu|o
+Pegasus Hostel Berlin|ah|||Straße der Pariser Kommune 35|10243||2fr|3e8|o
+Pension "Peter's Service"|mh|||Winsstraße 40|||2lp|3az|o
+Pension ABC|mh|||Kurfürstenstraße 20|10785||2b7|2ti|o
+Pension Absolut Berlin|mh|||Erich-Weinert-Straße 26|10439||2pk|385|o
+Pension Adamshof|h|||Emanuelstraße 3|10317||2bv|3se|o
+Pension Am Helios|mh||||||3bx|40a|o
+Pension Berl Inn|h|||Waidmannsluster Damm 148|13469||34n|2fk|o
+Pension Bigus|h|||Langhansstraße 69|13086||2qf|3c9|o
+Pension Bismarck|mh||||||2ec|2b2|o
+Pension Classic|h|||Wittenbergplatz 5|10789||2c2|2ne|o
+Pension Dalg|mh|||Ritterstraße 6b|12207||1su|2gu|o
+Pension Dorma|mh|||Gustav-Freytag-Straße 4|10827||25o|2p4|o
+Pension Galerie|h|||Hedemannstraße 25|10969||2c9|2zz|o
+Pension Goldkopf|mh|||Hermannstraße 232|12049||268|3a4|o
+Pension Grunewald|mh||||||2db|20j|o
+Pension Güntzel|h|||Güntzelstraße 62|10717||28p|2km|o
+Pension Haus Bielke|mh|||Obersteiner Weg 32|13086||2sh|3gs|o
+Pension Hexe|mh|||Warschauer Straße 70|10243||2el|3hs|o
+Pension I|mh|||Gneisenaustraße 109-110|||29c|30a|o
+Pension Jennys Pub|mh||||||2km|17s|o
+Pension Kreuzberg|h|||Großbeerenstraße 64|||29s|2yp|o
+Pension Leo|mh|||Rudower Straße 198A|12351||1rx|3of|o
+Pension Lette Eck|h||||||2sy|2wv|o
+Pension Maas|mh|||Rübländerstraße 3|13125||37l|3lf|o
+Pension Marie|h|||Schivelbeiner Straße 42|10439||2pe|36a|o
+Pension Markgraf|mh||||||3df|2a2|o
+Pension Michele|h|||Winterfeldtstraße 42|10781||2ak|2qb|o
+Pension Mädchenkammer|ah|||Lottumstraße 20|10119||2ju|356|o
+Pension Müller|mh||||||1ty|5kj|o
+Pension Norwegen|mh||||||2q1|331|o
+Pension Oase|h|||Tempelhofer Damm|12099||1zx|2yv|o
+Pension Peters|h|||Kantstraße 146|10623||2cw|2hw|o
+Pension Prenzlberg|mh|||Danziger Straße 86|10405||2lw|3aj|o
+Pension Purwins|mh|||Arndtstraße 13|12623||26i|4ji|o
+Pension Regenbogen|h||||||2ga|3m7|o
+Pension Reinickendorf|mh||||||2nv|2uk|o
+Pension SASA|mh||||||1p5|3iq|o
+Pension Schultze|mh|||Friedrichrodaer Straße 13|12249||1rk|2uh|o
+Pension Senta|h|||Bundesallee 137|12161||24j|2jc|o
+Pension Swientek|mh|||Parkstraße 67|13086||2rg|3k1|o
+Pension Tiefwerder|mh|||Dorfstraße 81-82|13597||2hp|1mm|o
+Pension Varna|mh|||Leipziger Straße 120|||2e7|2yv|o
+Pension Wedding|mh|||Schulstraße 40|13347||2pi|2tz|o
+Pension Werner|h||||||2gy|4re|o
+Pension Zum Lichtenberger|h||||||2bw|3sf|o
+Pension am Kaiserdamm|ah||||||2ee|27k|o
+Pension am Rüdesheimer Platz|mh|||Rüdesheimer Platz 7|14197||23r|2fh|o
+Pension an den Püttbergen|mh|||Mönchsheimer Straße 57|12589||1u7|5f5|o
+Pension pamina|h||||||1nv|2gm|o
+Pension zu den 7 Raben|mh|||Zu den sieben Raben 4|12555||219|4jd|o
+Pension-Mitte|mh|||Brunnenstraße 145|10115||2lo|324|o
+Pestana Berlin Tiergarten|h|||Stülerstraße 6|10787||2do|2ou|o
+Premier Inn|h||||||1ii|45y|o
+Premier Inn - Berlin City Spittelmarkt Hotel|h|||Neue Grünstraße 28|10179||2e5|34j|o
+Premier Inn Berlin Alexanderplatz|h|||Theanolte-Bähnisch-Straße 2|10178||2hy|37y|o
+Premier Inn Berlin City Centre Hotel|h|||Kurfürstenstraße 78|10787||2ch|2of|o
+Premier Inn Berlin City Süd Hotel|h|3||Rudower Straße 90-94|12351||1tq|3kx|o
+Premier Inn Berlin City Wilmersdorf|h|||Bundesallee 14|10719||2a4|2jp|o
+Prens Apartments|ah|||Ritterlandweg 58|13409||2s6|2wi|o
+Provocateur|h|||Brandenburgische Straße 21|10707||2a5|2ds|o
+Q!|h|||Knesebeckstraße|10623||2c2|2hi|o
+Qbe Hotel Heizhaus Berlin|h|||Marzahner Chaussee 50|12681||2ff|42i|o
+Queen’s Park Hotel|h|||Königin-Elisabeth-Straße 47a|14059||2ff|25r|o
+Quentin Boutique Hotel|h|||Neue Kantstraße 1|14057||2da|29t|o
+Quentin Design Berlin Hotel|h|||Kalckreuthstraße 12|10777||2aw|2or|o
+Quentin XL|h|||Potsdamer Straße 76|10785||2ch|2tq|o
+RS Apartments am Kurfürstendamm|mh|||Kurfürstendamm 94-95|10709||2b1|2b4|o
+Radisson Collection Hotel Berlin|h|||Karl-Liebknecht-Straße 3|10178||2gr|33w|o
+Radisson Hotel Berlin Charlottenburg|h|||Kantstraße 111a|10627||2d4|2d4|o
+Radisson RED|h||||||2bq|2k2|o
+Raja Jooseppi Resort|h|||Brunnenstraße 44|10115||2lo|32c|o
+Rasthof AVUS|mo||||||2br|24v|o
+Rehberge|h|||Ofener Straße 15|13349||2qr|2ni|o
+Residency NO7|h|||Dahlmannstraße 7|10629||2bx|2cc|o
+Residenz Begaswinkel|h|||Genthiner Straße 30A|10785||2cb|2rj|o
+Residenz am Deutschen Theater|h||||||2hm|2y5|o
+Restauration Kachelsetzer|mh|||Chemnitzer Straße 198-200|||27w|4fn|o
+Rheingold|mh|||Xantener Straße 9|10707||2b2|2ed|o
+Ringhotel Seehof Berlin|h|||Lietzensee-Ufer 11|14057||2db|289|o
+Ristorante "Landhaus am Poloplatz"|h|||Am Poloplatz 9|13465||3fl|283|o
+Robert-Tillmanns-Haus|h|||An der Rehwiese 30|14129||1q6|1j0|o
+Roomers Berlin|h|||Steinplatz 4|10623||2dl|2io|o
+SETs|mh|||Schlüterstraße 36|10629||2c0|2fz|o
+SO/ Berlin Das Stue|h|5||Drakestraße 1|10787||2e3|2o4|o
+Safestay Berlin Kurfürstendamm|h|3||Bayreuther Straße 10|10789||2bh|2n9|o
+Sana Hotel Berlin|h|||Nürnberger Straße 33-34|10777||2b3|2kw|o
+Sandino Hostel Berlin|ah|||Sandinostraße 5|13055||2lv|3pz|o
+Sarotti-Höfe|h|||Mehringdamm 57|10961||28u|2zs|o
+Savi|h|||Kantstraße 126|10625||2d1|2em|o
+Scandic Berlin Kurfürstendamm|h|||Augsburger Straße 5|10789||2bd|2ly|o
+Scandic Charlottenburg|h|||Lietzenburger Straße 89|10719||2b9|2hc|o
+Schloss Britz|h|||Alt-Britz 73|12359||1wk|3dm|o
+Schlosshotel im Grunewald|h|||Brahmsstraße 10|14193||25w|248|o
+Schullandheim Josef Lenz|ah||||||20q|245|o
+Seehotel Grunewald|h|||Straße am Schildhorn 5|14193||29i|1iq|o
+Seesportverein Berlin-Grünau e.V.|mh|||Rohrwallallee 11|12527||1id|4wm|o
+Select Hotel Style Berlin|h|||Franklinstraße 22|10587||2h4|2ix|o
+Seminaris CampusHotel Berlin|h|||Takustraße 39|14195||1ze|29j|o
+SensCity Hotel Berlin Spandau|h|||Heidereuterstraße 37-38|13597||2jf|1ma|o
+Sheraton Berlin Grand Hotel Esplanade|h|||Lützowufer 15|10785||2cw|2ql|o
+Shipotel|ah|||Mühlenstraße 73|10243||2c7|3fa|o
+Sickinger Hof|h|3||Beusselstraße 44T|10553||2kj|2j4|o
+Siedler-Eck|mh||||||2it|1dz|o
+Singer109|ah|||Singerstraße 109|10179||2fz|3a6|o
+Sir Savigny|h|||Kantstraße 144|10623||2cx|2h3|o
+Sketch|h|||Grünberger Straße 54|10245||2ej|3il|o
+Smarthostel Berlin|ah|||Genter Straße 53a/b|13353||2oh|2pw|o
+Soho House Berlin|h|||Torstraße 1|10119||2j2|37h|o
+Solitaire Hotel|h||||||2wn|318|o
+Spreeidyll|h|||Müggelseedamm 70|12587||1x2|4p4|o
+Spätkauf|mh|||Choriner Straße 11|10119||2kh|352|o
+Squat Deluxe Berlin|ah|||Archenholdstraße 44|10315||2cx|3vi|o
+St Christopher's Inn Berlin - Alexanderplatz|ah|||Rosa-Luxemburg-Straße 39-41|10178||2is|363|o
+St. Christopher's Inn|ah||||||2hw|30m|o
+Stadtkloster Segen|mh||||||2le|36g|o
+Steigenberger Hotel Am Kanzleramt|h|||Ella-Trebe-Straße 5|10557||2hw|2u5|o
+Steps Hotel|h|||Liebenwalder Straße 22|13347||2pu|2s5|o
+Stieglitznest|mh|||Stieglitzweg 51|12351||1s1|3l5|o
+Studentenhotel Hubertusallee|h|||Delbrückstraße 24|14193||26z|26f|o
+Stuttgarter Eck|mh|||Kaiser-Friedrich-Straße 54a|10627||2cw|2by|o
+SunFlower Hostel|ah|||Helsingforser Straße 17|10243||2e0|3fz|o
+TOM's House|h|||Eisenacher Straße 10|10777||2ap|2p2|o
+Tagungshaus Alte Feuerwache|ah||||||2dg|32u|o
+Tagungshotel Schwanenwerder|h|||Inselstraße 27-28|14129||1x9|1ap|o
+Telegraphenamt|h|||Monbijoustraße 11|10117||2i0|31l|o
+The Base Berlin ONE|h|||Pestalozzistraße 5-8|13187||2v8|349|o
+The Berlincity|ah|||Crellestraße 22|10827||283|2sl|o
+The Circus Hostel|ah|||Weinbergsweg 1a|10119||2jq|33n|o
+The Gate Garden Hotel|h|||Invalidenstraße 122|10115||2k0|2za|o
+The Hoxton|h|||Meinekestraße 18-19|10719||2bk|2jf|o
+The Mandala Hotel|h|||Potsdamer Straße 3|10785||2dt|2vv|o
+The Ritz-Carlton|h|5||Potsdamer Platz 3|10785||2e8|2w8|o
+The Social Hub|h|||Alexanderstraße 40|10179||2g0|37z|o
+The Weinmeister|h|||Weinmeisterstraße 2|10178||2ig|34d|o
+The Westin Grand Berlin|h|5||Friedrichstraße 158-164|10117||2fr|2zy|o
+The Yard|h|||Alexandrinenstraße 125|10969||2b3|332|o
+Three Little Pigs|ah|||Stresemannstraße 66|10963||2c9|2z8|o
+Titanic Chaussee Berlin|h|||Chausseestraße 30|10115||2kd|2y2|o
+Titanic Comfort Hotel Berlin Mitte|h|||Elisabeth-Mara-Straße 4|10117||2e6|34a|o
+Titanic Comfort Kurfürstendamm|h|||Kleiststraße 9-12|10787||2bl|2ov|o
+Townhouse Berlin|h||||||2dp|2i3|o
+Trio Apartment Hotel Berlin|ap||||||2gp|423|o
+U Inn Berlin Hostel|ah|||Finowstraße 36|10247||2f1|3mg|o
+Ulrich|mh|||Krontaler Straße 17|13125||361|3ji|o
+Umweltzentrum Fuchsbau|ah|||An der Wuhlheide 171|12459||21w|478|o
+Upper Room Hotel|h|||Rankestraße 3|10789||2ca|2kw|o
+Urban Loft|h|||Heidestraße 43|10557||2k5|2tu|o
+Vanessa Prinz|h||||||2s8|2v1|o
+Vega Aparthotel|ap||||||2ck|2ih|o
+Vienna House Easy by Wyndham|h|||Storkower Straße 162|10407||2ji|3iw|o
+Vier Jahreszeiten|h|||Skalitzer Straße 36|10999||2az|3ad|o
+Villa Amadeus|h|||Potsdamer Straße 91|10785||2bs|2ta|o
+Villa Kunterbunt|mh|||Fuchsbau 19|10318||24o|3xj|o
+Virchow-Gästehaus der Charité|h|||Seestraße 4|||2na|2m7|o
+Visage Appart|mh|||Gustav-Müller-Straße 36a|10829||26a|2sr|o
+W22|h|||Wittelsbacherstraße 22|10707||29y|2e4|o
+Waldschänke|h|||Fichtenweg 101|13587||2ug|1m5|o
+Wallyard Concept Hostel|ah|||Lübecker Straße 46|||2iz|2nw|o
+Wendland|h|||Alt-Mahlsdorf 9|12623||2ct|4n7|o
+Westlife Apart Hotel Berlin|h|||Heerstraße 80|14055||2dn|1wa|o
+Wilmina|h|||Kantstraße 79|10627||2df|2al|o
+Wunderflats|ah|||Rosenstraße 16|10178||2h9|34n|o
+Wyndham Garden Berlin Mitte|h|||Osloer Straße 116A|13359||2qm|2zi|o
+Xantener Eck|h||||||2b1|2di|o
+Yess Hostel|ah||||||2rh|2vy|o
+Yggotel Spurv|h|||Paderborner Straße 10|10709||2ah|2dc|o
+ZOLA Pizzeria|h|||Wernsdorfer Straße 43|12527||1by|5db|o
+Zentralverein für das Wohl der Taubstummen in Berlin e.V. (gegründet 1849)|mh|||Hennigsdorfer Straße 11|13503||36m|1o0|o
+Zimmervermietung Conrad|mh||||||2m7|49i|o
+Zimmervermietung Inh. A. Stoll|mh||||||2pk|3go|o
+Zum Ziehbrunnen|h|||Hultschiner Damm 236|12623||2a1|4ps|o
+Zur Post|ah|||Alt-Rudow 10|12357||1pb|3sc|o
+abba Berlin hotel|h|4||Lietzenburger Straße 89|10719||2b9|2hg|o
+ackselhaus & bluehome|h|||Belforter Straße 21|10405||2kb|38g|o
+aletto Hotel Kudamm|h|||Hardenbergstraße 21|10623||2d3|2jn|o
+aletto Hotel Potsdamer Platz|h|||Luckenwalder Straße 12-14|10963||2be|2wg|o
+art'otel|h||||||2es|35v|o
+art’otel Berlin Mitte|h|||Wallstraße 70-73|10179||2et|35z|o
+baxpax Kreuzberg Hostel|ah|||Skalitzer Straße 104|10997||2b9|3at|o
+centrovital SPA & Sport Hotel|h|||Brauereihof 6|13585||2ob|1mj|o
+easyHotel Berlin|h||||||2jd|33p|o
+enjoy hotel Berlin City Messe|h|||Rudolstädter Straße 42|10713||270|2dm|o
+enjoy hotel am Studio|h|||Kaiserdamm 80-81|14057||2dy|252|o
+harry's home Berlin|h|||Alt-Moabit 86A|10555||2ie|2my|o
+hotel messe|h|||Wundtstraße 72|14057||2d9|26u|o
+hotelhellemitte|h|3||Kurt-Weill-Gasse 7|12627||2lt|4nm|o
+iStay by NH Berlin CIty Ost|h|4||Rathausstraße 2-3|10367||2f4|3pw|o
+ibis Berlin City Nord|h|2||Alt-Reinickendorf 4-5|13407||2w3|2rh|o
+ibis Berlin City Potsdamer Platz|h|||Anhalter Straße 4|10963||2cn|2yp|o
+ibis Styles Berlin Mitte|h|||Brunnenstraße 1-2|10119||2jr|33f|o
+ibis Styles Berlin Treptow|h|4||Spreestraße 14|12439||1zw|3yk|o
+ibis budget Berlin Alexanderplatz|h|||Mollstraße 30|10249||2ic|390|o
+ibis budget Berlin Ost|h|1||Allee der Kosmonauten 33c|12681||2il|435|o
+limehome|h|||Prenzlauer Allee 241|10405||2jr|387|o
+limehome Berlin Stresemannstraße|h|||Stresemannstraße 36|10963||2bl|2zm|o
+martas|ah|||Lehrter Straße 68|10557||2it|2sl|o
+martas Hotel Allegra Berlin|h|3||Albrechtstraße 17|10117||2hi|2yx|o
+mk hotel berlin|h|||Osloer Straße 100|13359||2qt|2xk|o
+monbijou hotel|h|||Monbijouplatz 1|10178||2hr|337|o
+mondrian suites hotel|h|||Markgrafenstraße 16-16A|10969||2d3|31t|o
+nh hotel kurfurstendamm|h||||||2cm|2i4|o
+numa / Drift Rooms & Apartments|h|||Nollendorfplatz 2|10777||2be|2pz|o
+numastay|h|||Konstanzer Straße|10707||2b1|2eq|o
+relexa hotel conference|h|||Anhalter Straße 7|||2cp|2yx|o
+sly Berlin|h|||Petersburger Straße 16|10249||2i9|3gh|o
+t&c apartments|h||||||2ov|365|o
+the niu Dwarf|h|||Werdauer Weg 3|10829||25d|2q6|o
+the niu Flash|h|||Franklinstraße 25|10587||2gu|2in|o
+the niu Hide|h|||Frankfurter Allee 113|10365||2fc|3of|o
+villa konstanz|h|||Konstanzer Straße 30|10709||28e|2di|o
+ipartment|ap||59|Pankstraße 9|13357||2ny|2v2|mo
+Downtown Apartments Mitte/Wedding|ap||8|Gerichtstraße 56|13347||2nq|2ub|mo
+Pension Michael|ap||8|Gleimstraße 53|10437||2oe|348|mo
+Nordberlin-Unterkunft|ap||2|An der Hasenfurt 31A;31a|13503||36n|1tw|mo
+Remise Graefekiez|ap||2|Fichtestraße 27|10967||28m|373|mo
+Seumi Berlin|ap||2|Seumestraße 8|10245||2fc|3i2|mo
+Aeronaut|ap|||Hermannstraße 227|12049||25z|3a9|mo
+Appartement touristique (nom non renseigné)|ap|||Granseer Straße 8|10435||2ll|33y|mo
+Appartement touristique (nom non renseigné)|ap|||Kattegatstraße 11|13359||2t9|30g|mo
+Appartement touristique (nom non renseigné)|ap|||Münchener Straße 44|10779||295|2n1|mo
+Appartement touristique (nom non renseigné)|ap|||Lehnitzstraße 26|||28y|4t4|mo
+Appartement touristique (nom non renseigné)|ap||||||2e9|34p|mo
+Appartement touristique (nom non renseigné)|ap||||||36x|2oz|mo
+Appartement touristique (nom non renseigné)|ap||||||2ri|333|mo
+Appartements am Schloss|ap||||||2g6|2ai|mo
+Art Appart Suiten|ap|||Goethestraße 50a|10625||2dr|2du|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||2km|17m|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||2sm|2sy|mo
+Bensimon|ap|||Lynarstraße 4|13353||2mx|2sx|mo
+Berlinerleben|ap|||Dunckerstraße 90a|10437||2mm|38b|mo
+Bettenhaus|ch|||Dahlwitzer Landstraße 153|12587||22s|4ts|mo
+Brückenhaus|ap||||||2le|332|mo
+Cana Apartments Spreeblau|ap|||Schnellerstraße 90B|12439||1y5|42n|mo
+Chalet (nom non renseigné)|ch||||||1sj|5ak|mo
+City West Apartments|ap|||Jenaer Straße 2|10717||28z|2l4|mo
+City-Apartment Berlin Charlottenburg|ap|||Fredericiastraße 11|14050||2ed|25k|mo
+Cityflair Berlin|ap||||||2fl|3iu|mo
+DeNe Living Apartments|ap||||||2el|3vw|mo
+Downtown Apartments|ap|||Invalidenstraße 129|10115||2k3|2zx|mo
+Easy Lodges|ch|||Columbiadamm 160|10965||25q|37y|mo
+Ehmki Ferienwohnungen GbR|ap||||||1oz|17b|mo
+Fee Apartment's|ap||||||2bg|3jt|mo
+Ferienhaus-Berlin-Potsdam.de|ch||||||1bq|325|mo
+Ferienhausdorf Rübezahl|ch||||||1qs|4up|mo
+Ferienwohnung|ap|||Platz E 15a|13589||2sl|1dc|mo
+Ferienwohnung Altstadtinsel Köpenick|ap|||Katzengraben 7|12555||1wl|4h0|mo
+Ferienwohnung Berlin Lichterfelde|ap||||||1tx|27j|mo
+Ferienwohnung Ingolf Kind und Eleonore Kind|ap||||||1oa|48v|mo
+Ferienwohnung Robeson04|ap||||||2ps|36p|mo
+Ferienwohnung Schütze|ap||||||2zn|39r|mo
+Ferienwohnung bei Karin|ap|||Schlitzer Straße 6|13435||32q|2kr|mo
+Ferienwohnungen Berlin Kreuzberg|ap||||||28v|377|mo
+Ferienwohnungen Friedenau|ap|||Handjerystraße 18|12159||248|2k9|mo
+Ferienwohnungen Hahn|ap|||Essener Straße 19|10555||2hu|2ll|mo
+Ferienwohnungen Jutta Schwerin|ap||||||28f|321|mo
+GIKON Hostel|ap||||||2m9|2ye|mo
+GLS Apartments|ap||||||2ln|35w|mo
+Great Stay|ap||||||2ps|36w|mo
+Günter Görsdorf|ch|||Alsenzer Weg 61|12559||1m3|51o|mo
+Holiday 33 Apertment|ap||||||2pr|37j|mo
+Hôtel (nom non renseigné)|h|||Kantstraße 79|10627||2da|2an|mo
+Hôtel (nom non renseigné)|h|||Hundekehlestraße 5|14199||24n|28d|mo
+Hôtel (nom non renseigné)|h|||Mierendorffstraße 11|10589||2hs|2bq|mo
+Hôtel (nom non renseigné)|h||||||216|3yt|mo
+Internationales Begegnungszentrum der Wissenschaft|ap|||Wiesbadener Straße 18|14197||23k|2g4|mo
+Jelo Stay Pberg 1 HID|ap|||Hiddenseer Straße 9|||2n6|39x|mo
+K&S Apartments|ap|||Langhansstraße 103|13086||2py|3di|mo
+La Bohème artistique|ap|||Feurigstraße 56|10827||26w|2qr|mo
+Landgut Eule|ch|||Kremnitzufer 51|14109||1ik|15w|mo
+Luxus Apartment, Messe Nord|ap||||||294|28u|mo
+MYSTAY BERLIN Müggelheim|ap|||Odernheimer Straße 4|||1my|54d|mo
+Maison d'hôtes (nom non renseigné)|mh||||||326|1p6|mo
+Maison d'hôtes (nom non renseigné)|mh|||Alt-Friedrichsfelde 110|10315||2e9|3y9|mo
+Maison d'hôtes (nom non renseigné)|mh|||Barfusstraße 10|13349||2qq|2of|mo
+Müggelheimchen|ch|||Rinntaler Steig 18|12559||1kh|539|mo
+Naturfreundehaus Hermsdorfer Fließtal|ch|||Seebadstraße 27|13467||383|2ip|mo
+No3 Apartments|ap|||Reinickendorfer Straße 3|13347||2mn|2ux|mo
+Numa Berlin Checkpoint Charlie|ap|||Friedrichstraße 31|10969||2cn|30n|mo
+Pension Leopold|ch||||||2ml|2qu|mo
+Rezeption Ferienhäuser Küsterwiesen|ch||||||1sm|5au|mo
+RockChair Apartments|ap||||||2i7|2bb|mo
+SMARTments business Berlin Karlshorst|ap||||10318||25y|422|mo
+Schoenhouse by limehome|ap|||Schönhauser Allee 185|||2jk|35v|mo
+Sixties Apartments I|ap|||Oranienburger Straße 11|10178||2hy|32y|mo
+Smartments|ap||||||2dh|2j3|mo
+Somnia|ap|||Chausseestraße 36|||2kk|2xm|mo
+Staywell|ap|||Heidenfeldstraße 11|10249||2ij|3hb|mo
+Studio 45|ap|||Stargarder Straße 45|||2nf|3a7|mo
+The Circus Apartments|ap||||||2jz|34p|mo
+Tilda Apartment|ap|||Raumerstraße 7|10437||2n7|37y|mo
+Transformator Frohnau|ap|||Fürstendamm 40|13465||3bq|2du|mo
+Urban Mojo - Pferdestall|ap||||||2dm|3ob|mo
+Urlaub Seychellen|ch|||Elmsteiner Weg 28|12559||1mc|50p|mo
+VISIONAPARTMENTS Berlin|ap|||Otto-Braun-Straße 66|10178||2i1|386|mo
+Wellness im Klostergarten|ap|||Marzahner Chaussee 204|12681||2i6|44x|mo
+West|ap|||Westerwaldstraße 18|13589||2pk|1do|mo
+Wohnheim Junge Politik|ap|||Suarezstraße 15-17|14057||2df|29z|mo
+Woon Woon|ap|||Kochstraße 28|10969||2d7|2zr|mo
+Yasmin Stay|ap||||||2pd|36n|mo
+apartello Berlin|ap||||||1u2|48c|mo
+frederics|ap|||Große Hamburger Straße 23|10115||2hy|331|mo
+limehome|ap|||Weserstraße 24|10247||2ei|3ks|mo
+limehome|ap|||Lottumstraße 4|10119||2js|35m|mo
+limehome|ap|||Chausseestraße 85|10115||2ls|2vr|mo
+limehome|ap|||Müllerstraße 12|13353||2na|2ts|mo
+nena Apartments|ap|||Blücherstraße 12|||2a5|323|mo

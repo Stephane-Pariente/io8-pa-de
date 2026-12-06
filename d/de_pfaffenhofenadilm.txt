@@ -1,0 +1,12 @@
+@de_pfaffenhofenadilm|48.4|11.3|de|Pfaffenhofen a.d. Ilm
+Alea Eco|h||80||||10d|1qp|o
+Zählwerk Apartments|mh||79|Ingolstädter Straße 69|||11v|1lr|o
+B&B Hotel|h||||||16s|284|o
+Holledauer Hütte|ah|||Kohlstattweg 15|85276||12l|1pa|o
+Hotel Alea|h|||Joseph-Fraunhofer-Straße 18|85276||118|1nd|o
+Hotel Müllerbräu|h||||||103|1m1|o
+Moosburger Hof|h||||||zl|1mj|o
+Naturfreundehaus Ilmblick|ah|||Ziegelstraße 88|85276||12i|1iy|o
+Pension Greppmair|h||||||11k|1nr|o
+Pension Leopold|mh|||Schweitenkirchener Straße 9|85276||108|1ta|o
+Schyrenhof|h||||||s2|16c|o

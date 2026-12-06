@@ -1,0 +1,16 @@
+@de_neustadtamrubenberge|52.3|9.1|de|Neustadt am Rübenberge
+DJH Jugendherberge Mardorf|ah|||Warteweg 2|31536||1fz|1ku|o
+Hotel Alte Schule|h|||Mardorfer Straße 8|31536||1gk|1gi|o
+Hotel H. Perl|h||||||1j2|3ba|o
+Hotel Restaurant Fischerstübchen|h|||Uferweg 92|31536||1gi|1o1|o
+Hotel zum Damhirsch|h|||Am Dammkrug 1|31535||1fd|323|o
+Neustädter Hof|h|||Königsberger Straße 43|31535||1mi|2p6|o
+Niemeyers Gästezimmer|mh||||||2ag|2mm|o
+Paolos Seehotel|h|||Rote-Kreuz-Straße 31|31536||1f9|1kb|o
+Restaurant Schulz|h||||||207|2zf|o
+Stadtschänke Helfers|h||||||1l3|2s5|o
+Strandhotel Weißer Berg|h|||Kiefernweg 20|31536||1i8|1v0|o
+Syrup-Tahn|mh|||Syrups Eichen 16|||1hc|1iq|o
+Brunnenhof Welze|ap||3|Notbrunnenstraße 16|31535||278|3e8|mo
+Ferienwohnung Sowada|ap|||Zum Kreuzholz 15|31536||1gj|1ed|mo
+Ferienwohnungen Pfarrscheune Hagen|ap||||||24m|2j2|mo

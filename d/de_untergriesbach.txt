@@ -1,0 +1,9 @@
+@de_untergriesbach|48.4|13.5|de|Untergriesbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus-Pension Kornexl|mh||6|Am Jochenstein 10|||wo|1nm|o
+Hotel Sonnenhof|h|3||Burgweg 7|94107||1br|19k|o
+Landrefugium Obermüller Wellness & Balancehotel|h|4||Sonnenweg 12|94107||1bh|195|o
+Pension zum Ebenstein|mh|||Riedl 7|||xp|1r7|o
+Ferienhof Weishäupl|ap||3|1|94107||18k|1x0|mo
+BioFerienhof Höfler|ap|||2|94107||18h|1xa|mo
+Landrefugium Obermüller SPA & Naturresort / 360 ° Glück / 4,5 Sterne|x|4||Sonnenweg 12|94107||||m|1

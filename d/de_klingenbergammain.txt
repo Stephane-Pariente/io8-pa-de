@@ -1,0 +1,12 @@
+@de_klingenbergammain|49.6|9.0|de|Klingenberg am Main
+Pension Kalinka|mh||6|Bergwerkstraße 12|63911||1f4|1ez|o
+Anker|h||||||141|1d9|o
+Engel|h||||||143|1d3|o
+Gasthof „Zum Anker“|h||||||195|1eu|o
+Katharinenhof|h|||Langgasse 35|||19y|1g7|o
+Schöne Aussicht|h||||||1ej|1d7|o
+Wanderheim Röllfeld|ah||||||1aq|1hu|o
+Ferien in Schneiders Bude|ap||||||19w|1gk|mo
+Froschgass Apartments|ap||||||1ee|1en|mo
+Gästehaus Alexandra|ap|||Neue Gasse 16|63911||1by|1d0|mo
+Renz|ap|||Trennfurter Straße|63911||1db|1d3|mo

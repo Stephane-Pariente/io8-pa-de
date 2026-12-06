@@ -1,0 +1,4 @@
+@de_buchamerlbach|0|0|de|Buch am Erlbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienapartment Schwäger|x|||Höhenring 12|84172||||m|1
+Ferienhaus Schwäger|ap|||Höhenring 12|84172||||m|1

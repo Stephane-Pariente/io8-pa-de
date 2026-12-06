@@ -1,0 +1,37 @@
+@de_gersfeld|50.3|9.7|de|Gersfeld
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Gersfelder Hof|h||60|Auf der Wacht 14|36129||154|1mt|o
+Gasthof Zur Fuldaquelle|mh||45|Obernhausen 4|36129||1e0|1vt|o
+Hotel Berghof Wasserkuppe|h||20|Obernhausen 5|36129||1du|1vb|o
+Jugendherberge Gersfeld|ah||20|Jahnstraße 6|36129||151|1pj|o
+Berghotel Deutscher Flieger|h||19|Wasserkuppe 48|36129||1j8|1we|o
+Pension Weinig|mh||15|Am Kreuzgarten 4|36129||16c|1nf|o
+Forellenhof Wahl|mh||10|Nallenweg 2|36129||16d|14v|o
+Hotel Peterchens Mondfahrt|h||10|Wasserkuppe 46|36129||1j9|1wk|o
+Waldgasthof "Zum Wachtküppel"|mh||10|Steinbruch 1|36129||1bd|1e4|o
+Berghütte Simmelsberg|mh||8|Dammelhof 62|36129||11n|1uy|o
+Landhaus Schneeberg|mh||7|24a|36129||17t|1w1|o
+Landgasthof St. Georg|mh||6|Hauptstraße 44|36129||15r|vm|o
+Pension Weikard|mh||4|Maiersbach 14|36129||1a0|1jy|o
+Aparthotel Horizont|h|||Henneberger Straße 2|36129||16e|1mi|o
+Café Wahl|mh|||Kippelbachstraße 1|36129||15f|1pi|o
+Dammersfelder Hof|mh|||Georg-August-Zinn-Straße 26|36129||wj|zk|o
+Gästehaus Jäger|mh|||Auf der Wacht 19|36129||154|1nk|o
+Gästehaus Schleicher|mh|||Tannenstraße 1|36129||15i|1ph|o
+Hans-Asmussen-Haus|ah|||Gichenbacher Straße 9|36129||x0|zb|o
+Haus Landfrieden|mh|||Gichenbach 59b|36129||12b|112|o
+Hotel Krone Post|h|||Marktplatz 30|36129||15r|1oy|o
+Hotel Sonne|h|3||Amelungstraße 1|36129||15r|1p5|o
+Hotel, Restaurant & Café Peterchens Mondfahrt|x|||Wasserkuppe 46|36129|||||1
+Pension Hohe Rhön|mh|||Obernhausen 25|36129||1e4|1w1|o
+Pension Panorama|mh|||Auf der Wacht 21|36129||154|1nh|o
+Pension garni Bergwinkel|mh|||Hochstraße 21|36129||15f|1qx|o
+Pension zur schönen Aussicht|mh|||Schachen 26|36129||19n|1p0|o
+Rebbeshof|mh|||Ilmesberg 77|36129||11m|wd|o
+Baddels Schörrn|ap|||Holenbrunn 93|36129||1a2|1ha|mo
+Blumi ´s Ferienwohnung|ap||||||155|1o8|mo
+FeWo Rengersfeld|ch|||Rengersfeld 23|36129||zx|1n8|mo
+Ferienhaus 308a/308b|ch|||Wasserkuppe 46|36129||1jd|1wc|mo
+Ferienwohnung Schönfeld|ap|||14a|36129||17l|1vr|mo
+Hof Niebling - Ferienwohnungen|ap|||28|36129||183|1w8|mo
+Landhaus Ehrengrund|ap|||Langer Berg 1|36129||159|1ql|mo

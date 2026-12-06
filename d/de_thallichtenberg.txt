@@ -1,0 +1,4 @@
+@de_thallichtenberg|49.4|7.2|de|Thallichtenberg
+Burgblick|h|||Ringstraße 6|66871||18k|15t|o
+Hotel Garni Saar|h||||||12m|1jh|o
+Jugendherberge Burg Lichtenberg|ah|||Burgstraße 14|66871||178|17j|o

@@ -1,0 +1,18 @@
+@de_homburg|49.1|7.2|de|Homburg
+Hotel Ruble|h||19|Dürerstraße 164|66424||1uv|11g|o
+Apado Hotel Garni|h|||Zweibrücker Straße 44-48|66424||1o8|129|o
+DJH Jugendherberge Homburg|ah|||Am Mühlgraben 30|66424||1qs|13w|o
+Gästehaus - Universität des Saarlandes|mh||||||1nc|14w|o
+Gästehaus Kaster|ah|||Zum Lappentascher Hof 67|66424||1qx|vl|o
+Hotel Brünnler|h|||Hauptstraße 8|66424||19w|yz|o
+Hotel Bürgerhof|h|3||Bahnhofsplatz 14|66424||1r3|12f|o
+Hotel Saigon|h||||||1ad|xy|o
+Hotel Stadt Homburg|h||||||1n1|148|o
+Kardinal-Wendel-Haus|ah|||Kardinal-Wendel-Straße 10|66424||1kn|zb|o
+Landhaus Roth|h|||Steinbachstraße 92-94|66424||1wi|10z|o
+PETERS Hotel Wellness & Spa|h|||Kleinottweilerstraße 112|66424||21g|vr|o
+Schlossberg-Hotel Homburg (Saar)|h|4||Schloßberg-Höhen-Straße 1|66424||1p6|13t|o
+Smarty Hotels|h||||||1pc|11z|o
+Auberge de jeunesse (nom non renseigné)|ah|||Berliner Straße 132a|66424||1uz|14u|mo
+Ferienwohnung Schug|ap|||Am Kalkofer Weg 15|66424||1jh|1b5|mo
+Firma|ap||||||1yd|yt|mo

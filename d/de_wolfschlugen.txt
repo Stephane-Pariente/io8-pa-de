@@ -1,0 +1,3 @@
+@de_wolfschlugen|48.5|9.1|de|Wolfschlugen
+Hotel Reinhardtshof|h|||Reinhardtstraße 13|72649||161|1h5|o
+Landhotel Wolfschlugen|h||||||16k|1g9|o

@@ -1,0 +1,9 @@
+@de_moltzow|53.5|12.5|de|Moltzow
+Alter Landsitz|h||||||s2|rz|o
+Gut Ulrichshusen Wassermühle|h||||||z4|1as|o
+Gutshaus I|h||||||zb|1ad|o
+Gutshaus II|h||||||zf|1ah|o
+Müllerhaus|h||||||z2|1an|o
+Restaurant am Burggraben|h|||Seestraße 11|||z9|yw|o
+Schloss Ulrichshusen|h|||Seestraße 14|17194||zi|yv|o
+Terassenhaus|h||||||z7|1ai|o

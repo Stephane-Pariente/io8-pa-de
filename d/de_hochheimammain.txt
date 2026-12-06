@@ -1,0 +1,12 @@
+@de_hochheimammain|49.9|8.2|de|Hochheim am Main
+Hotel Rheingauer Tor|h||25|Taunusstraße 9|65239||vb|16h|o
+Hotel Victoria|h||18|Feldbergstraße 10|65239||vu|19v|o
+Hotel Main Taunus|h||17|Herderstraße 9-11|65239||u4|1b1|o
+B&B Hotel|h|||Altkönigstraße 10|65239||v0|1a0|o
+Gästehaus und Pension Kahl|mh|||Hauptstraße 4|65239||130|1fk|o
+Hotel Weingut Duchmann|h|||Mainzer Straße 5-9|65239||uw|15o|o
+Hotel Zielonka|h|||Hajo-Rüter-Straße 15|65239||w3|1c7|o
+Kleine Residenz am Schloss|h|||Schloßgasse 2|65239||12y|1fg|o
+UNICO Boutique Hotel|h|||Frankfurter Straße 70|65239||vy|199|o
+Apartment Rhein Main|ap|||Pfarrgasse 8|65239||12s|1fq|mo
+Timetidy|ap|||Melibokusstraße 7f|65239||vb|1ad|mo

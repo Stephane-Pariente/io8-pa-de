@@ -1,0 +1,9 @@
+@de_hamminkeln|51.6|6.5|de|Hamminkeln
+Gasthof Buschmann|h|||Hauptstraße 52|46499||13z|vw|o
+Kreativhof Lehmberg|mh|||Lehmberg 4|46499||16z|14i|o
+Landhotel Zum Hasen Hein|h|||Hamminkelner Straße 76|46499||z1|12i|o
+Pension Paus|mh|||Kirchweg 22|46499||10i|1ll|o
+Zuhause bei Hoffmann|h|||Weberstraße 39|46499||1ao|ux|o
+Zum Hasen Hein|h|||Hamminkelner Straße 76|46499||yz|12k|o
+Appartement touristique (nom non renseigné)|ap|||Zum Kugelberg 9|||tv|1bx|mo
+Appartement touristique (nom non renseigné)|ap|||Schlümersweg 2|||wg|16b|mo

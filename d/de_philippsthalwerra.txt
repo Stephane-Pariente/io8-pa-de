@@ -1,0 +1,6 @@
+@de_philippsthalwerra|50.7|9.8|de|Philippsthal (Werra)
+Appartement Kleiderling|mh|||Am Rain 40|36269||16z|18r|o
+Pension Kaiser|mh|||Eisenacher Straße 28|36269||16b|17b|o
+Appartementhaus Bock|ap|||Friedewalder Straße 22|36269||175|15j|mo
+Bergstraße|ap|||Bergstraße 2|36269||13s|1jy|mo
+Ferienwohnung Kraft|ap|||Lindenstraße 17|36269||15s|16d|mo

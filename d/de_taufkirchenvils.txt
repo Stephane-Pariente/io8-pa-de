@@ -1,0 +1,6 @@
+@de_taufkirchenvils|48.2|11.9|de|Taufkirchen (Vils)
+Am Hof|h|||Hierlhof 2|84416||14l|1s4|o
+Hofer|h||||||15g|1d3|o
+Irsara|mh|||Erdinger Straße 19|84416||13w|1r9|o
+Pension Kramerhof|mh|||8|84416||154|208|o
+Permeringer Hof|mh|||7|84416||u9|1i0|o

@@ -1,0 +1,54 @@
+@de_feldbergerseenlandschaft|53.1|13.1|de|Feldberger Seenlandschaft
+Deutsches Haus|h||10|Strelitzer Straße 18|17258||1tp|2ls|o
+Jagdschloss|h||3||||1lm|1ie|o
+Alte Dorfschule|mh|||Dorfstraße 36|||1xq|1yt|o
+Drostenhaus|mh|||Amtsplatz 4|17258||1tx|2ns|o
+Gästehaus|h||||||1lj|1id|o
+Haus Seenland|mh|||Strelitzer Straße 4|17258||1tn|2mg|o
+Hof Landliebe|mh|||Zum Waschsee 6|17258||1as|26i|o
+Hotel & Restaurant Hullerbusch|h|||Hullerbusch 12|17258||1pq|2ns|o
+Hotel Alte Schule|h|||Zur alten Schule 6|17258||1tn|33v|o
+Jagdschloss Waldsee|h|||Am Schulzensee 8|17258||1lp|1ib|o
+Kaiserhof|h|||Hinnenöver 18|17258||1tf|2kl|o
+Landhaus Stöcker|h|||Strelitzer Straße 8|17258||1ts|2mc|o
+Mecklenburger Hof|h||||||1t4|2lt|o
+Pfitzner|mh||||||1u4|2n3|o
+Seehotel Lichtenberg|h|||Forsthaus am See 1|17258||212|31j|o
+Stieglitzenkrug|h|3||Schlichter Damm 10|17258||1wf|2k7|o
+Fuchs|ch||4||||1lr|1ih|mo
+Hase|ch||4||||1lt|1ij|mo
+Reethaus|ch||4||||1m9|1jc|mo
+Alfred Falkenbergs Ferienwohnung|ch|||Boitzenburger Chaussee 4|17258||1oa|30z|mo
+Altes Amtsverwalterhaus|ap|||Amtsplatz 27|17258||1u6|2n9|mo
+Appartement touristique (nom non renseigné)|ap|||Carwitzer Straße 86|17258||1k6|2mo|mo
+Appartement touristique (nom non renseigné)|ap||||||1tn|2l3|mo
+Appartement touristique (nom non renseigné)|ap||||||1jn|2kw|mo
+Bungalow Fam. Beier|ch|||Zum Waschsee 7|17258||1b1|26i|mo
+Chalet (nom non renseigné)|ch||||||1jo|2kq|mo
+Chalet (nom non renseigné)|ch||||||1ju|2lg|mo
+Chalet (nom non renseigné)|ch||||||1kw|2o3|mo
+Chalet (nom non renseigné)|ch|||Carwitzer Straße 70|17258||1jz|2m3|mo
+Chalet (nom non renseigné)|ch|||Altes Forsthaus 10|17258||21v|2zf|mo
+Ferien beim Fischer|ch||||||1l5|2o5|mo
+Ferienhaus an der Bäk|ch||||||1kk|2n7|mo
+Ferienhäuser Petra Asmuss|ch|||Amtsplatz 33|17258||1uk|2n9|mo
+Ferienwohnung Carwitzeck|ap||||||1ki|2nl|mo
+Ferienwohnung Knickelbein|ap|5||Grünower Straße 16|17258||1yo|1xq|mo
+Ferienwohnung Kunze|ap||||||1p3|2nd|mo
+Ferienwohnung Motz|ap||||||1k5|2mn|mo
+Ferienwohnung Torsten Vitense|ap|||Am Rosenberg 20|17258||1sa|2jm|mo
+Ferienwohnung Voigtländer|ap||||||1p7|2nf|mo
+Ferienwohnung in Carwitz|ap|||Carwitzer Straße 76|17258||1k3|2mf|mo
+Fleege|ch||||||1jf|2kv|mo
+Forsthaus Feldberger Hütte|ch||||||1xo|2nm|mo
+Haase|ch||||||1ks|2ny|mo
+Haus Seeblick|ch|||Carwitzer Straße 82|17258||1k0|2mi|mo
+Kleine Auszeit|ap|||Lindenstraße 48|||22s|2no|mo
+Krüseliner Mühle|ap|||Krüseliner Mühle 1|17258||1ae|2fn|mo
+Kutscherhaus|ch||||||1lx|1ip|mo
+Landhaus am Kranichfeld|ch||||||22r|2o8|mo
+Menze|ap|||Carwitzer Straße 73|17258||1ko|2ni|mo
+Reinhard-Barby-Haus|ap|||Eichholz 8|17258||1w5|2p8|mo
+Schlaffass 1|ap||||||1wf|2ra|mo
+Schlaffass 2|ap||||||1wf|2rb|mo
+Schlaffass 3|ap||||||1wg|2rb|mo

@@ -1,0 +1,6 @@
+@de_guntersblum|49.6|8.2|de|Guntersblum
+Schlafgut Domhof|h||12|Bleichstraße 12-14|67583||1ib|14t|o
+Landhotel Weingold im Domhof|h||10|Hauptstraße 33|67583||1is|14s|o
+Pension Zur Schlummerstube|mh||7|Ölmühlstraße 2|67583||1j6|13p|o
+Pension Gutshaus Christian Schmitt|mh||4|Hauptstraße 68|67583||1jc|146|o
+Weingut Burghof Oswald|ap|||Alsheimer Straße 11|67583||1in|14i|mo

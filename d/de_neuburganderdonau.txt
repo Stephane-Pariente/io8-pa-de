@@ -1,0 +1,8 @@
+@de_neuburganderdonau|48.6|11.0|de|Neuburg an der Donau
+Am Schrannenhaus|h|||Am Schrannenplatz C153 1/2|86633||11t|1f4|o
+Hotel Garni Die Spindel|h|||Mühlenweg 2a|86633||12y|1dz|o
+Kirchbaur|h|||Monheimer Straße 119|86633||13p|17p|o
+Sporthotel Neuburg|h|||Am Eichet 8|86633||xg|1po|o
+Wittelsbacher Golfclub & Hotel|h||||||xr|21a|o
+Zur blauen Traube|mh|||Amalienstraße A 49|86633||123|1di|o
+Bortenmacherhaus|ap|||Herrenstraße 94|86633||11z|1d2|mo

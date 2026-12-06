@@ -1,0 +1,19 @@
+@de_buchholzindernordheide|53.1|9.6|de|Buchholz in der Nordheide
+Boutique Hotel Buchholz|h|||Lindenstraße 21|21244||1r9|26b|o
+Hoheluft|h|||Hoheluft 1|21244||1sw|1ur|o
+Hotel Deutsches Haus|h|||Kirchenstraße 15|21244||1r4|26k|o
+Hotel Frommann|h|||Harburger Straße 8|21244||21y|243|o
+Hotel Vessens Hoff|h|||Trelder Dorfstraße 2|21244||1p3|1gn|o
+Hotel Zur Eiche|h|||Steinbecker Straße 111|21244||1ve|1ye|o
+Jugendferienheim Sprötze|ah|||Brunsbergweg 6|21244||1iv|1rf|o
+Pension Haus Suerhop|mh|||Suerhoper Koppelweg 14|21244||1m5|1wb|o
+Zur Eiche|h|||Steinbecker Straße 111|21244||1vk|1xl|o
+Appartement touristique (nom non renseigné)|ap|||Schierhorner Straße 6|21244||19s|272|mo
+Ferienwohnung|ap|||Buchholzer Berg 3|21244||1k3|259|mo
+Ferienwohnung|ap|||Niedersachsenweg 31|21244||1ed|23r|mo
+Ferienwohnung Dibbersen|ap|||Am Sööl'n 4|21244||22h|241|mo
+Ferienwohnung Heideruh|ap|||Ahornweg 45|21244||1k2|1zj|mo
+Ferienwohnung Schuur|ap|||Reiherstieg 40|21244||1pi|1z7|mo
+Ferienwohnung Ulmenhof|ap|||Am Sööl'n 1|21244||22g|23u|mo
+REHfugium Ferienwohnung|ap|||Rehweg 3b|21244||1hy|21h|mo
+UT Zeit|ch|||In der Twiete 10|21244||1js|242|mo

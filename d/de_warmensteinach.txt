@@ -1,0 +1,23 @@
+@de_warmensteinach|49.8|11.6|de|Warmensteinach
+Haus Rosenbühl|mh||2|Stechenberg 3|95485||1mb|1mt|o
+Bullhead House|h|||Fleckl 13|95485||1n6|1m8|o
+Cafe Pension Mündel|h||||||1jd|1dd|o
+Familotel Krug|h|||Siebensternweg 15|95485||1hz|1e5|o
+Gasthof Pension Waldeck|h||||||1lq|1lm|o
+Gästehaus Riedl|mh|||Kirchweg 344|95485||1if|1f8|o
+Hotel Bergblick|h|||Vordergeiersberg 9|95485||1lp|1ko|o
+Hotel Restaurant Brigitte|h||||||1jo|1f4|o
+Hotel Waldbaude|h||||||1gg|1di|o
+Hotel-Pension Dressel|h||||||1g4|1bu|o
+Landhaus Preißinger|h|||Bergstraße 134|95485||1fr|1af|o
+Pension Brix|mh||||||1fm|1c4|o
+Pension Fleckl-Stübl|mh||||||1mm|1l9|o
+Pension Grundmühle|mh||||||1jz|1k7|o
+Pension Maddox|mh||||||1m5|1iy|o
+Pension Nickl|mh||||||1ls|1kz|o
+Pfeiferhaus|mh|||1|95485||1d0|1ar|o
+WAGNERS Hotel im Fichtelgebirge|h|3||Fleckl 5|95485||1mk|1l1|o
+Waldhotel Fleckl|h|||Fleckl 37|95485||1mr|1ll|o
+Chalet (nom non renseigné)|ch|||Berliner Weg 8|95485||1if|1ec|mo
+Ferienwohnung Haus Küstner|ap|||Dürrbergweg 17|95485||1i7|1f1|mo
+Haus Werner|ch|||Berliner Weg 2|95485||1ij|1ei|mo

@@ -1,0 +1,5 @@
+@de_spreenhagen|52.2|13.7|de|Spreenhagen
+Gasthaus Paesch|h|||Hauptstraße 27|15528||133|1dg|o
+Pension Radlerhort|mh|||Kirchhofen 16|15528||196|1dn|o
+Maison d'hôtes (nom non renseigné)|mh||3|Hirsegarten 3|15528||11r|1f4|mo
+Ferienhaus am Forsthaus Kribbelake|ch||||||19z|1ii|mo

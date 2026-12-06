@@ -1,0 +1,4 @@
+@de_halfing|47.8|12.1|de|Halfing
+Hotel Garni Kern|h|||Kirchplatz 5-6|83128||16c|1d0|o
+Landgasthof zum Schildhauer|h||||||162|1d6|o
+Beim Kiasn|ch|||Mühldorf 11|83128||140|17k|mo

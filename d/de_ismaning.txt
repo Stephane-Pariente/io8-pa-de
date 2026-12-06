@@ -1,0 +1,17 @@
+@de_ismaning|48.1|11.5|de|Ismaning
+Zur Mühle|h||99|Kirchplatz 5|85737||z6|1ck|o
+Fischerwirt|h||40|Schloßstraße 17|85737||107|1bs|o
+Hotel Gasthof Erber|h||33|Freisinger Straße 83|85737||16i|1hz|o
+Hotel Garni Erber|h||27|Hauptstraße 16|85737||yv|1c6|o
+Frey|h||20|Hauptstraße 15|85737||yt|1cd|o
+Am Schloßpark|h|||Schloßstraße 7|85737||zt|1bs|o
+Gnadler Hof Apartmenthotel|h|||Hauptstraße 38|85737||xn|1br|o
+Hotel am Schloßpark 4*, Hotel Gasthof Neuwirt|h|4|||||zw|1bq|o
+Neuwirt|h|||Schloßstraße 7|85737||zv|1c0|o
+Pension Düran|mh||||||x7|1d3|o
+Residenz|h|||Freisinger Straße 40|85737||11s|1dl|o
+Schweigerhof|h|||Schweigerstraße 2|85737||yj|1dh|o
+Soller|h|||Bahnhofstraße 1|85737||yp|1di|o
+Stern Hotel|h|||Münchener Straße 54|85737||ym|1b4|o
+Zur Post|h|||Hauptstraße 7|85737||z0|1cg|o
+Hôtel (nom non renseigné)|h|||Freisinger Straße 40|85737||11r|1dl|mo

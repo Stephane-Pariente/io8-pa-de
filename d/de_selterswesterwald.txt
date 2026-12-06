@@ -1,0 +1,4 @@
+@de_selterswesterwald|50.4|7.6|de|Selters (Westerwald)
+Alte Viehweide|h||||||u7|1ll|o
+China Town|h||||||101|17b|o
+Landhotel Adler|h|||Rheinstraße 24|56242||103|17d|o

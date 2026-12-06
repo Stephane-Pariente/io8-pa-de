@@ -1,0 +1,4 @@
+@de_gnarrenburg|53.2|8.8|de|Gnarrenburg
+Hotel Matthias|h|||Hindenburgstraße 63|27442||1e8|1kj|o
+Ferienwohnung Teufelsmoor|ap||||||1hj|1r9|mo
+Hof Ehrichs|ap|||Bremervörder Straße 35|27442||1eq|1a1|mo

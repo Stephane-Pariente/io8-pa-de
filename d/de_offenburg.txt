@@ -1,0 +1,17 @@
+@de_offenburg|48.3|7.8|de|Offenburg
+B&B Hotel Offenburg Bahnhof|h||93|Maria-und-Georg-Dietrich-Straße 14|77652||1er|15b|o
+B&B Hotel Offenburg-City|h||93|Freiburger Straße 43|77652||1as|11q|o
+Liberty|h||38|Grabenallee 8|77652||1ab|14h|o
+Blume|h|||Weinstraße 160|77654||1f0|1b0|o
+Boarding House Alte Spinnerei|h|||Wilhelm-Bauer-Straße 22|77652||1az|12m|o
+Boardinghouse Sonne|h|||Hauptstraße 92-94|77652||1b1|13k|o
+Holiday Inn Express|h|||Maria-und-Georg-Dietrich-Straße 8|77652||1eb|153|o
+Hotel Traube|h|||Fessenbacher Straße 115a|77654||19o|1dg|o
+Hotel Union|h|||Hauptstraße 19|77652||1c2|13z|o
+Hubertus|h|||Kolpingstraße 4|77656||19m|z8|o
+Krone|h|||Kehler Straße 53|77652||1im|10g|o
+Mercure Hotel|h|||Schutterwälder Straße 1a|77656||19u|110|o
+Offenburg City Hotel by Belvilla|h|||Okenstraße|77652||1cc|13a|o
+Rammersweier Hof|h|||Rosenstraße 13|77654||1fi|19o|o
+Ferienapartment Happy Hugle|ap|||Im Vogelsang 19|77654||197|1fi|mo
+K11 Appartements|ap|||Küfergasse 11|77652||1bn|13z|mo

@@ -1,0 +1,115 @@
+@de_schmallenberg|51.0|8.1|de|Schmallenberg
+auswärts - Dein Hotel|h||26|Am Kurhaus 6|57392||1gt|1n2|o
+Hotel Landhaus Nordenau|h||18|Sonnenpfad 1a|57392||1d1|2hw|o
+Hotel Schieferhof|h||15||||18h|24o|o
+Alpin Hotel Sauerland|h|4||An der Almert 11|57392||14v|1tr|o
+Altes Schulhaus|mh||||||v5|1qa|o
+Bergdorf LiebesGrün|h||||||11w|1jo|o
+Berghotel Hoher Knochen|h|4||1|57392||192|2pf|o
+Familotel Ebbinghof|h|||5|57392||1dw|1f1|o
+Ferienhof Heite|mh|||Altenilpe 6|57392||1nw|1cw|o
+Ferienhof Heuel|mh||||||1ob|1cu|o
+Ferienhotel Stockhausen|h|4|||||1nb|1ai|o
+Gasthof Braun|h|3||6|57392||1ad|2na|o
+Gasthof Heimes|h|||Zu den Höfen 1|57392||14i|1qh|o
+Gasthof Röhrig|h||||||11p|18m|o
+Gasthof Westfeld|mh||||||17w|2h8|o
+Gasthof und Pension Dornseifer|mh|||Oststraße 32|57392||15f|1fe|o
+Hanses Bräutigam|h||||||vg|1s8|o
+Haus Himmelreich|mh|||Astenstraße 16|57392||1dv|2js|o
+Haus Spiekermann|mh|||9|57392||1hx|26l|o
+Haus am Kurpark|mh|||Parkstraße 1|57392||1j1|1op|o
+Haus am Park|mh|||Graf-Gottfried-Straße 4|57392||1wj|29q|o
+Haus am Sonnenpfad|mh|||Sonnenpfad 7|57392||1df|2hb|o
+Haus am Walde|mh|||Astenstraße 1|57392||1da|2ha|o
+Hotel & Gasthof Hubertushöhe|h|||11|57392||vk|1t0|o
+Hotel Alba|h|||Graf-Gottfried-Straße 6|57392||1wl|29t|o
+Hotel Bischof|h||||||189|2hb|o
+Hotel Deimann|h|5||Alte Handelsstraße 5|57392||18d|1uw|o
+Hotel Gasthaus Tröster|h|||7|57392||tn|1e7|o
+Hotel Nirvana|h|||Freiheitstraße 5|57392||1wy|28a|o
+Hotel Rimberg|h|4||Rimberg 1|57392||1o7|1wv|o
+Hotel Stoffels|h||||||15c|1f6|o
+Hotel Störmann|h|||Weststraße 58|57392||14x|1f6|o
+Jagdhaus Wiese|h|||3|57392||tc|1e7|o
+Kleins Wiese|h||||||1mc|1q7|o
+Land- & Aktivhotel Landgasthof Vollmer-König|h|||Hochstraße 1|57392||1er|1ut|o
+Land- und Kurhotel Tommes|h|||Heilstollenweg 9|57392||1eh|2k9|o
+Landerlebnishof Schmidt-Mühle|mh|||Leißestraße 1|57392||1gv|1li|o
+Landgasthof " Zum Sorpetal "|mh|||26|57392||1j9|2ca|o
+Landgasthof Oestreich|mh|||An der Kirche 5|57392||1p7|11m|o
+Landhaus Forra|mh|||Astenstraße 15|57392||1d3|2ie|o
+Landhaus Sonnenblick|h|||Hunaustraße 46|57392||1uh|2a3|o
+Landhotel Gasthof Albers|h|4||Graf-Gottfried-Straße 2|57392||1wg|29o|o
+Landhotel Gasthof Schütte|h|4||Eggeweg 2|57392||17z|240|o
+Lastgasthof Schneider|h||||||18x|2fd|o
+Pension Beste-Schnurbus|mh|||Astenstraße 2|57392||1cu|2hw|o
+Pension Biermann|mh||||||1ad|17j|o
+Pension Droste-Vogt|mh|||Alter Weg 2|57392||1d1|2hj|o
+Pension Gierse-Schauerte|mh|||Astenstraße 13a|57392||1cy|2i8|o
+Pension Hampel|mh||||||1ct|2i6|o
+Pension Haus Albers|mh||||||18p|2gc|o
+Pension Haus Schütte|mh||||||18m|2ga|o
+Pension Haus am Walde|mh|||Altenhof 2|57392||1h7|1ig|o
+Pension Hunaustuben|mh|||Hunaustraße 21|57392||1vt|29b|o
+Pension Latröpchen|mh||||||vf|1oc|o
+Pension Talblick|mh||||||14w|1fu|o
+Pension Vollmers|mh||||||19v|2ne|o
+Rothaarkamm|h|||Schanze 2|57392||105|243|o
+Schauerte-Wulf|mh|||Zur Lüttmecke 5|57392||174|24s|o
+Tommes Gästehaus Maike|mh|||Heilstollenweg 7|57392||1ek|2k5|o
+Tommes Gästehaus Zur Mühle|mh|||Heilstollenweg 2|57392||1e8|2k3|o
+Vonnahme|mh||||||v6|1qq|o
+Waldhaus Ohlenbach|h||||||1bt|2n7|o
+Wortmann & Hillebrand|mh|||Hunaustraße 19|57392||1vz|29e|o
+Wüllner's Landgasthof|h|||Hennetalstraße 13|57392||1sv|1iv|o
+Zum Grubental|h||||||vd|1sz|o
+Zur Fredeburg|h||||||1gu|1mb|o
+Zur Schmitte|mh|||Am Roh 2|57392||1yv|23a|o
+vdk-Hotel Zum Hallenberg|h|||Zum Hallenberg 60|57392||1j5|1n7|o
+Brückenwirt|ch||10|Grafschafter Straße 2a|57392||13v|1g9|mo
+Heute-Mühle|ch|4|8||||14y|1g2|mo
+Ferienwohnung Auf der Burg|ap||4|Auf der Burg 7a|57392||1gr|1m1|mo
+"Haus am Berg"|ch|||16k|57392||1fe|15h|mo
+"Haus am Reitplatz"|ch|||16h|57392||1fc|15d|mo
+"Haus an der Weide"|ch|||16l|57392||1fg|15g|mo
+Appartement touristique (nom non renseigné)|ap||||||244|1xz|mo
+Appartement touristique (nom non renseigné)|ap|||Zum Hälleken 5|57392||1n9|1a4|mo
+Appartement touristique (nom non renseigné)|ap||||||1en|14i|mo
+Appartement touristique (nom non renseigné)|ap|||Berghausen 61|57392||1f2|14o|mo
+Appartement touristique (nom non renseigné)|ap||||||23c|26r|mo
+Appartement touristique (nom non renseigné)|ap|||21|57392||1lq|15y|mo
+Appartement touristique (nom non renseigné)|ap|||15|57392||1lk|15d|mo
+Appartement touristique (nom non renseigné)|ap|||Am Kohlhagen 22|57392||1i3|yf|mo
+Appartement touristique (nom non renseigné)|ap|||Im Wennegrund 27|57392||1iv|xj|mo
+Appartement touristique (nom non renseigné)|ap|||Am Buchholz 7|57392||1ie|x2|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||19r|1me|mo
+Birkenhof - Ferienwohnungn|ap||||||1dd|1te|mo
+Chalet-Deluxe|ch|||Schanze 30|57392||108|23m|mo
+FeWo Gnacke|ap|||Astenstraße 5|57392||1cx|2hz|mo
+FeWo Otto|ap|||Zum Stillen Winkel 5|57392||1co|2i5|mo
+Ferienhaus Belke|ap|||Auf dem Kamp 10|57392||18r|1ul|mo
+Ferienhaus Bremberg|ch|||Vorwald 1|57392||14b|2bj|mo
+Ferienhof Belke-Spork|ap|||Ohlbergstraße 2|57392||1eq|1vc|mo
+Ferienhof Donner an der Wenne|ch||||||1tt|tc|mo
+Ferienvilla Alt Wormbach|ch|||Alt Wormbach 13|57392||1al|16h|mo
+Ferienwohnung Altes Forsthaus|ap||||||vo|1t0|mo
+Ferienwohnung Sporing|ap|||Gräfin-Chuniza-Straße 6|57392||155|1q3|mo
+Ferienwohnungen Vollmert|ap|||Schulstraße 3|57392||157|1pa|mo
+Hardthof|ap|||Hawerlandstraße 10|57392||1a4|12v|mo
+Haus "Doppelhaus"|ch|||16d|57392||1ex|15o|mo
+Haus "Feldscheune"|ch|||16e|57392||1f4|15a|mo
+Haus "Forsthaus"|ch|||16i|57392||1fe|15d|mo
+Haus "Hexenhaus"|ch|||16c|57392||1ey|15o|mo
+Haus "Malerhaus"|ch|||16b|57392||1ez|15n|mo
+Haus "Waltons"|ch|||16f|57392||1f7|15b|mo
+Haus Hans im Glück|ch|||Sonnenpfad 5|57392||1db|2hh|mo
+Haus Yasemin|ch|||Hunaustraße 27|57392||1vm|294|mo
+Hof Köhne|ap||||||1ez|15f|mo
+Maison d'hôtes (nom non renseigné)|mh|||Burggrafenweg 1|57392||1cv|2il|mo
+Sauerland-Ruhe|ap|||Latroper Straße 19|57392||10x|19a|mo
+Schulte-Göbel|ap|||Selkentrop 14|57392||1ak|vc|mo
+Villa Landlust|ch|||Berghausen 16j|57392||1fg|15d|mo
+Vollmers-Dünnebacke|ap|||Kirchstraße 5|57392||1es|1ub|mo
+Wanderhütte Sauerland|ch|||Zur Lüttmecke 8|57392||159|259|mo
+Workspace Waldrand|ap|||Oberer Taasberg 3|57392||zv|z8|mo

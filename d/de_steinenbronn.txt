@@ -1,0 +1,6 @@
+@de_steinenbronn|48.5|9.0|de|Steinenbronn
+Apartmenthotel Residenz|h|||Lerchenstraße 14|71144||1a2|z5|o
+Gästehaus Strobel|mh|||Gewerbestraße 12|71144||19n|yp|o
+Hotel Landgasthof Maier|h|||Tübinger Straße 21|71144||183|x4|o
+Hotel und Restaurant Krone|h|3||Stuttgarter Straße 45-47|71144||19i|xe|o
+Löwen|h||||||18k|x6|o

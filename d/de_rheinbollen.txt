@@ -1,0 +1,6 @@
+@de_rheinbollen|49.8|7.5|de|Rheinböllen
+Freizeithaus Engel|ah||14||||1je|15n|o
+Zum Felsenkeller|mh||10||||1m1|1ho|o
+Haus Soonwald|h||||||1in|1ec|o
+Hotel Heimatherz|h||||||1lt|1bs|o
+Hotel-Restaurant Landhaus Elbert|h|||Am Bahnhof 1-3|55494||1ip|1ed|o

@@ -1,0 +1,5 @@
+@de_gutzkow|53.8|13.3|de|Gützkow
+Bürgerhaus Gützkow|mh|||Zum Hasenberg 1|17506||120|y7|o
+Schullandheim Gützkow|mh|||Zum Hasenberg 1|17506||120|y3|o
+Villa Eden Peene|mh|||Fährdamm 3|17506||y1|yd|o
+Ferienwohnung auf Gut Owstin|ap|||Dorfstraße 17|17506||zg|1b0|mo

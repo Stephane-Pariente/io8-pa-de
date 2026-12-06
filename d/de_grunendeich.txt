@@ -1,0 +1,11 @@
+@de_grunendeich|53.4|9.5|de|Grünendeich
+Pension Hessbögel|mh|||Lühedeich 1|21720||1as|zm|o
+Ankerplatz Ferienwohnungen|ap|||Lühedeich 36|21720||1as|vb|mo
+Ferienhaus am Leuchtturm|ap|||Kirchenstieg 17|21720||1c7|ub|mo
+Ferienwohnung - Kehrwieder|ap|||Mojenhörn 20|21720||1dq|u0|mo
+Ferienwohnung Ankerplatz|ap|||Lühedeich 36|21720||1am|yk|mo
+Ferienwohnung Elbdeich|ap|||Elbdeich 40|21720||1ch|yf|mo
+Ferienwohnung Giese|ap|||Mojenhörn 43|21720||1d1|un|mo
+Ferienwohnungen Lühegarten|ap|||Lühedeich 14|21720||1b6|zf|mo
+Kapitänshaus|ap|||Elbdeich 16|21720||1cn|wl|mo
+Lams|ap|||Lühedeich 64|21720||1ar|wt|mo

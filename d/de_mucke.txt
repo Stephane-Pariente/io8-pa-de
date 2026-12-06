@@ -1,0 +1,6 @@
+@de_mucke|50.5|8.8|de|Mücke
+Landhotel Gärtner|h|3|20|Bahnhofstraße 116|35325||vy|1r1|o
+Flensunger Hof|h|||Am Flensunger Hof 10|35325||tz|1s3|o
+Litfässchen|h|||Nieder-Ohmener Straße 18|35325||12e|1fp|o
+Ponyhof|mh|||Bernsfelder Straße 8|35325||14q|1sf|o
+Zur Linde|h|||Lehnheimer Straße 2|35325||11i|1fi|o

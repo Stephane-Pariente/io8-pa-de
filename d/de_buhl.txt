@@ -1,0 +1,23 @@
+@de_buhl|48.5|7.9|de|Bühl
+ADORO Aparthotel|h|||Henri-Dunant-Platz 1a|77815||1kc|1qw|o
+Badischer Hof|h|||Hauptstraße 36|77815||1i4|1tj|o
+Berggasthof Immenstein|h|||Am Immenstein 8|77815||19u|27d|o
+Bergwaldhütte Sand|mh|||Stadtwald 2a|77815||18c|2mq|o
+Best Business Bühl|h|||Rheinstraße 38|77815||1jg|1ss|o
+Burg Windeck - Hotel und Restaurant|h|||Kappelwindeckstraße 104|77815||1by|1zj|o
+Der Einsiedelhof|h|||Kappelwindeckstraße 51|77815||1fn|1wy|o
+Die Grüne Bettlad|h|3||Blumenstraße 4|77815||1ij|1ul|o
+Gästehaus Kloster Maria-Hilf|mh|||Carl-Netter-Straße 7|77815||1jl|1v0|o
+Hochkopfstub|mh|||Raue Halde 6|77815||109|2d6|o
+Hotel Italia Garni|h|||Johannesplatz 8|77815||1ie|1u8|o
+Hotel Rebstock|h|3||Kappelwindeckstraße 85|77815||1di|1yp|o
+Hotel am Froschbächel|h|3||Henri-Dunant-Platz 2|77815||1ka|1rg|o
+Jägersteig|h|3||Kappelwindeckstraße 95a|77815||1d2|1zu|o
+Kohlers Engel|h|3||Vimbucher Straße 25|77815||1on|1nw|o
+Landgasthaus Zur Linde|h|||Schwarzwaldstraße 32|77815||187|1ws|o
+Landgasthof Engel|h|||Mühlstettstraße 42|77815||1qf|1gb|o
+Sternen|h|3||Hauptstraße 32|77815||1i1|1th|o
+Bernhardus Hütte|ch|||3|77815||1c2|2lb|mo
+Casa Cardijn|ch|||Engelstraße 1|77815||1om|19x|mo
+Else-Stolz-Heim|ch|||4|77815||1d4|2ly|mo
+Schönbrunner Hütte|ch|||Im Schönbrunn 8|77815||162|27z|mo

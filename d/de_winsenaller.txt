@@ -1,0 +1,12 @@
+@de_winsenaller|52.5|9.7|de|Winsen (Aller)
+Allerblick|h|||Bahnhofstraße 27|29308||1c7|1kj|o
+Ambiente|h|||Kirchstraße 6|29308||1dz|1ls|o
+Hotel-Restaurant Stadt Bremen|h|||Neuwinsener Straße 9|29308||1co|1ly|o
+Landhotel Jann Hinsch Hof|h|||Bannetzer Straße 26|29308||1e3|1jb|o
+Wildwasser|h||||||1ie|26r|o
+217|ch||||||1cb|1tg|mo
+218|ch||||||1cb|1ti|mo
+219|ch||||||1cb|1tk|mo
+Chalet (nom non renseigné)|ch||||||1e5|1qq|mo
+Ferienhaus/-wohnung Diershof|ch|||Bremer Straße 15b|29308||1e3|um|mo
+Ferienhof Höper|ch|||Harburger Straße 24|29308||1jt|26e|mo

@@ -1,0 +1,24 @@
+@de_waischenfeld|49.7|11.1|de|Waischenfeld
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pulvermühle|mh||8|1|91344||11j|1vx|o
+Gästehaus Am Wald|mh||3|Am Dürrgrund 24|91344||15m|1xb|o
+Café Pension Krems|pe|||Heroldsberg-Tal 17|91344||103|1s1||1
+Ferienhof Stenglein|mh|||22|91344||18v|1ho|o
+GER-Haus|h|||Harletzsteiner Weg 25|91344||14b|1wu|o
+Gasthaus Sonne|mh|||4|||14g|1w0|o
+Gasthof Polsterbräu|mh|||45|91344||19w|1tz|o
+Gasthof-Pension Thiem|mh|||14|91344||119|22c|o
+Heuhotel Schönhof|h||||||y1|1um|o
+Hotel Zur Post|h|||Marktplatz 8|91344||14b|1vy|o
+Pension Hammermühle|mh|||6|91344||12m|1wx|o
+Waldpension Rabeneck|h|||27|91344||ze|1rz|o
+Tullis Climbers Home|ap||5|Nankendorf 7|91344||19p|1uk|mo
+Ferienhütte "Tulli"|ap||1|Am Lochberg 16|91344||194|1st|mo
+Appartement touristique (nom non renseigné)|ap|||Schlehdornweg 9|91344||16y|1wi|mo
+Ferienhof Bezold|ap||||||1h8|1qh|mo
+Ferienwohnung Görl|ap|||Nankendorf 8|91344||19r|1uf|mo
+Ferienwohnung Neubig|ap|||Auberg 5|91344||18y|1ub|mo
+Ferienwohnungen "Zum Zwergenschloss" Familie Poßer|ap||||||zv|1na|mo
+Ferienwohnungen Mapenzi|ap|||An der Russenlinde 7|91344||19t|1iz|mo
+Ferienwohnungen Pirkelmann|ap|||4|91344||194|1hj|mo
+Pension Haas|ap|||Harletzsteiner Weg 17|91344||14n|1wu|mo

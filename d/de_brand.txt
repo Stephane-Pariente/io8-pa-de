@@ -1,0 +1,7 @@
+@de_brand|49.8|11.8|de|Brand
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Pension Waldfrieden|pe|||Schneebergweg 7|95682|||||1
+Landhaus-Pension Zum Waffenschmied|pe|||Kemnather Str. 17|95682||15q|sq||1
+Pension Lehnert|mh|||Luisenburgstraße 9|95682||18z|uo|o
+Ferienwohnung Behnke|ap|||Bergstraße 25|95682||||m|1
+Ferienwohnung Seeliger|ap|||Lärchenweg 2|95682||||m|1

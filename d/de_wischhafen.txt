@@ -1,0 +1,5 @@
+@de_wischhafen|53.6|9.1|de|Wischhafen
+Fährhaus Wischhafen|h|||Fährstraße 16|21737||1cv|1qn|o
+Gasthaus Charly Drewes|h|||Birkenstraße 65|21737||1b7|1i6|o
+Gasthaus Heiko Sieb|h|||Ostener Straße 3|21737||14k|1jk|o
+Haus Christa|mh||||||159|1k3|o

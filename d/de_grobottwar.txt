@@ -1,0 +1,4 @@
+@de_grobottwar|48.8|9.1|de|Großbottwar
+Alte Schmiede|h|||Winzerhäuser Straße 2|71723||1k1|1h4|o
+Boardinghaus Alte Mühle|mh||||||1ig|1gk|o
+Rose Boardinghaus|mh|||Hauptstraße 1|71723||1ji|1hj|o

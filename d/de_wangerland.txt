@@ -1,0 +1,136 @@
+@de_wangerland|53.5|7.7|de|Wangerland
+Hotelanlage Minser Seewiefken|h||28|Störtebekerstraße 6|26434||1l5|22g|o
+Familotel Frieslandstern|h||20|Störtebekerstraße 13|26434||1kz|27b|o
+Landhotel Alte Schule|h||19|Störtebekerstraße 10|26434||1l9|234|o
+NAKUK Landhotel|h|4|16|Wiardergroden 22|26434||1c3|2du|o
+Das Anni's|mh||6|Störtebekerstraße 15a|26434||1kr|288|o
+Käpt'n Pupkes - Restaurant-Hotel|h||6|Mederns 15|26434||1g1|1iv|o
+Altes Fischerhaus|mh|||Deichstraße 31|26434||1hy|2fi|o
+Appartement-Hotel Seeblick|h|||Jadestraße 46|26434||1ka|2i5|o
+DJH Jugendherberge Schillighörn|ah|||Inselstraße 6|26434||1ls|2f2|o
+Dorf Wangerland|h|3||Jeversche Straße 100|26434||1ax|1n3|o
+Ferienhaus Jümmers|mh|||Am Huf 23|26434||1ga|2g6|o
+Ferienhaus Kiebitznest|mh|||Kiebitzhörn 4b|26434||1fy|2fc|o
+Ferienhaus Laube|mh|||Im Winkel 4b|26434||1g1|2fb|o
+Ferienhaus Manders|mh|||Kiebitzhörn 4c|26434||1fx|2fc|o
+Ferienhaus Martina Hans|mh|||Heinrich-Tiarks-Straße 25|26434||1f8|2dc|o
+Ferienhaus Meerjungfrau|mh|||Am Huf 8a|26434||1g0|2g4|o
+Ferienhaus Petri|mh|||Robbenplate 15|26434||114|2kl|o
+Ferienhaus Schwalbennest|mh|||Am Huf 8|26434||1g1|2g4|o
+Ferienhaus Schwerte|mh|||Am Huf 9|26434||1fz|2gd|o
+Ferienhaus Seebär|mh|||Strandweg 3b|26434||1fw|2g2|o
+Ferienhaus Seepferdchen|mh|||Am Huf 10b|26434||1fz|2g7|o
+Ferienhaus Seestern|mh|||Am Huf 10|26434||1fz|2g6|o
+Ferienhaus Seestern|mh|||Rudolf-Garlichs-Straße 7|26434||1ew|2e8|o
+Ferienhaus Seeteufel|mh|||Am Huf 10b|26434||1fz|2g7|o
+Ferienhaus Sternenkieker|mh|||Strandweg 3a|26434||1fw|2g3|o
+Ferienhaus Strandperle|mh|||Strandweg 3c|26434||1fw|2g2|o
+Ferienhaus Störtebeker|mh|||Am Huf 8b|26434||1g0|2g5|o
+Ferienhaus Westhofen|mh|||Am Huf 9|26434||1fz|2ge|o
+Ferienhof Willms|mh|||Deichstraße 9d|26434||1g6|2f9|o
+Ferienhof Willms - Haus am Hof|mh|||Wiesenweg 7|26434||1g7|2fl|o
+Ferienhof Willms - Haus im Grünen|mh|||Wiesenweg 5|26434||1g7|2fp|o
+Flair Hotel Garni Bendiks|mh|||Deichstraße 20|26434||1gd|2ga|o
+Friesenburg|mh|||Deichstraße 10|26434||1fx|2fr|o
+Gasthof Zum Deichgrafen|h|||Förriener Loog 13|26434||1l9|252|o
+Gulfhof Garlichs|h||||||16a|29c|o
+Gästehaus Ahoi|mh|||Am Huf 36|26434||1gb|2gf|o
+Gästehaus Bärbel|mh||||||1g9|2du|o
+Gästehaus Deichkieker|mh|||Am Tief 34|26434||1ez|2en|o
+Gästehaus Diekhus|mh|||Deichstraße 8a|26434||1fv|2fv|o
+Gästehaus Dirk Feinhals|mh|||Heinrich-Tiarks-Straße 37|26434||1f4|2e0|o
+Gästehaus Eilers|mh|||Goldstraße 9|26434||1fd|2en|o
+Gästehaus Euken|mh|||Am Huf 1|26434||1g7|2g2|o
+Gästehaus Herta|mh|||Am Huf 32|26434||1g6|2gj|o
+Gästehaus Hänzelmann|mh|||Kiebitzhörn 5|26434||1fu|2er|o
+Gästehaus Käptn 1-6|mh|||Deichstraße 24|26434||1gd|2gf|o
+Gästehaus Käptn Ahoi|mh|||Am Huf 36-38|26434||1ga|2ge|o
+Gästehaus Schönbohn|mh|||Wiesenweg 3|26434||1g9|2fq|o
+Gästehaus Teiwes|mh|||Am Tief 15|26434||1ew|2ei|o
+Gästehaus Wangerland|mh|||Am Tief 19|26434||1ez|2ef|o
+Haus Albers|mh|||Pommernweg 17|26434||1f3|2eg|o
+Haus Boje|mh|||Mellumweg 2|26434||1kl|2hu|o
+Haus Erika|mh|||Deichstraße 35|26434||1ig|2fi|o
+Haus Irmgard|mh|||Am Huf 24|26434||1fw|2gp|o
+Haus Katrin|mh|||Kaisershof 5|26434||1f1|28i|o
+Haus Lucia|mh|||Kiebitzhörn 4|26434||1fw|2f8|o
+Haus Wattenkieker|mh|||Pommernweg 15|26434||1f4|2en|o
+Hicken "Haus Wiesenblick"|mh|||Heinrich-Tiarks-Straße 28|26434||1f5|2d1|o
+Hotel Arche Noah|h|||Strandweg 15|26434||1fs|2gv|o
+Hotel Dat Norden|h|||Kiebitzhörn 6|26434||1fz|2f2|o
+Hotel Friesenhof|h|||Tegeler Plate 40|26434||11f|2kj|o
+Hotel Garni Schmidt's Hoern|h||||||1f0|2dx|o
+Hotel Leuchtfeuer|h|||Pommernweg 1|26434||1fh|2f9|o
+Hotel Mellum|h|||Fasanenweg 9|26434||1fn|2e5|o
+Hotel Neptun|h||||||1kk|2ia|o
+Hotel zum Packhaus|h|||Am Hafen 1|26434||ze|2ja|o
+Hotel-Pension Arndt|mh|||Störtebekerstraße 4|26434||1l4|22d|o
+Hus Jadekieker|mh|||Am Leuchtfeuer 1|26434||1k4|2hv|o
+Kiebitzhof|mh|||Kiebitzhörn 9b|26434||1fu|2ea|o
+Kleine Krabbe|mh|||Im Winkel 5b|26434||1g4|2ey|o
+Kleyhauers - Ferienbauernhof (Heuhotel)|mh|||Scheiersort 1|26434||vy|1q8|o
+Landhaus Altebrücke|h|||Altebrücke 3|26434||17o|28d|o
+Landhaus Buchholz|mh|||Goldstraße 32|26434||1fa|2e8|o
+NAKUK. Restaurant „Groden“|h|4||Wiardergroden 22|26434||1c3|2dx|o
+Nordseeresort Friesland|mh|||Inselstraße 2|26434||1ks|2hv|o
+Pension Haus Hermann|mh|||Deichstraße 57|26434||1iw|2g5|o
+Rosenhus|mh|||Deichstraße 9|26434||1fy|2fj|o
+Steak-House Landfrieden|h||||||up|2n9|o
+To`n Schlagboom – ("mein hotelchen")|h|||Hooksieler Straße 2|26434||uc|1z2|o
+Traberhof Hooksiel|mh|||Traberhof 1|26434||14a|2bf|o
+Zum Alten Krug|h|||Wüppelser Altendeich 18|26434||16h|294|o
+Ferienhaus Sonnenfänger|ch||4|Quellerweg 5e|26434||1fm|2c6|mo
+AWO SANO Familienferiendorf Schillig|ap|||Inselstraße 2|26434||1la|2gl|mo
+Annemagret Janssens Blumeninsel|ch|||Friesenhörn 5a|26434||1i5|2f8|mo
+Appartement touristique (nom non renseigné)|ap||||||14z|1cd|mo
+Appartement touristique (nom non renseigné)|ap|||Strandweg 13|26434||1fr|2gr|mo
+Bauernhof-Vorwerk|ch|||Friederiken-Vorwerk 2|26434||1hb|1ct|mo
+Bio-Hof am Deich|ap|||Elisabethgroden 4|26434||1lb|1f8|mo
+Brandenburg|ap||||||1jx|1vt|mo
+Café Lüttje Klönstuv|ch|||Haddien 2|26434||wr|26h|mo
+Chalet (nom non renseigné)|ch|||Langengroden 1|26434||wp|2he|mo
+FeWo auf Schilds Bauernhof|ap|||Elisabethgroden|26434||1k6|11j|mo
+Ferienhaus "Lug ins Land"|ch|||Kaisershof 6|26434||1ey|28j|mo
+Ferienhaus Meerwunder|ch|||Am Wangermeer 46c|26434||1c3|1n6|mo
+Ferienhaus Rapp am Meer|ch|||Baltrumweg 2|26434||1l7|2g5|mo
+Ferienhaus Tönsing|ch|||Goldstraße 21|26434||1f9|2dv|mo
+Ferienhof Friederikensiel|ap|||Küstenstraße 3|26434||1iw|1jb|mo
+Ferienhof Janssen|ap|||Wiardergroden 18A|26434||1cr|2dz|mo
+Ferienhof Rosenthal|ap|||Rosenthal 1|26434||18g|11j|mo
+Ferienwohnung Agena - Mehlhardt|ap|||Seedeichstraße 6|26434||1jj|1jx|mo
+Ferienwohnung Kiek up'n Diek|ap|||Seestraße 1a|26434||1hl|2fo|mo
+Ferienwohnung Küstersmatt 1|ap|||Küstersmatt 1|26434||1mg|22r|mo
+Ferienwohnung Rödrl|ap|||Heinrich-Tiarks-Straße 23|26434||1f8|2d8|mo
+Ferienwohnungen Familie Matthes|ap||||||10p|2ij|mo
+Ferienwohnungen Haus Mariechen|ap||||||10r|2ig|mo
+Ferienwohnungen Huus Bi De Diek|ap|||Norderaltendeich 34c|26434||1md|236|mo
+Ferienwohnungen Il Gabbiano|ap|||Strandweg 5|26434||1fr|2g7|mo
+Ferienwohnungen Kube|ap|||Am Huf 13|26434||1g0|2gh|mo
+Ferienwohnungen Remmers|ap|||Tatshausen 1|26434||102|1wp|mo
+Ferienwohnungen Südhoff|ap|||Heinrich-Tiarks-Straße 36|26434||1fc|2d9|mo
+Ferienwohnungen Woltmann|ap|||Strandweg 11b|26434||1fr|2go|mo
+Forellenhof Stumpenser Mühle|ap|||Stumpenser Mühle 1|26434||1gt|27e|mo
+Haus Bruns|ch|||Jadestraße 44|26434||1kc|2i3|mo
+Haus Seepferdchen|ch|||Jadestraße 42|26434||1k7|2i0|mo
+Haus Wangerland|ch|||Von-Thünen-Straße 43|26434||tm|1xw|mo
+Haus Wattenmeer|ap|||Mellumweg 4|26434||1km|2hw|mo
+Haus am Deichtor|ap|||Neu Augustengroden 9|26434||1ke|17f|mo
+Haus-Hermann|ap|||Mederns 20|26434||1go|1jn|mo
+Historisches Gulfhaus|ap|||Groß Ulfershausen|26434||16w|1f9|mo
+Hus Inselkieker|ap|||Mellumweg 6B|26434||1ko|2ie|mo
+Hus Strandkieker|ap|||Mellumweg 8|26434||1ko|2ij|mo
+Jadewind|ap|||Quellerweg 10|26434||1ft|2cb|mo
+Lamahof am Sommerdeich|ap|||Neu Augustengroden 6|26434||1kc|16q|mo
+Linda's Ferienhof|ch|||Friederiken-Vorwerk 4|26434||1go|1c5|mo
+Maison d'hôtes (nom non renseigné)|mh|||Strandweg 3|26434||1fu|2g5|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kiebitzhörn 9|26434||1fv|2el|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kiebitzhörn 4a|26434||1fy|2fb|mo
+Nordsee Lieblingsort|ch|4||Neu Augustengroden 10|26434||1jy|16a|mo
+Nordseehaus Schillig|ch|||Langeoogweg 6|26434||1l3|2ga|mo
+Nordseehaus an der Graft|ch||||||1l3|2gz|mo
+Ol Backhus|ch|5||Förriener Loog 1a|26434||1lj|248|mo
+Reiten im Wangerland|ap|||Tettenser Altendeich 2|26434||15z|19r|mo
+Reiterhof Frerichs|ap|||Wiarder Altendeich 15A|26434||1fz|26z|mo
+Urlaubsparadies am Deich|ap|||Neu Augustengroden 7+8|26434||1kd|175|mo
+Urlaubsziel Hooksiel|ap|||Middeldiek 1+1g|26434||11a|2kt|mo
+Waterkant|ch|||Lange Drift 133a|26434||12d|2kv|mo

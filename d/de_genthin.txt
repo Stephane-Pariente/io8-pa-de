@@ -1,0 +1,18 @@
+@de_genthin|52.1|11.9|de|Genthin
+Hotel A2|h||72|Schopsdorfer Heidestraße 10|39291||148|2nu|o
+Hotel Müller|h||33|Ziegeleistraße 1|39307||2eq|1y6|o
+Stadt Genthin|h|3|25|Mühlenstraße 3|39307||2d3|1yf|o
+Landgasthof Deinert|h||17|Genthiner Straße 45|39307||1xu|1dy|o
+Hotel Arkona|h||12|Geschwister-Scholl-Straße 9B|39307||2e3|1zk|o
+Hünickes Hof|mh||8|Steinstraße 8|39307||1xc|1er|o
+Jerichower LandHof|mh||8|Schopsdorfer Dorfstraße 8|39291||114|2iu|o
+roatel Schopsdorf (A2)|mo||4|Schopsdorfer Heidestraße 3|39291||14z|2pf|o
+Pension Schulz|mh||2||||1gf|27l|o
+Goldener Anker|h|||Straße der Opfer des Faschismus 25|39307||2d6|1xn|o
+Gästehaus Genthin|mh|||Berliner Chaussee 32|39307||2e1|25o|o
+Königsroder Hof|mh||||||1q8|2ff|o
+Pension & Gasthof Wiesengrund|mh|||Karower Straße 45|39307||2b8|261|o
+Sportjugendzentrum Genthin|ah|||Seedorfer Weg 51|39307||2g4|1pq|o
+Ferienwohnung Fiener Blick|ap|||Fiener-Siedler-Straße 1B|39307||1x2|235|mo
+Kühr Ferienwohnungen|ap|||Fritz-Henkel-Straße 7|39307||2g4|21d|mo
+Spa im Fiener|ap||||||1hf|27g|mo

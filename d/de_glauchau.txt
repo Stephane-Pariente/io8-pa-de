@@ -1,0 +1,15 @@
+@de_glauchau|50.6|12.4|de|Glauchau
+Hotel Garni Erbschänke|h||24|Meeraner Straße 81|08371||1sh|vk|o
+Landhotel Billing|h||12|Höckendorfer Weg 57|08371||1td|st|o
+Hotel Glauchauer Marktrestaurant|h||5|Markt 8|08371||1of|13k|o
+Dolce Vita|h||||||1w9|12v|o
+Hotel Meyer|h|||Agricolastraße 6|08371||1oh|14h|o
+Landgasthof Voigtlaide|h|||Thurmer Straße 7|08371||1gw|174|o
+Meteora|h|||Schloßplatz 8|08371||1o5|131|o
+Pension Ahnert|mh||||||1sm|v4|o
+Reiterhof Pfitzner|mh||||||1xh|t7|o
+Wettiner Hof|h|3||Wettiner Straße 13|08371||1n7|13l|o
+Zimmervermietung Rupprecht|mh|||Feldstraße 3|08371||1ir|wt|o
+FeWo Spohn|ap||5|Auenblick 31|08371||1uq|195|mo
+FeWo Auenblick Ulf & Ingrid Müller|ap|||Auenblick 56|08371||1uu|19o|mo
+Ferienwohnung Glauchau|ap|||Fliederweg|08371||1if|yz|mo

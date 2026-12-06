@@ -1,0 +1,12 @@
+@de_kaisersesch|50.1|7.0|de|Kaisersesch
+Landgasthaus Schöne Aussicht|mh||||||wp|us|o
+Waldhotel Kurfürst|h|||Auf der Wacht 21|56759||zp|yi|o
+Ferienhaus Tölker|ap|||Brunnenstraße 12A|56759||10a|13s|mo
+Ferienwohnung "Schlaf-gut"|ap|||Römerstraße 1|56759||10j|109|mo
+Ferienwohnung Beicht|ap|||Ginsterweg 6|56759||10i|10t|mo
+Ferienwohnung Buff|ap|||Bahnhofstraße 3|56759||104|125|mo
+Ferienwohnung Haus Feld|ap|||Meisenweg 4|56759||119|11k|mo
+Ferienwohnung Haus Kalfels|ap|||Hinter der Mauer 13|56759||10v|13b|mo
+Ferienwohnung Haus Sommer|ap|||Amselweg 12|56759||11j|11e|mo
+Ferienwohnung LarAlina|ap|||Im Mehrpatt 10|56759||11y|12l|mo
+Pilgerzimmer|ap|||Balduinstraße 7|56759||10c|13f|mo

@@ -1,0 +1,4 @@
+@de_ludwigsau|50.8|9.5|de|Ludwigsau
+Gasthaus Waldschmidt|mh|||Ludwigsecker Straße 12|36251||19r|10l|o
+Häsleins Gästehaus|mh|||Grüner Weg 1|36251||wm|21y|o
+Tanner Hof|h|||Sommerbergstraße 2|36251||xb|1jt|o

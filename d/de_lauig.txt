@@ -1,0 +1,10 @@
+@de_lauig|51.4|12.5|de|Laußig
+Ferienhaus Purschwitz|mh||||||1tm|12x|o
+Landgasthof Friedrichshütte|mh|||Friedrichshütte 2|04849||1u5|1fv|o
+Landgasthof Pressel|h|||Dübener Straße 2|04849||1dl|1kj|o
+Mädchen-Pferdehof Authausen|mh|||Obere Hauptstraße 24|04849||1ho|1ez|o
+Radlerherberge Laußig|ah|||Bahnhofstraße 22|04838||13f|11z|o
+Feriendorf Neumühle|ch|||Neumühle 3|||1d4|1ru|mo
+Ferienwohnung "An der Biberburg"|ap|||Am Anger 7|04849||1pk|190|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1tl|135|mo
+Radlerherberge|ch|||Landstraße 11a|04838||13i|121|mo

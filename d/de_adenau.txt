@@ -1,0 +1,6 @@
+@de_adenau|50.2|6.8|de|Adenau
+Hotel Restaurant Landhaus Sonnenhof GmbH|h|4|38|Sonnenberg 10|53518||1ed|xz|o
+Gästehaus Pension "Zur Alten Gerberei"|mh|||Kirchstraße 27|53518||1es|10d|o
+Hotel Blaue Ecke|h||||||1eu|zv|o
+Zum Wilden Schwein|h||||||1en|10k|o
+Appartement touristique (nom non renseigné)|ap||3||||1e5|12g|mo

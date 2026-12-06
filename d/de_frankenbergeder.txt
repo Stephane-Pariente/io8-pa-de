@@ -1,0 +1,21 @@
+@de_frankenbergeder|50.9|8.5|de|Frankenberg (Eder)
+Die Sonne Frankenberg|h|4|59|Marktplatz 2-4|35066||186|2bs|o
+Hotel Rats-Schänke|h||38|Marktplatz 7|35066||184|2bn|o
+Wellness Gasthof Cafe Nuhnetal|h||34||||1lp|1k7|o
+Pension Ederstrand|mh|4|14|Siegener Straße 56|35066||15a|23x|o
+Landgasthaus Waldecker Hof|mh||5||||1rz|1oh|o
+Gasthof Zur Mühle|mh||3|Sachsenberger Straße 32|35066||1fh|2b1|o
+Bavaria Wirtshaus|mh|||Obermarkt 16|35066||180|2bs|o
+Gasthaus Thiele|mh|||Hauptstraße 33|35066||1k7|2j4|o
+Haus Christel|mh|3||Westfalenstraße 22|35066||1li|1iv|o
+Haus Fackiner|mh||||||1cr|2sc|o
+Meyenhof|mh||||||18h|2am|o
+Privatzimmer Hafer|mh|||Gemündener Straße 5|35066||194|2e7|o
+Reinius|mh|||Obermarkt 18|35066||180|2br|o
+Reiterlandhof Kamm|mh|||Zum Vogelbusch 4|||1ri|1oo|o
+Haus Schmidt|ap||1|Gemündener Straße 35|35066||18a|2fk|mo
+Appartement touristique (nom non renseigné)|ap||||||xa|1zg|mo
+Ferienwohnung "Am Rathaus"|ap|||Steingasse 13|35066||18d|2bj|mo
+Ferienwohnung im stilvollen Ambiente|ap|||Eisenbergweg 13|35066||1eo|2aa|mo
+Haus Sonnenblick|ap|3|||||1lj|1je|mo
+Pension/ Ferienwohnung Geismar|ap|||Zum Koppelbühl 1|35066||1c9|2uj|mo

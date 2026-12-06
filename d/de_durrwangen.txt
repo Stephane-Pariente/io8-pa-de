@@ -1,0 +1,4 @@
+@de_durrwangen|49.0|10.2|de|Dürrwangen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof zum Hirschen|h||30|Hauptstraße 13|91602||uj|1gf|o
+Jugendzeltplatz - Dürrwangen|cp|||Haslach|91602||||m|1

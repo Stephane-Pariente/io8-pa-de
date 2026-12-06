@@ -1,0 +1,21 @@
+@de_ebstorf|52.9|10.2|de|Ebstorf
+Gasthaus Wille|mh||||||14n|1cm|o
+2:Finkenbusch|ch||2||||16e|1uc|mo
+10:Schau-Ins-Land|ch||||||16y|1u3|mo
+11:Refugium|ch||||||16z|1u1|mo
+12:Heidkate|ch||||||16a|1uq|mo
+13:Heidschnucke|ch||||||169|1ut|mo
+14:Hansa|ch||||||16c|1ui|mo
+16:Am Feldrain|ch||||||16l|1u8|mo
+17:Ferienwohnung|ap||||||16k|1u7|mo
+1:Kaminhäuschen|ch||||||16b|1ud|mo
+3:Birkeneck|ch||||||16k|1uc|mo
+4:Fernblick|ch||||||16v|1ua|mo
+5:Dachsberg|ch||||||16x|1ua|mo
+6:Förenhain|ch||||||170|1u7|mo
+7:Sumsehain|ch||||||16q|1uo|mo
+8:Tannenkamp|ch||||||16o|1ur|mo
+9:Fuchsbau|ch||||||16n|1uo|mo
+Chalet (nom non renseigné)|ch||||||16b|1ud|mo
+Fewo Helmsstraße|ch||||||yy|1r1|mo
+Kartoffeldoktors Häuschen|ap|||Bahnhofstraße 66|29574||xq|1pr|mo

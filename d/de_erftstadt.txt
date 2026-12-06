@@ -1,0 +1,8 @@
+@de_erftstadt|50.6|6.6|de|Erftstadt
+Am Joch|h|||Peter-May-Straße 31|50374||1qz|1l9|o
+Gasthaus Zum Schwan|h|||Carl-Schurz-Straße 120|50374||1n0|1mt|o
+Haus Barion|h|||Platzstraße 7a|50374||1qa|1ah|o
+Haus Germania|h||||||1jj|1bl|o
+Haus Richrath|h|||Am Schießberg 3|50374||1qe|1ad|o
+La Chacra|h|||Herriger Straße 7|50374||1jo|196|o
+Ferienwohnung Balze-Uhlmann|ap|||Grubenweg 3|50374||1mi|1sz|mo

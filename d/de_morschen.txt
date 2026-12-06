@@ -1,0 +1,13 @@
+@de_morschen|50.9|9.4|de|Morschen
+Bach-Land-Hof|mh||4|Morschener Straße 9|34326||1bb|1bg|o
+Hotel Kloster Haydau|h|4||In der Haydau 2|34326||1ad|1nx|o
+Landhaus "Wichter Hof"|mh|||Breslauer Straße 1|34326||13n|1fn|o
+Logierhaus zum Entenhof|mh|||Entengasse 4|34326||19a|1kz|o
+Poststation "Zum Alten Forsthaus"|h|||Nürnberger Landstraße 13|34326||1am|1o0|o
+My Maison|ap||13|Bahnhofstraße 24|34326||1ab|1nx|mo
+Ferienhaus "Alte Schule"|ap|||Bachstraße 8|34326||1bs|1bx|mo
+Ferienwohnung Herrmann|ap|||Leineweberstraße 11|34326||1b0|1n2|mo
+Ferienwohnungen Klipp|ap|||Am Sengeberg 30|34326||12z|1ez|mo
+Reiterhof Nöding|ap|||Neumorschener Straße 4|34326||14u|1q1|mo
+Villa Fuldablick|ch|||Am Frauenberg 11|34326||1bm|1nf|mo
+byJoe|ap||||||1az|1o0|mo

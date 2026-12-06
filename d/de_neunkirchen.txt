@@ -1,0 +1,16 @@
+@de_neunkirchen|49.2|7.0|de|Neunkirchen
+Hostellerie Bacher|h||18|Limbacher Straße 2a|66539||x3|1r3|o
+Freizeitheim Neunkirchen|ah||||||1hq|ffs|o
+Gasthof & Pension Westerwald|h|||Hauptstraße 26|||adi|8is|o
+Gutshof|h||||||xy|1nu|o
+Haus Krone|h||||||15c|20d|o
+Heuhotel Theuerweckl|ap|||Finkenhof 1|74867||1ez|fp8|o
+Holiday Inn express|h|||Zum Eisenwerk 3|66538||15g|1bb|o
+Hotel Klein|h||||||152|1zj|o
+Hotel am Zoo|h|||Zoostraße 29|66538||14c|1la|o
+NaturKulturHotel Stumpf|h|4||Zeilweg 16|74867||1i6|fgl|o
+Pension Scheiber Hof|mh|||Friedrichstraße 69|66538||125|1gi|o
+Pension Sonneneck|h|||Mühlweg 4|56479||ady|8id|o
+Waldhotel|h|||Humesweg 4|66540||1fz|1ek|o
+Zum Ellenfeld|h|||Zweibrücker Straße 14|66538||121|1ey|o
+Waldhütte Mörtelstein|ch||||||18y|frv|mo

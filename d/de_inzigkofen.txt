@@ -1,0 +1,7 @@
+@de_inzigkofen|47.9|9.0|de|Inzigkofen
+B&B Resort am Nickhof|mh|||1|72514||1dh|1bb|o
+Gasthaus Mühle|ah|||Burgstraße 9|72514||1dn|12z|o
+Landgasthof Zoller|mh|||Dorfstraße 33|72514||18t|13g|o
+Zum Kreuz|h|||Rathausstraße 15|72514||1c1|1d3|o
+Reiser|ap||||||1ht|169|mo
+Wohnplatz 52|ap||||||1bp|1dq|mo

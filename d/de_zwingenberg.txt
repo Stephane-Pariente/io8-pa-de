@@ -1,0 +1,5 @@
+@de_zwingenberg|49.3|8.5|de|Zwingenberg
+Naturfreundehaus Zwingenberger Hof|ah|||Im Hoffeld 7|69439||wu|436|o
+Appartement touristique (nom non renseigné)|ap|||Eichenweg 2|69439||vu|486|mo
+Old Barn Cottage|ap|||Scheuergasse 8|64673||39s|v2|mo
+Schlossblick|ap|||Im Hohen Garten 4|69439||vy|479|mo

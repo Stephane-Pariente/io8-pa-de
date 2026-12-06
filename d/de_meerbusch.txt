@@ -1,0 +1,13 @@
+@de_meerbusch|51.1|6.4|de|Meerbusch
+Haus Büderich|h||15|Düsseldorfer Straße 71|40667||14d|2a7|o
+Bingers Kleine Scheune|mh||6||||1dg|1g0|o
+Bed & Breakfast Meerbusch|h|||Xantener Straße 55|40670||1fa|207|o
+Gut Dyckhof|h|||Am Dyckhof 3|40667||13b|26k|o
+Gästehaus Münks|mh|||Struckslindenweg 1a|40670||1d9|1o0|o
+Hotel Kals "Garni"|h||||||1nt|25c|o
+Landhaus Ilverich|h||||||1gs|29d|o
+Lindner Boardinghouse Rheinhof|mo||||||18t|258|o
+Meerbuscher Hof|h|||Meerbuscher Straße 223|40670||1aj|1v7|o
+Osterather Hof|h|||Kirchplatz 30|40670||1ax|1ov|o
+Rheinhotel Vier Jahreszeiten|h|||Zur Rheinfähre 15|40668||1ja|2hj|o
+Tolstov House|ap||||||148|2aw|mo

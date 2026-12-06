@@ -1,0 +1,3 @@
+@de_moosbachburgtreswitz|0|0|de|Moosbach/Burgtreswitz
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienwohnung Schieder|ap|||Alte Straße 1|92709||||m|1

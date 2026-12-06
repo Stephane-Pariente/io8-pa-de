@@ -1,0 +1,8 @@
+@de_ursensollen|49.3|11.6|de|Ursensollen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Garni Kleindienst|h|||3b|92289||sy|1hg|o
+Gasthof-Metzgerei-Partyservice Reif|pe|||Raiffeisenstraße 6|92289|||||1
+Hof Elf|ap||2|Oberleinsiedl 11|92289||t4|1hh|mo
+Ferienwohnung Christina|ap|||Heideweg 14|92289||||m|1
+Ferienwohnung Christina|ap|||Heideweg 14|92289||||m|1
+Ferienwohnung Schärl|ap|||Kolpingstraße 11a|92289||||m|1

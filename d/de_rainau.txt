@@ -1,0 +1,5 @@
+@de_rainau|48.8|10.0|de|Rainau
+Gasthof Goldenes Lamm|h|||Mühlberg 18|73492||zr|12y|o
+Gasthof Kreuz|mh|||Dorfstraße 20|73492||uk|125|o
+Gästehaus Stetter|mh|||Dorfstraße 22|73492||uk|12b|o
+Waldhotel Rainau|ap|||Ellwanger Straße 100|73492||10o|175|o

@@ -1,0 +1,3 @@
+@de_neckargerach|49.2|8.9|de|Neckargerach
+Gasthaus Zur Eisenbahn|mh|||Bahnhofstraße 26|69437||1j6|1cb|o
+Grüner Baum|h|2||Neckarstraße 13|69437||1j6|1au|o

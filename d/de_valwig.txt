@@ -1,0 +1,26 @@
+@de_valwig|50.0|7.1|de|Valwig
+Hotel Fritz|h||28|Moselweinstraße 16|56812||13i|u8|o
+Altes Winzerhaus|mh||||||13o|uz|o
+Ferienweingut Beuter|mh|||Burgfriedenstraße 4|56812||13l|uh|o
+Ferienweingut Rudi Steuer|mh|||Bachstraße 4|56812||13o|uq|o
+Ferienweingut Rudorfer|mh|||Brühlstraße 1|56812||13o|uj|o
+Ferienweingut Stein|mh|||Bergstraße 1|56812||13v|ul|o
+Gast- und Weinhof Beim Schneemann|h|||Brühlstraße 2|56812||13r|ug|o
+Gasthaus Andries|mh|||Moselweinstraße 11|56812||13j|uk|o
+Gasthaus Zucchet|mh|||Kapellenweg 15|56812||15m|xh|o
+Gästehaus Mosel-Apollo Valwig|mh|||Moselweinstraße 12|56812||13k|ui|o
+Gästehaus Mosella|mh|||Moselweinstraße 10|56812||13k|un|o
+Gästehaus Rita|mh|||Kreuzstraße 8|56812||13p|uk|o
+Landgasthaus Kaster|mh|||Eichenweg 2|56812||15s|y5|o
+Landgasthof Winzerscheune|mh|||Brühlstraße 16|56812||13n|u1|o
+Landhaus Beth-Steuer|h|||Brühlstraße 9|56812||13m|ua|o
+Strandhaus an der Mosel|h|||Brühlstraße 10-12|56812||13n|u5|o
+Zum Valwiger Herrenberg|h|||Moselweinstraße 4|56812||13p|v4|o
+Ferienwohnung Boos|ap||1|Alte Kirchstraße 1|56812||13n|us|mo
+Ferienwohnung Haus Mosella|ap|||Gartenstraße 6|56812||13n|tv|mo
+Ferienwohnung Morgen|ap|||Bergstraße 10|56812||13u|ut|mo
+Ferienwohnung Schneemann|ap|||Brühlstraße 4|56812||13p|ue|mo
+Gästehaus Fuchs|ap|||Moselweinstraße 2|56812||13r|v9|mo
+Haus Friedrichs|ap|||Gartenstraße 3|56812||13j|tw|mo
+Haus Kotthoff|ap|3||Brunnenweg 5|56812||15u|xo|mo
+Weingut Jürgen Steuer|ap||||||13o|uv|mo

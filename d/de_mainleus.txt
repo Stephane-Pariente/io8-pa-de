@@ -1,0 +1,13 @@
+@de_mainleus|49.9|11.2|de|Mainleus
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Krone|mh||||||1pt|wt|o
+Gasthof Pension Fränkischer Hof|mh|||Hauptstraße 32|95336||1jh|1ct|o
+Jugendhaus Weihermühle|ah|||1|95336||1by|107|o
+Waldhotel Kulmbacher Land|h|||Willmersreuth 10a|95336||1im|17q|o
+Biohof Dietl - Das Landhaus / Ferienapartments|ap|||Oberdorf 12|95336||1oa|1gn|mo
+Ferienhaus Zum Flößerknecht|ap|||Hauptstraße 45|95336||||m|1
+Ferienwohnung Waldmann|ap|||Am Eichholz 8|95336||1nu|1fr|mo
+Ferienwohnung Weitblick|ap|||Neuenreuth 4|95336||1e7|15x|mo
+Ferienwohnung-Patersberg Mainleus / Veitlahm|ap|||Patersbergweg 3|95336||1oy|1gc|mo
+altes Schäferhaus|ap|||Wernstein 16|95336||1nb|1fi|mo
+Öhrleins Hof|ch|||Eichberger Straße 9|95336||1ou|12s|mo

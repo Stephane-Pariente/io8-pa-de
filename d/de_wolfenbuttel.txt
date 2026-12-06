@@ -1,0 +1,19 @@
+@de_wolfenbuttel|52.0|10.3|de|Wolfenbüttel
+HOTEL Gästehaus LINDEN|h|3|17|Am Buschkopf 52|38300||14k|21o|o
+Cordon Rouge - Alt Fümmelse|h||||||18t|1e3|o
+Gästehaus Werner|mh|||Dr.-Heinrich-Jasper-Straße 42|38304||19q|1q9|o
+Hotel Bayrischer Hof|h|3||Brauergildenstraße 5|38300||196|1ua|o
+Hotel Forsthaus|h|||Neuer Weg 5|38302||1av|1v9|o
+Hotel Garni "Gaststätte Sultan"|h|||Rosenmüllerstraße 8|38304||19h|1qe|o
+Hotel Garni - Landhaus Dürkop|h|3||Alter Weg 47|38302||1c5|1ty|o
+Hotel Waldhaus|h|||Adersheimer Straße 75|38304||176|1lu|o
+Hotel “Zur Auguststadt”|h|||Dr.-Heinrich-Jasper-Straße 33|38304||19m|1qe|o
+Jugendgästehaus Wolfenbüttel|ah|||Am Seeligerpark 1|38304||18y|1r7|o
+Restaurant & Hotel GALA|h|||Leipziger Allee 1|38300||16x|27v|o
+altes Jugendgästehaus|ah|||Jägerstraße 17|38304||197|1qa|o
+elaya hotel wolfenbuettel|h|3||Bahnhofstraße 9|38300||17x|1st|o
+Altstadt Ferienwohnung|ap||||||19e|1v0|mo
+Appartement touristique (nom non renseigné)|ap|||Am Meyenberg 4|38300||14j|21u|mo
+Ferienwohnung Drei Linden|ap||||||179|1xc|mo
+Ferienwohnung Dreilinden|ap||||||19f|1v4|mo
+Naturfreundehaus Oderwaldhaus|ch|||1|38304||11u|1k7|mo

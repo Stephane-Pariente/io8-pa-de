@@ -1,0 +1,51 @@
+@de_dahlem|50.2|6.2|de|Dahlem
+Alt Schmidtheimer Hof|h|||Marktstraße 9|53949||1oa|2s0|o
+Em Lade|mh|||Trierer Straße 40-42|53949||1f6|2nx|o
+Gästehaus Gier|mh|||Neuer Weg 9|53949||18g|25d|o
+Haus Schieferstein|h|||Rennpfad 32|53949||1g2|2qm|o
+Pension – Haus am Burgturm|mh|||Burgbering 16|53949||19f|254|o
+Schlosshotel Burghaus|h|||Burgbering 2|53949||197|24y|o
+Schullandheim Kronenburg|ah|||1|53949||19g|22n|o
+Villa Kronenburg|h|||Burgbering 12|53949||19b|258|o
+Appartement touristique (nom non renseigné)|ap||||||1fo|2p8|mo
+Appartement touristique (nom non renseigné)|ap|||Auf Horst 11|53949||1fw|2mk|mo
+Appartement touristique (nom non renseigné)|ap||||||1n5|2qh|mo
+Appartement touristique (nom non renseigné)|ap||||||1lp|2lr|mo
+Appartement touristique (nom non renseigné)|ap||||||1m4|2oj|mo
+Auf Krautstein|ap|||Leystraße 30|53949||1cb|2ay|mo
+Bed & Bike Schmidtheim|ap|||Gartenstraße 12|53949||1ot|2r2|mo
+Biber-Camp Kronenburg|ch||||||18d|215|mo
+Breuer-Hof|ap|||Zum Wilsamtal 35|53940||1mj|1gr|mo
+Chalet (nom non renseigné)|ch|||Ferienpark Kronenburger See 128|||19g|23d|mo
+Chalet (nom non renseigné)|ch|||Ferienpark Kronenburger See 71|||193|22i|mo
+Chalet (nom non renseigné)|ch|||Ferienpark Kronenburger See 56|||18y|23e|mo
+Chalet (nom non renseigné)|ch|||Auf der Sandkaul 21|53949||1fn|2mt|mo
+Chalet (nom non renseigné)|ch|||Ferienpark Kronenburger See 4|||18q|22w|mo
+Chalet (nom non renseigné)|ch|||Ferienpark Kronenburger See 159|||195|21t|mo
+Chalet (nom non renseigné)|ch||||||194|1zq|mo
+Chalet (nom non renseigné)|ch||||||1n8|2po|mo
+Chalet (nom non renseigné)|ch|||Weißdornweg 16|53949||1ge|2py|mo
+Eifel Ferienhaus Charlotte|ch|||Schleidener Straße 26|53949||1fh|20f|mo
+Eifel Kate|ch|||Bahnhofstraße 3|53949||1o2|2rt|mo
+Eifelhaus Brenk|ap|||Hüttenstraße 30|53949||1bc|2ao|mo
+Eifelstein|ap|||Bahnhofstraße 6|53949||1o3|2rr|mo
+Familienferienstätte St. Ludger|ch|||Auf der Hardt 40|53949||1df|27j|mo
+Ferienhaus Landliebe|ch|||Waldweg 7|53949||1c0|1rg|mo
+Ferienhaus „La Maison“|ch|||Hubertusstraße 14|53949||1oc|2r8|mo
+Ferienwohnung Auszeit – Eifel|ap|||Bleichstraße 14|53949||1b9|28x|mo
+Ferienwohnung Söns|ap|||Hauptstraße 113|53949||1n3|2sm|mo
+Ferienwohnung Söns|ap|||Zum Kleebusch 1|53949||18r|24i|mo
+Ferienwohnung Talblick - Urlaub mit Hund|ap|||Talblick 14|53949||1dm|2nd|mo
+Haus Anna|ch|||Höhenstraße 16|53949||1b7|29q|mo
+Haus Baltes|ap|||Trierer Straße 21|53949||1fd|2o3|mo
+Haus Sannchen|ch|||Escher Straße 5|53949||1fd|2p8|mo
+Haus des Ritters|ap|||Burgbering 9|53949||19d|255|mo
+Kronenburger Alm|ch|||St.-Vither-Straße 3|53949||18x|269|mo
+Maisonette Eifel|ap|||Bahnhofstraße 6|53949||1o3|2rs|mo
+Mein Eifel Ferienhaus "Altes Pfarrhaus"|ch|||Schleidener Straße 18|53949||1ey|20h|mo
+Rotwildhütte|ch|||Haus Waldfrieden 10|53949||1kv|1yg|mo
+Seewärterhaus|ch|||Seeuferstraße 6|53949||180|21x|mo
+Sonnenburg|ch|||Auf Horst 5|53949||1fs|2mn|mo
+Villa Schmidtheim|ch|||Mittelstraße 2|53949||1o5|2rv|mo
+WoodHome|ch|||Am Herrenberg 3|53949||1fo|2n8|mo
+appleslounge|ap|||Wiesenweg 7|21368||n63|z2f|mo

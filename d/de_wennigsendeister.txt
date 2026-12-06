@@ -1,0 +1,8 @@
+@de_wennigsendeister|52.1|9.4|de|Wennigsen (Deister)
+Gästezimmer Bennigsen|mh||5||||134|23p|o
+Hotel Restauant Pinkenburg|h|3|5|Hauptstraße 6|30974||1c3|1bi|o
+Bredenbecker Hof|h||||||16n|1oe|o
+Hotel Calenberger Hof|h|||Bahnhofstraße 11|30974||1dl|1bs|o
+Hotel Steinkrug|h|||Lindenallee 26|30974||12v|1ss|o
+La Cascina|h|||Hamelner Straße 12|30974||19v|1re|o
+Möllerburg|h|||Bönnigser Straße 1|30974||1es|1cb|o

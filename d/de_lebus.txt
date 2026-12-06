@@ -1,0 +1,9 @@
+@de_lebus|52.3|14.4|de|Lebus
+Bikers Inn|mh||||||yg|131|o
+Birkenhof Reit- & Pensionsstall|mh||||||w1|10z|o
+Ferienidyll "Kirschgarten"|mh|||Kirschallee 19|15326||ye|11j|o
+Oderberge - Lebus|mh||||||sp|zw|o
+Pension|mh|||Breite Straße 18|15326||yq|137|o
+Ferienhaus Kleine Oase|ch||||||xu|104|mo
+Ferienwohnung am Wiesengrund|ap|4||Schönfließer Straße 23B|15326||y9|u7|mo
+Ferienwohnung und Zimmervermietung Kreppke|ap|2||Kietzer Straße 13|15326||y6|130|mo

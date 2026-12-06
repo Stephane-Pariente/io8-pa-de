@@ -1,0 +1,10 @@
+@de_zellamharmersbach|48.2|7.9|de|Zell am Harmersbach
+Badischer Hof|h||||||xq|so|o
+Gasthaus Schützen|h|||Hauptstraße 170|77736||164|1er|o
+Gasthof Berger|mh|||Oberentersbacher Straße 9|77736||142|18x|o
+Gasthof Pension Ochsen|h|||Hauptstraße 150|77736||15q|1dz|o
+Hotel Gasthof Kleebad|h|||Jahnstraße 8|77736||15c|17c|o
+Hotel-Gasthaus Grüner Hof|h|||Grün 9|77736||19b|1l0|o
+Klosterbräustube|h|||Blumenstraße 19|77736||151|1d8|o
+Landgasthof zum Pflug|h|||Zeller Straße 11|77736||zw|168|o
+Maison d'hôtes (nom non renseigné)|mh|||Blumenstraße 21|77736||151|1da|mo

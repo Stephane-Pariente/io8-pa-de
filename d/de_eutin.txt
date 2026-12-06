@@ -1,0 +1,12 @@
+@de_eutin|54.0|10.5|de|Eutin
+SeeLoge|h||44|Bleekergang 4-6|23701||12t|wh|o
+EUT-IN Hotel „Alte Straßenmeisterei“|h|3||Lübecker Landstraße 55|23701||yv|zz|o
+Hotel Garni Hus Sünnschien|h|||Bürgermeister-Steenbock-Straße 13|23701||102|xe|o
+Hotel Rigoletto|h|||Bischof-Wilhelm-Kieckbusch-Gang 10|23701||11b|w2|o
+SeeSchloss am Kellersee|h|3||Leonhard-Boldt-Straße 19|23701||177|t7|o
+Uklei-Fährhaus|h|||Eutiner Straße 7-9|23701||1dw|y2|o
+Appartement touristique (nom non renseigné)|ap||||||181|yi|mo
+Chalet (nom non renseigné)|ch|||Zarnekauer Siedlung 6b|||wx|1ey|mo
+Ferienhaus Uklei|ap||||||1dy|z6|mo
+Ferienhof Damlos|ch||||||1e9|y8|mo
+Ferienwohnung Familie Ramm|ap||||||189|183|mo

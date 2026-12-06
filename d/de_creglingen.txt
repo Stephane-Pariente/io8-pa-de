@@ -1,0 +1,11 @@
+@de_creglingen|49.3|9.9|de|Creglingen
+Gästehaus Holdermühle|mh||11|108b|97993||14h|1k1|o
+Gasthof Herrgottstal|mh||9|Herrgottstal 13|97993||1an|10j|o
+Gasthaus Grüner Baum|mh||7|Torstraße 20|97993||1bc|zl|o
+Ferienpension Heuhotel Stahl|mh|||1|97993||1ls|1ky|o
+Gasthaus Holdermühle|mh|||108b|97993||14h|1k5|o
+Jugendherberge Creglingen|ah|||Erdbacher Straße 30|97993||1as|13m|o
+Zum Rappen|h|||Schonach 1|97993||z0|1no|o
+Alte Schäferei|ch|||Frauental 37|97993||1jk|1h4|mo
+Ferienwohnung im Schlosserturm|ap||||||1bb|105|mo
+Urlaubsbauernhof Schmidt|ch|||Freudenbach 5|97993||1bz|1iv|mo

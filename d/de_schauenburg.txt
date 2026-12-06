@@ -1,0 +1,7 @@
+@de_schauenburg|51.1|9.2|de|Schauenburg
+Fritze's Goldener Stern|h|||Hauptstraße 21|34270||1el|v1|o
+Hotel Himmel|h|||Korbacher Straße 397|34270||1ec|11h|o
+Landhotel Kraft|h|||Hauptstraße 38|34270||1eg|uy|o
+Pensionshaus Firnsbachtal|h|||Firnsbachtal 2b|||1h5|1a4|o
+Zur Sohle|mh||||||1c0|1de|o
+Gemütlich Schlafen|ap|||Korbacher Straße 23a|34270||1c2|1e1|mo

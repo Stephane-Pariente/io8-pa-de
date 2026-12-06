@@ -1,0 +1,18 @@
+@de_wieden|47.7|7.7|de|Wieden
+Berghotel Wiedener Eck|h|||Oberwieden 15|79695||14c|1aj|o
+Gasthaus Kranz|mh|||Hüttbach 1|79695||13q|1fc|o
+Gut Lilienfein|h|||Oberwieden 16|79695||138|19l|o
+Haus Alpenblick|mh|||Hüttbach 7|79695||144|1g6|o
+Haus Alpensicht|mh|||Rütte 2a|79695||14a|1g3|o
+Haus Elisabeth|mh|||Ortsstraße 20|79695||139|1dk|o
+Haus Erika|mh|||Ortsstraße 10|79695||134|1e3|o
+Haus Talblick|mh|||Rohrmooser Straße 14|79695||14c|1bv|o
+Hirschen|h|||Ortsstraße 8|79695||138|1e4|o
+Moosgrund|h|3||Steinbühl 16|79695||13m|1di|o
+Sonnenhang|h|3||Steinbühl 11|79695||13f|1d9|o
+Bachhütte|ch||||||13a|1bu|mo
+Ferienhaus am Bach|ch|||Oberwieden 6|79695||13c|1cj|mo
+Haus Neumatt|ap|||Oberwieden 5|79695||13a|1cn|mo
+Maison d'hôtes (nom non renseigné)|mh|||Oberwieden 11a|79695||13z|1bc|mo
+Refugio|ch|||Oberwieden 4|79695||136|1cj|mo
+Schwarzwaldhütte|ch|||Laitenbach 9|79695||11p|1g6|mo

@@ -1,0 +1,9 @@
+@de_augustusburg|50.6|12.9|de|Augustusburg
+Ferienhotel Augustusburg|h|||Waldstraße 16|09573||1l2|1jd|o
+Gästezimmer Familie Müller|mh|||Schenkenstraße 1a|09573||1pc|1c9|o
+Hotel "Cafe Friedrich"|h|||Hans-Planer-Straße 1|09573||1lp|1je|o
+Hotel am Kunnerstein|h|||Waldstraße 23|09573||1kf|1j9|o
+Jugendherberge Schloss Augustusburg|ah|||Schloß 3|||1mx|1jo|o
+Werk- und Studienzentrum Hennersdorf|mh|||Bahnhofstraße 18|09573||1gw|1bk|o
+kluge-ferien.de|mh||||||1gz|16y|o
+Lotterhof|ch|||Kirchplatz 2|09573||1ns|1j3|mo

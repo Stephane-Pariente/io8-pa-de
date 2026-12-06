@@ -1,0 +1,33 @@
+@de_oberzent|49.3|8.7|de|Oberzent
+Hirschwirt's Hotel & Restaurant|h|3|30||||1je|1oe|o
+Seminarhaus Gebhardshütte|mh||12|12|64760||2c6|2kh|o
+Ferienhaus Hotel-Hirsch|ch|3|3|Schulstraße 14|64760||1ja|1nz|o
+Odenwaldidylle Gästezimmer|mh||1|Zum Bubenkreuz 7|64760||286|231|o
+Am Limespfad|mh|||Limesstraße 4|64760||24c|305|o
+Freizeitheim Olfen|ah|||Spälterwaldstraße 1|64760||28k|1hk|o
+Gasthaus - Pension Zum Spälterwald|mh|||Spälterwaldstraße 4|64760||28e|1hp|o
+Gasthof-Pension Traube|h|||Beerfelder Straße 2|64760||1sx|1oa|o
+Gästehaus Pension Holzerstube|mh|||Das Tolle Rott 6|64760||21v|2f5|o
+Haus Bartmann|mh|3||Unterer Bergweg 9|64760||1qw|221|o
+Haus Schmidt|mh|3||Seewiese 2|64760||1qx|21n|o
+Hostelstyle Oberzent|mh|||Häfengasse 27|64760||235|24p|o
+Landgasthof Grüner Baum|h|3||Neckartalstraße 65|64760||1sa|21s|o
+Pension Grüner Baum|mh|||Römerstraße 1|64760||24d|30d|o
+Pension Haus am Walde|h|||Am Tannenberg 1|64760||208|27u|o
+Weißes Lamm|h|||Hochstraße 27|64760||1et|1p2|o
+Zum Kühlen Krug|h|3||Neckartalstraße 123|64760||1oz|21u|o
+Zur Krone|h|3||Neckartalstraße 34|64760||1t2|22a|o
+Ferienhaus Bussard|ap||||||1mt|222|mo
+Ferienhaus Mattausch / Brunner|ap|||Im Eck 3|64760||27g|1q6|mo
+Ferienhaus Zimmermann "Gärtnerhäuschen"|ap||||||24b|257|mo
+Ferienhof Rothenberg|ch||||||1jy|1oh|mo
+Ferienwohnung Alte Försterei|ap|||Hofwiese 20|64760||23b|24r|mo
+Ferienwohnung Lenz|ap|||Eichenstraße 6|64760||26f|1to|mo
+Ferienwohnung Patry|ap|||Sommerberg 9|64760||1yr|1rc|mo
+Ferienwohnung Schanbacher|ap|||Turmstraße 47|64760||22a|22g|mo
+Ferienwohnung Tinyloft - Beerfelden|ap||||||225|22o|mo
+Grimms Waldhäuschen|ch||||||1r4|3ha|mo
+Haus Sommerberg|ap|||Sommerberg 11|64760||1ys|1r5|mo
+Hof Heiderich|ap|||Kirchweg 7|64760||21h|1uq|mo
+Karin|ch||||||1wc|1ty|mo
+Landhaus im Odenwald|ch||||||1qv|3hq|mo

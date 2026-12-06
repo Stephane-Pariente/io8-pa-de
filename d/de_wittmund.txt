@@ -1,0 +1,71 @@
+@de_wittmund|53.4|7.5|de|Wittmund
+An´t Yachthaven|h|||Am Yachthafen 32|26409||2co|2db|o
+Aparthotel Harleblick|h|||Wittmunder Straße 1|26409||28m|2bo|o
+Café Caro|h|||Mühlenstraße 5|26409||28y|2bb|o
+Deichstübchen|mh|||Pfahldeich 15|26409||22t|2ks|o
+Evangelische Jugendbildungsstätte Asel|ah|||Karl-Schaaf-Weg 3|26409||1d1|2i9|o
+Gulfhof Fahnhusen|ah|||Fahnhusener Straße 41|26409||1pb|22a|o
+Haus Hannover|h|||Hespenhausener Straße 1|26409||28p|2g7|o
+Hof von Hannover|mo|||Auricher Straße 89|26409||1a3|1sr|o
+Hotel Blischke|h|||Mühlenblick 6|26409||2a7|2bj|o
+Hotel Café Restaurant Up Diek|h|||Mühlenstraße 4|26409||294|2az|o
+Hotel Carolinensiel Doan|h|||Nordseestraße 6|26409||2a3|2c5|o
+Hotel DÜNENLÄUFER|h|||Am Kurzentrum 12|26409||2a7|2bs|o
+Hotel Küstenklang|h|3|||||28y|2b1|o
+Hotel Rademacher|h|||Auricher Straße 35|26409||1cd|240|o
+Noordhotel Carolinensiel|h|||Friedrichsschleuse 1|26409||2ao|2dm|o
+Nordsee Hotel Harlesiel|h|||Am Yachthafen 30|26409||2cs|2da|o
+Pension Pradler|mh|||Waterstraat 2|26409||25c|20q|o
+Ringhotel Residenz Wittmund|h|||Am Markt 13|26409||1cb|26u|o
+Schluister Park|h|||Friedrichsschleuse 7|26409||2at|2dn|o
+Siebzehn80|h|||Am Hafen West 1|26409||28q|2br|o
+Thule|h||||||28s|2f1|o
+stil:frei|h|||Gerhard-Tjarks-Straße 34|26409||29r|2d7|o
+Ferienhaus "Biene am Siel"|ch||3|Ülkegatt 1|26409||1zs|289|mo
+Ferienwohnung Rehling|ap||2|Mühlenstraße 43a|26409||293|2a0|mo
+109/209|ch||||||2cc|2c7|mo
+Adlershof|ap|||Enno-Ludwigs-Groden 6|26409||213|2eq|mo
+Ankerhuus|ap||||||28c|2dk|mo
+Appartement touristique (nom non renseigné)|ap|||Spinnereiweg 1|26409||209|23k|mo
+Appartement touristique (nom non renseigné)|ap||||||18z|276|mo
+Appartement touristique (nom non renseigné)|ap||||||28w|2ev|mo
+Bauernhof Ortgies|ch|||Schoolpad 2|26409||t7|1g9|mo
+Chalet (nom non renseigné)|ch||||||2c7|2ce|mo
+Chalet (nom non renseigné)|ch|||Am Yachthafen 100|26409||2c2|2di|mo
+Chalet (nom non renseigné)|ch||||||18o|28k|mo
+Chalet (nom non renseigné)|ch||||||18j|27u|mo
+Deichschnucke|ap|3|||||29r|2bn|mo
+Dorfblick|ap||||||29r|2bn|mo
+Ferienhaus Ahoi|ch|||Mühlenblick 50a|26409||29r|2bk|mo
+Ferienhaus Bollenbach-Lutz|ap|||Am Kurzentrum 16|26409||2a2|2bt|mo
+Ferienhaus Kompass|ap||||||28s|2eo|mo
+Ferienhaus Küstenglück|ap||||||28f|2do|mo
+Ferienhaus Schulte|ch|||Mühlenblick 50b|26409||29q|2bk|mo
+Ferienhaus Wind Wasser Welle|ap||||||28c|2dk|mo
+Ferienhausvermietung Dumont|ch||||||28q|2d0|mo
+Ferienhof Henning Ommen|ap|||Groß Charlottengroden 15|26409||24j|2ie|mo
+Ferienhof Ommen|ch||||||24h|2el|mo
+Ferienhof-Reinema|ap|||Neufunnixsiel 7|26409||22j|27y|mo
+Ferienwohnung Atlantis|ap||||||28w|2et|mo
+Ferienwohnung Caro Carolinensiel|ap|||Wittmunder Straße 11|26409||28b|2bl|mo
+Ferienwohnung Hallen|ap||||||28u|2eb|mo
+Ferienwohnung Hartmann|ap||||||28w|2et|mo
+Ferienwohnung Höfner|ap||||||28s|2ex|mo
+Ferienwohnung Smutje|ap|||Seeburger Weg 4|26409||28p|2dc|mo
+Ferienwohnungen Schröder - Carolinensiel|ap|||Bahnhofstraße 31|26409||28y|2e7|mo
+Fewo Onken|ch|||Friedrichsgroden 22|26409||29k|2ac|mo
+Gulfhof Friedrichsgroden|ap||||||2az|2bf|mo
+Haus Nordseestrand|ap||||||28p|2dw|mo
+Haus Watt|ap||||||295|29q|mo
+Hygge 4|ap||||||28c|2dl|mo
+Kajüte 9|ap||||||28x|2c5|mo
+Landhaus Am Yachthafen|ch|||An der Kurpromenade 5|26409||2by|2de|mo
+Meerglück|ap||||||28m|2dw|mo
+Meerhuus|ap||||||28c|2do|mo
+Meerlust|ap||||||28c|2dn|mo
+Meertied|ap||||||28c|2do|mo
+Muschel|ap||||||28n|2dg|mo
+Mühle an der Harle (Erdholländer)|ap|||Smittshörn 4|26409||1y7|256|mo
+Neptun|ap|||Bahnhofstraße 19A|26409||28z|2dh|mo
+Seepferdchen|ap||||||28n|2dh|mo
+Zur Brücke|ap|||Friedrichsschleuse 10|26409||2at|2e2|mo

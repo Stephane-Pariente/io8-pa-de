@@ -1,0 +1,6 @@
+@de_rodenbach|49.3|7.5|de|Rodenbach
+Hotel Barbarossa|h||23|Somborner Straße 24|63517||6g5|c1v|o
+Hotel Garni - Gästehaus Steil GmbH|h|||Friedhofstraße 75-77|67688||1bq|13m|o
+Hotel Princess|h|3||Gelnhäuser Straße 3|63517||6j2|bql|o
+Naturfreundehaus Hanau-Rodenbach|ch|||Bergstraße 47|63517||6i7|c2a|mo
+TLA Office|ch|||Am Gewannenweg 3|67688||1c1|13y|mo

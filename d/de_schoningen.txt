@@ -1,0 +1,4 @@
+@de_schoningen|52.0|10.8|de|Schöningen
+Hotel SchlafSchöningen|h|||Niedernstraße 39-40|38364||12m|1bn|o
+Schloss Schöningen|h|||Burgplatz 1|38364||132|19z|o
+Schäferstübchen|mh|||Schäferbreite 31A|38364||14e|16y|o

@@ -1,0 +1,5 @@
+@de_schwanewede|53.1|8.4|de|Schwanewede
+Schwanenberg|h||13|Danziger Straße 1|28790||ys|1h2|o
+Das Weiße Haus|h||||||16r|2ef|o
+Dether|h|||Tilsiter Weg 1|28790||wo|1fs|o
+Naturfreundehaus Brundorf|ah|||Lehnstedter Weg|28790||14l|256|o

@@ -1,0 +1,3 @@
+@de_wiesensteig|48.4|9.5|de|Wiesensteig
+Albhotel Malakoff|h|||Malakoffstraße 21|73349||18u|zg|o
+Selteltor|h||||||18u|z4|o

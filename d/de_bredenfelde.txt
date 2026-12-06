@@ -1,0 +1,3 @@
+@de_bredenfelde|53.5|12.8|de|Bredenfelde
+Schloss Hotel Bredenfelde|h|3||Dorfstraße 56|17153||s5|16m|o
+Appartement touristique (nom non renseigné)|ap||||||10g|1ti|mo

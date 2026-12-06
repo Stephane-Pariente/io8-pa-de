@@ -1,0 +1,19 @@
+@de_wilsdruff|50.8|13.3|de|Wilsdruff
+Amara|mh||5|Freiberger Straße 37|01723||1kt|19r|o
+Dietrichmühle|h|||Zur Pfarrwiese 46|01723||1qh|14b|o
+Ehemalige Pension Krillemühle|mh|||Mühlenweg 7|01723||1sv|10e|o
+Ferienhaus Tharandter Wald Volkmar John|mh|||1|||1d6|1ah|o
+Ibis Budget|h|||Kaufbacher Ring 7|01723||1ts|268|o
+Jagdschloss Herzogswalde|mh||||||1nc|1gq|o
+Keils Gut|h|3||Dresdner Straße 26|01723||1y0|1v6|o
+Landgasthof|mh|||Oberstraße 26|01723||1y0|22t|o
+Pension Berghof|mh|||Bergstraße 3|01723||1ox|20a|o
+Quick Hotel Dresden-West|h|||Zschoner Ring 6|01723||1uk|2bk|o
+Röthighof Grumbach|mh|||Kirchblick 4|01723||1ru|1w3|o
+Ferienwohnung DREBAU|ap||3|Zum Gewerbepark 2|01723||1m5|2a1|mo
+Ferienwohnung Hetzdorf Gerd Edler|ap||1||||1bd|15w|mo
+Am Tharandter Wald|ap|||Freitaler Straße 6a|01723||1ko|28j|mo
+Ferienhaus Familie Böhme|ch|||Zum Waldblick 49|||1bn|17k|mo
+Ferienwohnung Böhme|ap|||Zum Waldblick 42A|||1bj|178|mo
+Glück Auf|ap|||Hauptstraße 27|01723||1p5|28o|mo
+lieblingsplatz|ap|||Alte Wilsdruffer Straße 10|01723||1sz|27i|mo

@@ -1,0 +1,7 @@
+@de_frauenauzwieselau|48.9|13.1|de|Frauenau-Zwieselau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus Pension Weber (Zur Alten Dampfsäge)|mh||||||10g|1p9|o
+Pension Straßner|mh||||||167|1lh|o
+Campingplatz GREEN VILLAGE|cp|||Zwieselau 16a|94258||u5|1d3|m|1
+Ferienwohnungen Eichenhain|ap||||||wt|19t|mo
+Riesstüberl|ap|||Zwieselauer Straße 33|||108|1av|mo

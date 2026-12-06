@@ -1,0 +1,4 @@
+@de_neustadtwied|50.4|7.3|de|Neustadt (Wied)
+Dreischläger Hof|h||||||1ip|14f|o
+Rasthaus und Motel Ferntal|h||||||1jd|10o|o
+Ferienwohnung Neustadt-Wied|ap||2|Gartenstraße 33A|||1p3|zr|mo

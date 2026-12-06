@@ -1,0 +1,19 @@
+@de_heppenheim|49.5|8.5|de|Heppenheim
+Starkenburger Hof|h||41|Kalterer Straße 7|64646||13d|118|o
+ACHAT Hotel Heppenheim|h|||Siegfriedstraße 1|64646||13p|140|o
+DJH Jugendherberge Starkenburg|ah|1||Starkenburgweg 53|64646||14n|153|o
+Dubrovnik|h|||Lorscher Straße 15|64646||13n|11y|o
+Goldener Engel|h|||Großer Markt 2|64646||139|149|o
+Halber Mond|h|||Ludwigstraße 5|64646||13b|12k|o
+Heuboden|mh|||Hermannstraße 6|||13z|13g|o
+Pension Zum Kaiserwirt|mh|||Ober-Laudenbacher Straße 57|64646||vn|1cy|o
+Schlossberg|h|||Kalterer Straße 1|64646||135|11d|o
+Villa Boddin|h|||Großer Markt 3|64646||13b|147|o
+Wohnpark-Hotel|h|||Odenwaldschule 3|64646||1a6|1fm|o
+Appartement touristique (nom non renseigné)|ap|||Odenwaldschule 6|64646||1a5|1g2|mo
+Appartement touristique (nom non renseigné)|ap|||Graben 18|64646||13b|13s|mo
+Ferien-Appartements Heppenheim „Altstadthaus“|ap|||Kellereigasse 7|64646||139|141|mo
+Ferienwohnung Kilb|ap|||Kleine Feldstraße 11|64646||12j|13l|mo
+Ferienwohnungen "Alte Bäckerei"|ap||||||139|140|mo
+Hangar Aeroclub|ch||||||xx|za|mo
+Le petit château No 10|ap||||||1f8|1bk|mo

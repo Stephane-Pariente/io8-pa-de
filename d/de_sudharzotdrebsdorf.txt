@@ -1,0 +1,5 @@
+@de_sudharzotdrebsdorf|51.3|11.0|de|Südharz / OT Drebsdorf
+Gut Drebsdorf|mh|||Drebsdorfer Dorfstraße 35|06536||1en|1da|o
+Kyffhäuser Hotel „Goldene Aue“|h||||||18a|19r|o
+Schloss Hotel Wallhausen|h||||||188|1lw|o
+Chalet (nom non renseigné)|ch||||||1bk|1jh|mo

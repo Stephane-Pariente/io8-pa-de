@@ -1,0 +1,13 @@
+@de_schleching|47.6|12.2|de|Schleching
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Alpenhotel Dahoam|h|||Ulmenweg 3|83259||tw|1f6|o
+Berghotel Breitenstein|h|||Wuhrstein 3|83259||s9|185|o
+Gasthof Geigelstein|h|||Hauptstraße 5|83259||xj|1iz|o
+Montesono GmbH|h|||Ulmenweg 3|83259|||||1
+Post|h||||83259||xg|1ih|o
+Schusterbauer-Hof|mh|||Pfalzenweg 6|83259||wp|1gm|o
+Wuhrsteinhaus (Heil- & Seminarzentrum)|mh|||Dalsenstraße 7|83259||zo|1j2|o
+Achental Ferienwohnungen|ap||||83259||to|1ek|mo
+Ferienwohnung Hochplatte|ap|||4|83259||xy|1ld|mo
+Ferienwohnung Zellerhof|ap|||Brandlstraße 21|83259||118|1lk|mo
+Ferienwohnungen Hacker|ap|||Geigelsteinstraße 21|83259||tw|1eu|mo

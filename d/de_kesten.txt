@@ -1,0 +1,7 @@
+@de_kesten|49.8|6.8|de|Kesten
+Weingut & Gästehaus Falkenburg|mh|||Moselstraße 7|54518||s8|17l|o
+Weingut Ferres|mh|||Paulinstraße 38|54518||st|185|o
+Weingut Selbach-Erz|mh||||||tc|18u|o
+Ferienwohnung Palzer|ap|||Paulinstraße 44|||sy|18g|mo
+Kastanienhof Weingut Esseln|ap|||Am Herrenberg 13|54518||rt|172|mo
+Weingut Jacob Steffen-Erben|ch|||Eiermarkt 3|54518||s4|17a|mo

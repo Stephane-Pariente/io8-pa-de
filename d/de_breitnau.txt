@@ -1,0 +1,10 @@
+@de_breitnau|47.8|7.9|de|Breitnau
+Hammerlochgut|ah|||24|79874||16w|1pb|o
+Hofgut Sternen|h|3||Höllsteig 76|79874||we|1c7|o
+Hotel Faller|h|||Ödenbach 5|79874||zc|1ix|o
+Stuub Hinterzarten|h|||Am Rössleberg 18|79874||ve|1l9|o
+Beckenhof|ch||||||16d|1el|mo
+Chalet (nom non renseigné)|ch|||Fahrenberg 28/1|||14f|1kn|mo
+Haus Erika|ap||||||12j|1eg|mo
+Ramshalde (DAV)|ch|||Fahrenberg 15a|79874||16l|1j6|mo
+Ravenna-Lodge|ap|||Höllsteig 77|79874||wi|1c7|mo

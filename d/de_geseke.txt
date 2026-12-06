@@ -1,0 +1,8 @@
+@de_geseke|51.4|8.3|de|Geseke
+Diamantis|h|||Marktplatz 6|59590||1v4|1mb|o
+Gästehäuser Neue Birken|mh|||Dicke Birken 7|59590||1fu|19t|o
+Haus Farke|mh|||Steinhauser Straße 2a|59590||1fz|1ak|o
+Hotel Feldschlößchen|h|||Salzkottener Straße 42|59590||1v5|1sc|o
+Hotel Rittergut Störmede|h||||||1u3|1a1|o
+Hotel zur Eiche|h||||||27p|1l1|o
+Motel 44|mo|||Bürener Straße 151|59590||1je|1nr|o

@@ -1,0 +1,21 @@
+@de_frauenau|48.8|13.1|de|Frauenau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Am Freibad|h||||||1hv|1ku|o
+Haus Charlotte|mh||||||1gu|1mb|o
+Hotel Eibl-Brunner e.K.|h|||Hauptstr. 18|94258|||||1
+Hotel St. Florian|h|||Althüttenstraße 22|94258|||||1
+Hotel St.Florian im Bayerischen Wald|h|4||Althüttenstraße 22|94258||1g8|1i2|o
+Landgasthof Hubertus|h|||Loderbauerweg 2|94258||1gr|1kb||1
+Pension Bayerwald|pe|||Spitzhiebelweg 7|94258|||||1
+Pension Fohlenhof|pe|||Zwieselau 18|94258|||||1
+Pension Schneider|pe|||Wasserhäuslweg 7|94258|||||1
+Pension Waldkristall|pe|||Krebsbachweg 8-9|94258|||||1
+Wellnesshotel Eibl-Brunner|h|||Hauptstraße 18|94258||1gv|1jz|o
+Gästehaus Rachelblick|ap||5|Flanitz 32|94258||1kw|1bz|mo
+FW Gästehaus Spitzhiebel|ap|||Spitzhiebelweg 20|94258||||m|1
+FW Haus Wildschütz|ap|||Reifbergweg 17|94258||||m|1
+FW Stephan Robl|ap|||Pfarrhofstr. 15|94258||||m|1
+Ferienwohnungen Nicole|ap||||||1gr|1lg|mo
+Haus Naturenergie|ap|||Krebsbachweg 3|94258||||m|1
+Haus Wiesengrund|ap|||Reinhold-Koeppel-Straße 8|94258||||m|1
+Haus Wildschütz|ap|||Reifbergweg 17|94258||1fi|1hy|mo

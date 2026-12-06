@@ -1,0 +1,7 @@
+@de_naumburg|51.0|9.0|de|Naumburg
+Landhotel Weinrich|h|3|17||||1xe|1a2|o
+taverna anesti|mh||3|Kronbergweg 34|34311||1wl|185|o
+Am Burghain|mh|||Kronbergweg 25|34311||1wm|18o|o
+Landhotel Ferienhof Schneider|h|3||Kirschhäuser Straße 7|||1ec|1l9|o
+Pension Caféhaus Kattler|h|||Lindenring 40|06618||16p|lnn|o
+Brix Apartment|ap|||Markt 3|06618||16a|loe|mo

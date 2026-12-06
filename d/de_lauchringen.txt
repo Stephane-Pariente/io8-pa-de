@@ -1,0 +1,6 @@
+@de_lauchringen|47.5|8.2|de|Lauchringen
+Adler|mh||||||148|17v|o
+Anbau -Gasthaus Adler|h|||Alter Schulplatz 2|79787||xt|z5|o
+Gasthaus Adler|h|||Klettgaustraße 20|79787||xt|z2|o
+Hotel Feldeck|h|||Klettgaustraße 1|79787||xb|zi|o
+Ferienwohnung Brehmer|ap||||||x8|zw|mo

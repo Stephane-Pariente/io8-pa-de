@@ -1,0 +1,25 @@
+@de_badendbach|50.6|8.3|de|Bad Endbach
+EC-Jugendfreizeitheim Haus Bergfried e.V.|ah|||Wetzlarer Weg 17|35080||163|17p|o
+Endbach-Life|mh|||Herborner Straße 4|35080||169|1ia|o
+Frühstückspension Zur Krone|mh|||Landstraße 16|35080||16w|1gi|o
+Haus Baumann|mh|||Berliner Straße 2|35080||16s|1hf|o
+Klingelhöfer's Metzgerei, Pension & Partyservice|mh|||Am Kurpark 5|35080||16g|1h3|o
+NaturMed Hotel Heckenmühle|h|3||Teichstraße 17|35080||16n|1e6|o
+Pension Burk|mh|2||Herborner Straße 12a|35080||160|1hy|o
+AUSZEIT Art & Design Ferienapartment|ap|||Berliner Straße 2b|35080||16o|1i2|mo
+Ferienhaus Altes Backhaus|ap|4||Dernbacher Straße 9|35080||1eb|1ky|mo
+Ferienhaus Am Alten Rathaus|ap|||Rathausstraße 12|35080||19v|1hm|mo
+Ferienhaus Happel|ap|||Rathausstraße 5|35080||19w|1hn|mo
+Ferienhaus Kiehn|ap|||Finkenweg 30|35080||183|1kn|mo
+Ferienwohnung Alte Schule Schlierbach|ap|||Schlierbacher Straße 88|35080||1ac|19l|mo
+Ferienwohnung Anne|ap|||Liebigstraße 5a|35080||171|1go|mo
+Ferienwohnung Baumann|ap|||Weltersberg 40|35080||16t|18g|mo
+Ferienwohnung Im Derf|ap|||Grundweg 12|35080||16o|1gn|mo
+Ferienwohnung Im Wiesengrund|ap|||In der Aue 4|35080||16i|1g4|mo
+Ferienwohnung Im Wildbachtal|ap|||Am Wildbach 12|35080||16p|1ls|mo
+Ferienwohnung Mellenthin|ap|||Eichwaldstraße 11|35080||1du|1kx|mo
+Ferienwohnung Müller|ap|||Brühlstraße 11|35080||17r|1lp|mo
+Ferienwohnung Wißmann|ap|||Strudelweg 6|35080||175|1gh|mo
+Ferienwohnung im Mühlengrund|ap|||Landstraße 59|35080||16p|1jw|mo
+Ferienwohnung und Pension Förster|ap|||Sebastian-Kneipp-Straße 19|35080||16f|1g5|mo
+Ferienwohnungen "Henrich"|ap|||Landstraße 9|35080||16v|1g3|mo

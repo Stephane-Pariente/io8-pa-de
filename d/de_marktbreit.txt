@@ -1,0 +1,5 @@
+@de_marktbreit|49.5|10.0|de|Marktbreit
+Gasthof "Zum goldenen Schiff"|mh|||Mainstraße 8|97340||1as|141|o
+Hotel Michels Stern|h|||Bahnhofstraße 9|97340||1a0|13v|o
+Löwen - Ringhotel und Restaurant|h|3||Marktstraße 8|97340||1ak|13w|o
+Himmel & Hölle|ap||||||1ad|14d|mo

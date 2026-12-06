@@ -1,0 +1,4 @@
+@de_oererkenschwick|51.5|7.1|de|Oer-Erkenschwick
+Gasthaus Benke|mh||||||10d|1hx|o
+Haus Haard|h|||Haardgrenzweg 338|45739||1bz|tk|o
+Hotel Stimbergpark|h|||Am Stimbergpark 78|45739||17x|15k|o

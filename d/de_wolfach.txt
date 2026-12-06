@@ -1,0 +1,21 @@
+@de_wolfach|48.1|8.1|de|Wolfach
+Adler|h||||||1s7|1gx|o
+Gasthof Kreuz|h|||Hauptstraße 18|77709||1jb|y6|o
+Hotel Gasthof Sonne|h|3||Talstraße 103|77709||194|14d|o
+Hotel Hecht|h|||Hauptstraße 51|77709||1j2|xy|o
+Hotel Krone|h||||||1j9|y9|o
+Kirnbacher Hof|h|||Untere Bahnhofstraße 8|77709||1ei|vy|o
+Kurgarten Hotel|h|||Funkenbadstraße 7|77709||1jv|yd|o
+Naturfreundehaus Sommerecke|ah|||Sommerecke 1|77709||176|1ae|o
+Naturparkhotel Adler|h|4||Stankt Roman 14|77709||1s4|1h1|o
+Naturparkhotel Adler St Roman Haus Adlerhorst|h|||St Roman 14|77709||1s6|1gv|o
+Vogtadeshof|mh|||Talstraße 98|77709||19h|13h|o
+Appartement touristique (nom non renseigné)|ap|||Übelbach 23a|77709||1v2|18h|mo
+Appartement touristique (nom non renseigné)|ap|||St. Roman 3a|77709||1r8|1fa|mo
+Chalet (nom non renseigné)|ch||||||1mg|1mc|mo
+Chalet (nom non renseigné)|ch||||||1j2|1nw|mo
+Chalet (nom non renseigné)|ch||||||1mq|1li|mo
+Ferienwohnung Sumhof|ap|||Rotsal 8|77709||196|1ad|mo
+Ferienwohnung Zum Hirsch|ap|||Talstraße 114|77709||18t|14u|mo
+Fuchsbau|ch|||Elmlisberg 4b|77709||1md|1mb|mo
+Gebelehof|ch|||Elmlisberg 1|77709||1m0|1lq|mo

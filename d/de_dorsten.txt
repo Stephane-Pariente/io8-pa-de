@@ -1,0 +1,12 @@
+@de_dorsten|51.5|6.8|de|Dorsten
+Hotel Glück Auf|h||34|Halterner Straße 83|46284||1bf|1du|o
+Herberge zur Herrlichkeit|mh||20|Im Schöning 83|46286||1qy|1ga|o
+Das kleine Landhotel - Wirtshaus Durstine|h||12|Söltener Landweg 127|46286||1i9|18e|o
+Gästehaus Alfes|mh|||Weseler Straße 305|46286||1n3|1ci|o
+Haus Schürmann|h|||Dülmener Straße 163|46286||1q4|1ws|o
+Hotel Albert|h|||Borkener Straße 199|46284||1fb|16h|o
+Hotel Cafe Deluxe|h|||Hellweg 94|46284||1c5|1ka|o
+Hotel Yasemin|h|||Halterner Straße 84c|46284||1bc|1e2|o
+Humbert|h|||Dülmener Straße 1|46286||1pn|1n8|o
+Jägerhof Einhaus|h|||Dorfstraße 3|46284||1c8|1pb|o
+Maison d'hôtes (nom non renseigné)|mh||||||1zu|17m|mo

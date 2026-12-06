@@ -1,0 +1,19 @@
+@de_zossen|52.0|13.2|de|Zossen
+Hotel Märkische Traube|h||11|Am Dorfplatz 10|15806||vt|2ib|o
+Flair Hotel Reuner|h|||Machnower Chaussee 1A|15806||1t4|1wp|o
+Helmut Gollwitzer Haus|mh|||Adlershorststraße 5|15806||185|1yh|o
+LOK Hostel|ah|||Bahnhofsplatz 2|15806||1ow|1ue|o
+Landhaus zur alten Gärtnerei|h|||Nächst Neuendorfer Landstraße 49|15806||1pt|1qr|o
+Pension Frida|mh|||Machnower Chaussee 64|15806||1vk|1xd|o
+Pension Keglerheim|mh|||Machnower Chaussee 68|15806||1vp|1xe|o
+Pension Schmechel|mh||||||1ma|223|o
+Weißer Schwan|h|3||Bahnhofstraße 12|15806||1o2|1vh|o
+Eichelhäher|ch||||||142|20q|mo
+Eichhörnchen|ch||||||141|20p|mo
+Ferienwohnung Neuhof|ch|||Joachimstraße 53|15806||12k|214|mo
+Gasthof New Nomads|ap|||Tomatensteg 1|15806||vq|2hr|mo
+Haus am Wurzelberg|ch|||Unter den Eichen 16|15806||xb|2jc|mo
+Maison d'hôtes (nom non renseigné)|mh|||Werbener Landstraße 2|15806||1sd|wu|mo
+Pirol|ch||||||144|20r|mo
+Specht|ch||||||140|20n|mo
+Weitblick|ch|||Im Wald 10|15806||144|20k|mo

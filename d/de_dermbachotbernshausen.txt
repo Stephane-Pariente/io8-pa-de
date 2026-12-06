@@ -1,0 +1,4 @@
+@de_dermbachotbernshausen|50.6|10.0|de|Dermbach OT Bernshausen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Familienhotel Rhön Feeling|x|||Bernshausen 29|36466||10l|1hx||1
+Landhotel Zur Grünen Kutte|h|||Bernshausen 9|36466|||||1

@@ -1,0 +1,14 @@
+@de_saarlouis|49.1|6.6|de|Saarlouis
+Victor's Residenz-Hotel Saarlouis|h||114|Bahnhofsallee 4|66740||1qv|15e|o
+Altes Pfarrhaus|h||||||1pl|zw|o
+Bahnhof-Hotel|h||||||1r1|15o|o
+Gasthaus Jungmann|h|||Saarwellinger Straße 25|66740||1sk|166|o
+Hotel Kleiner Markt|h|||Kleiner Markt 7|66740||1ni|16h|o
+Hotel-Restaureant Zur Linde|h|||Metzer Straße 67b|||1kg|124|o
+La Maison|h|||Prälat-Subtil-Ring 22|66740||1od|179|o
+Lothringer Hof|h|||Lothringer Straße 35|66740||1mi|15a|o
+Park-Hotel Saarlouis|h|||Ludwigstraße 23|66740||1m9|159|o
+Ringhotel Posthof|h|||Postgäßchen 5-10|66740||1nn|15m|o
+Smart & Stay Aparthotel|mo|||Provinzialstraße 242b|66740||1gr|183|o
+Zur Post|h|||Gartenstraße 14|66740||1qg|18m|o
+garni Putze|h|||Schulstraße 46|66740||1su|154|o

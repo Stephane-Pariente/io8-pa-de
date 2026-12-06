@@ -1,0 +1,10 @@
+@de_grorosseln|49.0|6.7|de|Großrosseln
+Appartement touristique (nom non renseigné)|ap|||Zum Tiefen Graben 33|66352||1d9|tv|mo
+Ferienwohnung Allard|ap|||Gensbacher Straße 13|66352||1f1|17r|mo
+Ferienwohnung Anita|ap|||Obere Feldstraße 19|66352||1ix|128|mo
+Ferienwohnung Kettern|ap|||Gensbacher Straße 11a|66352||1f2|17o|mo
+Ferienwohnung Nowara|ap|||Ludweilerstraße 139|66352||1n8|zk|mo
+Ferienwohnung Schmitt|ap|||Im Sonneneck 5|66352||1jb|12l|mo
+Ferienwohnung Thiel|ap|||Gensbacher Straße 2|66352||1f5|179|mo
+Ferienwohnung Ursula|ap|||Brunnenstraße 11|66352||1g0|wd|mo
+Ferienwohnung Werle|ap|||Gensbacher Straße 48|66352||1ec|17x|mo

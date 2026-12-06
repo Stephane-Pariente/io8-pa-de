@@ -1,0 +1,4 @@
+@de_mullenbach|50.1|6.8|de|Müllenbach
+Alrun´s Gasthaus|mh|||Hauptstraße 38|56761||xp|21x|o
+Bei Edith auf der Höh|mh|||Neustraße 26|56761||yd|224|o
+Pension La Lanterna|h|||Elsbergstraße 12|53520||1on|w5|o

@@ -1,0 +1,20 @@
+@de_prienamchiemsee|47.7|12.2|de|Prien am Chiemsee
+Yachthotel|h|4|100|Harrasser Straße 49|83209||168|1ar|o
+Bayerischer Hof|h||63|Bernauer Straße 3|83209||172|14a|o
+Garden Hotel Reinhart|h|4|62|Erlenweg 16|83209||198|19z|o
+Luitpold am See - Haus 1|h||54|Seestraße 110a|83209||18q|19y|o
+Luitpold am See - Haus 2|h|3|24|Seestraße 101|83209||18o|19l|o
+König Ludwig Stub'n|h||20|Seestraße 95|83209||18k|195|o
+Hotel Pension Lindenhof|h||10|Alte Rathausstraße 24|83209||179|137|o
+Westernacher|h||7|Seestraße 115|83209||191|1a8|o
+Gasthof Stocker|mh|||Stettener Straße 26|83209||148|vc|o
+Gästehaus Schwarz|mh|||Am Roseneck 30|83209||17e|194|o
+Hotel Möve|h|||Seestraße 111|83209||18z|1a3|o
+Hotel Restaurant Café Zum Fischer Am See|h|3||Harrasser Straße 145|83209||12s|1bp|o
+Hotel Schlossblick|h|3||Seestraße 117|83209||198|1a9|o
+Neuer am See|h|||Seestraße 104|83209||18j|19d|o
+Regerlhof|mh||||||15k|179|o
+Ferienwohnung Liebel|ap|||Seestraße 59a|83209||18d|17b|mo
+Ferienwohnung Wegewitz|ap|||Am Bründl 5|83209||1ag|15k|mo
+Gästehaus Rosin|ap|||Seestraße 71a|83209||18f|17t|mo
+Haus Anita|ap|||Hallwanger Straße 65|83209||19v|14s|mo

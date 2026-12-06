@@ -1,0 +1,47 @@
+@de_mauth|48.7|13.4|de|Mauth
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienhof Degenhart|pe|||Hochwaldstr. 41|94151|||||1
+Gasthaus - Hotel ***S FUCHS|pe|||Am Goldenen Steig 16|94151|||||1
+Kräuterpension Säumerpfad|h|||Hüttenbergweg 9|94151||1fw|1fn|o
+Landhotel Bärnriegel|h|||Halbwaldstraße 32|94151||1sr|1da|o
+Pension Gibis|pe|||Dorfstr. 37|94151|||||1
+Pension Säumerpfad|pe|||Hüttenbergweg 9|94151|||||1
+Pension zum Lusenblick|pe|||Heinrichsbrunner Str. 6|94151|||||1
+Scottish Highlander Guesthouse|pe|||Fuchsbergstr. 1|94151|||||1
+Suit‘ & Frühstück Zum Latschen (Nur Erwachsene/Adults Only, Netflix)|pe|||Fuchsbergstraße 6|94151|||||1
+Die Herberge|ap|||Birkenweg 1|94151||||m|1
+Eis|ch|||Am Pfarrerberg 3|94151||1gk|1ei|mo
+Erde|ch|||Am Pfarrerberg 1|94151||1gn|1eh|mo
+Ferienappartements Fam. Haselberger|ap|||Halbwaldstr. 16|94151||||m|1
+Ferienappartements Haselberger|ap|||Halbwaldstraße 16|94151||1s4|1dd|mo
+Ferienhaus Hackl|ap|||Finsterauerstr.90|94151||||m|1
+Ferienhaus Hirschkopf|ap|||Hirschkopfstraße 8|94151||||m|1
+Ferienhaus Poxleitner|ap|||Am Goldenen Steig 13|94151||||m|1
+Ferienhaus Zollhäusl-Mauth|ap|||Mühlweg 9|94151||||m|1
+Ferienwohnung Christa|ap|||Steinfleckweg 2|94151||||m|1
+Ferienwohnung Christina|ap|||Hirschkopfstr. 19|94151||||m|1
+Ferienwohnung Dersch|ap|||Finsterauer Str. 42|94151||||m|1
+Ferienwohnung Eleni|ap|||Böhmerwald Str. 4|94151||||m|1
+Ferienwohnung Gerti|ap|||Rothbachstr. 10|94151||||m|1
+Ferienwohnung Heidlinger|ap|||Lusenstraße 3|94151||||m|1
+Ferienwohnung Krickl|ap|||Neureitstr. 23|94151||||m|1
+Ferienwohnung Lusenhöh|ap|||Finsterauer Str. 4|94151||||m|1
+Ferienwohnung Stockinger|ap|||Finsterauer Str. 3|94151||||m|1
+Ferienwohnung Waltraud|ap||||||1sn|1d8|mo
+Ferienwohnungen Anna Geißinger|ap|||Vierhäuser 12-13|94151||||m|1
+Ferienwohnungen Binder|ap|||Hirschkopfstr. 27|94151||||m|1
+Ferienwohnungen Hackl Ulrike|ap|||Säumerweg 13|94151||||m|1
+Ferienwohnungen Krieger|ap|||Buchwaldstr. 17|94151||||m|1
+Feuer|ch|||Am Pfarrerberg 5|94151||1gn|1ed|mo
+Haus Gerrie|ap|||Kirchenweg 15|94151||||m|1
+Lichtzeit|x|||Museumsstraße 28|94151||||m|1
+Life|ch|||Am Pfarrerberg 6|94151||1gm|1ee|mo
+Luft|ch|||Am Pfarrerberg 9|94151||1gh|1eg|mo
+Maison d'hôtes (nom non renseigné)|mh|||Fuchsbergstraße 1|94151||1h3|1gd|mo
+Natur|ch|||Am Pfarrerberg 7|94151||1gk|1ee|mo
+Panoramablick|ap|||Saußbachweg 2|94151||||m|1
+Pension & Fewos Fuchs|ap|||Mühlweg 8|94151||||m|1
+Sinne|ch|||Am Pfarrerberg 8|94151||1gi|1ef|mo
+Vier Jahreszeiten|ch|||Am Pfarrerberg 4|94151||1gi|1ei|mo
+Wasser|ch|||Am Pfarrerberg 2|94151||1gm|1eh|mo
+Woidwogn|ap|||Birkenweg 13 A|94151||||m|1

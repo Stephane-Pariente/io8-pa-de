@@ -1,0 +1,35 @@
+@de_badneualbenreuth|49.8|12.3|de|Bad Neualbenreuth
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Appartement-Hotel Sibyllenbad|ap|||Kurallee 3|95698|||||1
+Der Heindlhof|h|||Poxdorf 4|95698|||||1
+Gasthof-Pension Kesslsimerhof|pe|||Turmstraße 55|95698|||||1
+Kurhotel Pyramide Sibyllenbad|h|||Kurallee 2|95698|||||1
+Pension Küblböck|pe|||Am Kirchberg 17|95698|||||1
+Pension-Gästehaus Sporrer|pe|||Turmstraße 34|95698|||||1
+Romantik-Pension Frank'n Hof|pe|||Tirschenreuther Straße 29|95698|||||1
+Bio-Bauernhof Rennermühle|ap|||Rennermühle 2|95698||||m|1
+Campingplatz Platzermühle & Reisemobilhafen Sibyllenbad|cp|||Platzermühle 2|95698||||m|1
+Ferienhaus Zur Nagelschmiede|ap|||Ernestgrün 53|95698||||m|1
+Ferienhof-Ferienwohnungen Sporrer|ap|||Turmstraße 26|95698||||m|1
+Ferienwohnung Am Sonnenhang|ap|||Ottenspitz 13|95698||||m|1
+Ferienwohnung Bayer|ap|||Hardeck 3|95698||1fn|wy|m|1
+Ferienwohnung Familie Fellner|ap|||Am Kirchberg 27|95698||||m|1
+Ferienwohnung Fellner|x|||Am Kirchberg 27|95698||||m|1
+Ferienwohnung Gatter|x|||Altmugl 7|95698||||m|1
+Ferienwohnung Lisl|ap|||Wernersreuth 32|95698||||m|1
+Ferienwohnung Peterhans|ap|||Stephanskreuzstr. 14|95698||||m|1
+Ferienwohnung Sabine|x|||Otto-Freundl-Straße 6|95698||||m|1
+Ferienwohnung Wurm|ap|||Stephanskreuzstr. 20|95698||||m|1
+Ferienwohnungen "Am Rehberg"|ap|||Hardeck 22|95698||||m|1
+Ferienwohnungen Am Kirchberg|ap|||Kapellenweg 13|95698||||m|1
+Ferienwohnungen Kapplblick|ap|||Kapellenweg 15|95698||||m|1
+Ferienwohnungen Köstler - Am Kirchberg - Filzerhaus|x|||Am Kirchberg 6|95698||||m|1
+Golf-Appartement-Sonnenblick|ap|||Im Hotel "Landschloss Ernestgrün", Rot|95698||||m|1
+Gästehaus Becker|ap|||Zum Ringergraben 3|95698||||m|1
+Gästehaus Gatter|ap|||Altmugl 7|95698||||m|1
+Gästehaus Schnablhof|ap|||Maiersreuth 5|95698||||m|1
+Gästehaus Weber|ap|||Am Bühl 5|95698||||m|1
+Pension-Ferienhof Schnurer|ap|||Hardeck 1|95698||||m|1
+Pension-Ferienwohnungen Köhler|ap|||Hirtgasse 1|95698||||m|1
+Zum Egerländer Fachwerkhof|ap|||Marktplatz 8|95698||1ds|13g|m|1
+ausZEIT - Ihr Sibyllenbad Gästehaus|ap|||Am Kirchberg 18 - 26|95698||||m|1

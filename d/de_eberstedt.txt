@@ -1,0 +1,4 @@
+@de_eberstedt|50.9|11.4|de|Eberstedt
+Historische Mühle Eberstedt|h|||Dorfstraße 28-29|99518||1cp|1fy|o
+Ölmühle Eberstedt|mh|||Dorfstraße 28-29|99518||1cp|1fx|o
+Ferienwohnung Prinke|ap||||||1aw|1fi|mo

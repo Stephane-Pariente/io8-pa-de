@@ -1,0 +1,13 @@
+@de_kaltennordheim|50.5|9.9|de|Kaltennordheim
+Eddies Eiscafe|mh|||Bergstraße 11|36452||u7|20j|o
+Gasthaus "Zur Einkehr"|mh|||August-Bebel-Straße 24|36452||zo|1z4|o
+Hotel "Zum Löwen"|h|||August-Bebel-Straße 1|36452||z1|1zd|o
+Hotel Katzenstein|h||||||1bg|1e5|o
+Pension Schützenhaus|mh|||Eisenacher Straße 29|36452||11f|1x1|o
+Zur guten Quelle|h|||Hauptstraße 7|36452||td|1zo|o
+Rhöner Heim|ap||5|Straße zur Felda 18|36452||t1|206|mo
+Appartement touristique (nom non renseigné)|ap|||Obere Dorfstraße 16|36452||152|1nf|mo
+Burgbauernhof am Katzenstein|ap|||Wirtschaftshof 1|36452||1bd|1ao|mo
+Ferienhaus "Feldablick"|ch|||Querstraße 6|36452||zk|1z7|mo
+Ferienhaus Geißberghaus|ch|||Geißberg 10|36452||un|193|mo
+Ferienwohnung Rhönfenster|ap||||||10a|1ye|mo

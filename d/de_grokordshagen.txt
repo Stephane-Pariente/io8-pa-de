@@ -1,0 +1,4 @@
+@de_grokordshagen|54.2|12.7|de|Groß Kordshagen
+Hof Thomsen|mh|||Hofallee 1|18442||10v|13l|o
+Pension "An der Grabow"|mh|||Schulstraße 3|18442||10o|130|o
+Pension - Zimmer - FeWo - RadlerPension|mh|||Schulstraße 18|18442||111|12w|o

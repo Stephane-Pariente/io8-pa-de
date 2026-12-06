@@ -1,0 +1,10 @@
+@de_luchow|52.8|10.9|de|Lüchow
+Am Glockenturm|h|||Kirchstraße 15|29439||1ab|1zg|o
+Kartoffelhotel|h||||||1d0|1if|o
+Katerberg|h|3||Bergstraße 5-6|29439||1av|227|o
+Markthof Satemin|h|||25|29439||17m|1ib|o
+Reiterhof Laubach|mh||||||1jk|1xu|o
+Wendenschänke|mh|||Bergstraße 26|29439||1am|20n|o
+Wendland-Reitsport|mh||||||1d0|25a|o
+Zur Eiche|h|||Bergstraße 71|29439||1ap|227|o
+Wendlandhuus|ap||||||16e|2fc|mo

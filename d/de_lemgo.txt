@@ -1,0 +1,9 @@
+@de_lemgo|51.9|8.7|de|Lemgo
+Hotel Gasthaus Rogge|h||11|Bielefelder Straße 153|32657||yl|10c|o
+Annenhof|h|||Breite Straße 14|32657||yp|1jk|o
+Hotel An der Ilse|h|||Vlothoer Straße 77|32657||1ay|1eb|o
+LGO Hotel Lemgo|h||||||zr|19u|o
+Liemer Krug|h|||Bielefelder Straße 185|32657||ym|z4|o
+Stadtpalais|h|||Papenstraße 24|||zc|1kn|o
+The Resting Place|h||||||1ep|198|o
+Kastanienhof|ap||||||vn|1d6|mo

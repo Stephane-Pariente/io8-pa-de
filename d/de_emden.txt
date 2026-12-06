@@ -1,0 +1,30 @@
+@de_emden|53.2|7.0|de|Emden
+Hotel am Delft|h|4|120|Am Delft 27|26721||19h|1l4|o
+Goldener Adler|h||18|Neutorstraße 5|26721||1aa|1li|o
+Alt Emder Bürgerhaus|h||16|Friedrich-Ebert-Straße 33|26725||1a0|1nk|o
+SmartMotel|mo||12||||1hg|1lr|o
+Appartementhaus Emden|h||||||19j|1ma|o
+B&B Hotel Emden|h|||Neutorstraße 37|26721||1av|1l7|o
+Delfthalle|h|||Große Straße 2|26721||1ad|1kz|o
+Ems-Hotel|h|||Nesserlander Straße 129|26723||14k|1fz|o
+Fahrradhotel Am Kleinbahnhof|mh|||Am Kleinbahnhof Ost 7|26723||1ap|1hv|o
+Faldernpoort|h|||Courbiérestraße 6|26725||19d|1nn|o
+Großer Kurfürst|h|||Neutorstraße 41|26721||1b0|1l4|o
+Gästehaus Kasten|mh||||||194|1e8|o
+Heerens Hotel|h|||Friedrich-Ebert-Straße 67|26725||19k|1nj|o
+Hotel Am Boltentor|h|||Hinter dem Rahmen 10|26721||1b4|1k7|o
+Hotel Deutsches Haus|h|||Neuer Markt 7|26721||1ak|1kl|o
+Hotel Gulfhof|h|3||Am Spritzenhaus 7|26725||11i|21b|o
+Hotel Haus Wittwer|h|||Petkumer Straße 257a|26725||13j|1qk|o
+Jugendherberge Emden|ah|||Thorner Straße 3|26725||19z|1p3|o
+Kronprinz|h|||Auricher Straße 20|26721||1ct|1ll|o
+Navtec-Haus|mh|||Martin-Faber-Straße 1|26725||19o|1m2|o
+Prinz Heinrich|h|||Wolthuser Straße 19|26725||1bh|1or|o
+Sleep Well|mo||||||15m|1ew|o
+Upstalsboom Parkhotel|h|4||Friedrich-Ebert-Straße 73-75|26725||19d|1ng|o
+10 Rooms|ap||10|Am Heuzwinger 1A|26721||1bn|1jv|mo
+Penthouse Speicher 60|ap||1|Hermann-Neemann-Straße 60|26725||18l|1n3|mo
+Chalet (nom non renseigné)|ch|||Am Fehntjer Tief 8|||186|1t4|mo
+Dat Lüttje Huus|ch|||Junkershof 2|26725||1a3|1nm|mo
+Ferienhaus Middenmank & Middenin|ch|||Boltentorsgang 10|26721||1bk|1ke|mo
+Maison d'hôtes (nom non renseigné)|mh|||Drosselstraße 10|26723||19i|14z|mo

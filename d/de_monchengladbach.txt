@@ -1,0 +1,54 @@
+@de_monchengladbach|51.0|6.1|de|Mönchengladbach
+Leonardo-Hotel|h||128||||1gx|2jx|o
+B&B Hotel Mönchengladbach|h||100||||1j4|2pa|o
+Hotel Ramshof|h||40||||202|2v2|o
+Hotel Montana|h||33||||15u|2rf|o
+Jugendherberge Mönchengladbach-Hardter Wald|ah||20|Brahmsstraße 156|41169||1j5|1r4|o
+Rahserhof|h||19||||22f|2aa|o
+Hotel Garni Haus Kaiser|h|3|14|Geistenbecker Straße 25|41199||156|2mw|o
+Zur Eisernen Hand|h||13||||1x2|2bw|o
+Hotel Kaisermühle|h||10||||1zv|25b|o
+ASV Waldbistro|mh||||||260|1zg|o
+Alt Stocks|h||||||1z9|2yz|o
+Appartement-Hotel Alt Ruhrfeld|h||||||120|2o7|o
+Baden-Powell Haus|ah||||||17o|30o|o
+Bahnhofsplatz 1a|mh||||||1yp|2cg|o
+Bauernhof-Pension Rademacher|h|||Hehn 296|41069||1fe|22r|o
+Buchenhof|h||||||1hx|2tg|o
+Elisenhof|h|||Klusenstraße 97|41239||16g|2fv|o
+Fair Hotel|h||||||1io|2nf|o
+Gasthof Loers|h|||Mürrigerstraße 17|41068||1kg|27z|o
+Gäste- und Tagungshaus Wilhelm Kliewer|h|||Ungermannsweg 8|41169||1il|1to|o
+H4 Hotel|h|||Hennes-Weisweiler-Allee 1|41179||1cp|26q|o
+Haus Caspers|h||||||1gt|2im|o
+Heidehaus|h||||||1m5|2hr|o
+Hotel Burgund|h|||Kaiserstraße 85|41061||1j3|2mf|o
+Hotel Garni Gladbacher Hof|h||||||1j1|2nz|o
+Hotel Garni Kasteel-Scholl|h||||||1l1|1v7|o
+Hotel McDreams|h|||Odenkirchener Straße 129|41236||18m|2oc|o
+Hotel Nacht-Quartier|h||||||1yu|2rt|o
+Hotel Noever|h||||||1yr|2y6|o
+Hotel Rheydter Residenz|h|||Lehwaldstraße 27-29|41236||19o|2py|o
+Hotel Schürkens|h|||Dünner Straße 31|41066||1q7|2rh|o
+Hotel Select|h||||||1i6|2jj|o
+Hotel-Restaurant Anchovis|h|||Dammer Straße 89|41066||1pu|2we|o
+Hotel-Restaurant Kastanienhof|h||||||1ru|2zx|o
+Hotel-Restaurant Lindenhof|h||||||1l2|1v5|o
+Hotel-Restaurant Rosenmeer|h||||||1ly|2km|o
+Hotel-Restaurant Schmitz-Hülser|h||||||1p6|21x|o
+Hotel-Restaurant Schürings|h|||Hehnerholt 94|41069||1f7|2cp|o
+Mercure Parkhotel|h||||||1ji|2l1|o
+Novum Hotel Freiraum|h|||Böningstraße 151|41239||15y|2he|o
+Palace St. George|h||||||1bm|28n|o
+Palazzo Hotel|h|||Hindenburgstraße 286|41061||1jk|2p7|o
+Parkhotel|h||||||18p|2n9|o
+Schätzelein|mh|||Watelerstraße 83|41239||1be|2j7|o
+Silvias Gästehaus|mh||||||275|27i|o
+T3 Hotel Cityloft|h|||Dahlener Straße 119-123|41239||19x|2kp|o
+Tagungshotel Schrammenhoff|h|||Tomper Straße 29|41169||1l9|1ug|o
+Tsinghe - Lounge|h||||||1tt|1bd|o
+the niu Stream|h|||Aachener Straße 120|41061||1hr|2ia|o
+Appartement touristique (nom non renseigné)|ap||||||1at|287|mo
+Ferienwohnung Viviana|ap||||||275|27b|mo
+Fewo Kapellchen|ap||||||22g|2pn|mo
+The Wos|ap||||||1as|285|mo

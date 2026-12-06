@@ -1,0 +1,18 @@
+@de_wiesenttal|49.6|11.1|de|Wiesenttal
+Gasthof - Pension Heid|mh|||1|91346||1gx|19j|o
+Goldner Stern|h|||Marktplatz 6|91346||1kc|18q|o
+Hotel Cafe Eberhard|h|||Bayreuther Straße 2|91346||1ka|18x|o
+Hotel Feiler|h|||Oberer Markt 4|91346||1kg|18u|o
+Hotel Gasthof Schwarzer Adler|h|||Dorfplatz 7|91346||1ml|wz|o
+Nebengebäude Hotel Restaurant Feiler|h||||||1ki|18p|o
+Sonne|h|||Forchheimer Straße 2|91346||1kf|18l|o
+Sternla|h||||||1kf|18o|o
+Appartement touristique (nom non renseigné)|ap|||Wiesentweg 16|91346||1k6|18b|mo
+Appartement touristique (nom non renseigné)|ap||||||1pw|10c|mo
+Ferienwohnung|ap||||||1pt|zg|mo
+Ferienwohnung Brandl|ap||||||1kr|18z|mo
+Ferienwohnung Haus Neideck|ap|||2|91346||1ig|151|mo
+Ferienwohnung Sonnwinkel|ap|||Rotdornweg 14|91346||1kz|18e|mo
+Gruppenhaus Steeger|ch|||Wiesentweg 21|91346||1k3|18p|mo
+Hôtel (nom non renseigné)|h|||Wiesentweg 2|91346||1k9|18n|mo
+Villa Frauenstein|ap|||30|91346||1il|15e|mo

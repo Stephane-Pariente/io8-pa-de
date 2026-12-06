@@ -1,0 +1,6 @@
+@de_altlandsberg|52.4|13.5|de|Altlandsberg
+Fjordpferdehof|mh|||Mehrower Weg 3|15345||1am|1mn|o
+LandHotel|mh||||||17w|1o7|o
+Pension Seeberger Hof|h|||Seeberger Straße 23|15345||15k|1f8|o
+Schloss Wilkendorf|h|||Alt-Wilkendorf 37;38|15345||1m4|33o|o
+Gartenglück|ch|||Alte Schulstraße 1|15345||1jt|203|mo

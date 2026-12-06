@@ -1,0 +1,7 @@
+@de_sanitz|53.9|12.2|de|Sanitz
+Lok|mh||10|Bahnhofstraße 15|||10m|20s|o
+Café Kuhstall|mh||||||1f7|12d|o
+Gutshaus Neu Wendorf|h|||Am Gutshaus 7|18190||1n8|1tm|o
+Landpension Wendfeld|mh||||||1ez|1p1|o
+Pension Anni|mh|||Rostocker Straße 13|18190||1d8|1f1|o
+Zu den Tannen|mh||||||yx|21d|o

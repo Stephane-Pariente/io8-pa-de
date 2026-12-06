@@ -1,0 +1,4 @@
+@de_orsingennenzingen|47.7|8.8|de|Orsingen-Nenzingen
+Landgasthof Ritter|h|3|21|Stockacher Straße|78359||137|19d|o
+Bodenseehostel|ah||||||138|11k|o
+Appartement touristique (nom non renseigné)|ap||||||13m|12k|mo

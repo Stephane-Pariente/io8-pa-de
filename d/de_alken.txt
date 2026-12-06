@@ -1,0 +1,18 @@
+@de_alken|50.1|7.3|de|Alken
+Moselhotel Burg Cafe Alken|h|3|50|Moselstraße 10-11|56332||15h|14v|o
+Landhaus Müller|h||26|Moselstraße 6|56332||15l|14s|o
+Hotel Garni Moselblick|mh||7|Moselstraße 12|56332||15f|14u|o
+Café Alcana - Pension|mh||5|Von-Wiltberg-Straße 1|56332||15o|14r|o
+Gasthaus Zum Rebstock|mh||5|Von-Wiltberg-Straße 9|56332||15o|14x|o
+Pension Fam. Rosemarie Klein|mh||4|Oberstraße 22|56332||15d|154|o
+Turmgasthaus Burg Thurant|mh||4|Moselstraße 15|56332||158|14v|o
+Pension Hein|mh||2|Oberstraße 20|56332||15e|154|o
+Pension Steiner|mh||1|Bachstraße 31|56332||15v|15o|o
+Pension Zerwas|mh||1|Bachstraße 33|56332||15w|15q|o
+Apartments Landhaus Zimmermann|h|||Moselstraße 1|56332||15v|14n|o
+Pilgerherberge am Bleidenberg|ah|||Bachstraße 14|56332||15t|15b|o
+Winzerhof Brachtendorf|mh|||Maltheserstraße 4-6|56332||15e|14x|o
+Fischers Ferienhaus|ap||4|Oberstraße 76|56332||14c|154|mo
+Ferienwohnung Christ|ap|4|2|Moselstraße 29|56332||14s|14u|mo
+Alkener Villa|ap|||Moselstraße 31|56332||14p|14s|mo
+Weingut Wegrzynowski|ap|||Oberstraße 49|||152|155|mo

@@ -1,0 +1,6 @@
+@de_kirchbergiwald|0|0|de|Kirchberg i. Wald
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Bauernhof Jakob Binder|ap|||Unterneumais 6|94259||||m|1
+Ferienhaus Florian|ap|||Laiflitz 23|94259||||m|1
+Ferienwohnung Seidl|ap|||Laiflitz 23|94259||||m|1
+Wieshof|ap|||Ebertsried 23|94259||||m|1

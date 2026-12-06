@@ -1,0 +1,12 @@
+@de_zell|50.0|11.6|de|Zell
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Lindenhof ***|h|3|23|Regensburger Straße 11|93199||apq|220|o
+Gasthof Rotes Roß|mh|2|13|Marktplatz 10|95239||112|1p6|o
+Gasthof Zum Waldstein|h|2||Marktplatz 16|95239||113|1pc|o
+Katholische Kuratie|ah|||Marktplatz 14|95239||112|1p9|o
+Landgasthof Grüner Wald|mh||||||vw|1j8|o
+Pension Mühlenhof|mh||||||aqv|21l|o
+Waldsteinhaus|ah|||Waldstein 1|||zy|1xx|o
+Ferienhof Koller Alois|ap|||Am Seigenbach 1|93199||||m|1
+Ferienwohnung Am Fuchshölzl|ap|||Am Fuchshölzl 15|93199||||m|1
+Sieber Rosina|ap|||Zeller Straße 5|93199||||m|1

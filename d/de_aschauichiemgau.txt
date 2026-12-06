@@ -1,0 +1,3 @@
+@de_aschauichiemgau|47.5|12.1|de|Aschau i. Chiemgau
+Haus Annapurna|mh|||Dorfstraße 23|83229||1gl|18m|o
+Haus Jennerwein|ap||2||||1gs|18r|mo

@@ -1,0 +1,6 @@
+@de_seelitz|50.8|12.6|de|Seelitz
+Waldhotel am Reiterhof|h||23|Kolkauer Straße 25|09306||1rp|1pj|o
+Pension Hahn|mh|||Untere Dorfstraße 13|09306||1m3|1nd|o
+Pension Zum Speicher|mh||||||1kz|1ca|o
+Zu den drei Linden|h|2|||||1i6|1k2|o
+Ferienhaus "Zur alten Schneiderei"|ch|||Markt 9|09306||1xq|1rp|mo

@@ -1,0 +1,8 @@
+@de_ladbergen|52.0|7.6|de|Ladbergen
+Hotel Maurer|h|3|||||11s|129|o
+Motel Espenhof|mo|||Espenhof 14|49549||14y|11i|o
+Post|h|||Dorfstraße 13|49549||113|12d|o
+Timpen|h|||Lengericher Straße 2|49549||11y|12b|o
+Up de Birke|h|||Tecklenburger Straße 50|49549||197|13e|o
+Waldhaus an de Miälkwellen|h|||Grevener Straße 43|49549||zf|z7|o
+Chalet (nom non renseigné)|ch||||||11j|122|mo

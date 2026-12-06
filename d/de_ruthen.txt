@@ -1,0 +1,7 @@
+@de_ruthen|51.3|8.3|de|Rüthen
+Haus Buuck|h|||Hachtorstraße 20|59602||1hg|10d|o
+JGH Rüthen|ah|||Am Rabenknapp 4|59602||1e0|169|o
+Romantik Landhotel Knippschild|h||||||166|ya|o
+Spitze Warte|h|||Spitze Warte 3|59602||1oa|16b|o
+Haus Am Glenne|ch|||Provinzialstraße 12|59602||17g|110|mo
+Mikroapartment Trafoturm|ap||||||1g8|zj|mo

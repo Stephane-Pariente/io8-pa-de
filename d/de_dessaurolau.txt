@@ -1,0 +1,61 @@
+@de_dessaurolau|51.6|12.0|de|Dessau-Roßlau
+Pension am Pollingpark|mh||8|Tornauer Straße 39|06842||1po|1ur|o
+Adventure Bahnhof-1841|ah||7|Dessauer Straße 1|06862||26y|1ty|o
+Zwischen Bauhaus und Park Georgium|mh||1|Parkstraße 4|06846||1vf|1t1|o
+Am Scholitzer See|mh||||||1pr|26v|o
+B&B Hotel|h|||Schloßplatz 4|||1su|1wu|o
+Buchholzmühle|mh||||||2mb|272|o
+City Pension|mh|||Ackerstraße 3a|06842||1pj|1vk|o
+Creo Hotel Dessau|h|||Sollnitzer Allee 4|06842||1pv|2bj|o
+Das Schlafgut|mh|||Brauereistraße 11|06846||1t7|1os|o
+Days Inn Dessau|h|||Sonnenallee 4|06842||1ob|2e0|o
+Dormero Dessau-Rosslau|h|4||Zerbster Straße 29|06844||1ty|1w7|o
+Elbterrassen zu Brambach|h||||||24b|14x|o
+Gaststätte & Hotel am Weinberg|h||||||2y4|1u0|o
+Gästehaus|mh||||||1vg|1wq|o
+Heideperle|h|||Pfaffendorfer Straße 16|06847||1jh|1hi|o
+Hotel 22|h||||||1jq|1ur|o
+Hotel 7 Säulen|h|3||Ebertallee 66|06846||1vp|1pq|o
+Hotel Garni Kochstedt|h|||Königendorfer Straße 36|06847||1ij|1d3|o
+Hotel Kühnauer Hof|h||||||1uj|1fv|o
+Jugendherberge Dessau|ah|||Ebertallee 151|06846||1vv|1lz|o
+Jugendwaldheim Spitzberg|ah||||||2jr|1h6|o
+Kilometer 267|mh|||Burgreinaer Straße 16|06846||1yd|1di|o
+Landgasthof Lingenau|h||||||12e|1jg|o
+Landhaus Dessau|mh|||Landhaus 1|06844||1z7|1z5|o
+Parkhotel|h||||||1oc|2e1|o
+Pension "Am Luisium"|mh|||Kreisstraße 18|06844||1wk|25i|o
+Pension "Schiller" Schänke|mh||||||1wf|1v5|o
+Pension Ausspannhof|mh||||||1wa|29a|o
+Pension Bürgerhaus|mh|||Mendelssohnstraße 43|06844||1vd|1xl|o
+Pension Damm|mh||||||1vz|1pf|o
+Pension Elbzollhaus|mh||||||25k|1u1|o
+Pension König|mh||||||1hh|1wd|o
+Pension Kühnauer See|mh||||||1yn|1dk|o
+Pension Mosigkau|mh|||Hinter dem Rößling 3|06847||1jp|10m|o
+Pension Siewert|mh|||Wilhelm-Müller-Straße 19|06844||1vx|1vr|o
+Pension Süd|mh|||Heidestraße 181|06849||1lp|1v4|o
+Pension Zum Stadtwald|mh||||||29v|1yy|o
+Pension in der Gropiussiedlung|mh|||Kleinring 51|06849||||o
+Prellerhaus (Ateliergebäude, Dessau)|ah||||||1uj|1rb|o
+Radisson Blu Fürst Leopold Hotel|h|||Friedensplatz 1|06844||1u3|1tz|o
+Roatel|mo|||Am Eichengarten 21a|06842||1nl|2aw|o
+Rosenhof Ragösen|h||||||2xr|2b4|o
+Stadtvilla Dessau|mh|||Kantstraße 2|06844||1vc|1wn|o
+Wandery Hostel Dessau|ah|||Antoinettenstraße 6|06844||1tk|1uu|o
+Chalet (nom non renseigné)|ch||||||1uw|1q0|mo
+Ferienhaus-1|ch|||Am Luisium 3|06844||1wy|24v|mo
+Ferienhaus-2|ch|||Am Luisium 3|06844||1ww|24v|mo
+Ferienhaus-3|ch|||Am Luisium 3|06844||1wy|24t|mo
+Ferienhaus-4|ch|||Am Luisium 3|06844||1ww|24t|mo
+Ferienhaus-5|ch|||Am Luisium 3|06844||1wy|24r|mo
+Ferienhaus-6|ch|||Am Luisium 3|06844||1ww|24r|mo
+Ferienwohnung Franz|ap|||Schönitzer Straße 10a|||1v5|25j|mo
+Ferienwohnung Genetzkie|ap|||Wittenberger Straße 60|06844||1we|25y|mo
+Ferienwohnung Wilhelmine|ap|||Erich-Weinert-Straße 34|06847||1mt|15w|mo
+Hôtel (nom non renseigné)|h|||Königendorfer Straße 36|06847||1ii|1d3|mo
+Kochstedter Wohnstuben|ap|||Königendorfer Straße 32|||1ii|1dj|mo
+Logis am Park|ap|||An der Igellache 2|06844||1wu|25g|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1z7|1z9|mo
+Schlangenhaus|ap||||||1xd|24r|mo
+Trägners Ferienhaus|ch|||Wittenberger Straße 71|06844||1w9|25y|mo

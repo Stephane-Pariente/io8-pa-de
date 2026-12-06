@@ -1,0 +1,29 @@
+@de_detmold|51.7|8.6|de|Detmold
+Forrest Hostel|ah||7|Leistruper-Wald-Straße 40|32760||1r6|2pk|o
+Altstadt Hotel|h|||Exterstraße 5|32756||1sw|25j|o
+Berg-Cafe|mh|||Hangsteinstraße 1|32760||1h1|23x|o
+DJH Jugendherberge Detmold|ah|||Schirrmannstraße 49|32756||1r4|214|o
+Detmolder Hof|h|||Lange Straße 19|32756||1sx|25e|o
+Elisabeth Hotel|h|||Elisabethstraße 5-7|32756||1ua|23d|o
+Forellenhof|h||||||1x3|1ng|o
+Forstfrieden|h||||||1rh|1kq|o
+Haodu|h|||Paderborner Straße 87|32760||1lt|24z|o
+Haus am Wasserfall|h|||Schlehenweg 3a|32760||1ie|264|o
+Haus des Gastes Papiermühle|mh|||Paderborner Straße 165|32760||1go|244|o
+Hotel Diele|h|||Bielefelder Straße 259|||1w2|1uq|o
+Hotel Lippischer Hof|h|||Willy-Brandt-Platz 1|||1so|254|o
+Jugendfreizeitheim Berghof|ah|||Bad Meinberger Straße 152|32760||1qn|2w0|o
+Kanne|h|||Paderborner Straße 155|32760||1hl|24p|o
+Landhaus Hirschsprung|h|||Paderborner Straße 212|32760||1en|23x|o
+Residenz Hotel|h|||Paulinenstraße 19|32756||1t9|247|o
+StadtHotel|h|||Bahnhofstraße 9a|32756||1uq|23m|o
+Wertschätzer Hotel Detmold|h|||Krumme Straße 36|32756||1t8|24s|o
+Wertschätzer Hotel Detmold, Rezeption|h|||Krumme Straße 32|32756||1t6|24t|o
+Alauda Detmold - Haus Meier|ap|||Karlstraße 3a|32756||1td|261|mo
+Alauda Detmold - Haus Pauline|ap|||Paulinenstraße 25|32756||1tg|248|mo
+Apartmenthaus Detmold|ap|||Marienstraße 41|32756||1v6|26z|mo
+Apartmenthaus am Kaiser-Wilhelm-Park|ap|||Elisabethstraße 13|32756||1ub|23a|mo
+Appartement touristique (nom non renseigné)|ap|||Augustdorfer Straße 11a|32758||1w5|1dw|mo
+Detmold|ap||||||1ua|21s|mo
+Ferienwohnung Siekmann|ap|||Körnerstraße 9a|32758||1uu|1jh|mo
+MUB Ferienwohnungen|ap|||Sandstraße 41|32758||1th|1f8|mo

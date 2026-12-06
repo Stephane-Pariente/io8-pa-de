@@ -1,0 +1,6 @@
+@de_konigsbrunn|48.1|10.7|de|Königsbrunn
+BEST WESTERN Hotel am Europaplatz|h||72|Rathausstraße 2|86343||1aj|1g8|o
+ZELLER's Quartier|h|4|71|Bürgermeister-Wohlfarth-Straße 78|86343||1al|1fu|o
+Hotel Krone|h||36|Bürgermeister-Wohlfarth-Straße 44|86343||1bo|1ga|o
+Hotel Königsbrunner Hof|h|||Haunstetter Straße 2|86343||1hk|1iw|o
+Topkapi|mh|||Landsberger Straße 58|86343||16t|1eb|o

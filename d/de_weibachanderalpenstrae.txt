@@ -1,0 +1,3 @@
+@de_weibachanderalpenstrae|47.6|12.6|de|Weißbach an der Alpenstraße
+DEVA Hotel Alpenglück|h|3||Berchtesgadener Straße 17|||xb|1bp|o
+Haus Hochhäusler|ap|||Auenstraße 13|83458||wy|1bf|mo

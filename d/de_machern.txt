@@ -1,0 +1,6 @@
+@de_machern|51.2|12.4|de|Machern
+Hotel im Kavalierhaus|h|3|44|Schloßplatz 2|04827||18q|1rz|o
+Hotel am Park|h||13|Schloßgasse 10|04827||18b|1rz|o
+Alte Bäckerei|mh|||Brandiser Straße 5|04827||17c|1f5|o
+Gasthaus & Pension "Zum Wagner Hof"|h||||||18f|1qx|o
+Gasthof zur Kastanie|mh|||Leipziger Straße 26|04827||17d|1ei|o

@@ -1,0 +1,80 @@
+@de_juist|53.5|6.8|de|Juist
+Hotel Atlantic|h|4|72|Wilhelmstraße 13|26571||1de|1i0|o
+Strandhotel Juist|h||70|Strandpromenade 1|26571||1dv|1i0|o
+Strand-Hotel Juister Hof|h|4|38|Strandpromenade 2|26571||1dv|1hp|o
+Hotel Westfalenhof|h||20|Friesenstraße 24|26571||1dj|1ii|o
+Achterdiek's Ankerplatz|h||||||1d9|1jx|o
+Alt Juist|h|||Wilhelmstraße 56|26571||1d9|1hs|o
+Atelier Appartements|h|||Herrenstrandstraße 7|26571||1dc|1jn|o
+Deichhotel Rose|h|||Wilhelmstraße 1|26571||1d6|1gz|o
+Dünenhof|mh|||Störtebekerstraße 20|26571||1cg|18x|o
+Haus Aden|mh|||Strandstraße 2|26571||1df|1ia|o
+Haus Altena|ah|||Flugplatzstraße 25|26571||1ep|1xp|o
+Haus Angelika|h|||Mittelstraße 7|26571||1dj|1jn|o
+Haus Atlantis|mh|||Friesenstraße 8|26571||1di|1i0|o
+Haus Brunke|mh|||Friesenstraße 23|26571||1di|1im|o
+Haus Dünenrose|mh|||Wilhelmstraße 3|26571||1d9|1h4|o
+Haus Immergrün|h|||Dünenstraße 41|26571||1dc|1lv|o
+Haus Juister Riff|h|||Alter Deichweg 4|26571||1d3|1la|o
+Haus Mundt|h|||Damenpfad 1|26571||1db|1hc|o
+Haus Ostfriesland|h||||||1d7|1ic|o
+Haus Rehfeldt|h|||Hugo-Droste-Straße 7|26571||1dh|1k8|o
+Haus Seemannstreu|mh||||||1dk|1j1|o
+Hotel Freese|h|4||Wilhelmstraße 60-61|26571||1d7|1hf|o
+Hotel Friesenhof|h|||Strandstraße 21|26571||1df|1if|o
+Hotel Pabst|h|||Strandstraße 15-16|26571||1dq|1ij|o
+Hotel Pension Sander´s Höft|mh|||Damenpfad 5|26571||1dg|1ha|o
+Hotel-Pension Inselkern|h|||Friesenstraße 28|26571||1dg|1i5|o
+Jugendherberge Juist|ah|||Loogster Pad 20|26571||1cu|19c|o
+Kap Horn|mh|||Gräfin-Theda-Straße 20|26571||1dn|1hg|o
+Landhaus Daheim|h||||||1d9|1k0|o
+Loogkieker|mh|||Memmertstraße 6|26571||1cn|18k|o
+Peterhof Wattkieker|h|||Carl-Stegmann-Straße 17|26571||1d6|1hz|o
+Schwips|mh|||Loogster Pad 10|26571||1cu|1a1|o
+Uns koopmann|mh|||Memmertstraße|26571||1ct|18k|o
+Villa Charlotte|mh|||Wilhelmstraße 9|26571||1dc|1hn|o
+Villa Seestern|mh|||Friesenstraße 16,16a|26571||1dm|1in|o
+Wellnesshotel Achterdiek|h|||Wilhelmstraße 36|26571||1d7|1jr|o
+Heimathafen Juist|ch||5|Damenpfad 7|26571||1dk|1h9|mo
+Appartementhaus Heimburg|ap||3|Gräfin-Theda-Straße 2|26571||1dr|1i6|mo
+Apartment 208 in der Strandburg|ap||1|Strandstraße 4|26571||1di|1ib|mo
+Achterhus|ch||||||1dn|1hu|mo
+Apartmenthaus Strandburg Juist|ap|||Strandstraße 4|26571||1di|1ia|mo
+Appartement touristique (nom non renseigné)|ap|||Billstraße 21|26571||1cz|1f0|mo
+Atempause|ap|||Flugplatzstraße 4c|26571||1dc|1md|mo
+Bunte Kuh|ap|||Wilhelmstraße 62|26571||1d8|1h7|mo
+Chalet (nom non renseigné)|ch||||||1dw|1k7|mo
+De Diekster|ch||||||1co|19j|mo
+Dünenkate Juist|ap|||Dünenstraße 12|26571||1dl|1kp|mo
+Gerd's Höft|ap|||Billstraße 16a|26571||1d7|1fl|mo
+Graf|ap||||||1dg|1js|mo
+Haus Achtern Susewind|ap|||Hammerseestraße 41|26571||1d0|18j|mo
+Haus Bill 15 (Sturmschwalbe)|ap|||Billstraße 15|26571||1d2|1fq|mo
+Haus Elke|ap|||Enno-Arends-Straße 4|26571||1de|1kl|mo
+Haus Helene|ap||||||1dg|1k7|mo
+Haus Herzmuschel|ch||||||1cs|19y|mo
+Haus Iris|ap|||Haaks-Gat 4|26571||1ct|18e|mo
+Haus Likedeeler|ap|||Störtebekerstraße 4|26571||1cq|19x|mo
+Haus Meeresgruß|ap|||Hammerseestraße 29|26571||1d4|197|mo
+Haus Meeresrauschen|ap|||Mittelstraße 18|26571||1dc|1kg|mo
+Haus Seelust|ap|||Wilhelmstraße 31|26571||1d6|1km|mo
+Haus Sonnenheim|ap|||Billstraße 34|26571||1d2|1da|mo
+Haus Sylke - Haus Insa|ap||||||1dd|1jg|mo
+Haus Theda|ap|||Gräfin-Theda-Straße 24|26571||1di|1hg|mo
+Haus Toplücht|ap|||Haaks-Gat 6|26571||1ct|18d|mo
+Haus Treibgut|ch|||Billstraße 20|26571||1d0|1fa|mo
+Haus Walross|ap|||Billstraße 27a|26571||1cz|1dw|mo
+Haus am See|ap|||Hammerseestraße 44|26571||1cy|18d|mo
+Kiebitzeck|ap|||Störtebekerstraße 21|26571||1cj|18l|mo
+Kleines Haus|ap|||Dünenstraße 36|26571||1dc|1lf|mo
+Marinas Ferienwohnungen|ap|||Wilhelmstraße 41|26571||1d9|1j8|mo
+Meyenburg & Gerd's Höft|ap|||Billstraße 16|26571||1d2|1fm|mo
+Reethuus|ap|||Siedlung 27|26571||1d7|1bv|mo
+Sturmfried|ap|||Loogster Pad 31|26571||1ct|18p|mo
+Villa Kunterbunt|ap|||Dünenstraße 42a|26571||1d9|1m6|mo
+Villa Musica|ap|||Billstraße 32|26571||1d2|1dg|mo
+Winkelschiffchen I|ap|||Dünenstraße 40|26571||1dc|1lo|mo
+Winkelschiffchen II|ap|||Gartenstraße 21|26571||1d9|1lz|mo
+Winkelschiffchen III|ap|||Deichstraße 18|26571||1da|1lp|mo
+Winkelschiffchen IV|ap|||Dünenstraße 32|26571||1de|1lb|mo
+Winkelschiffchen V|ap|||Mittelstraße 4|26571||1dj|1jc|mo

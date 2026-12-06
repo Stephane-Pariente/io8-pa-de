@@ -1,0 +1,6 @@
+@de_zeilarn|48.1|12.7|de|Zeilarn
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Passelsberg 1|mh|||Passelsberg 1|84367||1h3|19z|o
+Ferienwohnung Obermaier|ap|||Schildthurner Str. 6|84367||vfe|bxr|m|1
+Ferienwohnung Obermaier|ap|||Schildthurner Str. 6|84367||vfe|bxr|m|1
+Heilmeier|ap||||84367||1j4|13b|mo

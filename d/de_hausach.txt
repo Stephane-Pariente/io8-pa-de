@@ -1,0 +1,7 @@
+@de_hausach|48.1|8.0|de|Hausach
+Landhaus Hechtsberg|h|||Hechtsberg 1|77756||1ei|12s|o
+Privatpension Vetterer|mh|||Osterbach 11|||1k8|1dw|o
+Zum Hirsch (d'Monika)|mh|||Einbacher Straße 45|77756||1ju|1ar|o
+Dewishof|ap||||||1jl|1ay|mo
+Wendelinus|ch||||||1kw|1h8|mo
+Wintermaxenhof|ap||||||1gh|1cr|mo

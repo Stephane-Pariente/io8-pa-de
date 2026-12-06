@@ -1,0 +1,29 @@
+@de_cottbus|51.6|14.2|de|Cottbus
+Pension Haus Brunschwig|mh||5|Lieberoser Straße 12|03046||19c|yo|o
+Ahorn-Hotel|h||||||14t|12m|o
+Alt Sandow|h|||Sandower Hauptstraße 15|03042||198|14f|o
+Altstadthotel "Am Theater"|h|||Bahnhofstraße 57|03046||17k|zh|o
+Best Western Plus Cottbus|h|||Heinrich-Zille-Straße 120|03042||17h|1az|o
+CBS Hotel Cottbus|h|||Hegelstraße 13|03050||xl|109|o
+City Hotel Cottbus|h|||Rudolf-Breitscheid-Straße 10|03046||179|100|o
+DJH Jugendherberge Cottbus|ah|||Klosterplatz 2-3|03046||190|110|o
+Gästehaus|mh|||Papitzer Straße 4|03046||1a2|xg|o
+Holiday Inn Cottbus|h|||Berliner Platz|||192|zy|o
+Hotel & Gasthof "Zum Postkutscher"|h|||Dresdener Straße 50|03050||11z|11p|o
+Hotel Dorotheenhof|h|||Waisenstraße 19|03046||177|w4|o
+Hotel Zur Sonne|h|||Taubenstraße 7|03046||172|10l|o
+Hotel am Seegraben|h|||Am Seegraben 8|03051||xi|v2|o
+Jahrmarkthof|h|||Friedensplatz 8|03051||uj|188|o
+Mühlenhof|mh||||||tq|1ay|o
+Nordstern|mh|3|||||1kj|sz|o
+Pension & Gasthaus Frenzel|mh||||||1hk|17d|o
+Pension Schulz|mh||||||17j|vy|o
+Radisson BLU Hotel|h|||Vetschauer Straße 12|03048||15f|yw|o
+SORAT Hotel|h|4|||||187|11b|o
+Waldhotel|h|||Drachhausener Straße 70|03044||1ej|xs|o
+Wohnheim Papitzer Straße 4/5|mh||||||1a4|xj|o
+Zur Meise|h|||Meisenweg 20|03044||1cv|wq|o
+Stuck Ferienwohnung|ap||5|Stadtpromenade 3|03046||17t|10w|mo
+Ferienwohnung Cottbus|ap||2|Eichenweg 13|03042||13u|1db|mo
+Ferienwohnung Mira|ap||||||19s|11s|mo
+Ferienwohnung Müller|ap|||Franz-Schubert-Straße 26|03050||ym|13j|mo

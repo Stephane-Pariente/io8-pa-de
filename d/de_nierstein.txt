@@ -1,0 +1,16 @@
+@de_nierstein|49.7|8.2|de|Nierstein
+Hotel Küferschenke|h||14|Abtsgasse 7|55283||1ct|12v|o
+Gästehaus Julianenhof|mh||10|Uttrichstraße 9|||1c5|11z|o
+Gästehaus Schwibinger|mh||6|Hinter Saal 1|55283||1d2|11o|o
+Gästehaus Kopp|mh||4|Oberdorfstraße 16|55283||1c4|11p|o
+Alter Vater Rhein|h||||||1c9|13f|o
+Best Western Wein- und Parkhotel|h|4||An der Kaiserlinde 1|55283||1bt|12m|o
+Rhein-Hotel Nierstein|h||||||1cd|13h|o
+Weingut Friedrichshof|mh||||||1bk|11q|o
+Appartement touristique (nom non renseigné)|ap|||In den Weingärten 18|55283||1cd|12l|mo
+Casa La Rosa|ap||||||1aq|z7|mo
+Ferienwohnung Stapf|ap||||||1ak|12r|mo
+Gästehaus Toskana|ap||||||1a0|103|mo
+Heinz Heerde|ap||||||1an|12j|mo
+Weingut Gehring|ap|||Ausserhalb 17|55283||17l|yi|mo
+Weingut Petershof|ap|||Backhausstraße 18|||18y|v8|mo

@@ -1,0 +1,65 @@
+@de_badenbaden|48.6|8.0|de|Baden-Baden
+Roomers|h||130|Lange Straße 100|76530||1ax|1s9|o
+Hotel am Sophienpark|h|4|73|Sophienstraße 14|76530||18r|1ux|o
+Heliopark Bad Hotel zum Hirsch|h|4|71|Hirschstraße 1|76530||19b|1ua|o
+Atlantic Parkhotel|h|4|53|Goetheplatz 3|76530||18f|1ug|o
+Hotel Rebenhof|h|4|37|Weinstraße 58|76534||w8|1di|o
+Huber's Hotel|h|3|27|Merkurstraße 9|76530||18a|1v1|o
+Hotel Beek|h||24|Gernsbacher Straße 44-46|||198|1vl|o
+Schwarzwaldhotel Sonne|h||20|Geroldsauer Straße 145|76534||yp|1wu|o
+La Société|h||13|Jagdhausstraße 5|76530||1bj|1q2|o
+Hotel Laterne|h||11|Gernsbacher Straße 10|76530||18y|1ut|o
+Nathalie Leser|mh||7|Büttenstraße 4|76530||191|1ul|o
+Aqua Aurelia Suitenhotel|h|||Vincentistraße 1|76530||198|1w0|o
+Athos|h|||Fremersbergstraße 23|76530||16o|1sx|o
+Baden-Baden West|mo|||Am Rasthof 4|76532||1lw|1e1|o
+Badischer Hof|h|||Lange Straße 47|76530||19w|1tn|o
+Batschari Suite Hotel|h|||Mozartstraße 8|76530||1b1|1sn|o
+Belle Epoque|h|5||Maria-Viktoria-Straße 2c|76530||17b|1v5|o
+Blume|h|||Mühlstraße 24|76532||1ma|1iz|o
+Blume|mh|||Balger Hauptstraße 68|76532||1ga|1qm|o
+Brenners Park Hotel & Spa|h|||Schillerstraße 6|76530||17d|1un|o
+Dependance Hotel am Sophienpark|h|||Rettigstraße 1a|||18k|1uy|o
+Gasthaus Auerhahn|h|||Geroldsauer Straße 160|76534||yy|1wq|o
+Gästehaus Geroldsauer Mühle|mh|||Geroldsauer Straße 54|76534||11h|1yn|o
+Haus Rebland|h|||Umweger Straße 133|76534||112|1dr|o
+Haus Reichert|h|||Sophienstraße 4|76530||18k|1uk|o
+Hirsch|h|||Karlsruher Straße 34|76532||1ld|1pv|o
+Holiday Inn Express|h|||Lange Straße 93|76530||1b0|1rv|o
+Hotel Altenberg|h|3||Schartenbergstraße 6|76534||y5|1dh|o
+Hotel Am Felsen|ap|||Geroldsauer Straße 43|76534||132|1zq|o
+Hotel Bischoff|h|3||Römerplatz 2|76530||198|1ve|o
+Hotel Etol|h|3||Merkurstraße 7|76530||18a|1uz|o
+Hotel Heiligenstein|h|4||Heiligensteinstraße 19a|76534||x4|1g4|o
+Hotel Löhr|h|3||Lichtentaler Straße 19|76530||187|1uw|o
+Hotel Merkur|h|3||Merkurstraße 8|76530||189|1v5|o
+Hotel Quellenhof|h|||Sophienstraße 27-29|76530||194|1vi|o
+Hotel Tanneck|h|||Werderstraße 14|76530||18g|1t9|o
+Hotel Traube|h|||Mauerbergstraße 107|76534||xr|1fz|o
+Hotel am Friedrichsbad|h|3||Gernsbacher Straße 31|76530||199|1vi|o
+Hotel am Markt|h|||Steinstraße 18|76530||196|1uz|o
+Hotel zum Goldenen Löwen|h|3||Gernsbacher Straße 9|76530||191|1uy|o
+Leonardo Royal Hotel Baden-Baden|h|4||Falkenstraße 2|76530||16a|1w5|o
+Linde|h|||Yburgstraße 79|76534||zi|1af|o
+Maison Messmer|h|5||Werderstraße 1|76530||18c|1tv|o
+Merkurwald|h|||Staufenweg 1|76530||1c6|24s|o
+Neuer Karlshof|h|||Ooser Bahnhofstraße 4|76532||1gv|1h5|o
+Pension Sommer-Halde|h||||||tu|19y|o
+Quisisana|h|||Bismarckstraße 21|76530||172|1sm|o
+Rebstock|h|||Schloßackerweg 3|76534||xp|1f9|o
+Romantikhotel Kleiner Prinz|h|5||Lichtentaler Straße 36|76530||17o|1v8|o
+Rose Boutique Hotel|h|||Adlerstraße 4|||184|1v9|o
+Römerhof|h|||Sophienstraße 25|76530||192|1ve|o
+Schweizer Hof|h|3||Lange Straße 75|76530||1aa|1st|o
+Sonata|h|||Lange Straße 92|76530||1an|1sm|o
+Steigenberger Icon Europäischer Hof|h|||Kaiserallee 2|76530||18x|1u4|o
+Suiten-Hotel Laterne|h|||Gernsbacher Straße 3|76530||190|1up|o
+Tribe Hotel|h|||Rotenbachtalstraße 1|76530||19d|1wg|o
+Waldcafé|h|||Merkuriusberg 1|76530||18u|20n|o
+Wein Bleibe|mh||||||1km|1ob|o
+Werner-Dietz-Jugendherberge Baden-Baden|ah|||Hardbergstraße 34|76532||1db|1ql|o
+Appartement Julija|ch|||Weinbergstraße 58|76530||183|1x6|mo
+Appartement touristique (nom non renseigné)|ap||||||181|1v2|mo
+Appartement touristique (nom non renseigné)|ap|||Voglergasse 12|76530||14l|1wi|mo
+Ferienwohnung Sonja Bauer|ap|||Sophienstraße 17|||190|1v8|mo
+Lilienmatt Apartments|ap|||Lilienmattstraße 18|||19v|1z4|mo

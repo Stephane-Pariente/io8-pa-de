@@ -1,0 +1,12 @@
+@de_gschwend|48.7|9.6|de|Gschwend
+Gasthof Steinäckerle|mh||||||213|1vs|o
+Gästehaus Grüner Pfad|mh||||||1fl|1nf|o
+Weedplärre|ah|||Hohentannenstraße 57|74417||1tv|1g9|o
+Ferienhaus Schwäbischer Wald|ch|||Am Hagberg 11|74417||1v1|tq|mo
+Ferienhaus Welzheimer Wald|ch|||Wolfsmühle 2|74417||1na|1f2|mo
+Ferienwohnung Geiger|ap|||25|74417||1yu|11v|mo
+Ferienwohnung Haus Hirschbach|ap|||9|74417||1sl|18v|mo
+Ferienwohnung Hess|ap|||Kirschenbeißerweg 12|74417||1rv|1j4|mo
+Ferienwohnung Seelach|ap|||Seelach 5|74417||1pb|z4|mo
+Ferienwohnung Stirm-Ott|ap|||Langäckerweg 9|74417||1rt|1hw|mo
+Hôtel (nom non renseigné)|h||||||213|1vt|mo

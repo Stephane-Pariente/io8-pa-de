@@ -1,0 +1,5 @@
+@de_klietz|52.5|11.9|de|Klietz
+Hotel Seeblick|h|||Genthiner Straße 9|39524||1ag|19g|o
+Reiterhof & Pension Kuhn|mh||||||17a|137|o
+Schullandheim Klietz|ah||||||19l|1ac|o
+OFFenes Gutshaus|ap|||Dorfstraße 85|39524||16p|139|mo

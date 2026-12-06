@@ -1,0 +1,29 @@
+@de_oberaudorf|47.5|11.9|de|Oberaudorf
+Sporthotel Wilder Kaiser|h|4|100|Naunspitzstraße 1|83080||151|25f|o
+Alpenhof Landhotel|h||||||19i|22x|o
+Bauernpension Hocheck|mh|||Hocheck 4|||14z|1ya|o
+Bernhard's Restaurant & Hotel|h||||||14y|241|o
+Drachenreich|h||||||1bu|1fg|o
+Drachenresidenz|h||||||1bq|1f8|o
+Ferienwohnanlage Brünnstein|mh|||Sudelfeldstraße 4|83080||17j|239|o
+Gasthof Bichlersee|mh|||2|83080||1bu|1rd|o
+Gästehaus Böhm|mh||||||1ac|22l|o
+Gästehaus Maier|mh||||||143|25f|o
+Hotel Keindl|h|3|||||1ai|22p|o
+Lambacher|h|||Rosenheimer Straße 4|83080||153|23o|o
+Lavendel|mh|||Bad-Trißl-Straße 61|83080||17a|1zv|o
+Pension Vergißmeinnicht|mh|||Sudelfeldstraße 5|83080||17d|238|o
+Pension Wagnerhof|mh|||Carl-Hagen-Straße 1|83080||153|238|o
+Adventure Bavaria House|ap||||||145|25e|mo
+Appartement touristique (nom non renseigné)|ap||||||151|1xe|mo
+Ferienwohnanlage Oberaudorf|ap||||||16u|20l|mo
+Ferienwohnung Eis|ap||||||179|1zp|mo
+Ferienwohnungen Osterauer|ap||||||17d|1zl|mo
+Forsthaus Kiendl|ch|||Schützenstraße 4|83080||14t|22o|mo
+Grandlkaser|ch||||||11i|1g5|mo
+Gästehaus Kammerloher|ap||||||196|218|mo
+Haus Bergschlößl|ap|||Laurentiusstraße 13|83080||15m|212|mo
+Haus am Auerbach|ap||||||18i|221|mo
+Hôtel (nom non renseigné)|h||||||17t|1rq|mo
+Rosengasse|ap|||Rosengasse 1|83080||18b|16v|mo
+gut-feeling|ch|||Rosenweg 10|83080||18m|25g|mo

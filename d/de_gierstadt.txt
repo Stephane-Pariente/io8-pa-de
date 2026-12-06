@@ -1,0 +1,6 @@
+@de_gierstadt|50.9|10.7|de|Gierstädt
+Fahner Mühle|h|||Mühlenstraße 64|99100||12t|16u|o
+Zum Alten Hauptmann|mh||||||17d|za|o
+Zur Festwiese|mo||||||12z|yp|o
+Feriendorf Kleinfahner|ch|||Hinter den Gärten 3|99100||12o|14b|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kleine Gasse 1|99100||13s|z9|mo

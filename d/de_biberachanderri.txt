@@ -1,0 +1,9 @@
+@de_biberachanderri|47.9|9.6|de|Biberach an der Riß
+Aiden by Best Western Biberach|h|||Bahnhofstraße 19|88400||1jv|1h9|o
+Gästehaus Adler|h|2||Rißegger Straße 106|88400||1bu|1kg|o
+Gästehaus Jakobus|ah|||Karpfengasse 19|||1io|1g7|o
+Hotel Erlenhof|h||||||1gh|1io|o
+Jugendherberge Biberach|ah|||Heusteige 40|88400||1i1|1kv|o
+Kachelofen|mh|||Karpfengasse 21|||1io|1g5|o
+Kapuzinerhof|h|||Kapuzinerstraße 17|88400||1i9|1f2|o
+Landhotel Zur Pfanne|h|||Auwiesenstraße 24|88400||19h|1fg|o

@@ -1,0 +1,4 @@
+@de_tellerhauser|50.3|12.7|de|Tellerhäuser
+Ferienhaus Scheiter|mh|||Am Grenzhang 5|08359||11f|1gx|o
+Ferienwohnung Schmidt|mh|||Am Einsberg 3b|08359||11t|1hz|o
+Ferienwohnung „Ullrich“|mh|||Am Einsberg 3c|08359||11u|1i3|o

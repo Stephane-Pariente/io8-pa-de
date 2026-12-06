@@ -1,0 +1,10 @@
+@de_westerstede|53.1|7.8|de|Westerstede
+Hotel Bohlje GbR|h||15|Alte Straße 8|26655||18u|w7|o
+Ammerländer Hof|h|||Lange Straße 24|26655||17q|y8|o
+Das Schokoladenhotel (Hotel Voss)|h|||Bahnhofstraße 17|26655||17m|zq|o
+Elvirs Waldhotel|h|||Burgstraße 15|26655||1bg|13f|o
+Hotel Busch|h|||Lange Straße 2|26655||17p|z9|o
+Hotel Zur Linde|h|||Wilhelm-Geiler-Straße 1|26655||16r|zk|o
+Hotel-Restaurant "Altes Stadthaus"|h|||Albert-Post-Platz 21|26655||17w|zj|o
+Sonnenhof Landhotel|h|||Langebrügger Straße 57|26655||188|15p|o
+Studio-Apartment "Charlotte"|ap||||||19f|10m|mo

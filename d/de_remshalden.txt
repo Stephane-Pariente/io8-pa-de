@@ -1,0 +1,5 @@
+@de_remshalden|48.7|9.3|de|Remshalden
+Gasthaus Krone|h||||||ui|13o|o
+Hirsch Appartments|h||||||vl|wp|o
+Lamm|h|||Winterbacher Straße 3|73630||ug|17o|o
+Landgasthof Hirsch|mh|||Reinhold-Maier-Straße 12|73630||wa|xe|o

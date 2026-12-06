@@ -1,0 +1,4 @@
+@de_krugsdorf|53.4|13.9|de|Krugsdorf
+Schloss Krugsdorf|h||46|Zerrenthiner Straße 2-3|17309||yc|1fp|o
+Pension Annenhof|mh|||Kirchstraße 23|17309||15f|143|o
+Pension Landstübchen|mh|||Kirchstraße 15|17309||158|14j|o

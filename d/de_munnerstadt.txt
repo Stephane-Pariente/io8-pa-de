@@ -1,0 +1,11 @@
+@de_munnerstadt|50.1|10.0|de|Münnerstadt
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Tillmann|h||||||161|1ii|o
+Hotel Tilman - Café-Restaurant|h|||Riemenschneiderstraße 42|97702|||||1
+Kloster Gasthof|h||||97702||1cr|27s|o
+Pension Hubertushof|pe|||Friedhofstraße 5|97702|||||1
+Ferienwohnung bei Schreiner|ap||||||184|1mk|mo
+Ferienwohnung bei Wohlfromm|ap|||Schindbergstraße 21|97702||147|1ge|mo
+Jugendzeltplatz An der Zent|cp|||An der Zent|97702||17j|1m0|m|1
+Wohnmobilstellplatz Oberes Tor|x|||Dr.-Engelhardt-Weg|97702||||m|1
+Wohnmobilstellplatz an der Laache "P1"|x|||An der Laache|97702||||m|1

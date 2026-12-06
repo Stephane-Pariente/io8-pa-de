@@ -1,0 +1,14 @@
+@de_allensbach|47.6|8.9|de|Allensbach
+Haus Rose|mh||10|Konstanzer Straße 23|78476||vq|1bn|o
+Barbara|mh|||Zum Vogelherd 6|78476||19i|1cf|o
+Bodanrück|mh|||Dorfplatz 6|78476||19e|1cn|o
+Gästehaus Monika|mh|||Oberdorfstraße 4|78476||19h|1cq|o
+Heuhotel Müller|h|||Markelfinger Straße 12|78476||11o|1ba|o
+Hotel St. Elisabeth|h|||Konradistraße 1|78476||ul|1jn|o
+Hotel am See|h|||Gallus-Zembroth-Straße 19a|78476||ve|1dc|o
+Landgasthaus Mindelsee|mh||||||13l|141|o
+Monika|mh||||||19h|1cq|o
+Schloss Freudental|h|||Schloßstraße 1|78476||152|1dn|o
+Bauwagen|ap||1|1|78476||16v|17p|mo
+Ferienwohnung Müller|ap|||Markelfinger Straße 12|78476||11l|1b7|mo
+Ferienwohnungen|ap|||1|78476||16s|17m|mo

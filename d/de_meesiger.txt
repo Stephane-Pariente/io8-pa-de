@@ -1,0 +1,5 @@
+@de_meesiger|53.7|12.7|de|Meesiger
+Hotel Gravelotte|h||40|2|17111||yz|1n6|o
+Hof Peeneland|mh|||143|17111||zw|1rm|o
+Radlerherberge|mh|||Langenfill 142|17111||xq|1t0|o
+Der Fuchsbau|ap|||127a|||te|1j5|mo

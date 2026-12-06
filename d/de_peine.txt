@@ -1,0 +1,10 @@
+@de_peine|52.1|10.0|de|Peine
+Am Steinkamp Apartmenthaus|h|||August-Bebel-Straße 7|31224||1sb|21h|o
+Best Western Hotel Peine Salzgitter|h|||Ammerweg 1|31228||1ue|1ty|o
+Gasthaus Zum Sundern|mh|||Sundern 1|31228||1v4|1oc|o
+Gutspension Hofschwicheldt|mh|||Hofschwicheldt 1|31226||1gl|13r|o
+Hof Behrens - Gästezimmer|mh||||||1iq|22s|o
+Hotel & Restaurant Schönau|h|||Peiner Straße 17|31228||1w7|1v6|o
+Hotel Bürgerschänke|h|||Schwarzer Weg 60|31224||1rm|1tc|o
+Hotel Restaurant Schützenhaus|h|||Kantstraße 1a|31224||1pc|1sq|o
+Hotel Stadt Peine|h|||Schwarzer Weg 70-74|31224||1rz|1ti|o

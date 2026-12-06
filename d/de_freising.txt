@@ -1,0 +1,23 @@
+@de_freising|48.2|11.5|de|Freising
+Hilton Munich Airport|h|5|551|Terminalstraße Mitte 20|85356||178|287|o
+Munich Airport Hotel|h||250|Alois-Steinecker-Straße 20|85354||1ko|1vi|o
+Isarhotel|h||50||||1ip|1z6|o
+Am Klostergarten|h|||Alte Poststraße 97|85356||1lj|1zg|o
+Bob W.|h|||Mainburger Straße 36|85356||1ln|1wk|o
+Der Heurige|h|||Landshuter Straße 66|85356||1l1|1zl|o
+Gasthof Lerner|h|||Vöttinger Straße 60|85354||1ih|1ov|o
+Gasthof Schredl|mh|||Acheringer Hauptstraße 34|85354||13s|1m0|o
+Grüner Hof|h|||Erdinger Straße 42|85356||1i1|1zt|o
+Gästehaus Buchner|h|||Jägersteig 3|85354||13e|1m4|o
+Gästehaus Mayerhofer|h|||Ortsstraße 8|85354||1j4|1ho|o
+Gästehaus Villa Florian|mh|||Seilerbrücklstraße 52|85354||1h0|1v3|o
+Hotel Bayerischer Hof|h|||Untere Hauptstraße 3|85354||1jy|1vy|o
+Hotel Corbin|h|||Wippenhauser Straße 7|85354||1jg|1u1|o
+Kleines Gästehaus|mh|||Seilerbrücklstraße 38a|85354||1h9|1us|o
+Mercure Hotel München Freising Airport|h|||Dr.-von-Daller-Straße 1-3|85356||1jm|1xm|o
+Monteurhaus|mh|||Seilerbrücklstraße 40|85354||1ha|1uv|o
+Mühle Attaching|h|||Zur Mühle 9|85356||1bl|240|o
+Novotel München Airport|h|3||Nordallee 29|85356||16z|1zy|o
+Pension Pflügler|h|||Weihenstephaner Steig 1|85354||1ie|1p3|o
+VIP Wing|h||||||15e|274|o
+We Jo|h||||||1g7|20k|o

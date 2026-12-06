@@ -1,0 +1,6 @@
+@de_neustadtadwaldnaab|0|0|de|Neustadt a.d. Waldnaab
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Wohnanlage Eichenblick|h|||Bildstraße 8|92660|||||1
+Andy & Ida's Ferienwohnung|ap|||Judengraben 11|92660||||m|1
+Ferienhaus Waldnaab|ap|||Mühlbergweg 5|92660||||m|1
+Ferienwohnungen direkt an der Waldnaab|ap|||Naabstraße 15a|92660||||m|1

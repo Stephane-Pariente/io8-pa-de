@@ -1,0 +1,6 @@
+@de_forchtenberg|49.1|9.3|de|Forchtenberg
+Alte Schmiede|h|||Jagsthäuser Straße 8|74670||1ea|1d1|o
+Bei Oma Marie|mh||||||1gk|20u|o
+Die Krone am Fluss|h|||Untere Straße 2|74670||1e0|1d6|o
+Naturfreundehaus Schießhof mit Ferienhäusle Sonnenecke|ah|||8|74639||1c2|1fl|o
+Komm dem Leben auf die Spur|ap|||Hohensall 4|74670||16c|20c|mo

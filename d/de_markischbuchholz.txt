@@ -1,0 +1,7 @@
+@de_markischbuchholz|51.9|13.6|de|Märkisch Buchholz
+Apartmenthaus „Liubas Insel“|mh|||Dorfstraße 33|15748||1dc|1lm|o
+Deutsches Jugendherbergswerk|ah|||Dorfstraße 20|15748||1de|1lt|o
+Garni Landhotel|h||||||1n8|1aj|o
+Jugendherberge Köthener See|ah|||Dorfstraße 19|15748||1de|1lr|o
+Speisesäle|ah||||||1dh|1lu|o
+showers|ah||||||1dd|1lv|o

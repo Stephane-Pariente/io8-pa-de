@@ -1,0 +1,20 @@
+@de_barnau|49.6|12.2|de|Bärnau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension Schwarzer Adler|mh||16||||1f2|ui|o
+Familie Schwanitz|mh||||||16d|18a|o
+Gästehaus Gleissner|mh|||Alte Dorfstraße 17|95671||1jn|1fc|o
+Hotel "Zur Post"|h|||Marktplatz 8|95671||1mr|1s4|o
+Jugendgästehaus Altglashütte|ah|||Altglashütte 40|95671||1b7|1fu|o
+Pension zur Post|mh||||||1ey|u1|o
+Birkholmhof|ap|||Iglersreuth 12|95671||||m|1
+Chalet (nom non renseigné)|ch||||||1br|1g9|mo
+Ferien - Knierer|ap|||Wiesenstraße 21|95671||||m|1
+Ferienhaus & Ferienwohnung Oberpfalz|ap|||Tachauer Straße 49|95671||||m|1
+Ferienhaus Oberpfalz|ch|||Wiesenstraße 3|95671||1m8|1t9|mo
+Ferienwohnung Brigitte Frank|ap|||Hauptstraße 21|95671||||m|1
+Ferienwohnung Oberpfalz|ap|||Tachauer Straße 49|95671||1m9|1ur|mo
+Ferienwohnung Ullrich|ap|||Parkstraße 4|95671||||m|1
+Ferienwohnungen - Birkholmhof Urlaub & Natur|ap|||Iglersreuth 12|95671||1o4|1gy|mo
+Geschichtspark Bärnau-Tachov|cp|||Naaber Straße 5 b|95671||||m|1
+Gästehaus Gleißner|ap|||Alte Dorfstraße 17|95671||||m|1
+Urtl|ch|||Urtlweg 26|95671||1ie|1h2|mo

@@ -1,0 +1,8 @@
+@de_bockenem|51.9|10.0|de|Bockenem
+Appartementhaus Bockenem|h|||Masurenstraße 3|31167||sm|116|o
+Brauergildehaus Bockenem - Hotel/Restaurant|h|||Königstraße 9|31167||u0|zk|o
+Gadenstedt|mh|||In den Reesen 13|31167||u6|11k|o
+Hotel Kniep|h|||Steintorstraße 1|31167||uf|109|o
+Ferienwohnung am Salderhof|ap|||Schlangenweg 7|31167||ts|100|mo
+Gästehaus Bockenem|ap|||Ahornweg 18|31167||u8|12v|mo
+Messner|ap|||2|31167||v2|w7|mo

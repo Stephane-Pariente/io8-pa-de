@@ -1,0 +1,4 @@
+@de_welt|54.2|8.6|de|Welt
+Landhaus Wiesengrund|mh|||Dorfstraße 5|25836||sh|1hn|o
+Marienhöh|mh||||||rw|1k7|o
+Möllner Hof|h||||||sg|1i0|o

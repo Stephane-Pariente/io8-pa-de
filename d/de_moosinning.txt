@@ -1,0 +1,8 @@
+@de_moosinning|48.1|11.6|de|Moosinning
+Gästehaus Moosinning|mh||7|Am Bleichbach 27|85452||1f6|1vj|o
+Gästehaus Stephan|mh||3|Am Bleichbach 13|85452||1ej|1vf|o
+Daimerwirt|h|||Erdinger Straße 40|85452||1d6|1wa|o
+Jagdschlößl|h|||Münchner Straße 56|85452||1d0|1cn|o
+Pension Faltermaier|mh|||Münchner Straße 7|85452||1d1|1gs|o
+Pension Frank|h|||Sonnenstraße 7|85452||1cj|1vl|o
+Maison d'hôtes (nom non renseigné)|mh||||||1cs|1uk|mo

@@ -1,0 +1,19 @@
+@de_warendorf|51.8|7.7|de|Warendorf
+Pension Glück|h||2|Lange Kesselstraße 15|48231||164|27v|o
+Gästehaus DEULA|h|||Dr.-Rau-Allee 71|48231||1bt|29i|o
+Gästehaus Niemerg|mh|||Dechaneistraße 14|48231||y4|22n|o
+Hotel Biedendieck|h|||Dorfstraße 35|48231||1ja|1vw|o
+Hotel Johann|h|3||Emsstraße 15|48231||16m|28r|o
+Hotel Restaurant Emshof|h|||Sassenberger Straße 39|48231||17a|2bt|o
+Hotel Sofia|h||||||16t|275|o
+Hotel Villa Sophia|h|||Dreibrückenstraße 66-68|48231||18o|29t|o
+Im Engel|h|||Brünebrede 33-37|48231||15s|28z|o
+Landhaus Schulze-Osthoff|h|||Einener Dorfbauerschaft 14|48231||1dx|1in|o
+Markthotel|h||||||16a|28m|o
+Pension Geva|mh|||Telgenstraße 15|48231||1js|1wb|o
+Zum Kühlen Grunde|h|||Beverstrang 40|48231||1r4|223|o
+Casa Blanca|ap|||Einener Dorfbauerschaft 30|48231||1dv|1kr|mo
+Ferienwohnung Kinne|ch|||Drenbrüggenstraße 38|48231||19l|1ka|mo
+Landhaus am Esch|ap|||Ostmilte 6|48231||1kk|1vv|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16m|1yc|mo
+Wienströer|ch|||Im Esch 1|48231||1ce|1gm|mo

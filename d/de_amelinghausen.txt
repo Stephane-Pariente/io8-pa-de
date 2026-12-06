@@ -1,0 +1,5 @@
+@de_amelinghausen|53.0|10.1|de|Amelinghausen
+Glockenhof|h|||Soltauer Straße 2-6|21385||yr|uu|o
+Hotel Schenck's Gasthaus|h|||Lüneburger Straße 48|21385||yz|vm|o
+Landgasthaus Fehlhaber|h|||Lüneburger Straße 38|21385||za|w0|o
+Thieshof|h|||Lüneburger Straße 18|21385||10m|wq|o

@@ -1,0 +1,3 @@
+@de_mohrendorf|49.5|10.9|de|Möhrendorf
+Hotel Schuh|h|||Dorfstraße 6|91096||15z|tx|o
+Hotel Schützenhof|h|||Hauptstraße 26|91096||12t|ru|o

@@ -1,0 +1,11 @@
+@de_saal|54.2|12.4|de|Saal
+Gutshof Tick|h|||Alte Hauptstraße 1|18317||xj|16w|o
+Kranich Hotel|h||||||ry|14w|o
+Appartement touristique (nom non renseigné)|ap||||||11c|108|mo
+Appartement touristique (nom non renseigné)|ap||||||138|15k|mo
+Chalet (nom non renseigné)|ch|||Waldstraße 79|||13l|14o|mo
+Ferienhaus Boddenschatz|ch|||Boddenweg 8|18317||10s|y5|mo
+Ferienhäuser Boddenperlen|ch|||Wiesenweg 9|18317||131|135|mo
+Mehlschwalbe|ap||||||10q|yx|mo
+Pferdehof Kranichweide|ap|||Alte Hauptstraße 2|18317||xj|16f|mo
+Seeschwalbe|ap||||||10q|yx|mo

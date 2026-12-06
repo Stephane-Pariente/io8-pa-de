@@ -1,0 +1,10 @@
+@de_badsegeberg|53.7|10.2|de|Bad Segeberg
+Central Gasthof|h|||Kirchstraße 32|23795||1to|ua|o
+Gutschmecker|h||||||1v3|ts|o
+Hotel Iris|h||||||1to|vk|o
+Hotel Residence|h|3||Krankenhausstraße 4|23795||1ur|tu|o
+Karl-May Jugendherberge Bad Segeberg|ah|||Kastanienweg 1|23795||1uf|vz|o
+Vitalia Seehotel|h|||Am Kurpark 3|23795||1vi|us|o
+Zimmer|mh||||||1ip|195|o
+Kleine Auszeit|ap|||Bornwischen 67|23795||1sv|102|mo
+Lieblingsplatz|ap|||Bornwischen 67|23795||1sw|104|mo

@@ -1,0 +1,9 @@
+@de_irsee|47.7|10.3|de|Irsee
+Adlerstadl|h||3||||1wh|2a5|o
+Gasthof Engel|h||||||1c4|2cc|o
+Grüner Baum|h||||||1b9|2c4|o
+Gärtner|mh||||||1mx|22a|o
+Irseer Klosterbräu|h|||Klosterring 1|87660||1m2|24g|o
+Ferienhof Fröhlich|ch||||||1ci|1rx|mo
+Kleines Schlösschen|ap||||||1o1|2h6|mo
+Landhaus Krumm|ap||||||1qk|1bj|mo

@@ -1,0 +1,10 @@
+@de_badbocklet|50.1|9.9|de|Bad Bocklet
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof zur Krone|h||||||17c|18k|o
+Haus Erna|mh|||Amselweg 4|97708||1bc|1d6|o
+Kunzmann's Hotel|h|4||An der Promenade 6|97708||19p|1e1|o
+Kurhaus Hotel Bad Bocklet|h|||Kurhausstraße 2|97708||1a2|1dd|o
+Pension Höchemer|h||||||1b8|1cu|o
+Saaletal Pension & Ferienwohnungen|h|||Aschacher Straße 6-8|97708||1ac|1cn|o
+Ferienhaus Kiesel|ap|||Quellenweg 35|97708||17x|16c|mo
+Reisemobilstellplatz Bad Bocklet|x|||Aschacher Straße 10|97708||||m|1

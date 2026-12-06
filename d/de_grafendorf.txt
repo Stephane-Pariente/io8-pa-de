@@ -1,0 +1,3 @@
+@de_grafendorf|50.0|9.6|de|Gräfendorf
+Baumhaushotel Seemühle|h|||Seemühle 1|97782||105|14q|o
+Ferienanlage Saaleblick|mh|||Eidenbacher Weg 24|97782||z5|13y|o

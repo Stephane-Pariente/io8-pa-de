@@ -1,0 +1,14 @@
+@de_lehrte|52.2|9.8|de|Lehrte
+Hotel Garni Montana Lehrte|h||49|Raiffeisenstraße 18|31275||18q|w8|o
+Alte Post|h|||Poststraße 8|31275||1d3|1cq|o
+Fricke|h|||John-F.-Kennedy-Straße 32|31275||1av|2kz|o
+Hotel Fricke|h|||Niedersachsenstraße 8|31275||18o|2gm|o
+Hotel Kaiserhof|h|||Hannoversche Straße 29|31275||18s|v1|o
+Landgasthaus Scheuers Hof|h|||Lehrter Straße 4|31275||1i6|1zy|o
+Landhotel Behre|h|||Zum Großen Freien 3|31275||19l|uj|o
+Median Fünf|h|||Im Tiefenbruch 7|31275||1g2|1aw|o
+Median Hotel|h|||Zum Blauen See 3a|31275||1g3|1b3|o
+Median Lehrte|h|||Zum Blauen See 3|31275||1g8|1b5|o
+Naturfreundehaus Grafhorn|ah|||Zum Grafhorn 30|31275||1m8|273|o
+Tiny Hotel - Kleine Welt|ap|||Am Waldsee|31275||15u|2i8|o
+Hôtel (nom non renseigné)|h|||Zum Großen Freien 2|31275||19l|uo|mo

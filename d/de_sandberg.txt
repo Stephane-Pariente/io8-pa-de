@@ -1,0 +1,5 @@
+@de_sandberg|50.2|9.8|de|Sandberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension Böhnlein|mh|||Lindenstraße 5|97657||10g|1bx|o
+Ferienhaus Villa Thea in der Rhön|ap|||Kirchenstraße 2|97657||||m|1
+Gasthof Feldberg|ap|||Neustädter Straße 7|97657||14m|1mw|mo

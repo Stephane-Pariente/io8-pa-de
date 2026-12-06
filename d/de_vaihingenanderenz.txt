@@ -1,0 +1,11 @@
+@de_vaihingenanderenz|48.8|8.8|de|Vaihingen an der Enz
+Blockhaus Vaihingen|mh||||||16y|18a|o
+Gästehaus Kaltenstein|mh|||Breslauer Straße 10|71665||12k|175|o
+Gästehaus Mettertal|mo||||||182|1l0|o
+Gästehaus Paradies|mh|||Blumenweg 6|71665||1cl|1fl|o
+Hotel Pension Krone|h|||Stuttgarter Straße 4|71665||10l|17r|o
+Kachelofa|h|||Katharinenstraße 4|71665||1he|12u|o
+Lamm|h|3||Klosterbergstraße 45|71665||1dp|1gc|o
+Motel 21|mo||||||18e|1nw|o
+Ratsstuben am Markt|h|||Marktplatz 16|71665||10n|17k|o
+Landpension Wachtkopf|ap|||Langenbergstraße 20|71665||1ht|145|mo

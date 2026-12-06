@@ -1,0 +1,7 @@
+@de_weisenheimamberg|49.4|8.0|de|Weisenheim am Berg
+Gästehaus Liselotte|h||||||y8|15k|o
+Rothfuss-Hotel|h|||Hauptstraße 82|67273||vk|168|o
+Speeter|h|||Leistadter Straße 11|67273||v5|16x|o
+FeWo "Zum Pfalzwanderer"|ap||1|Im Langental 10|67273||uy|14p|mo
+Christmann's Cottage|ap||||||v4|14w|mo
+Ferienwohnung Haus Anna|ap||||||uk|14l|mo

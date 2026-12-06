@@ -1,0 +1,5 @@
+@de_ottenstein|51.8|9.2|de|Ottenstein
+Sievershagener Mühle|mh|||2|31868||1ay|1rm|o
+Chalet (nom non renseigné)|ch||||||1b4|1re|mo
+Timmermanns Hof|ap|||Kreuzweg 13|||1ap|16u|mo
+Weserberglandalm|ch||||||14w|1k9|mo

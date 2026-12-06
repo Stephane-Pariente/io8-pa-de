@@ -1,0 +1,4 @@
+@de_marktbergel|49.3|10.2|de|Marktbergel
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Landhotel Rotes Ross - Marktbergel|h|||Würzburger Str. 1|91613|||||1
+Rotes Ross|h|||Würzburger Straße 1|91613||13c|19j|o

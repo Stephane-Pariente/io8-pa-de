@@ -1,0 +1,6 @@
+@de_schafflund|54.6|9.0|de|Schafflund
+Hof Noerreheede|mh|||Ortsstraße 13|||13m|1dh|o
+Hotel Utspann|h|||Hauptstraße 47|24980||18a|1dw|o
+Storchennest|mh|||Hauptstraße 26|24980||18d|1fe|o
+Ferienwohnung Starke Brise|ap|||Almoweg 3|24980||1cj|14j|mo
+Hof Norden|ch||||||1ff|zh|mo

@@ -1,0 +1,48 @@
+@de_muldestausee|51.5|12.2|de|Muldestausee
+Hotel Gröbern "Am See"|h||28||||1h5|1x8|o
+Hotel "Landgaststätte Schlaitz"|h||18|Freiheitstraße 59|06774||186|1r8|o
+"Haus Einkehr" - Pension und Seelsorgeheim|mh|||Bitterfelder Landstraße 20|06774||z7|2qs|o
+Hotel Schiffmühle|h|||Schiffmühlenweg 21 A|06774||wv|1mb|o
+Hotel und Restaurant "Am Stern"|h|||Alte Hauptstraße 28|06774||17e|1wf|o
+Pension am Steinberg|mh||||||19j|136|o
+Schachtbaude|mh|||Schachtbaude 1|06774||13v|1r7|o
+See-Hotel Gröbern|h|||Alte Chausseestraße 1|||1i5|1x9|o
+Zimmervermietung Richter|mh|||Freiheitstraße 41|06774||18q|1sz|o
+301|ch||||||1id|1wz|mo
+302|ch||||||1ic|1x0|mo
+303|ch||||||1ic|1x5|mo
+304|ch||||||1ie|1x8|mo
+305|ch||||||1ic|1xa|mo
+306|ch||||||1ib|1xh|mo
+307|ch||||||1ic|1xk|mo
+308|ch||||||1ib|1xo|mo
+309|ch||||||1i6|1xn|mo
+310|ch||||||1i9|1xs|mo
+312|ch||||||1ib|1xr|mo
+313|ch||||||1ia|1xz|mo
+314|ch||||||1ib|1xw|mo
+315|ch||||||1i8|1y0|mo
+316|ch||||||1i7|1y4|mo
+317|ch||||||1i9|1y4|mo
+318|ch||||||1ib|1y2|mo
+319|ch||||||1i7|1yb|mo
+320|ch||||||1ib|1y9|mo
+321|ch||||||1i8|1yf|mo
+322|ch||||||1ia|1yc|mo
+323|ch||||||1ib|1ye|mo
+324|ch||||||1i8|1yj|mo
+325|ch||||||1i9|1yh|mo
+326|ch||||||1i9|1yn|mo
+327|ch||||||1ib|1yo|mo
+328|ch||||||1ib|1yl|mo
+329|ch||||||1i2|1y7|mo
+330|ch||||||1i4|1y5|mo
+331|ch||||||1i2|1y2|mo
+332|ch||||||1i4|1y1|mo
+333|ch||||||1i4|1xy|mo
+334|ch||||||1i3|1xv|mo
+335|ch||||||1i2|1xr|mo
+Ferienhaus Bernsteinsee|ch|||Zum Fichtenberg 23|06774||14u|1bi|mo
+Ferienwohnung "Zwei Eichen"|ap|||Dübener Landstraße 24|06774||ym|2re|mo
+Ferienwohnung Familie Tschirner|ap|||Windmühlenweg 12a|06774||15c|1b0|mo
+Signature Lodge|ch||||||1i5|1yq|mo

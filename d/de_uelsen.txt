@@ -1,0 +1,6 @@
+@de_uelsen|52.3|6.7|de|Uelsen
+Hotel am Waldbad|h|3|||||1ga|1f5|o
+Uelsen|h|||Feldkamp 5|49843||1ip|1a4|o
+Waldjugendherberge Uelsen|ah|||Linnenbachweg 12|49843||1fh|1b4|o
+Feriengebiet am Waldbad|ch||||||1g0|1dr|mo
+Ferienpark Grafschaft Bentheim|ch||||||1eu|19i|mo

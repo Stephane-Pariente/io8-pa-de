@@ -1,0 +1,15 @@
+@de_bocholt|51.7|6.4|de|Bocholt
+The Brick Hotel|h||75|Herdingstraße 1a|46395||11i|1pr|o
+Hotel Steakhaus Albanica an der Mühle|h|3|10|Alfred-Flender-Straße 318|46395||vv|1e3|o
+3|h|||Kolpingstraße 3|46399||12v|1n2|o
+Am Erzengel|h|||Münsterstraße 250|46397||124|1wn|o
+City Hotel Bocholt|h|||Rebenstraße 88|46399||12p|1mi|o
+Hotel Kamperschroer|h||||||114|1kq|o
+Hotel Residenz|h|||Kaiser-Wilhelm-Straße 32|46395||10p|1np|o
+Hotel Schwung|h|||Hemdener Weg 61|46399||154|1n7|o
+Motel B|mo|||Friesenstraße 13|46395||10t|1nm|o
+Slütter|mh||||||17k|1kf|o
+Wissing Flinzenberg|h||||||1fn|20r|o
+Zigeunerbaron|h|||Bahnhofstraße 17|46395||111|1oj|o
+Chalet (nom non renseigné)|ch|||Kotts Stegge 6|46397||1i0|25k|mo
+Hof Moddenborg|ch|||Moddenborgstraße 94|46399||18a|1ji|mo

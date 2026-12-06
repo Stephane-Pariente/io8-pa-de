@@ -1,0 +1,27 @@
+@de_nordhorn|52.3|6.9|de|Nordhorn
+Bonke|h|||Stadtring 58|48527||12b|19f|o
+Hotel am Stadtring|h|||Stadtring 33|48527||121|190|o
+In-Side Hotel|h|||Bernhard-Niehues-Straße 12|48529||10j|1ap|o
+Konnex Inn|h|||Stadtring 3-5|48527||10k|197|o
+Move Inn|ah||||||yj|1e8|o
+Nordhorner Hof|h|||Hohenkörbener Weg 9|48527||132|1aj|o
+Rammelkamp|h|||Lingener Straße 306|48531||195|1qg|o
+Riverside Hotel|h||||||11l|1eg|o
+Urlaub im Zoo|mh|||Am Tierpark 2|48531||zs|1g1|o
+VechteJohann|ap||4|Neuenhauser Straße 5|48529||12c|1b5|mo
+Auf Wolke 7|ch|||Seepark 7|48529||zf|1di|mo
+Chalet (nom non renseigné)|ch|||Seepark 34|48529||zf|1dq|mo
+Chalet (nom non renseigné)|ch|||Seepark 25|48529||zg|1ef|mo
+Chalet (nom non renseigné)|ch|||Moorbirkenweg 18|48531||18a|1zq|mo
+Chalet (nom non renseigné)|ch||||||z4|1dd|mo
+Chalet (nom non renseigné)|ch||||||z2|1ef|mo
+Ferienhaus Ankerplatz|ch|||Seepark 67|48529||zb|1do|mo
+Ferienhaus Vechteperle|ch|||Seepark 48|48529||ze|1ek|mo
+Ferienwohnung Grafschaft|ap|||Ootmarsumer Weg 226|48527||yv|zm|mo
+Haven Huus|ch|||Hagenstraße 32|48529||11y|1bn|mo
+Heimat|ch||||||za|1dq|mo
+Mooie Tied|ch|||Seepark 60|48529||zb|1dy|mo
+Nordic|ch||||||zb|1e1|mo
+Urlaub im Zoo - Ferienhaus Storchennest|ap|||Menkenweg 19|48531||ze|1h3|mo
+Villa Wasserstadt|ch|||Seepark 74|48529||z0|1e6|mo
+Windrose|ch|||Seepark 26|48529||zg|1ed|mo

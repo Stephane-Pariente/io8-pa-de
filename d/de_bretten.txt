@@ -1,0 +1,7 @@
+@de_bretten|48.9|8.5|de|Bretten
+DORMERO Hotel Bretten|h|3|74|Am Seedamm 8|75015||121|1kg|o
+Gästehaus Marktbrunnen|mh|||Marktplatz 3|75015||123|1lj|o
+Krone|h|||Marktplatz 2|75015||124|1lh|o
+Pension Hiller|mh|||Obere Mühlstraße 18|75015||1cb|1g3|o
+RestInn - Garni|h|||Pforzheimer Straße 12|75015||11q|1le|o
+Hüttle|ch||||||xt|1l7|mo

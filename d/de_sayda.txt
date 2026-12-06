@@ -1,0 +1,6 @@
+@de_sayda|50.5|13.3|de|Sayda
+Jugendherberge Sayda|ah|||Mortelgrund 8|09619||1g4|10n|o
+Kleines Vorwerk|h|||Mühlholzweg 12|09619||1jx|11c|o
+Ratskeller|mh|||Dresdner Straße 13|09619||1n7|x0|o
+Waldhotel Kreuztanne|h|4||Kreuztannenstraße 10|09619||1mu|1aa|o
+Forsthaus Sayda|ch|||Forstweg 1|09619||1q6|tf|mo

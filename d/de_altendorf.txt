@@ -1,0 +1,4 @@
+@de_altendorf|50.8|14.0|de|Altendorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Schiesl|pe|||Neunburger Straße 9|92540|||||1
+Ferienhaus „Dorfbachklamm“|ch|||Wiesenweg 8 A|01855||10n|1f1|mo

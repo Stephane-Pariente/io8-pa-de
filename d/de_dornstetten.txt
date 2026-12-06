@@ -1,0 +1,6 @@
+@de_dornstetten|48.3|8.3|de|Dornstetten
+Pfadfinderheim VCP-Dornstetten|mh||||||1dv|1k1|o
+Sonneneck|h|||Jakob-Mutz-Straße 6|72280||1cv|1h9|o
+Waldgericht|h|||Alter Grüntaler Weg 4|72280||1az|1d7|o
+Appartements im Ferienhaus zum alten Spital|ap|||Silbergasse 38|||19v|1jy|mo
+Hamann Fischbachhof|ap||||||1ae|1nh|mo

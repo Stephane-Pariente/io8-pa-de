@@ -1,0 +1,4 @@
+@de_nordhastedt|54.0|9.0|de|Nordhastedt
+ManusFaktur|h||4|Hohenhain 2a|25785||1bj|1jk|o
+Karstens Gasthof|h|||Heider Straße 9|25785||1d6|1eh|o
+Forellenhof Riesewohld|ap|||Bundesstraße 25|25785||1a7|1sv|mo

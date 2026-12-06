@@ -1,0 +1,30 @@
+@de_sonthofen|47.3|10.1|de|Sonthofen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+AllgäuSternHotel|h||396|Buchfinkenweg 2|87527||1ms|1ls|o
+Zum Goldenen Hirsch|h||48|Hirschstraße 2|87527||1n5|1do|o
+Berggasthof Sonne Allgäu|pe|||Imberg 12|87527|||||1
+Deutsches Haus|h||||||1nk|1e8|o
+Freizeit- und Bildungsstätte der Falken|ah|||Falkenstraße 53|87527||1rx|19u|o
+Gasthof Adler|mh|||Hochstraße 7|87527||1n0|1e2|o
+Gasthof Schäffler|ah|||Am Anger 8|87527||1fp|1fd|o
+Gasthof Sonne|mh||||||1fl|1fa|o
+Gasthof zum Löwen|h|||Hindelanger Straße 1|87527||1n0|1ea|o
+Gästehaus Haug|mh||||||1nt|1c7|o
+Gästehaus Lenz|mh||||||1n5|1ej|o
+Gästehaus Miro|mh||||||1r3|1aw|o
+Haus am Brunnenbach|mh||||||1tv|1b6|o
+Hotel am Gleis 1|h|||Bahnhofsplatz 7|87527||1n8|1bx|o
+Kaisers kleines Stadthotel|h||||||1od|1e3|o
+Landgasthof Bauer|h||||||1qc|1ag|o
+Pension Johanna|mh|||Sonnenkopfstraße 13|87527||1lt|1iw|o
+Schwäbele Eck|mh||||||1my|1el|o
+Sonnenklause|h|3||48|87527||1c7|1n2|o
+Der Huberhof|ap||4||||1k5|1ji|mo
+Ferienwohnungen Abrell|ap||2||||1k5|1jg|mo
+Familien Ferienwohnung Schröttle|ap|||Töpferweg 7|87527||1gc|1ep|mo
+Ferienwohnung Litau|ap||||||1lh|1d4|mo
+Ferienwohnung Wägele|ap||||87527||1ct|1h0|mo
+Gästehaus Buchenberg|ap|||59|87527||1cp|1hj|mo
+Mühle 11|ap|||Zur Mühle 11|87527||1es|1bz|mo
+Pension Vogler|ap||||||1d5|1h1|mo
+ZuHaus am Malerwinkel|ap||||||1br|1e4|mo

@@ -1,0 +1,4 @@
+@de_rethemaller|52.6|9.2|de|Rethem (Aller)
+Helms Hotel|h|||Bahnhofstraße 26|27336||1em|1cn|o
+Ponyhof Hagedorn|ah|||Am Walde 4|31634||x9|1el|o
+Stöckener Hof|h|||Im Dorf 8|27336||19m|16k|o

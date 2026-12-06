@@ -1,0 +1,5 @@
+@de_longuich|49.7|6.6|de|Longuich
+Hotel Zur Linde|h||||||u8|1al|o
+Wein im Turm|h|||Weinstraße 23|54340||tk|1bc|o
+WeinKulturgut Longen-Schlöder|mh||||||ul|19l|o
+Weingut-Gästehaus "Franziskus-Hof"|mh|3||Cerisiersstraße 3|54340||u5|1a8|o

@@ -1,0 +1,19 @@
+@de_glottertal|47.9|7.8|de|Glottertal
+Adler|h|||Talstraße 11|79286||161|110|o
+Gasthaus zur Linde|h|||Talstraße 98|||158|176|o
+Haus Hablizel|mh||||||15e|12u|o
+Henslers Eichberg|h||||||15q|16q|o
+Hirschen|h|||Rathausweg 2|||15e|130|o
+Hotel Tobererhof|h|||Kandelstraße 34|79286||14l|16h|o
+Pension Roseneck|mh||||||15k|17z|o
+Schlossmühle|h|||Talstraße 22|79286||15q|11a|o
+Schwarzenberg|h|||Talstraße 24|79286||15n|11g|o
+Schwarzenbergs Traube|h|||Kirchstraße 25|||15l|11w|o
+Zum Goldenen Engel, Restaurant, Hotel|h|||Friedhofweg 2|||15k|132|o
+Zum Kreuz, Landgasthof, Hotel|h|||Landstraße 14|79286||16b|zm|o
+Ferienhaus Kapellenhof|ch|||Föhrentalstraße 21|79286||12c|za|mo
+Haus Ruth|ap||||79286||14q|15l|mo
+Mattenhof|ap|||Kandelstraße 2|79286||14r|14n|mo
+Rinzberghof|ap|||Schurhammerweg 4|||15x|144|mo
+Scharbachhof|ap||||||14k|17q|mo
+Schäflehof Ferienwohnungen|ap|||Föhrentalstraße 22|79286||10q|yv|mo

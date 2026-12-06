@@ -1,0 +1,8 @@
+@de_arnstein|51.5|11.2|de|Arnstein
+Landgasthof zur Schlackenmühle|h||12||||195|1ei|o
+Haus an der Eine|mh|||Bauernstraße 2,2a|06456||17q|174|o
+Betula|ch||||||17v|15t|mo
+Chalet (nom non renseigné)|ch||||||17w|15v|mo
+Hedera|ch||||||17w|15s|mo
+Hôtel (nom non renseigné)|h||||||180|15h|mo
+Urica|ch||||||17w|15u|mo

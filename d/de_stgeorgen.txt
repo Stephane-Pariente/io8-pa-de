@@ -1,0 +1,11 @@
+@de_stgeorgen|47.9|8.1|de|St. Georgen
+Hotel Federwerk|h||51|Museumstraße 1|78112||1r0|1t8|o
+Haus Schumacher|mh||||||1rp|1te|o
+Kammerer|h|||Hauptstraße 23|78112||1qd|1rx|o
+Marliese Armbruster|mh|||Hagzinkenweg 2|78112||1g8|1fp|o
+Schwarzwaldtanne|h|||Bühlstraße 17|78112||1ry|1ro|o
+Kesselberghaus|ap||1|Kesselbergweg 21|78112||1k0|1eb|mo
+Chalet (nom non renseigné)|ch|||Glashofweg 1a|78112||1rq|1mq|mo
+Ferienwohnung Ursprung|ap|||Ursprung 3a|78112||1sq|1za|mo
+Ober-Hutneckhof|ch||||||1xd|1ud|mo
+Rosa-Luxemburg-Haus|ap|||Kesselbergweg 21|78112||1k3|1ea|mo

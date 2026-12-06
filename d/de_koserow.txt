@@ -1,0 +1,21 @@
+@de_koserow|53.9|13.8|de|Koserow
+Best Western Hanse Kogge|h|||Hauptstraße 58|17459||16u|1iu|o
+Forsthaus Damerow|h|||Damerow 1|17459||18o|1e5|o
+Hanse Kogge, Haus Rostock|h||||||16s|1io|o
+Hotel & Ferienpension Elisabeth|h|||Jugendweg 18|17459||165|1jt|o
+Hotel Hanse-Kogge, Haus Achterdeck|h||||||16m|1ia|o
+Hotel Hanse-Kogge, Haus Bernstein|h||||||16p|1ih|o
+Hotel Hanse-Kogge, Haus Hamburg|h||||||16k|1id|o
+Hotel Hanse-Kogge, Sportstudio|h||||||16s|1ik|o
+Nautic Usedom Hotel & Spa|h|||Triftweg 4|17459||15v|1iv|o
+Waldschloss Parow|h|3||Förster-Schrödter-Straße 39|17459||174|1l4|o
+Ferienwohnung Casa del Mar|ap||3|Förster-Schrödter-Straße 45|17459||172|1lf|mo
+Anne|ap|||Fischerstraße 35|17459||14t|1ix|mo
+Claire|ap|||Fischerstraße 35|17459||14s|1ix|mo
+Ferienhaus Ronny|ch||||||146|1m3|mo
+Ferienwohnung Hidde|ap|||Hauptstraße 52|17459||16v|1in|mo
+Ferienwohnung im Haus Arvert|ap|||Am Sturmfeld 5|17459||16a|1je|mo
+Ferienwohnung im Haus Frieda|ap|||Am Sturmfeld 5|17459||16b|1jc|mo
+Ferienwohnungen|ap|||Woenigstraße 2|17459||17h|1j2|mo
+Fewo Vermittlung (Bäder-Tourist)|ch|||Hauptstraße 1|17459||179|1iw|mo
+Räuberkuhle|ch||||||143|1ls|mo

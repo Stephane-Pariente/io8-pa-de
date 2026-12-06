@@ -1,0 +1,17 @@
+@de_windischeschenbach|49.7|12.0|de|Windischeschenbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+ESB Hotel Windischeschenbach|h||23|Am Gewerbepark 22|92670||sk|1ey|o
+Gasthof Denz|pe|||Bernstein B 11|92670|||||1
+Gasthof Weißer Schwan|pe|||Pfarrplatz 1|92670|||||1
+Hotel Zum weißen Schwan|h|||Pfarrplatz 1|92670||sk|17f|o
+Hotel-Gasthof Zum Waldnaabtal|h|||Marktplatz 1|92670||ry|19w||1
+Pension Anker|mh|||Hauptstraße 23|92670||s5|17f|o
+Ferienhof & Campingplatz Schweinmühle|cp|||Schweinmühle 1|92670||||m|1
+Ferienwohnung Kopp|ap|||Erlenstraße 8|92670||||m|1
+Ferienwohnung Monika|ap|||Demeshofweg 5|92670||sa|1ae|m|1
+Ferienwohnung Rettinger / Monteurwohnung|ap|||Gartenstraße 8/10|92670||||m|1
+Ferienwohnung Schlosshof-Zoigl|ap|||Schloßhof 13|92670||||m|1
+Ferienwohnung Schwarznigl|ap|||Neustädter Straße 9|92670||||m|1
+Ferienwohnung Teicher-Zoigl|ap|||Marktplatz 2-4|92670||||m|1
+Gasthaus "Sophie"|ch|||Galgenkatherlweg 5|92670||se|1al|mo
+Schweinmühle|ap||||||xb|14e|mo

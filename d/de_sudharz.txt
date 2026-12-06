@@ -1,0 +1,26 @@
+@de_sudharz|51.3|10.8|de|Südharz
+Naturresort Schindelbruch|h||70|Schindelbruch 1|06536||28g|1j9|o
+Alte Posthalterei|mh|||Niedergasse 50|06536||237|17j|o
+Ferienwohnung Am Markt 19|mh||||||246|17b|o
+Forsthaus Auerberg|h|||Auerberg 1|06536||281|1n2|o
+Gasthaus & Hotel "Kupfer"|h|||Am Markt 23|06536||247|17e|o
+Hotel 5 Linden|h|||Schulplatz 5|06536||1cr|2kc|o
+Motorrad-Hotel 5 Linden|h|||Schulplatz 5|06536||1cr|2kd|o
+Romantik Hotel Freiwerk|h|||Thyrahöhe 24|06536||21j|193|o
+Stolberger Hof|h|||Markt 6|06536||23u|171|o
+Weißes Roß|h|||Rittergasse 5|06536||23y|16q|o
+Zimmervermietung Siebert|mh|||Uftrunger Hauptstraße 36|06536||1j3|1dl|o
+Zum Bürgergarten|h|3||Thyratal 1A|06536||224|17v|o
+Chalet (nom non renseigné)|ch|||Rittergasse 33|06536||249|166|mo
+Chalet (nom non renseigné)|ch|||Hainfeld 15|06536||24y|z3|mo
+Chalet (nom non renseigné)|ch||||||1s3|16b|mo
+Feriendorf "Forsthaus Auerberg"|ch||||||287|1n2|mo
+Ferienhaus Eichenforst|ch|||Eichenforst 1|06536||1yk|yg|mo
+Ferienhaus Haseltal|ch|||Zum Haseltal 2|06536||1mz|1hb|mo
+Ferienhäuser Schlehenhof|ch|||Am Habichtstal 13|06536||1s4|16e|mo
+Ferienwohnung Katharina|ch|||Thyratal 7|06536||20z|17d|mo
+Freizeitcamp Breitenstein|ch|||Breitensteiner Unterdorf 153|06536||2gn|17a|mo
+Gusto|ap|||Niedergasse 72,74|06536||22y|17n|mo
+Gästehaus "Zur Post"|ap|||Markt 5|06536||23w|173|mo
+Haus Talblick|ch|||Thyrahöhe 30|||21e|18k|mo
+Tölles Ecke|ap|||Hallesche Straße 64|06536||196|24m|mo

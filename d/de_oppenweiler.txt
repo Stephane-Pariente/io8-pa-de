@@ -1,0 +1,6 @@
+@de_oppenweiler|48.8|9.3|de|Oppenweiler
+Ferienzimmer Mucke|mh|||Sudetenstraße 6|71570||1fa|166|o
+Hotel Einhorn|h||||||1f4|181|o
+Ferienwohnung Haus Joos|ap|||Gabweg 30|71570||1i0|18b|mo
+Ferienwohnung Rohrbachhof|ap|||Vorderer Rohrbach 14|71570||1is|133|mo
+Ferienwohnung Schwald|ap|||Birkfeldstraße 19|71570||1dx|19p|mo

@@ -1,0 +1,4 @@
+@de_mauthfinsterau|48.8|13.4|de|Mauth / Finsterau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Anderswo Camp|cp|||Buchwaldstraße 52|94151||13f|1by|m|1
+Feriendorf Finsterau|ch|||Buchwaldstraße 49|||12z|1b1|mo

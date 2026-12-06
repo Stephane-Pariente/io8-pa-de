@@ -1,0 +1,11 @@
+@de_jever|53.4|7.7|de|Jever
+DJH Jugendherberge Jever|ah|||Dr.-Fritz-Blume-Weg 4|26441||1dl|1ha|o
+Friesen Hotel|h|3||Harlinger Weg 1|26441||1ao|1jh|o
+GreenLine Schützenhof|h|4||Schützenhofstraße 47|26441||19h|1fy|o
+Hotel / Pension Am Elisabethufer|h|||Elisabethufer 9a|26441||1cr|1j8|o
+Hotel Pellmühle|h|||Mühlenstraße 55|26441||1b6|1ly|o
+Hotel Stöber|h|||Hohnholzstraße 10|26441||1au|1ke|o
+Schwarzer Adler|h|||Alter Markt 3|26441||1ce|1ks|o
+Stadthotel Jever|h|3||Schlachte 3|26441||1cv|1l0|o
+Alte Sattlerei|ap|||Schlachtstraße 29|26441||1ct|1kr|mo
+Maison d'hôtes (nom non renseigné)|mh|||Dorfstraße 11|26441||16d|1ac|mo

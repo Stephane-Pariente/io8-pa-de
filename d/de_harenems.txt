@@ -1,0 +1,30 @@
+@de_harenems|52.6|7.0|de|Haren (Ems)
+Gut Düneburg Hotel|h||31|Düneburg 1|49733||1dr|1lu|o
+Hagen`s Hotel & Restaurant|h|4|24|Wesuweer Straße 40|49733||1gs|1r1|o
+Gasthof Zur Post|h||12|Wesuweer Hauptstraße 57|49733||17e|1n4|o
+Haus Kanne|mh||7|Venekampweg 16|49733||1fl|1m1|o
+Altharener Pension Imholte|mh||4|Claudiusstraße 7|49733||1fq|1or|o
+Haus Emsblick|mh||4|Nikolausweg 15|49733||1h2|1xn|o
+Ferienwohnungen Ottens|mh||3|Venekampweg 12|49733||1fv|1ng|o
+Greive|h|||Nordstraße 10|49733||1hc|1vf|o
+Gut Landegge|h|||Landegge 1|||1op|1v1|o
+Hotel Mäsker|h||||||1ol|127|o
+Hotel-Pension / Bier-Café M. Bender|mh|||Süd-Nord-Straße 8|49733||17c|15h|o
+Ferienwohnung Achter|ap||3|Heidering 3|49733||1rm|14s|mo
+Ferienwohnung Gartenblick|ap||3|Schützenstraße 27|49733||18k|1l6|mo
+Ferienwohnung Schrader|ap||3|Peterdose-West 8|49733||1q2|yg|mo
+Ferienwohnung Steffens|ap||3|Wierescher Straße 31|49733||17y|18k|mo
+Ferienwohnung Brock|ap||2|Bürgermeister-Esders-Straße 23|49733||1uj|to|mo
+Ferienwohnung Görs|ap||2|Osterescher Fleer 21|49733||1j8|1rn|mo
+Ferienwohnung Held|ap||2|Neue Düne 9|49733||1fr|1jn|mo
+Ferienwohnung Husberg|ap||2|Husberg 7|49733||1o6|1bd|mo
+Ferienwohnung Klene|ap||2|Düneburger Weg 3|49733||1fs|1k8|mo
+Ferienwohnung Robben|ap||2|Düneburger Weg 19|49733||1fd|1k3|mo
+Ferienwohnung Wessels|ap||2|Kolpingstraße 29|49733||1ft|290|mo
+Ferienwohnung auf Hof Tengen|ap||2|Hemsener Straße 26|49733||17i|1oy|mo
+Chalet (nom non renseigné)|ch||||||1dh|wv|mo
+Chalet (nom non renseigné)|ch||||||1dg|xm|mo
+Ferienhaus|ch||||||1fs|1c4|mo
+Ferienhaus Jüngerhans|ch|||Uferstraße 24|||1gf|1xg|mo
+Ferienhaus Monika|ch|||Rehweg 47|49733||1ga|1gc|mo
+Ferienhaus an der Schlossallee|ch|||Schloßallee 2|49733||1gw|1kg|mo

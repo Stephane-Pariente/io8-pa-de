@@ -1,0 +1,4 @@
+@de_hoogstede|52.4|6.8|de|Hoogstede
+Bed and Bike Hoogstede|mh|||Bathorner Siedlung 19|49846||1h4|1ia|o
+Pension Meyering|mh||||||1b7|119|o
+Pension Weuste|mh|||Bahnhofstraße 27|49846||1bx|14v|o

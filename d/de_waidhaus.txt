@@ -1,0 +1,12 @@
+@de_waidhaus|49.5|12.3|de|Waidhaus
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Biehler|h||||||12v|1hd|o
+Gasthof zur Eintracht|mh||||||1dw|1nf|o
+Landgasthof Hösl|mh|||Reinhardsrieth 9|92726||1dt|1a7|o
+Pension "Haus Sonnenschein"|pe|||Pfrentsch 20|92726||ws|1gr||1
+Peternhof Asia|mh||||||1br|19u|o
+Feriendomizil Hösl|ap|||Sulzbergweg 8|92726||||m|1
+Ferienwohnung Dierl|ap|||Sulzbergweg 1|92726||||m|1
+Ferienwohnung Mathilde|ap|||In der Au 30|92726||||m|1
+Ferienwohnungen Hösl|ap|||Reinhardsrieth 9|92726||1ds|1a7|mo
+Haus Anja Ferienwohnung Reinhardsrieth|ap|||Reinhardsrieth 29|92726||||m|1

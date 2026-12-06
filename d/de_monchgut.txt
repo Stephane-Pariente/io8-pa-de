@@ -1,0 +1,122 @@
+@de_monchgut|54.1|13.5|de|Mönchgut
+Pension „Uppˋn Hoff“|mh||12||||1sc|1ln|o
+Apartmentanlage Lobber See|mh|||Lobbe 17 d-g|18586||1p2|1o9|o
+Frühstücks-Pension Deichgraf|mh|||Dorfstraße 45b|18586||1qz|1h7|o
+Fürst Jaromar|h|4||Hauptstraße 1|18586||1g1|1n5|o
+Gasthof zum Walfisch|mh|||Lobbe 32|18586||1oa|1p4|o
+Godewind|h||||||1cc|1nc|o
+Gästehaus Siebert|mh|||Lobbe 21|18586||1os|1p7|o
+Gästehaus Sonnenstrand Mönchgut|mh|||Lobbe 25|18586||1ol|1p0|o
+Haus Berlin|h|||Alt Reddevitz 44|18586||1pw|13q|o
+Haus Mönchgut|h||||||1bn|1m2|o
+Hotel Strandhaus Mönchgut|h|||Göhrener Weg 2|18586||1oy|1q5|o
+Hotel Zur Linde|h|||Dorfstraße 20|18586||1rr|1kx|o
+Kreisschullandheim Rügen|ah|||Hauptstraße 2|18586||1fs|1n1|o
+Lobber Hof|mh|||Lobbe 27|18586||1on|1ol|o
+Pension Fröhlich|mh||||||1ls|1dj|o
+Pension Having-Hof|mh|||Alt-Reddevitz Höft 49|18586||1oz|wx|o
+Pension am Hafen|mh||||||1lx|1eo|o
+Strand-Hotel Lobbe|h|||Lobbe 22|18586||1oo|1pg|o
+Strandhaus Lobbe|h||||||1p0|1q6|o
+Duenenvilla|ap||2|Im Dünenwald 2|18586||1e2|1nx|mo
+Ahoi Marie|ap|||Alt Reddevitz 31|18586||1s1|1bx|mo
+Alte Fischerkate|ch|||Boddenstraße 46|18586||1io|1em|mo
+Altes Lotsenhaus|ch|||Hauptstraße 54|18586||1c1|1lj|mo
+Altes Lotsenhaus "Zur Wirris"|ch|||De Gang 4|18586||1bt|1n9|mo
+Am Kiekenbusch|ch|||Boddenstraße 24a|18586||1il|1g0|mo
+Appartement touristique (nom non renseigné)|ap|||Alt Reddevitz 27|18586||1s5|1c2|mo
+Appartement touristique (nom non renseigné)|ap|||Alt Reddevitz 7a|18586||1sd|1d8|mo
+Appartement touristique (nom non renseigné)|ap|||Alt Reddevitz 18a|18586||1rw|1dh|mo
+Appartement touristique (nom non renseigné)|ap||||||1p1|wy|mo
+Appartement touristique (nom non renseigné)|ap|||Mariendorf 1|18586||1ri|1e5|mo
+Appartement touristique (nom non renseigné)|ap|||Mariendorf 10|18586||1rq|1fi|mo
+Appartement touristique (nom non renseigné)|ap|||Mariendorf 18|18586||1rx|1hl|mo
+Appartement touristique (nom non renseigné)|ap||||||1qy|1h1|mo
+Appartement touristique (nom non renseigné)|ap|||Boddenstraße 59a|18586||1ie|1d0|mo
+Appartement touristique (nom non renseigné)|ap|||Dorfstraße 6a|18586||1sf|1lf|mo
+Appartementhaus Inselwind|ch|||Boddenstraße 16|18586||1i9|1gs|mo
+Augusts Ruh|ap|||Mariendorf 9|18586||1rp|1fd|mo
+Büdnerhus|ch|||Dorfstraße 33|18586||1rk|1j5|mo
+Chalet (nom non renseigné)|ch||||||1l7|1bp|mo
+Chalet (nom non renseigné)|ch|||Alt Reddevitz 36|18586||1sa|18s|mo
+Chalet (nom non renseigné)|ch|||Boddenstraße|18586||1js|1ln|mo
+Chalet (nom non renseigné)|ch||||||1k5|1m6|mo
+Der Mühlenhof|ap|||Dorfstraße 44a|18586||1r2|1hm|mo
+Dornröschen|ap||||||1d8|1o4|mo
+Düne|ap||||||1d5|1oo|mo
+Dünenhaus Seensucht|ap||||||1dp|1oy|mo
+Dünenvilla|ap|||Im Dünenwald 4b|18586||1e3|1o0|mo
+Edelweiss|ap||||||1ds|1nn|mo
+Erika’s Heim|ap||||||1d9|1o7|mo
+FeWo in Thiessow - Sommer und Meer|ap||||||1da|1oq|mo
+Ferien im Rohrdachhaus|ch|||Lobbe 17b|18586||1p2|1om|mo
+Ferienanlage Ostseehus|ch|||Göhrener Weg 3a|18586||1oq|1po|mo
+Ferienhaus Höfthus|ch||||||1ox|wp|mo
+Ferienhaus Nitsch|ap|||Dörpstrat 33|18586||1ei|1gy|mo
+Ferienhaus Ostseeblick|ch||||||1ov|wn|mo
+Ferienhaus Zaunkönig|ch||||||1il|1f2|mo
+Ferienwohnung Ankerplatz Thiessow|ap|||Hauptstraße 28|18586||1cg|1ng|mo
+Ferienwohnung Freese|ap|||De niege Wech 10|18586||1ca|1no|mo
+Ferienwohnung Kröning 8|ap|||Boddenstraße 8a|18586||1io|1hk|mo
+Ferienwohnung Stockrose|ap|||Alt Reddevitz 107|18586||1sr|1d5|mo
+Ferienwohnungen Bergholz|ap|||Zum See 5|18586||1en|1hy|mo
+Fortuna|ap||||||1d9|1oe|mo
+Frohsinn|ap||||||1cl|1nm|mo
+Froschkönig|ap|||Dorfstraße 22|18586||1rs|1kk|mo
+Gutshaus auf Mönchgut|ap|||Dorfstraße 10-11|18586||1s7|1lh|mo
+Haus 29a|ap|||Lobbe 29a|18586||1ok|1op|mo
+Haus Looks|ap||||||1cr|1nr|mo
+Haus Möwe|ap||||||1d4|1ot|mo
+Haus Seeblick|ch|3||Alt Reddevitz 25|18586||1s4|1c8|mo
+Haus Seestern|ap||||||1da|1oi|mo
+Haus Südstrand|ch|||Rotdornweg 2|18586||1dh|1o7|mo
+Haus Vineta|ch|||Dörpstrat 36|18586||1eg|1h9|mo
+Haus Wildblume|ap||||||1l1|1av|mo
+Haus am Bodden|ap|||Boddenstraße 43A|18586||1il|1eo|mo
+Haus am Wasser Insel Rügen Mönchgut|ap|||Dorfstraße 45e|18586||1qz|1h3|mo
+Haus an der Düne|ch||||||1kh|1nf|mo
+Havinghus|ch|||Alt Reddevitz 106|18586||1sp|1cz|mo
+Hof Eschenschlag|ap|||Alt Reddevitz 41|18586||1qg|15e|mo
+Höft Residenz|ap|||Alt Reddevitz 25a|18586||1s7|1c4|mo
+Höfthus|ch|||Alt Reddevitz 50|18586||1oy|ws|mo
+Ines|ap|||Mariendorf 8|18586||1ro|1fa|mo
+Inselurlaub Nitsch|ap||||||1eh|1he|mo
+Kehrwieder|ap||||||1d9|1ob|mo
+Landhaus|ap|||Alt Reddevitz 1a|18586||1tb|1di|mo
+Landhaus Kröning|ch|||Zum Höft 44|18586||1lk|1dq|mo
+Lindenhof|ap|||Alt Reddevitz 19c|18586||1s3|1cn|mo
+Lotsenberg|ap||||||1co|1nv|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1rq|1k2|mo
+Meeresrauschen|ch|||Strandstraße 1|18586||1d8|1nw|mo
+Mein Heim|ap||||||1c6|1nk|mo
+Mönchgut Living|ch||||||1m6|1ew|mo
+Möwennest|ch|||Boddenstraße|18586||1iq|1em|mo
+Naturparadies Teutenberg|ap|||Alt Reddevitz 35|18586||1sf|19n|mo
+Pension Ritter|ap|||Boddenstraße 56|18586||1ik|1di|mo
+Peter Mann|ap||||||1rv|1gf|mo
+Reethäuser Kröning 17|ap|||Boddenstraße 17|18586||1ib|1gl|mo
+Reethäuser auf Rügen|ap|||Dorfstraße 7|18586||1se|1ll|mo
+Rita|ap|||Mariendorf 11|18586||1rr|1fp|mo
+Schäferhaus|ch|||Boddenstraße 52a|18586||1iq|1e4|mo
+Sedina|ap||||||1d7|1og|mo
+Seehund|ap||||||1ca|1ni|mo
+Seerose|ap||||||1d1|1nt|mo
+Silbermöve|ap|||Mariendorf 3|18586||1rk|1eg|mo
+Sonnenhof Wildt|ch|||Boddenstraße 42|18586||1io|1et|mo
+Sonnensegler|ap||||||1d4|1ok|mo
+Steiniger|ap|||Dorfstraße 6|18586||1se|1le|mo
+Strandhaus Thiessow|ap|||Rotdornweg 3a|18586||1dj|1o6|mo
+Strandresort Rex Rugia|ap||||||1pa|1r1|mo
+Suester-Hüsing|ap|||Dorfstraße 32a|18586||1rn|1jb|mo
+Südperd|ap||||||1de|1ok|mo
+Tanneck|ap||||||1du|1no|mo
+Tribeß|ap|||Mariendorf 18a|18586||1rx|1hp|mo
+Uhlenhof|ch|||Boddenstraße 48|18586||1iq|1eh|mo
+Unser "To Hus"|ch|||Dorfstraße|18586||1rq|1kb|mo
+Unter Den Linden|ap||||||1c6|1ne|mo
+Urlaub bei einem Fischer|ap|||Boddenstraße 34b|18586||1ii|1f8|mo
+Wahnfried|ap||||||1dq|1nn|mo
+Waldesruh|ap||||||1d1|1p0|mo
+Wiek-End|ap|||Dorfstraße 44|18586||1r3|1hr|mo
+Zeesboothaus|ap|||Dorfstraße 45a|18586||1r0|1hb|mo
+Zum Strande|ap||||||1d3|1o4|mo

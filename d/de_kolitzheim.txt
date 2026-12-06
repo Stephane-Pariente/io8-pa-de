@@ -1,0 +1,4 @@
+@de_kolitzheim|49.7|10.1|de|Kolitzheim
+Bachs Barockhaus|mh||||||1j2|1ao|o
+Gasthaus Adler|h|||Herlindenstraße 4|97509||1q0|1fm|o
+Hotel Schloss Zeilitzheim|h|||Marktplatz 14|97509||1j0|1at|o

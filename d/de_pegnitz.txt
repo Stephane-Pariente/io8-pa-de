@@ -1,0 +1,7 @@
+@de_pegnitz|49.6|11.3|de|Pegnitz
+B&B Hotel Fränkische Schweiz-Pegnitz|h||66||91257||15l|1nj|o
+Das Hartmanns|h||24|Schloßstraße 1|91257||17c|1vq|o
+Gasthof Löffler|h|||Bischof-Heinrich-Straße 5-7|91257||1qc|1hp|o
+Gasthof Stöckel|h||||||1qg|1hi|o
+Ratsstube|h|||Hauptstraße 43|91257||17f|1uv|o
+Rosenhof Garni|h||||||1b7|1x5|o

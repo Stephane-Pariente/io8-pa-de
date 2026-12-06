@@ -1,0 +1,3 @@
+@de_sprendlingen|49.7|7.8|de|Sprendlingen
+Aparthotel Sprendlingen|h|3|18|Bahnhofstraße 39|55576||18n|1e6|o
+Pension Bauernschänke|mh||7|Badenheimer Straße 3|55576||17u|1fj|o

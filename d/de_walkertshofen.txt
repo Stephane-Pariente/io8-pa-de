@@ -1,0 +1,3 @@
+@de_walkertshofen|48.1|10.4|de|Walkertshofen
+Hotel Burgberg|h|||Am Burgberg 5|86877||zb|1ht|o
+Ferienwohnung Regina|ap||||86877||127|1jt|mo

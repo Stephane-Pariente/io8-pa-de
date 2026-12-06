@@ -1,0 +1,13 @@
+@de_neckarsulm|49.0|9.1|de|Neckarsulm
+Ibis Styles Neckarsulm|h||97|Sulmstraße 2|74172||1hk|za|o
+Vienna House Easy Neckarsulm|h||95|Heiner-Fleischmann-Straße 8|74172||1d5|yd|o
+An der Linde|h|||Stuttgarter Straße 11|74172||1j4|11i|o
+Brau-Art|h|||Felix-Wankel-Straße 9|74172||1hr|ys|o
+Hotel Jägerstüble|h|||Weinstraße 19|74172||1h3|105|o
+Hotel Post|h|3||Neckarstraße 8|74172||1gy|y0|o
+Hotel Prinz Carl|h|||Marktstraße 49|74172||1ho|yw|o
+Hotel Sulmana|h|||Ganzhornstraße 21|74172||1fh|xy|o
+Neckar-Koje|mh|||Goethestraße 26|74172||1fz|xz|o
+Pension Arkade|mh|||Neuenstädter Straße 59|74172||1in|10b|o
+Pension Haberkern|mh|||Schloßgasse 6|74172||1hc|yf|o
+Welcome Hotels|h|4||Obere Bahnhofstraße 8|74172||1gr|xn|o

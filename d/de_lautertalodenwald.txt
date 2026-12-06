@@ -1,0 +1,11 @@
+@de_lautertalodenwald|49.5|8.5|de|Lautertal (Odenwald)
+Waldgasthaus Am Borstein|mh||10|Borstein 1|64686||1no|1de|o
+Alte Herberge|mh|||Beedenkirchener Straße 15|64686||1n7|1hk|o
+Am Nibelungensteig|mh|||Beedenkirchener Straße 34a|64686||1nj|1h9|o
+Haus Sonnentau|h|||Am Hochmoor 16|||1fp|1q8|o
+Kuralpe-Kreuzhof|h|||Kuralpe 2|64686||1tv|1f2|o
+Zum Felsenmeer|mh||||||1t2|1ll|o
+Zum Odenwald|mh||||||1gu|1pn|o
+Charming Cottage 17|ap||||||1p9|1f3|mo
+Wanderheim Knoden I|ch|||Knodener Kopfstraße 3|64686||1i0|1oy|mo
+Wanderheim Knoden II|ch||||||1i0|1p0|mo

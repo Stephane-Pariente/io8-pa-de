@@ -1,0 +1,43 @@
+@de_haidmuhle|48.6|6.5|de|Haidmühle
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Haus Wiesengrund|ah||18|23|94145||1wt|1jws|o
+Bauernhofpension Runenhof mit Verpflegung (Hallenbad)|pe|||Schnellenzipf 36 1/4|94145|||||1
+Cafe-Pension Scherz|pe|||Neuthaler Str. 24|94145|||||1
+Den langen Heiman|h||||||bmy|1ha|o
+Dreisessel-Chalets|h|||Frauenberg 3 1/2|94145|||||1
+Ferienhaus Gustl|mh|||Unteres Dorf 21|94145||1z8|1jun|o
+Gasthof Fuchs|h||||||285|1inu|o
+Gasthof-Pension Strohmaier|pe|||Kirchbergstraße 25|94145||1rc|1k50||1
+Haus Auguste|pe|||Ludwigsreut 7 1/2|94145|||||1
+Hotel Hochstein|h||||||1q4|1k5s|o
+Hotel Märchenwald ***|h|||Langreut 42|94145||223|1jt4||1
+Landhotel Zum Matthiasl|h|||Unteres Dorf 17|94145||1z8|1juj|o
+Landhotel-Reiterhof Zum Matthiasl|pe|||Unteres Dorf 17 - früher Bischofsreut 10|94145|||||1
+Pension "Am Goldenen Steig"|pe|||Goldener Steig 1|94145||28b|1inv||1
+Pension Scherz|mh||||||1rg|1k4y|o
+Residenz Haidmühle|ah|||45|94145||1hr|1k0p|o
+Runenhof|mh|||Schnellenzipf 36|94145||25p|1jt6|o
+Waldhotel Schafbrück|h||||||bmr|1d4|o
+Apartment Haidmühle Hochstein|ap|||Adalbert-Stifter-Straße 95|94145||1q3|1k5u|mo
+Appartement "Dreisesselblick"|ap|||Adalbert-Stifter-Straße 95|94145||||m|1
+Ferienhaus Haidweg|ap|||Haidweg 46|94145||||m|1
+Ferienhaus Herbstzauber|ap|||Ludwigsreuter Straße 163|94145||||m|1
+Ferienhaus Marchhäuser 12|ap|||Marchhäuser 12|94145||||m|1
+Ferienhaus zum Loipeneinstieg|ap|||Leopoldsreuter Straße 20 - früher Bischofsreut 121|94145||||m|1
+Ferienhaus zum Säumer|x|||Hauptstraße 4|94145||||m|1
+Ferienwohnung Meier|ap|||Adalbert-Stifter-Straße 95|94145||||m|1
+Ferienwohnung am See|ap|||Ludwigsreut 39|94145||||m|1
+Ferienwohnung im Appartementhaus Dreisessel|ap|||Adalbert-Stifter-Str. 94|94145||||m|1
+Haidhäusl|ap|||Kirchbergstraße 1|94145||||m|1
+Haidhäusl- Chor- und Gesangszentrum|ap|||Kirchbergstraße 1|94145||||m|1
+Haus Anny|ap|||Bischofsreuter Straße 18 a|94145||blu|1k8|m|1
+Haus Barbara|ap|||Hammerstraße 14 1/2 A|94145||||m|1
+Haus Dreiländereck|ap|||Frauenberg 44|94145||||m|1
+Haus Dreisesselblick|ap|||Ludwigsreut 41|94145||||m|1
+Haus Florian|ch|||Kapellenweg 118|94145||1qi|1k6l|mo
+Haus Gustl|ap|||Unteres Dorf 21|94145||||m|1
+Haus Katharina|ap|||Kreuzbachweg 3|94145||||m|1
+Haus Steinkopf–Landgasthof–FeWos Paintner Eder|ap|||Auersbergsreut 46/44|94145||||m|1
+Landhaus Kern|ap|||Neuthaler Straße 123|94145||||m|1
+Stellplatz am Hotel Märchenwald|cp|||Langreut 42|94145||||m|1
+Säumerhäusl|ap|||Goldener Steig 10|94145||||m|1

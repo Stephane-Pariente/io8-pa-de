@@ -1,0 +1,7 @@
+@de_fischbachtal|49.6|8.6|de|Fischbachtal
+Blaue Hand: Hotel-Restaurant|h||||||1j2|1pn|o
+Gasthaus und Pension Zum grünen Baum|mh|||Rodensteiner Straße 22|64405||17d|1ow|o
+Gasthof - Pension "Zum Rodenstein"|mh|||Rodensteiner Straße 18|64405||17h|1ou|o
+Horndreher Hof|mh||||||1au|1mu|o
+Landgasthof Brunnenwirt|h|||Darmstädter Straße 49|64405||1bz|1o8|o
+Zur Sonne|mh|||Hauptstraße 52|64405||14z|1i4|o

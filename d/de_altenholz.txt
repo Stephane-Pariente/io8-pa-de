@@ -1,0 +1,4 @@
+@de_altenholz|54.2|10.0|de|Altenholz
+Hotel Dänischer Hof|h||42|Kronsberg 31|24161||1h4|xe|o
+Athletik|h|||Rehmkamp 1|24161||1kc|10i|o
+Hotel Pension Altenholz|mh|||Kronsberg 18|24161||1hi|xh|o

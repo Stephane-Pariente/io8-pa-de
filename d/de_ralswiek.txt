@@ -1,0 +1,6 @@
+@de_ralswiek|54.3|13.3|de|Ralswiek
+Schlosshotel Ralswiek|h||65||||1d4|13c|o
+Dat olle Fischerhus|mh|||Am Bodden 1|18528||1bx|156|o
+Pension Stark|mh||||||1c0|15c|o
+Pension zum Schlossgarten|mh|||Parkstraße 2|||1ca|14m|o
+Fewo Störtebeker|ap|||Hofstraße 17|18528||1d6|wm|mo

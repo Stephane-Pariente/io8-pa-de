@@ -1,0 +1,4 @@
+@de_asbachbaumenheim|48.5|10.7|de|Asbach-Bäumenheim
+Aparthotel Donaustern|h|||Rudolf-Diesel-Straße 2|86663||1b7|v2|o
+Assos - Hotel und Restaurant|h|||Römerstraße 41|86663||1e8|xs|o
+Hotel Asbach-Bäumenheim|h|||Bürgermeister-Müller-Straße 3|86663||1c6|ys|o

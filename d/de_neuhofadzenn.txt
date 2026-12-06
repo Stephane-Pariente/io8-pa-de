@@ -1,0 +1,5 @@
+@de_neuhofadzenn|49.3|10.5|de|Neuhof a.d.Zenn
+Künstlerhof Wyand|mh|||Unterfeldbrecht 13|||11h|13l|o
+Landgasthof-Hotel Riesengebirge|h|||Marktplatz 14|90616||17r|14c|o
+Riesengebirge|h|||Marktplatz 14|90616||17r|14b|o
+Zenntaler Hof|mh|||12|90616||1bb|1fe|o

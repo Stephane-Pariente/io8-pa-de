@@ -1,0 +1,17 @@
+@de_schwielowsee|52.2|12.7|de|Schwielowsee
+Hotel Haus am See|h||21|Neue Scheune 19|14548||wt|1ro|o
+Kavalierhaus|h||7|Lindenstraße 60|14548||15m|2bp|o
+Bootsklause|h|||Seeweg 5|14548||vk|1t0|o
+Gästehaus Kastanienhof|h||||||yz|1ix|o
+Landhaus Haveltreff|h|||Weinbergstraße 4|14548||14t|27l|o
+Märkisches Gildehaus|h|||Schwielowseestraße 58|14548||13c|253|o
+Märkisches Gildehaus Tagungs- und Congreßhotel|h|||Schwielowseestraße 60|14548||130|255|o
+Schuffel-Suite|mh|||Dorfstraße 3|14548||v9|1sf|o
+Wolff|mh||||||15q|2cm|o
+Zur schönen Aussicht|mh|||Geschwister-Scholl-Straße 25|14548||12g|26n|o
+Remise am Schlosspark|ap||3|Straße der Einheit 26|14548||153|2ai|mo
+Ferienwohnung Keramikwerkstatt Matthias Panser|ap|||Weinbergstraße 31|14548||143|27n|mo
+Ferienwohnung in Ferch am See|ap||||||vi|1t9|mo
+Gästehaus Atrium|ap||||||14c|28k|mo
+Refugium Schwielowsee|ch||||||13g|26g|mo
+Villa Siebenhaar|ch|||Dorfstraße 18|14548||vi|1tm|mo

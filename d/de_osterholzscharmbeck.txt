@@ -1,0 +1,6 @@
+@de_osterholzscharmbeck|53.1|8.6|de|Osterholz-Scharmbeck
+Bildungsstätte Bredbeck|ah|||An der Wassermühle 30|27711||185|1ht|o
+Tivoli|h||||||10h|1f4|o
+Zum alten Torfkahn|h||||||10y|1eu|o
+Zur alten Börse|h||||||10f|1fa|o
+Moorhof Altenbrück|ap||||||14a|1x7|mo

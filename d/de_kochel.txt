@@ -1,0 +1,4 @@
+@de_kochel|47.5|11.2|de|Kochel
+Aparthotel Post Brackenhofer|h|||4a|82432||wu|14u|o
+Hotel Alpenpark|h||||||112|148|o
+Panoramahotel Karwendelblick|h|||15|||vv|13c|o

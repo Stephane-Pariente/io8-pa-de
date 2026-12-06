@@ -1,0 +1,13 @@
+@de_michelsneukirchen|49.0|6.2|de|Michelsneukirchen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Garni Hotel Café Henn|h||8||||cex|1fk|o
+Bauernhof Piendl|pe|||Guthof 1|93185|||||1
+Gasthof-Pension-Metzgerei Jäger|pe|||Hauptstr. 1|93185|||||1
+Bauernhof Fingermühl|ap|||1|93185||ur|1cs8|mo
+Bauernhof Guthof|ap|||1|93185||ze|1cpl|mo
+Ferienwohnung Fischer ****|ap|||Schlehenstraße 17|93185||||m|1
+Ferienwohnung Piller ****|ap|||Irlbergstr. 8|93185||||m|1
+Ferienwohnung Sonnenplatzl|ap|||Straubinger Str. 32|93185||||m|1
+Gschwandnerhof|ap|||Pfaffengschwand 3|93185||||m|1
+Kinder- und Familienbauernhof Fingermühl|ap|||Fingermühl 1|93185||||m|1
+Paulushof|ap|||Premsthal 2|93185||cek|1f7|m|1

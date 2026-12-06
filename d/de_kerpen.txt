@@ -1,0 +1,18 @@
+@de_kerpen|50.6|6.4|de|Kerpen
+Villa Sophienhöhe|h|4|21|Sophienhöhe 1|50171||1t5|1sg|o
+Eggersheimer Hof|h|||Weststraße 20|52388||1gb|1th|o
+Friends Hotel|h||||||2an|26q|o
+Hotel "Am Weyerhof"|h||||||2br|25c|o
+Hotel Europarc|h|3||Siemensstraße 19|50170||2ah|25r|o
+Hotel Schmidt|mh|||Am Vogelsang 37|50170||1zq|1be|o
+Hotel St. Vinzenz|h|||Stiftsstraße 65|50171||22j|28o|o
+Jägerhof|h|||Friedensring 25|||24t|2a8|o
+Landhotel Floris|h|||Bahnstraße 34|50170||20q|1dk|o
+NFH Erfttalhaus|ah|||Coloniahalde 12|50169||1xu|2s7|o
+Rosenhof|h|||Hauptstraße 119|50169||2g4|2e1|o
+Sauna Hof Hahn|h||||||29z|25o|o
+Tagungshotel Overnight|h|||Humboldtstraße 30-36|||258|24s|o
+Wilkens Anno 1835|h|4||Zum Breitmaar 1|50170||2da|23u|o
+Zum Alten Brauhaus|h|3||Herrenstraße 76|50170||2c6|24b|o
+Appartement touristique (nom non renseigné)|ap|||Am Keuschenend 57|||2e6|22y|mo
+Appartement touristique (nom non renseigné)|ap|||Brüsseler Straße 106|||234|260|mo

@@ -1,0 +1,9 @@
+@de_hagermarsch|53.5|7.1|de|Hagermarsch
+Elisenhof|ap|||Hagermarscher Straße 13|26524||z6|1ko|mo
+Ferienhof Vossegatt|ch|||Dornumer Straße 1|26524||117|1lh|mo
+Friesenrosen|ap|||Theener Oststreek 14|26524||19i|1km|mo
+Julianenhof|ap|||Lüttje Weg 5|26524||15b|1k9|mo
+Landhaus Theener|ap||||||188|1fx|mo
+Lüttje-Hörn I|ap||||||15h|147|mo
+Lüttje-Hörn II|ap||||||15l|149|mo
+Wattkuckuck|ch|||Hilgenriedersiel 12|26524||19q|1fh|mo

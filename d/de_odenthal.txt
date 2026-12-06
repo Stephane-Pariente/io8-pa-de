@@ -1,0 +1,7 @@
+@de_odenthal|50.9|7.0|de|Odenthal
+Altenberger Hof|h||||||177|10n|o
+Hotel Eikamper Hoehe|h|||Schallemicher Straße 11|51519||xg|1f7|o
+Hotel-Restaurant Zur Post|h|||Altenberger-Dom-Straße 23|51519||10u|w0|o
+Höffer Hof|h||||||yg|147|o
+Wißkirchen|h|||Am Rösberg 2|51519||16l|zi|o
+Ferienwohnung Kempin im Bergischen Land|ap||||||18c|19r|mo

@@ -1,0 +1,8 @@
+@de_heede|52.8|7.1|de|Heede
+Radler Scheune Heede|mh||13|Kirchstraße 22|26892||1gv|1nb|o
+Zur Linde|h|||Dörpener Straße 1|26892||1hg|1ku|o
+Appartement touristique (nom non renseigné)|ap|||Kleines Feld 17|26892||1f0|1h6|mo
+Ferienhaus Katharina|ch|||Eichenweg 4|26892||1hz|1j9|mo
+Ferienhausgebiet Heeder See|ch||||||1fs|1dw|mo
+Ferienhausgebiet Heeder See|ch||||||1gb|1cp|mo
+Ferienwohnungen Mauer|ap|3||Mühlenstraße 3|26892||1h0|1hl|mo

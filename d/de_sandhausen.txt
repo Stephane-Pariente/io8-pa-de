@@ -1,0 +1,3 @@
+@de_sandhausen|49.2|8.5|de|Sandhausen
+Hotel Bauer|h|||Hauptstraße 20|69207||11q|16l|o
+Residenz Royal|h|||Carl-Benz-Straße 8|69207||15g|17j|o

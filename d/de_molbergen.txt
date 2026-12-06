@@ -1,0 +1,9 @@
+@de_molbergen|52.7|7.7|de|Molbergen
+Dwergter Gästehaus|mh|||Dorfstraße 2|49696||1ep|1m4|o
+Gasthof Schnieder|h|||Am Brink 10|49696||13h|1in|o
+Chalet (nom non renseigné)|ch|||Maiglöckchenweg 141|49696||1fm|1oa|mo
+Chalet (nom non renseigné)|ch|||Seeweg 2|49696||1f1|1nu|mo
+Ferienhaus Am Waldrand|ch||||||1g8|1jv|mo
+Ferienhaus Im Park|ch|||Maiglöckchenweg 2|49696||1ff|1oa|mo
+Ferienhaus am See|ch|||Maiglöckchenweg 14|49696||1fo|1o9|mo
+Ferienhaus am Waldeck|ch|||Am Waldeck 21|49696||18n|1s5|mo

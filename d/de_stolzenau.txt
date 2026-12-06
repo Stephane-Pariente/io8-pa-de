@@ -1,0 +1,10 @@
+@de_stolzenau|52.3|8.9|de|Stolzenau
+Weser Radpension|mh||3|Müsleringer Weserweg 36|31592||1fx|y5|o
+Gasthaus Beata|mh|||Krumme Straße 13|31592||1md|1d5|o
+Gästehaus Klosterblick Schinna|mh|||Klosterstraße 13|31592||1ti|1d4|o
+Gästehaus der Nationen|mh||||||1mv|185|o
+Hotel Sorban|h||||||1md|1d0|o
+Hotel zur Post|h|||Am Markt 10|31592||1mp|1db|o
+Privatzimmer Bänsch|mh|||Holzhäuser Weg 8|31592||1n3|1az|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1tl|1sg|mo
+Stadtvilla Stolzenau|ap||||||1nc|1cx|mo

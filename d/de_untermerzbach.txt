@@ -1,0 +1,4 @@
+@de_untermerzbach|50.0|10.7|de|Untermerzbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Villa Merzbach|ap||6|Neubaustraße 1|96190||z9|17x|mo
+Wandas Domizil mit Whirlpool|x|||Marktplatz 4|96190||||m|1

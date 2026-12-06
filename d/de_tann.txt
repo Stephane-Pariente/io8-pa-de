@@ -1,0 +1,12 @@
+@de_tann|50.5|9.9|de|Tann
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Zur Krone|h|||Am Stadttor 2|36142||138|y0|o
+Hotel Am Rathaus|h|||Marktplatz 16|36142||139|y7|o
+Pension Ditzel|mh|||Rockenstuhlstraße 12|36142||13r|zv|o
+Zur Schönen Aussicht|h|||Rhönbergstraße 17|36142||1b4|11w|o
+Ferienhaus Kellert|ap|||Breitenbergerweg 8|84367||||m|1
+Ferienhaus Kellert|ap|||Breitenbergerweg 8|84367||||m|1
+Ferienhof Eckl|ap|||Grasensee 10 a|84367||||m|1
+Ferienhof Eckl|ap|||Grasensee 10 a|84367||||m|1
+Ferienwohnung Schmidbauer|ap|||Kronwittener Str. 1|84367||||m|1
+Ferienwohnung Schmidbauer|ap|||Kronwittener Str. 1|84367||||m|1

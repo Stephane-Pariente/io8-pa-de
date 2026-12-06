@@ -1,0 +1,3 @@
+@de_kotz|48.3|10.1|de|Kötz
+Gasthaus Adler|mh||||||tt|1d1|o
+Gasthof zum Stern|mh|||Ortsstraße 4|89359||tq|1cd|o

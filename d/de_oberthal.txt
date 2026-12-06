@@ -1,0 +1,7 @@
+@de_oberthal|49.4|6.9|de|Oberthal
+Hotel Zoe|h||||||v7|1ga|o
+Momberg Stube|ah||||||vg|1bs|o
+Schullandheim Oberthal|ah||||||xb|1f6|o
+Zur Eiche|h|||Hauptstraße 86|66649||ug|1ge|o
+Chalet (nom non renseigné)|ch||||||vn|1h9|mo
+Ferienwohnung am Momberg|ap||||||vm|1bh|mo

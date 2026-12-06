@@ -1,0 +1,16 @@
+@de_erwitte|51.5|8.2|de|Erwitte
+Flair Hotel zur Therme|h|||Weringhauser Straße 19|59597||10n|16l|o
+Gerling|h|||Eichenweg 32|59597||z0|187|o
+Haus Christian|mh|||Aspenstraße 26|59597||105|196|o
+Haus Kemper|mh|||Weringhauser Straße 15|59597||10p|177|o
+Hellweg Motel|mo||||||v8|136|o
+Hotel Büker|h|||Am Markt 14|59597||vc|131|o
+Hotel Grüttner|h|||Salzstraße 15|59597||10y|18l|o
+KURHAUS Design Boutique Hotel|h|||Weringhauser Straße 9|59597||10o|185|o
+Motel Schlegel|mo|||Overhagener Weg 38a|59597||112|12s|o
+Pension Riekenbrauck|mh|||Wolfsangel 1|59597||10q|19n|o
+Pension Sellmann|mh|||Weringhauser Straße 1|59597||10i|18g|o
+Schloss Erwitte|h|4||Schloßallee 14|59597||w7|136|o
+Thermalhotel Kemper|h|3||Weringhauser Straße 15a|59597||10j|175|o
+salinenparc|h|||Mühlenweg 9|59597||106|16n|o
+Maison d'hôtes (nom non renseigné)|mh||||||zx|18h|mo

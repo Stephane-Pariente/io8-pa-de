@@ -1,0 +1,12 @@
+@de_walldorf|49.1|8.5|de|Walldorf
+Hotel Grünshof|h||13||||1l1|13g|o
+Astralis Hotel Domizil|h|||Schwetzinger Straße 50|69190||1lv|13d|o
+Gästehaus Scheuermann|mh|||Hauptstraße 9|69190||1k9|13a|o
+Hotel Ambiente|h|||Am Neuen Schulhaus 4|69190||1jt|13m|o
+Hotel Janson|h||||||1lj|13z|o
+Hotel Villa Bosco|h|||Hauptstraße 14-18|69190||1kc|13a|o
+Hotel Vorfelder|h|||Bahnhofstraße 28|69190||1jn|141|o
+Landhotel Sickinger Hof|h|||Schloßplatz 1|69190||1jw|12d|o
+Leonardo Hotel Heidelberg-Walldorf|h|||Roter Straße 2|69190||1it|zy|o
+L‘Auberge|h|||Banatstraße 13-15|69190||1my|14c|o
+Zum Erbprinzen|h|||Hauptstraße 13|69190||1k8|137|o

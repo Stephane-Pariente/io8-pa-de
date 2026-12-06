@@ -1,0 +1,4 @@
+@de_treuchtlingenauernheim|0|0|de|Treuchtlingen - Auernheim
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Tiny House "Hubert von Auernheim"|ap|||Links gegenüber von "Zum Kappensteig 3"|91757||||m|1
+Wilhelm Tinyhouse|ap|||Auf der Sünd 12|91757||||m|1

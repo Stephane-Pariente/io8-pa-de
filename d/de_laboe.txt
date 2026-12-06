@@ -1,0 +1,13 @@
+@de_laboe|54.2|10.1|de|Laboe
+Admiral Scheer|h||24|Strandstraße 92|24235||1ms|zu|o
+Admiral Scheer - Gästehaus|h||||||1mp|zz|o
+Bandholz|mh|||Hafenstraße 2|24235||1kq|xn|o
+Landhaus Arp|mh|||Oberdorf 6|24235||1kr|yt|o
+Park-Pension|mh|||Wiesenweg 4|24235||1la|y0|o
+Pension Jutta|mh|||Steiner Weg 10|24235||1l8|101|o
+Pension Szillus|mh||||||1jp|y0|o
+Seeterrassen|h|||Strandstraße 84-88|24235||1mm|zj|o
+Chalet (nom non renseigné)|ch||||24235||1ki|125|mo
+Ferienwohnung Thiele|ap||||24235||1jj|yg|mo
+Lee & Luv|ap|||Friedrichstraße 28|||1lm|y6|mo
+Liegeplatz TWEE|ap|||Koppelstraße 2|||1jk|yn|mo

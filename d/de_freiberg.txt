@@ -1,0 +1,49 @@
+@de_freiberg|50.7|13.1|de|Freiberg
+Alekto|h|4|70|Am Bahnhof 3|09599||1m8|1ux|o
+Hotel Kreller|h||37|Fischerstraße 5|09599||1o0|1vt|o
+Hotel Am Obermarkt|h||33|Waisenhausstraße 2|09599||1ob|1v1|o
+Hotel & Restaurant Mauck'sches Gut|h||20|Hornstraße 20|09599||1o5|1x4|o
+Landgasthof Fischer|h||20|Walterstal 57|09599||1uj|1kb|o
+Pension Reichel|mh||15|Bergstiftsgasse 13|09599||1mj|1wk|o
+Hotel Regenbogenhaus|h||13|Brückenstraße 5|09599||1n3|1pl|o
+Auberge Mistral|h||9|Pestalozzistraße 1|09599||1n5|1t9|o
+Altstadt-Hotel|h||8|Donatsgasse 3|09599||1oi|1ww|o
+Brauhof Freiberg|h||8|Körnerstraße 2|09599||1nj|1uv|o
+Zimmervermietung Sonntag|mh||8|Schöne Gasse 6|09599||1mv|1vw|o
+Hotel "Blaue Blume"|h||7|Donatsgasse 25|09599||1oj|1xa|o
+Pension Seilerberg|mh||6|Käthe-Kollwitz-Straße 22A|09599||1kq|1vw|o
+Schlossvilla|h|4|3|Beethovenstraße 11|09599||1oo|1u1|o
+Don 13|mh||1|Donatsgasse 13|09599||1oh|1x3|o
+DBI-Gästehaus|mh|||Halsbrücker Straße 36|09599||1s0|1wu|o
+Dr. Sigurd Bochmann|mh|||Obergasse 24|09599||1mt|1r3|o
+Elly Hostel|ah||||||1o3|1yp|o
+Gästehaus Heidi|mh|||Lange Straße 46|09599||1mu|1wf|o
+Gästehaus Lauer|mh|||Johannisstraße 17|09599||1mx|1ri|o
+Gästezimmer Heidel/Wagner|mh|||Schmiedestraße 17|09599||1o0|1xi|o
+Hotel Freyhof|h|||Mönchsstraße 1|09599||1pi|1vp|o
+Letzter Dreier|h||||||1h4|1s4|o
+Pension Altstadt|mh|||Meißner Gasse 35|09599||1pk|1wl|o
+Pension Hubertushof Freiberg|mh|||Hubertusweg 2|09599||1kj|1n5|o
+Pension Kreul|mh||||||1pt|1rd|o
+Pension Krone|h|||Herderstraße 4|09599||1oz|1vv|o
+Pension Schlegel|mh|||Nikolaigasse 2|09599||1or|1wh|o
+Pension Silberhof|mh|||Silberhofstraße 10|09599||1nd|1xh|o
+Pension St. Georg|mh|||Georgenstraße 5|09599||1mv|1sz|o
+Pension Wolf am Donatsturm|mh|||Donatsgasse 18|09599||1og|1x6|o
+Wohnunterkunft Schachtweg 4|mh|||Schachtweg 4|09599||1o2|20j|o
+b&b Altes Hinterhäusel|mh|3||Am Mühlgraben 14|09599||1p3|1wb|o
+Apartment "Altstadt Freiberg"|ap||4||||1oz|1wv|mo
+Himmel und Hölle - Ferienwohnung|ap||2|Nikolaigasse 1|09599||1oq|1w8|mo
+Silberstadt|ap||1|Poststraße 9|09599||1nn|1wn|mo
+Altes Hinterhäusel|ap|3||Wasserturmstraße 20|09599||1ol|1ww|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1n1|1ol|mo
+Ferienpension Marlies Bergk|ch|||Münzbachtal 56|09599||1r0|1vn|mo
+Ferienwohnung Am Hirtenplatz|ap|||Hirtengasse 14|09599||1ml|1u8|mo
+Ferienwohnung Christiansdorf|ap|||Weingasse 25|09599||1op|1w3|mo
+Ferienwohnung Garcia|ap|||Obergasse 12|09599||1n1|1sh|mo
+Ferienwohnung Hermanns Glück|ap|||Talweg 42|09599||1sd|23u|mo
+Ferienwohnung Pohl|ap|||Abraham-von-Schönberg-Straße 37|09599||1ox|1ox|mo
+Ferienwohnung Uhlig|ap|||Agricolastraße 29|09599||1ro|1tu|mo
+Gästewohnung im Theaterviertel|ap|||Borngasse 14|09599||1oe|1w2|mo
+Klewado|ch|||Hainichener Straße 201|09599||1ri|1dl|mo
+ZugZuflucht|ch|||Am Stollnhaus 1A|09599||1hf|1w9|mo

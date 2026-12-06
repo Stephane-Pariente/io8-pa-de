@@ -1,0 +1,15 @@
+@de_sinzing|48.8|11.8|de|Sinzing
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Donau-Hotel|h|||Am Reitfeld 12|93161||1hx|1sf|o
+Hotel Pension Schuderer|h||||||1he|1t6|o
+Hotel Röhrl|h|||Regensburger Straße 5|93161||1kw|1cr||1
+Pension Erber|mh|3|||||1kx|1e2|o
+Ferienwohnung Hönig|ap|||Kapellenweg 16|93161||||m|1
+Ferienwohnung Hönig|ap|||Kapellenweg 16|93161||||m|1
+Ferienwohnung Martina|ap|||Kelheimerstraße 3|93161||||m|1
+Ferienwohnung Simmerl|ap|||Pfarrsiedlungsstraße 5|93161||1ki|1cw|mo
+Ferienwohnung Villa Bachfischer|ap|||Kreuzseestraße 5|93161||||m|1
+Ferienwohnung im Labertal|ap|||Labertalstraße 15|930161||||m|1
+Ferienwohnung-Weigert-Sinzing|ap|||Kühblöß 1a|93161||||m|1
+Meir's Ferienwohnung|ap|||Am Brandlberg 1|93161||1ki|1ds|mo
+Stifterfelsen - Ferienwohnung|ap||||||1kl|1ex|mo

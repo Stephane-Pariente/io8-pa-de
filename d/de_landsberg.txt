@@ -1,0 +1,8 @@
+@de_landsberg|51.3|11.9|de|Landsberg
+H+ Hotel Leipzig-Halle (ehemals Ramada)|h|||Hansaplatz 1|06188||1lb|154|o
+Hotel Landsberg|h|||Florian-Geyer-Straße 4|06188||1sk|1x8|o
+Pension Landhaus|mh||||||1gb|14n|o
+Pension Rothe|mh||||||1lq|11p|o
+Pension Schepers|mh||||06188||1tf|yu|o
+Pension Simon|mh||||||1kt|18k|o
+Hôtel (nom non renseigné)|h||||||1si|1x9|mo

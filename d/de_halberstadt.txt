@@ -1,0 +1,19 @@
+@de_halberstadt|51.7|10.8|de|Halberstadt
+HBS Hotel|h||21|Pottstraße 1|38820||1la|2ah|o
+Landhotel Schäferhof Langenstein|h||21|Quedlinburger Straße 28A|38895||166|1gl|o
+Wehrstedter Hof|h|3|18|Schulstraße 1|38820||1ke|235|o
+Gästehaus Spiegelsberge|h|3|13|Spiegelsberge 5|38820||1cd|1w2|o
+Abtshof|h||||||1j3|1vp|o
+Antares|h||||||1j5|1s4|o
+Eiscafe Roseneck|mh|||Ernst-Haeckel-Straße 35, 36|38820||1gn|230|o
+Halberstädter Hof|h||||||1iz|1w1|o
+Hotel garni am Grudenberg|h||||||1ie|1vd|o
+K6 Seminarhotel|h|||Kirschallee 6|38820||1ce|1x7|o
+Parkhotel Unter den Linden|h|4||Klamrothstraße 2|38820||1ge|1yj|o
+Pension Alter Krug|mh|||Auf der Buche 89 a|38822||1sw|155|o
+Pension Ratsmühle|mh|||Hoher Weg 1|38820||1j7|1xj|o
+Pension zum kleinen Hunger|mh||||||1gl|1vd|o
+Prinz von Preußen Pension & Gaststätte|mh|||Hauptstraße 129|38822||1nx|132|o
+Sankt Florian|h|3||Gerberstraße 10|38820||1j3|1xn|o
+Villa Heine|h|||Kehrstraße 1|38820||1ir|23x|o
+Pension Victoria|ap|||Huystraße 50|38820||1kg|1vu|mo

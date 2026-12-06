@@ -1,0 +1,5 @@
+@de_schonaupfalz|48.9|7.6|de|Schönau (Pfalz)
+Gästehaus Herberger|mh|||Von-Gienanth-Straße 13|||18a|14p|o
+Hubertushof Longhorn Ranch|h|||Blumensteinstraße 9|66996||1a7|um|o
+Ferienhaus Werkhof|ch|||Von-Gienanth-Straße 3|||18b|14v|mo
+Ferienwohnung Südpfalz|ap|||Von-Gienanth-Straße 9-11|66996||18a|14r|mo

@@ -1,0 +1,10 @@
+@de_kitzingen|49.6|10.0|de|Kitzingen
+Bayerischer Hof|h|||Herrnstraße 2|97318||12f|18s|o
+Cavallestro|h|||Richthofen Circle 5|||158|1g6|o
+Esbach-Hof|h|||Repperndorfer Straße 3|97318||12f|16h|o
+Fränkischer Hof|h|||Königsplatz 4|97318||128|18e|o
+Hotel Deutsches Haus|h|||Schmiedelstraße 5|97318||11i|18q|o
+Hotel Zweng garni|h|||Egerländer Straße 4a|97318||109|1gc|o
+Kitzinger Hof|h|||Hindenburgring Süd 1|97318||11j|19c|o
+Schief & Schön|h||||||12e|19l|o
+Würzburger Hof|h|||Falterstraße 18|97318||11w|189|o

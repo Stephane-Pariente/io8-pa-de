@@ -1,0 +1,9 @@
+@de_schmolln|50.7|12.1|de|Schmölln
+Hotel Baum|h|||Brückenplatz 18|04626||1ip|1xf|o
+Hotel Jägerhof Leedenmühle|h||||||1fl|1n5|o
+Kirsch-Hof|mh|||Großbraunshain 18|04626||1xj|15z|o
+Landhotel Riedel|h|||48d|04626||1gu|1hj|o
+Reussischer Hof|h|3||Gößnitzer Straße 14|04626||1ib|1yu|o
+Zimmervermietung Junghannß Illsitz|mh|||Am Dorfplatz 5a|04626||1tc|23j|o
+Ferienwohnung Garrels|ap|||Großtauschwitz 2|04626||1vr|1rx|mo
+Ferienwohnung Liana von Cederstolpe|ap|||Beethovenplatz 6|04626||1hs|1x1|mo

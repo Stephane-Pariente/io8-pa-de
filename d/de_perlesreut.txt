@@ -1,0 +1,11 @@
+@de_perlesreut|47.3|10.1|de|Perlesreut
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Gruber|pe|||Marktplatz 38|94157|||||1
+Ferienwohnung Dreiländerblick|ap|||Ringelaier Str. 23|94157||||m|1
+Ferienwohnung Fischer|ap|||Ellersdorf 10|94157||||m|1
+Ferienwohnungen Friedl|ap|||Oberer Markt 6|94157||||m|1
+Ferienwohnungen Fuchs|ap|||Am Bandlberg 14|94157||vz|11p|m|1
+Ilztal-Ferienhof|ap|||Oberanschiessing 12|94157||||m|1
+Paulus Ferienhof|ap|||Prombach 1|94157||||m|1
+Seidl-Hof|ap|||Marchetsreut 24|94157||||m|1
+Winkelhof|ch||||||ve|11n|mo

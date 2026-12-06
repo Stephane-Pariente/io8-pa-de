@@ -1,0 +1,7 @@
+@de_waldmichelbach|49.4|8.7|de|Wald-Michelbach
+Birkenhof|h|||Stoewerstraße 20|69483||19j|10m|o
+Bäckerei Jäger; Pension Jäger|h|||Weinheimer Straße 30|69483||15n|ui|o
+Gasthaus Zum Goldenen Hirsch|mh|||Hauptstraße Süd 80|69483||yd|19f|o
+Gästehaus Buddhas Weg|mh|||Buddhas Weg 4|69483||13z|sb|o
+Ferienwohnung Sauter|ap|||Mühlstraße 16|69483||1id|16r|mo
+Waldnest Odenwald|ap||||||ub|16n|mo

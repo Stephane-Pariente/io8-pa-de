@@ -1,0 +1,4 @@
+@de_kremmen|52.6|12.9|de|Kremmen
+Alte Lebkuchenfabrik|mh||6|Berliner Straße 4|16766||18c|za|o
+Schloss Ziethen Hotel|h|||Alte Dorfstraße 33|16766||zf|wq|o
+Seelodge Kremmen|h|||Zum See 4a|16766||1di|zc|o

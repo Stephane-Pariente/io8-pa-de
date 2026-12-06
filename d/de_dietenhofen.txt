@@ -1,0 +1,8 @@
+@de_dietenhofen|49.2|10.5|de|Dietenhofen
+Rent a Apartment|h||13|Hans-Sachs-Straße 3|90599||1j5|1jd|o
+Brunnenhof|mh|||12|90599||1oy|1u2|o
+Hotel Restaurant Bauer|h||||||1lb|29g|o
+Moosmühle|h||||||1ii|1jm|o
+Schwarzer Adler|mh|||4|90599||1dk|1d3|o
+Maison d'hôtes (nom non renseigné)|mh||||||1dm|1d4|mo
+Mühlbauer Hof|ap|||26a|90599||1ln|zo|mo

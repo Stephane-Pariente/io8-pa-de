@@ -1,0 +1,55 @@
+@de_durbach|48.3|7.8|de|Durbach
+Hotel Ritter|h||87|Tal 1|77770||1i0|1oc|o
+Hotel-Restaurant Rebstock|h||40|Halbgütle 30|77770||1gx|1t6|o
+Hotel Restaurant Linde|h||20|Lindenplatz 1|77770||1hq|1q4|o
+Gasthaus Pension Hohberg|h||7|Hohenberg 11|77770||19v|1z9|o
+Gästehaus Wörner|mh||7|Vollmersbach 2a|77770||1gg|1kl|o
+Pension Panoramablick|mh||7|Clevnerstraße 17|77770||1h7|1lb|o
+Übernachten auf dem Gutshof|mh||5|Grol 4|77770||1i4|1nx|o
+BAUMANNs LANDHAUS|mh||4|Oberweiler 18|77770||1gf|1ts|o
+Gästehaus Benz|mh||4|Lindenplatz 11|77770||1hp|1po|o
+Weingut Freiherr von Neveu|mh||4|Hespengrund 11|77770||1je|1p1|o
+Ferienhof Laible|mh||3|Hatsbach 9|77770||1h3|1m0|o
+Lydia Burgmaier|mh||1|Klingelbergerstraße 5|77770||1h6|1jx|o
+Annelie Schilli|mh|||Lindenplatz 7|77770||1hp|1pu|o
+Badisch Rebland|mh|||Kirchplatz 11|77770||1ij|1nv|o
+Conway's Apartment|mh|||Laubengasse 7|77770||1hi|1p0|o
+Ferienhaus Benz|mh|||Hespengrund 1|77770||1i9|1o8|o
+Ferienhaus Wörner|mh|||Sendelbach 21|77770||1fr|1on|o
+Ferienwohnung B9|mh|||Burgunderstraße 9|77770||1gw|1kw|o
+Ferienwohnung Barbara Laible|mh|||Oberweiler 9|77770||1gl|1ts|o
+Ferienwohnung Büttner|mh|||Laubengasse 4|77770||1hq|1p7|o
+Ferienwohnung Danner|mh|||Heimbach 3a|77770||1ik|1rz|o
+Ferienwohnung Eckenfels|mh|||Brandeck 1|77770||1dd|1vq|o
+Ferienwohnung Haus Latt|mh|||Am Kochberg 5|77770||1hh|1pp|o
+Ferienwohnung Riedlinger|mh|||Clevnerstraße 5|77770||1hf|1l3|o
+Ferienwohnung Schönblick|mh|||Clevnerstraße 15|77770||1h8|1lb|o
+Ferienwohnung Wiedergrün|mh|||Wiedergrün 9a|77770||1lk|1m5|o
+Ferienwohnung Winzerhof Benz|mh|||Hatsbach 6|77770||1hh|1ml|o
+Ferienwohnung Wörner|mh|||Hilsbach 13|77770||1io|1mc|o
+Ferienwohnung am Lindenplatz|mh|||Lindenplatz 6|77770||1hq|1py|o
+Ferienwohnung auf der Langmatt|mh|||Langmatt 3|77770||1he|1ow|o
+Ferienwohnung dai Nonni|mh|||Burgunderstraße 12|77770||1gw|1kn|o
+Ferienwohnung Ölbergblick|mh|||Ruländerstraße 14|77770||1hb|1ka|o
+Ferienwohnungen Meier|mh|||Wiesenstraße 9|77770||1l6|1fx|o
+Gudrun Hurst|mh|||Obere Nachtweide 23|77770||1h6|1pn|o
+Gästehaus Uhl|mh|||Auf der Bünd 8|77770||1hp|1on|o
+Halterhof|mh|||An der Moos 1|77770||18g|230|o
+Haus Monika Werner|mh|||Halbgütle 11|77770||1hj|1s2|o
+Haus Radenz|mh|||Hespengrund 14|77770||1ix|1pc|o
+Haus am Kochberg|mh|||Am Kochberg 4|77770||1hh|1p8|o
+Josef Wörner|mh|||Obertal 7|77770||1fn|1uf|o
+Marlene Feger|mh|||Heidenkniestraße 5|77770||1h9|1oo|o
+Mayerhof|mh|||Obertal 21|77770||1cw|1x9|o
+Rebstock|h||||||1gx|1t1|o
+Ursula Watzke|mh|||Almstraße 29|77770||1hg|1js|o
+Weingut Alfred Huber|mh|||Lautenbach 2|77770||1el|1rm|o
+Winzerhof Mathias Männle|mh|||Lautenbach 6|77770||1da|1qj|o
+Winzerhof Meißner|mh|||Unterspring 7|77770||1ik|1qm|o
+Winzerhof Werner|mh|||Sendelbach 12|77770||1g8|1oc|o
+Winzerhof Wörner|mh|||Hatsbach 7|77770||1he|1m7|o
+Winzerhof im Wiedergrün|mh|||Wiedergrün 3|77770||1l9|1n0|o
+Zwölf Kirschen|mh|||Gartenstraße 12|77770||1m2|1e5|o
+Ferienhof Hölzleberg|ch||4|Hölzleberg 1|77770||190|229|mo
+Ferienhof Hermannswald|ch|||2|77770||17d|1y8|mo
+Ritterhof|ch|||Ritterberg 1|77770||18l|1wa|mo

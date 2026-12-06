@@ -1,0 +1,5 @@
+@de_teisendorf|47.7|12.7|de|Teisendorf
+Haus Chiemgau Kolping-Familienhotel|h|||Dechantshof 3|83317||14e|11x|o
+Haus Sonnbichl|mh|||7|83317||16s|yr|o
+Hotel Gut Edermann|h|||2|83317||1af|u0|o
+Lohnerhof|mh|||15|83317||1cl|15l|o

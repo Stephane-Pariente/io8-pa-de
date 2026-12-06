@@ -1,0 +1,6 @@
+@de_haiger|50.6|8.0|de|Haiger
+Hotel Tannenhof|h|3|54|Am Schimberg 1|35708||110|1ct|o
+Fiester Hannes|h|||Flammersbacher Straße 9|57299||12b|13z|o
+Gasthof Zur Kalteiche|mh|||Kalteiche 25|35708||1ab|171|o
+Hotel Reuter|h|||Hauptstraße 82|35708||13m|1kf|o
+Landhaus Mühlenhof|h|||Mühlenhof 1|35708||1py|1r0|o

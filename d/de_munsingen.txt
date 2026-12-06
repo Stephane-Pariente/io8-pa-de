@@ -1,0 +1,13 @@
+@de_munsingen|48.2|9.3|de|Münsingen
+Hotel Gasthof Hermann|h|4|43||||1n7|1i4|o
+Herrliche Auszeit|mh||3||||10m|1j3|o
+Eventhotel (OF6)|h|||Biosphärenallee 15|||1nq|1td|o
+Eventhotel (SO2)|h|||Biosphärenallee 11|||1nm|1tc|o
+Hotel BT7|h||||||1oa|1sx|o
+Hotel BT9|h||||||1o9|1t5|o
+Land- und Ferienhotel Wittstaig|h|||Wittstaig 10|72525||xd|1la|o
+M4|h|||Biosphärenallee 6|||1ni|1tg|o
+So1|h|||Biosphärenallee 11|||1ni|1tc|o
+Wanderheim Burg Derneck|ah||||||ud|1in|o
+Donau Home|ap|||Robert-Bosch-Straße 4/3|72525||1o2|1bp|mo
+Hofgut Uhenfels|ap||||||1ws|1b3|mo

@@ -1,0 +1,7 @@
+@de_rauenberg|49.1|8.5|de|Rauenberg
+Hotel-Gasthof Frohmüller|h||11|Wieslocher Straße 36|69231||1b0|1k4|o
+Hotel Kraski Frohmüller|h|||Hohenaspen 58|69231||1cd|1j6|o
+Hotel Restaurant Gutshof Menges|h|||Suttenweg 1|69231||1cr|1lp|o
+Landgasthof Gänsberg|h||||||1dk|1fh|o
+Pension Greulich|mh||||||187|1mw|o
+Winzerhof|h|||Bahnhofstraße 6|69231||1a8|1ma|o

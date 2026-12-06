@@ -1,0 +1,10 @@
+@de_neuhausenerzgeb|50.5|13.3|de|Neuhausen/Erzgeb.
+An der Trebe|mh||1||||1c4|1ai|o
+Ferienhaus “Erika”|mh|||Saydaer Weg 3|09544||1e2|18g|o
+Ferienhotel Goldhübel|h||||||1e6|1fe|o
+Hotel Dachsbaude & Kammbaude|h|||Heidelbach 3|09544||179|1cx|o
+Inge's Hüte und Mützen Lad'l|mh|||Brüxer Straße 11|09544||1ca|1aj|o
+Landhaus Purschenstein|h|||Freiberger Straße 12|09544||1dk|192|o
+Schloß Purschenstein|h|||Purschenstein 1|09544||1cy|19e|o
+Zur edlen Krone|mh|||Frauenbachstraße 56|09544||1b2|1dt|o
+Maison d'hôtes (nom non renseigné)|mh|||Freiberger Straße 11|09544||1d2|18x|mo

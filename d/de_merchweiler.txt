@@ -1,0 +1,5 @@
+@de_merchweiler|49.2|6.9|de|Merchweiler
+Haupert|h||||||18a|1bd|o
+Hotel - Bistro - Europa|h|||Illinger Straße 64|66589||1c0|1d1|o
+Tivoli|ah|||Kapellenstraße 1|66589||18k|15x|o
+Maison d'hôtes (nom non renseigné)|mh|||Hauptstraße 3|66589||18t|1ai|mo

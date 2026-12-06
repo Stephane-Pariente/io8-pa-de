@@ -1,0 +1,3 @@
+@de_hochstadt|0|0|de|Höchstädt
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+ZUR GLOCKE Restaurant und Hotel|h|||Friedrich-von-Teck-Straße 12|89420|||||1

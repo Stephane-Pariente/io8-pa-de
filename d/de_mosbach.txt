@@ -1,0 +1,10 @@
+@de_mosbach|49.2|8.9|de|Mosbach
+Lamm|h|3|51|Hauptstraße 59|74821||16l|1wi|o
+Restaurant und Cafe Haaß|mh||5|Im Weiler 8|74821||1c3|1r5|o
+Gasthof Hirsch|h||||74821||1i7|1is|o
+Hotel Schwanen|h|||Schloßgasse 8-10|||165|1we|o
+Hotel-Gasthof-Destille Eisenbahn|h|||Kantstraße 29|74821||15g|1mn|o
+Jugendherberge Mutschlers Mühle|ah|||Zur Alten Mühle 6|74821||13f|1nc|o
+Zum Amtsstüble|h|||Lohrtalweg 1|74821||17e|1x5|o
+Chalet (nom non renseigné)|ch|||Kurfürstenstraße 71|74821||1jo|1sx|mo
+Pension Neckarsteig|ch|||Am Henschelberg 21|74821||16j|1ul|mo

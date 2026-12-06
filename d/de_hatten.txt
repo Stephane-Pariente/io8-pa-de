@@ -1,0 +1,15 @@
+@de_hatten|52.9|8.1|de|Hatten
+Gasthof Zur Mühle|h||13|Munderloher Straße 39|26209||184|1xt|o
+Ferienhaus op'n Klüterort|mh||6|Nutteler Straße 9|26209||11w|2h6|o
+Alte Post - Historisches Wirtshaus|mh|||Huntloser Straße 8|26209||ui|1p0|o
+Evangelische Gästehäuser Sandkrug e.V.|mh|||Oldenburger Weg 1|26209||199|133|o
+Ferienhof Schmeder Heide|mh|||Dingsteder Straße 53|26209||z0|24l|o
+Gasthaus Ripken|h|||Borchersweg 150|26209||1a4|1e6|o
+Hotel Meiners|h|||Dorfstraße 17|26209||15g|1is|o
+Hotel Schützenhof Kirchhatten|h|||Dingsteder Straße 27|26209||wt|20b|o
+Zum Deutschen Hause - Hotel und Restaurant|h|||Marktplatz 2|26209||wr|1xb|o
+Ferienwohnung Familie Hillen|ap||3|Hatter Weg 137|26209||12d|1h7|mo
+Appartement touristique (nom non renseigné)|ap||||||13g|1eq|mo
+Chalet (nom non renseigné)|ch|||Nach der Höhe 4|||150|2h8|mo
+Haverkamps Gästehaus|ch||||||1c7|27n|mo
+Hof Suhrkamp|ap||||||t8|1pn|mo

@@ -1,0 +1,6 @@
+@de_rohr|49.2|10.3|de|Rohr
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Berggasthof Charlottenhaus|h||||||b0i|1cn|o
+BnB-Regelsbach|mh|||Schulstraße 3|91189||1bm|52o|o
+Hotel Sixt|h|3||Asamstraße 1|93352|||||1
+Hotel zum Kloster|h|||Kloster 7|98530||al7|1nb|o

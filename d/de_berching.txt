@@ -1,0 +1,14 @@
+@de_berching|49.0|11.3|de|Berching
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Alte Dorfschule|mh||||||xg|1aq|o
+Altstadthotel Brauerei-Gasthof Winkler|h|||Reichenauplatz 22|92334|||||1
+Altstadthotel Winkler|h||||||to|12v|o
+Ferienhof Haus Sulztal|pe|||Eglasmühle 12|92334|||||1
+Gasthaus Wegscheid|mh||||||uc|1hk|o
+Hotel - Restaurant Gewürzmühle|h|||Gredinger Straße 2|92334||tw|11h|o
+Hotel Krone|h||||||t6|142|o
+Post Berching|h|4||Johannesbrücke 5|92334||ti|13x||1
+Zum Dallmayr Hotel Garni|h|||Reichenauplatz 5|92334||tj|12q||1
+Zur Blauen Traube|h|||Pettenkoferplatz 3|92334||tj|137|o
+Blaser|ap||||||uo|10v|mo
+Ferienwohnung Essigkrug|ap||||||u1|12m|mo

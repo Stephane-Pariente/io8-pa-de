@@ -1,0 +1,12 @@
+@de_badwimpfen|49.1|9.0|de|Bad Wimpfen
+Gästehaus Casa Floris|mh||||||zu|18y|o
+Gästehaus zur Sonne|h|||Langgasse 3|74206||zv|18y|o
+Hotel Herberge zur Traube|h||||74206||zx|19x|o
+Hotel Klosterkeller|h|||Hauptstraße 39|74206||zx|196|o
+Hotel Neckarblick|h|3||Erich-Sailer-Straße 48|74206||11n|17m|o
+Hotel Neues Tor|h|||Biberacher Straße 1|74206||zf|19f|o
+Hotel Wagner|h||||||105|192|o
+Hotel am Kurpark|h||||||10t|17t|o
+Quality Hotel am Rosengarten|h|||Osterbergstraße 16|74206||110|17q|o
+New Age Boardinghouse|ap|||Albert-Maier-Straße 5/1|74206||zz|160|mo
+Pension Anno & Dato|ap|||Marktrain 14|74206||105|195|mo

@@ -1,0 +1,8 @@
+@de_waldbrol|50.7|7.5|de|Waldbröl
+DJH Jugendherberge Waldbröl „Panarbora“ - Naturerlebnispark|ah||36|Nutscheidstraße 1|51545||18e|to|o
+Baumhäuser|ah||||||18s|tf|o
+Erlebnisdorf Afrika|ah||||||18w|u3|o
+Erlebnisdorf Asien|ah||||||18q|u8|o
+Erlebnisdorf Südamerika|ah||||||18u|uc|o
+Gästehaus Sachs|h||||||1nr|17g|o
+Hotel Boxberg|h|||Kaiserstraße 113|51545||1er|10l|o

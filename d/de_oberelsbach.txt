@@ -1,0 +1,6 @@
+@de_oberelsbach|50.3|10.0|de|Oberelsbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Landhaus Hubertus|h|3||Röderweg 9|97656||z5|106|o
+Ferienwohnungen Huter|ap|||Marktstraße 8|97656||137|wx|mo
+Umweltbildungsstätte Oberelsbach|x|||Auweg 1|97656||13g|xd|m|1
+Wohnmobilstellplatz Oberelsbach|x|||Gangolfsstraße 25|97656||||m|1

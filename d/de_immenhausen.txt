@@ -1,0 +1,7 @@
+@de_immenhausen|51.3|9.3|de|Immenhausen
+Zum Alten Forsthaus|h||13|Kasseler Straße 20|34376||wk|1tu|o
+Ratskeller|mh||4|Marktplatz 1|34376||zc|1e6|o
+Hôtel (nom non renseigné)|h||||34376||z9|1dz|mo
+Melkerstübchen|ap||||||xj|1o8|mo
+Ostwind|ap||||||xi|1o8|mo
+Rittergut Mühlenhof|ap||||||103|1b1|mo

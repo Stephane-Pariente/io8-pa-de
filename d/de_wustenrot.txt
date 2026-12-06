@@ -1,0 +1,13 @@
+@de_wustenrot|48.9|9.3|de|Wüstenrot
+Hotel Raitelhof Resort|h|4|||||1dz|16r|o
+Hotel Restaurant Café Schönblick|h|||Kretschmerstraße 1|71543||1er|18h|o
+Naturfreundehaus Steinknickle|ah|||Naturfreundeweg 21|71543||1lt|1d9|o
+Pension Maienfels|mh|||Wendelshälden 11|71543||1ob|1ls|o
+Zum Goldenen Ritter|mh||||||1a0|17b|o
+Auberge de jeunesse (nom non renseigné)|ah|||Schönblickstraße 39|71543||1dy|16r|mo
+Ferienwohnung Schmidgall|ap|||Hirtenring 4|71543||1nz|1k1|mo
+Ferienwohnung Wagner|ap|||Wilhelmstraße 46|71543||1ed|1aw|mo
+Ferienwohnung Waldbüßer|ap|||Schmellenhöfer Straße 24|71543||1ek|11j|mo
+Ferienwohnung Zum Kreuzritter|ap|||Bernbach 4|71543||1iq|153|mo
+Ferienwohnung am Spatzenwald|ap|||Löwensteiner Straße 103|71543||1h8|17c|mo
+Hôtel (nom non renseigné)|h||||||1dw|16u|mo

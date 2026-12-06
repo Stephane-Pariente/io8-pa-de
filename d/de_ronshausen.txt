@@ -1,0 +1,31 @@
+@de_ronshausen|50.8|9.7|de|Ronshausen
+Gasthaus zur Krone|mh||12|Kasseler Straße 5|36217||152|17x|o
+Alte Post|mh|||Postweg 9|36217||14r|1a0|o
+A13|ch|||Wildes Loch 13A|36217||1as|1pe|mo
+B44|ch|||Trimmelskopf 44B|36217||1b9|1q5|mo
+B54|ch|||Trimmelskopf 54B|36217||1b5|1qa|mo
+B55|ch|||55b|36217||1b5|1qc|mo
+C31 Living|ch|||Pfaffengraben 31C|36217||1b9|1pc|mo
+C7|ch|||Auerhahnring 7C|36217||1b7|1p4|mo
+C9|ch|||Auerhahnring 9C|36217||1ba|1p7|mo
+Casa Nana (B51)|ch|||Trimmelskopf 51B|36217||1b7|1q4|mo
+Ferienhaus Killmer|ch|||Steinbachgasse 3D|36217||1bj|1pn|mo
+Ferienhaus Machtlos|ch|||An der Sommerwand 16A|36217||1av|1pi|mo
+Ferienhaus Poli Agapi|ch|||Pfaffengraben 26C|36217||1b2|1p9|mo
+Ferienhaus Sweet Home|ch|||Am Ahnenberg 17C|36217||1b1|1p1|mo
+Ferienhaus Waldblick|ch|||Auerhahnring 1D|36217||1bh|1pj|mo
+Ferienhaus Waldhessen C35|ch|||Auf der Herbsthöhe 35C|36217||1b1|1pc|mo
+Ferienhaus am Wald (D17)|ch|||Burbachgasse 17D|36217||1bn|1q3|mo
+Haus Ausblick (C48)|ch||||||1b6|1pj|mo
+Haus B45|ch|||Trimmelskopf 45B|36217||1b9|1q2|mo
+Haus Eulennest (C4)|ch|||Auerhahnring 4C|36217||1b4|1p0|mo
+Haus Kirschblüte (C12)|ch|||Auerhahnring 12C|36217||1bd|1pb|mo
+Haus Kornblume - A9|ch|||Wildes Loch 9A|36217||1aq|1p5|mo
+Haus Majda (B43)|ch|||Trimmelskopf 43B|36217||1b9|1q7|mo
+Haus Mohnblume (C6)|ch|||Auerhahnring 6C|36217||1b6|1p3|mo
+Haus Sonnenblume|ch|||An der Sommerwand 7A|36217||1as|1oz|mo
+Haus Sonnenschein (B53)|ch|||Trimmelskopf 53B|36217||1b6|1q8|mo
+Haus Waldhorizont|ch|||An der Spielwiese 45C|36217||1b4|1pg|mo
+Haus Wigwam (A18)|ch|||An der Sommerwand 18A|36217||1au|1pe|mo
+Haus Winnetou|ch|||Auerhahnring 28B|36217||1az|1q5|mo
+Lifeart FAIRienhaus|ch|||Am Ahnenberg 16C|36217||1b0|1p1|mo

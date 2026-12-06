@@ -1,0 +1,19 @@
+@de_alpirsbach|48.2|8.2|de|Alpirsbach
+Alpirsbacher Hof|h|||Bahnhofstraße 7|72275||141|1jl|o
+Erlenhof|mh||||||17r|1nn|o
+Gasthaus Café Waldesruh|mh||||||180|282|o
+Haus Broska Privatzimmer|mh||||||144|1i0|o
+Heimbachmühle|h||||||199|26m|o
+Hotel Rössle|h|3||Aischbachstraße 5|72275||145|1ks|o
+Landgasthof Adler|mh||||||18b|1n8|o
+Landgasthof Sonne|h|||Im Aischfeld 2|72275||13u|20b|o
+Landgasthof Untere Mühle|h|||Untere Mühle 2|72275||1by|1mj|o
+Schwanen-Post|h||||||149|1kk|o
+Vogtsmichelhof|mh||||||1cf|1mo|o
+Zentrum Silberdistel|mh|||Sonnenweg 11|72275||15f|1lo|o
+Chalet (nom non renseigné)|ch|||Metzgersbauernhöfe 4|72275||1dv|1oc|mo
+Ferienhaus Bulach|ch|||Alte Reinerzauer Straße 61|72275||18m|1c3|mo
+Ferienhaus Maisch|ch||||||11r|22q|mo
+Haus Höhneck 1|ch|||Am Höhneck 1|72275||152|1ks|mo
+Meisterhaus Alpirsbach|ap|||Reutiner Steige 6|72275||143|1kw|mo
+Urlaub Im Kulturdenkmal|ap||||||14t|1kj|mo

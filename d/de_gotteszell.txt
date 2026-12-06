@@ -1,0 +1,5 @@
+@de_gotteszell|0|0|de|Gotteszell
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gästehaus Treml|pe|||Schulstr. 11|94239|||||1
+Pension Friedrich|pe|||Weihmannsried 24|94239|||||1
+Ferienwohnung Kramheller|ap|||Batzerhangstr. 14|94239||||m|1

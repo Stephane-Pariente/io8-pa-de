@@ -1,0 +1,4 @@
+@de_bienenbuttel|53.0|10.3|de|Bienenbüttel
+Hotel Zur alten Wassermühle|h|||Uelzener Straße 18|29553||12u|1hf|o
+Zur Eiche - Gasthaus, Pension|mh|||Hufeisenstraße 2|29553||12q|1yq|o
+Hôtel (nom non renseigné)|h||||||16z|17l|mo

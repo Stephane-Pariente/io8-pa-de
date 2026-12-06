@@ -1,0 +1,5 @@
+@de_ziesar|52.1|12.1|de|Ziesar
+Asia Bistro|mh|||Breiter Weg 20|14793||1a5|1he|o
+Burg Hotel|h|3||Frauentor 5|14793||1as|1fv|o
+Pension Eulenmühle|mh||||||1f6|1zq|o
+Zum Bergfried|mh|||Mühlentor 4|14793||19k|1fy|o

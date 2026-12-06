@@ -1,0 +1,8 @@
+@de_eichenzell|50.3|9.5|de|Eichenzell
+Hotel & Landgasthof Kramer|h||34|Fuldaer Straße 4|36124||1hy|1ib|o
+Gasthof "Zum Schwarzen Ross"|mh||26|Am Marktplatz 1|36124||1da|1zm|o
+Landgasthof Buch|mh||20|Talstraße 27|36124||1dp|1ps|o
+Zum Eichenzeller|h|3|18|Rhönhof 5|36124||1gd|1lt|o
+Gasthof "Waidmannsheil"|mh||3|Hanauer Straße 1|36124||1fv|1aw|o
+Montari Boarding House|mh|||Rhönstraße|36124||1da|1z2|o
+Villa am Eck|ch|||Am Riedrain 13|||1gy|1h2|mo

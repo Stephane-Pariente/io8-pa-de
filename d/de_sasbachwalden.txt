@@ -1,0 +1,15 @@
+@de_sasbachwalden|48.5|8.0|de|Sasbachwalden
+Adler Apartments|mh||22|Kirchweg 1|77887||wt|z7|o
+Gasthaus Bischenberg|mh|||Bergstraße 23|77887||wr|149|o
+Gästehaus Rösch|mh|||Murberg 2|77887||xn|125|o
+Hotel Berggasthof Schwarzwaldperle|h|||Brandmatt 18|77887||vo|19k|o
+Hotel Der Engel|h|||Talstraße 14|77887||x8|y8|o
+Hotel Grüner Baum|h|||Brandmatt 24|77887||vi|19z|o
+Hotel Spinnerhof|h|||Am Schloßberg 8|77887||w0|13v|o
+Naturhotel Holzwurm|h|||Am Altenrain 12|77887||vr|zo|o
+Pension Helga|mh|||Bergstraße 27|77887||wx|144|o
+Pension am Weinberg|mh|||Guthaltweg 12|77887||xn|y2|o
+Relax Hotel Tannenhof|h|||Murberg 6|77887||y1|11r|o
+Schlafen im Weinfass|mh|||Bergstraße 7|77887||up|12f|o
+Chalet Oma Ludwin|ch|||Am Hohacker 3c/d|77887||w0|10o|mo
+Ferienwohnungen "Haus Bachmatt"|ap|||Bachmatt 23|77887||y1|zo|mo

@@ -1,0 +1,5 @@
+@de_mehren|50.0|6.7|de|Mehren
+Gasthaus Bürgerstube|mh||||||1dm|1co|o
+Pension Michels-Roden|mh|||Darscheider Straße 8|54552||1eb|1cd|o
+Wagners Landhaus|mh|||Am Weyersberg 18|54552||1dp|1g9|o
+Appartement touristique (nom non renseigné)|ap|||Hauptstraße 23a|||1dh|1dz|mo

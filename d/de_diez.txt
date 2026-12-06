@@ -1,0 +1,14 @@
+@de_diez|50.2|7.9|de|Diez
+Zum Kreuzhof|h||8|Ernst-Scheuern-Platz 3|65582||1bd|ug|o
+City-Hotel-Garni-Diez|h|||Bergstraße 8|65582||1bw|um|o
+DJH Jugendherberge Diez|ah|||Schloßberg 8|65582||1bp|tq|o
+Penzion Bed & Breakfast|mh|||Alte Lahnbrücke 2|||1bl|td|o
+Villa Oranien|h|||Lorenzstraße 14|65582||1bv|x3|o
+Wilhelm von Nassau|h|3||Weiherstraße 36-38|65582||1bc|110|o
+Ferienhaus-ImObstgarten-Diez|ap|||Oberwirtstraße 28|65582||1af|z5|mo
+Ferienwohnung Calypso|ap|||Zum Mühlchen 12|65582||1f2|u4|mo
+Ferienwohnung Fernblick|ap|4||In der Ruhstatt 29|65582||1ce|yf|mo
+Ferienwohnung Roland|ap|||In der Au 32|65582||1b6|s4|mo
+Ferienwohnung in Diez|ap|3||Louise-Seher-Straße 7a|65582||1c3|x4|mo
+Haus Monreal|ap||||||1bn|ta|mo
+Wurmelhaus|ap|||Schlesierstraße 12|65582||1ac|vz|mo

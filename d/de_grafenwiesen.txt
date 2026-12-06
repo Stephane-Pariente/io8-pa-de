@@ -1,0 +1,28 @@
+@de_grafenwiesen|47.4|7.6|de|Grafenwiesen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Buchbergerhof|h|||Thenrieder Weg 29|93479||e07|14ph|o
+Ferienhotel Birkenhof|h|4||Auf der Rast 7|93479||dwh|14t2|o
+Gästehaus Fidelis|pe|||Berghäuser Straße 18|93479||dvm|14qu||1
+Landhotel Buchbergerhof|h|||Thenrieder Weg 25|93479|||||1
+Landhotel Christopherhof|h|||Berghäuser Straße 31|93479||dv8|14r5|o
+Pension Holbeck|mh|||Altwiesenweg 4|93479||dv1|14re|o
+Pension Osserblick|pe|||Schönbuchen 30|93479||duj|14wi||1
+Pension Schönbuchen|pe|||Schönbuchen 14|93479||duu|14x0||1
+Spirit & SPA Birkenhof am Elfenhain|h|||Auf der Rast 7|93479|||||1
+Urlaub bei Uschi|mh||||||e01|14q2|o
+CU Ferienwohnungen|ap|||Kaitersbergweg 25-27, Wg Nr. 31+32|93479||||m|1
+Ferienhaus Holbeck|ch|||Altwiesenweg 5|93479||dv2|14rl|mo
+Ferienhaus Späth|ap|||Buchenweg 20|93479||1cl|fih|m|1
+Ferienwohnung "WaldWanderWohnung"|ap|||Berghäuser 71|93479||||m|1
+Ferienwohnung "Woidblick"|ap|||Kaitersbergweg 15|93479||||m|1
+Ferienwohnung Maria|ap|||Kaitersbergweg 25-27 Wohn. Nr. 42|93479||16jx|2pv|m|1
+Ferienwohnung Mühlbauer Max|ap|||Perlingerstraße 9|93479||||m|1
+Ferienwohnung Pallasch|ap|||Kaitersbergweg 14|93479||||m|1
+Ferienwohnung Roswitha|ap|||Ahornweg 6|93479||||m|1
+Ferienwohnung Spöttl|ap||||||1co|fic|mo
+Ferienwohnung Waldweg|ap|||Waldweg 6|93479||zfu|1fg|m|1
+Ferienwohnung Weißthanner|ap|||Watzlhof 13|93479||||m|1
+Gästehaus Reutemann|ap||||||1cg|fif|mo
+Hôtel (nom non renseigné)|h||||||dva|14r3|mo
+Werner's Wildgatter|ap|||Kaitersbergweg Weg 25-27, Wg.Nr. 44|93479||||m|1
+Wildgatter Siebachmeyer|ap|||Kaitersbergweg 25 - 27, Wg Nr. 9|93479||||m|1

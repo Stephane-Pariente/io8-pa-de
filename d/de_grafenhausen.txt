@@ -1,0 +1,15 @@
+@de_grafenhausen|47.6|8.1|de|Grafenhausen
+Brauereigasthof Rothaus|h|||Rothaus 2|79865||1i8|143|o
+Feldbergblick|mh|||Talblickweg 7|79865||1hc|13u|o
+Guesthouse-Ritzmann|mh||||||1cm|180|o
+Gästehaus Tannenhof (Deutsche Bundesbank)|h|||Rothauser Straße 17|79865||1hg|14w|o
+Haringerhof|h|||Brandhaldenweg 1|||1b8|17q|o
+Hofgut Dürrenbühl|mh||||||1kc|11p|o
+Pension Kramer|mh|||Schaffhauser Straße 18|||1cn|191|o
+Schlüchtmühle|h|||Tannenmühleweg 4|||19g|1dh|o
+Schwarzwald Lodge|h||||||1h3|158|o
+Zum Löwen|h|||Balzhauser Weg 5|79865||1nk|zx|o
+Chalet (nom non renseigné)|ch||||||1g5|14l|mo
+Chalet (nom non renseigné)|ch||||||1i3|11d|mo
+Feriendorf Grafenhausen|ch||||||1g2|14h|mo
+Maison d'hôtes (nom non renseigné)|mh|||Talblickweg 6|79865||1hf|13v|mo

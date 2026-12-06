@@ -1,0 +1,26 @@
+@de_gera|50.7|11.9|de|Gera
+Victor's Residenz-Hotel Gera|h|4|144|Berliner Straße 38|07545||1fv|1f0|o
+Gewürzmühle|h|3|29|Clara-Viebig-Straße 4|||1cc|1cv|o
+Pension Zum Obstler|mh||4|Liebschwitzer Straße 121|07551||14p|1fo|o
+1880 Lofthaus|h|||Greizer Straße 50|07545||1ca|1fm|o
+Am Galgenberg|h|||Laasener Straße 108|07546||1ez|1i5|o
+Apart Hotel Gera|h|||Hofer Straße 12d|07548||15x|10c|o
+B&B Hotel|h|||Schülerstraße 22|07545||1bt|1e4|o
+Bauernhäuschen|mh|||Gessentalstraße 6|07551||183|1gp|o
+Ferienhaus Lola|mh|||Wachholderbaum 22|07554||1s8|1hw|o
+Gaststätte und Pension Kutschbach|h|||Collis 2|07554||17w|1ob|o
+Hotel und Gasthof Kalte Eiche|h|||Ernseer Straße 21|07548||1d4|11r|o
+Jugendwaldheim Gera-Ernsee|ah||||||1ex|13t|o
+Landhotel-Pension Trebnitzer Hof|h|||Trebnitz 2|07554||1ih|1r0|o
+Mercure|h|||Gutenbergstraße 2a|07548||1f2|1bb|o
+Pension "Gleis 7"|mh|||Sachsenplatz 1|07545||1bf|1dk|o
+Pension "Trebnitzer Hof"|mh|||Trebnitz 3|07554||1im|1r1|o
+Pension Hogan|mh|||Röpsen 34|07554||1n0|1mf|o
+Promenaden Hotel|h|||Theaterstraße 4|||1ev|1cq|o
+Schimmel|mh|||Ronneburger Straße 18|07546||1dz|1mr|o
+Take Off|mh|||Ronneburger Straße 74|07546||1ei|1sj|o
+Zum Stern|mh|||Schenkendorfstraße 5|07548||17v|1bq|o
+Zwergenschlösschen|h||||07548||1i5|17v|o
+F. Walther|ap|||Roschützer Straße 51|07552||1l8|1ei|mo
+Ferienwohnung Am Wintergarten|ap||||||19i|1fv|mo
+Maison d'hôtes (nom non renseigné)|mh|||Liebschwitzer Straße 118|07551||14t|1fo|mo

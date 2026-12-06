@@ -1,0 +1,8 @@
+@de_moser|52.1|11.6|de|Möser
+Landgasthof Lostau „Zur Erholung“|h||17|Möserstraße 27|39291||u7|131|o
+Landhotel Trogbrücke|h||10|Elbstraße 6d|39291||zy|sy|o
+Kreta|h|||Biesengrundbreite 19|39291||uo|1g9|o
+Landhaus Möser|h|||Thälmannstraße 1|39291||wz|1fo|o
+Pension Sonnenschein|mh|||Thälmannstraße 8|39291||wo|1hf|o
+Pension Unser Paradies|mh|||An der Trogbrücke 1|39291||10x|st|o
+Zur Grünen Tanne|mh|||Chausseestraße 14|39291||10q|1nl|o

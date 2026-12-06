@@ -1,0 +1,9 @@
+@de_hohrgrenzhausen|50.3|7.5|de|Höhr-Grenzhausen
+Burghotel Grenzau|h||30|Burgstraße 13|56203||15v|17h|o
+Hotel Garni Zur Traube|h|||Beethovenstraße 4|56203||129|18o|o
+Hotel Heinz|h|||Bergstraße 77|56203||10j|1fd|o
+Hotel Nassauer Hof|h|||Rathausstraße 46|56203||124|1ao|o
+Hotel Zugbrücke Grenzau|h|||Brexbachstraße 11-17|56203||167|18x|o
+Pension Oelschlegel|mh|||In der Birkenflur 1|56203||14u|16k|o
+Silicium|h|||Schillerstraße 2-4|56203||13k|187|o
+Ehemaliges STw Grenzau Ost|ch||||||18d|1am|mo

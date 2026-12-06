@@ -1,0 +1,5 @@
+@de_kargow|53.3|12.6|de|Kargow
+Kranichrast|h||31|Schwarzenhof 15a|17192||193|1jv|o
+Bunte Kuh|mh|||Damerower Straße 8|17192||1ez|183|o
+Ferienhaus Rohrdommel|ch|||Speck 15|17192||12g|1va|mo
+Landhaus Speck|ch|||Speck 23|17192||12g|1ul|mo

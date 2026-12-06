@@ -1,0 +1,8 @@
+@de_stettenamkaltenmarkt|48.0|8.9|de|Stetten am kalten Markt
+Gasthaus zum Kreuz|h|||Hauptstraße 9|72510||xi|1dp|o
+Gasthof Schwanen|mh|||Ebinger Straße 1|72510||148|1hl|o
+Haus Sebastian|mh||||||14e|1ir|o
+Hotel Gasthof Rössle|h|||An der Hilb 13|72510||142|1hh|o
+Landgut Untere Muehle|h||||||1bl|1ia|o
+Naturfreundehaus Donautal|ah|||3|72510||sc|19f|o
+Schmeienblick|mh||||||145|1ic|o

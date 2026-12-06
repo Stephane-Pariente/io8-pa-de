@@ -1,0 +1,5 @@
+@de_dorzbach|49.2|9.5|de|Dörzbach
+Ferienhof Marina|h||||||1js|1i6|o
+Ferienwohnung Heßlinger|mh||||||1ge|1cc|o
+Heuhotel Hirsch|h|||Industriestraße 5|74677||1ft|1k3|o
+Ferienhaus Jagsthöhe|ch|||Birkenhöfe 8|74677||1fk|1sr|mo

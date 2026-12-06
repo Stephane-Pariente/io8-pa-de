@@ -1,0 +1,9 @@
+@de_lage|51.8|8.6|de|Lage
+Haus Sternberg|mh||||||12v|15r|o
+Jägerhof Wellie|h||||||1hu|1uf|o
+Landhaus Ellernkrug|h|||Detmolder Straße 315|32791||1ar|1ss|o
+Pfadfinderheim Stamm der Ritter Lage / Pfadfindergruppe Lage (Lippe) e.V.|ah|||Am Obstgarten 1|32791||1ja|1hj|o
+Chalet (nom non renseigné)|ch||||||124|18p|mo
+Chalet (nom non renseigné)|ch||||||128|19r|mo
+Hôtel (nom non renseigné)|h|||Teutoburger-Wald-Straße 105|||11h|170|mo
+Waldkate|ch|||Lohweg 14|32791||125|19o|mo

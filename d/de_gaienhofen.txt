@@ -1,0 +1,21 @@
+@de_gaienhofen|47.5|8.8|de|Gaienhofen
+Hotel Seehörnle|h||41|Hörnliweg 14|78343||1ht|1jf|o
+Gasthaus Zur Alten Post|mh||7|Hauptstraße 329|78343||1cc|1b2|o
+Haus Emmerich|mh||3||||1cc|1am|o
+AWO Jugend- und Freizeitheim Horn|ah||||||1g6|1ij|o
+Ferienhaus Maria See|ah|||Im Möösle 25|78343||1m7|1cl|o
+Ferienhaus Nina|h|||Hauptstraße 112|78343||1in|1hr|o
+Gästehaus Seeblick|h|||Kirchgasse 5|78343||1ik|1i8|o
+Gästehaus Verena|h|||Kirchgasse 3|78343||1ii|1i4|o
+Gästehaus und Jugendhotel am See|ah|||Hornstaaderstraße 50|78343||1gv|1jn|o
+Haus Edith|mh|||Torkelgasse 1|78343||1c4|1az|o
+Hotel Gasthaus Hirschen|h|||Kirchgasse 1|78343||1ih|1hz|o
+Hotel HOERI am Bodensee|h|4|||||1bx|1av|o
+Landgasthof Kellhof|h||||||1c3|19v|o
+Stern am See Garni|h|3|||||1bu|1bh|o
+Villa Maria|h|||Kirchgasse 7|78343||1ik|1ia|o
+Ferienbauernhof Balisheim|ch|||3|78343||1h2|1ah|mo
+Ferienwohnung Hesse|ap|||Hermann-Hesse-Weg 10|78343||1dx|1cp|mo
+Ferienwohnung Schneiter|ch|||Im Alten Bach 13a|78343||1dn|1cx|mo
+Haus am Bodensee|ch|||Im Alten Bach 16|78343||1di|1cv|mo
+Hirschen Horn Boardinghouse|ap|||Wassertränke 46|78343||1ie|1ga|mo

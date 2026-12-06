@@ -1,0 +1,10 @@
+@de_perleberg|52.9|11.6|de|Perleberg
+Hotel Deutscher Kaiser|h|4|25|Bäckerstraße 18|19348||1ck|21l|o
+Kleine Residenz Perleberg|h||12|Wilsnacker Chaussee 3|19348||18c|1zq|o
+Gästehaus Matrisch|mh|||Mühlenstraße 10|19348||1cq|21m|o
+Gästehaus Perleberg|h|||Pritzwalker Straße 4|19348||1ch|229|o
+Landhotel Dahses Gasthaus|h||||||1sx|1f5|o
+Maxum|mo|||Eichhölzer Weg 3|19348||18u|1tj|o
+Neuer Hennings Hof|h|4||Hennings Hof 3|19348||1fh|1qw|o
+Stadt Magdeburg|h|3||Wittenberger Straße 67|19348||1c7|1z7|o
+Hôtel (nom non renseigné)|h||||||1f5|1qo|mo

@@ -1,0 +1,17 @@
+@de_ellwangenjagst|48.8|9.9|de|Ellwangen (Jagst)
+Aparthotel Garni Rose|h||36|Jagststraße 4|73479||164|1on|o
+Hotel Königin Olga|h|3|30||||19k|1s3|o
+Gasthof Lamm|h||9||||164|1oa|o
+Das Landhotel Klotzbücher|h||||||1db|1gv|o
+Gasthaus Hasen|mh||||||172|203|o
+Germania|h|3||Wolfgangstraße 4|73479||183|1ri|o
+Haus Schönenberg|h|||Schönenberg 40|73479||1bt|1wc|o
+Hotel Holiday Inn Express & Suites by IHG|h|||Rotenbacher Straße 29|73479||18v|1qj|o
+Hotels Zum grünen Baum|h|||Römerstraße 4|73479||190|2ri|o
+Landhotel Hirsch|h|||Maierstraße 2|73479||175|20i|o
+Montana|h|||Max-Eyth-Straße 44|73479||18a|245|o
+Roter Ochsen|h|||Schmiedstraße 16|73479||18u|1ry|o
+Sebcity Hotel|h||||||197|1sy|o
+Seegasthof Espachweiler|h|||Bussardweg 1|73479||138|1hc|o
+Hôtel (nom non renseigné)|h||9|Fayencestraße 18|73479||166|1oc|mo
+Ev. Jugendheim Stockensägmühle|ch||6|1|73479||1lu|1zm|mo

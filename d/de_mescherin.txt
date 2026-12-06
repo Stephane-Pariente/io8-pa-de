@@ -1,0 +1,4 @@
+@de_mescherin|53.1|14.2|de|Mescherin
+Dorotheenhof|h|||Untere Dorfstraße 13|16307||16g|1tz|o
+Villa Radekow|mh|||Alt-Radekower Straße 6|16307||1kc|16j|o
+Zimmervermietung Florian|mh|||Obere Dorfstraße 43|16307||14x|1s8|o

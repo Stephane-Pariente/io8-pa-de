@@ -1,0 +1,19 @@
+@de_limburganderlahn|50.2|7.9|de|Limburg an der Lahn
+Dom Hotel|h|4|42|Grabenstraße 57|65549||1g1|19s|o
+Hotel Nassauer Hof|h||31|Brückengasse 1|65549||1gt|19q|o
+Boutiquehotel Zeitlos|h||16|Hannelore-Hingott-Straße 1|65555||1mf|1bn|o
+Bella Citta Vecchia|mh||9|Fischmarkt 8|65549||1gh|19i|o
+Roxy's Küch|mh||8|Töpfer Erde 2|65550||19r|1ia|o
+B4|h|||Wiesenstraße 3|65549||1ev|199|o
+DJH Jugendherberge Limburg an der Lahn|ah|2||Auf dem Guckucksberg|65549||1ds|1d5|o
+Edelsäcker|h|||Fischmarkt 7|65549||1gh|19g|o
+Frankfurter Hof|h|||Frankfurter Straße 5-7|65549||1fy|1a4|o
+Gästehaus Priester|mh|||Westerwaldstraße 10|65549||1he|1a1|o
+Hotel Amts-Apotheke Anno 1615|h|||Grabenstraße 32|||1ga|193|o
+Huss|h|3||Bahnhofsplatz 3|65549||1fg|18v|o
+Konrads Gästehaus und Hotel Limburg|h||||||1gw|195|o
+Mix Hotel|h|||Elzer Straße 5|65556||1jo|14u|o
+Pension Zum Weißes Ross|h|||Westerwaldstraße 2|65549||1h8|1a0|o
+Vienna House|h|||Schiede 10|||1gs|18c|o
+Ferienwohnung Adelheid|ap|||Frauenwiesweg 12|65549||1ic|19s|mo
+Obermühle|ap|||Am Huttig 3|65549||1gb|1au|mo

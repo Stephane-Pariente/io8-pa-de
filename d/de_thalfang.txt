@@ -1,0 +1,4 @@
+@de_thalfang|49.6|6.8|de|Thalfang
+Hotel Restaurant Berghof|h|||Berghof 1|54424||19j|1kt|o
+Rosenhill B&B Bed & Breakfast|mh|||In den Mühlenfeldern 2|54424||15s|1iw|o
+Appartement touristique (nom non renseigné)|ap||||||14b|1lv|mo

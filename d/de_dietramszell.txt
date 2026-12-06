@@ -1,0 +1,5 @@
+@de_dietramszell|47.7|11.4|de|Dietramszell
+Bio-Landhotel Moarwirt|h|2|18|Sonnenlängstraße 26|83623||xy|153|o
+Beim Huber in Linden|h|2||Dietramszeller Straße 9|83623||1gr|1g0|o
+Gasthaus Baiernrain|mh|||Lehrer-Vogl-Weg 1|83623||1jt|1lu|o
+Haus Laurenzi|ch||4|Hauptstraße 3a|83623||1fx|sy|mo

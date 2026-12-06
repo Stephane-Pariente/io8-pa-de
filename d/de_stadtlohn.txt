@@ -1,0 +1,8 @@
+@de_stadtlohn|51.8|6.7|de|Stadtlohn
+CityPension Stadtlohn|mh||||||1hr|1pl|o
+Geling|mh||||||1hz|1hn|o
+LokoMotel|mo||||||1gy|1rf|o
+Sintic|mh||||||1gg|1vr|o
+A&B Thies|ap|||Schanzring 16|48703||1ha|1mj|mo
+Hof Liemann|ch||||||1iv|1a8|mo
+Zur Remise|ap|||Möllenkamp 11|48703||1f4|1qd|mo

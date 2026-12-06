@@ -1,0 +1,7 @@
+@de_heiligkreuzsteinach|49.3|8.6|de|Heiligkreuzsteinach
+Hotel Roter Löwe|mh|||Weinheimer Straße 2|69253||1fd|1ir|o
+Kissel|mh||||||1lw|13k|o
+Lindenhof|mh|||Zur Stiefelhöhe 13|69253||1n9|1mv|o
+Ferienbauernhof Herbig|ap|||Ortsstraße 44|69253||1l0|1n7|mo
+Ferienparadies Gönnawein|ap|||Helmut-Frey-Straße 1|69253||1iy|1ac|mo
+Ferienwohnung Odenwald|ap|||Hungerberg 6|69253||1kj|1n2|mo

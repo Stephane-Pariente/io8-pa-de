@@ -1,0 +1,4 @@
+@de_marne|53.8|8.9|de|Marne
+Am alten Bahnhof|h|||Bahnhofstraße 32|25709||16c|w7|o
+Hotel Gerson|h|||Königstraße 45|25709||173|u2|o
+Marner Hof|h|||Kleiner Ring 8|25709||164|ua|o

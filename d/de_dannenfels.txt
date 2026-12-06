@@ -1,0 +1,5 @@
+@de_dannenfels|49.4|7.8|de|Dannenfels
+Bastenhaus|h|4||1|67814||1uw|wz|o
+Kastanienhof|h|||Donnersbergstraße 7|67814||1q5|14s|o
+Landhotel Berg|h|||Oberstraße 11|67814||1qs|13r|o
+Ferienwohnung Toonstra|ap||||||1hn|xh|mo

@@ -1,0 +1,19 @@
+@de_bischofsheimidrhon|50.2|9.8|de|Bischofsheim i.d.Rhön
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Tagungsstätte Hohe Rhön|mh||54|Fischzucht 1-9|97653||1fm|1gk|o
+Berggasthof Zum Elisäus|mh||23|Kreuzberg 4|97653||1b7|1cw|o
+Pension Rhöner Weitblick|mh||5|Neulandstraße 1|97653||1iz|1k7|o
+Bischofsheimer Hof|h||||||1lt|1n3|o
+Gasthof Adler|h|||Ludwigstraße 28|97653||1jq|1me|o
+Gasthof Roth|h|||Kreuzberg 10|97653||1eh|1dm|o
+Hansen-Mühle|h|||Gersfelder Straße 37|97653||1m0|1gn|o
+Kloster Kreuzberg|mh|||Kreuzberg 2|97653||1bh|1ct|o
+Pension Strauss|mh|||Haselbachstraße 50|97653||1ic|1j2|o
+Rhönhäuschen|h|||1|97653||1u5|1dn|o
+Schullandheim Bauersberg|ah|||Bauersbergstraße 110|97653||1p9|1mx|o
+Villa Zaunkönigin|ap||4|Frühlingstraße 2|97653||1ix|1jz|mo
+Backstube|ch|||Haselbachstraße 23|97653||1ig|1k2|mo
+Ferienwohnungen Räder|ap|||Neustädter Straße 48|97653||1im|1qf|mo
+Ferienwohnungen Staude|ap|||Lindenstraße 42|97653||1ko|1lc|mo
+Rhöncamping am Schwimmbad, Bischofsheim/Rhön|x|||Kissinger Straße 53|97653||||m|1
+Rhönhäuschen Bischofsheim i.d.Rhön|x|||Rhönhaus 1|97653||||m|1

@@ -1,0 +1,10 @@
+@de_werneuchen|52.5|13.5|de|Werneuchen
+Gasthaus am Berg|h|||Freienwalder Chaussee 6|16356||16v|25p|o
+Mona|mh||||||x5|1d6|o
+Pension Helenenau|mh||||||11r|11a|o
+Pension Müller|h||||||11x|1tn|o
+Pilgerherberge und Pferdepension San Lobell|ah||||||zv|1c2|o
+Spitzkrug|h|||Adolf-Reichwein-Straße 1|16536||1e8|2le|o
+Maison d'hôtes (nom non renseigné)|mh||2|In Willmersdorf 236|16356||19j|1dw|mo
+Chalet (nom non renseigné)|ch|||Am Bahnhof 5|16356||11z|1tu|mo
+Maison d'hôtes (nom non renseigné)|mh|||Seestraße 11|16356||y6|1dk|mo

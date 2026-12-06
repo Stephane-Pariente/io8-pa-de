@@ -1,0 +1,19 @@
+@de_leinfeldenechterdingen|48.5|9.0|de|Leinfelden-Echterdingen
+Moxy Stuttgart Airport/Messe|h|3|176|Dieselstraße 22|70771||1iz|1a4|o
+Essential by Dorint Stuttgart-Airport|h||155|Heilbronner Straße 15-17|70771||1ik|1b8|o
+Ibis-Hotel Stuttgart Airport Messe|h|2|139|Heilbronner Straße 4|70771||1i9|1at|o
+Airport Hotel Stetten|h|||Untere Halde 12|70771||1bo|1b9|o
+Aparthotel Adagio Access Stuttgart Airport Messe|h|||Bertha-Benz-Platz 5|70771||1j3|1a2|o
+Filderhof|h|||Obergasse 18|70771||1gh|19z|o
+Filderland|h|3|||||1f4|19j|o
+FlyInn|h||||||1gz|1aj|o
+Hotel Alber|h|3||Stettener Hauptstraße 25|70771||1ce|1am|o
+Hotel Drei Morgen|h|||Bahnhofstraße 39|70771||1ix|13b|o
+Hotel Garni Martins Klause|h||||||1f5|19b|o
+Hotel am Park|h|||Lessingstraße 4|70771||1jb|131|o
+My Airport Hotel und Pension|h|||Leinfelder Straße 33|70771||1h3|19j|o
+Parkhotel Stuttgart Airport-Messe|h|4||Filderbahnstraße 2|70771||1h9|1ap|o
+Premier Inn Stuttgart Airport/Messe|h|||Dieselstraße 20|70771||1iv|1a8|o
+Sonne Hotel Garni|h|||Hauptstraße 86|70771||1gp|1ag|o
+Waldhorn|h|||Hauptstraße 25|70771||1fl|1a4|o
+Horn Gästehaus|ap|||Benzstraße 17|70771||1jl|153|mo

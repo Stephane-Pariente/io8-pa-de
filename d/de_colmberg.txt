@@ -1,0 +1,21 @@
+@de_colmberg|49.2|7.6|de|Colmberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Schwarzer Adler|h||14|Am Markt 10|91598||16t|lon|o
+Burg Colmberg|h|||Burgstraße|91598||18i|lo1|o
+Burg Colmberg Hotel & Restaurant|h|||Burg Colmberg 1|91598|||||1
+Gasthaus "Zum Mühlenthal"|mh||||||biy|1px|o
+Gasthaus „zum Ochsen“|mh|||43|91598||1fa|lds|o
+Gutshof Colmberg|h|||Burgstraße 26|91598||18l|loq|o
+Hotel-Pension Stockhausen|h||||||bfa|1fn|o
+Stadelmann|mh|||11|91598||13h|ll0|o
+Familie Schmidt|x|||Binzwangen 7a|91598||bl3|1il|m|1
+Ferien- und Landgasthof Stadelmann|x|||OT Meuchlein 11|91598||||m|1
+Ferienapartment Leidenberger|x|||Oberhegenau 3 A|91598||||m|1
+Ferienbauernhof Ohr|x|||Binzwangen 33|91598||||m|1
+Ferienhof Eisner/Geymann|x|||Binzwangen 4|91598||||m|1
+Ferienwohnung Familie Beck|x|||Hangstraße 11|91598||||m|1
+Ferienwohnung Seßler|x|||Am Eichenhain 23|91598||||m|1
+Ferienwohnungen Burgblick|x|||Hangstraße 15|91598||||m|1
+Gutshof Colmberg - Gaststätte-Pension|x|||Burgstr. 26|91598||||m|1
+Haus Willibalds|ap||||||bl1|1st|mo
+Herberge im Hofhaus|x|||Binzwangen 23|91598||||m|1

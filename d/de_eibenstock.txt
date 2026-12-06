@@ -1,0 +1,33 @@
+@de_eibenstock|50.3|12.4|de|Eibenstock
+Pension "Riesenberger Häuser"|mh||11|Riesenberger Häuser 3|08309||19r|26b|o
+Ferienwohnung Bonstein|mh||4|Messingwerk 4|08309||1ff|1k1|o
+Alte Försterei Wildenthal|mh|||Alte Poststraße 24|08309||153|1s2|o
+Alte Schleiferei|h||||||1bw|2ej|o
+Berggasthof Auersberg|mh|||8|08309||17f|1wm|o
+Berghütte Zum Kranichsee Seminar- und Apartmenthaus|mh|||Frühbusser Straße 17|08309||zi|1ns|o
+Bühlhaus|h|3||Bühlstraße 14|08309||1k5|1j9|o
+Ferienzimmer Ott|mh|||Alte Poststraße 29|08309||162|1sq|o
+Gasthaus und Pension Zum Hirschkopf|mh|||Carlsfelder Hauptstraße 64a|08309||11n|1fu|o
+Gaststätte und Pension Gasthaus Talsperre|h|||Talsperrenstraße 45|08309||10a|1i1|o
+Herberge Naturfreundehaus "Rote Grube“|ah|||1|08309||1cm|298|o
+Hotel "Zum Kranichsee"|h|||Frühbusser Straße 15|08309||zp|1nt|o
+Hotel Am Bühl|h|||Am Bühl 1|08309||1kv|1ip|o
+Hotel am Bühl – Das blaue Wunder|h|||Am Bühl 1|08309||1kt|1is|o
+Pension & Gaststätte "Am Frölichgut"|mh|||Frölichweg 18|08309||1j7|1xn|o
+Pension Hammerschänke|h|||Alte Poststraße 9|08309||171|1sl|o
+Pension Rölz|mh|||Carlsfelder Straße 12|08309||154|1rn|o
+Pension Schwarze|mh||||||1h6|1ja|o
+Pension Talblick|h|||Frühbusser Straße 8|08309||10d|1ng|o
+Reit- und Sporthotel Eibenstock|h|||Gerstenbergweg 5|08309||1kw|1jx|o
+Wurzelrudis Hostel|ah||||||1h2|1is|o
+Zimmersacher|mh|||Zimmersacher 2|08309||1k5|1qw|o
+Appartement touristique (nom non renseigné)|ap||||||109|1hw|mo
+Appartement touristique (nom non renseigné)|ap|||Carlsfelder Hauptstraße 7|08309||11d|1ka|mo
+Appartement touristique (nom non renseigné)|ap|||Alte Poststraße 11|08309||16r|1sp|mo
+Ferienhaus Carlsfeld|ch|||Carlsfelder Hauptstraße 19|08309||10p|1jb|mo
+Ferienvermietung Fam. Baumgärtel|ch||||08309||111|1g9|mo
+Maison d'hôtes (nom non renseigné)|mh|||Frühbusser Straße 9|08309||106|1np|mo
+Maison d'hôtes (nom non renseigné)|mh|||Alte Poststraße 33|08309||15y|1sd|mo
+Maison d'hôtes (nom non renseigné)|mh|||Carlsfelder Hauptstraße 14a|08309||11f|1jz|mo
+Schindlers Hof|ap||||||1in|1ib|mo
+Schnitzstube Ulrich Viertel|ap|||Alte Poststraße 35|08309||15w|1sc|mo

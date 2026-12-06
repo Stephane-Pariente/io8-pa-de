@@ -1,0 +1,11 @@
+@de_barsinghausen|52.1|9.3|de|Barsinghausen
+A&M Hotel Barsinghausen / Bantorf|h||64|Kronskamp 2|30890||1t0|vf|o
+Cafe im Schafstall|mh||8|Im Dorfe 29|30890||1qr|ua|o
+Haus Hohlweger|mh|||Lauenauer Allee 9|30890||1ji|16j|o
+Hotel Am Deister|h|||Wennigser Straße 81|30890||1do|1o1|o
+Naturfreundehaus "Im Bullerbachtal"|ah|||Kaltenbornstraße 60|30890||1ld|13n|o
+Pension Haus Dreyer|h|||An der Windmühle 23|30890||1se|ye|o
+Privatpension Haus von Cube|mh|||Lauenauer Allee 11|30890||1jg|16f|o
+Sporthotel Fuchsbachtal|h|4||Bergstraße 54|30890||1hx|16u|o
+Zur Eiche|h|||Hauptstraße 28|30890||1sn|1k2|o
+zum Kühlen Grunde|mh||||||1uq|1l8|o

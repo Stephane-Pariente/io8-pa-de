@@ -1,0 +1,16 @@
+@de_schlangenbad|49.9|7.9|de|Schlangenbad
+Residenz & Hotel Am Kurpark|h|3|95|Rheingauer Straße 15|65388||1hd|1kk|o
+Hotel Schlangenbader Hof|h|3|62|Rheingauer Straße 7|65388||1h0|1ky|o
+Hotel Ricarda|h||18|Rheingauer Straße 34|65388||1ii|1kr|o
+Wambacher Mühle|h||11|Wambacher Mühle 1|65388||1kb|1kl|o
+Gästehaus Elisabeth|mh|||Rheingauer Straße 30|65388||1ie|1kr|o
+Gästehaus Elisabeth|mh|||Hubertusstraße 4|65388||1eu|14o|o
+Gästehaus Werner|mh|3||Mainstraße 38|65388||1gg|1ph|o
+Haus Birgit|mh|||Rheingauer Straße 36|65388||1ik|1kr|o
+Haus Hildegard|mh|||Mühlstraße 7|65388||1hb|1kz|o
+Hotel Victoria|h|||Rheingauer Straße 33|65388||1hn|1jr|o
+Zum Kamin|mh|||Rüdesheimer Straße 8|65388||1ey|145|o
+Gästehaus Hubertus|ap|3||Im Söderfeld 19|65388||1g8|we|mo
+Haus Silvia|ch|||Vordelbacher Straße 8|65388||1fl|13y|mo
+Haus Talblick|ch|||Am Weihersgarten 3|65388||1ev|13d|mo
+Haus am Steinchen|ch|||Am Steinchen 6|65388||1md|1hs|mo

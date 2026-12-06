@@ -1,0 +1,6 @@
+@de_pentling|48.8|11.9|de|Pentling
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Homey! Hotel|h|||Hohengebrachinger Str. 29|93080||1e5|1an||1
+Landgasthof Weigert|h|||8|93080||13b|1fg|o
+Ferienwohnung Brüssing|ap|||Reiterweg 13a|93080||||m|1
+Ferienwohnung Gebhard|ap|||Hanselbergweg 4|93080||||m|1

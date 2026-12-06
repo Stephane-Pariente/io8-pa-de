@@ -1,0 +1,7 @@
+@de_obermafeldgrimmenthal|50.4|10.3|de|Obermaßfeld-Grimmenthal
+Fischzucht Untermaßfeld|mh||||||12e|t6|o
+Gasthaus zur Linde|mh|||Hauptstraße 8|98617||zx|12z|o
+Auberge de jeunesse (nom non renseigné)|ah||||||z7|wj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||zz|v0|mo
+Maison d'hôtes (nom non renseigné)|mh||||||za|we|mo
+Maison d'hôtes (nom non renseigné)|mh||||||114|vm|mo

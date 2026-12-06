@@ -1,0 +1,12 @@
+@de_badwurzach|47.7|9.7|de|Bad Wurzach
+Truschwende 4|h||15|Truschwende 4|88410||1h3|1k3|o
+Gasthof Engel|mh||1|Dorfstraße 24|88410||1km|10y|o
+Gasthof Adler|h|||Schloßstraße 8|88410||1lu|1ij|o
+Gesundheitshotel Rössle|h|||Schulstraße 12|88410||1lx|1jh|o
+T24 Boarding & House|h|||Mühlebergweg 24|88410||1h4|1kg|o
+feelMoor - Das Gesundresort|h|||Karl-Wilhelm-Heck-Straße 12|88410||1mq|1l7|o
+5 Sterne- Ferienwohnung Allgäu-Sonnendeck|ap||4|Barockstraße 14|88410||1h6|19y|mo
+Gästehaus Achblick|ap|||Espenweg 6|88410||1lu|1j0|mo
+Igelhaus|ap||||||1kn|10r|mo
+Schäferhaus|ap||||||1kn|10s|mo
+Sonnenblume|ap||||||1kn|10s|mo

@@ -1,0 +1,7 @@
+@de_geislingenandersteige|48.4|9.7|de|Geislingen an der Steige
+Krone|h||34|Stuttgarter Straße 148|73312||1qy|y7|o
+Burghotel|h|2|23|Schalkstetter Straße 1|73312||1o8|164|o
+Freizeitheim Stötten|ah|||Pfarrgässle 4|73312||1yb|18q|o
+Helfensteinherberge|ah||||||1l4|135|o
+Schneelaufverein Geislingen, Skihütte|ah|||Dorfstraße 70|73312||1nu|1a8|o
+Maison d'hôtes (nom non renseigné)|mh|||Lontalstraße 3|73312||1ev|sq|mo

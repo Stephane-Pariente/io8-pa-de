@@ -1,0 +1,4 @@
+@de_bovenden|51.4|9.7|de|Bovenden
+Landgasthaus Fricke|mh|||Mittelstraße 13|37120||1fl|1bu|o
+Pension Blick zur Burg Plesse|ah|||Unterer Hainberg 2|37120||1hv|20l|o
+Ferienwohnung|ap|||Gatzenborn 1|37120||1fg|1cf|mo

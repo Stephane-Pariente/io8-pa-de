@@ -1,0 +1,92 @@
+@de_thale|51.5|10.8|de|Thale
+Piccolo|h||8|Rudolf-Breitscheid-Straße 15|06502||1vn|1tb|o
+Damköhler|mh||4|Straße des Friedens 271|06502||2d6|1zk|o
+Pension Felseneck|mh||3|Ortsstraße 17|06502||1nw|1c1|o
+Aneton|h|||Rudolf-Breitscheid-Straße 24|06502||1vj|1ts|o
+Berghotel Rosstrappe|h|3||Roßtrappe 1|06502||1un|1p4|o
+Bodeblick Hotel und Restaurant|h|||Halde 1|06502||1om|1b7|o
+Dambachhaus|mh||||||1o2|1iu|o
+Das Tann|mh|||Victorshöher Straße 1|06502||1ho|1y8|o
+Ferienhaus Popp|mh|4||Ortsstraße 33|06502||1nv|1c0|o
+Ferienhotel Forelle|h|3||Ortsstraße 28|06502||1nw|1ch|o
+Ferienpark Merkelbach|mh||||||1dp|20c|o
+Ferienpension zur Unterklippe|mh|||Hauptstraße 59|06502||1fq|1sj|o
+Gasthaus Königsruhe|h||||||1sv|1og|o
+H24 Parkhotel Thale|h|||Parkstraße 1|06502||1w1|1rg|o
+Harz Pension Forsthaus Georgshöhe|mh||||||1t1|1y3|o
+Harzer Bauernhof|mh|||Teichstraße 29|06502||1dl|1an|o
+Harzer-Land|h|4|||||1dg|1a9|o
+Haus Sonneneck|h|3||Heimburgstraße 1a|06502||1v8|1sc|o
+Hoffmanns Gästehaus|h|3||Musestieg 4|06502||1y2|1w7|o
+Hotel "Zur Bode"|h|||Alte Blankenburger Straße 1|06502||1v4|xy|o
+Hotel Bodethal|h|||Ortsstraße 30|06502||1nv|1cc|o
+Hotel Harzresidenz|h|||Victorshöher Straße 2|06502||1hi|1yi|o
+Hotel Zur Luppbode|h|||Ortsstraße 26|06502||1no|1d2|o
+Hotelpark Bodetal|h|||Hubertusstraße 9-11|06502||1vg|1s8|o
+Jugendherberge Thale|ah|||Waldkater 1|06502||1u1|1qe|o
+Jugendherberge Thale - Nebengebäude "Kleiner Waldkater"|ah||||||1tt|1qa|o
+Landhotel Harz|h|||Waldstraße 4|06502||1h1|1u0|o
+Mythenresort Heimdall|h|4||Poststraße 18|06502||1wh|1sw|o
+Naturfreundehaus Stecklenberg|ah|||Stecklenberger Wurmtal 43a|06502||1rt|260|o
+Pension "Harz Residenz"|mh|||Rolandseck 66|06502||1px|151|o
+Pension Günther|mh|||Hauptstraße 57|06502||1fr|1sm|o
+Pension Klobenbergbaude|mh|||Klobenberg 4|06502||1fr|1pl|o
+Pension Waldesruh|mh|||Halde 6|06502||1o9|1b6|o
+Pension Waldfrieden|mh|||Bodeweg 1|06502||1uo|y2|o
+Pension im Tal der Stille|mh|||Ortsstraße 31|06502||1nt|1c5|o
+Pension mit Cafè "Kleiner Ritter"|mh|||Markt 2|06502||1z5|1vt|o
+Schlosshotel Stecklenberg|h|||Stecklenberger Hauptstraße 86|06502||1t5|28b|o
+Sporthütte am Klobenberg|ah|||Klobenberg 6|06502||1fv|1pp|o
+Villa Alice|h|||Walpurgisstraße 26|06502||1v3|1u2|o
+Waldesruh|h||||||1f9|1by|o
+Waldhotel Altenbrak|h|||Hohlweg 3|06502||1r7|12o|o
+Warnstedter Krug|h|3||Warnstedter Hauptstraße 118|06502||23w|1zd|o
+Weiße Villa|mh|||Hauptstraße 3|06502||1ha|1wf|o
+Zum Harzer Jodlermeister|h||||||1r1|12s|o
+BodeBude|ap||7|Spohnbleek 4|06502||1ot|19c|mo
+ASGARD Ferienwohnungen|ap|||Neinstedter Straße 6|06502||1yg|1z0|mo
+Apartmenthaus Prinzess Brunhilde|ap|4||Hubertusstraße 5|06502||1vb|1rz|mo
+Appartement touristique (nom non renseigné)|ap||||||1ur|yf|mo
+Böhms Ferienwohnungen|ap|||Hauptstraße 32|06502||1gl|1u7|mo
+Chalet (nom non renseigné)|ch|||Am Ramberg 2|06502||1i4|1x2|mo
+Chalet (nom non renseigné)|ch||||||1qm|14b|mo
+Chalet (nom non renseigné)|ch|||Forstweg 8|06502||1r8|11y|mo
+Chalet (nom non renseigné)|ch|||Ludwigshütte 5|06502||1rj|zr|mo
+Chalet (nom non renseigné)|ch|||Jägerstraße 3|06502||1v3|1tw|mo
+Ferienhaus "Kleine Hexe"|ch||||||1we|1ws|mo
+Ferienhaus "Zum Holzmichel"|ch|||Ostring 14|06502||1w9|282|mo
+Ferienhaus Am Brunnen|ch|||Am Brunnen 6|06502||1x9|27g|mo
+Ferienhaus Am Graseberg|ch|||Am Graseberg 1|06502||1wm|27b|mo
+Ferienhaus Am Kahlenberg|ch|||Siedlung 8|06502||1w5|27d|mo
+Ferienhaus Forsthaus Wegenerskopf|ch|||Victorshöher Straße 4|06502||1hj|1z8|mo
+Ferienhaus Grimm|ch|||Hauptstraße 96a|06502||1fy|1sc|mo
+Ferienhaus Harz ins Glück|ch|||Hauptstraße 132a|06502||1ha|1v2|mo
+Ferienhaus Pieper|ch|||Wilhelmstraße 26|06502||1y6|1va|mo
+Ferienhaus zum Vogelnest|ch||||||1vl|28l|mo
+Ferienhausdorf Thale|ch|||Walther-Rathenau-Straße 3|06502||1wj|1qf|mo
+Ferienpark Rosstrappe|ch|||Roßtrappe 2|06502||1ui|1ot|mo
+Ferienwohnung Bauer|ap|||Rübchenstraße 29|06502||1ys|1s2|mo
+Ferienwohnung Emilia|ap|||Lindenbergsweg 33|06502||1wh|1tt|mo
+Ferienwohnung Jagemann|ap|||Lindenbergsweg 36a|06502||1wk|1t2|mo
+Ferienwohnung Königsruhe|ap||||||1sv|1ob|mo
+Ferienwohnung Nicole|ap|||Roßtrappenstraße 90|06502||1yl|1ty|mo
+Ferienwohnung Wotan|ap|||Roßtrappenstraße 89|06502||1yl|1tw|mo
+Ferienwohnung am Gondelteich|ap|||Blankenburger Straße 26c|06502||1zr|1sq|mo
+Ferienwohnung am Mythenweg|ap|||Karl-Marx-Straße 41|06502||1xj|1tn|mo
+Ferienwohnungen "Grüne Tanne"|ap|||Marktstraße 7|06502||1yx|1vw|mo
+Ferienwohnungen Senftner|ap|||Karl-Marx-Straße 5|06502||1wz|1su|mo
+Ferienwohnungen Wotan|ap|||Am Neuen Sportplatz|06502||24m|1yz|mo
+Fewrienhaus Harzglück|ch|||Beckstraße 1a|06502||1gs|1v3|mo
+Haus Diana|ch|||Hütteplatz 6|06502||1qy|13l|mo
+Haus Falkenhagen|ch|||Forststraße 12|06502||1gv|1t0|mo
+Palais Picard|ch|||Karl-Marx-Straße 59|06502||1ye|1uw|mo
+Pension Wildstein|ap|||Ortsstraße 2|06502||1oq|1a3|mo
+Skibbi´s Ferienhaus an der Sonnenloipe|ch|||Käufung 217w|06502||1fi|1rj|mo
+Tiefenbach-Chalet|ch|||Hauptstraße 94b|06502||1g3|1rr|mo
+Villa Hanne|ch|||Jägerstraße 5|06502||1uy|1to|mo
+Villa Rosenburg|ch|5||Hubertusstraße 3|06502||1v4|1rn|mo
+Waldhaus Zita|ch|||Sellstraße 231|06502||1f9|1dy|mo
+Zum Wasserriesen|ap||||||1vi|1sf|mo
+Zur Hohen Sonne|ch|||Rolandseck 29|06502||1pp|14r|mo
+Zur Jägerbaude|ch|||Rolandseck 65|06502||1pt|14y|mo
+das Birki|ch|||Birkenstraße 12a|06502||1vk|1tc|mo

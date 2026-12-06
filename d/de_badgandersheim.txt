@@ -1,0 +1,6 @@
+@de_badgandersheim|51.7|9.9|de|Bad Gandersheim
+Boardinghouse Kurpark Quartier|h|||Dr.-Heinrich-Jasper-Straße 2|37581||1da|11t|o
+Kurhotel Waldschlößchen|h|||Dr.-Heinrich-Jasper-Straße 13|37581||1de|12h|o
+Am Osterbergsee|ap|||Braunschweiger Straße 10|||1ag|12m|mo
+Bauernhof-Eis & Ferienwohnungen, Ebeling|ap|||Wolperode 40|37581||1ew|18a|mo
+Ferienwohnung Klünder-Seiler|ap|||Gehrenrode 17|37581||1t6|vy|mo

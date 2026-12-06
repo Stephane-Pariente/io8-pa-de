@@ -1,0 +1,7 @@
+@de_wagenfeld|52.4|8.4|de|Wagenfeld
+Central-Hotel|h|||Hauptstraße 68|49419||14l|1gu|o
+Golfpark Top Golf Wagenfeld|h|||Oppenweher Straße 83|49419||111|19x|o
+Hof Hahnenberg|mh|||Varreler Straße 101|49419||1dw|2at|o
+Landgasthaus Kastens|h|||Varreler Kirchweg 58|49419||17y|2az|o
+Pension Zur Linde|mh|||Mindener Straße 151|49419||11r|25u|o
+Restaurant Hotel Wiedemann|h|||Hauptstraße 60|49419||14z|1go|o

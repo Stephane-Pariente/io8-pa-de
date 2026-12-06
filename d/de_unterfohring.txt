@@ -1,0 +1,11 @@
+@de_unterfohring|48.0|11.5|de|Unterföhring
+The K|h||131|Dieselstraße 17|85774||1fh|15x|o
+Hotel zur Post|h|3|40|Münchner Straße 79|85774||1hx|13b|o
+Büro Suite Hotel|h||||||1dl|111|o
+Dein Apart|h|||Münchner Straße 12-14|85774||1dz|10p|o
+Feringa-Park Hotel|h||||||1dp|10q|o
+Freisinger Hof|h|4|||||1ci|zz|o
+Gasthof Neuwirt|mh|||Münchner Straße 112|85774||1ik|14o|o
+Hotel Garni zum Gockl GmbH|mh|||Münchner Straße 73a|85774||1hm|12x|o
+Hotel Lechnerhof|h|4||Eichenweg 4|85774||1hx|135|o
+M120 Hotel|h|||Münchner Straße 120|85774||1iu|14z|o

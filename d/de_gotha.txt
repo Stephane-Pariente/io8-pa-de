@@ -1,0 +1,21 @@
+@de_gotha|50.8|10.5|de|Gotha
+Hotel am Tierpark|h|3|118|Ohrdrufer Straße 2b|99867||11q|1nt|o
+Hotel am Schlosspark|h||78|Lindenauallee 20|99867||13w|1k2|o
+Zur alten Druckerei|h|3|30|Oststraße 51b|99867||16k|1ni|o
+GTH Hotel|h||24|Friemarer Straße 38c|99867||16y|1o8|o
+Altstadthotel Athos|h|||Pfortenwallgasse 1|99867||15u|1k4|o
+B&B Hotel|h|||Bahnhofstraße 16|99867||135|1mr|o
+DJH Jugendherberge Gotha|ah|||Klosterplatz 4|99867||151|1jj|o
+Der Lindenhof|h|||Schöne Aussicht 5|99867||12u|1dz|o
+Hotel Romantik|h|||Salzgitterstraße 76|99867||13c|1tp|o
+Hotel Schützenberg|h|||Schützenberg 6|99867||164|1j3|o
+Morada Hotel „Gothaer Hof“|h|||Weimarer Straße 18|99867||14g|1rk|o
+Pension "Kleiner Nachbar"|h|||Weimarer Straße 16|99867||14i|1ri|o
+Pension "Regina"|h|||Schwabhäuser Straße 4|99867||159|1kx|o
+Pension Alt-Siebleben|h|||Unterstraße 7|99867||12z|1wc|o
+Pension Cafe Suzette|h|||Bebelstraße 8|99867||13b|1n8|o
+Pension Heidi|mh|||Weinbergweg 24|99867||14l|1ua|o
+Pension Vera|mh||||||16u|1ex|o
+Pension am Ostbahnhof|mh|||Kindleber Straße 95|99867||18q|1p8|o
+Ferienwohnung Schuster|ap|||Behringer Weg 28|99867||196|1i0|mo
+Hôtel (nom non renseigné)|h||||||137|1tr|mo

@@ -1,0 +1,10 @@
+@de_seedorf|53.4|10.3|de|Seedorf
+Jugendzug|ah||6||||1jj|41w|o
+Herrenhaus Seitenflügel|mh||4||||1kz|4oo|o
+Baumwaggonhotel|h|4|3||||1jk|41o|o
+Jugendfreizeitstätte|ah|||Dorfstraße 4|23883||1ow|4dz|o
+Ferienhof Schoppenhof|ap||10||||1uu|4hz|mo
+Koppelhus|ap||5||||1uw|4ic|mo
+Appartement touristique (nom non renseigné)|ap|||Hollenbeker Weg 12|23883||1o7|4c4|mo
+Gästehaus Hey|ch|||Potsdamer Straße 7|23823||4wh|154|mo
+Herrenhaus|ap|3|||||1l1|4ok|mo

@@ -1,0 +1,4 @@
+@de_baar|50.2|6.9|de|Baar
+Hotel und Kongresszentrum Wanderath|h|3|96|Am Buchholz 34|56729||15z|13c|o
+Hotel am Brünnchen|h||||||15o|103|o
+Waldhotel am Nürburgring|h||||||16n|147|o

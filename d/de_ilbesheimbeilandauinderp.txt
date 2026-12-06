@@ -1,0 +1,4 @@
+@de_ilbesheimbeilandauinderp|49.0|7.9|de|Ilbesheim bei Landau in der Pfalz
+Gästehaus Böbinger|mh||||||1ep|16e|o
+Weindomizil Brennofen|h|||Wildgasse 5|76831||1e8|16x|o
+Ferienwohnung Zum Hühnerheisel|ap|||Am Friedhof|76831||1fe|16y|mo

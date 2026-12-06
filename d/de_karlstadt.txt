@@ -1,0 +1,6 @@
+@de_karlstadt|49.8|9.6|de|Karlstadt
+Hotel "Alte Brauerei"|h||||||18g|19r|o
+Hotel Mainpromenade|h||||||19n|19e|o
+Hotel zur Eisenbahn|h||||||199|1aa|o
+Oberes Tor|h||||||18c|19x|o
+Weinstube Schwalbennest|mh|||Am Mühlbach 1|97753||17x|18a|o

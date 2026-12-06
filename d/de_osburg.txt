@@ -1,0 +1,3 @@
+@de_osburg|49.5|6.6|de|Osburg
+Berghotel|h||||||1dw|19c|o
+Restaurant Schornstein|h|||Gartenfeldstraße 19|54317||1od|1fb|o

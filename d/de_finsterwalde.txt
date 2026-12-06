@@ -1,0 +1,8 @@
+@de_finsterwalde|51.5|13.5|de|Finsterwalde
+Hotel zur Kulturweberei|h||19|Naundorfer Straße 13|03238||zw|1lm|o
+Hotel Zum Vetter|h||18|Lange Straße 15|03238||107|1mj|o
+Boulevardhotel "Sängerstadt"|h|||Markt 2-3|03238||105|1m2|o
+Pension Götze|mh|||Vandalenstraße 3|03238||12h|1gf|o
+Zur Erholung|h|||Rosa-Luxemburg-Straße 77|03238||xv|1no|o
+An der Lindenaue|ap||||||ta|1b9|mo
+Richter Apartments Finsterwalde|ap|||Oscar-Kjellberg-Straße 12|03238||zq|1l5|mo

@@ -1,0 +1,39 @@
+@de_kurortoberwiesenthal|50.3|12.8|de|Kurort Oberwiesenthal
+Best Western Ahorn Hotel Oberwiesenthal|h|4|172|Vierenstraße 18|09484||ym|1b8|o
+Pension am Berg|mh||7||||xe|19s|o
+AHORN Hotel am Fichtelberg|h|||Karlsbader Straße 40|09484||x7|19e|o
+Berggasthof Neues Haus|h|3||Fichtelbergstraße 2|09484||vb|127|o
+Berghütte Fichtelstreich|mh||||||yz|1b8|o
+Café König|mh|||Brauhausstraße 6|09484||xd|1az|o
+Elldus Resort Familiy & Spa|mh|4||Werner-Seelenbinder-Straße 46|09484||yz|1da|o
+Haus "Oberwiesenthal"|mh|||Karlsbader Straße 29|09484||xd|19z|o
+Haus Wiesenthal|h|||Hüttenbachstraße 1|09484||xx|1bl|o
+Hotel & Gasthof "Rotgiesserhaus"|h|||Böhmische Straße 8|09484||wu|1bj|o
+Hotel Deutscher Kaiser|h|||Markt 7|09484||x9|1bh|o
+Hotel Fichtelberghaus|h|||Fichtelbergstraße 8|09484||zu|16w|o
+Hotel Keilberg - Rathaushotels Nebenhaus|h|||Markt 3|09484||x5|1b9|o
+Hotel Miriquidi|h|||Annaberger Straße 9|09484||x5|1c6|o
+Hotel Zum Alten Brauhaus|h|||Brauhausstraße 2|09484||xe|1b6|o
+Hotelbaude Berg-Kristall|ch|||Philosophenweg 1|09484||yn|18r|o
+K1 Sporthotel|h|||Vierenstraße 14|09484||y8|1am|o
+Naturbaude Eschenhof|mh|||Vierenstraße 13|09484||zz|1a4|o
+Naturhotel Sachsenbaude|h|||Fichtelbergstraße 4|09484||wy|12w|o
+Panorama Hotel Oberwiesenthal|h|4||Vierenstraße 11|09484||zh|1a9|o
+Pension "Am Zechengrund"|mh|||Bergstraße 15|09484||wt|19b|o
+Pension Glückauf|mh||||||x7|1bq|o
+Pension Kaufmann|mh|||Zechenstraße 19|09484||wv|1aj|o
+Pension Rotes Haus|mh|||Neudorfer Straße 29|09484||14a|1ng|o
+Pension Schanzenblick|h||||||yx|1bs|o
+Pension Teuber|mh||||||ws|1b4|o
+Rathaushotels - Haupthaus (Rezeption)|h|||Markt 15|09484||wz|1bf|o
+Villa Haus Sonnenblick|mh|||Vierenstraße 7|09484||yp|1at|o
+Wellness Hotel Pension & Gasthaus Riedel|h|||Annaberger Straße 81|09484||yi|1fj|o
+Fichtelberger Blick|ap||15|Vierenstraße 1|09484||x9|1ax|mo
+Lehmann´s Ferienwohnungen|ap||4|Alte Poststraße 2|09484||x2|1a6|mo
+Ferienhaus Freitag|ap|||Bergstraße 5|09484||x1|19v|mo
+Ferienhaus KuckucksNest|ap||||||zx|16z|mo
+Ferienwohnung Hänel|ap|||Karlsbader Straße 23|09484||xb|1a4|mo
+Haus Nietzoldt|ap||||||x8|1ar|mo
+Hollandhaus|ap|||Vierenstraße 6a|09484||xk|1ax|mo
+Lang's Ferienwohnungen|ap|||Annaberger Straße 10|09484||x2|1c0|mo
+Summit of Saxony|ap|||Vierenstraße 12a|||y1|1b2|mo

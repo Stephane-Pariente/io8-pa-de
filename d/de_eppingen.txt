@@ -1,0 +1,6 @@
+@de_eppingen|48.9|8.8|de|Eppingen
+Altstadthotel Wilde Rose|h|3|||||1u5|v5|o
+Gästehaus Traube|mh|||Güglinger Straße 9|75031||1ji|1ch|o
+Kraichgauhof Wagner|mh|||Adelshofer Straße 52|75031||1ut|sq|o
+Villa Waldeck|h|||Waldstraße 80|75031||1s2|zw|o
+Wilde Rose|h|||Kirchgasse 29|75031||1u5|v2|o

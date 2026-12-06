@@ -1,0 +1,13 @@
+@de_wanfried|51.0|10.0|de|Wanfried
+Zum Schwan|h|3|12|Marktstraße 20|37281||1el|1b9|o
+Landhotel Gemeindeschänke|h||11|Am Anger 1|37281||15n|1d4|o
+Die Schenke|mh||4|Dorfstraße 37|37281||18y|18s|o
+Am historischen Anger|mh|||Am Anger 6|||15j|1d8|o
+Gaststätte Zum Auschen Blick|h|||Lange Straße 48|37281||1dm|z4|o
+Gemeindeschänke Heldra|mh|||Obergasse 7|37281||zg|1ih|o
+Herberge im Kleegarten|h|||Vor der Lücke 1|37281||z7|1i9|o
+Leistersberghaus|mh|||Leisterberg 1|||1c2|1g7|o
+Pension Steube|mh|||Hintergasse 4|37281||zi|1io|o
+Ferienwohnung Balzhäuser|ap|||Lilienstraße 10|37281||16f|1ej|mo
+Werrablick|ap|||Insel 3|37281||15b|1cz|mo
+Zum Elfengarten|ap|||Schlierbachstraße 7|37281||15l|1cn|mo

@@ -1,0 +1,4 @@
+@de_unterdietfurt|0|0|de|Unterdietfurt
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Seminarhaus Handloh|pe|||Handloh 1|84339|||||1
+Sylvia's Ferienhäusl|pe|||Hintersarling 12|84339|||||1

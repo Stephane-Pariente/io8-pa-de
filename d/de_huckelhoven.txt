@@ -1,0 +1,16 @@
+@de_huckelhoven|50.9|6.0|de|Hückelhoven
+Dieksmühle|h||||||19j|1ou|o
+Gasthaus Jägerhof|mh|||Ratheimer Markt 9|41836||1a2|1dg|o
+Hotel am Park|h|3||Jülicher Straße 11|41836||15l|1qj|o
+Pension Walburga Goertz|mh|||Doverhahn 45|41836||15l|1z2|o
+Tin Inn|h|||Sophiastraße 39|41836||17r|1p1|o
+hotel friends Hückelhoven|h|||Berresheimring 1|41836||171|1r2|o
+Appartement touristique (nom non renseigné)|ap|||Markt 18|41836||16j|1r9|mo
+Ferienwohnung Baal|ap|||Herderstraße 31|41836||10i|27c|mo
+Ferienwohnungen "Haus Ruraue"|ap|||Gronewaldstraße 48|41836||17b|1in|mo
+Ferienwohnungen Hoetz|ap|||Linnicher Straße 18|41836||s5|1vx|mo
+Färber Ferienwohnung|ap|||Hauptstraße 73|41836||td|1un|mo
+Haus Conny, Fam. Stumm|ch||||||uf|1t9|mo
+Leif's Apartmenthaus|ch|||Jettchenweg 71|41836||183|1ik|mo
+VB Apartments|ch|||Rolandstraße 2A|41836||180|1ii|mo
+Wohnen auf Zeit "Janida"|ch|||Loerbrockstraße 68|41836||193|1rj|mo

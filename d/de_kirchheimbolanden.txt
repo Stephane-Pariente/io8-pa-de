@@ -1,0 +1,4 @@
+@de_kirchheimbolanden|49.5|7.9|de|Kirchheimbolanden
+Hotel Braun|h||||67292||19x|w8|o
+Parkhotel Schillerhain|h|4||Schillerhain 1|67292||18q|sd|o
+Hochzeitszimmer|ap||||||19v|ue|mo

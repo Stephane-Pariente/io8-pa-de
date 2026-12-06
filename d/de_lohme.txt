@@ -1,0 +1,19 @@
+@de_lohme|54.4|13.4|de|Lohme
+Biolandhof Bisdamitz|ah||||||1cl|17s|o
+Gästehaus Daheim|mh|||An der Steilküste 1|18551||1ex|1n0|o
+Haus Strandgut|mh||||||19j|1ms|o
+Heimchen|mh|||Arkonastraße 33|18551||1er|1mt|o
+Hotel Pension Nordwind|h|3|||||1eo|1nr|o
+Hotel Schloss Ranzow|h||||||1d8|1re|o
+Kleine Försterei|mh|||Stubbenkammerstraße 68|18551||18w|1pw|o
+Panorama Hotel Lohme|h|||An der Steilküste 8|18551||1f5|1mp|o
+Pension Rugeshus|mh|||Ufer 1|18551||1dz|195|o
+Pension am Hochufer|mh|||Zum Hochufer 1|18551||1ex|1o4|o
+Caspar David Friedrich|ap||||||1b6|1l3|mo
+Ferienwohnungen Familie Hinz|ap|||Am Teufelsberg 2|18551||1e4|1o4|mo
+Haus Arkonablick|ch|||Am Teufelsberg 17|18551||1ef|1nq|mo
+Haus Uhlenbusch|ap|||Anemonenweg 10|18551||19m|1mi|mo
+Kunsthof Salsitz|ap||||||1dt|1kl|mo
+Pferdehof Zum Königsstuhl|ap|||Ranzower Weg 3|18551||1dx|1q5|mo
+Uferresidenz "Haus am Meer"|ap|||Zum Hafen 7|18551||1ex|1m4|mo
+Um 4 Ecken|ap|||Kastanienallee 5|18551||1cr|1b0|mo

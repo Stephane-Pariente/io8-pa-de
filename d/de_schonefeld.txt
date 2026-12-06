@@ -1,0 +1,19 @@
+@de_schonefeld|52.2|13.3|de|Schönefeld
+Pension Zur Hecke|h||5|Grünauer Straße 2|12529||19y|1zg|o
+Albergo Hotel Berlin|h|||Waßmannsdorfer Chaussee 2|12529||1ga|1lh|o
+B&B Hotel Berlin-Airport|h|||Am Flughafen 21|12529||1ch|1v5|o
+Campanile|h|||Hans-Grade-Allee 18|12529||1hk|1jw|o
+Haus Belger|h||||||1j8|13i|o
+Holiday Inn Berlin Airport – Conference Centre|h|||Hans-Grade-Allee 5|12529||1gi|1j6|o
+Hotel Garni El-Condor|h|||Seeweg 2|12529||1iq|1s8|o
+Hotel4Hufen|h||||||1ia|13p|o
+IntercityHotel Berlin Airport Area North|h|||Am Seegraben 2|12529||1he|1on|o
+IntercityHotel Berlin Airport BER Terminal 1+2|h|||Willy-Brandt-Platz 5|12529||19m|1n5|o
+Motel Airport Schönefeld|mo|||Berliner Straße 8C|12529||19c|1z7|o
+Motelplus|mo||||||1hn|1k1|o
+Moxy Berlin Airport|h|||Kienberger Allee 2|12529||1cr|1vp|o
+Pension Schwalbenweg|mh|||Schwalbenweg 7|12529||1iv|1t0|o
+Steigenberger Airport Hotel Berlin|h|||Willy-Brandt-Platz 3|12529||19j|1mt|o
+ibis budget Berlin Airport Schoenefeld|h|||Lilienthalstraße 18|12529||1an|21i|o
+Ferienwohnung Mickley|ap||2|Alt Kleinziethen 5|12529||1dp|14o|mo
+Maison d'hôtes (nom non renseigné)|mh||||||19w|1zf|mo

@@ -1,0 +1,10 @@
+@de_bruck|52.0|12.5|de|Brück
+Stützpunkt|mh||2|Hauptstraße 2|14822||1bz|1rz|o
+Alte Brücker Post|mh|||Ernst-Thälmann-Straße 38|14822||1hb|1zr|o
+Am Schloßbusch|mh||||||1l8|27l|o
+Brücker Landgasthof|mh|||Straße des Friedens 51|14822||1is|21z|o
+Hotel Schützenhaus|h|3||Ernst-Thälmann-Straße 11|14822||1ic|20n|o
+Stadtmitte|h|||Bahnhofstraße 35|14822||1g1|1zf|o
+Tagungshaus Baitz - Kinderherberge.de|mh|||Baitzer Bahnhofstraße 1|14822||1bu|1dp|o
+Zur Linde|h|||Am Markt 3|14822||1bs|1se|o
+Ferienwohnung "Am Schloßbusch"|ap||||||1l9|27j|mo

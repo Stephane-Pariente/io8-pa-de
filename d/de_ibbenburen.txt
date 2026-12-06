@@ -1,0 +1,9 @@
+@de_ibbenburen|52.1|7.5|de|Ibbenbüren
+Leugermann|h|4|50||||1ei|1pf|o
+Brügge|h|||Münsterstraße 201|49479||18m|1no|o
+Haus Keller|h||||||18z|27z|o
+Haus Kreuzmann|h|||Zum Esch 21|49479||1jb|17l|o
+Hubertushof|h|||Münsterstraße 222|49479||175|1m4|o
+Mutter Bahr|h|||Nordbahnstraße 39|49479||1ry|yt|o
+Ferienhaus Heidekate|ch|3|4|Holthauser Straße 90|||15d|1wt|mo
+home2share Ibbenbüren|ap|||Poststraße 6b|||1ck|1n5|mo

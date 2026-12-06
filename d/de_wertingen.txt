@@ -1,0 +1,4 @@
+@de_wertingen|48.4|10.5|de|Wertingen
+Hotel zum Hirsch|h|3||Schulstraße 7|86637||18v|1eg|o
+Schullandheim Bliensbach|ah|||Beim Schullandheim 2|86637||15s|1nq|o
+Waldgasthof Bergfried|mh|||Am Judenberg 1|86637||198|17t|o

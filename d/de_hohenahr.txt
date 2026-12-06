@@ -1,0 +1,4 @@
+@de_hohenahr|50.5|8.3|de|Hohenahr
+Carpe Diem Hohensolms|ah|||Burgstraße 12|35644||16y|1nf|o
+Fewo am See|ap|||Talstraße 33|35644||1ie|1bu|mo
+Jagdhütte|ch||||||11z|1pd|mo

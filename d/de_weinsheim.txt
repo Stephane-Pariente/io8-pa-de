@@ -1,0 +1,4 @@
+@de_weinsheim|49.7|6.4|de|Weinsheim
+Ellerbachscheune|ap|||Kreuznacher Straße 13|55595||127|ak3|mo
+Ferienhaus ehemaliges Pfarrhaus "De nieuwe Pastorie"|ch|||Kirchweg 1|54595||44f|sn|mo
+Seelig's Ferienwohnung|ap|||Fronenberg 16|55595||12f|aiy|mo

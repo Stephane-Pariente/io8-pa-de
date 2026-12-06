@@ -1,0 +1,8 @@
+@de_vilseck|49.5|11.6|de|Vilseck
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Cafe und Pension Ringer|pe|||Sigl 11|92249|||||1
+Hotel Angerer GmbH & Co. KG|h|||Marktplatz 4|92249||va|1ll|o
+Hotel Villa|h|||Ziegelweg 9|92249||ts|1ie|o
+Pension Bäcker-Michl|h|||Herrengasse 2|92249||vc|1lh|o
+Pension Hammer|mh|||Vorstadt 1|92249||uu|1l6|o
+Haus Dude|ap|||Schlichter Straße 8|92249||uk|1kd|mo

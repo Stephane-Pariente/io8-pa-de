@@ -1,0 +1,7 @@
+@de_hagenamteutoburgerwald|52.0|7.8|de|Hagen am Teutoburger Wald
+Boardinghouse Sorgenfrei|mh||5|Dorfstraße 3|49170||1io|1eg|o
+Caesaro Hotel|h|||Martinistraße 2|49170||1im|1dq|o
+Kasselmann|mh|||Zum Erikasee 8|49170||1ef|1f7|o
+Landhotel Buller|h|||Iburger Straße 35|49170||1er|1il|o
+Schullandheim|ah|||Kollage 5|49170||1er|1d4|o
+Ferienwohnung Fiedler|ap|||Bergstraße 11|49170||1f2|1d1|mo

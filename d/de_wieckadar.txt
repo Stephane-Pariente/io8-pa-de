@@ -1,0 +1,19 @@
+@de_wieckadar|54.2|12.4|de|Wieck a. Darß
+Haferland|h|||Bauernreihe 5a|18375||1mk|1ht|o
+Pension Achtern Wiek|mh||||||1mr|1cj|o
+Privatzimmer Kopplow|h|||Nordseite 14|18375||1ml|1bo|o
+Schuhmann Fewo|h|||Cavelhorster Gang 3|18375||1lx|1cm|o
+8 kleine Heringe|ch|||Nordkaten 1b|18375||1mi|1j3|mo
+Altes Schifferhaus|ch|||Postreihe 6|18375||1mb|1cc|mo
+Chalet (nom non renseigné)|ch||||||1ma|1hg|mo
+Chalet (nom non renseigné)|ch|||Prerower Straße 11|18375||1n7|1ef|mo
+FeWo Bernd|ap|||Jagdhaus 16 a|18375||1ne|1kr|mo
+FeWo Dames|ap|||Brake 1|18375||1mn|1e2|mo
+Ferienhaus Toppzeichen|ch|||Trommelplatz 2a|18375||1lm|1cf|mo
+Ferienhaus Xenia|ch|||Cavelhorster Gang 8b|18375||1m0|1da|mo
+Ferienwohnung Kleist|ap|||Strandweg 2b|18375||1lo|1d4|mo
+Ferienwohnungen Paetsch|ap||||18375||1gz|1gb|mo
+Haus Antje|ap|||Nordkaten 3|18375||1mh|1iz|mo
+In den Katen|ch|||Nordkaten 1c|18375||1mi|1j2|mo
+Sturmvogel|ch|||Nordkaten 1e|18375||1mk|1j3|mo
+Wind & Segel|ch|||Nordkaten 1d|18375||1mk|1j4|mo

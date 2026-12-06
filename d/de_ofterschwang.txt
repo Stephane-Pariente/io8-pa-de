@@ -1,0 +1,13 @@
+@de_ofterschwang|47.3|10.1|de|Ofterschwang
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension zum Engel|mh||22|Dorfstraße 8|87527||1ig|11o|o
+Freistil Boutiquehotel|h|||20|87527||1i8|188|o
+Gästehaus Hörnerblick|h|||Dorfstraße 5|87257||1in|11y|o
+Kahlrückenalpe|mh|||Sigiswang 32|87527||1eu|wu|o
+Landhotel Alphorn|h|3||Kirchgasse 18|87527||1id|12u|o
+Sonnenalp|h||||||1gt|17k|o
+AllgäuGlück - Die Ferienwohnung|x||1|Tiefenberg 46|87527||||m|1
+Appartement touristique (nom non renseigné)|ap|||49|87527||1fx|19z|mo
+Ferienwohnung Bergzitt|ap|||1|87527||1n8|14t|mo
+Landhaus Müller, Ferienwohnungen|ap|||Tiefenberg 10|87527||1gj|18k|mo
+Schmid's Ferienwohnungen|ap|||Panoramaweg 5|87527||1i9|111|mo

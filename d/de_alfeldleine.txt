@@ -1,0 +1,8 @@
+@de_alfeldleine|51.8|9.6|de|Alfeld (Leine)
+Am Schlehberg|h|||Heinrich-Rinne-Straße 37|31061||1cs|1od|o
+Heidi's Hostel|ah|||Planstraße 4|31061||1g2|1pp|o
+Hotel Famero|h|||Ravenstraße 2|31061||1gj|1pn|o
+Hotel Grüner Wald|h||||||1eq|1gl|o
+Hotel garni Elbe|h||||||1gu|1qx|o
+Räuber Lippoldskrug|h|||Glenetalstraße 70|31061||1gl|1a1|o
+Naturfreundehaus Schlehberghütte|ch|||Heinrich-Rinne-Straße 35|31061||1ca|1oh|mo

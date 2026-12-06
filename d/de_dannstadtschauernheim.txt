@@ -1,0 +1,4 @@
+@de_dannstadtschauernheim|49.3|8.1|de|Dannstadt-Schauernheim
+Gästehaus Mina|mh|||Untergasse 34|67125||12f|1m3|o
+Maxdorfer Hof|mh||||||1em|1hy|o
+Rhein Orient|mh|||Hauptstraße 145|67125||yg|1oy|o

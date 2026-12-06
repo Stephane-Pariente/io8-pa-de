@@ -1,0 +1,27 @@
+@de_stblasien|47.5|7.9|de|St. Blasien
+Bellevue|h|||Am Kalvarienberg 19|79837||20c|1qf|o
+Dom Hotel|h|3||Hauptstraße 4|79837||20i|1rw|o
+Forellenhof|mh|||Albweg 11|79837||2j9|1ap|o
+Großbach|h|||Vorderdorfstraße 58|79837||2hj|1bp|o
+Gästehaus Bernhardt|mh|||Hasenmatt 3|||206|1ow|o
+Gästehaus Kaiser|mh|2||Hinterdorfstraße 55|79837||2k2|1as|o
+Heimatschmiede|mh|||Am Fischrain 6|79837||2ke|1aq|o
+Hotel Garni Aich|h||||||20g|1sf|o
+Hotel Hirschen|h|||Hinterdorfstraße 18|79837||2jb|1ba|o
+Hotel Kehrwieder|mh|||Bötzbergstraße 2|79837||207|1ty|o
+Hotel Klosterhof|h|||Am Kurgarten 9|79837||20m|1rh|o
+Hotel Silberfelsen|h|||Hinterdorfstraße 2|79837||2io|1be|o
+Hotel und Restaurant Waldeck|h|||Vorderdorfstraße 74|79837||2i3|1bk|o
+Jugendherberge Menzenschwand|ah|||Vorderdorfstraße 10|79837||2fk|1bl|o
+Kurgarten|h||||||20c|1r9|o
+Landhaus Schlegel|mh|||17a|79837||1nb|1ru|o
+Albhof am Wasserfall|ap|||Hinterdorfstraße 58|79837||2m8|194|mo
+Chalet (nom non renseigné)|ch||||||2hc|1by|mo
+Gasthaus Adler|ap|||Immeneich 16|79837||1ie|1qc|mo
+Gasthaus z. Linde|ap|||Vorderdorfstraße 28|79837||2ge|1be|mo
+Gästehaus Bachwies|ap||||||2gp|1bd|mo
+Gästehaus Schwarzberg|ch|||Schwarzbergweg 1|79837||2k7|1b8|mo
+Haus Bacmeister|ap||||||2g5|1aw|mo
+Haus Hüttlebuck|ap|||Im Hüttelbuck 4|79837||1y2|1y0|mo
+Haus am Berg|ch||||||2h5|1bv|mo
+Kammbühlhof|ap|||Schwinbachweg 19|79837||2fw|1ai|mo

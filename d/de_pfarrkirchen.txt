@@ -1,0 +1,11 @@
+@de_pfarrkirchen|48.3|12.8|de|Pfarrkirchen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienhof Kirschner|pe|||Asbach 5|84347|||||1
+Landhaus Holzen|pe|||Holzen 1|84347|||||1
+Münchner Hof|h|||Lindnerstraße 14|84347||10r|11w|o
+Parkhotel Pfarrkirchen|h|||St.-Rémy-Platz 3|84347||100|12g||1
+Parkhotel Pfarrkirchen|h|||St.-Rémy-Platz 3|84347||100|12g||1
+Ferienhof Hofer|ch|||5a|84347||sz|123|mo
+Hofgut Ameres|ap|||Degernbach 11|84347||||m|1
+Hofgut Ameres|ap|||Degernbach 11|84347||||m|1
+Wohnmobilstellplatz Pfarrkirchen|cp|||Dr- Bachl-Str. 1|84347||||m|1

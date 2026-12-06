@@ -1,0 +1,9 @@
+@de_wesendorf|52.4|10.3|de|Wesendorf
+Gasthaus Thölke|mh||||||1h0|10k|o
+Hanken Hof Gästehouse Müller GmbH & Co.|h||||||1x5|125|o
+Hof Immenknick|mh||||||1fx|1v3|o
+Landgasthaus Zum Pilz|h|||Lüneburger Straße 9|29392||1b3|1kh|o
+Landhotel Meyer|h||||||1nm|2c4|o
+Lavital|h|4|||||1jl|1th|o
+Wesendorfer Deele|h|||Kastanienweg 10|29392||1hz|1sp|o
+Maison d'hôtes (nom non renseigné)|mh||||||1mh|2at|mo

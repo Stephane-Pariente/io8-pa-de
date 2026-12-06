@@ -1,0 +1,5 @@
+@de_schnelldorf|49.0|10.0|de|Schnelldorf
+Hotel Anna|h|||Am Birkenberg 1|91625||1l5|1bw|o
+Hotel Hohe Tanne|h|||32|91625||1so|1hh|o
+Hotel Residenz|h|4||Rudolf-Diesel-Straße 3|91625||1be|1v6|o
+SLD Hotel Schnelldorf|h|||Birkenbergstraße 8a|91625||1ly|1bt|o

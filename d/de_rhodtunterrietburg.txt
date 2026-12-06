@@ -1,0 +1,14 @@
+@de_rhodtunterrietburg|49.1|7.9|de|Rhodt unter Rietburg
+Gasthaus & Pension Alter Kastanienhof|mh||||||1c0|1jo|o
+Gästehaus Blank|mh|||Weinstraße 79|76835||1bu|1mi|o
+Gästehaus Pabst|mh||||||1bx|1l0|o
+Gästehaus Rosengarten|mh||||||1bl|1jd|o
+Rhodter Adler|h|||Weinstraße 10|76835||1b6|1ll|o
+Theresienhof|h||||||1bw|1kk|o
+Waldkirch|h||||||1bq|1m0|o
+Weingut und Gästehaus Seelos|mh||||||1br|1ll|o
+Zum Weinsticher|mh||||||1bq|1ls|o
+Bioweingut Matthias Glaser|ap||||||180|1jw|mo
+Chalet (nom non renseigné)|ch||||||1c2|1jd|mo
+Weingut Höffner|ap||||||18f|1jz|mo
+Zweite Heimat|ap||||||1bt|1kv|mo

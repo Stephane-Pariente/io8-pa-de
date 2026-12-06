@@ -1,0 +1,4 @@
+@de_battenbergpfalz|49.4|8.0|de|Battenberg (Pfalz)
+Hofgut Battenberg|h||10|Hauptstraße 1|67271||10p|136|o
+Gästehaus Denig|mh||3|Hauptstraße 42|67271||10r|12m|o
+Hotel Exquisite|h||||||yk|165|o

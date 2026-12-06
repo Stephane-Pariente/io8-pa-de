@@ -1,0 +1,14 @@
+@de_heiligenhaus|51.2|6.8|de|Heiligenhaus
+Hotel „In der Blume“ Beauty & Wellness|h||2||||yz|1b9|o
+Hotel Neues Pastorat|h|||Am Alten Pastorat 2|42579||z1|1au|o
+Hotel Thum|h||||||z6|1bz|o
+Hotel-garni „Haus Schönberger“|mh||||||14k|14m|o
+Hotel-garni „Talburg“|mh||||||12a|14w|o
+Waldhotel|h||||||113|1e4|o
+Ferienwohnung "Isenbügel"|ap||||||14x|15i|mo
+Ferienwohnung Haus Ahrweiler|ap|||Ruhrstraße 86|42579||12k|13i|mo
+Ferienwohnung Haus Hennig|ap||||||117|16v|mo
+Ferienwohnung Kulka|ap||||||zn|1cb|mo
+Ferienwohnung Senjic|ap||||||115|16v|mo
+Ferienwohnung Wolff|ap||||||122|1gh|mo
+Ferienwohnung Zielke|ap||||||zc|173|mo

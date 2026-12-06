@@ -1,0 +1,19 @@
+@de_kallmunz|49.0|6.7|de|Kallmünz
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Birnthaler|h|||Heitzenhofener Weg 13|93183||14g|14j5|o
+Eicherberg|mh|||5|93183||1dg|14o6|o
+Gasthof Weiss|mh||||||1kn|14h8|o
+Landgasthaus-Pension Zum Eicherberg|pe|||Eich 5|93183|||||1
+Pension im Malerwinkel|pe|||Hinterm Gericht 3|93183||17w|14kz||1
+Schloss Raitenbuch|h|||Vilsgasse 10|93183||18p|14j6|o
+Zum Goldenen Löwen|pe|||Alte Regensburger Straße 18|93183||18f|14ke||1
+Zum Weissen Rössl|mh|||Alte Regensburger Straße 1|93183||18o|14k3|o
+Zum Weißen Rössl|pe|||Alte Regensburger Straße 1|93183||eso|nnn||1
+Zum Weißen Rössl|pe|||Alte Regensburger Straße 1|93183||eso|nnn||1
+Zum Weißen Rößl|mh||||||18o|14k3|o
+Zur Roten Amsel|mh||||||18z|14ig|o
+Ferienunterkünfte Otte|ap|||Am Kirchenberg 6|93183||||m|1
+Ferienwohnung "Mioritza"|ap|||Am Spindelberg 5|93183||||m|1
+Ferienwohnung Münz|ap|||Jägersteig 1|93183||25k|1c8|m|1
+Gästehaus Scholz|ap|||Alte Dinauer Straße 1|93183||||m|1
+Künstlerhaus Kallmünz|ap|||Brunngasse 23|93183||||m|1

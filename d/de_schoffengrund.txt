@@ -1,0 +1,8 @@
+@de_schoffengrund|50.3|8.3|de|Schöffengrund
+Solmser Hof|h|||Quembachallee 6|35641||1cm|16g|o
+Chalet (nom non renseigné)|ch||||||18y|16x|mo
+Ferienwohnung Belli|ap|||Hofstraße 5|35641||1ny|19b|mo
+Ferienwohnung Prinz|ap|||Karlstraße 4a|35641||1d4|1o9|mo
+Ferienwohnung Steidl|ap|||Am Heidenstock 9|35641||1dd|1ok|mo
+Wohnungen Koschare|ap|||Hauptstraße 28|35641||1ij|1bh|mo
+Zur Bernstadt|ap|||Quembachallee 3|35641||1cm|17e|mo

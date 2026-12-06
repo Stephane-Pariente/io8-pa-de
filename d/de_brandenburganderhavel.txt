@@ -1,0 +1,49 @@
+@de_brandenburganderhavel|52.2|12.2|de|Brandenburg an der Havel
+Hotel am Molkenmarkt|h|3|29|Molkenmarkt 29-30|14776||1m7|2sv|o
+Hotel Pension Gerono|h||23|Magdeburger Straße 12|14770||1mz|2ml|o
+Hotel Brandenburger Dom|h||22|Burghof 11|14776||1np|2tv|o
+Villa Lindenhof|h||16|Chausseestraße 21|14774||1li|1mb|o
+Altstadtpension am St. Gotthard|mh||12|Mühlentorstraße 56|14770||1nu|2qv|o
+Raumquartier|mh||11|Packhofstraße 33|14776||1mp|2rh|o
+Pension Havelfloß|mh||9|Altstädtische Fischerstraße 2|14770||1mz|2qw|o
+Pension „Alter Speicher“|mh||6|Altes Dorf 15|14776||1gw|2zn|o
+Pension La rose|mh||4|Mühlentorstraße 17|14770||1o3|2rp|o
+Rathaus-Pension 1685|mh||4|Plauer Straße 13|14770||1nb|2q6|o
+Pension Zur Regatta|mh||3|Schienenweg 48|14772||1qx|2sl|o
+Axxon Hotel|h|||Magdeburger Landstraße 228|14770||1ni|2by|o
+City Hotel Brandenburg|h|||Große Gartenstraße 2|14776||1kr|2ri|o
+Ela´s Hostel|ah|||Friedrich-Grasow-Straße 61|14772||1sw|2ho|o
+Familienferienstätte St. Ursula|ah|||Gränertstraße 27|14774||1bj|1ra|o
+Gut Wendgräben|mh||||||17o|242|o
+HavelHotel|h|3||Krakauer Straße 21|14776||1oy|2up|o
+HavelRADstätte|mh|||Schlossallee 81|14776||1ph|3fl|o
+Hotel Ikarus|h|||Schleusenweg 2|14774||1kq|1i6|o
+Hotel Schloss Plaue|h|3||Schloßstraße 27a|14774||1lt|1pa|o
+Pension Malge|mh|||Malge 1|14776||1b2|240|o
+Pension Plaue|mh|||Chausseestraße 51|14774||1lg|1lg|o
+Pension am Pfaffe Kai|mh|||Neustädtische Wassertorstraße 24|14776||1mk|2ty|o
+Pension zum Birnbaum|mh|||Mittelstraße 1|14776||1k9|2su|o
+SORAT Hotel|h|||Altstädtischer Markt 1|14770||1nl|2q4|o
+Villa am Wendsee|h||||||1im|1kd|o
+Ferienhaus Havelstorch|ch||4|Altes Dorf 20|14776||1h2|2yy|mo
+Zur Rose|ap||2|Bahnhofstraße 47|14774||1cf|1qo|mo
+Altstadt-Ferienwohnung|ap|||Mühlentorstraße 40|14770||1o5|2rk|mo
+Chalet (nom non renseigné)|ch||||||1er|2ah|mo
+FerienRemise|ap|||Grillendamm 19|14776||1ol|2uf|mo
+Ferienhaus "Am breiten Bruch"|ch|||Am Breiten Bruch 46|14776||1el|2og|mo
+Ferienhaus "Brandenburg"|ch|||Schützenworth 7|14776||1jn|2vl|mo
+Ferienhaus Havelblick|ch|4||Altstädtischer Kietz 9|14770||1ny|2rx|mo
+Ferienhaus Hinze|ch||||||1ru|2vo|mo
+Ferienhaus Rehberg|ch|||Am Breiten Bruch 8H|14776||1fk|2oh|mo
+Ferienhaus an der Regattastrecke|ch|||Schienenweg 56|14772||1r8|2s0|mo
+Ferienwohnung Backstube König|ap|||Kurstraße 71|14776||1m1|2s1|mo
+Ferienwohnung Gründerhaus|ap|||Linienstraße 17|14776||1jp|2pz|mo
+Gerono Appartementhaus|ap||||||1mv|2c8|mo
+Haus Anke|ch|||Schwarzwaldring 26|14770||1mf|2el|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ma|2pf|mo
+Maison d'hôtes (nom non renseigné)|mh|||Alte Potsdamer Straße 32|14776||1ln|2w8|mo
+Maison d'hôtes (nom non renseigné)|mh|||Schlossallee 94|14776||1pi|3g8|mo
+Schumis Ferienwohnung|ap|||Ulmenweg 6A|14776||1cx|2jl|mo
+Unterkünfte|ap||||||1l8|2ol|mo
+Zimmervermietung Albrecht|ap||||||1tf|1qr|mo
+havelblau Ferienlofts|ap|||Zur Kammgarnspinnerei 3|14770||1lm|2o1|mo

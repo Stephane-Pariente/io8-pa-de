@@ -1,0 +1,11 @@
+@de_wolkenstein|50.5|12.9|de|Wolkenstein
+Brunnenfee|h|||An der Silber-Therme 3|09429||19l|1em|o
+Gasthaus - Pension Waldfrieden|h|||Badstraße 16|09429||193|1c5|o
+Landpension Sonnenhof|mh||||||16d|17x|o
+Pension "Zur Kurfürstin"|mh||||||17b|1ad|o
+Pension "Zur Lindenallee"|mh|||An der Gärtnerei 71|09429||1aa|1e6|o
+Sante Royale|h|||An der Silber-Therme 5|09429||19e|1ep|o
+Waldmühle|h|||Badstraße 18|09429||1a6|1ba|o
+Wolkensteiner Zughotel|h|||Am Bahnsteig 10|09429||16j|19a|o
+Zur Heinzebank|h|3||An der Heinzebank 2|09429||1e5|1p3|o
+Villa Maxenstein|ap|||Turnerstraße 13|09429||16o|1an|mo

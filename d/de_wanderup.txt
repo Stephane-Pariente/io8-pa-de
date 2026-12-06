@@ -1,0 +1,3 @@
+@de_wanderup|54.5|9.2|de|Wanderup
+Hotel Godenhof|h|||Westerweg 16|24997||1e7|td|o
+Westerkrug|h|||Husumer Straße 26|24997||1fq|yk|o

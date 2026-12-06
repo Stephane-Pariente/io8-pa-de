@@ -1,0 +1,5 @@
+@de_rotamsee|49.1|9.9|de|Rot am See
+Aumühle|mh|||Aumühlenweg 10|74585||17c|ys|o
+Lamm|mh|3||Kirchgasse 18|74585||15d|z4|o
+Landhaus Hohenlohe|h|||Erlenweg 24|74585||16v|xa|o
+Schwarzer Adler|h||||||um|18z|o

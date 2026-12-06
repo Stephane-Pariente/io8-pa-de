@@ -1,0 +1,4 @@
+@de_maulburg|47.5|7.6|de|Maulburg
+Meyerhof|h|||Hauptstraße 32|79689||14l|1d9|o
+Wiesentäler Hof|h|||Hauptstraße 49|79689||14f|1cx|o
+Zum Goldenen Wagen|h|||Hüsinger Straße 2|79689||13v|1b8|o

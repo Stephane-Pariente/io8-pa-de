@@ -1,0 +1,5 @@
+@de_krayenberggemeinde|50.7|9.9|de|Krayenberggemeinde
+Fahrrad- und Wanderherberge|ah|||Hardtstraße 3a|36460||11i|1gt|o
+Krayenburg|h||||||11u|1rp|o
+Zur Krone|h|||Frankfurter Straße 23|36460||13z|1pf|o
+Maison d'hôtes (nom non renseigné)|mh||8|Langer Acker 6|36460||w2|1en|mo

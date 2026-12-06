@@ -1,0 +1,3 @@
+@de_sudharzotstolberg|51.4|10.8|de|Südharz / OT Stolberg
+Hotel "Zum Kanzler"|h|||Markt 8|06536||1c4|16x|o
+Restaurant "Zum Kanzler"|h|||Markt 8|06536||1c4|16w|o

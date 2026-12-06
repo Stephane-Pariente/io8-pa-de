@@ -1,0 +1,5 @@
+@de_schenkenzell|48.2|8.2|de|Schenkenzell
+Hotel Waldblick|h|3||Schulstraße 12|77773||u8|1bg|o
+Winterhaldenhof|h|||Winterhalde 8|77773||s9|1bs|o
+Naturfreundehaus Waldhäusle|ch|||Waldhäusle 121|77773||yn|14b|mo
+Roßberghof|ap|||1|77773||1ef|16l|mo

@@ -1,0 +1,4 @@
+@de_flachslanden|49.2|10.4|de|Flachslanden
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Zur Rose|mh|||Ansbacher Straße 20|91604||1it|v5|o
+Camping- und Zeltplatz Sonnensee|cp|||Kettenhöfstetten 26|91604||||m|1

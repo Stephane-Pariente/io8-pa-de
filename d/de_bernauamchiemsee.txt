@@ -1,0 +1,34 @@
+@de_bernauamchiemsee|47.6|12.2|de|Bernau am Chiemsee
+Gästehaus Unt'am See|h||25|Kampenwandstraße 26|83233||1py|1f7|o
+Bernauer Stub'n|mh||3|Baumannstraße 1|83233||1od|1e4|o
+Alter Wirt|h|||Kirchplatz 9|83233||1mw|1cc|o
+Farbinger Hof|h|||Rottauer Straße 75|83233||1km|1hr|o
+Ferienwohnungen Bonnschlössl|h|3||Ferdinand-Bonn-Straße 2|83233||1mv|1cl|o
+Gasthaus Kampenwand|h|||Aschauer Straße 12|83233||1mm|1bn|o
+Gästehaus Anna|mh|||Kreuzstraße 5|83233||1ky|1d8|o
+Gästehaus Herrmann|mh|||Mitterweg 6|83233||1mh|1c2|o
+Gästehaus Höhensteiger|mh|||Chiemseestraße 17|83233||1nc|1co|o
+Gästehaus Lechner|mh|||Aschauer Straße 85|83233||1l3|17i|o
+Gästehaus Satllerhof|mh|||Chiemseestraße 29|83233||1ns|1cy|o
+Hotel-Café-Restaurant Seiseralm|h|||Reit 5|83233||1it|18p|o
+Leitnerhof|mh|||Staufenstraße 26|83233||1r3|175|o
+Pension Martlschuster|mh|||Aschauer Straße 23|83233||1mc|1bh|o
+Pizzeria La Vela|mh|||Aschauer Straße 22|83233||1mh|1b8|o
+Schleipfnerhof|mh|||1|83233||1ir|1d0|o
+Schusterhof|mh|||Reitham 14|83233||1lj|167|o
+Seiseralm|h|||Reit 4|83233||1ip|189|o
+Seiserhof|h|||Reit 5|83233||1it|18m|o
+Ferienhaus Mariengrund|ch||6|Priener Straße 40|83233||1o9|19c|mo
+Ablingerhof|ap|||1|83233||1j1|1e4|mo
+Bauernhaus Marcel|ap|||Aufing|83233||1iv|1g1|mo
+Demelhof|ap|||Bergham 2|83233||1ka|1dc|mo
+Eichenwald-Apartment|ap|||Aschauer Straße 25|83233||1me|1ba|mo
+Ferienhaus Daxenberger|ch|||Joseph-Decker-Straße 1|83233||1ly|19o|mo
+Ferienwohnung Peine|ap|||Unterfeldstraße 10|83233||1ol|1ds|mo
+Hanznhof|ap|||Steigackerstraße 12|83233||1lk|1aa|mo
+Haus Garnreiter|ap|||Osterham 10|83233||1k4|1ep|mo
+Maurerhof|ap|||Kraimoos 17|83233||1jk|1bk|mo
+Schneiderhof|ap|||Osterham 19|83233||1jw|1f9|mo
+Stöttnerhof|ap|||Stötten 1|83233||1kd|17q|mo
+Wastelbauerhof|ap|4||Rudersberg 4|83233||1ij|1hg|mo
+Zeitraumferien|ap|||Mitterweg 14|83233||1m6|1c5|mo

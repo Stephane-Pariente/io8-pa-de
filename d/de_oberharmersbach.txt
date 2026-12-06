@@ -1,0 +1,35 @@
+@de_oberharmersbach|48.2|8.0|de|Oberharmersbach
+Harkhof|mh||14|Hark 1|77784||1cp|1fp|o
+Ferienwohnung Landhaus / Hotel Freihof|h|||Häldeleweg 4a|77784||1bn|z2|o
+Frühstückspension Schäck|mh|||Flurweg 5|77784||1bi|yw|o
+Gästehaus Panorama / Hotel Freihof|mh|||Flurweg 2|77784||1bq|yx|o
+Hotel Bären|h|||Dorf 35|77784||1c8|z6|o
+Hotel Bären Stube|h|||Dorf 32|77784||1c2|z6|o
+Hotel Gasthof Freihof|h|||Dorf 31|77784||1c7|z3|o
+Hotel Grünwinkel|h|||Grünwinkel 5|77784||1c1|yq|o
+Hubertus|mh|||Dorf 2|77784||1c0|y7|o
+Pension Rose|mh|||Hagenbach 15|77784||1bd|y3|o
+Schwarzwälder Hof|mh|||Dorf 8|77784||1c8|yi|o
+Vesperstube Pension Langenberg|mh|||Langenberg 2|77784||19p|15r|o
+Ferienwohnung Bergbauernhof Gästehaus|ap||||||1dp|u7|mo
+Ferienwohnung Danielhof|ap|||Häldeleweg 10|77784||18i|10o|mo
+Ferienwohnung Durben|ap||||||14i|13o|mo
+Ferienwohnung Friedershof|ap|||Waldhäuser 38|77784||17y|18e|mo
+Ferienwohnung Furtwengler|ap|||Spielbruck 8|77784||1ax|10k|mo
+Ferienwohnung Huberhof|ap|||Waldhäuser 39|77784||17q|182|mo
+Ferienwohnung Jilg|ap|||Hagenbach 7|77784||1aw|wu|mo
+Ferienwohnung Jilg|ap||||||199|y7|mo
+Ferienwohnung Karin Schäck|ap|||Gartenweg 15|77784||1bf|yk|mo
+Ferienwohnung Kasper|ap|||Gartenweg 14|77784||1bi|yg|mo
+Ferienwohnung Kornbauernhof|ap|||Hagenbach 10|77784||1ax|xq|mo
+Ferienwohnung Kornmayer / Hinterbauernhof|ap|||Billersberg 5|77784||19d|yw|mo
+Ferienwohnung Langenberghof|ap|||Langenberg 3|77784||1aa|17c|mo
+Ferienwohnung Lunzenhof|ap|||Hagenbach 4|77784||1ag|x2|mo
+Ferienwohnung Lydia Schäck|ap|||Gartenweg 8|77784||1bp|yl|mo
+Ferienwohnung Raimattiss|ap|||Waldhäuser 23|77784||1a6|116|mo
+Ferienwohnung Ritter|ap|||Flurweg 17|77784||1b5|yn|mo
+Ferienwohnung Roth|ap||||||1dl|u1|mo
+Ferienwohnung Schnaiter|ap|||Mühlenweg 5|77784||1bf|zg|mo
+Ferienwohnung Weiß|ap|||Waldhäuser 12|77784||1b6|107|mo
+Ferienwohnung, Chez Barbara|ap|||Talstraße 81|77784||1eu|13j|mo
+Gallushof|ap|||Zuwald 4|77784||1kh|18q|mo

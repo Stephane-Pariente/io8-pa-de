@@ -1,0 +1,21 @@
+@de_riedenamforggensee|47.5|10.6|de|Rieden am Forggensee
+Café Maria - Hotel-Restaurant-Seegarten|h||13||||u7|wq|o
+Dreimaederlhaus|ah||11|Osterreiner Straße 1|87669||wh|vo|o
+Haus Bergland|mh||7|Faulenseestraße 9|87669||wp|tt|o
+Haus Janda|mh||3|August-Geier-Straße 5|87669||wp|v3|o
+Haus Alpenrose|mh|3||Brunnenstraße 19|87669||w7|ur|o
+Haus Geier|mh|||August-Geier-Straße 15|87669||x0|uy|o
+Haus Schweiger|mh|||Säulingstraße 4|87669||vx|ux|o
+Haus Sonnenlage und Camping Magdalena|mh||||||w5|yd|o
+Landhotel Schwarzenbach|h|||1|87669||115|10f|o
+Salenberghof|mh||||||v8|x0|o
+Seehotel & Appartements Schnöller|h||||87669||116|11p|o
+Ferienhäusle Beim Sima|ch|4|3|2|87669||tz|v7|mo
+Ferienhaus Haf|ap|||Brunnenstraße 31 a|87669||w9|u5|mo
+Ferienhof Rauch|ap|5|||||wa|y1|mo
+Ferienwohnungen Landhaus Maldoner|ap||||||118|11g|mo
+Gästehaus Streif|ap|||Dietringer Straße 30|87669||xa|vy|mo
+Haus Bavaria|ap|||Bachtalstraße 3|87669||vx|y1|mo
+Landhaus Beim Sima|ap|4|||||u1|v7|mo
+Lindenhaus am See|ap|||Forggenseestraße 3|87669||vl|y6|mo
+Ziegen-Bären-Hof-Hampp|ap|||Bachtalstraße 31|87669||xj|yh|mo

@@ -1,0 +1,8 @@
+@de_hufingen|47.7|8.3|de|Hüfingen
+Hotel Gasthof zum Rössle|h||40||||1hf|1y3|o
+Hotel Landgasthof Kranz|h|3|30|Römerstraße 18|78183||1i3|1ns|o
+Hof Bogenschütz|mh||||||1l8|1ua|o
+Kölner Stuben|mh|||Auf Breiten 9|78183||1a9|1a3|o
+Ferienwohnung Rosa|ap|||Dekan-Strohmeyer-Straße 11|78183||1at|1ad|mo
+Haus 2|ch|||Wutachstraße 2|78183||1bt|18s|mo
+Haus 3|ch||||||1bs|18q|mo

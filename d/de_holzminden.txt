@@ -1,0 +1,23 @@
+@de_holzminden|51.6|9.3|de|Holzminden
+Hotel Waldschloss|h||11|Fohlenplackener Straße 29|37603||19o|1lt|o
+Atempause|mh|||Hinter den Höfen 7|37603||1rs|164|o
+DJH Jugendherberge Silberborn|ah|||Schießhäuser Straße 4|37603||1cs|1uk|o
+Haus Luise|mh|4||Sollinger Landstraße 17|37603||1a5|1vv|o
+Hotel Buntrock|h|||Karlstraße 23|37603||1s8|162|o
+Hotel Christina|h|||Am Wildenkiel 4|37603||16e|1p4|o
+Hotel Restaurant Hellers Krug|h|||Altendorfer Straße 19|37603||1qt|19q|o
+Hotel Schleifmühle|h|||Schleifmühle 3|37603||1qf|1dn|o
+Huus Adele|mh|||Schöne Aussicht 13|37603||197|1w3|o
+Moosberghütte|ah|||Anemonenweg 17|37603||19q|1ww|o
+Pension Krukemeyer|mh|||Dr.-Stiebel-Straße 3|37603||1nj|151|o
+Pension Weseraue|mh|||Bleiche 1|37603||1qg|14i|o
+Schrader|mh|||Holzmindener Straße 3|37603||1b8|1v1|o
+Weserhotel Schwager|h|3||Steinhof 2|37603||1r1|140|o
+Appartement touristique (nom non renseigné)|ap||||||178|1p2|mo
+Eichhörnchenkobel|ap||||||15j|1qr|mo
+Ferienwohnung Sonnentau|ap|||Dasseler Straße 4|37603||1av|1we|mo
+Fuchsbau|ap||||||15i|1qn|mo
+Habichtshorst|ap||||||15h|1qn|mo
+Hasensasse|ap||||||15j|1qq|mo
+Spechthöhle|ap||||||15h|1qp|mo
+Wagenburg Solling|ch|||Eichenallee 16|37603||15i|1qo|mo

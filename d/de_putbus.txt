@@ -1,0 +1,40 @@
+@de_putbus|54.2|13.3|de|Putbus
+Am Bodden|h|||Chausseestraße 10|18581||140|1jr|o
+Blaues Haus|mh|||Lonvitz 1b|||17o|1jd|o
+Gutshaus Ketelshagen|h|||Ketelshagen 4|18581||19i|y4|o
+Gästehaus Erna|mh||||||12y|wi|o
+Hafenhotel zu Putbus|h|||Hafenstraße 1|18581||13k|1je|o
+Hafenresidenz (Alter Speicher)|h|||Lauterbach-Dorfstraße 2|18581||13i|1jc|o
+Hotel Goor|h||||||13q|1jj|o
+Hotel Koos|h|||Bahnhofstraße 9|||16v|1dy|o
+Hotel Lauterbach am See|h|||Hafenstraße 14|18581||131|1j3|o
+Landhotel Kastanienallee|h|4||Kastanienallee 1|18581||12d|193|o
+Parkhotel Putbus|h|||Alleestraße 1-2|18581||16r|1c7|o
+Ferienwohnung im Herzen von Putbus|ap||2|Alleestraße 7c|18581||16j|1be|mo
+Alte Bootswerft|ap|||Neuendorf 27|18581||122|1h5|mo
+Appartement touristique (nom non renseigné)|ap||||18581||13z|1si|mo
+Appartement touristique (nom non renseigné)|ap||||||16n|1de|mo
+Appartement touristique (nom non renseigné)|ap||||||15k|1ew|mo
+Backstein Quartier|ch||||||14q|1bh|mo
+Boddenresidenz Haus 1|ch|||Wreechener Weg 12a|||14w|1bn|mo
+Boddenresidenz Haus 2|ch|||Wreechener Weg 12b|||14t|1bn|mo
+Chalet (nom non renseigné)|ch|||24a|18581||11c|19a|mo
+Chalet (nom non renseigné)|ch|||Neuendorf 47|||11r|1f9|mo
+Chalet (nom non renseigné)|ch||||||ze|190|mo
+Ferien vom Ich - Fam. Kurth|ap|||Güstelitz 12|18581||18h|149|mo
+Ferienhaus Duo (Haus 1)|ch||||||11k|19f|mo
+Ferienhaus Duo (Haus 2)|ch||||||11j|19d|mo
+Ferienhaus Wolkenlos|ch|||Feldstraße 11|18581||1b1|1ga|mo
+Ferienwohnung Kranich im Wreecher Idyll|ap|||Kastanienallee 1|18581||124|18v|mo
+Ferienwohnung Lonvitz|ap|||9|18581||17w|1k7|mo
+Ferienwohnung Putbus|ap|||9b|18581||17t|14o|mo
+Ferienwohnung „Liesi”|ap||||||11w|19d|mo
+Haus "Insel Vilm"|ch|||Vilmstraße 23|18581||13d|1ir|mo
+Haus 1|ap|||Freetz 2|18581||15d|1ss|mo
+Haus 2|ap|||Freetz 1|18581||15f|1ss|mo
+Haus Himmelgrau|ch|||Dorfstraße 42a|18581||133|xb|mo
+Haus Wiesenzauber|ch||||||15c|1sp|mo
+Haus am Bach|ch|||Freetz 2a|18581||15d|1sv|mo
+Im-Jaich|ch||||||13n|1kz|mo
+Maison d'hôtes (nom non renseigné)|mh||||||138|1j2|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bahnhofstraße 17a|18581||16l|1dy|mo

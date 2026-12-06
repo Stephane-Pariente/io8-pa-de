@@ -1,0 +1,6 @@
+@de_budenheim|49.9|8.0|de|Budenheim
+Berghotel Budenheim|h|||Finther Straße 32|55257||x0|1bv|o
+Pension "Zur Kerchebaas"|mh|||Bergstraße 3|55257||yv|1bq|o
+Pension Plappert|mh|||Heidesheimer Straße 73|55257||y8|1ap|o
+Waldhotel GmbH|h|||Binger Straße 94A|55257||wl|1aw|o
+Zum Goldenen Ritter|h|||Hauptstraße 1|55257||yz|1bs|o

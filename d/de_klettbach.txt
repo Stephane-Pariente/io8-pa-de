@@ -1,0 +1,4 @@
+@de_klettbach|50.8|11.0|de|Klettbach
+Haus vorm Wald|mh|||Erfurter Straße 29|99102||wm|vt|o
+Hildebrandts Landhotel|ap|||Straße der Einheit 86|99102||vr|167|o
+Pension und Ferienhäuser Fessel|mh||||||zi|18u|o

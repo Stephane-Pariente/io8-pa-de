@@ -1,0 +1,45 @@
+@de_konigstein|49.5|11.5|de|Königstein
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Panoramahotel Lilienstein|h|3|32|Ebenheit 7|01824||azy|jv4|o
+Hotel Lindenhof|h|3|30|Gohrischer Straße 2|01824||aye|jy1|o
+Hotel "Neue Schänke"|h|3|23|Am Königstein 3|01824||az1|jon|o
+Pension Schrägers Gasthaus|mh|3|11|Kirchgasse 1|01824||ay2|juh|o
+Elb-Panoramagaststätte & Pension Bomätscher|mh||9|Am alten Sägewerk 4|01824||b0e|k13|o
+Pension Lachmann|mh||8|Pfaffendorfer Straße 44|01824||ave|jw1|o
+Ferdinands Homestay|ah||7|Halbestadt 51|01824||b34|juu|o
+Rock Hostel|ah||7|Schandauer Straße 36|01824||az2|jzl|o
+Urlaubsoase Lindenhof|mh||7|Pfaffendorfer Straße 58|01824||av3|jwe|o
+Gaststätte & Pension “Amtshof”|mh||5||||ayb|jty|o
+Landpension Sonnenseite|mh||4|Halbestadt 17|01824||ayr|jvm|o
+Gasthaus "Zum Pfaffenstein“|mh||3|Pfaffensteinweg 1|01824||auh|jx6|o
+4Lionshostel|ah|||Pirnaer Straße 19|01824||ay5|ju6|o
+Aktiv-Hotel Stock & Stein|h|||Halbestadt 13|01824||azk|jyl|o
+Camping am Treidlerweg|mh|||Am alten Sägewerk 3a|01824||b02|k0n|o
+Haus am Markt|h||||||u3|10r|o
+Hotel Wilder Mann|h|||Oberer Markt 1|92281|||||1
+Hotelgasthof Reif|h|||Oberer Markt 5|92281||to|114|o
+Königsteiner Hof|h|||Marktplatz 10|92281||tw|110|o
+Zum Hirschen|mh|||Marktplatz 4|92281||ts|113|o
+Ferienwohnung Heik|ap||2|Pfaffendorfer Straße 16|01824||avv|jvd|mo
+Alter Steinbruch|ap|||Halbestadt 12|01824||azs|jyv|mo
+Annis Romantikhäuschen|ch|||Am Königstein 4|01824||ayx|joz|mo
+Appartement touristique (nom non renseigné)|ap||||||aub|jla|mo
+Biela-Haus|ap|||Bielatalstraße 116|01824||ava|jp3|mo
+Ferienhaus Elbschifferhaus|ch|||Pfaffenberg 13|01824||axq|jv0|mo
+Ferienhof Schönfelder|ch|||Ebenheit 4|01824||azv|jwe|mo
+Ferienhof Wendt|ap||||||b2m|jtf|mo
+Ferienwohnung "Am Frosch"|ap|||Pfaffenberg 2|01824||axq|juv|mo
+Ferienwohnung Kürmreuth|ap|||Am Spielplatz 3|92281||||m|1
+Ferienwohnungen "Hartig"|ap|||Pfaffenberg 41|01824||ax8|jvc|mo
+Ferienwohnungen Zimmermann|ap|||Am Heideberg 2|01824||axo|jvi|mo
+Gute Laune Hof|ap|||Dorfstraße 24|01824||auk|jgo|mo
+Gästehaus Teichmann|ap|||Pfaffendorfer Straße 35|01824||avc|jwo|mo
+Halbestadt Nr. 42|ch|||Halbestadt 42|01824||azz|jrs|mo
+Halbestadt Nr. 44|ch|||Halbestadt 44|01824||b06|jri|mo
+Haus Bergblick|ch|||Quirlweg 9|01824||avt|jv1|mo
+Herberge Landstreicher|ap|||Pfaffenberg 16|01824||axk|jv3|mo
+Königstein|ap||||01824||awu|ju7|mo
+Luxusboofe|ch||||||az1|jvh|mo
+Palmschänke|ap|||Am Latz 2d|01824||axp|jsh|mo
+Raststätte "Kleine Einkehr"|ch|||Elbhäuserweg 23|01824||b0y|jpl|mo
+Schwenkehof|ap|||Bielatalstraße 58|01824||awv|js3|mo

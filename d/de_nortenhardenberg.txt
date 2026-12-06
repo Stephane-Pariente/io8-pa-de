@@ -1,0 +1,8 @@
+@de_nortenhardenberg|51.5|9.8|de|Nörten-Hardenberg
+Gasthaus Zur Post|mo|||Leisenröder Straße 1|37176||10f|1q2|o
+Hardenberg BurgHotel|h|||Hinterhaus 11A|37176||zu|15k|o
+NOM Hotel Nörten-Hardenberg|h|||Unter dem Pferdestiege 3|37176||zr|y9|o
+Pension Henze|h||||||10o|1pe|o
+Ratskeller|h|||Lange Straße 80|37176||11d|12h|o
+Rodetal|h|||Rodetal 1|37176||wo|1bt|o
+Zum Sachsenroß|h|||Obere Dorfstraße 32|37176||10n|uk|o

@@ -1,0 +1,4 @@
+@de_biersdorf|49.9|6.3|de|Biersdorf
+Dorint Seehotel & Resort Bitburg/Südeifel|h|||Seeuferstraße 1|54636||xh|118|o
+Hommertgen|mh||||||yh|wh|o
+EifelLandhaus|ch||||||xn|10j|mo

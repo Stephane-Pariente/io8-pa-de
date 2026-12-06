@@ -1,0 +1,47 @@
+@de_badkreuznach|49.7|7.7|de|Bad Kreuznach
+Parkhotel Kurhaus|h|4|116|Kurhausstraße 28|55543||135|16m|o
+Hotel Caravelle|h||102|Weinkauffstraße 1|55543||123|168|o
+Hotel Fürstenhof|h|4|76|Kurhausstraße 20|55543||13g|16v|o
+Ev. Familienferien- und Bildungsstätte Ebernburg|ah||70||||tq|12e|o
+Hotel Krone|h||54|Berliner Straße 75|55583||uk|13u|o
+Landhotel Kauzenberg|h||42|Auf dem Kauzenberg 1|55545||14a|156|o
+Hotel Engel|h|3|28|Heinrich-Held-Straße 10|55543||z0|14y|o
+Hotel am Goetheplatz|h|3|24|Kurhausstraße 9|55583||ur|14y|o
+Burgblick|h|3|21|Schloßgartenstraße 33|55583||uk|11p|o
+Hotel Victoria|h||21|Kaiser-Wilhelm-Straße 16|55543||12g|16d|o
+BC-Hotel|h|3|19|Mühlenstraße 10|55543||148|186|o
+Michel Mort|h||18|Eiermarkt 9|55545||14w|17d|o
+Hotel Naheschlößchen|h|3|15||||um|147|o
+Figo Hotel Garni|h||14|Frankfurter Straße 4|55545||1de|1p4|o
+Gästehaus Schönbein|mh||14|Fischerhof 2|55583||uz|15e|o
+Landgasthaus "Zum Schloßgarten"|mh||12|Schloßgartenstraße 34|55583||ul|125|o
+Weinhotel Schneider|h||9|Gartenweg 2|55583||uf|12m|o
+Zum Talschloß Janßen|mh||8|Herrengartenstraße 7|55583||ur|11j|o
+Pension Amberg|mh||7|Schäferstraße 1|55583||v0|14e|o
+Wolpertinger|h||6|Kornmarkt 1|55543||143|17y|o
+Casa Luminita|mh||5|Kurhausstraße 35|55583||u7|147|o
+Pension Heinz|mh||5|Berliner Straße 51|55583||uy|14r|o
+Pension "Haus Mohr"|mh||4|Heinrichstraße 2a|55543||128|17s|o
+Weingut Rotenfels - Haus Voigtländer|mh||4|Berliner Straße 30|55583||v9|150|o
+Villa Christa|mh||3|Dr.-Karl-Aschoff-Straße 30|55543||12e|16s|o
+Weingut Butzbach|mh||3|Kendelstraße 20|55545||1bx|1a0|o
+Marias Weinstube|mh||2|Rheinhessenstraße 26|55545||14n|1mb|o
+DJH Nahetal-Jugendherberge|ah|||Rheingrafenstraße 53|55543||zb|19o|o
+Gästehaus Urschel|mh|||Kurhausstraße 5|55583||uw|152|o
+Hotel Landgasthof Beisiegel|h|||Am Sportfeld 12|55545||144|1mj|o
+Kaya Residence|h|||Wilhelmstraße 15|55543||149|18y|o
+Leonardo Hotels|h|||Otto-Meffert-Straße 1|55543||16m|1ey|o
+Naheblick|mh|||Gartenweg 1|55583||ui|12i|o
+Rapp Weingut & Land-Gästehaus|mh|||Schloßgartenstraße 74|55583||tm|zw|o
+Apartment Christopher|ap|||Berliner Straße 72|55583||uh|13e|mo
+Appartement Eppard-Korsch|ap|||Kurhausstraße 31|55583||u7|14d|mo
+Appartement Schönblick|ap|||Kurhausstraße 31|55583||u8|14b|mo
+Appartements 34|ap|||Berliner Straße 34|55583||v4|150|mo
+Bea's Ferienwohnungen|ap|||Kurhausstraße 31|55583||u8|14e|mo
+Bea's Naheblick|ap|||Berliner Straße 72|55583||ul|13c|mo
+FeWo Messer am Kurpark|ap|||Kurhausstraße 4|55583||uf|14h|mo
+Ferienhaus am Fluss|ch|||Kapitän-Lorenz-Ufer 18|55583||um|15c|mo
+Ferienwohnung Dal Magro|ap|||Bismarckstraße 14|55583||vv|142|mo
+Ferienwohnung Dhom|ap|||Im Ellenfeld 29|55543||114|1f2|mo
+Ferienwohnung Pfeifer|ap|||Mozartstraße 25a|55583||w3|14c|mo
+Fischerhof Appartements|ap|||Fischerhof 8|55583||v2|15g|mo

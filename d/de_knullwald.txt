@@ -1,0 +1,17 @@
+@de_knullwald|50.8|9.3|de|Knüllwald
+Hotel Sonneck|h||58|Zu den Einzelnen Bäumen 13|34593||1lu|1um|o
+Tann-Eck|h|3|25|Burgenweg 2|34593||1hi|15q|o
+Linden|h||17|Lange Straße 23|34593||1ks|1cx|o
+Landhaus Beisetal|mh||15|Oberbeisheimer Straße 5|34593||1ut|1pm|o
+Landhotel Zinn|h|3|12|Burgstraße 6|34593||16x|1fi|o
+Zur Alten Oberförsterei|h||9|Ersröder Straße 18|34593||1ks|1u8|o
+Motel Herbold|mo||8|Hauptstraße 32|34593||1le|1c3|o
+Roatel Homberg Efze A7|mo||4|Schilfwiese 1|34593||1l1|1eg|o
+AdiHotels Haus Gombert|h|||Schulgraben 2-4|34593||1ll|1ts|o
+AdiHotels Zur Linde|h|||Unter der Linde 2|34593||1lc|1tk|o
+Am Lingelbach|h|||Dumen 13|34593||1l0|1to|o
+Haus Bethel|mh|||Zum Mühlrain 8|34593||1ug|1pf|o
+Pension Schneider|mh|||Hauptstraße 28|34593||1l5|1c1|o
+Tagungshaus Mühlrain|mh|||Zum Mühlrain 1|34593||1ul|1ph|o
+Knottenmühle|ap||1|Insel 12|34593||1lh|1ue|mo
+Chalet (nom non renseigné)|ch|||Steinweg 15|34593||1hq|15q|mo

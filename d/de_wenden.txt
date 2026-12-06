@@ -1,0 +1,5 @@
+@de_wenden|50.8|7.7|de|Wenden
+No. 12|mh||3|Paffenschlade 12|57482||1a1|1d7|o
+Hotel Zeppenfeld|h||||||1aw|1c1|o
+Sporthotel Landhaus Wacker|h|4||Mindener Straße 1|57482||193|ze|o
+Zum Landmann|h|||Koblenzer Straße 38|57482||1g1|14d|o

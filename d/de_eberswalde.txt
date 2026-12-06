@@ -1,0 +1,14 @@
+@de_eberswalde|52.7|13.6|de|Eberswalde
+Bett & Bike|ah||5||||12j|1s9|o
+Pension Altes Forstamt|mh||2|Alfred-Dengler-Straße 6|16225||101|1kg|o
+Central-Hotel Eberswalde|h|||Alfred-Nobel-Straße 2|16225||17c|1c1|o
+Gaststätte-Pension WOLE|mh|||Angermünder Straße 15|16227||13s|125|o
+Haus am Schützenplatz|mh|||Lessingstraße 4|16225||zg|1oc|o
+Hotel Yaman|h|||Dr.-Zinn-Weg 21b|16225||163|1qu|o
+Hotel am Markt|h|||Friedrich-Ebert-Straße 17|16225||114|1ou|o
+Marina Park|h||||||12l|1sg|o
+Wald-Solar-Heim|ah|||Brunnenstraße 25|16225||z8|1lk|o
+Wilder Eber|h|||Heegermühler Straße 12|16225||11s|1hd|o
+Zimmervermietung Müller|mh|||Eichwerderstraße 12|16225||11f|1qz|o
+Appartement touristique (nom non renseigné)|ap||||||12n|1s3|mo
+Ferienwohnung Eberswalde|ap|||Karl-Hahne-Weg 4|16225||11a|1u1|mo

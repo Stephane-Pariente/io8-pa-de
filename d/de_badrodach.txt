@@ -1,0 +1,11 @@
+@de_badrodach|50.2|10.6|de|Bad Rodach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Kurhotel Bad Rodach|h|||Kurring 2|96476||10s|1a9|o
+Landgasthof Wacker|h||||||tx|1kp|o
+Landhotel Altmühlaue|h|||Untere Mühlgasse 10|96476||15q|141|o
+Pension Aschenbrenner|mh||||||125|1d5|o
+Pension Hirschmühle|mh|||Hirschmüllersweg 1|96476||12t|180|o
+Haus HERZ – Adults Only|ap|||Römhilder Straße 12|96476||||m|1
+Idylle Rodach|ap|||Kurring 5|96476||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||12d|1bx|mo
+Thermen Apartment Bad Rodach|ap|||Kurring 4|96476||||m|1

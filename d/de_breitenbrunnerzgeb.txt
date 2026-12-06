@@ -1,0 +1,9 @@
+@de_breitenbrunnerzgeb|50.3|12.6|de|Breitenbrunn/Erzgeb.
+Ferienhaus "Am Waldweg"|mh|||Waldweg 10|08359||1dk|1m4|o
+Landhotel Rittersgrün|h|||Karlsbader Straße 23|08359||1dz|1ha|o
+Pension Berghof|mh|||Arnoldshammer Weg 15|08359||1gw|1d6|o
+Pension Waldfrieden|mh|||Waldfrieden 8|08359||1a5|1ol|o
+Waldquell|mh||||||1hx|1a4|o
+Ferienwohnung Sonnenblick Rittersgrün|ap||2|Grenzgrund 3|08359||1dc|1jg|mo
+Ferienwohnung Neubert|ch|||Grenzgrund 1|08359||1dj|1j9|mo
+Schneider's Ferienhaus|ch|||Grenzgrund 4|08359||1dj|1je|mo

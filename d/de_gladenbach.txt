@@ -1,0 +1,9 @@
+@de_gladenbach|50.6|8.4|de|Gladenbach
+Hotel Schlossgarten|h||32|Karl-Waldschmidt-Straße 9|35075||1c5|1c4|o
+Hinterländer Schweiz|h||8|Hoherainstraße 49|35075||1cs|1do|o
+Hotel Spies|h|||Marktstraße 28|35075||1at|1ev|o
+Hotel zur Post|h|||Marktstraße 30|35075||1av|1eu|o
+Petersburg|mh|||Petersburg 4|35075||16h|14z|o
+Pilgerunterkunft|ah|||Ortsstraße 13|35075||1oi|1mn|o
+Zum Treppche|h||||||1b6|1e6|o
+zu Jeddeloh´s Lodge|h||||||1ch|1dq|o

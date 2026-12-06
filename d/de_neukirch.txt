@@ -1,0 +1,24 @@
+@de_neukirch|47.5|9.5|de|Neukirch
+Gasthof zum Hirsch Gästehaus|mh|||Argenstraße 29|88099||170|1sm|o
+Kulturzentrum Achberg|h||||||v2|1m9|o
+Landhaus Köhle|h|||Am Kirchbühl 7|88099||183|1kf|o
+Anton Hänsler|ap||||||1cr|1rf|mo
+Apartment LandZeit|ap|||Matzenweiler Ring 3/2|88099||18d|1r2|mo
+Auszeit am Vogelherd|ap|||Am Vogelherd 25|88099||17x|1ij|mo
+Chalet (nom non renseigné)|ch||||||13v|1m6|mo
+FeWo Seidel|ap|||14|88099||180|1oz|mo
+Ferien mit Argenblick|ap||||||111|1ln|mo
+Ferienhaus Hagg|ch||||||11x|1if|mo
+Ferienhof König|ap|||Alte Landstraße 30|88099||17s|1ga|mo
+Ferienhof Sauter|ap|||Matzenweiler Ring 8|88099||18g|1r6|mo
+Ferienhof Späth|ap|||Kreuzweiherstraße 11|88099||15w|1d1|mo
+Ferienhof Steinhauser|ap|||Zum Jägerweiher 2|88099||1c5|1h0|mo
+Ferienwohnung Dorada|ap|||Drosselstraße 13|88099||17c|1ji|mo
+Ferienwohnung Hengge|ap|||9|88099||18e|1py|mo
+Ferienwohnung Merk|ap|||Fichtenstraße 7|88099||17f|1j1|mo
+Ferienwohnungen Zerlaut|ap|||Schnaidter Straße 1|88099||1bw|1dt|mo
+Haus am See Ferienwohnungen Broger|ap||||||153|1ke|mo
+Hofers Hof|ap|||Alte Landstraße 16/1|88099||17s|1gn|mo
+Pia's Nature Retreat|ch|||Argenstraße 21|88099||172|1sh|mo
+Streuobst Chalets|ch|||Oberlangensee 9|88099||13v|1m2|mo
+Urlaub im Backhaus|ch|||Flunau 1/1|88099||110|1lp|mo

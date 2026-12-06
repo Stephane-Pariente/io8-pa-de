@@ -1,0 +1,4 @@
+@de_nordrach|48.2|7.9|de|Nordrach
+Krumholz Stub|h|||Huberhofstraße 29|77787||1k0|1fz|o
+Naturfreundehaus Störgeißhütte|ah|||Kohlberg 5|77787||1nd|1g7|o
+Ferienhaus Hermehansenhof|ch|||Im Dorf 33|77787||1jd|1dg|mo

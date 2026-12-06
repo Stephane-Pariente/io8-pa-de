@@ -1,0 +1,3 @@
+@de_ney|50.0|7.4|de|Ney
+Baunhöller Mühle|mh||||||1c8|xp|o
+Landgasthof Hieren Mühle|mh|||Hierenmühle 0|56283||1ho|wg|o

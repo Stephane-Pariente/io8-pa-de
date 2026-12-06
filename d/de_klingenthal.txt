@@ -1,0 +1,35 @@
+@de_klingenthal|50.2|12.2|de|Klingenthal
+Hotel Gasthof zum Walfisch|h||11|Klingenthaler Straße 48|08267||173|1t2|o
+Casa Castelfidardo B&B|mh|||Amtsberg 1|||17q|225|o
+Ferienhotel Mühlleithen|h|||Waldstraße 4|08248||1li|27y|o
+Ferienzimmer zum Aschberg|mh||||||1cr|270|o
+Greizer Kammhütte|mh|||Neue Straße 17|08248||1ia|2ai|o
+Hotel Zum Döhlerwald|h|||Markneukirchner Straße 80|08248||17d|1yq|o
+Joke Steenkamp|mh||||||1di|26h|o
+Jugendherberge Klingenthal|ah|||Grenzweg 22|08248||1gs|2d4|o
+Marica|mh|||Grenzstraße 6|08248||1ev|2b5|o
+Pension Kammloipe|mh|||Waldstraße 6|08248||1lm|286|o
+Waldhaus Heinicke|mh||||||19k|25v|o
+Waldhotel Vogtland|h||||||1k3|25t|o
+Zum Postillion|h||||||1bs|23b|o
+Chalet (nom non renseigné)|ch||4||||1lg|27n|mo
+Peters Hexenhäusche|ch||3||||1m7|294|mo
+Ferienhaus Herold|ch||2||||1lo|284|mo
+Am Aschberg|ap|||48|||1d8|28j|mo
+Appartement touristique (nom non renseigné)|ap||||||1mo|29b|mo
+Appartement touristique (nom non renseigné)|ap||||||1aq|22g|mo
+Blickinsfreie|ap||||||17v|1a6|mo
+Chalet (nom non renseigné)|ch||||||184|1dz|mo
+Chalet (nom non renseigné)|ch||||||18t|1zf|mo
+Chalet (nom non renseigné)|ch||||||1ih|29t|mo
+Familie Körner|ch|||Klingenthaler Straße 40|08267||17e|1tw|mo
+Ferienhaus Alte Post|ap||||||1mm|27c|mo
+Ferienhaus Anno Dazumal|ch|||Auerbacher Straße 323|08248||1i5|29t|mo
+Ferienhaus Oberzwota|ch|||Am Wald 2|08267||18h|1dw|mo
+Ferienhaus Träger|ap||||||1mc|29w|mo
+Ferienhaus Ziron|ch||||||1lv|27y|mo
+Ferienhaus am Wald|ap||||||1mj|29e|mo
+Motel (nom non renseigné)|mo||||||170|1vn|mo
+Riedl|ch||||||1db|28p|mo
+Villa Schneckenstein|ch||||||1nd|1wh|mo
+Wanderhütte|ch||||||1it|299|mo

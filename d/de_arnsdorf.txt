@@ -1,0 +1,6 @@
+@de_arnsdorf|50.9|13.8|de|Arnsdorf
+Zimmervermietung Rita Maks|mh|||Käthe-Kollwitz-Straße 2|01477||1j5|1hs|o
+Ferienhaus|ch|||Kleinröhrsdorfer Straße 11|01477||1jk|1i4|mo
+Ferienhaus Kleiner Apfelhof|ch|||Großerkmannsdorfer Straße 73|01477||1i5|14u|mo
+Ferienwohnung am Karswald|ap|||Hufelandstraße 10|01477||1hh|1i7|mo
+Ferienwohnungen|ap|||Großröhrsdorfer Straße 2|01477||1n9|17g|mo

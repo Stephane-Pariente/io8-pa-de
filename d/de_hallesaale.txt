@@ -1,0 +1,70 @@
+@de_hallesaale|51.3|11.7|de|Halle (Saale)
+the niu Ridge|h||186|Riebeckplatz 10|06110||1dt|26f|o
+Premier Inn|h||113|Kapellengasse 1|06108||1g0|235|o
+B&B Hotel Halle (Saale)|h||102|Hallorenring 9c|06108||1ej|21r|o
+Am Alten Markt|mh|||Schmeerstraße 3|06108||1ef|233|o
+Am Krähenberg|mh|||Am Krähenberg 1|06118||1m0|21w|o
+Ankerhof|h|||Ankerstraße 2 a|06108||1eo|20p|o
+Appartementhaus Bauverein Halle & Leuna eG|h|||Silbertalerstraße 8|06132||11t|239|o
+Appartementhaus am Dom|h||||||1f7|210|o
+Bergschänke|mh|||Heidestraße 1|06126||1fk|1lz|o
+Cafe & mehr|mh|||Böllberger Weg 175|06128||1am|1z7|o
+City Hotel Am Wasserturm|h|4||Lessingstraße 8|06114||1h9|24z|o
+City Palast Halle|mh||||||1ay|26q|o
+DJH Jugendherberge Halle|ah|||Große Steinstraße 60|06108||1fq|24o|o
+DORMERO Hotel Rotes Ross|h|4||Leipziger Straße 76|06108||1du|254|o
+Dorint Hotel|h|||Dorotheenstraße 12|06108||1dy|260|o
+Galeriehotel Esprit|h|||Torstraße 7|06110||1c8|22a|o
+Gasthof & Pension Hause|mh|||Burgstraße 70|06114||1k0|1yr|o
+Gästehaus Ammendorf|mh||||||11j|26r|o
+HAL Hotel|h|||Weststraße 30|06126||1b3|1ig|o
+Hammerhotel|ah|||Johann-Sebastian-Bach-Straße 23|||1bw|1q2|o
+Hey! Halle - Dein Stadthotel|h|||Rathausstraße 3|06108||1et|23k|o
+Hostel No5|h||||||1f8|210|o
+Hostel im Medizinerviertel|ah|||Forsterstraße 50|||1ex|26l|o
+Hotel Atlas Halle|h|3||Delitzscher Straße 32|06112||1do|29s|o
+Hotel Eigen|h|||Kurt-Wüsteneck-Straße 1|06132||10k|26v|o
+Hotel Guldenhof|h|||Guldenstraße 32|06132||11b|239|o
+Hotel Sonnenschein|h|1||Torstraße 19|06110||1c7|21c|o
+Hotel Westfalia|h||||||1fh|2c4|o
+Hotel Zum kleinen Sandberg|h|||Kleiner Sandberg 5|06108||1ej|242|o
+Hotel am Stadtbad|h|||Große Steinstraße 63|06108||1fq|24e|o
+Hotel am Steintor|h|3||Krukenbergstraße 29|06112||1fn|25v|o
+Hotel-Pension Am Ratshof|h|||Rathausstraße 14|06108||1er|23r|o
+Jugendbegegnungs- u. Beratungsstätte "Am Wasserturm"|ah||||||1i3|263|o
+Kröllwitzer Hof|h|||Schinkelstraße 7|06120||1lo|1y2|o
+Mader's|mh|||Straße der Einheit 9|06118||1sm|240|o
+Martha-Haus|h|||Adam-Kuckhoff-Straße 5|06108||1g6|23p|o
+Marthahaus|h|||Adam-Kuckhoff-Straße 5|06108||1g5|23q|o
+Pension Ammendorf|mh|||Georgi-Dimitroff-Straße 7|06132||zh|269|o
+Pension Dessauer Hof|h|||Paracelsusstraße 9|06114||1i0|264|o
+Pension Frost|mh|||An der Frohen Zukunft 22|06118||1n5|2ay|o
+Pension Gutshaus|mh|||Richard-Schatz-Straße 23|06128||165|1ub|o
+Pension Himmelsbach|mh|||Stadtforststraße 42|06120||1mw|1gc|o
+Pension Keil|mh||||||yb|1tb|o
+Pension Käthe|mh|||Quellgasse 27|||1eo|1jp|o
+Pension am Klinikum|mh|||Ernst-Grube-Straße 24|06120||1jn|1u1|o
+Quartier 10|mh||||06114||1iv|1z5|o
+Ruderhaus Halle Böllberg (Pension)|mh||||||18u|1wo|o
+Schweizer Hof|h|||Waisenhausring 15|06108||1e0|24j|o
+Schülerwohnheim An der Feuerwache|ah|||Gustav-Weidanz-Weg 2-4|06124||1e2|1t7|o
+Solitaire|h|3||Streiberstraße 38|06110||1ca|25c|o
+Steinberg Pension zum Nußbaum|mh||||||yn|28i|o
+Tryp By Windham|h|||Neustädter Passage 5|06122||1e1|1qs|o
+Waldhotel|h|||Otto-Kanning-Straße 57|06120||1lx|1hd|o
+Zimmervermietung Schmidt|mh||||||18t|1wg|o
+Zum Burgholz|mh|||Regensburger Straße 92|06132||xv|2cf|o
+citystationhostel|ah|||Raffineriestraße 16a|06112||1c0|27r|o
+ibis Styles Halle|h|4||Delitzscher Straße 17|06112||1ds|28i|o
+Gästewohnung|ap||3|Lindenweg 1|06120||1n9|1jw|mo
+Gästewohnung Fischerstecherstraße|ap||2|Fischerstecherstraße 28|06120||1oi|1mv|mo
+Ferienwohnung Herr Gose|ap||1|Große Gosenstraße 9|06114||1j3|1zm|mo
+A. Könitz|ap|||Krukenbergstraße 26|06112||1fo|263|mo
+Appartements Wolkentor|ap|||Hans-Dittmar-Straße 2c|06118||1pu|205|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||11t|1ki|mo
+GWG Boardinghaus weinberg campus|ap|||Daniel-Vorländer-Straße 1|06120||1hr|1ta|mo
+Home2Share|ap|||Großer Berlin 12|06108||1du|23d|mo
+Kaffeegarten Am Mühlwerder|ap|||Altböllberg 4|06128||190|1xd|mo
+Maison d'hôtes (nom non renseigné)|mh||||||x8|2ef|mo
+Villa Jühling e.V.|ap||||||1ke|1em|mo
+مروان|ap||||||1dx|22f|mo

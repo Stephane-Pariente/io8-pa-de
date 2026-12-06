@@ -1,0 +1,5 @@
+@de_sulingen|52.5|8.6|de|Sulingen
+D&C Hotel|mo||28|Vorwerker Heide 27|27232||1b0|1eo|o
+Gasthaus Albers|mh|||23|27232||17a|19h|o
+Hotel zur Börse|h|||Lange Straße 50|27232||1ep|1kj|o
+Meyer|mh||||||1f3|1js|o

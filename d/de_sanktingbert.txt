@@ -1,0 +1,10 @@
+@de_sanktingbert|49.1|6.9|de|Sankt Ingbert
+Sengscheider Hof|h||45|Birkenkopfweg 4|66386||16o|1jc|o
+Absatz-Schmitt|h||||||19t|1k5|o
+Hotel Goldener Stern|h|||Ludwigstraße 37|66386||1eb|1nx|o
+Hotel Zum Mühlenhannes|h||||||1f0|202|o
+La Fontana|h||||||18z|1kg|o
+Pension Gerti|h|||Obere Kaiserstraße 68|66386||1f9|1zd|o
+Pension Mühlental|mh|||Auf Mühlental 1|66386||18o|1k6|o
+alfa hotel|h|||Zum Ensheimer Gelösch 2|66386||17k|1k4|o
+Hôtel (nom non renseigné)|h||||||1mc|22o|mo

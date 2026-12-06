@@ -1,0 +1,25 @@
+@de_badlauterbergimharz|51.4|10.3|de|Bad Lauterberg im Harz
+Pension Waldfrieden|mh||11|Kirchberg 26-28|37431||1qz|1bj|o
+Haus Bursch|mh||||||1sm|1db|o
+Hotel Heikenberg|h|3||Heikenbergstraße 21|37431||1qp|17h|o
+Hotel Muschinsky|mh||||||1qb|1ar|o
+Hotel Riemann|h||||||1s1|1bo|o
+Hotel am Kurpark|h|||Sebastian-Kneipp-Promenade 4|||1ry|1br|o
+Hotel revita|h||||||1sl|1e5|o
+Panoramic Hotel|h|||Dietrichstal 1|||1tx|1hb|o
+Parkhotel Weber-Müller|h||||||1so|1dn|o
+Pension Waldblick|mh|||Wiesenbek 33|37431||1p8|1c5|o
+Villa Pangea|mh|||Am Scholben 12|37431||1rq|1cq|o
+Vital Resort Mühl|h||||||1rl|1b8|o
+VitalcenterGollée|h|||Wiesenbek 11-15|37431||1py|1b5|o
+Appartement touristique (nom non renseigné)|ap||||||1tr|1ih|mo
+Blockhaus Westerstein|ch||||||1id|17k|mo
+Blockhaus Winkeltal|ch||||||1ie|17y|mo
+Das Waldhaus|ch|||Wiesenbek 52|37431||1pa|1dx|mo
+Ferienhof Morich|ap|||Bockelnhagener Straße 3|37431||1ie|17u|mo
+Ferienwohnung Grün|ap|||An der Heerstraße 5|37431||1hj|1gl|mo
+Ferienwohnungen Heikenberg|ap|||Heikenbergstraße 37|37431||1r6|16d|mo
+Ferienwohnungen Schnibbe|ap|3|||||1sc|1b3|mo
+Gruppenhaus Osterhagen/Harz|ch|||Osterhagener Straße 6|37431||1gz|1gr|mo
+Harz Cottage|ap||||||1sd|1b7|mo
+Naturfreundehaus Weinberghütte|ch|||Weinberg 38|37431||1sy|19t|mo

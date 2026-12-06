@@ -1,0 +1,23 @@
+@de_idstein|50.0|8.1|de|Idstein
+Hotel Restaurant Felsenkeller|h||28|Schulgasse 1|65510||1pk|1au|o
+Hotel Restaurant Gasthof Kern|h||22|Am Dorfbrunnen 6|65510||1n3|12r|o
+Hotel Goldenes Lamm|h|3|18|Himmelsgasse 7|65510||1pm|1be|o
+Hotel Zur Ziegelhütte|h|3|15|Am Bahnhof 6|65510||1o8|180|o
+Restaurant-Hotel Höerhof|h|4|14|Obergasse 26|65510||1p1|1bn|o
+Hotel Sonne Idstein Haus 1|h||12|Limburger Straße 51|65510||1qk|1a2|o
+Hotel Sonne Idstein Haus 2|h||12|Limburger Straße 28|65510||1qb|1a1|o
+Hotel zur Traube|h||12|Rodergasse 27|65510||1pe|1am|o
+Dasbacher Heide|mh||5|An der Struth 28|65510||1iy|1hj|o
+Morcher Mühle|mh||3|1|65510||22q|1hp|o
+Croatia|h|||Am Bahnhof 5|65510||1oc|17v|o
+Frühstücks-Pension Schikowsky|mh|||An der Siebenmeisterbrücke 13|65510||21z|1e6|o
+Taunushof|h|||König-Adolf-Platz 15|65510||1pi|1ba|o
+Trattoria Don Lillo|mh|||Seelbacher Straße 70|65510||1m2|1e2|o
+Ferienwohnung Baum|ap|||Höhenweg 11|65510||1pu|1cj|mo
+Ferienwohnung Großmann|ap|||Reichenberger Straße 66|65510||1wu|169|mo
+Ferienwohnung Idstein|ap|||Adalbert-Stifter-Straße 5|65510||1q1|1dt|mo
+Ferienwohnung Idstein-Walsdorf|ap|||Bruderbergstraße 1|65510||23c|1e7|mo
+Ferienwohnung Sonnengarten|ap|||Heinrich-Heine-Straße 2|65510||1ps|1e5|mo
+Pension am Schloss|ap|||Escher Straße 12|65510||1q5|1ba|mo
+Speicher|ap|||Borngasse 23|65510||1p9|1bv|mo
+Taunusdomizil|ap|3||Am Erbsengarten 18|65510||1qw|243|mo

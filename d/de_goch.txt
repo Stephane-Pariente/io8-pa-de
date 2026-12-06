@@ -1,0 +1,45 @@
+@de_goch|51.5|5.9|de|Goch
+Hotel am Kastell|h|3|23|Kastellstraße 6-8|47574||1ck|20n|o
+City Rooms|h|||Frauenstraße 6|||1cr|1yy|o
+Gästehaus Koppers|mh|||Weezer Straße 117|47574||1b2|229|o
+Haus am See|h|||Klosterweg 136|47574||1lp|1ge|o
+Hostel Gästehaus Zum Padre|ah|||Frauenstraße 12|47574||1cq|1yw|o
+Hotel Auler|h||||||1of|21w|o
+Litjes|h|||Pfalzdorfer Straße 2|47574||1e5|20q|o
+Nierswalder Landhaus|h|||Dorfstraße 2|47574||1qk|1uk|o
+Pension "Gocher Berghof"|mh|||Emmericher Weg 145-149|47574||1i5|22y|o
+Reichswaldhof|h|||Berliner Straße 83|47574||1rd|1mm|o
+Sport de Poort|h||||||1bc|1zk|o
+Sport- und Tagungshotel De Poort|h|||Jahnstraße 6|47574||1bc|1zd|o
+Andrew home|ap||||||1c6|20z|mo
+Annemies Ferienwohnung|ap|||Kuhstraße 129|47574||1r4|2ce|mo
+Appartement „NiBo-Hof“|ap|||Im Niersbogen 74|47574||1ef|289|mo
+B & B An der Niers|ap|||Brückenstraße 31|47574||1dg|1zg|mo
+Ferienhaus "Erdbeere"|ch|4||Dietrich-Bonhoeffer-Straße 15|47574||1id|1nl|mo
+Ferienwohnung "Am Kerkenhof"|ap|||Hülmer Deich 155b|47574||13d|1ux|mo
+Ferienwohnung "Angenendt"|ap|||Viller 82|47574||1hg|13k|mo
+Ferienwohnung "Apartment 63"|ap|||Grüne-Jäger-Straße 63|47574||1mn|173|mo
+Ferienwohnung "Auclair-Pfalsdorf"|ap|||Vegheler Straße 22|47574||1iv|1p4|mo
+Ferienwohnung "Gocher Berghof"|ap|||Emmericher Weg 145-149|47574||1i4|22z|mo
+Ferienwohnung "Kastell"|ap|||Kastellstraße 12|47574||1cm|20p|mo
+Ferienwohnung "Lück"|ap|||Triftstraße 188|47574||1jq|1q7|mo
+Ferienwohnung "Maaslingshof"|ap|||Bruchweg 84|47574||1ax|1c8|mo
+Ferienwohnung "Nierswalder Landhaus"|ap|||Dorfstraße 2|47574||1ql|1ul|mo
+Ferienwohnung "Seepark Cox"|ap|4||Seepark 36|47574||1kw|1gh|mo
+Ferienwohnung "Sonnenschein"|ap|||Feldweg 48|47574||1gj|1og|mo
+Ferienwohnung "Stainthorpe"|ap|2||Bleichstraße 9|47574||1df|1xl|mo
+Ferienwohnung "Sternbuschhof"|ap|4||Maasstraße 126|47574||1hf|1bs|mo
+Ferienwohnung "Wolf - Haus im Grünen"|ap|||Hommersumer Straße 123|47574||1fg|1l2|mo
+Ferienwohnung "Zum Schwan"|ap|||Knobbenhof 10|47574||1hj|1nl|mo
+Ferienwohnung "van den Beek"|ap|||Klosterweg 53|47574||1lv|1cw|mo
+Ferienwohnung Ophey|ap|4||Triftstraße 191|47574||1jq|1pu|mo
+Ferienwohnung Ospere|ap|||Knobbenhof 13|47574||1hi|1nh|mo
+Ferienwohnung an der Niers-Aue|ap|||Eyckschestraße 89|47574||1kl|1vb|mo
+Ferienwohnung mit "Pläsier"|ap|||Berkenweg 37|47574||1g4|1d8|mo
+Ferienwohnungen "4 1/2 Eichen"|ap|||Berliner Straße 69|47574||1qn|1pj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1rf|1mj|mo
+Maison d'hôtes (nom non renseigné)|mh|||Asperberg 89|47574||1m6|1rq|mo
+Ophey's Ferienwohnung "An der Niers"|ap|||Kranenburger Straße 118|47574||1lx|1b6|mo
+Pension "Café Weyers"|ap|||Voßheider Straße 210|47574||1d6|25r|mo
+Pension/Restaurant "Zum Schwan"|ap|||Knobbenhof 15|47574||1hl|1ni|mo
+Sport-Pension "Seidel"|ap|||Klever Straße 407|47574||1lm|1zc|mo

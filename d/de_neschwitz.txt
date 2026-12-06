@@ -1,0 +1,4 @@
+@de_neschwitz|51.1|14.2|de|Neschwitz
+Fischereihof Kleinholscha|ah|||Kleinholscha 7|02699||18u|12f|o
+Herrschaftlicher Gasthof|mh|||Marktplatz 9|02699||1bm|zu|o
+Jugendherberge Neschwitz|ah|2||Kastanienallee 1|02699||1b8|ye|o

@@ -1,0 +1,8 @@
+@de_ludwigslust|53.1|11.1|de|Ludwigslust
+Hotel de Weimar|h||46|Schloßstraße 15|19288||1q7|30v|o
+Ferienwohnungen Helen Paul|mh||||||1dt|1fn|o
+Hochzeitshof Glaisin|h|||Lindenstraße 16|19288||1d1|221|o
+Hotel Restaurant Erbprinz|h|||Schweriner Straße 38|19288||1rh|32g|o
+Hotel Stadt Hamburg|h|||Letzte Straße 4|19288||1ru|32m|o
+Landhaus Knötel|h|3||Kanalstraße 19|19288||1rl|321|o
+Pension Schwarzenberg|mh|||Am Seminargarten 4|19288||1r9|31t|o

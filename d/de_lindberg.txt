@@ -1,0 +1,28 @@
+@de_lindberg|48.9|13.1|de|Lindberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus-Pension Latschensee (Ausborn)|pe|||Buchenau 65|94227|||||1
+Gästehaus Jutta (Jungwirt)|pe|||Lindbergmühle 4a|94227|||||1
+Hotel Ahornhof|h|||Lehen 35 a|94227|||||1
+Hotel Schachten|h||||||1ii|149|o
+Hotel Scharnagl|h|||2|94227||1ga|151|o
+Pension Riesstüberl (Schreder)|pe|||Zwieselauer Straße 34|94227|||||1
+Pension Rosengarten (Lehrmayer)|pe|||Rachelstraße 18|94227|||||1
+Pension-Gasthaus Zur Alten Mühle (Koerber)|pe|||Lindbergmühle 14|94227|||||1
+Ferienhaus Hansl Günter|ap|||Zwieslerwaldhaus 35|94227||||m|1
+Ferienhaus Kopp Thomas|ap|||Pochermühle 5|94227||||m|1
+Ferienhaus Meier Georg|ap|||Bahnhofstraße 5 B|94227||||m|1
+Ferienhaus Sonja (Weidensteiner)|ap|||Lehen 23|94227||||m|1
+Ferienhaus zum Ferdinandsthal (Wagenbauer)|ap|||Zwieslerwaldhaus 6|94227||||m|1
+Ferienwohnung Beywl Herta|ap|||Unterzwieselau 10|94227||||m|1
+Ferienwohnung Brettmann Walter|ap|||Buchenau 30|94227||||m|1
+Ferienwohnung Lerach Marianne|ap|||Angerweg 1|94227||||m|1
+Ferienwohnung M. Bickel|ap|||57|94227||1io|13i|mo
+Ferienwohnung Wallner Armin|ap|||Säumerweg 11|94227||||m|1
+Haus Falkenstein|ap|||Zwieslerwaldhaus 2|94227||||m|1
+Helga's Candy Ranch|ap|||Spiegelhütte 26|94227||||m|1
+Landhaus Diana (Burghardt)|ap|||Zwieslerwaldhaus 32|94227||||m|1
+Nationalpark-Zeltplatz Scheuereck|cp|||Scheuereck 1|94227||||m|1
+Privatvermietung Ahornhof (Alberti)|ap|||Lehen 35 A|94227||||m|1
+Waldliebe Spiegelhütte - Ferienwohnung am Bach|ap|||Spiegelhütte 7|94227||||m|1
+Wohnmobilstellplätze am Nationalparkzentrum Falkenstein|cp|||Eisensteiner Straße 20|94227||||m|1
+Zwieslerwaldhaus4|ap|||Zwieselerwaldhaus 4|94227||||m|1

@@ -1,0 +1,9 @@
+@de_emlichheim|52.5|6.7|de|Emlichheim
+Hotel Schuurman|h||15|Hauptstraße 10|49824||tf|167|o
+Hotel Groote-Engel|h||8|Ostersand 11|49824||w7|180|o
+Alte Post|mh|||Ringer Straße 4|49824||ti|16q|o
+Hof Veldink|h||||||tf|154|o
+Landgasthof Hans|h|||Coevordener Straße 43|49824||wd|rx|o
+Pur Hotel|h|||Berliner Straße 4|49824||w6|16e|o
+Hôtel (nom non renseigné)|h||||||sb|1mh|mo
+Reinink|ap||||||v3|16v|mo

@@ -1,0 +1,4 @@
+@de_ahrensburg|53.5|10.1|de|Ahrensburg
+Ahrensfelder Hof|h|||Dorfstraße 10|22926||13p|131|o
+Hotel am Schloss|h|||Am Alten Markt 17|22926||1d4|133|o
+Ringhotel garni|h|||Ahrensfelder Weg 48|22926||190|13s|o

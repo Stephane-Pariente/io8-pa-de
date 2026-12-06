@@ -1,0 +1,16 @@
+@de_parsberg|49.0|11.5|de|Parsberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Maiers Hotel|h||27|Im Grund 5|92331||1cl|1ro|o
+Gasthaus Großhauser|h||8|Bahnhofstraße 1|||19s|yu|o
+Aparthotel|h|||Bärenstraße 3|92331||18c|1of|o
+Garten Hotel Hirschenhof|h|||Marktstraße 2|92331|||||1
+Gasthaus Rödl|pe|||Hauptstraße 40|92331|||||1
+Hotel Villa Toskana|h|||Steinmühlerstr. 3|92331|||||1
+Landhotel Schöll GmbH|h|||Hauptstraße 32|92331|||||1
+Maiers HOTEL Parsberg|h|||Im Grund 5|92331|||||1
+Romantik Hotel Hirschen|h|||Marktstraße 1a|92331||18i|1oo||1
+Schöll|h|||Hauptstraße 32|||1m7|1yp|o
+Villa Toskana (Neubau)|h||||||1df|1rd|o
+Zum Linka|mh||||||1nx|2fm|o
+Maison d'hôtes (nom non renseigné)|mh||||||1m9|1up|mo
+Private Fremdenzimmer Fam. Stöckl|x|||Sportplatzstraße 1|92331||||m|1

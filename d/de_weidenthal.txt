@@ -1,0 +1,4 @@
+@de_weidenthal|49.3|7.8|de|Weidenthal
+Gästehaus Sissi|mh|||Weidenthaler Hohl 7b|67475||y3|1gx|o
+Gästehaus Stumpf|mh|||Hauptstraße 28|67475||yl|1fq|o
+Zur Wettermannshütte|ch|||Eisenkehlstraße 35|67475||zw|1fe|mo

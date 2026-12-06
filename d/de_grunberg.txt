@@ -1,0 +1,8 @@
+@de_grunberg|50.4|8.7|de|Grünberg
+Haus Urian|h|||Rabenaustraße 23|35305||1pb|1u1|o
+Hotel Garni|h|||Londorfer Straße 16|35305||1hp|1zm|o
+Reinhardshain Nord|h||||||1q0|1i6|o
+Seminarhotel Jakobsberg|h|||Jakobsweg 9e|35305||1gh|25v|o
+Sporthotel Grünberg|h|||Am Tannenkopf 1|35305||1fy|24q|o
+Villa Emilia|h|||Gießener Straße 42|35305||1hz|1y0|o
+Haus Oberscholthes|ap||||||1h4|208|mo

@@ -1,0 +1,9 @@
+@de_lauffenamneckar|48.9|9.0|de|Lauffen am Neckar
+Alte Kelter|h|||Heilbronner Straße 39|74348||1d0|18w|o
+Elefanten|h|||Bahnhofstraße 12|74348||1cx|15s|o
+Fisch-Seybold e.K. Restaurant und Gästehaus|mh|||Hoher Steg 20|74348||1bq|1ed|o
+Gästehaus Kraft|mh|3||Nordheimer Straße 50|74348||1ew|15v|o
+Gästehaus Schenk|h|||Rathausstraße 3|74348||1cw|17x|o
+Partyservice und Gästehaus Schaaf|mh|||Bahnhofstraße 46|74348||1cz|151|o
+Ferienwohnung Weingut Schaaf|ap|||Rotenberg 9|74348||1ia|13i|mo
+Weingut Schaaf|ap|||Rotenberg 9|74348||1ib|13h|mo

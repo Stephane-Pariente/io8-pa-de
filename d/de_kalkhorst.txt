@@ -1,0 +1,18 @@
+@de_kalkhorst|53.8|10.9|de|Kalkhorst
+Elme & Horst|mh||12|Dorfstraße 59|23948||1is|1iw|o
+Baumhaus|h||||||1de|1m6|o
+Café Blau & Pension|mh|||Lindenstraße 49|23942||1g3|to|o
+Gut Dönkendorf|mh||||||177|12c|o
+Gut Neuenhagen|mh||||||186|xj|o
+Ostseehotel Klützer Winkel|h||||||1dp|1bw|o
+Schlossgut Gross Schwansee|h|||Am Park 1|23942||1hc|vb|o
+Elmenhof|ap||5|Dorfstraße 65|23948||1ja|1hf|mo
+Alte Schule Warnkenhagen|ch|||Hohenschönberger Weg 3|23948||1j7|1f3|mo
+Altes Pfarrhaus Elmenhorst|ap||||||1id|1kl|mo
+Appartement touristique (nom non renseigné)|ap||||||1iq|1j3|mo
+Ferienhaus Auszeit|ch|||Seeweg 1b|23942||1g4|tj|mo
+Ferienhaus Dunkelmann|ch|||Seeweg 1a|23942||1g4|tf|mo
+Gut Brook|ch||||||1jd|14v|mo
+Hampel's Ostseehäuser Haus 11|ch|||Seeweg 11|23942||1fz|sv|mo
+Hampel's Ostseehäuser Haus 13|ch|||Seeweg 13|23942||1fw|su|mo
+Opa's Bauernhof|ch|||Dassower Straße 26|23942||14z|u1|mo

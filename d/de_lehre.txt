@@ -1,0 +1,6 @@
+@de_lehre|52.2|10.5|de|Lehre
+Hotel Gasthof Zum Walde|h|||Hordorfer Straße 10|38165||to|185|o
+Lindenhof|h|||Alte Berliner Straße 29|38165||17u|1le|o
+Schweizer Haus|h|||Berliner Straße 2|38165||xx|17g|o
+Zum Dorfkrug|h|||Alte Braunschweiger Straße 24|38165||179|1l2|o
+Zum Goldenen Löwen|h|||Berliner Straße 62|38165||zo|1ak|o

@@ -1,0 +1,5 @@
+@de_hengersberg|48.6|12.9|de|Hengersberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Niederalteicher Hof|mh|||Marktplatz 10|94491||1cc|167|o
+Chalet (nom non renseigné)|ch||||||1az|1dw|mo
+Ponyferienhof Eder|ap|||Mimming 4|94491||||m|1

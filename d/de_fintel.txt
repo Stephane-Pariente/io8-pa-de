@@ -1,0 +1,7 @@
+@de_fintel|53.0|9.5|de|Fintel
+Innenzentrum|h|4||Bruchweg 11|27389||17o|18t|o
+Maison d'hôtes (nom non renseigné)|mh|||Distelkamp 2|27389||19q|1bq|mo
+Maison d'hôtes (nom non renseigné)|mh|||Feldtor 20|27389||1ar|1by|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rotenburger Straße 39|27389||1aj|189|mo
+Maison d'hôtes (nom non renseigné)|mh|||Spitzen 9|27389||1d9|1b1|mo
+Nuddelhof Ferienwohnung|ap|||Nuddelhof 54|27389||17h|15p|mo

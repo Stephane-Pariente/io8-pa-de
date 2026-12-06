@@ -1,0 +1,5 @@
+@de_neusitz|49.2|10.1|de|Neusitz
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Neusitz|mh||11|Im Dorf 8|91616||1cf|xo|o
+Lug ins Land|mh|||24a|91616||1el|13p|o
+Ferien-Bauernhäuschen Schweinsdorf 18|x|||Schweinsdorf 17|91616||||m|1

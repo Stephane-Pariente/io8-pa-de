@@ -1,0 +1,12 @@
+@de_nesseapfelstadt|50.7|10.7|de|Nesse-Apfelstädt
+Best Western Hotel Erfurt-Apfelstädt|h|4|98|Riedweg 1|99192||1je|1eh|o
+Landhotel BurgenBlick|h||||||1lv|1zc|o
+Pension Alice|mh|||Sülzenbrücker Straße 4|99192||1jw|1gt|o
+Pension Molsdorf|mh||||||1m7|1zv|o
+Pension No.7|mh||||||1n8|1n9|o
+Pension Rappteller|mh|||Hainstraße 31|99192||1ke|1hr|o
+STAX-Motel|mo|||Ermstedter Straße 82b|99192||1xj|1eh|o
+Tagungs- und Begegnungsstätte Zinzendorfhaus|h|||Zinzendorfplatz 3|99192||1my|1mv|o
+Zur guten Quelle|mh|||Marienthalstraße 5|||1l7|1zu|o
+Ferienhaus Tiny House|ch|||Karl-Marx-Straße 9|99192||1p4|1s1|mo
+Ferienwohnung am Mühlburgweg|ap||||||1k5|1mj|mo

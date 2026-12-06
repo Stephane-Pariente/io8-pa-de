@@ -1,0 +1,12 @@
+@de_vaterstetten|47.9|11.6|de|Vaterstetten
+Alter Hof|h|||Fasanenstraße 4|85591||1mu|1br|o
+Ambassador|h|||Bretonischer Ring 14|||1jy|19e|o
+Anderschitz Landhotel|h|||Münchener Straße 13|85646||1wv|1os|o
+Arthotel ANA Gallery|h|||Marktplatz 17|85598||1jd|1g5|o
+Bader Hotel|h|||Heimstettener Straße 12|85599||1vu|1g9|o
+Hotel Gutsgasthof Stangl|h|||Münchener Straße 1|85646||1wz|1pn|o
+Hotel zur Ulme|h||||||1y1|1y6|o
+Pension Charlotte|h||||||1jr|1c5|o
+Pension Eberherr|h||||||1j0|19p|o
+Pension Enderer|mh|||Schwalbenstraße 1|85591||1kz|19w|o
+Weissenfelder|h|||Pfarrer-Kastner-Weg 1|85622||1sa|1a8|o

@@ -1,0 +1,5 @@
+@de_leubsdorf|50.6|13.0|de|Leubsdorf
+Gasthaus und Pension Höllmühle|mh|||Höllmühle 1|09573||1kh|11y|o
+Waldpark|mh|||Metzdorfer Straße 20|09573||1q7|13h|o
+Ferienwohning Marbach|ap|||Alter Fabrikweg 1c|09573||1gl|11j|mo
+Ferienwohnung Jensch|ap|||Quellgasse 8|09573||1j3|1fu|mo

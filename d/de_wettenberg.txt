@@ -1,0 +1,13 @@
+@de_wettenberg|50.5|8.5|de|Wettenberg
+Hotel Restaurant Schöne Aussicht|h|3|40|Gießener Straße 3|35435||xc|18e|o
+Landhaus Mehrblick|h||20|Burgstraße 84|35435||vn|11s|o
+Apart-Hotel Wettenberg|h||15|Auf der Höll 1|35435||10l|1dw|o
+Gästehaus Nelly|mh|||Bachstraße 33|35435||11i|1de|o
+Hotel Wettenberg|h|||Am Augarten 1|35435||up|14s|o
+Ferienwohnung "Talblick" am Gleiberg|ap|||Hintergasse 9|35435||w5|11k|mo
+Ferienwohnung Aaron|ap|||Weiherstraße 22|35435||159|1c3|mo
+Ferienwohnung Meler|ap|||Magdeburger Straße 11|35435||12q|1al|mo
+Ferienwohnung Noah|ap|3||Weiherstraße 22|35435||159|1c3|mo
+Haus Burgen Blick|ap|||Turnhallenstraße 18|35435||z4|118|mo
+Haus Hanjer|ap|||Bahnhofstraße 15|35435||116|1da|mo
+Pension Wettenberg|ap|||Torstraße 22|35435||w0|11x|mo

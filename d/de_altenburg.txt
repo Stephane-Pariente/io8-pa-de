@@ -1,0 +1,23 @@
+@de_altenburg|50.8|12.3|de|Altenburg
+Best Western Hotel Altenburger Land|h||144|Schmöllnsche Landstraße 8|04600||1ea|z7|o
+Hotel am Rossplan|h||27|Roßplan 8|04600||1et|10r|o
+Pension "Hofgärtnerei"|mh||7|Schloßberg 1a|04600||1g8|13j|o
+Hotel "Astor"|h|||Bahnhofstraße 4|04600||1ie|13a|o
+Hotel Maison LeMi|h|||Johannisstraße 27|04600||1fp|109|o
+Hotel am Roßplan|h|||Roßplan 8|04600||1et|10r|o
+Hotel-Pension "Treppengasse"|h|||Treppengasse 5|04600||1fe|12m|o
+Meyner´ Pension|mh|||Rasephaser Dorfanger 6,6a|04600||1la|12x|o
+Parkhotel Altenburg|h|||August-Bebel-Straße 16-17|04600||1e0|10i|o
+Pension Bernhard|mh|||Neue Sorge 5|04600||1gk|137|o
+Pension Deparade|mh|||An der Schmiede 8|04600||1lt|z3|o
+Pension am Schloss|mh|||Pauritzer Straße 21|04600||1gh|128|o
+Zimmervermietung John|mh||||||1fi|12i|o
+Ferienwohnung "Schlossblick" Altenburg|ap|||Unterm Schloß 21A|04600||1g1|12w|mo
+Ferienwohnung & Pension Schmidt Kosma|ap|||Schenkenberg 2|04600||1bk|tr|mo
+Ferienwohnung (Gasthaus Gesecus)|ap|||Topfmarkt 2|04600||1fb|10s|mo
+Ferienwohnung Altenburg am großen Teich|ap|||August-Bebel-Straße 11|04600||1ec|11a|mo
+Ferienwohnung Jungferngasse|ap|||Unterm Schloß 15|04600||1fx|139|mo
+Ferienwohnung Villa Köhler|ap|||Leipziger Straße 2|04600||1hg|147|mo
+Ferienwohnungen Knoth|ap||||||1lu|13c|mo
+Ferienwohnungen Laum|ap|||Markt 14|04600||1fj|11f|mo
+Haus Heiken|ap|||Blumenstraße 28|04600||1gk|xo|mo

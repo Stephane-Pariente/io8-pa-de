@@ -1,0 +1,15 @@
+@de_eslohesauerland|51.0|8.0|de|Eslohe (Sauerland)
+Berghotel Habbel|h|||Stertberg 1|59889||1km|15i|o
+Haus Esseltal|h||||||1ww|19i|o
+Hotel Hennemann|h|4||Olper Straße 28-30|59889||1j8|181|o
+Hotel Stoetzel|h|||St.-Rochus-Weg 1a|59889||1yj|19v|o
+Hubertushof|mh|||Wenneweg 2|59889||27p|1dm|o
+Landgasthof Reinert|h|||Mescheder Straße 31|59889||21i|1uz|o
+Monikas Ferienhof|h|||Wenneweg 6|59889||27m|1dr|o
+Pension Bornemann|mh|||Mathmeckestraße 37|59889||27e|1ak|o
+Pension Hubertus|mh|||St.-Rochus-Weg 3|59889||1yj|19s|o
+Ponyhof Meier|mh|||Homertstraße 16|59889||205|1bk|o
+Sauerländer Hof|h|||Südstraße 35|59889||26z|1ep|o
+Woiler Hof|h|||Salweytal 10|59889||1yf|z4|o
+Ferienhäuser Tillmann|ch|||Holzstraße 25|59889||1z3|x4|mo
+Hubertus-Tenne|ap|||Schmiedeweg 2|59889||26w|1f6|mo

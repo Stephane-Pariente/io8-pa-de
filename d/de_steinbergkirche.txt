@@ -1,0 +1,7 @@
+@de_steinbergkirche|54.6|9.6|de|Steinbergkirche
+Gästehaus Angeln der IBJ Scheersberg|mh||||||18x|ye|o
+Hotel Anglia|h|||Nübelfeld 34|24972||1au|z6|o
+Ferienhof Gintoft|ap||||||1b6|19t|mo
+Ferienwohnung Marquardsen|ap|||Wolsroi 2|24972||1df|1a4|mo
+Haus Kappeln|ch|||Kragdamm 2a|24972||151|vq|mo
+Haus Seefrieden|ap|||Neukirchen 15|24972||1j8|17c|mo

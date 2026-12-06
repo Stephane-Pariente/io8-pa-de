@@ -1,0 +1,10 @@
+@de_glashutte|50.7|13.5|de|Glashütte
+Landgasthof Börnchen|mh|||Börnchen 32|01768||wg|2eo|o
+Pension Schwalbennest|mh|||Mühlenstraße 5|01768||z8|23i|o
+Pension Vogler|mh||||||10d|1wz|o
+Ferienhause Trebnitzgrund|ch|||Obere Hauptstraße 124|01768||13r|2ha|mo
+Ferienhof Herm|ap|5||Johnsbacher Hauptstraße 59|01768||za|1wc|mo
+Ferienwohnung Familie Schmidt|ap||||||160|21x|mo
+Lindenhof|ch|||An der Lockwitz 86|01768||16x|1j1|mo
+Tögel|ch|||An der Lockwitz 53|01768||181|1kc|mo
+Tögel|ch||||||19h|1j9|mo

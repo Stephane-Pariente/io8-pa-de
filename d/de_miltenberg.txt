@@ -1,0 +1,12 @@
+@de_miltenberg|49.5|9.1|de|Miltenberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Zum Hirschen|mh||9|Wenschdorf 62|63897||1dm|1g5|o
+Brauerei Keller|h|3||Hauptstraße 66|63897||1jw|17l|o
+Hopfengarten|h|||Ankergasse 16|63897||1ka|184|o
+Hotel Mildenburg|h|||Mainstraße 77|63897||1jh|15q|o
+Schmuckkästchen-Hotel&Cafe|h|3||Hauptstraße 185|63897||1jc|164|o
+Zipf's Gästezimmer|h|3||Hauptstraße 42|63897||1k4|181|o
+Zum Riesen|h|||Hauptstraße 97|63897||1jn|17d|o
+Ferienwohnung 9. Riese|x|||Riesengasse 9|63897||||m|1
+Mainterrasse|ap||||||1kj|16g|mo
+Villa Geisenhof|ap|||19|63897||18a|1lj|mo

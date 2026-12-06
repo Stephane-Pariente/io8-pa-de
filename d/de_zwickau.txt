@@ -1,0 +1,33 @@
+@de_zwickau|50.5|12.3|de|Zwickau
+PLAZA INN Zwickau|h||122|Olzmannstraße 57|08060||1ly|181|o
+Apartment Zwickau|mh||24|Hilfegottesschachtstraße 3b|08056||1m7|1c4|o
+Hotel Park Eckersbach|h|3|16|Trillerplatz 1|08066||1r5|1nj|o
+Aparthotel 1A|h||11|Robert-Müller-Straße 1a|08056||1ob|1fi|o
+Hotel Pränzkow|h||8|Salutstraße 51|08066||1t3|1qw|o
+Pension am Dom|mh||6|Marienstraße 7|08056||1ou|1i9|o
+Pension zum Bauhof|mh||5|Olzmannstraße 51|08060||1nb|18p|o
+Pension Haus Gila|mh||4|Helene-Heymann-Straße 17|08056||1op|1dy|o
+Achat-Hotel|h|4||Leipziger Straße 180|08058||1uk|1gs|o
+B&B Hotel Zwickau|h|||Marienplatz 4|08056||1ol|1ie|o
+Body Kult Loft|mh|||Karl-Liebknecht-Straße 2|08056||1jt|1nd|o
+CJD Zwickau - Multivalentes Jugendwohnheim|ah|||Erlmühlenstraße 1|08066||1sb|1jm|o
+City Pension|h|||Marienstraße 32|08056||1oz|1ia|o
+First Inn|h|||Kornmarkt 9|08056||1o1|1ig|o
+Hotel Haus Marienthal|h|||Marienthaler Straße 122|08060||1ov|16u|o
+Hotel Pension zur Tanne|mh|||Karl-Keil-Straße 42|08060||1pj|12i|o
+Hotel garni Gerisch|h|3||Wildenfelser Straße 20a|08056||1js|1l5|o
+Liane Klein|mh|||Höhenweg 2|08064||1dr|1fe|o
+PENSION "Angelika"|mh|||Werdauer Straße 120|08060||1qn|18r|o
+Pension Rittergut Nieder-Mosel|h|||Alter Teichweg 3|08058||25x|1f7|o
+Pension Schwalbenhof|h|||Altenburger Straße 59|08058||22g|1cd|o
+Pension Villa Grün|mh|||Kolpingstraße 40|08058||1rb|1hv|o
+Schützenhaus|h||||||1bu|1ms|o
+T3 Budget Hotel Zwickau|h|||Rudolf-Ehrlich-Straße 9|08058||203|1jx|o
+ZWI-Hotel|h|||Rudolf-Ehrlich-Straße 20|08058||20z|1jc|o
+Zur Scheune|mh|||Am Dorfteich 6|08058||29m|1jd|o
+betreutes Wohnen|ah|||Dr.-Friedrichs-Ring 11a|08056||1no|1i2|o
+Art-Haus-Zwickau|ap|||Freiheitsstraße 99|08064||1c1|1gk|mo
+Chalet (nom non renseigné)|ch||||||1jo|1o0|mo
+Ferienwohnungen Krügel|ap|||Cainsdorfer Bergstraße 26|08064||1e4|1hz|mo
+Ferienzimmer in Sachsen/ Zwickau|ap|||Eulenweg 33|08066||1q5|1nr|mo
+Zimmer Vino Inn|ap|||Erich-Mühsam-Straße 53|08062||1ih|1at|mo

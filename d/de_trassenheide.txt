@@ -1,0 +1,19 @@
+@de_trassenheide|53.9|13.7|de|Trassenheide
+Familien Wellness Hotel Seeklause|h|4|142|Mölschower Weg 1a|17449||1gb|18e|o
+AKZENT Hotel Kaliebe|h|||Zeltplatzstraße 14|17449||1hg|1e0|o
+Ferienanlage "Strandidyll"|h|||Strandstraße 13|17449||1hz|1e6|o
+Ferienhotel Bernstein|h|||Bahnhofstraße 21|17449||1ft|19h|o
+Friesenhof Reit- und Freizeithotel|h|||Bahnhofstraße 48|17449||1j5|15x|o
+StrandGUT|ah|||Zeltplatzstraße 13|17449||1hm|1dl|o
+Strandhotel Sanddorn|h|||Strandstraße 10|||1hv|1d3|o
+Appartement touristique (nom non renseigné)|ap|||Kampstraße 13|||1fx|19x|mo
+Appartement touristique (nom non renseigné)|ap|||Kampstraße 4|||1fg|1am|mo
+Feriencamp Ostseebad Trassenheide|ch|||Försterei 2|17449||1hk|1b7|mo
+Ferienhaus Behrendt|ch|||Birkenhainring 25|17449||1f9|18t|mo
+Ferienhaus Fam. Gießler|ch|||Am Walde 17|17449||1g1|1bb|mo
+Ferienhaus Gießler|ch|||Am Walde 17|17449||1g0|1bc|mo
+Feriensiedlung Birkenhain|ch||||||1f1|191|mo
+Ferienwohnung "Strandnah"|ap|||Strandstraße 10|17449||1hz|1di|mo
+Fischerhaus|ap||||||1fj|1ah|mo
+Hôtel (nom non renseigné)|h||||||1j7|164|mo
+Lebensart|ap|||Kampstraße 43a|||1ff|1ai|mo

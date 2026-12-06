@@ -1,0 +1,61 @@
+@de_badzwischenahn|53.0|7.8|de|Bad Zwischenahn
+Hotel Am Badepark|h||50|Am Badepark 5|26160||1fq|1j9|o
+NordWest-Hotel "Bad Zwischenahn"|h|4|47|Zum Rosenteich 14|26160||1ev|1rc|o
+DJH Jugendherberge Bad Zwischenahn|ah|3|42|Schirrmannweg 14|26160||1fn|1r9|o
+NordWest-Hotel "Amsterdam"|h||40|Wiefelsteder Straße 18|26160||1ge|1u2|o
+Pension Budden|mh||36|Elmendorfer Straße 15|26160||1h7|1fo|o
+Hotel Zum Gesundbrunnen|h|3|31|Grüne Linie 3a|26160||1p8|1q5|o
+Das 53° Hotel - Kolbs Meerblick-Hotel|h|4||Dreiberger Straße 21-23|26160||1ni|1p9|o
+Erholungshilfe Sozialtherapeutische Erlebnisreisen e.V.|h|||Seerosenweg 8|26160||1fv|1ri|o
+Ferienhaus Afken|mh||||||1cv|1ok|o
+Gasthof am Markt|h||||||zj|1f0|o
+Gästehaus Claudia|mh||||||1dd|1ov|o
+Gästehaus Hölterhoff|mh||||||1dm|1q4|o
+Gästehaus Vanessa|mh|||Weißer Weg 22|26160||1ei|1qk|o
+HansenS Haus am Meer|h|4||Auf dem Hohen Ufer 25|26160||1f6|1mn|o
+Haus Heike|mh||||||1db|1p0|o
+Hof von Bothmer|h|||Dreiberger Straße 27|26160||1n8|1qj|o
+Hof von Oldenburg|h|||Am Brink 4|26160||1fy|1ko|o
+Hotel Garni Andrea|h||||||1es|1sd|o
+Hotel Haus Bröring|h|||Nelkenweg 6|26160||1eq|1rs|o
+Hotel Hubertus|h|||Hauptstraße 32|26160||13y|138|o
+Hotel Kristinenhof|h|||Zum Rosenteich 24|||1f5|1s1|o
+Hotel Kämper|h|||Georgstraße 10|26160||1el|1lz|o
+Hotel Landhaus Renken am See|h|3||Wiefelsteder Straße 64|26160||1kz|1ul|o
+Hotel Petersen|h|||Auf der Wurth 6|26160||1ev|1le|o
+Hotel zum Rosenteich|h|||Grüner Weg 10|26160||1eo|1r4|o
+Hotel zur Querensteder Mühle|h|||Querensteder Straße 13|26160||18e|178|o
+Jagdhaus Eiden|h|||Eiden 9|26160||1gc|1sj|o
+Katharina|mh||||||1dp|1q1|o
+Kleine Residenz|h|||Weißer Weg 11|26160||1eg|1qd|o
+La Mer - Hotel garni|h|3||Weißer Weg 20|26160||1ek|1qi|o
+Landcafe Neumann|mh|||Wiefelsteder Straße 12|||1fl|1sz|o
+Landhaus Ekern|h||||||17u|1ii|o
+Landhaus Haake|h|3||Speckener Weg 28|26160||1cx|1mt|o
+Museumskroog "Junker van der Spekken"|h|||Speckener Weg 34|26160||1cp|1me|o
+Parkhotel Bad Zwischenahn Betriebs GmbH|h|||In der Horst 19|26160||1et|1n0|o
+Petra|h||||||1df|1p2|o
+Querensteder Mühle|h|||Querensteder Straße 13|26160||18e|177|o
+Rosmarin|h|||Rosmarinweg 12|||1dh|1p1|o
+Seehotel Fährhaus|h|||Auf dem Hohen Ufer 8|26160||1fy|1lt|o
+Tourist Hotel|h||||||1am|2ql|o
+Villa am Park|h|||Unter den Eichen 30|26160||1eq|1pw|o
+Wilken|mh|||Hermann-Löns-Straße 37|26160||1dg|1qz|o
+Ahlers am Wald|ap|||Am Hegekamp 9|||10b|1k7|mo
+Ammerland-Haus|ap|||Richtmoorstraße 10|26160||1gk|23i|mo
+Bad Zwischenahner "Hundekorb"|ch||||||1ej|22m|mo
+Chalet (nom non renseigné)|ch|||Pirolweg 6|26160||1hm|1t5|mo
+Chalet (nom non renseigné)|ch||||||1ir|1wq|mo
+Chalet (nom non renseigné)|ch|||Eidenring 22|26160||1hn|1sf|mo
+Chalet (nom non renseigné)|ch|||Deepe Riede 25|26160||1ha|1so|mo
+Chalet (nom non renseigné)|ch|||Freesebusch 17|26160||1jb|1tj|mo
+Downtown Bloh|ap||||||19g|2lt|mo
+Ferienhaus An der Bäke|ch|||Auf dem Winkel 22a-e|26160||1ek|1na|mo
+Ferienwohnung Alte Schule Gristede|ap||||||1q7|1zj|mo
+Ferienwohnung Keiner Esch|ap|||Kleiner Esch 8|26160||1bn|1ju|mo
+Ferienwohnung Marken|ap||||||1es|1la|mo
+Gästehaus Hempen Fied|ap|||Edewechter Straße 27|26160||16i|1j3|mo
+Haake Ferienwohnungen|ap||||||1cy|1nb|mo
+Pension Heide|ch|||Heckenweg 4|26160||1i0|1g6|mo
+Residenz am kleinen Meer|ap|||Wiefelsteder Straße 61|26160||1iv|1wk|mo
+Weberhof Ferienapartments|ap|||Weberweg 3,3a,3b,3d|26160||1hx|1fm|mo

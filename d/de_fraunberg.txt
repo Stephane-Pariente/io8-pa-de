@@ -1,0 +1,4 @@
+@de_fraunberg|48.2|11.8|de|Fraunberg
+Gästehaus Angemaier|mh||||||1ba|104|o
+Pension Brunner|mh|||8c|85447||17x|15i|o
+Gästehaus Scharl|ap|||8b|85447||1a8|1k7|mo

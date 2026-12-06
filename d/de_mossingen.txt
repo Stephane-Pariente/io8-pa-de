@@ -1,0 +1,9 @@
+@de_mossingen|48.2|8.9|de|Mössingen
+Fischers Hotel Garni|h|3|54|Auf der Lehr 30|72116||1m0|1a0|o
+Bäckstage|h||17|Ludwigstraße 3|72116||1oo|17b|o
+CVJM-Heim|ah||||||1fq|1n7|o
+Freizeitheim Aible des CVJM Mössingen e.V.|ah|||Aible 1|72116||1lb|1be|o
+Gästehaus|h|||Hechinger Straße 26/2|72116||1k5|va|o
+Gästezimmer Holderbachtal|mh||||72116||1de|1gb|o
+Landhotel Mühlberg|h|||Mühlberg 35/1|72116||1nq|1kb|o
+FeWo Grasshoppers|ap|||Grasshoppersstraße 9|72116||1ku|17s|mo

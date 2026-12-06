@@ -1,0 +1,22 @@
+@de_schwandorf|49.1|11.9|de|Schwandorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Baier|h|||Wöhrvorstadt 1|92421||1sk|1l5|o
+Hotel Gasthof Ziegelhütte|h|||Ziegelhütte 4|92421||1rh|1cc||1
+Hotel Grabinger|h||||||1fx|1ex|o
+Landgasthof Koller|pe|||Münchshofener Straße 3 - Bubach|92421|||||1
+Pension Brunnenhof|pe|||Kreuzbergstraße 7|92421|||||1
+Pension Obermeier|pe|||Klardorfer Straße 32|92421|||||1
+Waldhotel Schwefelquelle|h|||An der Schwefelquelle 12|92421||1qg|1rt||1
+Apartments Schwandorf|ap|||Schwaigerstraße 6|92421||||m|1
+Boardinghouse Stadtmauer Schwandorf|ap|||Stadtmauergasse 1|92421||||m|1
+Ferienhaus Krumbach|ap|||Krumbach Nr. 7|92421||||m|1
+Ferienwohnung am Blasturm|ap|||Böhmische Torgasse 9|92421||||m|1
+Ferienwohnung am Schiederdamm|ap|||Detterstraße 18|92421||||m|1
+Ferienwohnungen Blätterrausch|ap|||Hangstraße 17|92421||||m|1
+Fewo bei Lell|ap|||Naabtalstraße 7|92421||||m|1
+Gästehaus Dell|x|||Heilingstraße 5|92421||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1u7|1df|mo
+NBnB Ferienunterkünfte|ap|||Kohlenstraße 1a/1b|92421||||m|1
+Naab-Blick Apartments|ap|||Naabtalstraße 2a|92421||||m|1
+Wohnen auf Zeit Höfler - Ferienwohnungen|ap|||Peter-Dörfler-Straße 8|92421||||m|1
+onda stay|ap|||Grieslweg 1|92421||||m|1

@@ -1,0 +1,36 @@
+@de_oybin|50.7|14.6|de|Oybin
+Am Berg Oybin|h||19|Friedrich-Engels-Straße 34|02797||13t|14l|o
+Nensch|h||17||||13p|14u|o
+Pension Gasthof Klette Zittauer Gebirge|mh||10|Jonsdorfer Straße 8|02797||116|yc|o
+Forsthaus Hain|mh||8|Jonsdorfer Straße 3|02797||117|yt|o
+FeWo Siegert & Sauerstein|mh||||||11a|y8|o
+Gasthof Alte Schmiede|h|3||Gabler Straße 8|02797||yw|1aj|o
+Haus Hubertus|h|||Hubertusweg 10|02797||12d|10c|o
+Hotel Teufelsmühle|h|||Friedrich-Engels-Straße 17|02797||16w|16e|o
+Kammbaude|h|||Grenzstraße 7|02797||10o|xg|o
+Landhaus Gisela|mh|||Grenzstraße 1|02797||10z|xy|o
+Oybiner Hof|h|||Hauptstraße 5|02797||13k|13s|o
+Parkhotel "Zur alten Rodebahn" Oybin|h|3||Straße der Jugend 4|02797||12v|11n|o
+Pension Abendröte|mh|||Jonsdorfer Straße 1|02797||11a|yz|o
+Pension Jeschkenblick|mh|||Kammstraße 8|02797||11a|19c|o
+Appartement touristique (nom non renseigné)|ap||2|Oberaue 10|02797||zo|19s|mo
+Ferienwaggon|ap||1|Friedrich-Engels-Straße 36|02797||13r|14e|mo
+Edmundshütte|ch|||Käthe-Kollwitz-Straße 4d|02797||18f|16u|mo
+Ferienhaus Annemone|ch|||Friedrich-Engels-Straße 25|02797||15q|15n|mo
+Ferienhaus Freiberg|ch|||Straße der Jugend 7|02797||12z|12m|mo
+Ferienhaus Isabelle|ap|||Jonsdorfer Straße 21|02797||115|xt|mo
+Ferienhaus Oybiner Hütte|ch|||Käthe-Kollwitz-Straße 4c|02797||18f|16o|mo
+Ferienhaus Peggy|ch|||Lückendorfer Straße 7a|02797||12j|12p|mo
+Ferienwohnung Clausnitzer|ap|||Friedrich-Engels-Straße 28|02797||143|14n|mo
+Ferienwohnung Herfort|ap||||||135|13f|mo
+Ferienwohnung Oybinblick|ap|||Grenzstraße 5|02797||10w|xr|mo
+Fewo Alte Gärtnerei|ap|||Straße der Jugend 17|02797||12v|123|mo
+Haus Elli|ch|||Kammstraße 26|02797||112|18c|mo
+Holzwerk|ap|||Friedrich-Engels-Straße 22|02797||14g|14k|mo
+Johannishof|ap|||Grenzstraße 2|02797||111|xp|mo
+Red Rock Huts|ch||||||10u|y8|mo
+Red Rock Lodge|ch||||||10w|ya|mo
+Sonnenblick|ch|||Grund 3|02797||yf|195|mo
+Sternedomizil|ap|||Quellweg 3|02797||12s|10l|mo
+Villa Tanneck & Red Rock Resort|ap|||Hochwaldweg 1|02797||10v|y7|mo
+Zum Zaunkönig|ch|||Grund 2c|02797||y2|1a3|mo

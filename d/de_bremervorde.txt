@@ -1,0 +1,7 @@
+@de_bremervorde|53.3|9.0|de|Bremervörde
+Oste-Hotel|h|3|40|Neue Straße 125|27432||1f1|17l|o
+OSTEL Jugendhotel|ah||31|Feldstraße 9|27432||1hf|126|o
+Beverner Gästehof|mh||||||142|1ci|o
+Daub|h|3||Bahnhofstraße 2|27432||1f0|13a|o
+Ferienwohnung Am Mahlersberg|ap|||Am Mahlersberg 13|27432||1em|15e|mo
+Ferienwohnung Familie Stabel|ap||||||1fv|13s|mo

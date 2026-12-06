@@ -1,0 +1,6 @@
+@de_lohsa|51.2|14.2|de|Lohsa
+Pension Swanenberg|mh||26|Neu Lohsaer Weg 24|02999||1db|1ki|o
+Fledermausschloß|h|||Am Eichberg 42|02999||10h|1hc|o
+**Ferienwohnungen am Knappensee**|ap|||Mortkaer Straße 15|02999||1di|11j|mo
+Bungalow Cozy House|ch|||Knappenseeweg 2a|02999||1cr|yt|mo
+Ferienwohnung Knappensee|ap|||Wiesenweg 5|02999||1ce|10s|mo

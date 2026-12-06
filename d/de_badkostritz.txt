@@ -1,0 +1,5 @@
+@de_badkostritz|50.8|11.9|de|Bad Köstritz
+Egerer|mh|||Bahnhofstraße 60|07586||107|y7|o
+Goldener Löwe Garni|h|4||Heinrich-Schütz-Straße 5|07586||108|v5|o
+Pension Poldy|mh|||Werner-Sylten-Straße 18|07586||10r|u8|o
+Pension Pufe|mh|||Schulstraße 22|07586||za|sc|o

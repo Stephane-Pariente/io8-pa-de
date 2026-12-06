@@ -1,0 +1,11 @@
+@de_langenburg|49.1|9.7|de|Langenburg
+Mawell Resort|h||72|Roseneck 5|74595||153|19e|o
+Hotel-Restaurant Krone|h||9|Hauptstraße 24|74595||16j|153|o
+Gasthof Grüner Baum|mh|||Langenburger Straße 19|74595||14c|15m|o
+Gästehaus Jagsttalblick|h|||Hintere Gasse 25|74595||16n|14x|o
+Landhaus Drei Birnen|mh|||Blaufelder Straße 70|74595||183|1be|o
+Hirtenhaus Etzel|ch||4|Kelterstraße 30|74595||19g|11v|mo
+Kutscherhaus Schloss Langenburg|ch||2|Hauptstraße 1|74595||16k|14l|mo
+Holy Hill|ch|||Atzenroder Kirchweg 19|74595||16v|167|mo
+Hôtel (nom non renseigné)|h|||Hauptstraße 32|74595||16k|158|mo
+Im Heiligenberg Ferienwohnung|ap|||Heiligenberg 29|74595||177|17c|mo

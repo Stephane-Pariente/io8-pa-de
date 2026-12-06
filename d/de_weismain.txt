@@ -1,0 +1,10 @@
+@de_weismain|49.9|11.1|de|Weismain
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Frankenhöhe|h|||4|96260||13n|sl|o
+Pension Rehe|mh|||Wallersberg 24|96260||13u|wm|o
+Pension Schmitt|mh|||1|96260||13g|wg|o
+Pension Zöllner|h|||43|96260||x0|se|o
+DAV Sektion Hof|ch||||||15n|10j|mo
+Ferien-Bungalow Baumann|ch|||Niestener Straße 51a|96260||1em|15a|mo
+Ferienwohnung Schmitt|ap|||Niestener Straße 58|96260||1ej|155|mo
+Ferienwohnung „An der Krassach“|ap|||Niestener Str. 46|96260||||m|1

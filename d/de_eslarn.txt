@@ -1,0 +1,13 @@
+@de_eslarn|49.4|12.4|de|Eslarn
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Pension Schellenbach|h|||Hans-Schlemmer-Straße 10|92693||1f5|zj|o
+Landgasthof Zur Krone von Bayern|h|||Moosbacher Straße 3|92693||1ef|wo|o
+Pension Karl|mh|||Brennerstraße 10|||1ee|xg|o
+Eslarner Zoiglstum beim Strehern|ap|||Böhmer Straße 1a|92693||||m|1
+Ferienwohnung Forster|ap|||Lerchenstraße 11|92693||||m|1
+Ferienwohnung Hansl|ap|||Sonnenstraße 5|92693||||m|1
+Ferienwohnung Kleber|ap|||Thomasgschieß 6|92693||c5j|9bs|m|1
+Ferienwohnung Sieglinde|ap|||Riedlhofer Straße 1|92693||||m|1
+Ferienwohnung Thekla Grötsch|ap|||Böhmer Straße 4|92693||||m|1
+Ferienwohnung Zierer|ap|||Langauer Straße 5|92693||||m|1
+Haus Eva|x|||Sportplatzstraße 9|92693||||m|1

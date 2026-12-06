@@ -1,0 +1,34 @@
+@de_oberammergau|47.4|10.9|de|Oberammergau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+ARNIKA Garni|h|4||Ludwig-Lang Str. 21|82487||1it|1d1||1
+Aktiv- und Vital-Hotel am Kofel|h|||Hubertusstraße 2|82487||1hc|1ba|o
+Alte Post|h||||||1j8|19p|o
+Ammergauer Hof|h|3||Bahnhofstraße 3|82487||1jb|17v|o
+Das Posch Hotel|h|||Turnerweg 4|82487||1hc|1ao|o
+Dedler Haus|h|3||Ettaler Straße 8|82487||1ic|1a0|o
+Enzianhof|mh|||Ettaler Straße 33|82487||1hl|1av|o
+Gasthof zur Rose|h|2||Dedlerstraße 9|82487||1iy|1a7|o
+Gästehaus Stadler|h|||Rottenbucher Straße 6|82487||1jg|162|o
+Haus Karin|mh||||||1jv|176|o
+Hotel Böld|h|||König-Ludwig-Straße 10|82487||1i4|19u|o
+Hotel Fux|h||||||1iw|1a2|o
+Hotel Garni Antonia|h||||||1iz|18n|o
+Hotel Wolf|h|||Dorfstraße 1|82487||1j6|18x|o
+Jugendherberge Oberammergau|ah|||Malensteinweg 10|82487||1he|19g|o
+Kopa|h||||||1j3|19z|o
+Landhaus Feldmeier|h|||Ettaler Straße 29|82487||1hq|1aq|o
+Maximilian|h||||||1ib|1aa|o
+Parkhotel Sonnenhof|h|3||König-Ludwig-Straße 12|82487||1hw|19f|o
+Pension Wolf|mh|||Sankt Gregor 29|82487||1ib|1fa|o
+Wittelsbach|h|||Dorfstraße 21|82487||1j4|19q|o
+Zum Turm|mh|||Ettaler Straße 2|82487||1if|19y|o
+Gästehaus Kemper|ap||5|König-Ludwig-Straße 20|||1ht|18o|mo
+Ferienwohnung Bellavista|ap||2|Am Osterbichl 18a|82487||1i6|18i|mo
+Antjes Ferienwohnung|ap||||||1j7|16q|mo
+Ferienwohnung Am Schaffelberg|ap||||||1i8|1ds|mo
+Ferienwohnung Ogihaus|ap||||||1j7|1ac|mo
+Ferienwohnungen Zober|ap|||Am Mühlbach 11|82487||1ig|19s|mo
+Haus Neu|ap|||Passionswiese|82487||1jq|186|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1is|1f8|mo
+Servus Ogau|ap||||||1im|192|mo
+Sternenhimmel|ap|||Dorfstraße 37|82487||1iq|19q|mo

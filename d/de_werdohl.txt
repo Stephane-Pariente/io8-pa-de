@@ -1,0 +1,4 @@
+@de_werdohl|51.1|7.6|de|Werdohl
+Dorfkrug - Thuns|h|||Brauck 7|58791||120|198|o
+Hof Repke|mh||||||153|1de|o
+Ferienhof Sönnecken|ch|||61|58791||163|s9|mo

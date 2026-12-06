@@ -1,0 +1,9 @@
+@de_petersberg|50.4|9.6|de|Petersberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Altes Casino|h|3|22|Langenburg 1|36100||18t|v9|o
+Akzent Hotel & Gasthof Altes Casino|x|||Langenburg 1|36100|||||1
+Anhaltiner Hof|h||||||96h|hvs|o
+Berghof|h|||Almendorfer Straße 1-3|36100||1d5|153|o
+Beuche-Hof|mh|||Zur Linde 1|06193||8yr|i5g|o
+Deutsches Haus|mh|||Alter Dorfplatz 7|06193||911|ix0|o
+Müllers Wirtshaus|mh|||Wurper Straße 9 a|06193||8zl|iwm|o

@@ -1,0 +1,11 @@
+@de_schermbeck|51.5|6.6|de|Schermbeck
+Schloss Gartrop|h||22||||194|1ln|o
+Schermbecker Mitte|h||8|Mittelstraße 28|46514||1hh|233|o
+Gasthof Pannebäcker|mh||6|Malberger Straße 49|46514||1ly|1e6|o
+El Capitan|h|||Kirchstraße 71|46514||1aj|23q|o
+Ev. Kinder- und Jugendfreizeitstätte Gahlen|mh|||Im Aap 23|46514||1cp|242|o
+Haus Mühlenbrock|h|||Weseler Straße 24|46514||1g3|1zk|o
+Landhotel Voshövel|h|||Am Voshövel 1|46514||1o0|x5|o
+Zur Linde|h|3||Mittelstraße 96|46514||1i0|24k|o
+Zur Mühle|h|||Kirchstraße 78|46514||1ab|23z|o
+Appelbongert|ap|3||Dämmerwalder Straße 44|46514||1u9|1el|mo

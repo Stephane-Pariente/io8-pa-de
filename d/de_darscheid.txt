@@ -1,0 +1,4 @@
+@de_darscheid|50.1|6.7|de|Darscheid
+Kuchers Landhotel|h|||Im Dreesflur 27|54552||ut|1ex|o
+Haus Josef|ch|||Steininger Straße 10|54552||uw|1gw|mo
+NatUrlaub Erlenhof|ch||||||11t|18s|mo

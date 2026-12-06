@@ -1,0 +1,26 @@
+@de_rohrnbach|48.6|10.3|de|Röhrnbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+***Superior Landhotel Brandlhof|h|||Außernbrünst 2|94133|||||1
+***Superior Landhotel Brandlhof|ap|||Außernbrünst 2|94133|||||1
+***Superior Landhotel Brandlhof|ap|||Außernbrünst 2|94133|||||1
+5* Wellness- & Sporthotel Jagdhof|h|||Putzgartenstr. 2|94133|||||1
+Ferienhaus Alter Hof*****|ah|||Großwiesen 22|94133|||||1
+Ferienhaus Natur|ah|||Lobenstein 9|94133||1al|oxa||1
+Gschwendnerhof****/***** Familie Reitberger - Brandl|pe|||Deching 13|94133|||||1
+Landhotel Brandlhof|h|3|||||wv|oyx|o
+Landhotel Eibl***|h|||Goggersreut 16|94133||17r|os1||1
+Landhotel Eibl***|h|||Goggersreut 16|94133||17r|os1||1
+Romantik Posthotel****|h|4||Marktplatz 1|94133||12y|ovd||1
+Romantik Posthotel****|h|||Marktplatz 1|94133||12y|ovd||1
+Wellnesshotel Jagdhof|h|5|||||12k|ovq|o
+E+E Ferienwohnung|ap|||Goggersreut 12|94133||f9c|1ia|m|1
+Ferienhaus Natur|ap|||Lobenstein 9|94133||1al|oxa|m|1
+Ferienwohnung Haydn|ap|||Deching 22|94133||||m|1
+Ferienwohnung Lankl im Bayerischen Wald|ap|||Reisersberg 7|94133||||m|1
+Ferienwohnung Lipp|ap|||Kleinwiesen 17|94133||||m|1
+Ferienwohnung Zellner|ap|||Goggersreut 10|94133||||m|1
+Ferienwohnung Zellner|ap|||Goggersreut 10|94133||||m|1
+Ferienwohnungen Trömer|ap|||Kaltenbacher Straße 13|94133||||m|1
+Gschwendnerhof****/***** Familie Reitberger - Brandl|ap|||Deching 13|94133||||m|1
+Wellness-Ferienwohnung Graf/Schumann|ap|||Oberndorf 34|94133||||m|1
+Wellness-Ferienwohnung Graf/Schumann|ap|||Oberndorf 34|94133||||m|1

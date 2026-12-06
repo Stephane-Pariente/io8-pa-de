@@ -1,0 +1,6 @@
+@de_nudorfaminn|47.6|12.0|de|Nußdorf am Inn
+Haus beim Schmied|mh|||Dorfstraße 1|83131||138|17i|o
+Nußdorfer Gästehaus|mh||||||12o|18b|o
+Ring-Stüberl|mh|||Am Ring 1|83131||13d|17k|o
+Maison d'hôtes (nom non renseigné)|mh||3|Windshausen 86 1/2|83131||sw|1a0|mo
+Margreiter|ap||||||13n|17r|mo

@@ -1,0 +1,3 @@
+@de_neukirchenvluyn|51.3|6.4|de|Neukirchen-Vluyn
+Dampfmuehle|h|4||Krefelder Straße 9|47506||14f|1dc|o
+Ferienhaus Nieper Seehaus|ch|||Kapellener Straße 14a|47506||te|199|mo

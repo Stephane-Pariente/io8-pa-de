@@ -1,0 +1,9 @@
+@de_trebbin|52.0|12.9|de|Trebbin
+Parkhotel Trebbin|h||38|Parkstraße 5|14959||1od|2i4|o
+Am Stadtpark|mh||||||1o2|2hq|o
+Aviators Lodge Schönhagen|h||||||1m8|1xn|o
+Imkerei und Zimmervermietung|mh|||Blankenseer Dorfstraße 2|14959||1ug|1r4|o
+Landhotel Heidepark|h|||Trebbiner Straße 12|14959||1ji|2nj|o
+Tagungszentrum "Freizeit in Blankensee"|ah||||||1u9|1qf|o
+Ferienwohnung Brauße|ap|||Zum Seechen 1|14959||1uq|1ql|mo
+Hôtel (nom non renseigné)|h|||Alte Dorfstraße 25|14959||1lz|1iw|mo

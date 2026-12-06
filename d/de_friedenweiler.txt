@@ -1,0 +1,5 @@
+@de_friedenweiler|47.7|8.1|de|Friedenweiler
+Bierhaus|h|||Hauptstraße 18|79877||1hk|1hy|o
+Ebi's Einklang|h|||Klosterstraße 4|79877||1og|17p|o
+Hotel Rössle|h|||Hauptstraße 14|79877||1hl|1hn|o
+Pension Nachtigall|mh|||Ellenbergweg 8|79877||1hi|1h3|o

@@ -1,0 +1,6 @@
+@de_lemberg|49.0|7.5|de|Lemberg
+Landgasthaus Zum Rothenberg|h|||Annastraße 1|66969||1b5|168|o
+Landgasthof Grafenfels|h|||Salzbachstraße 33|66969||18h|1ck|o
+Rudolf Keller Haus|mh|||Rothenbergstraße 11|66969||18p|1b7|o
+Appartement touristique (nom non renseigné)|ap|||Schafalm 9|66969||1ck|17b|mo
+Familienlandheim|ch||||||182|1ao|mo

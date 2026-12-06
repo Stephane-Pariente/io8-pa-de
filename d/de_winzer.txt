@@ -1,0 +1,7 @@
+@de_winzer|48.5|12.9|de|Winzer
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus Pension Augenstein|pe|||Deggendorfer Straße 7|94577||1hs|1pd||1
+Hotel Bayr. Löwe|h||||||1jn|xt|o
+Hotel Pirkl|h||||||1jw|xi|o
+Pension Falter|pe|||Böhmerwaldstr. 9a|94577||1qg|1bj||1
+Ferienhof Nirschl|ap|||Bachstraße 8|94577||1pm|1cy|m|1

@@ -1,0 +1,21 @@
+@de_schonachimschwarzwald|48.0|8.0|de|Schonach im Schwarzwald
+Andreas|h||||||13u|1ig|o
+Berghotel Schiller|h|||Schillerstraße 2|78136||135|1jl|o
+Gasthaus Wilhelmshöhe|mh|||Lukas-Kuner-Weg 1|78136||14d|1c4|o
+Hannelore Schröter|h|||Gartenstraße 10|78136||12x|1np|o
+Holzbauernhof Neumaier|mh||||||17k|1kh|o
+Pension Grubstuben|h||||||142|1li|o
+Schwanen|h||||||13m|1il|o
+Vesperstube Silberberg|mh|||Silberberg 1|78136||17o|1cs|o
+Berghüsle|ap||||||154|1i7|mo
+Bergwaldhof|ap|||1|78136||11r|1hw|mo
+Erwin-Schweizer-Heim|ch|||Rensberg 1|78136||1ax|1ev|mo
+Grub|ch|||Grub 3|78136||14m|1pc|mo
+Haus Ruf|ap||||||17r|1o6|mo
+Hôtel (nom non renseigné)|h|||Alemannenweg 9|78136||14g|1ir|mo
+Klausenhof|ap||||||18r|1fz|mo
+Langenbachhof|ch|||1|78136||172|1ri|mo
+Naturhäusle|ap||||||1by|1pa|mo
+Obergießhof|ap||||||1bz|1p5|mo
+Oberhippensbachhof|ch||||||19d|1qi|mo
+Paradieshof|ap||||||179|1ny|mo

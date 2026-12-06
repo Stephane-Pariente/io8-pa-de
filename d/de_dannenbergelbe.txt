@@ -1,0 +1,6 @@
+@de_dannenbergelbe|52.9|10.9|de|Dannenberg (Elbe)
+Birkenhof|h|||Marschtorstraße 27c|29451||1k6|1ki|o
+Hotel Marschtor Garni|mh|||Marschtorstraße 43|29451||1js|1jc|o
+Restaurant Alte Post|h|||Marschtorstraße 6|29451||1jo|1iv|o
+Tagungshaus Carnap|ah||||||1mx|1dj|o
+Altes Kalthaus|ch|||Heider Chaussee 11|29451||16s|1w0|mo

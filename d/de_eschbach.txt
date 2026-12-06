@@ -1,0 +1,7 @@
+@de_eschbach|47.7|7.5|de|Eschbach
+Zur Suhle|h||18|Talstraße 2|56357||jdz|1rl|o
+Gästehaus Ritzenthaler|mh||9|Staufener Straße 4|79427||1jp|106|o
+FR Hotel|h|||Breisgauring 4|||1is|yr|o
+Weingut Ehrhart|mh|||Weinstraße 2|76831||be3|40y|o
+Weingut Herrenhof|mh|||Herrenhof 1|76831||bcd|40p|o
+Weingut Wind|mh|||Weinstraße 5|76831||bdw|40u|o

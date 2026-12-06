@@ -1,0 +1,9 @@
+@de_oerlinghausen|51.8|8.5|de|Oerlinghausen
+Domizil am Welschen|mh|||Welschenweg 8|33813||16i|19h|o
+Haus Berkenkamp|mh||||||16t|1vp|o
+Hotel Mügge|h|||Währentruper Straße 61|33813||17y|1mz|o
+Naturfreundehaus Bielefeld|ah|||Welschenweg 111|33813||154|1f4|o
+Pension Bokelfenn|mh|||Bokelfenner Straße 15|33813||y7|1be|o
+Pension Gräber|mh|||Friedrichstraße 3|33813||175|184|o
+Villa Welschen|h|||Am Lehmstich 15|33813||16c|1c4|o
+Tönsberghaus|ch|||Auf dem Berge 11|33813||17x|18q|mo

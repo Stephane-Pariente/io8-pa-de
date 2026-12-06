@@ -1,0 +1,6 @@
+@de_cavertitz|51.2|12.9|de|Cavertitz
+Waldhotel Reudnitz|h||80|Waldstraße 41|04758||1n6|1aa|o
+Ponyhof Riesenberg|mh||4|Neue Straße 2|04758||1ld|1jw|o
+Highlanderhof|mh|||Winterseite 5|04758||197|19n|o
+Schullandheim Olganitz|ah|||Neue Straße 29|04758||1l7|1k5|o
+Schullandheim Olganitz|ah|||Zum Bungalowdorf 1|04758||1kq|1gq|o

@@ -1,0 +1,8 @@
+@de_engstingen|48.2|9.1|de|Engstingen
+Hotel Engstinger Hof|h||11|Kleinengstinger Straße 2/1|72829||1g2|1gm|o
+Ramoni Apartments|mh||6||||1g4|1gk|o
+Hof Heinzmann|mh|||Uracher Straße 9|72829||1ku|1ra|o
+Hydepark|h|3||Eberhard-Finckh-Straße 13|72829||190|19j|o
+ALB-Traum|ch|||Eberhard-Finckh-Straße 20|72829||18r|1ac|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1fg|1fd|mo
+Rad-Wander-Häusle|ch|||Uracher Straße 9|72829||1ku|1re|mo

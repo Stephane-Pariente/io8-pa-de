@@ -1,0 +1,7 @@
+@de_buttlar|50.6|9.8|de|Buttlar
+Gästehaus Napoleons Rast|h|||Frankfurter Straße 11|36419||16x|15k|o
+Wachtelhof Fischer|mh|||St.-Katharina-Straße 36|36419||175|1hq|o
+Feriencottage Rhöner Kräuterwerk|ap||||||17q|16j|mo
+Ferienhaus Schloss Buttlar|ch|||Am Schlossgarten 2|36419||16z|15z|mo
+Ferienwohnung "Rhön-Kutscher"|ap||||||18o|175|mo
+Ferienwohnungen im alten Bahnhof Wenigentaft|ap|||Am Bahnhof 3|36419||1b1|13b|mo

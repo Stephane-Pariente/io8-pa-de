@@ -1,0 +1,4 @@
+@de_eichenau|48.0|11.2|de|Eichenau
+Abasto Hotel Eichenau|h||||||1cm|yk|o
+Gästehaus Pabst|h|||Ringstraße 13|82223||180|y8|o
+Hôtel (nom non renseigné)|h|||Ringstraße 13|82223||180|y9|mo

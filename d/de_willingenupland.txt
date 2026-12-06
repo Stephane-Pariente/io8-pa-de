@@ -1,0 +1,126 @@
+@de_willingenupland|51.1|8.4|de|Willingen (Upland)
+Best Western Hotel Willingen|h|4|145|Briloner Straße 56|34508||1i4|1l8|o
+H+ Hotel Willingen|h||102||||1d7|1zg|o
+B&B Hotel Willingen|h||95|Zur Hoppecke 14|34508||1hm|1k5|o
+Landhotel Henkenhof|h||45|Hochsauerlandstraße 23|34508||1ey|20o|o
+Göbel's Hotel am Park|h|3|35|Briloner Straße 39|34508||1i1|1ln|o
+Hotel Waldecker Hof|h||35||||1hn|1ns|o
+Kur- & Sporthotel Göbel|h||35||||1i1|1na|o
+Die Tenne|h||25|Briloner Straße 45|34508||1hx|1l4|o
+Zum Paradies|h||16||||1dd|1pk|o
+Cafe Pension Waldesruh|mh||12|Unter der Burg 1|34508||1mi|1qy|o
+Zum Forsthaus|h||7||||1dk|1pc|o
+Haus Waldfrieden|mh||5|Bergstraße 12|34508||1ji|1mm|o
+Töff-Töff|mh||5|Neuer Weg 32|34508||1hp|1lf|o
+Haus Stede-Lange|mh||4|Neuer Weg 21|34508||1hp|1l8|o
+Pension Kesper-Bangert|mh||4||||1hw|1kl|o
+Aktivpension Haus Regenbogen|mh|||Am Iberg 7|34508||1i3|1nk|o
+Apparthotel Jägerhaus|h|||Stryckweg 2|34508||1hi|1nw|o
+Bio- und Wanderhotel Upländer Hof|h|3||Uplandstraße 2|34508||1lm|1rq|o
+Bürgerstuben|h||||||1ig|1ly|o
+DAS Loft Hotel Willingen|h|||Neuer Weg 28|34508||1hw|1lm|o
+DJH Jugendherberge Willingen|ah|2||Am Lukasheim 9-12|34508||1kc|1ry|o
+Das Orange Schaf|mh|||In der Emmet 1|34508||1bs|1yt|o
+Dribischenhof|h|||Korbacher Straße 23|34508||1ei|233|o
+Elegant Willingen|mh||||||1i0|1nh|o
+FeWo "Zur Laterne"|mh|||Kampweg 2|34508||1hv|1ms|o
+Ferienhotel Restaurant Annegret|h|||Talweg 8|34508||1ef|1q1|o
+Friederike|h||||||1dj|1pm|o
+Gasthaus Schäfer-Grebe|mh|||Am Friedrichsplatz 5|34508||1mi|1wx|o
+Gästehaus Dietrich|mh|||Stryckweg 6-8|34508||1ha|1nx|o
+Göbel's Landhotel|h|4||Briloner Straße 48|34508||1i9|1lj|o
+Haus Behle|mh|||Wiesenweg 1|34508||1h7|1ns|o
+Haus Burger|mh|||Sonnenweg 3|34508||1ig|1k3|o
+Haus Gottenborn|mh|||Im Gottenborn 3|34508||1ep|22w|o
+Haus Marpe|mh|||Neuer Weg 34|34508||1hq|1lb|o
+Haus Rummel|mh|||Korbacher Straße 41|34508||1ek|24o|o
+Haus Schäfer|mh|||Bahnhofstraße 3|34508||1eb|235|o
+Haus Schönblick|mh|||Zum Ritzhagen 13|34508||1hm|1he|o
+Haus Stanek|mh|||Am Hagen 2|34508||1gh|1o3|o
+Haus Steinmergen|mh|||Waldecker Straße 17|34508||1hr|1np|o
+Haus Tanneck|mh|||Am Schneppelnberg 15|34508||1cs|1zh|o
+Haus Weitblick|mh|||Tannenweg 9|34508||1ht|1ge|o
+Haus am Hoppern|mh|||Am Hoppern 2|34508||1ic|1id|o
+Haus im Strycktal|mh||||||1dq|1qa|o
+Hotel Berghof|h|3||Am Schneppelnberg 14|34508||1dd|1z5|o
+Hotel Brügges Loui|h|||Hochsauerlandstraße 16|34508||1ex|20e|o
+Hotel Central Willingen|h|||Waldecker Straße 14|34508||1hu|1nc|o
+Hotel Fürst von Waldeck|h|||Briloner Straße 1|34508||1i6|1mw|o
+Hotel Gästehaus Weinforth|mh|||Neuer Weg 38|34508||1hu|1la|o
+Hotel Hochheide|h|4||Kampweg 14|34508||1hb|1n6|o
+Hotel Hochsauerland 2010|h|||Sonnenweg 23|34508||1ip|1l2|o
+Hotel Panorama garni|h|||Zum Treis 6|34508||1it|1lw|o
+Hotel garni Edelweiss|h|4||Am Dicken Stein 6a|34508||1ea|1p3|o
+Hotel-Garni "Zur alten Post"|h||||||1he|1o4|o
+Hotel-Garni "Zur alten Post" Post Depot|mh|||Waldecker Straße 41|34508||1hc|1o4|o
+K1 Hotel|h|||Am Hoppern 1|34508||1hl|1ik|o
+Kurhotel Hochsauerland 2010|h||||||1io|1kg|o
+Landgasthof Sauer|mh|||An der Bicke 9|34508||1kd|2bg|o
+Landhaus-Pension Jagdschlösschen|mh|||Stryckweg 30|34508||1gd|1of|o
+Landhotel Baumwipfel|h|||In der Lommerke 1|34508||1pw|1pg|o
+Landhotel Westfalenhof|mh|||Korbacher Straße 10|34508||1ek|21x|o
+Landkomfort Hotel Elsenmann|ch||||||1hg|1ld|o
+Magdalenenhof|h|3||Zum Hohen Eimberg 12|34508||1id|1k1|o
+Mountain View Hotel|h|||Briloner Straße 53|34508||1hu|1k6|o
+Pension Benthin|mh|||Am Hagen 3|34508||1gi|1o0|o
+Pension Ettelsbergblick|mh||||||1i1|1ke|o
+Pension Haus Bender|mh|||Bahnhofstraße 2|34508||1ee|230|o
+Pension Haus am Iberg|mh|||Am Iberg 4|34508||1hv|1nt|o
+Pension Kesper-Brünen|mh|||Stryckweg 28|34508||1gf|1ob|o
+Pension Kesper-Schneides|mh|||Am Iberg 3|34508||1hs|1ny|o
+Pension Naturzeit|mh|||Ringstraße 29|34508||1f8|21q|o
+Pension Quentin|mh|||Rosenstraße 15|34508||1ir|1m4|o
+Pension Robin Hood|mh|||Fliederweg 10|34508||1f3|22r|o
+Pension Schäferhaus|mh|||Stryckweg 4|34508||1hf|1nx|o
+Post Hotel Usseln|h|4||Korbacher Straße 14|34508||1ei|22b|o
+Romantik Hotel Stryckhaus|h|4||Mühlenkopfstraße 12|34508||1dz|1ol|o
+Rüters Parkhotel|h||||||1ip|1mk|o
+Sauerland Stern Hotel|h|4||Kneippweg 1|34508||1ha|1m4|o
+Sauerländer Hof|h|||Schwalefelder Straße 16|34508||1ir|1mv|o
+Sporthotel Zum Hohen Eimberg|h|4||Zum Hohen Eimberg 3a|34508||1i9|1jx|o
+Villa Wunderbar|mh|||Zum Ritzhagen 6a|34508||1hm|1i6|o
+Wald-Hotel Willingen|h|||Am Köhlerhagen 3|34508||1g0|1ha|o
+Waldhaus am See|h||||||1fn|1d4|o
+Willinger Mitte|h|||Briloner Straße 6|34508||1i9|1my|o
+Willino Privathotel|h|||Zum Kurgarten 3|34508||1if|1me|o
+Zum Fernblick|mh|3||Am Schwalefelder Treis 12|34508||1mj|1o5|o
+Zum Holzknecht|mh|||Vor der Emmet 2|34508||1bv|1z6|o
+Zur Hochheide|h|3|||||1ha|1n8|o
+Appartement touristique (nom non renseigné)|ap|||Jägerstiege 7|34508||1ie|1l6|mo
+Appartement touristique (nom non renseigné)|ap|||Schwalefelder Straße 7|34508||1ik|1mt|mo
+Appartementhaus Vierjahreszeiten|ap|||Wiesenweg 3|34508||1h9|1no|mo
+Chalet (nom non renseigné)|ch||||||1cv|1w1|mo
+Christliche Gästehäuser Willingen e.V. (Gästehaus Usseln)|ap||||||1cy|1w0|mo
+Das kleine Landhaus|ap|||Korbacher Straße 13a|34508||1em|222|mo
+Dorf Alm|ch||||||1ic|1lq|mo
+Essener Skihütte|ch|||Hoppecketalstraße 44|34508||1fk|1cy|mo
+Ettelsberg-Panorama|ap||||||1ip|1lf|mo
+Familienbauernhof Faß|ap|||Auf der Twere 3|34508||1bo|2lx|mo
+Familotel Sonnenpark|ap|||Sonnenweg 4a|34508||1ic|1kw|mo
+FeWo.Malerstübchen|ap|||Wiesenweg 4|34508||1hc|1nt|mo
+Ferienhaus Alja|ch|||Waldecker Straße 42|34508||1h9|1o1|mo
+Ferienhaus Biedermann|ch|||Eimelroder Weg 1|34508||1f5|220|mo
+Ferienpark Willingen|ch||||||1ci|1xp|mo
+Ferienwohnung "Korntenne"|ap|||Mittelstraße 7|34508||1f0|21s|mo
+Ferienwohnungen "Harlekin"|ap|||Waldecker Straße 30|34508||1hn|1nx|mo
+Göbel's Apartenmenthaus Sonnenuhr|ch|||Blumenstraße 6|34508||1il|1lh|mo
+Haus Bellingrath|ap|||Am Tiasbusch 1|34508||1ef|1om|mo
+Haus Else Ferienwohnungen|ap||||||1hk|1o8|mo
+Haus Gerda|ch|||Auf dem Gehren 6|34508||1hi|1mf|mo
+Haus Hingerkrusen|ap|||Usselner Straße 2|34508||1mf|1wr|mo
+Haus Kieferneck|ap|||Sonnenweg 18|34508||1j4|1lv|mo
+Haus Lore|ap|||Alte Kirchstraße 11|34508||1i8|1n6|mo
+Haus Rheinland|ch|||Neuer Weg 6|34508||1i0|1mf|mo
+Haus Schnickmann|ch||||||1iv|1lz|mo
+Haus am Stryckpark|ch|||Stryckweg 58|34508||1fg|1pe|mo
+Landhaus Frese|ch||||||1hu|1mk|mo
+Landhaus Meran|ap|||Sonnenweg 20|34508||1j7|1ly|mo
+Landhaus Stremme|ch|||Neuer Weg 9|34508||1hy|1mk|mo
+Landhaus Westfalen|ch||||||1g4|1on|mo
+Landhaus zur Heide|ch|||Sportstraße 41|34508||1ch|1zu|mo
+Löwenstein|ap||||||1im|1la|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ht|1l1|mo
+Pension Rundblick|ap|||Sonnenweg 32|34508||1jl|1mc|mo
+Residenzpark Willingen|ap||||||1fh|1ci|mo
+Schwalbennest Komfort-Ferienwohnungen|ap||||||1eo|21n|mo
+Skihütte Ettelsberg|ch|||Zur Ruthenaar 4|34508||1gc|1h4|mo

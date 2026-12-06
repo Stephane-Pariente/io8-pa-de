@@ -1,0 +1,4 @@
+@de_kleinmachnow|52.2|13.0|de|Kleinmachnow
+Hotel Ibis Berlin Dreilinden|h||82|Heinrich-Hertz-Straße 1|14532||1ks|1fz|o
+B&B Hotel Berlin-Dreilinden|h|||Heinrich-Hertz-Straße 6|14532||1ky|1fw|o
+Hotel und Camping am Wasser|h|||Bäkehang 9a|14532||1jk|1e1|o

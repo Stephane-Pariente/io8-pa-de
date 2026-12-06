@@ -1,0 +1,14 @@
+@de_deidesheim|49.3|8.0|de|Deidesheim
+Hotel Ritter von Böhl|h|3|44||||tu|1g1|o
+Hotel Deidesheimer Hof|h|5|28|Am Marktplatz 1|67146||u2|1g2|o
+Ketschauer Hof|h|5|17|Ketschauerhofstraße 1|67146||tz|1fj|o
+Weingut-Gästehaus Hebinger|mh||10|Bahnhofstraße 21|67146||u2|1gb|o
+Kurpark Residenz|h||9|An der Marlach 20|67146||t6|1gm|o
+Winzerhaus Funk|mh||3|Bennstraße 49|67146||ub|1f9|o
+Gästehaus Resi|mh|||Langenböhl 9|67146||tb|1jj|o
+Hotel Gästehaus Deidesheim|h|||Kathrinenstraße 1|67146||ul|1h6|o
+Kaisergarten|h|||Weinstraße 12|67146||uk|1fm|o
+Residenz Mandelgarten|h|||An der Marlach 21|67146||ta|1gm|o
+Winzerhof-Pension Kuhn|mh|||Kirschgartenstraße 12|67146||tq|1gd|o
+Gästehaus REB-ART - Appartements|ap|||Kirschgartenstraße 6|67146||tw|1gi|mo
+Weinvertrieb Tobias Kern|ap|||Weinbergstraße 12a|67146||t7|1en|mo

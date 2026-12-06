@@ -1,0 +1,17 @@
+@de_donaueschingen|47.8|8.3|de|Donaueschingen
+Wyndham Garden|h|4|82|Hagelrainstraße 17|78166||16j|1gc|o
+Hotel Concorde|h||73|Dürrheimer Straße 82|78166||1cu|1nw|o
+Adler|h||||||12v|1kq|o
+Dependance|h||||||1a1|1wb|o
+Der Öschberghof|h|||1|78166||1a0|1wt|o
+Grüner Baum|h||||||12y|1js|o
+Haupthaus Nord|h||||||1a8|1wn|o
+Haupthaus Süd|h||||||1a1|1x4|o
+Hotel Linde|h|3||Karlstraße 18|78166||16e|1ix|o
+Hotel Restaurant zum Hirschen|h|||Herdstraße 5|78166||16c|1hs|o
+Hotel Waldblick|h|||Am Hinteren Berg 7|78166||19h|1bv|o
+Jägerhaus|mh|||Buchberg 37|78166||195|1f8|o
+Naturfreundehaus Baar|mh|||Alte-Wolterdinger-Straße 72|78166||170|1cu|o
+Ziegelhof|mh|||Dürrheimer Straße 65|78166||1b0|1l4|o
+Donau Lodge - Boarding House|ap|||Dürrheimer Straße 31a|78166||186|1jz|mo
+Im Holzhaus|ap|||Auf der Breite 14|78166||1b3|101|mo

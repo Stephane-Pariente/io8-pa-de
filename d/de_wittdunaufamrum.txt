@@ -1,0 +1,40 @@
+@de_wittdunaufamrum|54.5|8.2|de|Wittdün auf Amrum
+DJH Jugendherberge Wittdün|ah|||Mittelstraße 1|25946||yx|1i6|o
+Frühstückshotel Amrum Seemannsbraut|h|||Achtern Strand 6|25946||z6|1gg|o
+Sonne und Sand|mh|||Südspitze 1|25946||za|1j8|o
+Südstrand|h|||Mittelstraße 30|25946||z0|1hg|o
+Wilmersdorfer Nordseeheim|ah|||Obere Wandelbahn 8,9|25946||yz|1ii|o
+Achtern Strand|ap|||Achtern Strand 10|25946||z2|1gc|mo
+Amrum Residenz|ap|5||Inselstraße 10|25946||zb|1iq|mo
+Amrumer Welle|ap|||Obere Wandelbahn 16|25946||yu|1hg|mo
+Appartement touristique (nom non renseigné)|ap|||Mittelstraße 16|25946||z2|1i6|mo
+Arche|ap|||Obere Wandelbahn 20|25946||ys|1gw|mo
+Bremer Schlüssel|ap|||Obere Wandelbahn 34|25946||yq|1fl|mo
+Chalet (nom non renseigné)|ch|||Obere Wandelbahn 15|25946||yu|1hm|mo
+Das blaue Haus|ch|||Obere Wandelbahn 38|25946||yp|1f7|mo
+Ferienhaus Passat|ap|||Passatweg 1|25946||zy|1bf|mo
+Ferienhaus Traumblick|ch|||Südspitze 30|25946||z2|1jg|mo
+Ferienwohnung "Inselnest am Meer"|ap|||Südspitze 17|25946||z3|1j6|mo
+Ferienwohnungen 'Amrum Bank'|ap|||Dünenweg 14|25946||zv|1cg|mo
+Gästehaus Eidum|ap|||Strandstraße 6|25946||yz|1hb|mo
+Hafen 31|ap|||Mittelstraße 24|25946||z3|1hr|mo
+Haus "Nordenlicht"|ap|||Inselstraße 18|25946||za|1ib|mo
+Haus An der Brücke|ap|||Inselstraße 3|25946||z7|1j0|mo
+Haus Angke|ap|||Dünenweg 12|25946||zv|1ci|mo
+Haus Bellevue|ap|||Inselstraße 4|25946||zd|1j7|mo
+Haus Diana|ap|||Achtern Strand 8|25946||z4|1gd|mo
+Haus Eckart|ap|||Mittelstraße 20|25946||z1|1hz|mo
+Haus Kniepsand|ap|||Obere Wandelbahn 24|25946||yr|1gh|mo
+Haus Ladybird|ap|||Inselstraße 49|25946||z7|1h3|mo
+Haus Malin|ap|||Mittelstraße 7|25946||yy|1hv|mo
+Haus Martha|ap|||Inselstraße 46|25946||zd|1g0|mo
+Haus Seehund|ap|||Inselstraße 69|||zb|1fr|mo
+Haus Seelöwe|ap|||Inselstraße 6|25946||zc|1j4|mo
+Kap Hoorn|ap||||||yt|1h0|mo
+Strandläufer|ap|||Mittelstraße 21|25946||yw|1go|mo
+Strandresidenz Amrum|ap|||Inselstraße 20|25946||za|1i3|mo
+Villa Helgoland|ap|||Am Deich 9|25946||zv|1ex|mo
+Wattkieker|ap|||Inselstraße 32|25946||za|1hg|mo
+Weite Sicht|ch|||Südspitze 4b|25946||za|1jc|mo
+Wohnanlage Seeanemone|ap|||Köhns Übergang 1|25946||z8|1fa|mo
+Zur Alten Post|ap||||||zb|1iv|mo

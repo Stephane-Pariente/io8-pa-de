@@ -1,0 +1,42 @@
+@de_luneburg|53.1|10.2|de|Lüneburg
+Seminaris Hotel Lüneburg|h|4|185||||134|1k6|o
+Bergström Hotel Lüneburg|h|4|131|Bei der Lüner Mühle 3|21335||15t|1nf|o
+Dormero Hotel Altes Kaufhaus|h|3|83||||163|1nc|o
+Heidpark Lüneburg|h||56||||15r|1h3|o
+Bremer Hof|h||54|Lüner Straße 12|21335||164|1mn|o
+Hotel Bargenturm|h|4|40|Vor der Sülze 2|21335||14i|1k3|o
+Best Western Plus Residenzhotel Lüneburg|h|3|30|Munstermannskamp 10|21335||10q|1ke|o
+Das Stadthaus|h||22|Am Sande 25|||14z|1mt|o
+Hotel Scheffler|h||17|Bardowicker Straße 7|21335||15y|1m3|o
+Zum Roten Tore|h|3|16|Vor dem Roten Tore 3|21335||140|1mv|o
+Lübecker Hof|h||14||||161|1oc|o
+Alt-Lüneburger Kutscherstube|h||10|Heiligengeiststraße 45|21335||14v|1lw|o
+Landhaus+|h||10||||vl|1b8|o
+Hotel einzigartig|h|3|9|Lünertorstraße 3|21335||160|1nh|o
+Hasenburger Brauerei|h||8|Hasenburg 1|21335||yn|1hs|o
+Am Roseneck - Familie Meyer|mh||3|Langenstraße 20|21339||17k|1jd|o
+Altstadt Gästehaus Drewes Wale|mh|||Auf der Altstadt 43|21335||155|1k8|o
+Anno 1433|h||||||158|1kw|o
+B&B Hotel Lüneburg|h|||An der Wittenberger Bahn 3|21337||14x|1oj|o
+DJH Jugendherberge Lüneburg|ah|||Soltauer Straße 133|21335||zx|1ic|o
+Gästehaus Abtsmühle|h||||||15t|1n5|o
+Gästehaus Goerner|mh|||An der Buchholzer Bahn 15|21339||1ay|1ko|o
+Hasenburg|h|||Hasenburg 1|21335||yn|1hr|o
+N°8A BoardingHouse Lüneburg|h||||||15e|1lw|o
+Pension Stadtmitte|mh||||||14f|1l5|o
+Rote Rosen|h||||||151|1nj|o
+Saltbloom Apartments|h|||Neue Sülze 3|21335||15j|1l1|o
+Salzquartier|ah||||||15a|1op|o
+Stay Hygge|mh||||||158|1k7|o
+Uma Rosa|h|||Friedrich-Penseler-Straße 9|21337||11s|20x|o
+Wyndberg|h|||Egersdorffstraße 1A|21335||15y|1ku|o
+Zum Heidkrug|h||||||15o|1mp|o
+Altstadt Apartments|ch|||Auf der Altstadt 37|||159|1k4|mo
+Am Weißen Turm 8|ap||||||13s|1j5|mo
+Distillery Apartments|ap||||||14z|1mq|mo
+Ferienwohnung Am Apfelgarten|ap||||||17m|1i4|mo
+Ferienwohnungen Stift Benedikt|ap||||||156|1je|mo
+Hôtel (nom non renseigné)|h||||||141|1my|mo
+Landhaus Lüneburg|ap|||Lüneburger Straße 14a|21335||vo|1b5|mo
+Mertens|ap||||||1fa|zp|mo
+Rosenstock Apartments|ch|||Auf dem Meere 6|21335||15o|1kq|mo

@@ -1,0 +1,4 @@
+@de_borkheide|52.1|12.7|de|Borkheide
+Hotel Fliegerheim|h|3||Friedrich-Engels-Straße 9|14822||109|17d|o
+Chalet (nom non renseigné)|ch|||Paradiesweg 3|14822||119|17w|mo
+Maison d'hôtes (nom non renseigné)|mh||||||11b|180|mo

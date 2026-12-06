@@ -1,0 +1,12 @@
+@de_hovelhof|51.7|8.5|de|Hövelhof
+Gasthaus Spieker|h||13|Detmolder Straße 86|33161||15o|yi|o
+Engelns-Inn|mh|||Grüner Weg 20|33161||y7|136|o
+Gasthof Kersting|mh|||Sennestraße 95|33161||z4|1cz|o
+Gästehaus Wildwechsel|mh|||Fichtenweg 1|33161||zc|125|o
+Haus Marienmünster|mh||||||1c6|yu|o
+Hotel Garni Zum Grünen Baum|h|||Gütersloher Straße 71|33161||zb|13x|o
+Hotel Gasthof Brink|h|||Allee 38|33161||xd|17p|o
+Hotel Hegemann Garni|h|||Schmiedeteich 3|33161||yb|19j|o
+Hotel-Restaurant Piärdestall|h|||Gütersloher Straße 245|33161||150|ss|o
+Landhaus-Pension Göke|mh|||Am Haustenbach 123|33161||vh|1ka|o
+Victoria|h|||Bahnhofstraße 35|33161||ye|18r|o

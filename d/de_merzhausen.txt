@@ -1,0 +1,6 @@
+@de_merzhausen|47.8|7.7|de|Merzhausen
+Libertas elements pure|h||132|Freiburger Tor 1|79249||1br|zk|o
+Bikehotel Freiburg|h|||Friedhofweg 7|79249||1a0|z6|o
+Frohe Einkehr|h|||Alte Straße 23|79249||1b8|107|o
+Grüner Baum|h|||Hexentalstraße 35|79249||1af|zt|o
+Gästehaus Schönbergblick|ap||||||16i|zl|mo

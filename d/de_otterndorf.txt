@@ -1,0 +1,43 @@
+@de_otterndorf|53.7|8.7|de|Otterndorf
+Altstadthotel Eibsen|h|||Marktstraße 33|21762||tw|1ks|o
+Appart Achat|mh|||Hinrich-Wilhelm-Kopf-Straße 17|21762||tc|1mk|o
+Baumhaushotel Otterndorf|h|||Westerwischer Weg 1|21762||xy|1a5|o
+DJH Jugendherberge Otterndorf|ah|||Schleusenstraße 147|21762||xn|1i1|o
+Das Möwennest|mh|||Hinrich-Wilhelm-Kopf-Straße 11|21762||ti|1me|o
+Haduloha|h|||Marktstraße 24|21762||tv|1kh|o
+Haus Helgoland|mh|||Scholienstraße 14|21762||t9|1l7|o
+Hotel Am Medemufer|h|||Goethestraße 15|21762||un|1ii|o
+Hotel zur Post|h|||Cuxhavener Straße 32a|21762||tp|1h2|o
+Küstenherz Strandhotel|h|||Norderteiler Weg 4|21762||xr|1ek|o
+Ursula Kühn|mh|||Scholienstraße 47|21762||s3|1l8|o
+Zur Linde|mh|||Müggendorfer Straße 88|21762||yl|15w|o
+19|ch|||Neu-Seeland 14|21762||xc|1cf|mo
+Astarte|ch|||An der Wasserlöse 2|21762||ys|1cf|mo
+Ausmina|ch|||Am Wehl 4|21762||yu|1cl|mo
+Chalet (nom non renseigné)|ch|||Am Südsee 1|21762||ye|1cu|mo
+Chalet (nom non renseigné)|ch|||Am Südsee 21|21762||y4|1db|mo
+Chalet (nom non renseigné)|ch|||Am Fleet 6|21762||yl|1c5|mo
+Chalet (nom non renseigné)|ch|||Wetternweg 14|21762||yy|1bn|mo
+Chalet (nom non renseigné)|ch|||Neu-Seeland 48|21762||xs|1bh|mo
+Chalet (nom non renseigné)|ch|||Neu-Seeland 18|21762||xd|1ca|mo
+Die Seekiste|ch|||Am Wehl 23|21762||yb|1c3|mo
+Ferienhaus Albatros|ch|||Neu-Seeland 57|21762||xw|1b9|mo
+Ferienhaus Brausewind|ch|||Am Priel 18|21762||y1|1fj|mo
+Ferienhaus Bucken|ch|||Neu-Seeland 1|21762||xc|1ct|mo
+Ferienhaus Meeresbrise|ch|||Am Wehl 25|21762||y9|1c1|mo
+Ferienhaus Nanuk|ch|||Neu-Seeland 2|21762||xa|1cr|mo
+Ferienhaus Nordstern|ch|||Am Wehl 6|21762||yt|1ci|mo
+Ferienhaus Pepe|ch|||Am Wehl 12|21762||yk|1cd|mo
+Ferienhaus am Elbdeich|ch||||||y7|1i7|mo
+Ferienhaus am Schlossgraben|ch|||Am Schloßgraben 12|21762||ua|1jf|mo
+Ferienwohnung Huse|ap|||Große Ortstraße 64|21762||uv|1hr|mo
+Ferienwohnung Medemland|ap|||Medemland 11|21762||vx|1gp|mo
+Haus Gaus|ch|||Neu-Seeland 11|21762||xf|1cl|mo
+Haus Wattschnecke|ch|||Am Wehl 14|21762||yh|1cb|mo
+Küstenstern|ch|||Am Wehl 17|21762||ye|1cb|mo
+Nordwind|ch|||Am Wehl 2|21762||yu|1cn|mo
+Saltkrokan|ch|||Neu-Seeland 22|21762||xi|1cd|mo
+Sternschnuppe|ch|||Neu-Seeland 38|21762||xq|1br|mo
+Villa-Ludwig|ap|||Poststraße 6|21762||ty|1hc|mo
+Wellness Oase|ch|||Neu-Seeland 50|21762||xt|1bh|mo
+Wellnesshaus Stella Maris|ch|||Neu-Seeland 10|21762||xe|1co|mo

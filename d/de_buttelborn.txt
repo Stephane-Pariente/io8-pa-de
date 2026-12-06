@@ -1,0 +1,7 @@
+@de_buttelborn|49.7|8.4|de|Büttelborn
+Gästehaus Jockel|mh||20|Im Kirchgarten 9|64572||1kk|uv|o
+Büttelborner Hof|h|||Mainzer Straße 116|64572||1lg|sk|o
+Haus Senßfelder|mh|||Schulstraße 26|64572||1ju|uz|o
+Hotel Monika|h|||Im Mehlsee 1-5|64572||1kh|y4|o
+Hotel TRAUMFABRIK|h|||Robert-Bosch-Straße 12|64572||1ip|yf|o
+Pension Grüner Weg|mh|||Platanenstraße 37|64572||1jn|v0|o

@@ -1,0 +1,5 @@
+@de_rheinbrohl|50.3|7.2|de|Rheinbrohl
+Hotel Zum Römer|h|||Hauptstraße 55|56598||1il|10b|o
+Margaretes Gästehaus|mh||||||1ht|107|o
+Pension Jägerhof|mh|||Arienheller Straße 10|56598||1jn|zq|o
+Lampenthaler Hof|ap||||||1lh|13q|mo

@@ -1,0 +1,6 @@
+@de_preetz|54.1|10.1|de|Preetz
+Bed&Breakfast Preetz|mh|||Lange Brückstraße 1|24211||11k|1eq|o
+Maries Garten - Bed & Breakfast|h||||||12m|1g6|o
+Preetzer Cafè-Stuben|h|||Lange Brückstraße 22|24211||11l|1ez|o
+Ferienwohnungen|ap|||Baasberg 1|24211||zm|1ei|mo
+Haus am See|ch|||Brunnenweg 10|24211||zq|1eu|mo

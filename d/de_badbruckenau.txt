@@ -1,0 +1,14 @@
+@de_badbruckenau|50.1|9.6|de|Bad Brückenau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Badhotel|h|||Amand-von-Buseck-Straße 10|97769||1k8|157|o
+Berggasthof - Zum Dreistelzhof|h||||||1dz|1dk|o
+Bungalow-Dorf|ah||||||1ry|19k|o
+Gasthaus Breitenbach|h|||Eduard-Gerhard-Straße 5|97769||1p6|1p6|o
+Hotel Jägerhof|h|||Wernarzer Straße 7a|||1jd|14n|o
+Hotel Ursula|h||||||1l6|1fd|o
+Hotel Zur Krone|h|||Marktplatz 5|97769||1mg|1h9|o
+Hotel Zur Mühle|h|||Ernst-Putz-Straße 17|97769||1lp|1en|o
+Hotel am Park|h|3||Wernarzer Str. 5|97769|||||1
+St. Georg|h|||Fügleinstraße 4|97769||1kj|13s|o
+Dorint Resort & Spa Bad Brückenau|x|||Heinrich-von-Bibra-Straße 13|97769||1kn|15h|m|1
+Ferienwohnung Rhön und Ruhe|ap|||Schützenhausweg 8|97769||||m|1

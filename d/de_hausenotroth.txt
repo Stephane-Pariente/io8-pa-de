@@ -1,0 +1,3 @@
+@de_hausenotroth|0|0|de|Hausen OT Roth
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Rhön Park Aktiv Resort|x|||Rother Kuppe 2|97647||||m|1

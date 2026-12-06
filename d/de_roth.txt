@@ -1,0 +1,16 @@
+@de_roth|49.1|10.9|de|Roth
+Dormero|h||68|Sieh-Dich-Für-Weg 2|91154||157|1h5|o
+Ferienwohnung Kebbel|mh||2|Brunnauer Weg 44|91154||xa|1xi|o
+Eichelburger Hof|h|||Eichelburger Hauptstraße 2|91154||12a|251|o
+Hotel Krone|h|||Bahnhofstraße 6|91154||155|1gp|o
+Hotel Seerose|h|||Obere Glasschleife 1|91154||186|1jq|o
+Hotel-Restaurant Jägerhof|h|||Äußere Nürnberger Straße 40|91154||1a7|1dw|o
+Landhotel-Gasthof-Böhm|h|||Schwabacher Straße 1|91154||12m|16k|o
+Leone|h||||||15j|1gv|o
+Zur goldenen Krone|h|||Bahnhofstraße 6|91154||157|1gl|o
+Chalet (nom non renseigné)|ch|3||Eichelburger Hauptstraße 6|91154||12c|24n|mo
+Ferienhof Lehner|ch|3||Eichelburger Hauptstraße 3|||129|24h|mo
+Ferienwohnung Miederer|ap||||||wf|1vq|mo
+Ferienwohnung Palmié|ap|||Am Spatzenbuck 20|91154||131|1kj|mo
+Ferienwohnungen Danner|ap||||||15z|1hj|mo
+Gästehaus Baumann|ch|||Mittelheubühl 2|91154||121|27d|mo

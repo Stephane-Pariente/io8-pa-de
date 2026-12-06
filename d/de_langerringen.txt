@@ -1,0 +1,4 @@
+@de_langerringen|48.0|10.6|de|Langerringen
+Gasthof zum Bären|mh|||Singoldstraße 1|86853||t8|1bs|o
+Hotel Untere Mühle|h|||Untere Mühle 1|86853||uo|1ca|o
+Unterer Wirt|mh|||Singoldstraße 11|86853||tn|1br|o

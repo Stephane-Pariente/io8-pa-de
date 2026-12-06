@@ -1,0 +1,21 @@
+@de_wackersdorf|47.5|9.7|de|Wackersdorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus & Metzgerei Besenhardt|pe|||Franz-Schubert-Straße 10|92442|||||1
+Gasthof Hotel Glück Auf|h|||Hauptstraße 23|92442|||||1
+Hotel-Gasthof Rathausstuben|h|||Marktplatz 4|92442||dz2|j3g||1
+Manfreds Bikermühle|mh||||||11n|uo|o
+Campingpark Murner See|cp|||Sonnenriederstrasse 1|92442||||m|1
+Ferienhaus Sofie|ap|||Bodenwöhrer Straße 28|92442||||m|1
+Ferienhaus Windl|ap|||Brückelsee 57|92442||||m|1
+Ferienwohnung Loretta|ap||||||15u|zk|mo
+Ferienwohnung Melanie|ap|||Hauptstraße 32|92442||||m|1
+Ferienwohnung Seenglück|ap|||Fronberger Straße 8|92442||||m|1
+Ferienwohnung Seenlandwinkel|ap|||Paul-Hindemith-Straße 13|92442||||m|1
+Ferienwohnung Steinbauer|ap|||Irlacher Dorfstraße 24|92442||zv|11y|m|1
+Ferienwohnungen Haus Sonnenblick|ap|||Steinberger Straße 16|92442||||m|1
+Gästehaus Reiger|ap|||Johann-Sebastian-Bach-Straße 19|92442||||m|1
+Haus Seenplatte|ap|||Steinberger Straße 14|92442||||m|1
+Mobilheim ST10 am Murner See|ap|||Sonnenrieder Straße 5|92442||||m|1
+Reiger Ferienwohnungen|ap|||Am Brückelsee 28 + 30|92442||||m|1
+Schneiders Bauernhof|ap||||||11v|15u|mo
+Trautmannhof|ap||||||10r|w5|mo

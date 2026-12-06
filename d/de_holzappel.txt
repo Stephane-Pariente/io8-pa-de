@@ -1,0 +1,4 @@
+@de_holzappel|50.2|7.7|de|Holzappel
+Jugendbegegnungsstätte Karlsheim|ah||||||1b5|1ct|o
+Pension Bruchhäuser Mühle|mh|||Gelbachtal|56379||14w|19q|o
+Ferienwohnungen Deuser|ap|||Esteraustraße 40|56379||15v|1il|mo

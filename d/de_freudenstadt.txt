@@ -1,0 +1,47 @@
+@de_freudenstadt|48.3|8.1|de|Freudenstadt
+Waldhotel Luise|h||58||||1cw|2b7|o
+Black Forest Lodge|h|||Hauptstraße 6|72250||1ue|2mk|o
+Bären|h|3||Lange Straße 33|72250||19m|2f5|o
+Dormero Freudenstadt|h||||||1d8|2be|o
+Endresenhof|mh||||||1up|2ms|o
+FRITZ Lauterbad|h|||Am Zollernblick 1|72250||14s|2jj|o
+Grüner Wald|h||||||14f|2ls|o
+Gästehaus Brigitte|mh|||Dompfaffenweg 3|72250||1jp|2tg|o
+Gästehaus Inge|mh|||Hardtsteige 3|72250||148|2ld|o
+Gästehaus Lauterbad|mh||||||144|2kx|o
+Haus Tannwald|mh|||Eichelbachstraße 58|72250||1bv|1gt|o
+Haus von Ow|mh||||||16r|2il|o
+Hohenried im Rosengarten|h||||||16k|2hy|o
+Hotel Adler|h|3||Forststraße 15|72250||1a7|2ec|o
+Hotel Garni Gästehaus am Park|h||||||17u|2f4|o
+Hotel Krone|h|3||Marktplatz 29|72250||199|2ep|o
+Hotel Krone Igelsberg|h||||||1ug|2mf|o
+Hotel Langenwaldsee|h|||Straßburger Straße 99|72250||161|28v|o
+Hotel Palmenwald|h|||Lauterbadstraße 56|72250||17l|2fc|o
+Hotel Schwarzwald Freudenstadt|h|||Helene-Frey-Weg 2|72250||1c9|2co|o
+Hotel Warteck|h|||Stuttgarter Straße 14|72250||19o|2fc|o
+Hotel-Restaurant Kniebishöhe|h|||Alter Weg 42|72250||1c9|1ko|o
+Jugendherberge Freudenstadt|ah|||Eugen-Nägele-Straße 69|72250||1bc|2fy|o
+Jägerstüble|h||||||19j|2ey|o
+Landhaus Waldesruh|h||||||145|2l6|o
+Landhotel Karin|h||||||14g|2m3|o
+Luz Posthotel|h||||||19q|2f1|o
+Marktwirtschaft|h||||||19f|2e3|o
+Naturfreundehaus Kniebis|ah|||Naturfreundeweg 12|72250||1an|1jc|o
+Pension Mast|mh||||||1uz|2lz|o
+Schauinsland|mh||||||17f|2ey|o
+Schwarzwald-Gasthof-Pension "Zum Steinwald"|mh||||||z0|2bq|o
+Waldblick|h|||Eichelbachstraße 47|72250||1bc|1gt|o
+Waldesruh|h||||||146|2l4|o
+Wellnesshotel Lauterbad|h|||Amselweg 5|72250||13x|2kx|o
+Herrenhaus im Hofgut Bärenschlössle|ap||7|Christophstraße 29|72250||18o|2c9|mo
+Appartement touristique (nom non renseigné)|ap|||Reichenbacher Straße 40|72250||1gy|2ss|mo
+Bach+Bett|ap|||Straßburger Straße 87|72250||160|29n|mo
+Bergzauber Kniebis|ap|||Alte Paßstraße 45|72250||1br|1li|mo
+Ferien- und Reitbauernhof Danielshof|ch||||||1tx|2o0|mo
+Ferienwohnung Ruth Beilharz|ap||||||1uk|2mf|mo
+Haus Jägerloch|ap||||||1d1|242|mo
+Haus Schönblick|ap|||Am Buchschollen 33|72250||1cf|1nc|mo
+Landhaus Anja|ch|||Schöllkopfstraße 13|72250||14i|2kq|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rimbachweg 8|72250||19q|1js|mo
+Schwarzwald Stüble Kniebis|ap|||Baiersbronner Sträßle 65|72250||1c0|1p7|mo

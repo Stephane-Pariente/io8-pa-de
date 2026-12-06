@@ -1,0 +1,8 @@
+@de_ottweiler|49.2|7.0|de|Ottweiler
+Berghotel Wilhelmshöhe|h|||Bergstraße 21|66564||1jw|18t|o
+Hotel Goethe|h|||Goethestraße 9|66564||1ky|193|o
+Schafbrücker Mühle|h|||Schafbrücker Mühle 9|66564||1fv|1cq|o
+Wern's Mühle|h|||Brückenstraße 37|66564||1od|1ta|o
+Zur Linde|h|||Hauptstraße 60|66564||1ns|wj|o
+Maison d'hôtes (nom non renseigné)|mh||||||1ht|118|mo
+Modar Soos|ap||||||1lk|1bo|mo

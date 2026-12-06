@@ -1,0 +1,6 @@
+@de_neuhausadpegnitz|49.5|11.4|de|Neuhaus a.d.Pegnitz
+Gasthof Zur Linde|mh|||Krottenseer Hauptstraße 22|91284||10m|1bo|o
+Zur Linde|h|||28|91284||y9|16j|o
+Ferienwohnung Hutzi|ap|||33|91284||xy|163|mo
+Ferienwohnung Koch|ap|||Krottenseer Winkl 30|91284||10a|1dw|mo
+Mara|ap|||Rothenbruck 36|91284||wb|13j|mo

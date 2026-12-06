@@ -1,0 +1,5 @@
+@de_seukendorf|49.3|10.7|de|Seukendorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Alter Hof|h|||Langenzenner Straße 6|90556||1fy|1dn|o
+Landhotel Alter Hof|h|||Langenzenner Straße 6|90556|||||1
+Rotes Ross|mh|||Fürther Straße 4|90556||1fm|1dt|o

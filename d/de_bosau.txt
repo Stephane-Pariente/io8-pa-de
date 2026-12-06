@@ -1,0 +1,9 @@
+@de_bosau|53.9|10.3|de|Bosau
+Haus am Fasanenhang|mh|||Hasenheide 17|23715||1k0|10x|o
+Hof am Wege|mh||||||1hi|1w6|o
+Seefrieden|mh||||||1lb|za|o
+Strauers Hotel|h|||Gerold Damm 2|23715||1le|103|o
+Zum Frohsinn|h|||Bischof-Vicelin-Damm 16-18|23715||1l8|z3|o
+Ferienhof Rüschbrook|ap|||Wilhelm-Wisser-Straße 2|23715||1kv|27a|mo
+Haus Schwanensee|ap|||Plöner Straße 19|||1lv|10o|mo
+Hof am See|ap|||Helmoldplatz 5|||1l9|ys|mo

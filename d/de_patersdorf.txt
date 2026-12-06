@@ -1,0 +1,9 @@
+@de_patersdorf|48.8|12.8|de|Patersdorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Berggasthof Schön|pe|||Schön 1|94265|||||1
+Berggasthof Zottling|pe|||Zottling 1|95265|||||1
+Bergpension Hacker|pe|||Perlesried 5|94265|||||1
+Ferienbauernhof Familie Hacker|pe|||Perlesried 1|94265|||||1
+Maison d'hôtes (nom non renseigné)|mh|4|5|5|94265||1jg|15u|mo
+Ferienhaus Arberblick|ap|||Mooshof 3|94265||||m|1
+Waldlerhof|ap|||Tradweging 12|94265||1on|166|m|1

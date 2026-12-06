@@ -1,0 +1,4 @@
+@de_westhausen|48.7|10.0|de|Westhausen
+Hotel Adler|h|||Aalener Straße 16|73463||1f2|1f3|o
+Pension Häfele|mh|||Sankt-Georg-Straße 44|73463||1c3|1gq|o
+Pension Oppold|mh|||Dalkinger Straße 49|73463||1ge|1fy|o

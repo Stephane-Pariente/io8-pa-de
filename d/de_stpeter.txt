@@ -1,0 +1,17 @@
+@de_stpeter|47.9|7.9|de|St. Peter
+Haus Maria Lindenberg|mh||59|Lindenbergstraße 25|79271||s0|uz|o
+Berggasthaus Kandelhof|h|||Kandelhof 1|79271||19f|wu|o
+Gasthaus Engel|mh|||18|79271||125|11n|o
+Jägerhaus|h|3||Mühlegraben 18|79271||x7|12j|o
+Kandelblick|mh|||Seelgutweg 5|||w0|121|o
+Pension Cafe Schuler|mh|||14|79271||125|10w|o
+Appartement touristique (nom non renseigné)|ap||||||vs|11d|mo
+Bodenhursthütten|ch||||||11u|151|mo
+Dr. Back Hütte|ch||||||10u|1fl|mo
+Gschwanderdobelhütte|ch|||Hochwald 235|79271||10s|1fc|mo
+Haus Kirsten|ap|||Wolfweg 1a|79271||x5|10y|mo
+Kapfenmathishof|ap||||||yn|1ek|mo
+Rotes Häusle|ch|||Eichwaldstraße 2|79271||v8|14q|mo
+Schönbachhof|ap|||Oberibental 2|79271||xq|18q|mo
+Thaddäushof|ap|||Zähringerstraße 32|79271||x2|14a|mo
+Willmendobelhütte|ch||||||11t|150|mo

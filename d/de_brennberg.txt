@@ -1,0 +1,8 @@
+@de_brennberg|48.9|12.2|de|Brennberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus Doblinger|mh|||Bruckbach 29|93179||1dc|19k|o
+Ferienhof Laumer *****|ap|||Buchberg 2|93179||||m|1
+Ferienwohnung Schwinger|ap|||Frankenberg 13|93179||||m|1
+Laumerhof|ch|||Buchberg 2|93179||17e|1hy|mo
+Laumertal-Luxus Chalets|ap|||Buchberg 2|93179||||m|1
+Tiny Haus Höllbachtal|ap|||Höllbachstraße 12|93179||||m|1

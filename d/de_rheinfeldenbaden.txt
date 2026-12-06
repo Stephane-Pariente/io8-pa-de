@@ -1,0 +1,9 @@
+@de_rheinfeldenbaden|47.4|7.6|de|Rheinfelden (Baden)
+Landgasthaus Hotel Maien|h||21|Maienplatz 2|79618||1jh|17e|o
+Astra Hotel|h||||||183|1f3|o
+Boutique Hotel BELLEVUE|h|||Kapuzinerstraße 2|79618||184|1fp|o
+Danner|h|||Alte Landstraße 1|79618||182|1g9|o
+Die Sonne Nollingen|h|||Beuggener Straße 24|79618||1c7|1be|o
+Garni Oberrhein GmbH|h||||||181|1ew|o
+Hotel-Pension-Jasmin|mh||||||1g9|1jr|o
+Schlosshotel Beuggen|h|3||Schloß Beuggen 1|79618||1ec|1n9|o

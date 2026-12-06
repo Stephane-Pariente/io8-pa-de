@@ -1,0 +1,11 @@
+@de_vollerwiek|54.1|8.6|de|Vollerwiek
+Deichsonne|ch|||Westerdeich 21|25836||1gn|1bh|mo
+Deichstern|ch|||Westerdeich 21a|25836||1gp|1bd|mo
+Ferienappartment Seaside|ap||||||1gj|1hd|mo
+Ferienhaus Coast|ch|||Westerdeich 27|25836||1gy|1be|mo
+Ferienhof Landfrieden|ch|||Langer Weg|25836||1gn|1jh|mo
+Ferienwohnungen Rickerts|ap|||Mühlendeich 17|25836||1gj|1h5|mo
+Nordic Lodges|ap|||Mühlendeich 22|||1he|1ha|mo
+Schwalbenhof Dircks|ap|||Langer Weg 5|25836||1gw|1ju|mo
+Wasserkante|ch|||Westerdeich 26|25836||1gt|1bl|mo
+Westerdeich 22|ch|||Westerdeich 22|25836||1gu|1br|mo

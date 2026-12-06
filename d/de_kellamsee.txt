@@ -1,0 +1,18 @@
+@de_kellamsee|49.5|6.6|de|Kell am See
+Haus Wildgarten|mh||4||||12b|1h3|o
+Hotel Restaurant Fronhof|h||||||13x|1n8|o
+Hotel Typisch|h|||Hochwaldstraße 1|54427||11f|1r2|o
+Hotel zur Post|h|3||Hochwaldstraße 2|54427||11k|1r6|o
+Pension Maßem|mh||||||11c|1fj|o
+Pension Simon-Mühle|mh||||||us|1ie|o
+See Hotel|h|||Seeuferweg 1|||13n|1kn|o
+Chalet (nom non renseigné)|ch|||Feriendorf Hochwald 301|54427||15c|1me|mo
+Chalet (nom non renseigné)|ch|||Feriendorf Hochwald 114|54427||157|1lu|mo
+Chalet (nom non renseigné)|ch|||Feriendorf Hochwald 174|54427||14h|1mb|mo
+Chalet (nom non renseigné)|ch||||||14u|1mk|mo
+Chalet (nom non renseigné)|ch|||Feriendorf Hochwald 148|54427||14u|1l3|mo
+Chalet (nom non renseigné)|ch|||Feriendorf Hochwald 105|54427||14z|1n5|mo
+Chalet (nom non renseigné)|ch|||Feriendorf Hochwald 206|54427||143|1lk|mo
+Chalet (nom non renseigné)|ch|||Feriendorf Hochwald 5|54427||14i|1lo|mo
+Ferienwohnung Auf'm Hüttenberg|ap||||||119|1ei|mo
+Ferienwohnung Gubernator|ap||||||116|1f3|mo

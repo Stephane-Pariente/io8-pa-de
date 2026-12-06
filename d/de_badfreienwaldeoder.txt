@@ -1,0 +1,17 @@
+@de_badfreienwaldeoder|52.6|13.8|de|Bad Freienwalde (Oder)
+Großes Gästehaus|ah||27|Malche 1|16259||1h1|1h4|o
+Kleines Gästehaus|ah||12|Malche 1|16259||1h4|1hp|o
+Berghof|mh||||||24z|2no|o
+Café und Pension Lender|h|||Königstraße 49|16259||1fx|1s2|o
+Fröhlichs Zimmer|mh|||Friedenstraße 6|16259||1f7|1ui|o
+Gartenbau Müller|mh||||||1u1|2gh|o
+Haus der Naturpflege e.V.|mh|||Dr.-Max-Kienitz-Weg 2|16259||1eb|1pm|o
+Hostel am Mühlenfließ|ah|||Wasserstraße 18|16259||1fr|1td|o
+Oderblick|mh||||||1tq|2hd|o
+Pension Rindfleisch|mh|||Hohensaatener Mühlenstraße 14|16259||24n|2no|o
+Pension am Kurbad|h|||Gesundbrunnenstraße 23|16259||1d8|1rv|o
+Zur Fährbuhne|h|||Fährweg 17|16259||1wi|2hl|o
+Deichhaus Oderbruch|ap|||Neuglietzener Straße 40|16259||1tn|2h7|mo
+Ferienwohnung Gut Sonnenburg|ap|||Sonnenburg 6|16259||13e|1v2|mo
+Villa Katharina|ch|||Goethestraße 17|16259||1dr|1sl|mo
+Waldhöhe|ch|||Sonnenburger Straße 3b|16259||1ce|1t1|mo

@@ -1,0 +1,19 @@
+@de_munstertal|47.7|7.6|de|Münstertal
+Berghaus Freiburg|h|||Stohren 23|79244||1km|272|o
+Dekan-Strohmeyer Haus|ah|||Rammersbach 2|79244||wp|1ct|o
+Gasthaus Pension Bierhäusle|mh||||||15q|1gi|o
+Gasthaus Sonne|h|||Krumlinden 44|||1d0|1ql|o
+Gießhübel|mh|||17|79244||1jm|22j|o
+Landgasthaus zur Linde|h|||Krumlinden 13|79244||1bc|1ma|o
+Landhaus Langeck|h||||79244||13d|1in|o
+Pension Vogelsang|mh||||||1cb|1nn|o
+Romantik Hotel Spielweg|h|||Spielweg 61|79244||1dc|1ty|o
+Schullandheim Luginsland|ah|||Stohren 22|79244||1jz|26k|o
+Spielweg|h|||Spielweg 61|79244||1db|1ty|o
+Breitnauhof Schneider|ap|||Breitnau 5|79244||168|1wc|mo
+Gipfhof|ap|||Gipf 2a|||1em|1q8|mo
+Haus Sägenbach FeWo|ap|||11a|79244||1j3|23z|mo
+Maison d'hôtes (nom non renseigné)|mh|||Köpfleweg 3|||168|1ew|mo
+Naturfreundehaus Heidsteinhütte|ch|||Breitnau 3|79244||14z|1w2|mo
+Rotenhof|ch|||12|79244||1ja|237|mo
+Zum Krummholz|ch|||13|79244||1j4|22s|mo

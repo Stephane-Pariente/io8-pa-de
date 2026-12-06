@@ -1,0 +1,5 @@
+@de_pasewalk|53.3|13.8|de|Pasewalk
+Villa Knobelsdorff|h|3|18|Ringstraße 121|17309||1kh|1hs|o
+Hotel am Park|h||15|Prenzlauer Straße 20|17309||1ji|1f8|o
+"Herberge auf Rädern" beim "Lokschuppen Pomerania e.V."|mh|||Speicherstraße 14|17309||1or|1hb|o
+Ferienwohnung Pasewalk|ap||||||1iq|154|mo

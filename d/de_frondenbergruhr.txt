@@ -1,0 +1,6 @@
+@de_frondenbergruhr|51.3|7.6|de|Fröndenberg/Ruhr
+Landgasthof "Hölzer"|h||16|Auf dem Krittenschlag 23|58730||1gl|1en|o
+Das Neue Hotel am Park|h|||Ruhrstraße 16|58730||1bc|1ax|o
+Golfhotel Gut Neuenhof|h|||Eulenstraße 58|58730||1gd|179|o
+Haus Ruhrbrücke|h|||Ruhrstraße 20|58730||1b5|1ao|o
+Ferienhaus Baumgart|ch|||Mutterkamp 9|58730||1js|12o|mo

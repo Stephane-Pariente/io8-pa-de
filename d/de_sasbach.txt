@@ -1,0 +1,12 @@
+@de_sasbach|48.0|7.5|de|Sasbach
+Zur großen Tanne|mh||10|1|77815||4uq|5gj|o
+Erlenbad Suites|mh|||Erlenbadstraße 75a|77880||4xj|4qf|o
+Gasthaus Rössel|mh|||Hauptstraße 6|77880||4xn|4kf|o
+Hotel Villa Erlenbad|h|||Erlenbadstraße 73|77880||4x8|4qe|o
+Landgasthof Löwen|h|||Sasbachwaldener Straße 23|77880||4vl|4nx|o
+Lindenhaus|mh|||Lindenhaus 2|||50i|4og|o
+Wohlfühlhotel zur Grässelmühle|h|||Sasbachwaldener Straße 64|77880||4ti|4nv|o
+Skihütte am Ochsenstall|ch||4||||4ra|5hl|mo
+Sasbacher Skihütte|ch||3||||4q7|5ig|mo
+Maison d'hôtes (nom non renseigné)|mh||||77880||4v2|4po|mo
+Winzerhof Brand|ap|||Burkheimer Weg 1|79361||xk|10j|mo

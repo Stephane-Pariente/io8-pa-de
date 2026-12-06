@@ -1,0 +1,3 @@
+@de_bakum|52.6|8.0|de|Bakum
+Gasthof Hönemann|mh|||Grüner Weg 13|49456||16e|155|o
+Mäuseturm|h|||Zur Alten Schule 1|49456||y6|1dp|o

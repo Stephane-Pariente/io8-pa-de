@@ -1,0 +1,9 @@
+@de_pfreimd|49.3|12.0|de|Pfreimd
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+ANNA Gästehaus Zimmer|mh|||Leuchtenberger Straße 9|92536||1hx|1ed|o
+Gasthof Weißes Rössl|h|||Leuchtenberger Straße 7|92536||1hx|1ec|o
+Hotel-Gasthof Wilder Mann|h|||Marktplatz 2|92536|||||1
+Wilder Mann - Hotel und Gasthof|h|3||Marktplatz 2|92536||1hy|1e7|o
+Ferienwohnung Hagn|ap|||Fuchsendorf 7|92536||||m|1
+Ferienwohnung Herdegen Hof|ap|||Fuchsendorf 15|92536||||m|1
+Peter-Anderl-Hof|ap|||Oberpfreimd 8|92536||||m|1

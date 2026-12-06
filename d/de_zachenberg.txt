@@ -1,0 +1,10 @@
+@de_zachenberg|48.8|12.8|de|Zachenberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Cafe-Pension|mh||||||16q|1aj|o
+Hotel Landgasthof Hacker|h|||Bahnhofstraße 7|94239||17w|1eo||1
+Hotel Weber|h|||Pometsauer Weg 1|94239|||||1
+Baumgartner|ap||||||165|19o|mo
+Ferienhaus + Ferienwohnungen Kronner|ap|||Kapellenweg 5|94239||||m|1
+Ferienhaus Hoamat|ap|||Pometsauer Weg 1|94239||||m|1
+Ferienwohnung Dachs|ap|||Habischrieder Str. 16|94239||||m|1
+Ferienwohnungen und Ferienhaus Kronner|ap|||Kapellenweg 5|94239||||m|1

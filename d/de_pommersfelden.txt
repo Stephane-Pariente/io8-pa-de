@@ -1,0 +1,4 @@
+@de_pommersfelden|49.6|10.7|de|Pommersfelden
+Bei Francesco|h|||Schönbornstraße 2|96178||193|x0|o
+Gasthof "Grüner Baum"|h|||Hauptstraße 18|96178||1ad|x6|o
+Gasthof Volland|mh|||63|96178||16u|vi|o

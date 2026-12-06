@@ -1,0 +1,6 @@
+@de_merching|48.1|10.8|de|Merching
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Schlosserwirt Hotel&Boarding House|h|3|35||||19v|1fu|o
+Dominikus Hof|h|||Kapellenweg 1|86504||11j|1nk|o
+Landgasthof Aumiller|pe|||Kirchfeldstraße 13|86504||13m|1gm||1
+Landhotel Gasthof Huber|h|||Münchner Straße 9|86504||11n|1od|o

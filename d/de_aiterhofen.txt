@@ -1,0 +1,6 @@
+@de_aiterhofen|48.7|12.5|de|Aiterhofen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gästehaus Karpfinger|pe|||Untere Dorfstraße 21|94330|||||1
+Landgasthof - Hotel Murrer|h||||||14e|xg|o
+Landgasthof Goldenes Rad|pe|||Passauer Straße 6|94330||14d|xl||1
+Sunny Hotel Straubing|h|||Hunderdorf 4|94330||1hc|18s|o

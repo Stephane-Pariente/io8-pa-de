@@ -1,0 +1,13 @@
+@de_badzwesten|50.9|9.0|de|Bad Zwesten
+Gästehaus Bachmann|mh||||||17w|1dy|o
+Hotel Kavaliershaus|h|||Schloßweg 4|34596||165|1c6|o
+Landhotel Kern|h|4|||||163|1d0|o
+Pension Hertelendy|mh||||||18f|1dz|o
+Pension Severin|mh||||||180|1df|o
+Pension Wiechert|mh||||||17v|1dt|o
+Seminarhotel Haus Ebersberg|h|||Ebersbergstraße 27|34596||1f4|1dn|o
+Zum Eichhörnchen|mh||||||16h|1cx|o
+Am Park|ap|||Vor dem Tore 7|34596||176|1cb|mo
+Appartement touristique (nom non renseigné)|ap||||||11r|1h4|mo
+Ferienwohnung Berthold|ap||||||18i|1dw|mo
+Zur alten Schule|ap|||Schulstraße 16|34596||167|1e1|mo

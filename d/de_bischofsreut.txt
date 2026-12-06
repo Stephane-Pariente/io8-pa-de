@@ -1,0 +1,3 @@
+@de_bischofsreut|0|0|de|Bischofsreut
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Haidl-Madl - Ferienwohnen|ap|||Marchhäuser 2|94145||||m|1

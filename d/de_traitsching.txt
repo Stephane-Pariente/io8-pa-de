@@ -1,0 +1,5 @@
+@de_traitsching|49.0|12.5|de|Traitsching
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Landgasthof Kienberger|pe|||Krammerbergstraße 11|93455|||||1
+Zur Linde|mh|||Ferchenbachstraße 2|93455||t4|tf|o
+Feriendorf Sattelbogen|ap|||Heroldstraße 35|93455||||m|1

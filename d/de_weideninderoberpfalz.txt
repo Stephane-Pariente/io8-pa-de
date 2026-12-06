@@ -1,0 +1,18 @@
+@de_weideninderoberpfalz|49.5|12.0|de|Weiden in der Oberpfalz
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Amedia Weiden, Trademark Collection by Wyndham|h|||Brenner-Schäffer-Str. 27|92637|||||1
+Frieden Boutique Hotel|h|||Unterer Markt 26|92637|||||1
+Gasthof "Zum Alten Schuster"|pe|||Schustermooslohe 60|92637|||||1
+Hotel "Das Brunners"|h|||Oberer Markt 15|92637||1cl|197||1
+Hotel Stadtkrug|h|||Wolframstr. 5|92637||1cy|180||1
+Hotel Weile|h|||Bgm.-Prechtl-Str. 24|92637||1d4|19a||1
+Hotel zur Heimat|h|||Dr.-Seeling-Str. 21|92637||19l|16n||1
+Klassik Hotel am Tor|h|||Schlörplatz 1a|92637||1d3|1a1||1
+Weidner Stub'n|mh||||||1d1|17h|o
+Ferienhaus Brühler|ap|||Fasanenweg 14|92637||||m|1
+Ferienwohnung Eimer "OPA´S FeWo"|ap|||Brandweiher 33|92637||||m|1
+Ferienwohnung Hägler|ap|||Maierhof 4|92637||||m|1
+Ferienwohnung Kern|ap|||Johannisstraße 22|92637||||m|1
+Ferienwohnung Weindler|ap|||Königsberger Straße 35|92637||||m|1
+Lissys Romantik-Puppenhaus - Ferienhäuser am Geißnhof|ap|||Christian-Seltmann-Str. 6|92637||||m|1
+Reiterhof Market|ap|||Moosbürg 1|92637||||m|1

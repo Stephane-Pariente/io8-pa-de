@@ -1,0 +1,7 @@
+@de_gartzoder|53.0|14.2|de|Gartz (Oder)
+Ferienhof Salvey Mühle|mh|||Salveymühle 3|16307||1xu|18t|o
+Pension Liebold|mh|||Dorfstraße 33|16307||18r|14p|o
+Pension an der Stadtmauer|mh|||Pommernstraße 100|16307||1m0|1fj|o
+zum Mühlenteich|mh|||Kastanienallee 8|16307||1lm|1eq|o
+Appartement touristique (nom non renseigné)|ap||||||1lg|1gg|mo
+Ferienhof zur Tabakblüte|ap|||Dorfstraße 27a|16307||184|14n|mo

@@ -1,0 +1,3 @@
+@de_oberlahr|50.5|7.4|de|Oberlahr
+Hotelpark "Der Westerwald Treff"|h|||In der Huth 1|57641||x0|zt|o
+Seminarhaus Mensch und Natur|mh||||||13x|y3|o

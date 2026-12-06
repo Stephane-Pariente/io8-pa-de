@@ -1,0 +1,9 @@
+@de_dreigleichen|50.7|10.6|de|Drei Gleichen
+Hotel Wandersleben|h||21|Mühlberger Straße 12|99869||1hd|1x6|o
+Gästehaus Freudenthal|mh|||Freudenthal 1|99869||1es|1v8|o
+Hotel Taubennest|h|||Gut Ringhofen|99869||1bp|1ma|o
+Pension Mühlburgblick|mh|||Haarhäuser Straße 3|99869||1bb|1r5|o
+Pension Schützenhof|mh|||Burgstraße 5|99869||1ax|1rl|o
+Pilgerherberge|ah|||Schulplatz 8|99869||1q6|1td|o
+Quartier Goldener Löwe|mh|||Marktplatz 2|99869||1hd|1d5|o
+Birgit Dehler|ch||||||1jn|1xr|mo

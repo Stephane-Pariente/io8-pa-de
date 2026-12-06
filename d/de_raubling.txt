@@ -1,0 +1,5 @@
+@de_raubling|47.6|11.9|de|Raubling
+Gästehaus Kaiserblick|mh|||Friedrich-Ritter-Straße 1|83064||1ay|1lj|o
+Gästehaus Margarita|mh|||Kirchdorfer Straße 29a|83064||1an|1e4|o
+Pension Inntallhof|mh|||Kirchdorfer Straße 29|83064||1am|1e8|o
+Pension Kellerer|mh|||Tegernseer Straße 6|83064||19t|1dh|o

@@ -1,0 +1,3 @@
+@de_romrod|50.6|9.1|de|Romrod
+Hotel Schloss Romrod|h||||||vh|x5|o
+Ferienwohnung Petersen|ap||5|Mittelgasse 4a|36329||va|wd|mo

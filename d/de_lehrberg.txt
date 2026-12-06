@@ -1,0 +1,5 @@
+@de_lehrberg|49.2|10.3|de|Lehrberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Der Sulzbachhof - Pension|pe|||Obersulzbach 37|91611||1dl|102||1
+Hotel Löwe|h|||Marktplatz 16|91611||14a|1mc|o
+Ferienwohnung Rezatblick - Lehrberg|x|||Untere Hindenburgstr. 30|91611||||m|1

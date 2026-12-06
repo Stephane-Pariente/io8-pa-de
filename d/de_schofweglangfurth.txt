@@ -1,0 +1,8 @@
+@de_schofweglangfurth|47.5|10.4|de|Schöfweg / Langfurth
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Haus Weidach|mh||||||xs|tp|o
+FeWo Cottmann|ap||||||xr|u1|mo
+FeWo Ruhl|ap||||||xa|sx|mo
+FeWo Steiner|ap||||||xo|sz|mo
+Ferienhaus AlpenBlick|ap|||Feriendorf Sonnenwald 29|94572||ws|tk|m|1
+Ferienhaus am Brotjacklriegel|ap|||Feriendorf Sonnenwald|94572||||m|1

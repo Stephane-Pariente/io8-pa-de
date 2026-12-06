@@ -1,0 +1,14 @@
+@de_poseritz|54.1|13.1|de|Poseritz
+Gut Üselitz|mh|||Üselitz 2|18574||1af|1h0|o
+Lindenkrug|h||||||1jq|1d5|o
+Appartement touristique (nom non renseigné)|ap||||||1dr|1sw|mo
+Eibe|ch|4||Puddemin|18574||1ee|1tj|mo
+Feriendorf Puddemiener Wiek|ch||||||1ee|1tb|mo
+Gutshaus Mellnitz|ap|||Mellnitz 7|||1c1|1n4|mo
+Hasel|ch|4||Puddemin|18574||1ee|1tf|mo
+Holunder|ch|4|||||1eb|1t5|mo
+Landhaus Neparmitz|ch|||7-11|18574||1gd|1lw|mo
+Malve|ch|4||Puddemin|18574||1eh|1th|mo
+MeerFerien|ch|||Üselitzer Wiek 3|18574||1c3|1mk|mo
+Rügen-Traum|ch|||Mellnitz 9a|||1bt|1n7|mo
+Weißdorn|ch|4||Puddemin|18574||1ee|1t3|mo

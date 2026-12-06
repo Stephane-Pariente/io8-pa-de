@@ -1,0 +1,19 @@
+@de_olpe|50.9|7.7|de|Olpe
+Altes Olpe|h|||Bruchstraße 16|57462||z2|13u|o
+BiggeSeeFront MotelPlus|h|||Am Obersee 12|57462||11h|12d|o
+DJH Jugendherberge Biggesee|ah|||Zur Jugendherberge 1|57462||16i|137|o
+Diehlberg|h|||Am Diehlberg 2|57462||1ae|12w|o
+Gasthof Zum Biggesee|h|||Eichhagener Straße 4|57462||17b|11q|o
+Haus Biggeseeblick|mh|||Rosenweg 7|57462||1cd|13c|o
+Hetzels Hotelchen|h|||Agathastraße 6|57462||10e|14e|o
+Hotel Albus|h||||||14y|1fl|o
+Hotel Haus Sangermann|h||||||1d1|1xf|o
+Kochs Hotel - Im Roten|h|||Am Biggeufer 11|57462||z2|13m|o
+Kochs Hotel Nr.9|h|||Am Biggeufer 9|57462||z4|13l|o
+Landgasthof Kaufmann|h|||Georgiusweg 1|57462||y6|1n8|o
+Pension Baumhof|mh|||Apollmicke 1|57462||19d|234|o
+Pension Frey|h||||||1c0|138|o
+Pension Schnüttgen Biggesee|mh|||Stader Straße 11|57462||17m|13b|o
+Pension Stumpf|h||||||1cq|12z|o
+Püttmanns Dorfhotel|h||||||139|1ok|o
+Ommi Kese|ap|||Talbrücke Sondern 7|57462||1cy|170|mo

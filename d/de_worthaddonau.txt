@@ -1,0 +1,8 @@
+@de_worthaddonau|48.9|12.3|de|Wörth a. d. Donau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Geier|pe|||Josef-Feller-Straße 1|93086||s7|s3||1
+Gasthof Pflamminger|pe|||Dorfplatz 3|93086|||||1
+Bayerisches Gästehaus|x|||Osserstraße 5|93086||||m|1
+Ferienwohnung Schindler, am Fuße des Bayerischen Waldes|ap|||Zinzendorf 27|93086||||m|1
+Ferienwohnung Schneider|ap|||Osterbachstraße 13|93086||||m|1
+Gästehaus Fuchs|x|||Hungersdorfer Straße 2|93086||||m|1

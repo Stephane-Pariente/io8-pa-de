@@ -1,0 +1,15 @@
+@de_maroldsweisach|50.0|10.5|de|Maroldsweisach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Brauerei Hartleb|mh|||Herrenstraße 9|96126||1im|18n|o
+Gästehaus Seeblick|mh|||Don-Bosco-Allee 2|96126||1az|1ol|o
+Haupthaus|mh|||Hofheimer Straße 1|96126||1i3|vt|o
+Pension Margit|mh||||||1bx|1si|o
+Zum Altenstein|h||||||1c3|1t9|o
+Ferienwohnung Düsel|ap||2|Vorstadtstraße 22|96126||1i0|182|mo
+Alte Schmiede|ap||||||168|11z|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1d1|1u4|mo
+Biengraf-Scheune|ap|||Am Kirchberg 9|96126||1jj|1jc|mo
+Die Biengraf Scheune|x|||Am Kirchberg 9|96126||||m|1
+Ferienwohnung Maroldsweisach|x|||Finkenherdsiedlung 17|96126||1jf|17w|m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1it|194|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1bp|1sn|mo

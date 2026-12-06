@@ -1,0 +1,5 @@
+@de_neuhof|50.3|9.4|de|Neuhof
+Landhotel Imhof|h||18|Hauswurzer Straße 4|36119||15s|1dj|o
+Gasthof Deutsches Haus|mh|||Marktstraße 4|36119||16g|1og|o
+Gasthof Schmitt|mh|||Michaelstraße 2|36119||162|1pk|o
+Gasthof Schützenhof|mh||||||178|1nb|o

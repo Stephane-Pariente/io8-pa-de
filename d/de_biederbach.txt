@@ -1,0 +1,9 @@
+@de_biederbach|48.0|7.9|de|Biederbach
+Gasthaus Zum Pflug|mh|||Am Burgersberg 6|79215||1gi|14z|o
+Haus Leisenhof|ah||||||1te|ul|o
+Haus Waldhof|ah||||||1vh|tq|o
+Hirschen-Dorfmühle|mh|||Dorfstraße 19|79215||1hw|112|o
+Höhengasthaus zum Kreuz|h|||Höhenhäuser 2|79215||1re|tl|o
+Naturfreundehaus Auf dem Geisberg|ah||||||1t9|tu|o
+Zum Bäreneckle|mh||||||1ev|s0|o
+Ferienhaus Elisabeth Eble|ch||||||1ru|t3|mo

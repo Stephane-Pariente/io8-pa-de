@@ -1,0 +1,6 @@
+@de_limbach|49.3|9.0|de|Limbach
+Landhotel Engel|h|||Engelstraße 19|74838||170|1eb|o
+Limbacher Hof|h|||Baumgarten 3|74838||18h|1n4|o
+Limbacher Mühle|mh||||||17j|1qk|o
+Schullandheim|ah|||Pfaffengrüner Straße 7|08491||9tf|p72|o
+Appartement touristique (nom non renseigné)|ap||||||18m|1kg|mo

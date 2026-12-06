@@ -1,0 +1,5 @@
+@de_rotthalmunster|48.2|13.0|de|Rotthalmünster
+Dawin|h|||Marktplatz 28|94094||186|1k7|o
+Ferienhaus Gutshof Penning|mh||||||1m6|1hv|o
+Gutshof Penning|h|||An der Rottwiese 2|94094||1m5|1ho|o
+Ferienhof Rieger|ch||||||1bl|1ce|mo

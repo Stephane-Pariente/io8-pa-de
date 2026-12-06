@@ -1,0 +1,14 @@
+@de_schmittenimtaunus|50.1|8.3|de|Schmitten im Taunus
+Hotel Haus Burgfried|h|||Arnoldshainer Weg 4|61389||14r|10l|o
+Hotel Haus Reifenberg|h|3||Vorstadt 3-5|61389||14s|107|o
+Hotel Landgasthof Weilquelle Eins|h|||An der Weilquelle 1|61389||124|116|o
+Hotel Restaurant Café Sandplacken|h|||2|61389||149|1g3|o
+Hotel Restaurant Haus Freund|h|||Am Wiesensteg 2|61389||1ap|14m|o
+Jugendherberge Oberreifenberg|ah|||Limesstraße 14|61389||11q|13i|o
+Kurhaus Ochs|h||||||1az|148|o
+Martin-Niemöller-Haus|h||||||1ai|17z|o
+Naturfreundehaus Homburger Haus|ah|||Hegewiese 31|61389||14f|1c3|o
+Pension Feldwies|mh|||Feldwies 5|61389||1iw|1ai|o
+Schullandheim|ah|||Fuchstanzstraße 6|61389||135|14k|o
+Zum Feldbergblick|mh|||Panoramaweg 2|61389||1jj|1a1|o
+Naturfreundehaus Brombacher Hütte|ch|||Lärchenweg|61389||1g4|160|mo

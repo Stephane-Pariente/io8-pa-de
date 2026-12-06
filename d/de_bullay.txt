@@ -1,0 +1,12 @@
+@de_bullay|49.9|7.0|de|Bullay
+Gästehaus Moselinchen|mh||9||||16p|11s|o
+Weingut Lenz|mh||6||||197|14h|o
+Boutique Hotel Moselgarten|h|||Alte Poststraße 10|56859||16x|10j|o
+Gästehaus Spies|mh||||||17t|10v|o
+Mosella|h||||||17d|10n|o
+Ferienhaus Sozialwerk BVV|ch||5||||164|116|mo
+Feriendomizil am Lindenplatz|ap||||||178|10p|mo
+Ferienweingut Josef Niesen|ap||||||17b|10i|mo
+Ferienwohnung Gietzen|ap||||||167|12b|mo
+Weingut Franz-Josef Anker|ap||||||16t|113|mo
+Weingut Sturm-Pargen|ap||||||16r|112|mo

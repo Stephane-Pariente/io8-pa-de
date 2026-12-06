@@ -1,0 +1,9 @@
+@de_waldbronn|48.8|8.3|de|Waldbronn
+Boarding House Waldbronn|mh||||||10d|18e|o
+Hotel Engel|h|||Pforzheimer Straße 66|76337||xo|1dj|o
+Hotel Goldener Engel|h|||Busenbacher Straße 1|76337||yg|1cm|o
+La Cigogne|h|||Ettlinger Straße 97|76337||10t|1ac|o
+Schwitzer's Hotel am Park|h|4||Etzenroter Straße 4|||xk|1cm|o
+Sonne|h|||Ettlinger Straße 65|76337||10r|19o|o
+Weinhaus Steppe|h|||Neubrunnenschlag 18|76337||xe|1e0|o
+Zur Krone|h|3||Kronenstraße 12|76337||y6|1d4|o

@@ -1,0 +1,19 @@
+@de_metzingen|48.4|9.1|de|Metzingen
+Moxy Outletcity Metzingen|h||203|Reutlinger Straße 60|72555||11o|1do|o
+Schwanen|h|4|72||||11x|1fj|o
+Stausee-Hotel|h||22|Unterer Hof 3|72555||tj|1gp|o
+Achtender|h||7|Stuttgarter Straße 34|72555||12w|1e3|o
+Albhotel Fortuna|h|4||Hegwiesenstraße 20|||172|197|o
+Bohn|h|||Stuttgarter Straße 78|72555||13z|1cj|o
+Gästehaus Reusch|mh||||||zk|1lo|o
+Haus Senfkorn|ah|||Öschweg 10|72555||12g|1hv|o
+Hotel Garni Metzingen|h|3|||||141|1fp|o
+Hotel Rose|h|||Metzgerstraße 8|72555||12b|1f7|o
+Hotel U7|h|||Ulmer Straße 75|72555||11q|1g5|o
+The Outlet Hotel|h|||Wilhelmstraße 9|72555||12j|1en|o
+kitz boutique hotel|h||||||126|1fe|o
+Pfadfinderheim|ch||2||||zg|1fz|mo
+Pfadfinderhütte|ch||1||||zh|1g1|mo
+City Apartments|ap||||||128|1fc|mo
+Outlet Apartments Metzingen|ap||||||10y|1fp|mo
+limehome|ap||||||12e|1em|mo

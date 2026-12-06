@@ -1,0 +1,5 @@
+@de_niestetal|51.2|9.4|de|Niestetal
+Landhotel Zum Niestetal|h||20|Niestetalstraße 16|34266||um|1cj|o
+Heiligenröder Pension|mh|||Kasseler Straße 69|34266||u0|1aa|o
+Hotel Althans|h|||Friedrich-Ebert-Straße 65|34266||tf|1a6|o
+Wartburghütte|mh|||Am Rüsteberg|34266||w6|1bb|o

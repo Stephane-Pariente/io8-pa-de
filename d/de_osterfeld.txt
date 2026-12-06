@@ -1,0 +1,3 @@
+@de_osterfeld|50.9|11.8|de|Osterfeld
+Atrium Hotel Amadeus|h|4||Pretzscher Straße 20|06721||1f4|11m|o
+Gasthof Pension Bauernstube|mh||||||1eg|z4|o

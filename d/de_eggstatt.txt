@@ -1,0 +1,7 @@
+@de_eggstatt|47.8|12.2|de|Eggstätt
+Hotel 17 Seen|h|||Priener Straße 42|83125||xw|1e2|o
+Landgasthof zum Sägwirt|h|||5|83125||14e|163|o
+Widemann - Unterwirt|mh|||Kirchplatz 8|83125||zc|1e7|o
+Hôtel (nom non renseigné)|h||||||1a6|11s|mo
+Wastleicherhof|ap|||Oberulsham 2|83125||13g|17l|mo
+Wolfeicherhof|ap|||3|83125||13o|17j|mo

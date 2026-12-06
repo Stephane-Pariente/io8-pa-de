@@ -1,0 +1,4 @@
+@de_dunningen|48.0|8.3|de|Dunningen
+Braustube Wehle|h|||Hauptstraße 1|78655||1mx|1lc|o
+Gasthaus Rose|mh||||||1w3|1gx|o
+Chalet (nom non renseigné)|ch||||||1id|1bu|mo

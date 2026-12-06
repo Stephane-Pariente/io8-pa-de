@@ -1,0 +1,7 @@
+@de_badmunderamdeister|52.0|9.3|de|Bad Münder am Deister
+Berggasthaus Ziegenbuche|h|||An der Ziegenbuche 6|31848||1mn|1el|o
+Hotel Café Meynen|h|||Bahnhofstraße 10|31848||1ic|19t|o
+Hotel Kastanienhof|h||||||1hn|16y|o
+Hotel goldenes M|h|||Lange Straße 70A|31848||1i3|1bm|o
+HAUSvier Seminarhaus|ch|||Auf der Dahne 20|31848||1lc|1d8|mo
+Haus Süntelbuche|ch|||Süntelstraße 47|31848||1gs|13d|mo

@@ -1,0 +1,13 @@
+@de_badduben|51.4|12.4|de|Bad Düben
+Grieps Heidehotel (Bett+Bike)|h||20|5|04849||143|121|o
+Burgschänke und Herberge Goldener Löwe|h|||Leipziger Straße 5|04849||1h5|1er|o
+Heide Spa|h|4||Bitterfelder Straße 42|04849||1jv|1dq|o
+Hotel National|h|3||Ritterstraße 16|04849||1h0|1ex|o
+Hotel Schützenhaus|h|||Schützenstraße 8|04849||1ih|1dj|o
+Pension Frömmichen|mh||||||1uh|1ge|o
+Pension am Mühlläufer|mh|||Mühlläufer 14|04849||1oh|1fh|o
+Zimmervermietung Petzold|mh|||Gustav-Adolf-Straße 37c|04849||1jy|1f7|o
+Ferienhaus Hüttenhof|ch|||Hüttenhof 1|04849||1ko|19x|mo
+Ferienwohnung Hennig|ap|||Gartenstraße 12|04849||1hr|1h4|mo
+Hôtel (nom non renseigné)|h||||||1gz|1f6|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bitterfelder Straße 4|04849||1hx|1f0|mo

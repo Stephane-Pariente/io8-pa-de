@@ -1,0 +1,10 @@
+@de_steingaden|47.5|10.7|de|Steingaden
+Pension Klosterpforte Steingaden|mh||3|Welfenstraße 16|86989||1jn|18x|o
+Gasthaus Drei Mohren|h|||Kirchenstraße 14|86989||1k2|11r|o
+Gasthof Graf|h|||Schongauer Straße 15A|86989||1ko|18z|o
+Gasthof Ilgen|h|||2|86989||1oy|1gh|o
+Karl Eberth Haus - Hotel und Tagungsstätte|h|3||Graf-Dürckheim-Straße 10|86989||1j4|195|o
+Scholderhof|mh||||||1ea|1je|o
+Appartement touristique (nom non renseigné)|ap||||||1ei|1j9|mo
+Bauernhof-Krötz|ch|||7|86989||1wh|16f|mo
+Familie Moser|ap||||||1hp|19o|mo

@@ -1,0 +1,5 @@
+@de_hutschenhausen|49.3|7.3|de|Hütschenhausen
+Gasthaus Schöne|ah||||||111|1is|o
+Stay Eden AMBER – TDY / TLA Apartment|ap|||Hainstraße 24|66882||y1|1dl|mo
+Stay Eden PEARL – TDY / TLA Apartment|ap|||Gartenstraße 3|66882||z1|1ls|mo
+Stay Eden SAPPHIRE|ap|||Ramsteiner Straße 36|66882||yz|1k7|mo

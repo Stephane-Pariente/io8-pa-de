@@ -1,0 +1,11 @@
+@de_ringsheim|48.1|7.6|de|Ringsheim
+Adler|mh||||||14j|1ed|o
+Gasthaus Hirschen|h|||Bundesstraße 1|||14i|1eh|o
+Heckenrose|h|||Bundesstraße 24|||148|1e4|o
+Holiday Inn Express Ringsheim|h|||Herbolzheimer Straße 7|77975||15j|1ag|o
+Hotel Babylon|h|||Elzstraße 7|||150|1ab|o
+Hotel Babylon Royal & Spa|h|||Herbolzheimer Straße 7|77975||15b|1a8|o
+Hotel La Toscana|h||||||15a|1b0|o
+Sun Parc Hotel|h|3||Im Leimenfeld 3|||15b|1bj|o
+Voya|h|||Elzstraße 4|77975||153|1an|o
+Gästehaus Seifert|ap||||||14z|1cf|mo

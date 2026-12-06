@@ -1,0 +1,4 @@
+@de_sudlichesanhalt|51.5|11.7|de|Südliches Anhalt
+Gasthaus Familie Werbig|mh||||||11p|1ki|o
+Hotel "Stadt Gröbzig"|h|||Köthener Straße 15|06388||1et|1cn|o
+Zur alten Schule|mh|||An der alten Schule 7|06388||1p0|1hx|o

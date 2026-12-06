@@ -1,0 +1,16 @@
+@de_rechlin|53.2|12.5|de|Rechlin
+Amalienhof|mh|||Amalienhof 10|17248||1em|2gl|o
+Bolter Mühle|h|||Bolter Schleuse 1|17248||1bg|25j|o
+Hotel Müritz-Park|h|||Boeker Straße 3a|17248||1hs|29b|o
+Jägerrast|mh|||Boeker Straße 22|17248||1if|2b5|o
+Müritzhöh|h||||||1cb|22l|o
+Residenz am Ostufer|h|||Boeker Straße 39|17248||1hg|293|o
+Captain's Apartments|ap||3|Marinastraße 1|17248||17d|1rx|mo
+Marina Müritz Apartments|ap||3|Skipperstraße 2|17248||17n|1r4|mo
+Bungalowsiedlung AG Niederpöllnitz|ch||||||xd|1ge|mo
+Bungalowsiedlung Götz&Ebel|ch||||||x6|1gd|mo
+Ferienzentrum Yachthafen Rechlin|ap|||Fritz-Reuter-Straße 52|17248||104|1oe|mo
+Hafendorf Müritz|ch||||||17w|1rq|mo
+Müritzparadies|ch|||Am Müritzufer 6|17248||1c6|222|mo
+Novasol|ch|||Am Hafendorf 51|17248||17w|1rs|mo
+Schloss Retzow|ap|||Parkweg 7|17248||wx|21e|mo

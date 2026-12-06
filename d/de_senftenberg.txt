@@ -1,0 +1,100 @@
+@de_senftenberg|51.3|13.8|de|Senftenberg
+Pension Jahn|mh||2|Professor-Virchow-Straße 10|01968||1r2|1jb|o
+APARTEMENTS am Schloßpark|h|||Steindamm 17|01968||1og|1l6|o
+Aparthotel zum Löwen|h|||Calauer Straße 17|01968||1s5|1jq|o
+Apartment Carla|mh|||Hauptstraße 50|01968||1y4|20x|o
+Bebelstübchen|mh||||||1py|1j1|o
+City-Pension Senftenberg|mh|||Ritterstraße 2a|01968||1oi|1l3|o
+Ferienhaus Melanie|mh||||||1sd|1jm|o
+Ferienhaus zwischen den Seen|mh|||Sedlitzer Schulstraße 14a|01968||1y8|20a|o
+Ferienwohnung Brösel - FeWo Brösel|mh|||Alte Senftenberger Straße 9|01968||1wx|1z9|o
+Gästehaus am Markt|mh||||||1ox|1l0|o
+Hotel Due Fratelli|h|||Jüttendorfer Anger 4|01968||1oy|1js|o
+Hotel Marga|h||||||1k5|1a1|o
+Hotel Spreezeit connect|h|||Eisenbahnstraße 12|01968||1qp|1is|o
+Hotel-Pension Mandy|mh|||Kreuzstraße 27a|01968||1p1|1k8|o
+Jüttendorfer Gästezimmer|mh|||Jüttendorfer Anger 11|01968||1p2|1jk|o
+Lido Senftenberg|h||||||1nl|1lk|o
+Parkhotel|h|||Steindamm 20|01968||1og|1ld|o
+Pension Hafemann|mh|||Senftenberger Straße 3|01968||1i6|1eq|o
+Pension Hänig|mh|||Briesker Straße 17|01968||1of|1ho|o
+Pension MAX|mh||||||1on|1lh|o
+Pension Rosenvilla|mh|||Friedhofsweg 10|01968||1wf|1za|o
+Pension zum Steiger Franz|mh|||Sedlitzer Schulstraße 23-25|01968||1xo|1zj|o
+Seeschlößchen|h|||Buchwalder Straße 77|01968||1n7|1q9|o
+Strandhotel Senftenberger See|h|||Am See 3|01968||1my|1o4|o
+138|ch|4|4|Hasenwinkel 138|01968||1iu|1xt|mo
+139|ch|4|4|Hasenwinkel 139|01968||1it|1xp|mo
+140|ch|4|4|Hasenwinkel 140|01968||1is|1xm|mo
+141|ch|4|4|Hasenwinkel 141|01968||1is|1xi|mo
+142|ch|4|4|Hasenwinkel 142|01968||1ir|1xf|mo
+143|ch|4|4|Hasenwinkel 143|01968||1io|1xc|mo
+144|ch|4|4|Hasenwinkel 144|01968||1im|1xc|mo
+145|ch|4|4|Hasenwinkel 145|01968||1ij|1xc|mo
+146|ch|4|4|Hasenwinkel 146|01968||1ih|1xd|mo
+147|ch|4|4|Hasenwinkel 147|01968||1ie|1xd|mo
+101|ch|4|3|Am Sportgarten 101|01968||1ij|1y1|mo
+102|ch|4|3|Am Sportgarten 102|01968||1ih|1y1|mo
+103|ch|4|3|Am Sportgarten 103|01968||1if|1y0|mo
+104|ch|4|3|Am Sportgarten 104|01968||1id|1xz|mo
+105|ch|4|3|Am Sportgarten 105|01968||1id|1xw|mo
+106|ch|4|3|Eichhörnchenweg 106|01968||1ie|1xr|mo
+107|ch|4|3|Eichhörnchenweg 107|01968||1ig|1xr|mo
+108|ch|4|3|Eichhörnchenweg 108|01968||1ig|1xv|mo
+109|ch|4|3|Eichhörnchenweg 109|01968||1ij|1xt|mo
+110|ch|4|3|Eichhörnchenweg 110|01968||1ii|1xx|mo
+111|ch|4|3|Eichhörnchenweg 111|01968||1il|1xz|mo
+112|ch|4|3|Eichhörnchenweg 112|01968||1il|1xv|mo
+113|ch|4|3|Eichhörnchenweg 113|01968||1in|1xt|mo
+114|ch|4|3|Eichhörnchenweg 114|01968||1in|1xy|mo
+115|ch|4|3|Eichhörnchenweg 115|01968||1ip|1xx|mo
+116|ch|4|3|Eichhörnchenweg 116|01968||1iq|1y0|mo
+117|ch|4|3|Eichhörnchenweg 117|01968||1is|1y0|mo
+118|ch|4|3|Eichhörnchenweg 118|01968||1is|1xw|mo
+119|ch|4|3|Eichhörnchenweg 119|01968||1ip|1xs|mo
+120|ch|4|3|Eichhörnchenweg 120|01968||1in|1xq|mo
+121|ch|4|3|Eichhörnchenweg 121|01968||1in|1xk|mo
+122|ch|4|3|Eichhörnchenweg 122|01968||1il|1xk|mo
+123|ch|4|3|Eichhörnchenweg 123|01968||1il|1xn|mo
+124|ch|4|3|Eichhörnchenweg 124|01968||1ij|1xk|mo
+125|ch|4|3|Eichhörnchenweg 125|01968||1ij|1xp|mo
+126|ch|4|3|Eichhörnchenweg 126|01968||1ii|1xm|mo
+127|ch|4|3|Eichhörnchenweg 127|01968||1ig|1xn|mo
+128|ch|4|3|Eichhörnchenweg 128|01968||1ie|1xn|mo
+129|ch|4|3|Hasenwinkel 129|01968||1ie|1xi|mo
+130|ch|4|3|Hasenwinkel 130|01968||1ig|1xi|mo
+131|ch|4|3|Hasenwinkel 131|01968||1ij|1xh|mo
+132|ch|4|3|Hasenwinkel 132|01968||1il|1xg|mo
+133|ch|4|3|Hasenwinkel 133|01968||1in|1xg|mo
+134|ch|4|3|Hasenwinkel 134|01968||1ip|1xi|mo
+135|ch|4|3|Hasenwinkel 135|01968||1ip|1xn|mo
+136|ch|4|3|Hasenwinkel 136|01968||1iq|1xq|mo
+137|ch|4|3|Hasenwinkel 137|01968||1ir|1xt|mo
+4|ch||3||||1gz|1tt|mo
+5|ch||3||||1gx|1tu|mo
+Chalet (nom non renseigné)|ch||3||||1h1|1ty|mo
+Chalet (nom non renseigné)|ch||2||||1hx|1vq|mo
+Am alten Backhaus|ch||||||1hr|21m|mo
+Apartment Edda|ap|||Am Neumarkt 6b|01968||1oo|1k7|mo
+Apartment Mira|ap|||Am Neumarkt 6a|01968||1oo|1k7|mo
+Appartement touristique (nom non renseigné)|ap||||||1ik|1fy|mo
+Behlahof|ch|3|||||265|293|mo
+Chalet (nom non renseigné)|ch|||Heckenweg 721-724|01968||1he|1uo|mo
+Chalet (nom non renseigné)|ch||||||1ik|1zj|mo
+Chalet (nom non renseigné)|ch|4|||||1i0|1xl|mo
+Chalet (nom non renseigné)|ch||||||1hr|1wd|mo
+Ferienpark Waldsiedlung|ch|||Senftenberger Straße 24|01968||1ip|1y5|mo
+Haus 1|ch|||Senftenberger Straße 7|01968||1im|1zm|mo
+Haus 10|ch||||||1im|1zp|mo
+Haus 2|ch||||||1in|1zm|mo
+Haus 3|ch||||||1ip|1zn|mo
+Haus 4|ch||||||1iq|1zo|mo
+Haus 5|ch||||||1is|1zp|mo
+Haus 6|ch||||||1ir|1zr|mo
+Haus 7|ch||||||1ip|1zr|mo
+Haus 8|ch||||||1io|1zq|mo
+Haus 9|ch||||||1in|1zp|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1x4|1zi|mo
+Pension Hoffmann|ap|3||Elsterdamm 6|01968||1iw|1bo|mo
+Seenlandoase Reppist|ap|||Reppister Straße 1|01968||1ue|1q6|mo
+Sonnendeck Chalet|ch|||Waldweg 2a|01968||1hk|21b|mo

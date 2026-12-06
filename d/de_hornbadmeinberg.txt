@@ -1,0 +1,34 @@
+@de_hornbadmeinberg|51.7|8.8|de|Horn-Bad Meinberg
+Yoga Vidya e.V. Haus Shanti - Rezeption|h||20|Yogaweg 1|32805||1jj|1hb|o
+Hotel Garni - Gästehaus am Kurpark|h||19|Pyrmonter Straße 2|32805||1i6|1fn|o
+"Waldesruh" - Wanderhotel Externsteine|h|||Ruheweg 8|32805||1cu|sv|o
+Apparthotel Stibbe|h|||Kleppergarten 8|32805||1hy|1fh|o
+Dortmunder Eck|h|||Allee 37|32805||1hw|1cx|o
+Friedrich-Blecher-Haus|ah|||Bockstal 2|32805||1c7|10n|o
+Gästehaus Kehne|mh|||Blomberger Straße 6|32805||1iz|1fq|o
+Havergoh - Wander- & Fahrrad-Hotel|h||||||1j0|1f2|o
+Hotel Garre|h||||||1e5|17a|o
+Hotel Lammerts|h|||Kleppergarten 5|32805||1i1|1fl|o
+Hotel Rio|h|||Externsteiner Straße 1|32805||1bd|11e|o
+Hotel Seehaus|h|||Brunnenstraße 108|32805||1ir|1g0|o
+Jugendherberge Horn-Bad Meinberg|ah|||Jahnstraße 36|32805||1a3|104|o
+Kurpension Schwanensee|mh|||Brunnenstraße 110|32805||1is|1g6|o
+Landhaus Pension Café Blumengarten|mh|||Bangern 17|32805||122|1d3|o
+Landhotel Gut Rothensiek|h|||Rothensieker Weg 50|32805||17m|1bx|o
+Landhotel Haus Weber|h|||Hasenwinkel 4|32805||1cf|s3|o
+Meinberger Schweiz|h|||Vahlhausener Straße 28|32805||1h1|1gk|o
+Mengedot|mh|||Pyrmonter Straße 152|32805||1io|1zk|o
+Naturfreundehaus In der Schnat|ah|||Schnatweg 51|32805||12h|15i|o
+Schauinsland|h|||Pyrmonter Straße 51|32805||1il|1jg|o
+Silbermühle|h|||Neuer Teich 57|32805||15f|14v|o
+Teutonia Hotel|h||||||1i3|1dl|o
+Waldhotel Bärenstein|h|4||Am Bärenstein 44|32805||1cb|st|o
+Waldhotel Entenkrug|h|||Entenkrugweg 27|32805||1gr|1tf|o
+Wilberger Hof|h||||||1if|16z|o
+Yoga Vidya e.V. Seminarhaus|h|||Yogaweg 4|32805||1jc|1i1|o
+Buschmühle|ap||3|Wiebuscher Weg 36|32805||19x|1ae|mo
+Appartement touristique (nom non renseigné)|ap|||Schnatweg 51|32805||12h|15h|mo
+Haus Heidegarten|ap|||Kempener Straße 20|32805||s9|14i|mo
+Hymyhuuli|ap|||Kempener Straße 29|32805||sj|13w|mo
+Hôtel (nom non renseigné)|h||||||18z|10l|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1bz|rt|mo

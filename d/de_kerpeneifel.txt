@@ -1,0 +1,6 @@
+@de_kerpeneifel|50.2|6.6|de|Kerpen (Eifel)
+Gästehaus Maria Leiff|mh|||Schützenstraße 23|||13i|12o|o
+Chalet (nom non renseigné)|ch|||Bachstraße 5|54578||v2|10h|mo
+Ferienhaus Felschbachtal|ch|3||Am Bahnhof 4c|54578||tf|101|mo
+Ferienwohnung "Stilsdorf"|ap|3|||||ut|zj|mo
+Ferienwohnung Schwalbenhof|ap||||||s6|u2|mo

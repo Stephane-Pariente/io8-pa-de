@@ -1,0 +1,8 @@
+@de_alf|49.9|7.0|de|Alf
+Haus Budinger|mh||6||||17l|z9|o
+Gästehaus Kretz|mh||4||||189|10q|o
+Albergo Pensione Italia|mh||||||17k|yu|o
+Bömers Mosellandhotel|h|||Ferdinand-Remy-Straße 27|56859||17e|yo|o
+Hotel Burg Arras|h|||Wohnplatz 1|56859||16g|tf|o
+Moselgarten|mh||||||17o|zj|o
+Moselresidenz Bellevue Alf|h|||Moselstraße 1|56859||17e|zi|o

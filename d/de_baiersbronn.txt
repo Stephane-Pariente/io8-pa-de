@@ -1,0 +1,72 @@
+@de_baiersbronn|48.3|8.1|de|Baiersbronn
+Hotel Engel Obertal|h|5|80|Rechtmurgstraße 28|72270||1sg|1eq|o
+Heselbacher Hof|h|4|40|Heselbacher Weg 72|72270||1u6|2ce|o
+Hotel-Gasthof Rosengarten|h|3|28|Bildstöckleweg 35|72270||1lw|21r|o
+Gästehaus Talblick|mh||20|Panoramaweg 111|72270||1kp|26t|o
+Hotel-Gasthof Rappen|h||14|Oberdorfstraße 48|72270||1ko|24g|o
+Ailwaldhof|h|||3|||1sq|29n|o
+Bergforelle|mh|||Härlisberg 44|72270||1t7|20b|o
+Cafe Pension Frey|mh|||Kirchstraße 19|||2bf|27i|o
+Cafe Rundblick|h||||||1kz|24d|o
+Decker's Biohotel|h|||Im Aubach 4|||2b4|275|o
+Elizabeth|h|||Schönmünzstraße 63|||2ci|201|o
+Forsthaus Auerhahn|h|||128|72270||28z|165|o
+Goldener Hahn|h|||Oberdorfstraße 74|72270||1k3|24g|o
+Gästehaus Central|h|||Alte Gasse 5|||1l2|23y|o
+Gästehaus Gaiser|mh|||Lochweg 8/1|72270||1m8|23y|o
+Gästehaus Haist|mh||||||1rb|1cw|o
+Hagkopf|mh|||Ödenhofweg 55|72270||1qb|1oo|o
+Haus Sommerberg|mh||||||1n3|238|o
+Haus Wurster|mh|||Weiherweg 1|||1s5|1ev|o
+Haus Wälzbach|mh|||116|72270||29b|16e|o
+Holzschuh|h|||Murgtalstraße 655|72270||2e9|21c|o
+Hotel Adler-Post|h|||Ruhesteinstraße 525|72270||1sp|1gg|o
+Hotel Bareiss|h|5|||||1pb|1r0|o
+Hotel Berghof|h|||Bildstöckleweg 17|72270||1lp|22j|o
+Hotel Birkenhof|h|||Ödenhofweg 17|72270||1pt|1pt|o
+Hotel Falken|h|||Oberdorfstraße 95|72270||1jq|24r|o
+Hotel Gasthof Blume|h|||Rechtmurgstraße 108|72270||1rc|1c1|o
+Hotel Krone|mh|4|||||1l7|23d|o
+Hotel Löwen|h|||Murgtalstraße 604|||2ap|26s|o
+Hotel Petra|h|||Oberdorfstraße 142|72270||1iz|24v|o
+Hotel Rose|h|||Bildstöckleweg 2|72270||1ll|230|o
+Hotel Sonne|h|||Murgtalstraße 323|||1z8|2b2|o
+Hotel Sonnenstube|h|||Uhlandweg 72|72270||1ly|25e|o
+Hotel Waldlust|h|3||Tonbachstraße 174|72270||1ri|20r|o
+Hotel-Gasthof Carola|h|||Murgtalstraße 647|72270||2e7|21k|o
+Klumpp|h||||||2bv|201|o
+Kurhotel Sonnenhalde|h|4||Obere Sonnenhalde 63|72270||1ql|22j|o
+Lamm|h|4||Ellbachstraße 4|72270||1p1|1q8|o
+Landhaus Eickler Hotel-Restaurant-Cafe|h|||Tonbachstraße 281|72270||1v1|1yl|o
+Landhaus Isolde|mh|||Freyenhöfe 6|72270||1py|221|o
+Landhaus Muehlengrund|mh|||Tonbachstraße 95,97|72270||1pl|234|o
+Landhaus Waldeshöhe|mh|||Silberberg 63|72270||28n|246|o
+Murg Café|mh||||||1st|1g6|o
+Nationalpark-Hotel Schliffkopf|h|||1|72270||1sg|wm|o
+Pension Oesterle|mh|||Schifferstraße 40|72270||2d8|20l|o
+Pension Sohlhof|mh|||Sankenbachstraße 155|||1ic|20o|o
+Rechtmurg 27|h|||Rechtmurgstraße 27|72270||1sf|1fh|o
+Ringhotel Sonnenhof|h|4||Schifferstraße 36|72270||2db|20s|o
+Romantik Hotel Sackmann|h|4||Murgtalstraße 602|72270||2ai|26w|o
+Schloss Silberberg|h||||||2a6|259|o
+Schwarzwald-Pension Otto UG|mh|||Freyenhöfe 7 - 9|72270||1pt|21y|o
+Schwarzwaldhotel|h|3||Forststraße 12|72270||1kh|244|o
+Schützen|h|||Murgstraße 1|72270||1qj|2b2|o
+Tannenzweigle|h|||Tonbachstraße 177|72270||1rn|20g|o
+Traube Tonbach|h|5||Tonbachstraße 232|72270||1to|202|o
+Waldhotel Sommerberg|h|4||Hirschauerwald 23|72270||1t3|1e6|o
+Waldknechtshof|h|||Baiersbronner Straße 4|72270||1qb|2b0|o
+Wellnesshotel Tanne|h|||Tonbachstraße 243|72270||1u0|1zi|o
+Zur Sieberei|mh|||Ruhesteinstraße 565|72270||1tl|1f2|o
+Züfle|mh|||Ruhesteinstraße 307|72270||1pe|1pn|o
+Ödenhof|h|||Ödenhofweg 9|72270||1pk|1pr|o
+Appartement touristique (nom non renseigné)|ap|||Im Lehen 27|72270||1k1|248|mo
+Ferienhaus Schwarzwald|ch|||Ödenhofweg 51|72270||1qb|1ou|mo
+Ferienwohnung "Haus am Rosenberg"|ap|||Rosenbergweg 19|72270||1pv|2b2|mo
+Ferienwohnung Frietsch|ap|||Ruhesteinstraße 6|72270||1mj|22z|mo
+Ferienwohnung Haist|ap|||Panoramaweg 52|72270||1kf|25e|mo
+Ferienwohnung Werner Schmelzle|ap|||Ahornweg 16|72270||1o9|1ps|mo
+Ferienwohnung Wipfelglück|ap|||Tonbachstraße 82|72270||1pi|23v|mo
+Haus Bergwiese|ap|||Winterseitenweg 14|72270||1lv|218|mo
+Heuberghof|ap||||||1l2|1yk|mo
+Werners Holzhäusle|ap||||||2db|216|mo

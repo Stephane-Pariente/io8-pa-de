@@ -1,0 +1,10 @@
+@de_aukrug|53.9|9.6|de|Aukrug
+Buchenhof Ratjen|mh||||||1cb|17h|o
+Ferienhof Ratjen|mh||||||1cq|17w|o
+Ferienhof und Gaststube Zur Tenne|mh|||Wiesenstraße 3|24613||1ci|16a|o
+Haus Biermann|mh||||||1fw|1hz|o
+Pension Greve|mh|||Dorfstraße 16|24613||19n|1fl|o
+Traberhof Rathjen|mh||||||1cr|15p|o
+Appartements-Aukrug|ap|||Bünzer Straße 4a|24613||1be|1j9|mo
+Ferienwohnung Naturblick|ap|||Zum Hölln 9|24613||1fl|1fx|mo
+Ferienwohnung Schröder|ap|||Sören 6|24613||1fn|1id|mo

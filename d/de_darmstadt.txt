@@ -1,0 +1,51 @@
+@de_darmstadt|49.7|8.5|de|Darmstadt
+Maritim - Konferenzhotel|h||352||||1bf|10o|o
+Moxy|h||178|Georg-Ohm-Straße 1|64295||1aq|zo|o
+DORMERO Hotel Darmstadt|h||57||||1gi|16l|o
+GH (Gästehaus)|ah||28||||1rz|1dd|o
+Alpha: geschlossen|h|||Mühlstraße 72|64283||1b5|185|o
+B&B Hotel|h|||Zweifalltorweg 4|64293||1bf|zm|o
+Best Western (Parkhaushotel)|h|3||Grafenstraße 31|64283||1bm|158|o
+Boardinghaus Darmstadt|mh|||Dieselstraße 14|64293||1fn|10y|o
+Bubi|h|||Otto-Röhm-Straße 28a|64293||1fd|147|o
+ConTel|h|||Otto-Röhm-Straße 90|64293||1gi|11d|o
+Darmstädter Hof|h|||Heidelberger Landstraße 249|64297||wr|142|o
+Donnersberg Hotel|h|||Donnersbergring 38|64295||18a|149|o
+Ernst Ludwig|h|2|||||1bq|16s|o
+Fair n Square|h|||In der Hahnhecke 15|64291||1sn|19u|o
+Felix Hotels|h|||Kasinostraße 4|64293||1bz|13y|o
+Garda|h|||Am Pelz 2a|64295||17e|10e|o
+Heiner Hotel|h|||Eschollbrücker Straße 16|64295||19f|13n|o
+Holiday Inn Express|h|||Dornheimer Weg 7|64293||1cs|zb|o
+Hotel Arheilger Hof|h|||Guerickeweg 16|64291||1o2|13l|o
+Hotel Atlanta|h|||Kasinostraße 129|64293||1f1|15z|o
+Hotel Hornung|h|||Mornewegstraße 43a|64293||1c3|11r|o
+Hotel Jagdschloss Kranichstein|h||||||1jn|1it|o
+Hotel Mathildenhöhe|h|||Spessartring 53|64287||1dk|1b8|o
+Hotel Regina|h|||Moosbergstraße 94|64285||16x|14w|o
+Hotel Weingarten|h|||Hagenstraße 18|64297||xy|14n|o
+Ibis Styles|h|||Hilpertstraße 27|64295||19d|yx|o
+IntercityHotel Darmstadt|h|||Poststraße 12|64293||1c8|10a|o
+Jugendherberge Darmstadt|ah|||Landgraf-Georg-Straße 119|64287||1c5|1an|o
+Jugendhof Bessunger Forst e.V.|ah|||Aschaffenburger Straße 183-187|64287||19f|1qj|o
+JungStil|h|||Frankfurter Straße 77|64293||1g2|16g|o
+Km|h|||Frankfurter Landstraße 152|64291||1ml|17p|o
+Landgasthof Spitzenwirt|h||||||19j|1sj|o
+Naturfreundehaus Riedberg|ah||||||wo|18h|o
+Naturfreundehaus Riedberg-Heim|ah|||Hainweg 60|64297||wn|18g|o
+Oberwaldhaus Hotel|h|||Dieburger Straße 257|64287||1gr|1iu|o
+PLAZA Premium Darmstadt|h|||Am Kavalleriesand 6|64295||1aw|102|o
+Pallas Hotel|h|||Pallaswiesenstraße 72|64293||1eh|13w|o
+Premier Inn Darmstadt City Zentrum|h|||Ida-Rhodes-Straße 3|64295||1as|yg|o
+Reuterhof|h|||Mainzer Straße 168|64293||1g3|xb|o
+Stadt Heidelberg|h|||Heidelberger Landstraße 351|64297||v3|13z|o
+THE Darmstadt|h|||Kasinostraße 6|64293||1c1|13y|o
+Waldfriede|h|||Friedrich-Naumann-Straße 8|64297||10t|14o|o
+Weißer Schwan Hotel - Restaurant|h|||Frankfurter Landstraße 190|64291||1nc|171|o
+Welcome Hotel Darmstadt|h|||Karolinenplatz 4|64289||1cq|17e|o
+Zentral Hotel|h||||||1bm|16k|o
+Auberge de jeunesse (nom non renseigné)|ah||||||19d|1qa|mo
+Forsthaus Fasanerie|ch|||Dieburger Straße 270|64287||1gs|1i1|mo
+Limehome|ap|||Wilhelminenstraße 10|64283||1b5|16d|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1jl|1ac|mo
+ipartment|ap|||Am Kavalleriesand 5|64295||1aq|zt|mo

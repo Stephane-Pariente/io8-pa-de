@@ -1,0 +1,28 @@
+@de_loburg|48.2|8.2|de|Loßburg
+Landgasthof Hirsch|h||43|Hauptstraße 5|72290||1mt|1y7|o
+Gutshof Armbruster|mh|||1|72290||1hy|1en|o
+Gästehaus Burkhardt|mh||||||1pi|1vc|o
+Gästehaus Linde|mh|3|||||1ob|1w3|o
+Gästehaus Sonne|mh|||Ortsstraße 10|72290||1ik|1lh|o
+Haus Elsner|mh||||||1n5|1yc|o
+Haus Nagel|mh||||||1n5|1x7|o
+Hirsch|h||||||1cf|26h|o
+Hotel Sonnenrain|h||||||1nt|2dz|o
+Killguss Hof|mh||||||1np|1mj|o
+Landhaus Hohenrodt|h|||Obere Schulstraße 20|72290||1o2|1vs|o
+Landhotel Bären|h|3||Hauptstraße 4|72290||1mq|1yf|o
+Landhotel zur Linde|h|||Höfweg 2|72290||1sc|24i|o
+Park Hill|h|||Sulzbacher Straße 139|72290||1qd|1yl|o
+Pension Schuler|mh|||Masselstraße 19|72290||1pj|1v5|o
+Reit und Ferienhof Vogelsberg|h|||Innerer Vogelsberg 5|72290||1e4|1wv|o
+Rose|mh||||||1my|1ym|o
+Schwanen|h||||||1vp|2f3|o
+Solhof|mh||||||1j6|1kj|o
+Traube Lossburg|h|||Gartenweg 3|72290||1ml|1ys|o
+Waldhorn|h||||||1vl|2es|o
+Walterhof|mh|||Hinterrötenberg 3|72290||1hp|1eb|o
+Auberge de jeunesse (nom non renseigné)|ah|||Kinzigtalstraße 176|72275||1f9|1sx|mo
+Bauernhof Ziegler|ch||||||1rl|23e|mo
+Ferienhof Kober|ch|4||Ziegelbrunnen 2|72290||1oi|2bn|mo
+Heinzelmannhof|ch||||||1s2|259|mo
+Hof Bürkle Reiterstüble|ch|||Ursentaler Straße 76|72290||1rp|29p|mo

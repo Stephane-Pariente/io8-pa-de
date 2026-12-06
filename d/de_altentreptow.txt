@@ -1,0 +1,4 @@
+@de_altentreptow|53.5|13.1|de|Altentreptow
+Hotel am Markt|h||33|Am Marktplatz 1|17087||1hl|15y|o
+Pension Central|mh||7|Bahnhofstraße 36|17087||1hl|15a|o
+Zur Kegelbahn|h||||||1g4|12k|o

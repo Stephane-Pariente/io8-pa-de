@@ -1,0 +1,40 @@
+@de_reil|49.9|7.0|de|Reil
+WeinBergHotel Nalbach|h||50|Bergstraße 18|56861||z4|v3|o
+Hotel Villa Melsheimer|h||24|Moselstraße 3-5|56861||x3|x4|o
+Reiler Hof|h||22|Moselstraße 27|56861||xk|wr|o
+Haus Burgblick|mh||15|Bergstraße 27a|56861||yz|ux|o
+Wein- & Sektgut Burg-Schneider|h||13|Kaiserstraße 13|56861||yd|vt|o
+Hotel Zur Linde|h||11|Kaiserstraße 9|56861||yl|vk|o
+Weingut Burghof|mh||7|Bergstraße 20|56861||z6|v2|o
+Ferienweingut Simon|mh||6|Bergstraße 42|56861||zs|us|o
+Weingut - Gästehaus Melsheimer|mh||6|Dorfstraße 21|56861||xf|wp|o
+Haus Daun|mh||5|Josef-Meissner-Straße 8|56861||v7|uz|o
+Haus Karina|mh||5|Moselstraße 21|56861||xh|wv|o
+Wein- und Gästehaus Günther Burg-Niesen|mh||5|Kaiserstraße 23|56861||y3|w7|o
+Weingut Gästehaus Schuh-Sausen|mh||5|Dorfstraße 12|56861||xj|wl|o
+Alte Dorfbrennerei|mh||4|Fischelstraße 32|56861||xj|w2|o
+Gästehaus Röhl-Engel|mh|3|4|Schulstraße 31|56861||zb|vf|o
+Haus Liane|mh||4|Bergstraße 36|56861||zk|uu|o
+Meurer Mosel Reil|mh||4|Christian-Scharfbillig-Straße 2|56861||wt|w6|o
+Weingut Peter Barzen|mh||4|Bergstraße 28|56861||zb|uz|o
+Weingut Reinhold Burg|mh||4|Dorfstraße 15|56861||xk|wm|o
+Helma Schuh-Mais|mh||3|Dorfstraße 28|56861||xc|wl|o
+Weingut Schneiders-Müller|mh||3|Kaiserstraße 20|56861||xx|wc|o
+Weingut-Gästehaus Franz Niesen|mh||3|Schulstraße 12|56861||ye|vz|o
+Gästehaus Müller|mh||2|Fischelstraße 75|56861||xb|wd|o
+Gästezimmer Am Moselufer|mh||2|Schulstraße 22|56861||ym|vy|o
+H. J. Scherrer|mh||2|Schulstraße 1|56861||yf|vv|o
+Weingut Arns|mh||2|Kringstraße 36|56861||z7|vd|o
+Weingut Erwin Arns|mh||2|Kringstraße 38|56861||z9|vc|o
+Weingut Helmut Kees-Feiten|mh||2|Schrötergasse 1|56861||xp|w6|o
+Weingut Henrichs|mh||2|Fischelstraße 2a|56861||y7|vo|o
+Weingut-Gästehaus Dauns|mh||1|Dorfstraße 4|56861||xr|we|o
+Gästehaus Zur Traube|mh|||Moselstraße 23|56861||xj|wt|o
+Motorrad Gasthaus de Waard|ah||||||y8|wc|o
+Zehnthof Hotel|h||||||xe|wv|o
+Ferienhaus Panorama Mosel|ap|||Auf dem Graben 7|56861||xo|vt|mo
+Haus Moselblick|ap|||Moselstraße 35|56861||xs|wn|mo
+Weingut Butzen|ap|||Dorfstraße 7|56861||xr|wh|mo
+Weingut Julius Treis|ap|||Fischelstraße 24|56861||xo|w0|mo
+Weingut Thomas Müller|ap|||Küferstraße 15|56861||xo|wh|mo
+Weingut Vogt|ap|||Bergstraße 39|56861||zd|uu|mo

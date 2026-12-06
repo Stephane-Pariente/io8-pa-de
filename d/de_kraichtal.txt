@@ -1,0 +1,7 @@
+@de_kraichtal|49.0|8.5|de|Kraichtal
+Kraichgau Hotel|h||||||14k|1be|o
+Kraichtaler Hof|h|||Eisenbahnstraße 36|76703||14m|1b6|o
+Landgasthof Zur Krone|mh||||||sp|1xz|o
+Rose|h|||Friedrichstraße 88|76703||142|1a3|o
+Stadtschänke|h|||Riegelgartenstraße 15|76703||su|1v4|o
+Maison d'hôtes (nom non renseigné)|mh|1|||||y6|1n2|mo

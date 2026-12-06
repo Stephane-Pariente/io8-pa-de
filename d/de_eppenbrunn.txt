@@ -1,0 +1,10 @@
+@de_eppenbrunn|49.0|7.4|de|Eppenbrunn
+Hotel Kupper|h|3||Himbaumstraße 22|66957||w5|15q|o
+Appartements auf dem roten Fels|ch|||In der Kleindell 1|66957||vj|19w|mo
+Ferber Ferienwohnung|ap|||Friedhofstraße 34|66957||vl|1a6|mo
+Ferienappartment Persang|ap|||Friedhofstraße 8|66957||vr|19b|mo
+Ferienwohnung Bosslet|ap|||Talstraße 16|66957||w6|172|mo
+Ferienwohnung Heinemann|ap|||Gartenstraße 3|66957||w5|19p|mo
+Ferienwohnung Kölsch|ap|||Hasentalstraße 8|66957||wg|194|mo
+Ferienwohnung Matzohl|ap|||Neudorfstraße 2|66957||vz|16n|mo
+Ferienwohnung Voigt|ap|||Friedhofstraße 21|66957||vp|19y|mo

@@ -1,0 +1,51 @@
+@de_saarbrucken|49.0|6.8|de|Saarbrücken
+ibis Styles Saarbrücken Center|h||202|Faktoreistraße 1a|66111||1u8|1gw|o
+Victor’s Residenz-Hotel Saarbrücken|h||143|Deutschmühlental 19|66117||1qo|18t|o
+Best Western Victor's Residenz-Hotel Rodenhof|h|4|100|Kálmánstraße 47-51|66113||1wh|1j4|o
+Hotel Meran|h||46|Mainzer Straße 69|66121||1rs|1lc|o
+Europa Hotel Saarbrücken|h|2|24|Gutenbergstraße 29a|66117||1te|1fv|o
+Hotel Stadt Hamburg Saarbrücken|h||24|Bahnhofstraße 71-73|66111||1tp|1hg|o
+Esplanade|h||16|Nauwieserstraße 5|66111||1t9|1jh|o
+Hotel Fährhaus|h|2|14|Zur Alten Fähre 1|66130||1nt|1sc|o
+Maison Bonne Marie|mh||8|Im Flürchen 23|66133||1wv|1z0|o
+Am Schenkelberg|h||||||1p7|1lw|o
+Angelo|h|||Saargemünder Straße 28|||1gc|1uc|o
+B&B Hotel Saarbrücken-Hbf|h|||Europaallee 14|66113||1vb|1gd|o
+B&B Hotels|h|||Mainzer Straße 171|66121||1rb|1of|o
+Bayrischer Hof|h|||St. Ingberter Straße 46-48|||1tb|1p2|o
+Chez Joséphine Ferienwohnungen|mh||||||1w4|1mm|o
+City Hotel|h|||Richard-Wagner-Straße 67|66111||1tv|1jk|o
+Crystal|h|||Gersweilerstraße 39a-43|66117||1sl|1b0|o
+DJH Jugendherberge Saarbrücken|ah|||Meerwiesertalweg 31|66123||1ve|1mt|o
+Domicil Leidinger|h|||Mainzer Straße 10|66111||1sf|1jl|o
+Eschberger Hof|h||||||1t9|1vf|o
+Gasthaus Burger|mh|||Jägerstraße 28|66125||24m|1nd|o
+Holiday Inn Express Saarbrücken|h|||Klausenerstraße 4;6|66115||1uv|1el|o
+Hotel Adam|h||||||1fu|1v5|o
+Hotel Am Triller|h|4||Trillerweg 57|66117||1rl|1h2|o
+Hotel Budapest|h||||||1hx|22a|o
+Hotel Fuchs|h|||Kappenstraße 12|66111||1ss|1im|o
+Hotel Kaiserhof|h||||||1ry|1le|o
+Hotel Madeleine|h|||Cecilienstraße 5|66111||1tn|1ip|o
+Hotel Römerhof|h|||Am Kieselhumes 4|66121||1rg|1or|o
+Hotel Seewald|h|||Beethovenstraße 66-68|66125||228|1wd|o
+Hotel Zur Klause|h|||Deutschherrnstraße 45|66117||1sb|1cy|o
+IntercityHotel Saarbrücken|h|||Hafenstraße 25|66111||1ub|1gb|o
+Kirchberg Hotel garni|h||||||1uw|1c1|o
+Mercure Hotel Saarbruecken Süd|h|||Zinzinger Straße 9|66117||1mf|19v|o
+Mercure SB City|h|4||Hafenstraße 8|66111||1tx|1gk|o
+Motel One|h|||Schillerplatz 4|66111||1sf|1ie|o
+Premier Inn Saarbrücken City Centre Hotel|h|||Faktoreistraße 2|66111||1u3|1gp|o
+Premier Inn Saarbrücken City Congresshalle Hotel|h|||Hafenstraße 49|||1um|1f5|o
+Saar City Hotel|h|||Hohenzollernstraße 41|66117||1t7|1fc|o
+Schlosskrug|h|||Schmollerstraße 14|66111||1ta|1kk|o
+Smart & Stay Aparthotel|mo|||Zum Zollstock 2a|66117||1l6|18m|o
+Wohnen auf Zeit zum Leben|h||||||1sq|1j8|o
+Zymma Saarbrücken|ah||||||1s8|1le|o
+Home Alt-Saarbrücken|ap||2|Am Grafenhof 13|66119||1qw|1gb|mo
+Home Saarbrücken Zentrum|ap||2||||1s0|1lr|mo
+Home Am Homburg|ap||1|Dudweiler Landstraße 125|66123||1x7|1l5|mo
+Appartement touristique (nom non renseigné)|ap||||||1ss|1ng|mo
+Chris’s House|ap||||||1rb|1d6|mo
+Limehome|ap||||||1tt|1h1|mo
+Sarooms|ap|||Markthallenstraße 1|66117||1sg|1gz|mo

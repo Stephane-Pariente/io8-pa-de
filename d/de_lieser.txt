@@ -1,0 +1,9 @@
+@de_lieser|49.8|6.9|de|Lieser
+Landhotel Steffen|h||18|Moselstraße 2|54470||wj|z6|o
+Weingut H. Gindorf|mh||6|Beethovenstraße 15|54470||xc|x0|o
+Haus Inge|mh||||||wh|xt|o
+Hotel Lesura|h|||Moselstraße 44|54470||wi|wd|o
+Hotel Weinhaus Stettler|h|||Moselstraße 41|54470||wk|wl|o
+Landhaus Kuntz|h|||Schloßbergstraße 23|54470||xf|wm|o
+Schloss Lieser|h|||Moselstraße 33|54470||wl|x5|o
+Wein- & Gästehaus Binz-Meyer|mh|4||Beethovenstraße 20|54470||xe|wu|o

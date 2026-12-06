@@ -1,0 +1,4 @@
+@de_pinnow|53.4|11.4|de|Pinnow
+Ferienwohnung "An Hog Barg"|ap||1|An Hog Barg 1|19065||1p2|13m|mo
+Ferienpark Pinnow|ch|||Am See 61a|19065||1ik|xz|mo
+Maison d'hôtes (nom non renseigné)|mh|||De Hellbarg 3|19065||1k2|13x|mo

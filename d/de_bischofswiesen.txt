@@ -1,0 +1,33 @@
+@de_bischofswiesen|47.5|12.8|de|Bischofswiesen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gästehaus Edelweißstüberl|mh||6|Zwingerstraße 7|83483||10i|1g9|o
+Bergsteigerunterkunft Lauschige Ecke|mh||5|Watzmannstraße 2|83483||xx|1co|o
+Alpenhotel Hundsreitlehen|h|||Quellenweg 11|83483||15f|16p|o
+Alpenvilla|h|||Schusterbistlweg 23|83483||zo|1h3|o
+Gasthof Schönfeldspitze|h||||||113|1ef|o
+Gebirgshäusl|mh|||Ramsauer Straße 106|83483||w4|17r|o
+Gästehaus Braun|mh||||||zn|1hm|o
+Gästehaus Datz|mh|||Klemmsteinweg 19|||17w|13j|o
+Gästehaus Hillebrand|mh|||Am Hillebrand 10|83483||189|14g|o
+Gästehaus Siegllehen|h||||||11j|1e5|o
+Gästehaus Wegscheidlehen|mh|||Am Wegscheid 8|83483||171|162|o
+Haus Egglneubau|mh|||Keilhofgasse 35|||15b|18w|o
+Haus Rosenrot|mh||||||10q|1dd|o
+Hotel Brennerbascht|h|||Hauptstraße 44|83483||15o|19c|o
+Jugendherberge Berchtesgaden Haus Jenner|ah|||Struberberg 6|83483||ye|1dv|o
+Jugendherberge Berchtesgaden Haus Untersberg|ah|||Gebirgsjägerstraße 52|83483||ym|1e2|o
+Keitelhaus|mh|||Urbanweg 22|||10m|1cf|o
+Kulturhof Stanggass|h|||Berchtesgadener Straße 111|83483||zh|1gn|o
+Naturhotel Reissenlehen GmbH|h|||Reissenpoint 11|83483|||||1
+Watzmannblick|mh||||||yg|1dh|o
+Ferienwohnung Oberreitlehen|ap||4|Reitweg 10|83483||13e|1dq|mo
+Haus Familie Kosper Watzmann Family|ap||2|Am Datzmann 22|83483||16h|19b|mo
+Ferienwohnung Wald & Wiese|ap||1|Hochkalterstraße 21|83483||13e|19v|mo
+Haus Familie Kosper Untersberger Kuschelnest|ap||1|Am Datzmann 22|83483||16i|19a|mo
+Alpenvilla Berchtesgaden Appartements|ap|||Schusterbistlweg 23a|83483||zk|1h6|mo
+Ferienwohnung Roßpointlehen|ap|||Roßpoint 10|83483||101|1ds|mo
+Haus Hildegard|ch|||Gebirgsjägerstraße 45|83483||yl|1dh|mo
+Haus Michael|ch|||Ramsauer Straße 102|||w5|17a|mo
+Pension Breininglehen|ap|||Breiningweg 18|83483||xx|19b|mo
+Unterstöberl|ap|||Vierradweg 1 1/2|83483||xm|1a0|mo
+Villa Flora|ap||||||zt|1gs|mo

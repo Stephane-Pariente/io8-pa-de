@@ -1,0 +1,7 @@
+@de_grunenbach|47.5|9.8|de|Grünenbach
+Gesundheitshotel König|h|||Kirchweg 9|88167||ze|1mb|o
+Gästehaus Lerpscher|mh||||||ww|1w3|o
+Altensberger Hof|ap||||||11s|1g4|mo
+Ferienhaus Dahoam|ch||||||wp|1to|mo
+Ferienhof Ess|ap||||||z5|1gs|mo
+Haus Laubenberg|ap|||Am Kirchenbühl 19|88167||zf|1l9|mo

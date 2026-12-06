@@ -1,0 +1,5 @@
+@de_gundelsheim|48.9|9.0|de|Gundelsheim
+Schlosshotel Horneck|h||32|Schloss Horneck 1|74831||2zf|17e|o
+Schlafwandler Kapper|mh||5|Burgstraße 3a|91741||18i|e3o|o
+Gästehaus Achtziger|mh|||Roemheldstraße 8|74831||2zn|181|o
+Zum Lamm|mh|||Schloßstraße 25|74831||2z4|181|o

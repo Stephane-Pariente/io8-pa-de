@@ -1,0 +1,8 @@
+@de_neuenrade|51.1|7.6|de|Neuenrade
+Gasthaus/Pension Sasse-Kuschert|mh|||Kuschertstraße 1|58809||1i5|1wk|o
+Haus Werdohl|h||||||18w|1bd|o
+Haus am Süllberg|mh|||Bieringsen 3|58809||1ac|1zu|o
+Henblas|h|3||Hofstraße 17|58809||1bo|23y|o
+Kaisergarten|h|||Hinterm Wall 15|58809||1e4|1ei|o
+Wilhelmshöhe|h||||||1cr|1b7|o
+Gut Linschede|ap||||||1f2|2d0|mo

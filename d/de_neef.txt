@@ -1,0 +1,14 @@
+@de_neef|49.9|7.0|de|Neef
+Das kleine Weinhotel|mh||6|Neugartenstraße 5|56858||1h1|12d|o
+Gästehaus Käthe Bergen|mh||4|Kloster-Stuben-Straße 41|56858||1hd|12n|o
+Weingut August Croeff|mh||4|Bachtalstraße 13|56858||1fx|12l|o
+Gästehaus Krämer|mh||2|Petersbergstraße 42|56858||1gl|126|o
+Gästehaus Elisabeth|mh|||Bachtalstraße 16|56858||1fu|12q|o
+Gästehaus Markert|mh|||Fährstraße 4|56858||1h5|12a|o
+Gästehaus Nelius-Kirch|mh|||Bachtalstraße 30|56858||1fa|12z|o
+Straußwirtschaft "Zur Forelle"|mh|||Neugartenstraße 15|56858||1h2|12g|o
+Weingut Rolf Croeff|mh|||Moseluferstraße 18|56858||1gr|120|o
+"Zur Blauen Traube"|ap|||Moseluferstraße 11|56858||1h3|125|mo
+Apartements & Ferienwohnung Amlinger & Sohn|ap||||||1gu|121|mo
+Weingut Amlinger & Sohn|ap|||Moseluferstraße 17|56858||1gs|121|mo
+Zecherhof|ap||||||1gw|12x|mo

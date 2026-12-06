@@ -1,0 +1,4 @@
+@de_straufurt|51.0|10.8|de|Straußfurt
+Am Hölzchen|h||||||194|1j8|o
+Am Staudamm|h|||Dorfstraße 1|99634||15v|1fi|o
+Schloss-Pension Gebesee|ap||||||wi|10t|mo

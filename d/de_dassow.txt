@@ -1,0 +1,10 @@
+@de_dassow|53.8|10.7|de|Dassow
+Gutshaus Harkensee|h||||||176|251|o
+Eichenallee33.de|ap||3|Eichenallee 33|23942||14c|1r0|mo
+Appartement touristique (nom non renseigné)|ap|4|||||zv|2a6|mo
+Appartement touristique (nom non renseigné)|ap|||Am Park 41|23942||10f|22h|mo
+Auszeit|ap|||Buchenweg 35|23942||155|1xv|mo
+Blockhaus|ch||||||zq|2a1|mo
+Ferienhof Seiler|ch||||||w1|1gd|mo
+Ferienwohnungen|ap|||Straße des Friedens 17|23942||18t|1ut|mo
+Gutshof Rosenhagen|ap|||Willsincken-Koppel 6|23942||197|1um|mo

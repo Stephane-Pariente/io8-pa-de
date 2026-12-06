@@ -1,0 +1,4 @@
+@de_welle|53.1|9.6|de|Welle
+Hotel Dimas|h|||Hauptstraße 18|21261||12m|1k1|o
+Ferienwohnung|ap|||Am Mühlenberg 14|21261||13k|1bm|mo
+Ferienwohnung Wentzien|ap|||Moorstraße 3|21261||11m|1k3|mo

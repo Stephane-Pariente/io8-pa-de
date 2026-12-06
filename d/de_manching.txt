@@ -1,0 +1,5 @@
+@de_manching|48.6|11.3|de|Manching
+Hotel Manchinger Hof|h|3|32|Geisenfelder Straße 15|85077||wi|1is|o
+Gasthof Euringer|h||||||ve|179|o
+Gastpark Hotel|h|||Weberstraße 5|85077||vv|1e4|o
+Hotel Sandner|h|||Ingolstädter Straße 31|85077||wh|1gm|o

@@ -1,0 +1,5 @@
+@de_panketal|52.5|13.4|de|Panketal
+Akropolis|mh|||Dorfstraße 12|16341||ze|142|o
+LEO's Restauration & Pension|mh|||Schönower Straße 59|16341||178|12e|o
+Restaurant & Pension Walgreter|mh|||Heinestraße 23|16341||16f|xz|o
+Zur Panke|h||||||18b|10k|o

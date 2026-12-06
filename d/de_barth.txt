@@ -1,0 +1,16 @@
+@de_barth|54.2|12.6|de|Barth
+Hotel Speicher Barth|h|4|43|Am Osthafen 2|18356||1bb|10g|o
+Hotel Pommernhotel Barth|h|3|31|Divitzer Weg 2|18356||15f|y8|o
+Maehlmann|mh||||||18m|wm|o
+Pension Eshramo|h||||||1b1|z2|o
+Pension Rotfuchs|mh|||Badstüberstraße 11|18356||1ar|z8|o
+Seeblick|mh|||Hafenstraße 8|18356||1ba|zg|o
+Sur La Mer|mh|||Am Westhafen 24|18356||1bg|z8|o
+Appartement touristique (nom non renseigné)|ap|||Wieckstraße 16|18356||1ar|zr|mo
+Ferienhaus Elke|ch|||Gertrudenstraße 16|18356||1az|x2|mo
+Ferienhaus Hängematte|ch|||Sundische Straße 133|18356||18c|12b|mo
+Ferienhaus Ostseesonne|ch|||Kenzer Landweg 5|18356||18n|112|mo
+Haus Birgit|ch|||Amselweg 3|18356||1av|ry|mo
+Kavaliershaus Barth|ap|||Klosterstraße 4|18356||1az|zc|mo
+ROR-Hus|ap||||||196|zc|mo
+Speicherresidenz Barth/Speicher II|ap||||||1b8|106|mo

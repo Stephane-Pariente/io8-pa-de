@@ -1,0 +1,5 @@
+@de_kronsgaard|54.6|9.8|de|Kronsgaard
+Landhaus Ostseeblick|mh|||Pottloch 3|24395||12j|1ca|o
+Appartementanlage Godewind|ch|||Dänische Straße 11|24395||z9|1eg|mo
+Ostseequartier|ch|||Dänische Straße 8|24395||ze|1eb|mo
+Villa Kunterbunt|ch|||Pferdekoppel 20|24395||10j|1ar|mo

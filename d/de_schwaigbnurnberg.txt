@@ -1,0 +1,4 @@
+@de_schwaigbnurnberg|49.3|11.0|de|Schwaig b.Nürnberg
+Roter Löwe|mh|||Wieseneckstraße 1|90571||1c1|1ft|o
+Schwaiger Hof|h|||Röthenbacher Straße 1b|||1bw|1jo|o
+Weisses Ross|h|||Schwaiger Straße 2|90571||1e1|1jl|o

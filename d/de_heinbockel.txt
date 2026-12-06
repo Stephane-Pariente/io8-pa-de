@@ -1,0 +1,4 @@
+@de_heinbockel|53.4|9.2|de|Heinbockel
+Gasthof Hellwege|h|||Alte Dorfstraße 25|21726||153|y9|o
+Landhaus Hagenah|h|||An der Bundesstraße 2|21726||13r|xs|o
+Waldhaus Sunde|ch||||||1bm|sj|mo

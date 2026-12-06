@@ -1,0 +1,18 @@
+@de_zahnaelster|51.7|12.6|de|Zahna-Elster
+Herberge Prühlitz|mh||2|Prühlitz 10|06895||14g|13p|o
+Gästehaus Logis|mh|||Am Rathaus 5|06895||1n1|1fq|o
+Gästepension Elsterland am Sport- und Freizeitpark|mh|||Betonwerkstraße 5|06895||111|1nr|o
+Hotel Zum Anker|h|||Markt 18|06895||zc|1r2|o
+Kanuverein Harmonie|ah|||Elbstraße 9p|06895||zk|1p1|o
+Pension "Herberge Prühlitz" Mühlanger|mh|||Prühlitz 10|06895||14g|13p|o
+Pension Böttger|mh|||Klebitzer Straße 21|06895||1o4|1kd|o
+Pension Hiob|mh|||Wittenberger Allee 42|06895||zw|1oc|o
+Pension Lindeneck|mh|||Prühlitz 16|06895||14h|142|o
+Pension Meißner|mh|||Zörnigaller Straße 14|06895||1gx|171|o
+Vogt`s Hofpension 2a|mh|||Hohndorfer Straße +Elberadweg 2a|06895||166|y9|o
+Zum Holzwurm|mh|2||Schulstraße 21|06895||15w|14y|o
+Zum Schiffchen|mh|||Gallin 7|06895||11y|17v|o
+Elbflair Übernachtungen|ap|||Gielsdorfer Straße 4|06895||zm|1rd|mo
+Haus Gallin|ap|||Gallin 8|06895||11z|17r|mo
+Maison d'hôtes (nom non renseigné)|mh|||Zörnigaller Straße 14|06895||1gx|171|mo
+Schloss Bülzig|ch|||Schloßstraße 7|06895||1h3|17z|mo

@@ -1,0 +1,21 @@
+@de_nittel|49.5|6.3|de|Nittel
+Hotel Zum Mühlengarten|h|3|27|Uferstraße 5|54453||16u|13e|o
+Landhotel Gales|h||23|Bergstraße 6|54453||yc|10m|o
+Culinarium Schlafgut|mh||14||||168|14c|o
+Culinarium|mh||7|Weinstraße 5|54453||16q|13o|o
+Gästehaus Birgit und Bernd Frieden|mh||6|Uferstraße 4|54453||170|13f|o
+Weingut und Pension Heinz Dostert|mh||4|Im Stolzenwingert 24|54453||175|148|o
+Weingut & Gästehaus J. Dostert|mh|4|2|Moselstraße 45|54453||16s|13x|o
+Dostert-Schmitt|mh|||Kirchenweg 5|54453||172|141|o
+Gästehaus Karl Sonntag|mh|||Kirchenweg 22|54453||16q|14c|o
+Gästehaus Zilliken|mh|||Weinstraße 18|54453||16l|13s|o
+Haus Ursel|h||||||16l|144|o
+Weingut Hubertus M. Apel|mh|||Weinstraße 26|54453||16d|147|o
+Appartement touristique (nom non renseigné)|ap||||||15y|160|mo
+Ferienwohnung Peter Hein|ap||||||114|13f|mo
+Gästehaus Vis à Vis|ap|||Kirchenweg 7|54453||173|145|mo
+Haus Oberberg|ap|||Auf Merschel 10|54453||16n|14y|mo
+Kölliger Hirtenhaus|ap|4||Am Hirtenhaus 5|54453||113|14r|mo
+Sleep & Go|ap|||Weinstraße 42|54453||16d|14y|mo
+Weingut Hemmerling-Pinnel|ap|||Kirchenweg 3|54453||17g|13r|mo
+Winzerhof Greif|ap|||Kirchenweg 11a|54453||170|146|mo

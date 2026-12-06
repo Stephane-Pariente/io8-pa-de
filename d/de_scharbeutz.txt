@@ -1,0 +1,50 @@
+@de_scharbeutz|53.8|10.5|de|Scharbeutz
+Appartementhaus Undine|mh|||Eekkampstraße 8|23683||1ny|20u|o
+Arthotel|h|||Möwenberg 1a|23683||1r4|1xu|o
+Bayside|h|||Strandallee 130a|23683||1rf|1zc|o
+Butz|h|||Hackendohrredder 3|23684||1mw|1j1|o
+DJH Jugendherberge Scharbeutz-Strandallee|ah|3||Strandallee 98|23683||1tq|1xl|o
+Ferienresort Gronenberger Mühle|h|||Gronenberger Mühle 2|23684||1uf|1lp|o
+Gran BelVeder|h|||Strandallee 146|23683||1mb|231|o
+Gästehaus Brockmann|mh|||Strandallee 49|23683||1wl|1xe|o
+Gästehaus Schäfersruh|mh|3||Waldweg 10|23683||1x0|1vk|o
+Haus am Hang|mh|3||Am Hang 10|23683||1pr|206|o
+Haus am Meer|h||||||1ut|1xa|o
+Hofcafé Sachsenhof|mh|||Gärtnerstraße 29|23684||1pi|1ko|o
+Hotel Maris|h|||Strandallee 10|23683||1xs|1xx|o
+Meerzeit|h|3||Bahnhofstraße 9|23683||1y7|1xo|o
+Petersen´s Landhaus|h||||||1q1|1xn|o
+Strand Hotel|h|||Strandallee 124|23683||1rr|1yv|o
+Villa Erlenweg|mh|||Erlenweg 7|23683||1o9|200|o
+Wennhof|h|||Seestraße 62|23683||1pm|1xa|o
+Zeitlos Hotel Garni|h|||Sierksdorfer Weg 1|23683||1yf|1ya|o
+Appartementhaus Miramar|ap|4||Seestraße 13|23683||1r4|1yh|mo
+Appartements Strandpalast|ap|||Strandallee 13|23683||1xo|1xv|mo
+Baltic Appartements|ap||||||1se|1yd|mo
+Beau Rivage|ap|||Neue Bergstraße 4|23683||1ru|1yb|mo
+Drei-Glocken-Haus|ch||||||1mg|1yo|mo
+Duckdalben|ch|||Strandallee 74|23683||1vb|1x8|mo
+Erholung|ap||||||1xe|1xo|mo
+Ferienappartements Holm Haffkrug|ch||||||1y7|1wu|mo
+Ferienhäuser Lübecker Bucht|ch||||||1yz|1rm|mo
+Ferienwohnung BEACH INN Scharbeutz|ap|||Am Hang 15|23683||1pg|20g|mo
+Ferienwohnungen.Spieß|ap|||Dorfstraße 1a|23629||1gs|1b0|mo
+Germania|ap||||||1xe|1xo|mo
+Gästehaus Nina 2|ch|||Störtebekerstieg 5|23683||1q6|1yj|mo
+Haus Gertrud|ch|||Strandallee 54|23683||1wc|1xb|mo
+Haus Windrose|ap|||Strandallee 122|23683||1ry|1yq|mo
+Haus am Heidebeck|ap|||Möwenberg 23|23683||1ru|1xl|mo
+Heimat|ch|||Strandallee 44|23683||1wo|1xf|mo
+Maison d'hôtes (nom non renseigné)|mh|||Uhlenflucht 1|23684||1qi|1k4|mo
+Maris II|ch|||Strandallee 16|23683||1xj|1xu|mo
+Seaside|ch|||Strandallee 72|23683||1vg|1x9|mo
+Seehaus zur Strandbrücke|ch|||Strandallee 9|23683||1xt|1xy|mo
+Seetempel|ap|||Strandallee 99|23683||1tb|1xn|mo
+Strand-Residenz|ch|||Strandallee 70|23683||1vk|1x8|mo
+Strandhaus Haffkrug|ch|||Strandallee 28|23683||1x6|1xm|mo
+Strandvilla Haffkrug|ch|||Strandallee 29|23683||1x4|1xl|mo
+Villa Ocean Time|ap||||||1v4|1x9|mo
+Villa Ocean View|ap||||||1v6|1x8|mo
+Villa Seestern|ch|||Dorfstraße 64|23683||1x6|1v8|mo
+Witthus|ap|||Hansastraße 8|23683||1rn|1yi|mo
+Zufriedenheit|ch|||Strandallee 43|23683||1wp|1xf|mo

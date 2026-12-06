@@ -1,0 +1,9 @@
+@de_groefehn|53.2|7.4|de|Großefehn
+Altes Dichterhaus|h|||An der Seefahrtsschule 1|26629||19z|ym|o
+Hotel Restaurant Kastanjehoff|h|||Leerer Landstraße 31|26629||1a7|xw|o
+Landhaus Feyen - Hotel & Restaurant|h|3||Auricher Landstraße 28|26629||1ia|1b3|o
+SkandiFlair|mh|||Waterpad 1|26629||199|wi|o
+Fehnhaus Peters|ch||3|Neue Wieke Nord 23|26629||1h1|193|mo
+Chalet (nom non renseigné)|ch||||||198|vv|mo
+Ferienwohnung Stulken Wohnen am Park|ap|||Kanalstraße Nord 262a|26629||1ph|27r|mo
+Schleusenheusken|ch|4||Kanalstraße Süd 14|26629||1jg|1d6|mo

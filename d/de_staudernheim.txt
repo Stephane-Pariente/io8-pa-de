@@ -1,0 +1,4 @@
+@de_staudernheim|49.6|7.5|de|Staudernheim
+Ferienwohnung "Schappert"|ap|||Tannenstraße 9|55568||1f2|1hz|mo
+Ferienwohnung "Schmid"|ap|||Rosenstraße 16|55568||1ey|1id|mo
+Ferienwohnung am Disibodenberg|ap||||||1cn|1gh|mo

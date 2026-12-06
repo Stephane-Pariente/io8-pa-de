@@ -1,0 +1,10 @@
+@de_piesport|49.7|6.8|de|Piesport
+Weingut Lehnert-Veit|mh||15||||1eu|zj|o
+Hotel Moselblick|h||12|Moselstraße 20|54498||1b5|yw|o
+Gasthof Moselloreley|h|||Moselstraße 16|54498||1ca|zk|o
+Hotel Moselpanorama|h|||Am Berg 1|54498||1gk|uc|o
+Hotel Piesporter Goldtröpfchen|h|||Am Domhof 5|54498||1fs|wd|o
+Karthäuserhof|mh||||||1f0|zh|o
+Schanz. Hotel.|h||||||1de|z4|o
+Schenden|ch|3|3|St. Martinstraße 16|54498||1dc|ys|mo
+Alt Müstert Ferien Appartements|ch|||St. Martinstraße 85|54498||1et|zr|mo

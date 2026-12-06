@@ -1,0 +1,6 @@
+@de_krummennaab|0|0|de|Krummennaab
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Grandlhof|ap|||Ackerstraße 9|92703||||m|1
+KaSa Pöllmann|ap|||Trautenberg 8a|92703||||m|1
+NaturCamp Steinwald - Campingplatz am See|cp|||Erlenweg 10|92703||||m|1
+NaturResort Steinwald|ap|||Erlenweg 10|92703||||m|1

@@ -1,0 +1,13 @@
+@de_achslach|48.8|12.8|de|Achslach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof-Pension "Zur Post"|pe|||Am Kirchplatz 1|94250|||||1
+Gasthof-Pension Kraus, Lindenau|pe|||Lindenau 24|94250|||||1
+Happy Hirsch Restaurant und Hotel Hirschenstein|h|||Lindenau 44|94250|||||1
+Paulas Bauernhof|pe|||Lindenau 96|94250|||||1
+Pension -Familie & Wellness „Hirschenstein“|h|||Lindenau 44|94250||194|vw|o
+Wellnesshotel Deine Auszeit|h|||Zeitlsäge 4|94250|||||1
+Berghof Steinbauer|ap|||Berghaus 6, Lindenau|94250||||m|1
+FeWo Lindenhof|ap|||Kirchbergstr. 15|94250||||m|1
+Ferienhof - Oedhof|ap|||Oed 2|94250||||m|1
+Ferienidylle Brunnersäge|ap|||Brunnersäge 1|94250||||m|1
+Ferienwohnung Penzkofer|ap|||Lindenau 57|94250||||m|1

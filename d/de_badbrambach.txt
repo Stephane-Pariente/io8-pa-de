@@ -1,0 +1,10 @@
+@de_badbrambach|50.0|12.1|de|Bad Brambach
+Landhotel Jungbrunnen|h|||Sprudelweg 8|08648||1pg|1kl|o
+Parkhotel|h|||Oberreuther Straße 3A|08648||1pr|1jv|o
+Pension & Gasthof Fickert|mh||||||1pm|1mo|o
+Pension Egerlandblick|mh|||Am Südhang 5|08648||1ey|1lx|o
+Pension Grimm|mh||||||1p9|1m1|o
+Sante Royale Bad Brambach Resort|h|||Badstraße 45|08648||1pj|1j8|o
+Untere Rauner Mühle|mh|||Raunergrund 10|08648||209|1jd|o
+Ferienhaus Casa Nero|ch||||||1pr|1m4|mo
+Gästehaus Siebert|ap||||||1qn|1n7|mo

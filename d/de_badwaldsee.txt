@@ -1,0 +1,11 @@
+@de_badwaldsee|47.7|9.6|de|Bad Waldsee
+Altes Tor|h||||||1pe|16n|o
+Gasthof Kreuz|h|2||Gut-Betha-Platz 1|88339||1ph|168|o
+Grüner Baum|h|||Hauptstraße 34|88339||1pd|16z|o
+Gästehaus Rössle|mh|||Wurzacher Straße 30|88339||1oy|17t|o
+Hotel Pension Beck|h||||||1nb|199|o
+Hotel-Gasthaus Adler|h|||Bundesstraße 15|88339||1id|xw|o
+Landgasthof Kreuz|mh|||3|||1wt|17s|o
+Parkhotel|mh|||Badstraße 30|88339||1n8|191|o
+Ferienwohnungen Gartenstadt|ch||||||1oz|19a|mo
+Gut Hügle|ap||||||1pf|16h|mo

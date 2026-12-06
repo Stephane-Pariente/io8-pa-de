@@ -1,0 +1,70 @@
+@de_wertach|47.4|10.2|de|Wertach
+Allgäuhaus Wertach - Kolping-Familienferienzentrum|h||15|Kolpingstraße 2-5|87497||1nw|1s8|o
+Hotel Jörg - Zimmer + FeWo|h||15||||1k9|1mc|o
+Hotel Alpenhof Reuterwanne|h||14||||1g1|1ul|o
+Landhaus Pension Sonnwinkl|mh||9||||1k9|1lt|o
+Gästehaus Manthey - Zimmer + FeWo|mh|3|5|Marktstraße 42|87497||1k3|1m2|o
+Gästehaus Thoma - Zimmer + FeWo|mh|3|5||||1hu|1m8|o
+Landhaus Karolingerhof - Zimmer + FeWo|mh|4|4||||1l1|1md|o
+beim Keller - Zimmer|mh||4||||1jw|1m8|o
+Gästehaus "Zur Schmiede" - Zimmer + FeWo|mh|3|3||||1k2|1o8|o
+Gästehaus Prutscher - Zimmer + FeWo|mh|3|3||||1hz|1md|o
+Gästehaus Simlacher - Zimmer|mh||3||||1i4|1m4|o
+Landhaus Knoll - Zimmer|mh||2||||1kx|1n3|o
+Ferienwohnung Erd|ap||4|Doktor-Bach-Straße 9|87497||1k7|1m7|mo
+Ferienwohnung Sonnenbichel|ap||4||||1ht|1mf|mo
+Ferienwohnung Panoramaweg|ap||3|Panoramaweg 17|87497||1le|1mh|mo
+Bichler-Hof - Ferienwohnungen + Zimmer|ap|5|1||||1hr|1m7|mo
+Landhaus Eggel - FeWo + Zimmer|ap|4|1||||1in|1ti|mo
+Appartement touristique (nom non renseigné)|ap||||||1l8|1me|mo
+Basti|ap||||||1l8|1mr|mo
+Die Kleine Sennerei - Ferienwohnungen|ap||||||1ip|1ts|mo
+Dieng - Ferienwohnungen|ap|3|||||1la|1mh|mo
+Ferien- und Ponyhof - Ferienwohnungen|ap|3|||||1kl|1mz|mo
+Ferienhaus Hoffmann|ap|4|||||1jx|1lx|mo
+Ferienhaus Hoffmann - FeWo|ap|4|||||1jx|1mf|mo
+Ferienhaus Hoffmann - Ferienwohnungen|ap||||||1jv|1mn|mo
+Ferienhaus Knoll - Ferienwohnungen|ap|4|||||1ir|1p4|mo
+Ferienhof Weißenbach - Ferienwohnungen|ap|4|||||1ih|1oz|mo
+Ferienhäuser Guckler - Ferienwohnungen|ap|4|||||1jv|1ms|mo
+Ferienwohnung A. u. E. Martin|ap||||||1jq|1nj|mo
+Ferienwohnung Am Berg|ap||||||1kw|1l4|mo
+Ferienwohnung Beyer|ap|3|||||1jr|1lr|mo
+Ferienwohnung Buchenberg|ap||||||1q1|1gi|mo
+Ferienwohnung Franz u. Carmen Jörg|ap|3|||||1jt|1k8|mo
+Ferienwohnung Michael u. Elvi Fink|ap||||||1lo|1mh|mo
+Ferienwohnung Patrick Bay|ap||||||1la|1lz|mo
+Ferienwohnung Speker|ap|4|||||1hz|1mh|mo
+Ferienwohnung Springer|ap|3|||||1iw|1k1|mo
+Ferienwohnungen Rau|ap|4|||||1jd|1js|mo
+Florian Gebhart - Ferienwohnung|ap|3|||||1kb|1ky|mo
+Gästehaus "Im Haag" - Ferienwohnungen|ap|3|||||1ju|1no|mo
+Gästehaus Beim Posthalter|ap||||||1kd|1n4|mo
+Gästehaus Bergblick - Ferienwohnung|ap||||||1l2|1m6|mo
+Gästehaus Erd - Ferienwohnung|ap||||||1k8|1o8|mo
+Gästehaus Gerwien - Ferienwohnung|ap||||||1jq|1kj|mo
+Gästehaus Hartung - Ferienwohnungen|ap|4|||||1l4|1m6|mo
+Gästehaus Heim - Ferienwohnung|ap||||||1kk|1ne|mo
+Gästehaus Helber - Ferienwohnungen|ap||||||1lc|1lw|mo
+Gästehaus Konrad - Ferienwohnungen|ap|3|||||1jr|1nf|mo
+Gästehaus Nattererhof - Ferienwohnungen|ap||||||1jh|1jp|mo
+Gästehaus Petra Müller - FeWo|ap|5|||||1kj|1nb|mo
+Gästehaus Striegl - Ferienwohnungen|ap|4|||||1if|1n5|mo
+Gästehaus Zeberle - FeWo|ap|5|||||1ix|1k6|mo
+Hafnar|ap||||||1jx|1m3|mo
+Haus Blenk - Ferienwohnungen|ap|3|||||1nb|1gn|mo
+Haus Epp - Ferienwohnungen|ap|4|||||1jl|1k0|mo
+Haus Fritz - Ferienwohnungen|ap||||||1jn|1kj|mo
+Haus Hoffmann - Ferienwohnungen|ap|4|||||1jx|1md|mo
+Haus Jörg - Ferienwohnungen|ap||||||1jt|1k9|mo
+Haus Wannenblick - Ferienwohnungen|ap|4|||||1ko|1nl|mo
+Haus am Berg - Ferienwohnung|ap||||||1kw|1ll|mo
+Haus am Sonnenhang - Ferienwohnung|ap||||||1l3|1ls|mo
+Ingrid Cordella - Ferienwohnungen|ap||||||1i1|1m6|mo
+Landhaus Fischer - Ferienwohnungen|ap||||||1jy|1l0|mo
+Landhof Helmut Müller - Ferienwohnungen|ap|4|||||1kk|1n5|mo
+Lochbihlerhof - Ferienwohnungen|ap|4|||||1kp|1mm|mo
+Monika - Ferienwohnung|ap|3|||||1lk|1lz|mo
+Rief-Hof - Ferienwohnung|ap||||||1kp|1mz|mo
+Sonnenschein|ap|5||Am Nattererhof 34|87497||1jr|1jz|mo
+Volker Knoll - Ferienwohnung|ap||||||1ll|1me|mo

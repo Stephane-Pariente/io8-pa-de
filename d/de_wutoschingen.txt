@@ -1,0 +1,4 @@
+@de_wutoschingen|47.5|8.2|de|Wutöschingen
+Hotel Bahnhof-Erzingen|h||||||18h|1rz|o
+Schattenmühle|mh|||1|79793||1cb|1dq|o
+Shanghai Garten|mh|||Hauptstraße 81|||183|1re|o

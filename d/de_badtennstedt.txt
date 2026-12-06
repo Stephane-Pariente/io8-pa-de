@@ -1,0 +1,3 @@
+@de_badtennstedt|51.0|10.7|de|Bad Tennstedt
+Pension Hehrlich|mh|3|4|Mühlenstraße 2a|99955||16c|14r|o
+Zum Anker|h|||Langensalzaer Straße 1|99955||177|10v|o

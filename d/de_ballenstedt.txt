@@ -1,0 +1,15 @@
+@de_ballenstedt|51.5|11.0|de|Ballenstedt
+Bernstein Schlosshotel Ballenstedt|h||49|Schlossplatz 1|06493||1op|1pe|o
+Hotel auf der Hohe|h||25|Auf der Hohe 1|06493||1r6|208|o
+Schlossbahnhof Ballenstedt|mh||3|Bebelstraße 19|06493||1q6|1qm|o
+Gasthof Friedrich von Bernburg|h|||Allee 44|06493||1p0|1qe|o
+Gäste & Seminarhaus Harz|h|||Neue Bahnhofstraße 2|06493||1q1|1wb|o
+Pension|mh||||||1uj|290|o
+PfadfinderZentrum Ostharz|ah|||Touristenstation 2|06493||1cb|1ay|o
+Appartements Residenz Jacobs|ap|||Allee 36|06493||1ot|1pm|mo
+Ferienhaus "Gänsetrappe"|ch|||Alte Marktstraße 4|06483||1p2|1vp|mo
+Ferienhaus Harzvorland|ch|||Zehlinger Weg 148d|06493||20h|1uq|mo
+Ferienhaus Münch im Harz|ch|||Thomas-Mann-Straße 28|06493||1o5|1tt|mo
+Ferienwohnung Kobe|ap||||||1o1|1rr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1nq|1qr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1nz|1q7|mo

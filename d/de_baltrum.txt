@@ -1,0 +1,56 @@
+@de_baltrum|53.6|7.2|de|Baltrum
+Strandhof|h||45|Westdorf 123|26579||zz|1dy|o
+Dünenschlößchen|h|||48|26579||z3|1ez|o
+Haus Antje|mh|||148|26579||zr|1di|o
+Haus Elfriede|mh|||182|26579||zv|1dd|o
+Haus Seepferdchen|mh|||164|26579||zq|1cu|o
+Haus Topplicht|mh|||213|26579||zg|1ft|o
+Haus am Wäldchen|mh|||183|26579||zr|1fh|o
+Haus an der See|mh|||200|26579||zu|1ao|o
+Hotel Fresena|h|||55|26579||zh|1c5|o
+Hotel Strandburg|h|||139|26579||zx|1dr|o
+Hus Hörn van Diek|mh|||83|26579||zs|1am|o
+Hus Waterkant|mh|||116|26579||zl|1ab|o
+NTB Jugendbildungsstätte|ah|||176|26579||yr|1ju|o
+Naturhotel Baltrum|h|||171|26579||zk|1er|o
+Pension Haus Katharine|mh|||207|26579||zf|1b2|o
+Pension Lottmann|h|||62|26579||z6|1b0|o
+Sealords|h|||122|26579||ze|1eu|o
+Seehof|h|||86|26579||zm|1bx|o
+Strandhotel Wietjes|h|||58|26579||100|1bg|o
+Surferhus|mh|||194|26579||zk|1b7|o
+Witthus|h|||137|26579||z7|1a8|o
+Ferienhaus To Hus|ch||3|80|26579||zz|1b2|mo
+Appartement touristique (nom non renseigné)|ap|||197|26579||zj|19p|mo
+Appartement touristique (nom non renseigné)|ap|||17|26579||zb|1b2|mo
+Appartement touristique (nom non renseigné)|ap|||Westdorf 145|26579||zv|1dt|mo
+Appartement touristique (nom non renseigné)|ap|||261|26579||z5|1f7|mo
+Appartement touristique (nom non renseigné)|ap||||||yt|1g5|mo
+Arche Munier|ap|||21a|26579||zo|1ax|mo
+Eilers Ferienwohnungen|ap|||77|26579||zs|1b1|mo
+Ferienhaus Atlantis|ap|||256|26579||zw|1b0|mo
+Ferienwohnung Zweite Heimat|ap|||247|26579||zn|1aj|mo
+Haus Anneliese|ap|||111|26579||z4|1eu|mo
+Haus Christa|ap|||191|26579||zd|1aa|mo
+Haus Deichgraf|ap|||151|26579||zx|1b4|mo
+Haus Gritta|ap||||||zc|1ey|mo
+Haus Hufeisen|ap|||98|26579||zr|1at|mo
+Haus Meeresleuchten|ap|||71a|26579||zr|1cq|mo
+Haus Sanddorn|ap|||211|26579||zm|1a1|mo
+Haus Seewind|ap||||||zc|1f1|mo
+Haus Sonnenschein|ap|||147|26579||zq|1c3|mo
+Haus Sylvia|ap|||23|26579||zo|1b7|mo
+Haus am Strand|ap|||Westdorf 143|26579||105|1dm|mo
+Hiev up|ap|||264|26579||zk|1bf|mo
+Hus Duckdi|ch||||||zl|1cy|mo
+Hus Upstalsboom|ap|||266|26579||zk|1fh|mo
+Inselheide|ap|||186|26579||zb|1eq|mo
+Inselhus|ap|||303|26579||102|1dw|mo
+Maison d'hôtes (nom non renseigné)|mh|||35|26579||yw|1g3|mo
+Nordseeblick|ap|||133|26579||zv|1av|mo
+Seemöve|ap|||108|26579||z7|1a4|mo
+Sonnenblick|ap|||106|26579||z5|1eq|mo
+Strandschlösschen|ap|||Westdorf 96|26579||105|1dr|mo
+Strandvilla Christine|ap|||124|26579||100|1bn|mo
+Villa Baltrum|ap|||275|26579||zm|1al|mo
+Westhook|ap|||324|||z9|1bh|mo

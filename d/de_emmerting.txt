@@ -1,0 +1,4 @@
+@de_emmerting|48.0|12.6|de|Emmerting
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension Hildegard|pe|||Hauptstr. 63|84547||1k7|19b||1
+Gästehaus Schweiger|x|||Bruckerstr. 27|84547||1ft|15a|m|1

@@ -1,0 +1,5 @@
+@de_moosthenning|48.5|12.3|de|Moosthenning
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Ismair|pe|||Schlossangerstraße 2|84164|||||1
+Gasthof Scheuenpflug|pe|||Dreifaltigkeitsberg 3|84164|||||1
+Gasthof Sigle|h|||Oberschellhart 1|84164||1g9|16k|o

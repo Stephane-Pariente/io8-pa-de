@@ -1,0 +1,18 @@
+@de_gengenbach|48.2|7.9|de|Gengenbach
+Huberhof Gengenbach-Fußbach|mh||2||||1ab|tr|o
+Baden-Powell-Haus|ah|||Koppenwaldstraße 1|77723||1e5|12i|o
+Die Reichsstadt|h|4||Engelgasse 33|77723||1ky|vz|o
+Evangelisches Jugendheim Schindelhof|ah||||||1xd|uv|o
+Eventhotel Pfeffer und Salz|h|||Mattenhofweg 3|77723||1mx|yj|o
+Ferienhof Erdrich|h|||Bergach 12|77723||1d8|12k|o
+Gasthof Hirsch|h|||Grabenstraße 34|77723||1l3|vy|o
+Hotel Restaurant Sonne|h|||Hauptstraße 23|77723||1kl|vu|o
+Landgasthof Pension Rössle|mh|||Reichenbachtal 57|77723||1ru|wz|o
+Roserhof Gengenbach|mh|||Einachstraße 15|77723||1jl|z7|o
+Schwarzwald Hotel|h|||In der Börsiglache 4|77723||1jk|v2|o
+Stadthotel Pfeffermühle|h|3||Oberdorfstraße 24|77723||1lg|wl|o
+Appartement touristique (nom non renseigné)|ap||||||1mo|uz|mo
+Ferienwohnung Josef Geiger|ap|||Oberdorfstraße 52|77723||1ly|xx|mo
+Gänsbühl Appartement N° 1|ap||||||1l2|w4|mo
+Gästehaus Heller|ap|||Wolfsweg 20|77723||1nh|y0|mo
+Haus Roser|ap||||||1kg|w0|mo

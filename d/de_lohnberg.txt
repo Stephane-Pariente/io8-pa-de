@@ -1,0 +1,6 @@
+@de_lohnberg|50.4|8.1|de|Löhnberg
+Landgasthof Bei Kleins|mh||9|Vorderstraße 7|35792||uv|1bx|o
+Big Sky Ranch|mh|||Steinkehof 1|35792||yu|126|o
+Hotel Zur Krone|h|||Obertorstraße 1|35792||ux|1bd|o
+Ferienwohnung Ketter|ap|3||Talhofstraße 3|35792||wu|1g6|mo
+Ferienwohnung Voss-Porter|ap|3||Biskirchener Straße 4b|35792||11i|19f|mo

@@ -1,0 +1,5 @@
+@de_edesheim|49.1|8.0|de|Edesheim
+Gästehaus Weingut Bourdy|mh||||||18f|zv|o
+Hotel Schloss Edesheim|h|4|||||196|10t|o
+Hotel • Restaurant Wein-Castell|h||||||19a|11g|o
+Gästehaus De Schlofwandler|ch|||Ruprechtstraße 49|67483||186|z4|mo

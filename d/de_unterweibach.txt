@@ -1,0 +1,5 @@
+@de_unterweibach|50.5|11.0|de|Unterweißbach
+Bettenhaus "Goldene Lichte"|ah||5|Lichtetalstraße 38|98744||vh|1al|o
+Gasthof "Forelle"|mh|||Quelitzer Straße 12|98744||tt|1cv|o
+Zum Hirsch|mh|||Lichtetalstraße 20|98744||vw|1ab|o
+Chalet (nom non renseigné)|ch||||||vi|1be|mo

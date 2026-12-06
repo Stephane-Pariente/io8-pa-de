@@ -1,0 +1,9 @@
+@de_stein|49.2|10.1|de|Stein
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Kunstquartier|h||23|Hauptstraße 32-34|||1nf|722|o
+Gasthof Schwarzer Adler|mh|||Gutzberger Dorfstraße 20|90547||1gy|6p0|o
+Geiger’S|mh|||Unterweihersbucher Straße 12|90547||1mb|6y2|o
+Haus Gaby|mh|||Wiesengrund 9|24235||1490|1c9|o
+Hotel zum Rednitzgrund|h|||Gerasmühler Straße 8|90547||1nk|72t|o
+Ostseeheim Stein|ah|||Strandstraße 13|24235||149b|1by|o
+Fremdenzimmer Paliga|x|||Kastanienweg 8|90547||||m|1

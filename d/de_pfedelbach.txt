@@ -1,0 +1,7 @@
+@de_pfedelbach|49.0|9.4|de|Pfedelbach
+Hotel Bürgerstüble|h||13||||1dt|tg|o
+Burgstallhof - Glamping Hohenlohe|h|||Schloßbergstraße 6|74629||1e3|11c|o
+Landhotel Küffner|h|||Max-Eyth-Straße 8|74629||1em|t8|o
+Pension Zum Ochsen|mh||||||1da|17j|o
+Ferienhof Keil|ch||||||15j|17b|mo
+Ferienwohnung Untersteinbach|ap|||Steinbacher Gebirg 17|74629||14r|1al|mo

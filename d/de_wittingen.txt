@@ -1,0 +1,8 @@
+@de_wittingen|52.5|10.6|de|Wittingen
+Bennett's Hotel|h|||Bahnhofstraße 51|29378||1rn|yq|o
+Berliner Hof Rade|mh|||Rade 10|29378||1sr|1e8|o
+Hotel Nöhre|h|||Bahnhofstraße 2|29378||1ri|11m|o
+Landgasthaus Piep|h|||31|29378||1vx|16w|o
+Turmholländermühle Ohrdorf|h||||||1js|1jx|o
+Hôtel (nom non renseigné)|h||||||1dr|sl|mo
+Hôtel (nom non renseigné)|h||||||1rn|yo|mo

@@ -1,0 +1,12 @@
+@de_grundau|50.0|9.0|de|Gründau
+Hotel Gut Hühnerhof|h||38|Gettenbacher Straße 1|63584||1ss|13t|o
+Hotel Euro|h||15|Büdinger Straße 30|63584||1mp|11u|o
+Landgasthof "Zum Bogen"|h||14|Frankfurter Straße 39|63584||1j7|us|o
+Ferien- u. Gästezimmer Grosch|ch|||Untergasse 30|63584||1ma|sb|mo
+Ferien- und Monteurwohnung Grosch|ch|||Schießbergstraße 15|63584||1lz|12l|mo
+Ferienwohnung "Am Borgborn"|ap|||Büdinger Straße 33|63584||1mq|11q|mo
+Ferienwohnung Dietrich Krüger|ap|||Untergasse 51|63584||1lv|rs|mo
+Ferienwohnung Gründau-Breitenborn|ap|||Neue Straße 21|63584||21e|1hm|mo
+Ferienwohnung Rauhut|ap|||Untergasse 40|63584||1m2|s2|mo
+Gästehaus Gründau|ch|||Herzbergstraße 52|63584||1mg|14r|mo
+MKK-Ferienwohnung|ap|||Schillerstraße 24|63584||1kn|vl|mo

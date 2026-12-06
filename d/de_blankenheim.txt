@@ -1,0 +1,19 @@
+@de_blankenheim|50.2|6.5|de|Blankenheim
+DJH Jugendherberge Blankenheim - Burg Blankenheim|ah||44|Burg 1|53945||1u4|162|o
+Alter Bahnhof Mülheim|ah|||Bahnstraße 11|53945||1wi|1eo|o
+Frings-Mühle|h|||Hubertusstraße 29|53945||1bk|26r|o
+Hotel Finkenberg|h|||Giesental 2|53945||1uh|17q|o
+Hotel Schloßblick|h|||Nonnenbacher Weg 6|53945||1tk|163|o
+Jugendhof Finkenberg|ah|||Finkenberg 20|53945||1tw|18w|o
+Jägerhof|h||||||1nm|1xl|o
+Lommersdorfer Mühle|mh||||||1fc|1v8|o
+Pension Breuer|mh||||||1uo|zp|o
+Zur Pfeffermühle|h||||||1c4|1zx|o
+Bastionshaus|ap||5|Burgberg 3|53945||1u1|160|mo
+Appartement touristique (nom non renseigné)|ap||||||1vi|198|mo
+Cabin Lerche|ch|||Waldorfstraße 57|53945||1fq|v7|mo
+Cabin Specht|ch|||Waldorfstraße 59|53945||1fr|v6|mo
+Chalet (nom non renseigné)|ch|||Neuhofer Straße 1|53945||1ny|1x0|mo
+Ferienhaus Linden|ch|||Waldorfstraße 47|53945||1fl|vj|mo
+Gästehaus zur Ahrquelle|ch|||An der Ahrquelle 3|53945||1u4|15j|mo
+Posthalterhof|ap||||||1u2|15f|mo

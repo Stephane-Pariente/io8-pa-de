@@ -1,0 +1,11 @@
+@de_groenluder|50.4|9.4|de|Großenlüder
+Landgasthof Hessenmühle|h||77|Hessenmühle 1|36137||zx|zd|o
+Landgasthaus Jagdhof|h|3|45|Kleinheiligkreuz 1|36137||zq|11k|o
+Traditionsgasthof Zum Lüdertal|mh||13|Fuldaer Straße 13|36137||1cl|1ao|o
+Gasthof Pension Wilkes - Waldschänke|mh|||An der Fuchsliede 38|36137||1dm|1f7|o
+Hessenmühle|h|||Hessenmühle 1|36137||zx|ze|o
+Landgasthof Weinhaus Schmitt|mh|||Am Bahnhof 2|36137||1h6|15r|o
+Landgasthof Zur Linde|mh|||Fuldaer Straße 23|36137||1cb|1bb|o
+Zum Hirsch|h|||Lauterbacher Straße 16|36137||1h3|12x|o
+Sankt Georg|ch||3|Fuldaer Straße 15|36137||1cj|1ar|mo
+Appartments Bude 39|ap|||Vogelsbergstraße 39|36137||149|ww|mo

@@ -1,0 +1,15 @@
+@de_morbach|49.6|6.9|de|Morbach
+Hotel Hochwald-Café|h|3|17|Unterer Markt 2 - 4|54497||1mj|1pn|o
+Gästehaus Hoxel|mh||9|Kreuzweg 24|54497||1c7|1k3|o
+2tHeimat|h|||Am Kirschbaum 55a|54497||1k0|1qn|o
+Best Western Hotel St. Michael|h|4||Bernkasteler Straße 3|54497||1mm|1p8|o
+Freizeithaus Odert|ah|||Blasiusstraße 13|54497||1g2|1bb|o
+Gasthaus zur Brieschmühle|h|||Briesch-Mühle 1|54497||1rz|1e8|o
+Haus Talblick|ah|||Wendelinusstraße 34|54497||1b6|1cf|o
+Motorhotel GUS|h|||Bahnhofsweg 4|54497||1cq|1jm|o
+Alte Burgscheune|ch||||||1j8|14f|mo
+Boardinghouse Morbach|ap|||Bremerwiese 3|54497||1na|1pz|mo
+Chalet (nom non renseigné)|ch|||Hunolstein 61|54497||1jf|15s|mo
+Ferienhaus an der Traumschleife|ch|||Striegelsbungert 8|54497||1wn|25d|mo
+Ferienwohnung Kleeblatt|ap||||||1l1|1oc|mo
+Ferienwohnung Räuberhöhle|ap||||||15r|15d|mo

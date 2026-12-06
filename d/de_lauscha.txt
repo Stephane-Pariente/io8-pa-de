@@ -1,0 +1,6 @@
+@de_lauscha|50.3|11.0|de|Lauscha
+Gasthof "Gollo"|mh||||||1eu|18m|o
+Hotel Beck|h|3||Bahnhofstraße 30|98724||1cc|189|o
+Waldstüble|mh|||Telleweg 27|98724||1h2|1f7|o
+Appartement touristique (nom non renseigné)|ap||||||1d6|11i|mo
+Chalet (nom non renseigné)|ch||||||1dc|11f|mo

@@ -1,0 +1,16 @@
+@de_geiersthal|47.7|11.7|de|Geiersthal
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Gierl|pe|||Kammersdorf/Hauptstr. 40|94244||adg|9wr||1
+Hotel Kramerwirt|h|||Bgm.- Fleischmann-Straße 1|94244||116|1mj||1
+Metzgerei Schiller|mh||||||abt|a02|o
+Motel Irschenberg Süd|mo||||||zz|1lh|o
+Landferienhof Fischer|ap||4|Dorfstraße 8a|94244||ah8|9ss|mo
+Chalet 1868|ch|||Felburg 2|94244||ag0|9wz|mo
+Ferienhaus Panoramablick|ap|||Oberleiten 1|94244||||m|1
+Ferienwohnanlage "Kramerwirt"|ap|||Bgm.- Fleischmann-Straße 1|94244||||m|1
+Ferienwohnung Holzapfel|ap|||Kammersdorf, Steinzenweg 4|94244||||m|1
+Hôtel (nom non renseigné)|h||||||aew|9vg|mo
+Landhof Fischer|ap|||Altnußberg/Dorfstraße 7|94244||||m|1
+Moarhof|ap||||||15b|1gu|mo
+Sunleitn Ferienhäuser am Waldrand|ap|||Felburgweg 1a|94244||||m|1
+Sunleitn Hütten am Waldrand|ap|||Felburgweg 1a|94244||||m|1

@@ -1,0 +1,5 @@
+@de_guderhandviertel|53.4|9.5|de|Guderhandviertel
+Appartement touristique (nom non renseigné)|ap||2|Neßstraße 46|21720||12n|uv|mo
+Appartements Altes Land|ap|||Guderhandviertel 65|21720||11a|v5|mo
+Ferienhaus Ilse|ap|||Neßstraße 38|21720||139|uz|mo
+Ferienwohnung für 6 Personen|ap|||Guderhandviertel 50|21720||12g|ur|mo

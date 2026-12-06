@@ -1,0 +1,80 @@
+@de_quedlinburg|51.6|11.0|de|Quedlinburg
+Acron|h|3|64|Gartenstraße 44a|06484||1h6|182|o
+Hotel Zum Bär|h|3|50|Markt 8-9|06484||1gf|13b|o
+Kurhotel Bad Suderode|h|4|30|Schwedderbergstraße 1-3|06485||yy|wl|o
+Cyriakushaus|ah||23|Kirchplatz 1a|06485||yg|11q|o
+Haus Kehrwieder|h||15|Ellernstraße 19|06485||z5|wt|o
+Hotel Tilia|h||14|Pölkenstraße 50|06484||1g7|14v|o
+Hotel Adelheid|h||10|Hohe Straße 15|06484||1gb|12g|o
+Pension Am Kurzentrum|h||10|Brinkstraße 13|06485||za|wn|o
+Le petit palais|h||8|Schwedderbergstraße 23-27|06485||yy|xl|o
+Hotel-Restaurant "Zum Schloss"|h||6|Mühlenstraße 22|06484||1fo|11k|o
+Wanderherberge "Im Grünen"|ah||4|Grünstraße 20|06485||zv|wf|o
+Am Hoken|h|||Hoken 3|06484||1gr|13d|o
+Am Stadtwall|h|||Hohe Straße 28|06484||1gg|12j|o
+An der Wassermühle|mh|||Kaiser-Otto-Straße 35|06484||1fp|119|o
+Familotel Family Club Harz|h|4||Westerhäuser Straße 43|06484||1h5|101|o
+GutsMuths-Haus|h|||Pölle 39|06484||1gg|145|o
+Hotel "Zum alten Fritz"|h|3||Pölkenstraße 18|06484||1gl|157|o
+Hotel & Restaurant "Hasa"|h|||Marktstraße 21|06485||ya|139|o
+Hotel Domschatz|h|3||Mühlenstraße 20|06484||1fm|11n|o
+Hotel Dorothea Christiane Erxleben|h|||Steinweg 51|06484||1gq|16i|o
+Hotel Maria Aurora|h|||Im Wasserwinkel 1a|06484||1fm|12m|o
+Hotel Schlossmühle|h|||Kaiser-Otto-Straße 29|06484||1fh|11q|o
+Hotel Stubenberg|h|3||Stubenberg 1|06485||xm|122|o
+Hotel Theophano|h|4||Markt 13-14|06484||1gk|138|o
+Hotel Zum Brauhaus|h|||Carl-Ritter-Straße 1|06484||1g7|12k|o
+Hotel garni Am Dippeplatz|h|||Breite Straße 16|06484||1h8|141|o
+Kunst Asyl Art Residence|mh|||Kaiser-Otto-Straße 36|06484||1fm|11d|o
+Landhaus Pusteblume|mh|||Brinkstraße 14|06485||zh|wu|o
+Pension Engelhardt|mh|||Weberstraße 24|06484||1hi|14r|o
+Pension Holzhausen|mh|||Weberstraße 27|06484||1hn|14o|o
+Pension Ingrid|mh|||Weberstraße 30-31|06484||1hl|14u|o
+Pension St. Nikolai|mh|||Pölkenstraße 23|06484||1gr|156|o
+Pension Zur Alten Backstube|mh|||Weberstraße 14|06484||1h8|14x|o
+Pension Zur Alten Druckerei|mh|||Weberstraße 32|06484||1hh|14w|o
+Privatzimmer Ingrid Klindt|mh|||Hohe Straße 19|06484||1ga|12d|o
+REGIOHOTEL Quedlinburger Hof|h|||Harzweg 1|06484||1fa|15r|o
+Romantik Hotel am Brühl|h|||Billungstraße 11|06484||1f6|121|o
+Schlosshotel Zum Markgrafen|h|4||Wallstraße 96|06484||1gu|12p|o
+Sperling|mh|||Steinweg 70|06484||1gu|15o|o
+Stellplatz am Hotel "Am Kurpark"|h|||Jägerstraße 7|06485||z9|xi|o
+Urlaub im Fachwerk|mh|||Klink 3|06484||1h0|147|o
+Urlaub im Fachwerk - Das Sattlerhaus|mh|||Ballstraße 12|06484||1g9|15y|o
+Vorhof zur Hölle|h|||Schuhhof 3-6|06484||1gm|13q|o
+Wyndham Garden Quedlinburg Stadtschloss|h|||Bockstraße 6|06484||1gv|14d|o
+Zum Goldenen Ring|h|||Neuer Weg 1|06484||1g2|13u|o
+Zum Landsknecht|mh|||Weberstraße 13|06484||1h7|14y|o
+Zur Goldenen Sonne|h|||Steinweg 11|06484||1gv|159|o
+Alte Lateinschule|ap|||Marktkirchhof 16|06484||1gx|13l|mo
+Apartmenthaus im Stieg|ap|||Stieg 2|06484||1gp|13s|mo
+Appartementhaus Seiler|ap|||Steinweg 15|06484||1gv|15g|mo
+Appartements Am Brunnen|ap|||Steinweg 78|06484||1gu|15f|mo
+Chalet (nom non renseigné)|ch||||||z3|y7|mo
+Chalet (nom non renseigné)|ch|||Schloßberg 24|06484||1fu|125|mo
+Das Kutscherhäuschen|ch|||Klink 6|06484||1h1|14a|mo
+Ferien im Denkmal|ap||||||1g7|13t|mo
+Ferienhaus Klosterküche|ch|5||Münzenberg 50|06484||1g9|110|mo
+Ferienhaus Marienkloster|ch|||Münzenberg 63|06484||1g7|10z|mo
+Ferienhaus Sander|ch|||Am Bückeberg 3A|06485||11f|zm|mo
+Ferienhaus altes Rathaus|ch|||Münzenberg 64|06484||1g8|10w|mo
+Ferienhaus am Oeringer Tor|ch|||Steinweg 40|06484||1gu|16q|mo
+Ferienhaus am Schreckensturm|ch|||Heidfeldstraße 1|06484||1hk|13c|mo
+Ferienhausvermietung Wenzel|ch|||Vor dem Gröperntor 10b|06484||1io|161|mo
+Ferienwohnung - Wohnen im Denkmal|ap|||Kaiserstraße 28|06484||1g3|15i|mo
+Ferienwohnung Im Schuhhof|ap|||Schuhhof 1|06484||1gn|13l|mo
+Ferienwohnung im Wasserwinkel|ap|||Im Wasserwinkel 1|06484||1fk|12r|mo
+Ferienwohnungen Finkenherd 5|ap|||Finkenherd 5|06484||1g1|11x|mo
+Ferienwohnungen Rittergasse|ap|||Rittergasse 10a|06484||1fj|113|mo
+Ferienwohnungen an der Blasiikirche|ap|||Blasiistraße 25|06484||1gh|12x|mo
+Halbes Haus|ap|||Schloßberg 33|06484||1fl|12f|mo
+Harzdomizil|ap||||||ya|15l|mo
+Haus 4|ch||||||z2|ye|mo
+Hecht|ap|||Marktstraße 14|06485||yn|13b|mo
+Konvent 15|ch|||Konvent 15|06484||1go|15r|mo
+Kunsthaus|ap|||Blasiistraße 16|06484||1gd|12j|mo
+Pension Bachmann|ap||||||1f7|16y|mo
+Quartier "Am Brunnen"|ap|||Hohe Straße 26|06484||1gd|12h|mo
+Schöne Ferienwohnung am Mathildenbrunnen|ap|||Pölkenstraße 19|06484||1gn|157|mo
+Villa Le Palais|ap|||Heiligegeiststraße 16|06484||1g1|14f|mo
+Waldblickappartement|ap|||Jägerstraße 10|06485||z8|xm|mo

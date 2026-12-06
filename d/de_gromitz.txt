@@ -1,0 +1,69 @@
+@de_gromitz|54.0|10.8|de|Grömitz
+CARAT Hotel & Apartments|h||157|Strandallee 4|23743||146|17s|o
+Zur schönen Aussicht|h||60|Uferstraße 12|23743||13b|166|o
+HofHotel Krähenberg|h||46|Krähenberg 1|23743||17o|14t|o
+Hotel Windspiel|h||19|Wicheldorfstraße 24|23743||14y|18i|o
+Beach N' Wave 2|h|||Fischerstraße 17|23743||14y|19o|o
+Freizeithaus Lenste|ah|||Langenredder 37|23743||1a8|1f1|o
+Gosch Hotel|h|||Am Markt 6|23743||15y|17c|o
+Gästehaus Villa Undine|h|3||Gorch-Fock-Weg 6|23743||15b|19f|o
+Haus Atlantic|mh||||||15r|17i|o
+Haus Duenennest|mh||||||15k|1b7|o
+Haus Sonnengarten|h|||Königsberger Allee 12|23743||14z|1a0|o
+Haus Sperber|mh|||Hamburger Straße 39|23743||16f|1c5|o
+Hotel Ostseeresidenz Cammann|h|||Christian-Westphal-Straße 52|23743||14p|17a|o
+Hotel Seebrise Grömitz|h|||Wicheldorfstraße 62|23743||145|17d|o
+Hotel Seedeich|h|||Blankwasserweg 6-8|23743||15h|1aq|o
+Hotel Villa Undine|h|3||Gorch-Fock-Weg 3|23743||15e|19l|o
+Hotel Wannerhus|h|||Blankwasserweg 10|23743||15i|1av|o
+Lieblingsplatz Hotel Surf Rescue Club|h||||||150|1bf|o
+Pension Hermer|mh|||Am Markt 2|23743||163|177|o
+Strandhotel|h|4||Uferstraße 1|23743||13c|16o|o
+Strandidyll|h|||Uferstraße 26|23743||12s|15k|o
+Villa am Meer|h|||Seeweg 6|23743||14n|195|o
+aja - Das Resort|h|4||Am Strande 35|23743||144|18d|o
+Appartement touristique (nom non renseigné)|ap||||||168|1cb|mo
+Appartementhaus Christel|ch|||Gorch-Fock-Weg 5|23743||15d|19l|mo
+Appartementhaus Solaris|ap|||Gutenbergstraße 8-10|23743||156|197|mo
+Appartementhaus Villa am Meer|ap|||Seeweg 2-4|23743||14l|191|mo
+Appartementhaus Zwei Linden|ap|||Wicheldorfstraße 3|23743||15f|191|mo
+Appartements Seemöwe|ap|||Seestraße 5|23743||14u|18s|mo
+Blocksberger Hof|ap|||Brookgang 53|23743||16i|18g|mo
+Chalet (nom non renseigné)|ch||||||yr|z2|mo
+DasHausAmStrand|ap|||Wicheldorfstraße 78|23743||13s|16u|mo
+Ferienland Ostsee Bendfeldt|ch||||||zn|ub|mo
+Ferienwohnung "Liv"|ap|||Fuchskamp 1b|||13l|14q|mo
+Ferienwohnung Schüttpelz|ap|||Grüntal 25|23743||170|17j|mo
+Ferienwohnung Seeschwalbe|ap|||Wicheldorfstraße 64|23743||143|17a|mo
+Ferienwohnungen Benthien|ap|||Lindenstraße 3|23743||15g|16n|mo
+Gasthaus|ch|||Henriettenhof|23743||1ib|1hn|mo
+Grömitz Center|ap|||Am Strande 1-3|23743||14a|18l|mo
+Gästehaus Seestern|ap|||Schützenstraße 16|23743||15g|19u|mo
+Hanseat I|ap|||Blankwasserweg 46|23743||15z|1d4|mo
+Hanseat II|ap|||Blankwasserweg 48|23743||162|1dd|mo
+Haus 4 Jahreszeiten|ap|||Theodor-Klinkforth-Straße 12|23743||15v|189|mo
+Haus Amsel|ch||||||16k|1a1|mo
+Haus Baltic|ap|||Blankwasserweg 40-44|23743||15r|1ci|mo
+Haus Berlin|ap|||Fischerstraße 5|23743||151|196|mo
+Haus Irene|ch|||Am Schoor 16|23743||16e|19t|mo
+Haus Jutta|ap|||Wicheldorfstraße 70|23743||13y|174|mo
+Haus Kehrwieder|ap|||Fischerstraße 1|23743||152|18y|mo
+Haus Märtens|ap|||Blankwasserweg 20|23743||15m|1bh|mo
+Haus Möller|ap|||Wicheldorfstraße 76|23743||13s|16x|mo
+Haus Norden|ap|||Wicheldorfstraße 58-60|23743||147|17f|mo
+Haus Seeburg und Ferienwohnung (Bundeswehr-Sozialwerk)|ap|||Haffkamp 7|23743||13g|16d|mo
+Haus Wiking|ap||||||15d|1b7|mo
+Herrenhaus|ch|||Henriettenhof 5|23743||1i8|1hm|mo
+Hof Klostersee|ap||||||1hc|1nu|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1a1|1fh|mo
+Meerblick Miramar|ap|||Uferstraße 16|23743||135|160|mo
+Melinchen|ap||||||16i|1br|mo
+Ostsee-Villa 2 - FerienDomizil Hollich|ap|||Wicheldorfstraße 72|23743||13w|171|mo
+Ostseehaus Petersen|ap|||Gildestraße 25|23743||14h|16r|mo
+Peter's Lodge|ap|||Stettiner Straße 57|||15c|1bl|mo
+Seebrise|ap|||Wicheldorfstraße 61|23743||13z|17b|mo
+Smuk|ap||||||15h|1an|mo
+Strandperle Grömitz|ch||||||151|19u|mo
+Tannenburg|ap|||Am Strande 18|23743||13v|17e|mo
+Urlaubsparadies Neumann|ap|||Mühlenstraße 30|23743||16k|18c|mo
+Villa Fritz|ap|||Am Markt 8|23743||15v|17b|mo

@@ -1,0 +1,4 @@
+@de_chiemsee|47.7|12.3|de|Chiemsee
+Gästehaus Neumair|mh|||25|83256||1ch|yx|o
+Heindls Inselparadies|mh|||24a|83256||1co|zc|o
+M. Lanzinger|ap|||9|83256||1c9|z9|mo

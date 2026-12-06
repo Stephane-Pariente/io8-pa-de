@@ -1,0 +1,27 @@
+@de_nettetal|51.1|6.0|de|Nettetal
+Schloss Krickenbeck|h||160||||1y2|1yg|o
+DJH Jugendherberge Nettetal-Hinsbeck - Zirkus-Jugendherberge|ah||39|Heide 1|41334||1ux|25r|o
+DJH Jugendherberge Brüggen|ah||22||||13m|194|o
+Haus am Rieth|h|3|19||||1ll|23c|o
+Hotel Josten|h|4|19||||1tc|26b|o
+Höhen Hotel|mh||12||||1ez|2sp|o
+Haus Neuenhofen|h||9||||138|1et|o
+Haus am See|mh||1||||1jx|22b|o
+Adrianhof|mh|3|||||15d|1rb|o
+Best Western Plus Hotel Brüggen|h|4|||||12h|1ev|o
+Grefrather Hof|h|3|||||1xf|2na|o
+Haus Berger|h||||||1hy|2hx|o
+Hotel & Restaurant Am Krickenbecker See|h||||||1w4|1zn|o
+Hotel Haffmans|h||||||1tq|2mo|o
+Hotel Stadt Lobberich|h||||||1lf|24m|o
+Hotel Zur Mühle|h||||||1nk|1k1|o
+Hotel zum Schänzchen|h|3|||||1e8|23h|o
+Pension Klaashof|mh||||||1v8|23c|o
+Seminarhaus – Leuther Mühle|mh||||||1uh|1v1|o
+Sport- und Erlebnisdorf Hinsbeck|ah||||||1vq|25l|o
+Zum Mühlenberg|mh||||||1s1|29e|o
+Zum Schiffchen|h||||||138|1ej|o
+Ferienwohnung Zum Lambertiturm|ap||1||||1j7|1v4|mo
+Chalet (nom non renseigné)|ch||||||179|1cx|mo
+Enkenshof|ap|4|||||1qn|1re|mo
+Flachshof|ap|||Am Königsbach 25A|41334||1n0|1kw|mo

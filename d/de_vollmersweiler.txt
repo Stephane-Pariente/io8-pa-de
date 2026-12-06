@@ -1,0 +1,4 @@
+@de_vollmersweiler|48.9|7.9|de|Vollmersweiler
+Ferienhaus Rebheisl|ch||2|Hauptstraße 48|76744||19s|1ca|mo
+Ferienwohnung Alte Mühle|ap||||||1ez|19b|mo
+Ferienwohnung Steigner|ap||||||1eh|1aw|mo

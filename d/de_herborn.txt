@@ -1,0 +1,16 @@
+@de_herborn|50.5|8.1|de|Herborn
+Schloss Hotel Herborn|h||66|Schloßstraße 4-6|35745||1ed|1ki|o
+Hotel Gutshof|h||42|Im Gutshof 1|35745||1at|1ld|o
+Gästehaus Schloss Herborn|mh||27|Nassaustraße 36|35745||1em|1jk|o
+HBR Hotel|h||21|Herborner Straße 36|35745||1ao|1dd|o
+Seelbacher Hof|h||10|Hohe Straße 88|35745||1l6|1xj|o
+Hotel Garni Herborn|h||9|Friedrich-Ebert-Straße 25|35745||1f0|1ij|o
+Hotel Hohe Schule|h||9|Schulhofstraße 5|35745||1eq|1k8|o
+Burger Hof|mh||8|Burger Hauptstraße 16|35745||1ih|1l7|o
+Hotel Garni Burg|h|||Burger Hauptstraße 50-52|35745||1j8|1ld|o
+Hotel Gutshof Apartments|ap||||||1b9|1l9|o
+Hotel Thielmann|h||||||1gz|26n|o
+Hotel zum Löwen|h|||Turmstraße 2|35745||1f4|1kg|o
+Pension Altstadt & Pilsstube Stop|mh|||Mühlgasse 32-34|35745||1es|1k8|o
+Maison d'hôtes (nom non renseigné)|mh|||Rehbergkuppe 13|35745||1cl|1fw|mo
+Zum Armen Icke|ap|||Holzmarkt 6|35745||1el|1kp|mo

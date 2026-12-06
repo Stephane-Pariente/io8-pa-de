@@ -1,0 +1,4 @@
+@de_kyllburg|49.9|6.4|de|Kyllburg
+Stiftsberg Bildungs- und Freizeitzentrum|h||33|Auf dem Stift 6|54655||11x|1g0|o
+Hotel Pension Müller|mh|||Mühlengasse 3|54655||13b|1hq|o
+Hotel zur Post|h|||Bahnhofstraße 30|54655||13c|1hn|o

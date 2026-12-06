@@ -1,0 +1,3 @@
+@de_laufeld|49.9|6.7|de|Laufeld
+Haus Eifelperle|h|||Keltenstraße 6|54533||1dr|1aq|o
+Hotel Restaurant Laufelder Hof|h|||Hauptstraße 7|54533||1dx|19l|o

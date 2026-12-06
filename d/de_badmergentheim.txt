@@ -1,0 +1,53 @@
+@de_badmergentheim|49.3|9.6|de|Bad Mergentheim
+Parkhotel Bad Mergentheim|h|4|116|Lothar-Daiker-Straße 6|97980||1i0|1f5|o
+Edelfinger Hof|h||62|Landstraße 14|97980||1n3|16e|o
+Deutschmeister|h||48|Ochsengasse 7|97980||1gu|1bt|o
+Flair Hotel Weinstube Lochner|h||48|Hauptstraße 39|97980||1c9|1so|o
+Stadthotel Münze|h|3|30|Münzgasse 12|97980||1hj|1ck|o
+Gasthaus Kippes|mh||21|Erlenbachweg 14|97980||1i0|1hm|o
+Zur Rose|h||13|Grünewaldstraße 8|97980||14f|15t|o
+Alexa|h|3||Edelfinger Straße 13|97980||1iv|1bs|o
+Deutscher Hof|h|||Tauberbergstraße 8|97980||1db|1ta|o
+Gästehaus Gundling|mh|||Tauberbergstraße 11|97980||1de|1t8|o
+Gästehaus Mittnacht|mh|||Nonnenstraße 8|||1be|1su|o
+Gästehaus Schieser|mh|||Scheuerntorstraße 38|97980||1cx|1r8|o
+Hotel Central Vital|h|3||Hans-Heinrich-Ehrler-Platz 38-40|97980||1gl|1bx|o
+Hotel DasSchaffers|h|||Edelfinger Straße 7|97980||1it|1c0|o
+Hotelpension Gästehaus Birgit|mh|3||Scheuerntorstraße 25|97980||1cs|1rd|o
+Landgasthof Taubertal|mh|||Weikersheimer Straße 3|97980||1de|1tm|o
+Marianne Schmitt|mh|||Weinsteige 2|97980||1iw|1c8|o
+Ringhotel Bundschu|h|||Milchlingstraße 24|97980||1gi|1ei|o
+SAVOY Hotel Bad Mergentheim|h|4||Erlenbachweg 17|97980||1id|1ib|o
+Stadthotel Miya|h||||||1i2|1cj|o
+Vitalhotel König Am Park|h|||Erlenbachweg 21|97980||1ih|1im|o
+ÜberN8|mh||||||1gg|1c8|o
+A&M Apartments|ap||||||1h4|1f0|mo
+Apartmenthaus Panoramablick|ap|||Arkaustraße 12|97980||1jg|1fq|mo
+Chalet (nom non renseigné)|ch|||Dammstraße 3|97980||uq|1yf|mo
+Etzl|ap|||Kolbstraße 1|97980||1g4|1cu|mo
+FeWo Biehal|ap|||Erlenbachweg 40|||1ik|1j6|mo
+FeWo Deeg|ap|||Königsberger Straße 23|97980||1fv|19s|mo
+FeWo Elisabeth|ap||||||1fz|1e9|mo
+FeWo G.O.D.|ap|||Wachbacher Straße 55|97980||1f3|1bd|mo
+FeWo Hagelstein|ap|||Sandstraße 3|97980||1hv|17z|mo
+FeWo Hepner|ap||||97980||1g5|1a0|mo
+FeWo Kalipp|ap||||||1fy|1e6|mo
+FeWo Maag|ap||||||1gr|1bo|mo
+FeWo Motz|ap||||||1hj|1cm|mo
+FeWo Schnabel|ap|||Danziger Straße 8|97980||1ft|197|mo
+FeWo Schnabel|ap|||Neunkircher Straße 55|97980||1ex|1a6|mo
+FeWo Trender|ap|||Dr.-Schier-Straße 41|97980||1kb|1er|mo
+Ferienhof Bohn|ch|||Wart 1|97980||1dv|1ed|mo
+Gärtnerhaus|ap|||Lothar-Daiker-Straße 21|97980||1hv|1g8|mo
+Gästehaus Christa|ap|||Schloßgartenstraße 6|97980||1gr|1dg|mo
+Gästehaus Pfeiffer|ap||||97980||1hp|1cr|mo
+Gästehaus Taubergrund|ap|||Edelfinger Straße 36|97980||1j2|1be|mo
+Haus Zeitler|ap|||Entengäßle 4|97980||1h7|1bf|mo
+Hôtel (nom non renseigné)|h||||||1n2|16f|mo
+Kleines Stadthaus|ap|||Mühlwehrstraße 6|97980||1h5|1bt|mo
+Landhaus Schick|ap|||Dainbacher Weg 9|97980||1hs|16o|mo
+M&E FeWo|ap||||97980||1gk|1c7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||uz|1y0|mo
+Schloss Apartment|ap||||||1h5|1cm|mo
+Villa am Park|ap|||Ketterburgweg 1|97980||1iq|1d2|mo
+Übernachten im Weinfass|ch||||||1c7|1nr|mo

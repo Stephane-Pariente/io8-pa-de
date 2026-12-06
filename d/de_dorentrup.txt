@@ -1,0 +1,8 @@
+@de_dorentrup|51.9|8.8|de|Dörentrup
+Forellenhof|mh||24|Duxenberg 9|32694||17o|1sx|o
+Landhaus Begatal|h|3|20|Bundesstraße 2|32694||zx|1s6|o
+Bauernhof-Pension Waldmühle|h|||Waldmühlenweg 1|32694||15v|1j7|o
+Lüdekingshof|mh||||||17w|1ti|o
+Sonnenhof|mh|||Alte Dorfstraße 29|32694||16a|1ow|o
+Waldhotel Dörentrup|h||||||13f|1nt|o
+Maison d'hôtes (nom non renseigné)|mh|||Waldmühlenweg 1|32694||15v|1j7|mo

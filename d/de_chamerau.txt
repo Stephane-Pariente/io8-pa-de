@@ -1,0 +1,7 @@
+@de_chamerau|49.0|12.6|de|Chamerau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof "Zum Bäckerwirt"|h|||Chamer Straße 5|93466||1j9|14c||1
+Hotel Früchtl|h||||||17a|yp|o
+Pension Oswald Erich|mh||||||1k6|16r|o
+Balsnhof|ap|||Rossbach 21 a|93466||||m|1
+Gillingerhof|ap|||Gilling 1|93466||1hq|11y|m|1

@@ -1,0 +1,14 @@
+@de_marktredwitz|49.9|11.9|de|Marktredwitz
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Avaneo Hotel Marktredwitz|h|||Industrieallee 6|95615||zt|1na||1
+Fichtel-Hotel by Meister Bär|h|||Coubertinstraße 10|95615|||||1
+Hotel Bairischer Hof|h|||Markt 40-42 bis Leopoldstraße 25-27|95615||s0|1ft||1
+Hotel Garni Triebel|h||||||w2|1ge|o
+Hotel am Wald|h|||Coubertinstraße 10|95615||ti|18t|o
+Jugendherberge Marktredwitz|ah|||Wunsiedler Straße 29|95615||tr|1c8|o
+MAK Hotel|h|||Industrieallee 4|95615||zh|1n9|o
+Meister Bär Hotel|h|||Bahnhofsplatz 10|95615|||||1
+Meister Bär Hotel Fichtelgebirge|h|||Bahnhofsplatz 10|95615||sx|1ez||1
+Zum G'Leut|h||||||15h|1l8|o
+Ferienhof Rupprecht|ap|||Oberthölau 6|95615||115|1e6|mo
+Ferienwohnung Peter|x|||Kalkofenweg 15|95615||||m|1

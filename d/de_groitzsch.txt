@@ -1,0 +1,8 @@
+@de_groitzsch|51.0|12.1|de|Groitzsch
+Pension "Am Kirchplatz" Herling|mh||9|Audigast 9|04539||1cc|1fz|o
+Gasthof Großpriesligk|mh|||Cöllnitzer Straße 14|04539||14r|1hr|o
+Hotel Weißes Roß|h|||Markt 10|04539||17i|1d8|o
+Landgasthof Michelwitz|mh|||14|04539||tr|1ev|o
+Pension "Zum Landhaus"|mh|||Audigast 14|04539||1c1|1g3|o
+Pension Rothgänger|mh|||Sebastianstraße 14|04539||17m|1f6|o
+Wirtshaus "Zur Schmiede" - Gästezimmervermietung|mh|||Altenburger Straße 57|04539||16j|1f1|o

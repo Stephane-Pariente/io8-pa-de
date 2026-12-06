@@ -1,0 +1,5 @@
+@de_loitz|53.8|12.9|de|Loitz
+Hotel Eleganz|h|||Demminer Straße 17|17121||18q|1h3|o
+Hotel am Markt|h|||Marktstraße 162|17121||1b2|1rc|o
+Maison d'hôtes (nom non renseigné)|mh||||||1o4|1h2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1nl|1i0|mo

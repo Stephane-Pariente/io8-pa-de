@@ -1,0 +1,24 @@
+@de_hoxter|51.6|9.1|de|Höxter
+Landhaus Schuster|mh||8|Am Silberbach 24|37671||se|1eq|o
+Bauernhofpension Haus Marbeke|mh|||Driburger Straße 27|37671||yo|1wh|o
+Gasthaus Matta|h|||Hansastraße 29|37671||1pj|2bn|o
+Gasthaus Struck|h|||Bundesstraße 2|37671||1jl|1wa|o
+Gruppenherberge Höxter|ah|||An der Wilhelmshöhe 59|37671||19n|23c|o
+Gästehaus am Räuschenberg|mh|||Grüne Mühle 90|37671||1gv|24a|o
+Hotel Am Jakobsweg|h|||Hauptstraße 24|37671||1dl|1jr|o
+Hotel Corveyer Hof|h|3||Westerbachstraße 29|37671||1cc|25b|o
+Hotel Stadt Höxter|h|3||Uferstraße 4|37671||1c0|267|o
+Kiekenstein|h|||Heinser Straße 74|37671||1us|2jq|o
+Landgasthaus Rosenkrankz|mh|||Hansastraße 25a|37671||1pc|2bb|o
+Niedersachsen|h|4||Grubestraße 3-7|37671||1cz|25x|o
+Pension A. Borgolte|mh|||Am Schling 14|37671||1t8|2ja|o
+Pension Buttgereit|mh|||Römerstraße 6|37671||15i|1l0|o
+Pension zur Weser|h|||Wehrstraße 31|37671||1p8|2cx|o
+Tonenburg|h||||||1ng|2cc|o
+Weser AktivHotel Corvey|h|||Corvey 1|37671||1d7|2e3|o
+Auberge de jeunesse (nom non renseigné)|ah|||Zur Lüre 41|37671||1fb|28b|mo
+Chalet (nom non renseigné)|ch||||||1a8|26m|mo
+Ferienwohnung Drüke|ap|||Lamfert 4|37671||1fy|1wy|mo
+Haus Kress|ap|||Stummrigestraße 26|37671||1bv|25t|mo
+Melkschuppen|ch||||||123|1s1|mo
+Schutzhütte|ch||||||1a8|26o|mo

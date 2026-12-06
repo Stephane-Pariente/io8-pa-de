@@ -1,0 +1,8 @@
+@de_oberasbach|49.3|10.8|de|Oberasbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Montana Hotel Nürnberg-West|h|3|35|Am Rathaus 5-7|90522||10k|1bc|o
+Gasthof Kettler|mh||10||||y0|17u|o
+Asbacher Hof|h|||Jahnstraße 16a|90522||xg|1ay|o
+Hotel Bomonti Nürnberg-West|h|4||Stollberger Straße 1|90522||10o|17d|o
+Ferienhaus Steinbach|ch|||Grübelstraße 13a|||zx|19a|mo
+Kretschmannshof|x|||Rehdorfer Str. 19|90522||||m|1

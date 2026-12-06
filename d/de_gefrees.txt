@@ -1,0 +1,6 @@
+@de_gefrees|49.9|11.6|de|Gefrees
+Entenmühle|mh|||6|95482||1ct|vw|o
+Gasthof Kornbachtal|mh||||||1im|1ga|o
+Grüner Baum|h|||Hauptstraße 51|95482||1i6|12c|o
+Waldgasthof Schweinsbach|mh|||46|95482||1ap|17j|o
+Casa Cara|ap|||Bahnhofstraße 3|95482||1i0|10d|mo

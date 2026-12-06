@@ -1,0 +1,10 @@
+@de_kramerhof|54.2|12.9|de|Kramerhof
+Zur Kurve|mh||||||1aq|ya|o
+Ferienhaus Nautilus|ch|||Rügenblick 21|18445||16g|1d9|mo
+Ferienwohnung 1|ap||||||1b8|za|mo
+Ferienwohnung 2|ap||||||1b8|za|mo
+Ferienwohnung 3|ap||||||1b7|zb|mo
+Ferienwohnung 4|ap||||||1b7|za|mo
+Ferienwohnung 5|ap||||||1b9|zb|mo
+Ferienwohnung 6|ap||||||1b9|zb|mo
+Ferienwohnung 7|ap||||||1b9|za|mo

@@ -1,0 +1,8 @@
+@de_stolbergrhld|50.6|6.1|de|Stolberg (Rhld.)
+City Hotel Stolberg|h|||Grüntalstraße 2|52222||1b8|10c|o
+Hotel Burghof|h|||Eifelstraße 2|52224||145|196|o
+Hotel Restaurant Birkenhof|h|||Mulartshütter Straße 20|52224||st|x8|o
+Hotel Stadthalle Stolberg|h|||Rathausstraße 77|52222||1c2|yu|o
+Romantik Parkhotel Am Hammerberg|h|||Hammerberg 11|52222||19y|11e|o
+Appartement touristique (nom non renseigné)|ap|||Tannenbergstraße 36|52224||xt|18j|mo
+Gästehaus "Vanille & Chocolat"|ch|||In der Schart 27|52222||1a7|10y|mo

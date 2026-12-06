@@ -1,0 +1,4 @@
+@de_sudlohn|51.8|6.7|de|Südlohn
+Hotel Nagel|h||40|Kirchplatz 8|46354||141|1a0|o
+Hotel Südlohner Hof|h||21|Kirchstraße 3|46354||148|1af|o
+Burghotel Pass|h|||Burgplatz 1|46354||10x|uw|o

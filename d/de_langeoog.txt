@@ -1,0 +1,243 @@
+@de_langeoog|53.6|7.3|de|Langeoog
+Silt & Sand|h||73|Warmbadweg 2|26465||165|1ea|o
+Pension Landhaus am Schniederdamm|mh||14|Schniederdamm 10|26465||14d|1hk|o
+Achtert Diek|h||||||13s|1cp|o
+Anneliese|mh|||Gartenstraße 32|26465||152|1g4|o
+De Insulåner|h|||Vormann-Otten-Weg 12|26465||14y|1ek|o
+Die Sandburg|h|||Kavalierpad 10|26465||15y|1dl|o
+Dünenläufer|h||||||14s|1dq|o
+Evangelisches Familienfreizeitheim Haus Mariensee|ah||||||157|1er|o
+Flörke|h|||Hauptstraße 17-19|26465||14o|1eg|o
+Freizeit- und Tagungsstätte Haus Meedland|ah||||||159|1f9|o
+Haus Kajüte|ah|||Strandjepad 6|26465||13y|1bg|o
+Haus Kloster Loccum|ah|||Am Hospizplatz 8-14|26465||163|1er|o
+Hotel Bethanien|h|||Barkhausenstraße 31;33|26465||15l|1eg|o
+Hotel Brandaris|h|3||Um Süd 28|26465||13y|1g1|o
+Hotel Kolb|ah||||||15l|1eu|o
+Hotel Kolb Inselchalet|h||||||15l|1et|o
+Idyll Heckenrose|h|||An den Hecken 4|26465||142|1fb|o
+Inselhotel Langeoog|h|3||Barkhausenstraße 2|26465||14u|1dz|o
+Jugendherberge Langeoog|ah|||Domäne Melkhörn 1|26465||15o|1uk|o
+Langeooger Inselzeiten|h|||Kirchstraße 3|26465||14l|1ec|o
+Logierhus Langeoog|h|||Mittelstraße 10|26465||14h|1e9|o
+Norderriff|h|||Willrath-Dreesen-Straße 25|26465||15w|1gj|o
+Nordseehotel Kröger|h|5||Hauptstraße 38|26465||14w|1dk|o
+Nordwind|h||||||14w|1dt|o
+Pension Hev Tied|mh|||Wiesenweg 2|26465||14l|1fw|o
+Pension Vestering|mh|||Um Süd 5|26465||13y|1f1|o
+Retro Design Hotel|h|||Abke-Jansen-Weg 6|26465||13y|1da|o
+Rucksackhotel|ah|||Polderweg 30|26465||151|1gk|o
+Schullandheim Osningschule Bielefeld|ah|||Ostende 1|26465||15r|29t|o
+Schullandheim Ratsgymnasium Bielefeld|ah|||Willrath-Dreesen-Straße 9|26465||15x|1fd|o
+Suiten Hotel mare|h||||||15m|1ff|o
+Surf n´ sleep|mh|||Polderweg 30|26465||151|1gi|o
+Voß|mh|||Lütje Pad 4|26465||14w|1f5|o
+tom Brok|h|||Friesenstraße 1|26465||140|1ep|o
+Ferienwohnung Lachmöwe|ap||4|Kiebitzweg 1|26465||15n|1f1|mo
+Haus Süderloog|ap||4|Jakob-Pauls-Weg 9|26465||145|1f5|mo
+Haus Jonathan|ap||3|Jakob-Pauls-Weg 7|26465||145|1f8|mo
+Accum|ap|||Otzumer Weg 3|26465||161|1gs|mo
+Achtert Dörp|ap|||Am Wald 38|26465||13h|1cw|mo
+Ahlering Polderweg|ap|||Polderweg 33|26465||15e|1gb|mo
+Alte Feuerwehr|ap|||Um Süd 10|26465||13r|1f7|mo
+Alte Post|ap||||||14v|1dt|mo
+Am Roseneck|ap|||Melkerpad 7|26465||14j|1gb|mo
+Ammermanns Hus|ap|||Melkerpad 22|26465||14i|1h5|mo
+An den Hellerwiesen|ap|||Polderweg 50|26465||15n|1gi|mo
+Ann-Gret|ap|||Polderweg 20|26465||14p|1gj|mo
+Antares|ap|||Polderweg 27|26465||159|1gc|mo
+Apartmenthaus Am Wasserturm|ap||||||14q|1dg|mo
+Apartmenthaus Börgmann|ap|||Am Wald 32|26465||13i|1d0|mo
+Apartmentvilla Anna See|ap|||Barkhausenstraße 23|26465||15d|1e8|mo
+Appartement touristique (nom non renseigné)|ap|||Am Blumental 8|26465||14g|1d0|mo
+Appartement touristique (nom non renseigné)|ap|||Heerenhusstraße 3|26465||169|1fu|mo
+Appartement touristique (nom non renseigné)|ap|||Gartenstraße 18|26465||153|1fj|mo
+Appartement touristique (nom non renseigné)|ap||||||15x|1h1|mo
+Appartement touristique (nom non renseigné)|ap|||Jakob-Pauls-Weg 13a|26465||145|1ey|mo
+Appartement touristique (nom non renseigné)|ap|||Johann-Tongers-Pad 10|26465||13h|1fh|mo
+Appartement touristique (nom non renseigné)|ap|||Um Süd 26a|26465||13x|1fx|mo
+Astrid|ap|||Störtebekerstraße 2|26465||13n|1dt|mo
+Bergschlösschen|ap|||Willrath-Dreesen-Straße 23|26465||15v|1gc|mo
+Bi Uki|ap||||||142|1d3|mo
+Bi hüm un hör|ap|||Um Süd 21|26465||141|1fy|mo
+Buddelei|ap||||||154|1eb|mo
+Bärbel Otten|ap|||Heerenhusstraße 9b|26465||168|1ga|mo
+Chalet (nom non renseigné)|ch||||||163|1go|mo
+Dagmar Folke|ap|||Otzumer Weg 6|26465||15y|1gw|mo
+Dat Sömmerhuus|ap|||Gartenstraße 14a|26465||155|1f8|mo
+Dat oll Schipperhus|ap|||Mittelstraße 23|26465||14g|1du|mo
+Deck 2|ap|||Kiebitzweg 2|26465||15l|1f4|mo
+Dittmar|ap|||Mittelstraße 2|26465||14f|1ep|mo
+Dock 11|ap|||Am Wall 11|26465||14y|1fy|mo
+Dreemaster|ap||||||15i|1gb|mo
+Dörpleven|ap||||||14s|1dx|mo
+Dünenrose|ap|||Heerenhusstraße 13a|26465||168|1gi|mo
+Düvels Balje|ap|||Willrath-Dreesen-Straße 11b|26465||15y|1fy|mo
+Eichhorn|ap|||Um Süd 19|26465||13z|1fw|mo
+Fischers Hus|ap|||Willrath-Dreesen-Straße 2|26465||15t|1fi|mo
+Fortuna|ap|||Am Blumental 10|26465||14h|1d2|mo
+Freesenhoff|ap|||Hafenstraße 6|26465||13q|1g4|mo
+Friesenhof|ap||||||157|1dy|mo
+Friesenhus|ap|||Vormann-Otten-Weg 1|26465||14v|1f1|mo
+Friesenschiff|ap|||Lerchenweg 9|26465||14q|1gq|mo
+Glücksmomente|ap|||Polderweg 36|26465||159|1gi|mo
+Gorch Fock|ap|||Polderweg 34|26465||157|1gi|mo
+Gulfhof Langeoog|ap|||Willrath-Dreesen-Straße 11a|26465||15y|1fs|mo
+Gästehaus Bohlen|ap|||Mittelstraße 1|26465||14b|1es|mo
+Gästehaus Bohnhorst|ap|||Vangerowpad 4|26465||14i|1er|mo
+Gästehaus Kapfermann|ap|||Heerenhusstraße 2b|26465||166|1fq|mo
+Gästehaus Ulf Heyen|ap|||Branddünenweg 1|26465||14p|1dx|mo
+Habbos Hus|ap|||Gerk-sin-Spoor 1|26465||15y|1gd|mo
+Hafenblick|ch|||Hafendeichstraße 11a|26465||zv|1iu|mo
+Hasenwinkel|ch|||Hasenpad 3|26465||15h|1f8|mo
+Haus Amend|ap|||Polderweg 39|26465||15n|1gb|mo
+Haus Appolonia|ch|||Mittelstraße 21|26465||14f|1dx|mo
+Haus Bax|ap|||Heerenhusstraße 2a|26465||167|1fp|mo
+Haus Blickfang|ch|||Heerenhusstraße 9a|26465||168|1g7|mo
+Haus Branddün|ap|||Branddünenweg 6|26465||14m|1e2|mo
+Haus Brölsch|ap|||Willrath-Dreesen-Straße 33|26465||15v|1gv|mo
+Haus Bäckmann|ap|||Rudolf-Eucken-Weg 4|26465||14o|1di|mo
+Haus Casper|ap|||Vormann-Otten-Weg 18|26465||14y|1ee|mo
+Haus Christine|ap|||Vormann-Otten-Weg 18a|26465||151|1ee|mo
+Haus Cilas|ap|||Süderdünenring 24a|26465||13p|1ei|mo
+Haus Curator|ap|||Otzumer Weg 4|26465||15y|1gr|mo
+Haus Danzig|ap|||Melksett 1|26465||14o|1h3|mo
+Haus De Veermaster|ap|||Otzumer Weg 2|26465||15y|1go|mo
+Haus Dollmann|ap||||||14i|1dx|mo
+Haus Dorada|ap|||Süderdünenring 26b|26465||13q|1eg|mo
+Haus Dornröschen|ap|||Willrath-Dreesen-Straße 31|26465||15v|1gs|mo
+Haus Dünenblume|ap|||Am Blumental 4|26465||14c|1cz|mo
+Haus Dünenburg|ap|||Am Wasserturm 6|26465||151|1dg|mo
+Haus Dünendrifft|ap|||Heerenhusstraße 20a|26465||167|1gx|mo
+Haus Düneneck|ap|||Am Wasserturm 4|26465||153|1dj|mo
+Haus Dünenpanorama|ap|||Heerenhusstraße 19b|26465||169|1gy|mo
+Haus Eiland|ap|||Polderweg 40|26465||15d|1gi|mo
+Haus Felix|ap|||Heerenhusstraße 10a|26465||165|1g7|mo
+Haus Glahr|ap|||Willrath-Dreesen-Straße 24|26465||15r|1h3|mo
+Haus Goldenstein|ap|||Branddünenweg 2|26465||14o|1ds|mo
+Haus Hasenwinkel|ap|||Hasenpad 5|26465||15j|1f9|mo
+Haus Heyduk|ap|||Süderdünenring 16|26465||13i|1ft|mo
+Haus Hofer|ap|||Melkerpad 34|26465||14j|1hj|mo
+Haus Ingeborg|ap|||Um Süd 11|26465||13v|1fh|mo
+Haus Juliane|ap|||Gerk-sin-Spoor 8|26465||16g|1ge|mo
+Haus Kalmar|ap|||Vangerowpad 6|26465||14g|1er|mo
+Haus Krasniqi|ap|||Heerenhusstraße 18a|26465||166|1gs|mo
+Haus Krasniqi II|ch|||Am Wald 56|26465||13c|1cl|mo
+Haus Laminci|ap|||Am Wald 6|26465||13k|1dp|mo
+Haus Larus|ap|||Melkerpad 1|26465||14j|1g2|mo
+Haus Libelle|ap|||Barkhausenstraße 12a|26465||153|1eb|mo
+Haus Lisa|ap|||Süderdünenring 2|26465||13n|1gc|mo
+Haus Lubina|ap|||Süderdünenring 26a|26465||13p|1eh|mo
+Haus Maljan|ap||||||15a|1e3|mo
+Haus Marintje|ap|||Am Hospizplatz 1a|26465||15q|1ef|mo
+Haus Meeresleuchten|ap|||Melkerpad 4|26465||14f|1g7|mo
+Haus Merluza|ap|||Süderdünenring 24b|26465||13p|1ei|mo
+Haus Neptun|ap|||Süderdünenring 8|26465||13o|1g4|mo
+Haus Orion|ap||||||14j|1dz|mo
+Haus Ostend|ap|||Willrath-Dreesen-Straße 35|26465||15v|1gz|mo
+Haus Ostwind|ap|||Melkerpad 16|26465||14h|1gp|mo
+Haus Otten|ap|||Flinthörnweg 8|26465||13u|1ep|mo
+Haus Ricklefs|ap|||Um Süd 8b|26465||13r|1f1|mo
+Haus Ringelnatz|ap|||Willrath-Dreesen-Straße 6|26465||15s|1fu|mo
+Haus Seerose|ap|||Hauptstraße 20|26465||14q|1et|mo
+Haus Seeschwalbe|ap|||Willrath-Dreesen-Straße 21|26465||15w|1g9|mo
+Haus Seestern|ap|||Um Süd 8|26465||13u|1f3|mo
+Haus Skipper|ap|||Melkerpad 14|26465||14h|1gn|mo
+Haus Sorgenfrei|ap|||Friesenstraße 18|26465||146|1dq|mo
+Haus Strandboje|ap|||Heerenhusstraße 1b|26465||169|1fq|mo
+Haus Strandnah|ap|||Friesenstraße 20|26465||146|1dl|mo
+Haus Strandperle|ap|||Heerenhusstraße 5a|26465||169|1fy|mo
+Haus Strandvogt|ap|||Vogtpad 6|26465||15k|1f1|mo
+Haus Thekla|ap|||Am Teich 10|26465||165|1fk|mo
+Haus Weitsicht|ap|||Melkerpad 23|26465||14m|1hl|mo
+Haus Wiedel|ap|||Süderdünenring 20|26465||13h|1fo|mo
+Haus Wilhelmine|ap|||Barkhausenstraße 16|26465||156|1ed|mo
+Haus Windjammer|ap|||Willrath-Dreesen-Straße 20|26465||15r|1gw|mo
+Haus am Rosengarten|ap|||Vormann-Otten-Weg 8|26465||14x|1er|mo
+Haus am Spoor|ap|||Gerk-sin-Spoor 5|26465||164|1ge|mo
+Haus am Strand|ap|||Gerk-sin-Spoor 2|26465||15z|1gj|mo
+Haus am Wind|ap|||Willrath-Dreesen-Straße 27|26465||15v|1gm|mo
+Heidebrink|ap|||Johann-Tongers-Pad 5|26465||13k|1fg|mo
+Hus "Moin"|ap|||Wiesenweg 6|26465||14q|1fw|mo
+Hus Agena|ap|||Lerchenweg 8|26465||14p|1gw|mo
+Hus Likedeeler|ap|||An den Hecken 2|26465||145|1fc|mo
+Hus Stranddün|ap|||Am Blumental 8|26465||14g|1d2|mo
+Hus Utters|ap||||||15k|1fx|mo
+Hus Wattkieker|ap|||Melkerpad 13|26465||14l|1h9|mo
+Hus in Caspers Tuun|ap|||Möwenweg 2|26465||152|1eq|mo
+Huus Osterloog|ap|||Lerchenweg 6|26465||14n|1gw|mo
+Huus Strandholt|ap|||An der Kaapdüne 4b|26465||14o|1df|mo
+In der Sasse|ap||||||15l|1gi|mo
+Inselhus|ap|||Polderweg 44|26465||15h|1gh|mo
+Inselmädchen|ap|||Barkhausenstraße 11a|26465||154|1dw|mo
+Inselperle|ap|||Polderweg 26|26465||14y|1gj|mo
+Inselreiter|ap|||Am Wall 2|26465||14w|1f9|mo
+Inselrose|ap|||Vormann-Otten-Weg 7|26465||14v|1eq|mo
+Kapitänshaus Thule|ap|||Mittelstraße 35|26465||14k|1d3|mo
+Kapteinshus|ap|||Um Süd 12a|26465||13r|1fe|mo
+Kiebitznest|ap|||An der Kaapdüne 2|26465||14p|1d7|mo
+Kiebitznüst|ap|||Kiebitzweg 4|26465||15l|1f7|mo
+Kiek in|ap|||Rosenweg 1|26465||14t|1eq|mo
+Kiek in II|ap|||Hauptstraße 22a|26465||14s|1ep|mo
+Kiek rin bi Kati|ap|||Melkerpad 8|26465||14g|1gd|mo
+Killewipps|ap|||Mittelstraße 22|26465||14m|1d6|mo
+Klabautermann|ap|||Otto-Leuß-Weg 6|26465||148|1et|mo
+Langeooger Viermaster|ap|||Vormann-Otten-Weg 3|26465||14u|1ez|mo
+Lieblingsinsel Langeoog|ap||||||151|1dx|mo
+Long Island|ap|||Rettungsspoor 4|26465||13m|1f7|mo
+Loog 8|ap||||||14l|1dm|mo
+Lütje Hus|ap||||||15s|1fj|mo
+Lütje Loog|ap||||||14j|1dx|mo
+Lütje Oog|ap||||||15h|1fe|mo
+Lütje Perle|ap|||Polderweg 42|26465||15f|1gh|mo
+Lüttjeod|ap|||Hauptstraße 9|26465||14l|1f1|mo
+Mack|ch|||Gartenstraße 12|26465||154|1f4|mo
+Maike|ap|||Vormann-Otten-Weg 5|26465||14u|1ew|mo
+Margaretha|ap|||Hauptstraße 11|26465||14m|1ew|mo
+Meeresgruß|ap|||An der Kaapdüne 4|26465||14o|1da|mo
+Meeresleuchten|ap|||Barkhausenstraße 28|26465||15j|1er|mo
+Meereslust|ap|||Mittelstraße 19|26465||14f|1e0|mo
+Meeresrauschen|ap|||Störtebekerstraße 4|26465||13l|1dt|mo
+Miener|ap|||Hafenstraße 12|26465||13q|1g9|mo
+Muschelsucher Langeoog|ap|||Fritz-Reuter-Straße 1|26465||159|1fq|mo
+Nordland|ap|||Lerchenweg 11|26465||14s|1gq|mo
+Ostermann|ap|||Am Teich 4|26465||15z|1fj|mo
+Otten's Achterhus|ap|||Barkhausenstraße 12b|26465||152|1ef|mo
+Pans Hus|ap|||Polderweg 32|26465||154|1gi|mo
+Pier 3|ap||||||13r|1ey|mo
+Pirola|ap|||Hauptstraße 14|26465||14o|1f3|mo
+Poggfred|ap|||Am Hospizplatz 5|26465||15t|1en|mo
+Prickenhof|ap|||Am Wall 4|26465||14u|1fc|mo
+Residenz Otzum|ap|||Otzumer Weg 1|26465||162|1go|mo
+Residenz Pusteblume|ap|||Gartenstraße 13|26465||156|1fo|mo
+Residenz am Oststrand|ap|||Heerenhusstraße 6|26465||166|1fz|mo
+Rinjes|ch||||||148|1ez|mo
+Sandkorn|ap|||Rudolf-Eucken-Weg 11|26465||14k|1dv|mo
+Seeblick|ap|||Mittelstraße 26|26465||14n|1cu|mo
+Seedüvel|ap|||Süderdünenring 37|26465||13s|1d8|mo
+Seute Deern|ap|||Polderweg 23|26465||150|1gd|mo
+Sonnenhof|ap|||Gerk-sin-Spoor 6|26465||16e|1gg|mo
+Stefanie|ap|||Mittelstraße 3|26465||14c|1ep|mo
+Strandeckchen|ap|||Kavalierpad 2a|26465||15s|1eh|mo
+Strandhörn|ap|||Polderweg 46|26465||15j|1gh|mo
+Strandkörbchen|ch|||Fritz-Reuter-Straße 4|26465||15a|1fw|mo
+Strandnelke|ap|||Polderweg 13|26465||14p|1gd|mo
+Strandvilla|ap|||Kavalierpad 6a|26465||167|1f7|mo
+Störtebeker|ap|||Gartenstraße 1|26465||15b|1et|mo
+Taletta|ap|||Mittelstraße 17|26465||14f|1e5|mo
+To Hus|ap|||Polderweg 18|26465||14o|1gj|mo
+To'n Blanken Hans|ch|||Am Wald 44|26465||13g|1cs|mo
+Tweethus|ap|||Um Süd 26|26465||13x|1fw|mo
+Twillinghus|ap|||Barkhausenstraße 19|26465||158|1e6|mo
+Um's Eck|ap|||Melkerpad 3|26465||14j|1g4|mo
+Uns Huus|ch|||Vormann-Otten-Weg 4|26465||14y|1ex|mo
+Villa Westend|ap|||An der Kaapdüne 1|26465||14n|1d1|mo
+Waldblick|ap|||Am Wald 8|26465||13k|1dl|mo
+Westkaap|ap|||An der Kaapdüne 7|26465||14u|1d5|mo
+Wiesenpieper|ap|||Wiesenweg 3|26465||14p|1fq|mo
+Windstärke 8|ap|||Hermann-Löns-Straße 5|26465||15n|1fx|mo
+Winter|ap|||Gartenstraße 8|26465||156|1ey|mo
+Witthus|ap|||Am Wall 7|26465||14z|1fq|mo
+Wolke 8|ap|||Hasenpad 8|26465||15j|1ff|mo
+Zur freien Aussicht|ap|||Mittelstraße 20|26465||14m|1d9|mo
+dat oll Beerkutscherhuus|ap|||Vangerowpad 1a|26465||14i|1ew|mo

@@ -1,0 +1,59 @@
+@de_regen|48.8|12.9|de|Regen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+ARBERLAND Tagungshaus|h|||Amtsgerichtstraße 6-8|94209|||||1
+Arberland Hotel|h||||||1bu|1r9|o
+Berggasthof Hinhart|pe|||Hinhart 18|94209||1e1|1r7||1
+Burggasthof Weißenstein|h|||Weißenstein 32|94209||15m|1vc|o
+Gasthof Wurstglöckl|pe|||Kirchplatz 4|94209|||||1
+Gut Tausendbachl|mh|||Tausendbach 145|94209||1i4|2c0|o
+Gästehaus Brigitte|pe|||Hofmark 2|94209||1d7|19v||1
+Naturpension-Landgasthof Kalvarienberg|mh|||Kalvarienbergweg 51|94209||1dm|1q9|o
+Pension Grubhügel-Stuben|mh||||||1dq|1pb|o
+Pension Sandra|mh|||Bachgasse 24|94209||1c3|1qn|o
+Pension Schönblick|pe|||Hagenbichl 21|94209|||||1
+Waldgasthof Greipl|pe|||Lüßweg 2|94209|||||1
+Wieshof mein Ferienglück|pe|||Wieshof 10|94209|||||1
+Zum singenden Musikantenwirt|h|||Köpplgasse 1|94209|||||1
+Birkenhaus 96|ap|||Waldferiendorf 96|94209||||m|1
+Chalets Forstgut Schlossau|ap|||Schlossau 1|94209||||m|1
+Einöd Finkenried|ch|||1|94209||131|1hs|mo
+Familienbauernhof König|ap|||Unterdorf 5|94209||||m|1
+Ferienappartment Panorama-Suite|ap|||Siegfried-von-Vegesack-Str. 11|94209||||m|1
+Ferienhaus Auszeitplatzl|ap|||Waldferiendorf 1|94209||||m|1
+Ferienhaus Goergen|ap|||Waldferiendorf Haus Nr. 106|94209||||m|1
+Ferienhaus Hackl Josef und Michael|ap|||Pfistermühle 41|94209||||m|1
+Ferienhaus Kronschnabl|ap|||Waldferiendorf 109|94249||||m|1
+Ferienhaus MARIA im Waldferiendorf|ap|||Waldferiendorf 28a|94209||||m|1
+Ferienhaus Maria|ch|||Waldferiendorf 28a|||18d|1qw|mo
+Ferienhaus Meineke|ap|||Waldferiendorf 42 a|94209||||m|1
+Ferienhaus Prestel|ap|||Schützenhof 11|94209||||m|1
+Ferienhaus Rußland Elke|ap|||Waldferiendorf 58|94209||||m|1
+Ferienhaus Sauter Nicole|ap|||Waldferiendorf 101|94209||||m|1
+Ferienhaus Stoiber Margot|ap|||Bürgerholz 7|94209||||m|1
+Ferienhaus Virzi - Waldferiendorf Regen|ap|||Waldferiendorf 36a|94209||||m|1
+Ferienhaus Waldhaus 110|ap|||Waldferiendorf 110|94209||||m|1
+Ferienhaus Walter|ch|||Waldferiendorf 28b|||18d|1qw|mo
+Ferienhaus Walter im Waldferiendorf|ap|||Waldferiendorf Haus Nr. 28 b|94209||||m|1
+Ferienhäuser Waldferiendorf Regen|ap|||Haus-Nr. 2|94209||||m|1
+Ferienwohnung Hacker Weiderer|ap|||Sumpering 22|94209||||m|1
+Ferienwohnung Obermeier Rita|ap|||Oleumhütte 21|94209||||m|1
+Ferienwohnung Oswald Reinhold|ap|||Kolpingstraße 22|94209||||m|1
+Ferienwohnung Paternoster Robert und Corinna|ap|||Oberneumais 14|94209||||m|1
+Ferienwohnung ReMaWe|ap|||St.-Wolfgang-Str. 19|94209||||m|1
+Ferienwohnung Schneider|ap|||Edhof 15|94209||||m|1
+Ferienwohnung Seitz|ap||||||1dj|1oq|mo
+Ferienwohnung Stoiber Wolfgang|ap|||St.-Martin-Str. 14|94209||||m|1
+Ferienwohnung Wölfl Hildegard|ap|||Rosenstr. 7|94209||||m|1
+Ferienwohnungen Ernst Adolf|ap|||Dorfstr. 6|94209||||m|1
+Ferienwohnungen Hagengruber|ap|||Eggenried 1|94209||||m|1
+Ferienwohnungen Hollerberg|ap|||Oberneumais 13|94209||||m|1
+Ferienwohnungen Kasparbauer|ap|||St.-Wolfgang-Str. 17|94209||1cf|19c|m|1
+Ferienwohnungen Rauch|ap|||Dorfstr. 34|94209||||m|1
+Ferienwohnungen Schreiner|ap|||Kerschlhöhe 3|94209||||m|1
+Ferienwohnungen Weidererhof|ap|||Unterdorf 11|94209||||m|1
+Ferienwohnungen Weiss|ap||||||1dq|1p3|mo
+H.Aus.Zeit Ferienwohnungen Stockbauer|ap|||Rachelstraße 12|94209||||m|1
+Pension am Waldesrand im Luftkurort Regen|ap|||Am Grubfeld 29|94209||||m|1
+Seminar- und Gruppenhaus|ap|||Kalvarienbergweg 51|94209||||m|1
+Waldferiendorf Haus Susanne|ap|||Waldferiendorf 31 a|94209||||m|1
+Waldferiendorf Regen|ch||||||186|1qg|mo

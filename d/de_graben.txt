@@ -1,0 +1,4 @@
+@de_graben|48.1|10.7|de|Gräben
+Gasthof & Pension Haug|mh|3|7|Dorfstraße 1|14793||vmg|cr2|o
+GAHotel|h|||Dornierstraße 1|86836||su|13m|o
+Slube 25 Teiche Rottstock|ap|||Dorfstraße 26a|||vot|cnx|mo

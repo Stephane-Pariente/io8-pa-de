@@ -1,0 +1,14 @@
+@de_sanktwendel|49.3|7.0|de|Sankt Wendel
+Angels "das hotel am golfpark"|h|4||Golfparkallee 1|66606||1cr|127|o
+Angel´s am Fruchtmarkt|h||||||1ar|1bf|o
+Cafe Journal|h||||||1ah|1b6|o
+Dom Hotel / LaWendel|h|||Carl-Cetto-Straße 4|66606||1ai|1bf|o
+Hotel am Sportpark|h|||Tholeyer Straße 47|66606||1ar|15n|o
+Landpartie|h|||Kirchstraße 28|66606||1ik|v1|o
+Le Journal|h|||Schillerstraße 9|66606||19p|1b2|o
+Posthof|h|||Brühlstraße 18|66606||1aw|1ai|o
+Schatzkiste|mh||||||1cv|rv|o
+Ferienwohnung zur Wendelskapelle|ap||2|Kapellenweg 22|66606||1a7|1dp|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Am Flur 17|66606||16p|14k|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Hauptstraße 18|66606||1cd|1cx|mo
+Link|ch|||Im Bremmer 17|66606||1bb|1xh|mo

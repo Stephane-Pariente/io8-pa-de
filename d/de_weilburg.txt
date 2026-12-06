@@ -1,0 +1,16 @@
+@de_weilburg|50.3|8.1|de|Weilburg
+Lahnschleife|h||75|Hainallee 2|35781||1g3|18f|o
+Schlosshotel|h|4|61|Langgasse 25|35781||1fv|18q|o
+Hotel Residenz 23|h||32|Frankfurter Straße 23|35781||1en|1b1|o
+Hotel Am Bahnhof|h||24|Bahnhofstraße 14|35781||1fr|1al|o
+Hotel Weilburg Garni|h|||Frankfurter Straße 27|35781||1en|1bb|o
+Kubacher Hof|mh|||Hauptstraße 58|35781||1cf|1kx|o
+Privatzimmer Birk|mh|||Am Rödersberg 24|35781||1jx|1m3|o
+Ferienhäuschen in Weilburg an der Lahn|ch|||Selterser Straße 29|35781||1je|1b8|mo
+Ferienwohnung Familie Zechel-Dörr|ap|||Müllerstraße 16-18|35781||1jw|16t|mo
+Ferienwohnung Knögel|ap|||Breitheckerweg 11|35781||1b0|14s|mo
+Ferienwohnung Renate|ap|3||Westerwaldstraße 37|35781||1id|16x|mo
+Ferienwohnung an der Lahn|ap|||Weilstraße 2|35781||1ej|19p|mo
+GbR Cromm|ap|||Hauptstraße 38|35781||1c3|1ki|mo
+Haus Hofsommer|ap|||Breitheckerweg 18|35781||1aw|14p|mo
+Privatzimmer Sauer|ap|||Merenberger Straße 48|35781||1jh|13n|mo

@@ -1,0 +1,45 @@
+@de_deggendorf|48.7|12.7|de|Deggendorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Berggasthof Geiss|pe|||Greising 52|94469|||||1
+Cafe am Kloster|mh|||Marktplatz 1|||171|1o5|o
+Dormero|h|||Graflinger Straße 147a|94469||16h|207|o
+Gasthaus Grabmeierkeller|mh||||||14l|1nv|o
+Gasthof Haus Kräh|mh|||Haslacher Straße 151|94469||11f|28a|o
+Gästehaus zum Horizont|pe|||Tattenberg 15|94469|||||1
+Haus Donaublick|pe|||Leoprechtstein 11|94469||11d|2an||1
+Hochwaldhütte der DAV-Sektion Deggendorf|ah|||Greising|94469|||||1
+Hotel Donauhof|h|||Hafenstraße 1|94469||z1|21k||1
+Hotel Gasthof Höttl|pe|||Luitpoldplatz 22|94469||10n|20q||1
+Hotel Georgenhof|h|||Altholzstraße 9|94469||vb|1w3||1
+Jugendwohnheim Deggendorf|ah|||Trat 13|||159|1zd|o
+Landgasthof-Hotel Zwickl|pe|||Schwarzacher Straße 3|94469|||||1
+Landhotel Hutter|h||||||rt|1vp|o
+Pension Pielmeier|pe|||Hafenstraße 18|94469||yo|21l||1
+Privat Pension Haus Christa|mh|||Egger Straße 1|||17d|1nt|o
+SCOTTY + PAUL Hotel Deggendorf|h|||Edlmairstr. 4|94469||106|1z7||1
+Schloss Hotel|h||||||1eb|1pj|o
+Stadthotel Deggendorf|h|||Östlicher Stadtgraben 13|94469||10o|21h|o
+Zur Dorfschänke|h||||||16z|2a0|o
+Appartement touristique (nom non renseigné)|ap|||Bahnhofstraße 68|||11z|1yk|mo
+City-close Oasis in the green|ap|||Hans-Holbein-Straße 18|||12s|27z|mo
+Ferien-Apartments Fahrnhammer|ap|||Berger Straße 14|94469||||m|1
+Ferienhaus Gawlik|ap|||Regerstraße 5|||12n|1ui|mo
+Ferienhaus Schellenberg|ch|||9|94469||1em|2hf|mo
+Ferienwohnung "Altes Schulhaus" Greising|ap|||Greising 23|94469||||m|1
+Ferienwohnung Dax|ap|||Freiberg 112 1/2|94469||||m|1
+Ferienwohnung Ehrl|ap|||Natternberger Straße 5a|94469||va|1hg|mo
+Ferienwohnung Stolz|ap|||Nördlicher Stadtgraben 17|94469||||m|1
+Ferienwohnung Zellner|ap|||Weinstraße 26|94469||||m|1
+Ganz schön schräg|ap|||Grünewaldstraße 2|||135|27w|mo
+Haus Apfelbeck|ap|||Perlasberger Straße 61|94469||||m|1
+Haus Gawlik|ap|||Regerstraße 5|94469||||m|1
+Haus Helga|ap|||Hans-Holbein-Straße 14|94469||||m|1
+Haus Kilger|ap|||Oberkandelbach 48|94469||||m|1
+Haus Leitl|ap|||Roncallistraße 21|||110|25k|mo
+Haus Panoramablick|ap|||Greising 48|94469||||m|1
+Haus Schau ins Land|ap|||Ringelswies 31|94469||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||17j|2bl|mo
+Schalterbachhof|ap|||Schalterbach 1|94469||148|1rc|m|1
+Wasmeierhof Ferienwohnungen|ap|||Oberperlasberg 2|94469||||m|1
+Zellner|ap|||Weinstraße 26|||121|228|mo
+home stay|ap|||Bruck 10|||16s|2au|mo

@@ -1,0 +1,22 @@
+@de_badsteben|50.2|11.5|de|Bad Steben
+Haus am Kurpark|h|3|16|Wenzstraße 3|95138||19j|12c|o
+CVJM Heim Bobengrün|mh||||||15e|18u|o
+Ferienwohnung Frankenhof|h||||95138||1a4|13z|o
+Gasthof Spitzberg|mh|||Dorfstraße 43|95138||147|15t|o
+Gästehaus "Guter Stern"|h|||Lerchenweg 1|95138||1ar|11m|o
+Gästehaus Knappe|mh||||||1aj|14w|o
+Haus Birken|h|||Sudetenstraße 12|95138||1ah|15d|o
+Horn's Gästehaus & Privatsanatorium|h|||Hemplastraße 17|95138||18m|12e|o
+Hotel Haus Katharina garni|h|3|||||18v|11s|o
+Hotel am Rosengarten|h|||Wenzstraße 8|95138||19m|128|o
+Klösterle|h||||||1af|13p|o
+Modena|h|||Hemplastraße 1|95138||190|11p|o
+Pension und Landhaus Wölfel|mh|||Berliner Straße 20|95138||18d|110|o
+Prinzregent Luitpold-Hotel Garni und Ferienwohnung|h|3|||||1aw|11i|o
+Promenade|h|3||Badstraße 16|95138||1a6|12j|o
+Villa Siegfried|h||||||18u|120|o
+relexa hotel Bad Steben|h||||||1a3|121|o
+Ferienwohnung Heger|ap|||Berliner Straße 21|95138||189|111|mo
+Ferienwohnungen Haus Renate|ap||||||19j|12a|mo
+Frankenwaldhof|ch|||Bachwiesenstraße 70|95138||19s|wp|mo
+Park-Villa Ferienwohnungen|ap|4|||||18u|11u|mo

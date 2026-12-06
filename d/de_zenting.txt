@@ -1,0 +1,11 @@
+@de_zenting|48.6|13.1|de|Zenting
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Bauernhof Steinhof|pe|||Steinhof 1|94579|||||1
+Gasthof-Pension Zur Post|h|||Schloßbergweg 4, Ranfels|94579|||||1
+Landgasthof Kammbräu|pe|||Bräugasse 1|94579||1h9|17y||1
+Landhotel Neuhof|h|||Neuhof 4|94579|||||1
+Pension Haus am Hang|pe|||Daxstein 16|94579|||||1
+Ferienwohnung Jobst|ap|||Daxstein 15|94579||||m|1
+Ferienwohnung Kretler|ap|||Daxstein 28|94579||||m|1
+Ferienwohnung Urlaub mit Aussicht|ap|||Mittlerer Daxstein 18|94579||||m|1
+Ferienwohnungen Bauer – Auszeit mit Ausblick|ap|||Simmering 6|94579||||m|1

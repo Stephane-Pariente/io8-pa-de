@@ -1,0 +1,16 @@
+@de_ingelheimamrhein|49.8|7.9|de|Ingelheim am Rhein
+Hotel Clement|h||26|Budenheimer Weg 80|55262||1je|1rf|o
+Das Karl.|h|||Binger Straße 76|55218||1cn|17c|o
+Gästehaus Michel|h|||Mainzer Straße 23|55263||1ck|1px|o
+Gästehaus Speth|h|||Große Hohl 16|55263||1dc|1oe|o
+Heidesheimer Sandhas|mh||||||1if|1oy|o
+Landgasthof Kirschgarten|mh|||Kleine Hohl 2|55263||1dh|1oa|o
+Obsthof Nonnenaue|mh|||Nonnenaue 3|55262||1n8|1oy|o
+Pension Forstgut Waldeck|mh|||Waldeck 1|55218||18a|11k|o
+Radler Pension 4B Brehs Bed Bike+Breakfast|mh|||Natalie-Von-Harder-Straße 14|||1dd|1bg|o
+Weinhotel Wasem|h|||Stiegelgasse 70|55218||17z|18q|o
+Zum Wendehammer|mh|||Prof.-Karl-Bohland-Straße 10|55262||1k4|1t5|o
+Zur Grießmühle|mh|||An der Griesmühle 9|55218||1c5|15i|o
+smarthotel Ingelheim|h|||Konrad-Adenauer-Straße 30|55218||1eg|16i|o
+Appartement touristique (nom non renseigné)|ap|||Auxonner Straße 16|55262||1m8|1j0|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1db|1bs|mo

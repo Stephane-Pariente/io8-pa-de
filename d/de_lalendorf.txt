@@ -1,0 +1,7 @@
+@de_lalendorf|53.5|12.2|de|Lalendorf
+Gut Gremmelin|h|||Am Hofsee 33|18279||28m|wa|o
+Haus am Krevtsee|mh|||Krevtsee 2|18279||1gn|1zx|o
+Im Wiesengrund|h|||Im Wiesengrund 4|18279||20f|1dl|o
+Landgasthof Raden|mh||||||20d|1t5|o
+Gutshaus Rothspalk|ch|||Rothspalk 5|||1m6|1vb|mo
+La Dersentina|ap|||Dersentiner Allee 1|18279||1n0|1ie|mo

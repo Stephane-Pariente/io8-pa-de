@@ -1,0 +1,4 @@
+@de_mengkofen|48.6|12.3|de|Mengkofen
+Landgasthof Zur Post|h|4||Hauptstraße 20|84152||xc|12u|o
+Schloßschenke Tunzenberg|h|||Schloßberg 5|84152||z4|1bd|o
+Gasthaus zum Igelbrunnen|ap||||||ty|1cr|mo

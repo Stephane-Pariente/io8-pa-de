@@ -1,0 +1,7 @@
+@de_wolmirstedt|52.1|11.5|de|Wolmirstedt
+Landhaus Auerbachs Mühle|h||17|An der Mühle 2|39326||16o|uo|o
+Bildungs- und Freizeitzentrum|ah|||Triftstraße 6|39326||158|10w|o
+Glindenberger Hof|h|||Wolmirstedter Landstraße 3|39326||13i|1ee|o
+REGIOHOTEL Wolmirstedter Hof|h|3||August-Bebel-Straße 1|39326||14z|zf|o
+Raststätte B189|mo|||Colbitzer Straße 23|39326||18z|10t|o
+Zum Ei|mh|||Samsweger Straße 2|39326||15j|z2|o

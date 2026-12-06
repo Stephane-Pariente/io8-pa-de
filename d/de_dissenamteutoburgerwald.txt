@@ -1,0 +1,5 @@
+@de_dissenamteutoburgerwald|52.0|8.0|de|Dissen am Teutoburger Wald
+Eventhaus Schamin|h|||Osnabrücker Straße 61|49201||xm|1ec|o
+Chalet (nom non renseigné)|ch|||Dissener Straße 69.1|||14o|1u4|mo
+Chalet (nom non renseigné)|ch|||Dissener Straße 69.16|||14a|1u5|mo
+Ferienwohnung Am Teutoburger Wald|ap|||Im Dorfe 10|49201||w0|1po|mo

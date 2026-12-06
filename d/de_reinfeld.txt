@@ -1,0 +1,4 @@
+@de_reinfeld|53.7|10.3|de|Reinfeld
+Gästehaus Freyer|h|3||Bolande 41a|||10w|19x|o
+Hotel Stadt Reinfeld|h|3||Bischofsteicher Weg 1|23858||10h|1hh|o
+Seeblick|h||||||10n|1fr|o

@@ -1,0 +1,8 @@
+@de_oberschleiheim|48.1|11.4|de|Oberschleißheim
+Zum Kurfürst|h|3|88|Kapellenweg 5|85764||15w|1dh|o
+Chalet zum Kurfürst|h|2|24||||15q|1dd|o
+Blauer Karpfen|h|||Dachauer Straße 1|85764||15x|17n|o
+Pension Lankes|mh||||||159|1ki|o
+Apartman broj 5|ap||||||163|zj|mo
+Casa Lobo|ap|||Am Stutenanger 3a|85764||17e|16k|mo
+Stylish loft with balcony, quiet and spacious|ap||||||19e|1ff|mo

@@ -1,0 +1,6 @@
+@de_zaberfeld|48.9|8.7|de|Zaberfeld
+Gästezimmer Reblandhof|mh||3|Eppinger Weg 3a|||1me|19q|o
+Bregler|mh||||||1k4|16v|o
+Evangelisches Freizeitheim Zaberfeld|ah||||||17e|1tr|o
+Gästehof am Bühlweinberg|mh|||1|74374||1dv|1io|o
+Hotel Seegasthof|h|||Seestraße 50|74374||17i|1oc|o

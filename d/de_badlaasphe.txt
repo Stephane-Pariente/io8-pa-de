@@ -1,0 +1,33 @@
+@de_badlaasphe|50.7|8.1|de|Bad Laasphe
+AM Fang|h|4|90|Höhenweg 1|57334||1ru|2e4|o
+Hotel im Auerbachtal|h||16|Wiesenweg 5|57334||1tq|1nm|o
+Hotel Lindenhof|h||11|Zum Spreit 9|57334||1fm|22z|o
+Landgasthof zur Siegquelle|h||6|Großenbacher Straße 2|57334||1oq|16i|o
+Pension Alte Schmiede|mh||5|Bahnhofstraße 36|57334||1ra|2fa|o
+Pension Smuda|mh||3|Am Dillstein 13|57334||1qi|2bm|o
+Berghaus Sieben|mh|||Mühlfeld 14|57334||1qg|2dr|o
+Gästehaus Heinrich|mh|3||Obere Bienhecke 1|57334||1ot|2cz|o
+Hotel Wittgensteiner Hof|h|||Wilhelmsplatz 1|57334||1r4|2ew|o
+Jagdhof Glashütte|h|5||Glashütter Straße 20|57334||1p9|1dw|o
+Lahntal-Hotel Feudingen|h|||Sieg-Lahn-Straße 23|57334||1v2|1r3|o
+Landhotel Doerr|h|4||Sieg-Lahn-Straße 8-10|57334||1v0|1rs|o
+Pension Klein|mh|3||Ditzroder Weg 18|57334||1ow|2d2|o
+Pension Parzinski|mh|||Siegener Straße 78|57334||1xg|1ig|o
+Waldhotel Haferkiste|h|||Wittgensteiner Straße 14|57334||1tm|25x|o
+Ferienwohnung Lenk|ap||5|Gartenstraße 30|57334||1qx|2do|mo
+Chalet (nom non renseigné)|ch||||||1t5|2xp|mo
+Chalet (nom non renseigné)|ch||||||1tb|2yc|mo
+Chalet (nom non renseigné)|ch||||||1tn|2yt|mo
+FeWo Messerschmidt|ap|||Kreuzstraße 12|57334||1fz|21d|mo
+Ferienwohnung Eleonore|ap|||Bergstraße 22|57334||1rq|2cz|mo
+Ferienwohnung Fischbacher|ap|||Im Kalterbach 12|57334||1t2|1pb|mo
+Ferienwohnung Florentina|ap|||Im Wabach 6|57334||1oi|2ct|mo
+Ferienwohnung Haus Azalee|ap|4||Obere Rote Hardt 13|57334||1tc|2iu|mo
+Ferienwohnung Hirtsgrund|ap|||Hirtsgrund 6a|57334||1tp|2hf|mo
+Ferienwohnung Kohlberger|ap|4||Friedrich-Kiel-Straße 5|57334||1xt|2ng|mo
+Ferienwohnung Meschnark|ap|||Bergstraße 36|57334||1s1|2cn|mo
+Ferienwohnung Nitsche|ap|||Im Auerbach 8|57334||1ts|1ob|mo
+Ferienwohnung Reichmann-Pfeil|ap|4||Am Schwimmel 8|57334||1wi|2mr|mo
+Rotes Haus Bad Laasphe|ch|||Am Eichelkamp 23|57334||1rl|2cb|mo
+Waldhäuschen Glashütte|ch|||Glashütter Straße 51|57334||1mu|1d9|mo
+Waldwinkel|ap|||Waldweg 9|57334||1th|2fw|mo

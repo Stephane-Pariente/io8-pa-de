@@ -1,0 +1,43 @@
+@de_stendal|52.4|11.5|de|Stendal
+Schwarzer Adler|h||42|Kornmarkt 5-7|39576||1l6|2rt|o
+Altstadt Hotel|h|3|29|Breite Straße 60|39576||1lc|2rs|o
+Hotel Garni Am Uenglinger Tor|h||17|Moltkestraße 17|39576||1l5|2pg|o
+Pension "Am Markt"|h||10|Hohe Bude 2|39576||1l3|2rl|o
+Pension Am Weinberg|mh||10||||1n2|2sj|o
+Pension "Am Nordwall"|mh||8|Wendstraße 9|39576||1m9|2qy|o
+Meiers Pension|mh||5|Hinter der Klinik 3|39576||1lb|2va|o
+Pension Sellent|mh||5|Blücherstraße 21|39576||1lb|2o3|o
+Behlau’s Hof|mh|||Lange Straße 9|39576||1ob|2dr|o
+Boardinghouse Stendal|mh|||Industriestraße 20A|39576||1f1|2xc|o
+Hanse-Hotel|h|||Industriestraße 20B|39576||1ez|2x6|o
+Hotel Am Bahnhof|h|||Bahnhofstraße 30|39576||1if|2qr|o
+Hotel Anna|h|||Marienkirchstraße 7|39576||1l0|2s8|o
+Monteurzimmer List|mh|||Frommhagenstraße 64|39576||1iq|2r5|o
+Pension "Am Nordwall"|mh|||Nordwall 9|39576||1mu|2rs|o
+Pension "La Familia"|mh|||Arneburger Straße 157|39576||1n5|2t0|o
+Pension "Wilhelm"|mh|||Luise-Mewis-Straße 53|39576||19b|1wj|o
+Pension Friese|mh|||Weinbergstraße 16|39576||1n3|2si|o
+Pension Kunsthof Dahrenstedt|mh|||Dahrenstedter Dorfstraße 6|39576||13q|2ka|o
+Pension am Mönchskirchhof|mh|||Mönchskirchhof 2B|39576||1kn|2qj|o
+Pension-Röxe|h|||Lüderitzer Straße 97|39576||1h5|2or|o
+R&J Pension|mh|||Möringer Dorfstraße 38|39576||1gn|1vm|o
+Ramme|mh|||Moltkestraße 31C|39576||1kt|2pj|o
+Zimmervermietung Grothe|mh||||||1hc|2k0|o
+Zimmervermietung Netzband|mh|||Deichstraße 12|39576||1kg|2rh|o
+Alte Pferdestall Bismarcksches Landgut Welle|ap|||Weller Dorfstraße 21-25|39576||121|2ox|mo
+Bismarck-Schloss Döbbelin|ap|||Döbbeliner Dorfstraße 18|39576||1ci|28m|mo
+FeWo Bismarck 29|ap|||Bismarckstraße 29-30|39576||1m2|2rf|mo
+FeWo Bismarck 32|ap|||Bismarckstraße 32|39576||1m3|2rj|mo
+Ferienwohnung "Haferbreiter Weg 4"|ap|||Haferbreiter Weg 4|39576||1ml|2sr|mo
+Ferienwohnung Amer|ap|||Uppstall 23|39576||1m0|2sa|mo
+Ferienwohnung Rogge|ap|||Am Fenn 23|39576||13i|1f3|mo
+Ferienwohnung am Jacobikirchhof|ap|||Jacobikirchhof 8|39576||1m2|2rh|mo
+Griebener Hof Ferienwohnungen Stendal|ap|||Poststraße 11|39576||1kr|2sn|mo
+Gästewohnungen "Am Tangermünder Tor"|ap|||Im Tangermünder Tor 4|39576||1jf|2t3|mo
+Haus Leonore|ap|||Bergstraße 58|39576||1n4|2rs|mo
+Marion Promnitz|ap||||||1gl|2i7|mo
+Stendaler Apartments|ap|||Hoock 11|39576||1la|2rj|mo
+Stendaler Ferienwohnung 2|ap|||Tangermünder Straße 23B|39576||1j0|2uc|mo
+Wohnen am Dom|ap|||Am Dom 17|39576||1jl|2rx|mo
+Wohnung im Herzen der Altmark|ap|||Bismarckstraße 46-47|39576||1mb|2s7|mo
+Zimmervermietung Boguslawski|ap|||Klein Möringer Dorfstraße 1|39576||1l2|1s8|mo

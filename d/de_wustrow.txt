@@ -1,0 +1,73 @@
+@de_wustrow|52.8|10.9|de|Wustrow
+Waldlust|mh||11||||3b9|fyp|o
+Pension Schloß Drosedow|mh||6|Drosedow 28|17255||3eo|flj|o
+Zum Seiltänzer|mh||6||||125|1cr|o
+Villa Wendland|mh||5|Schwarzer Weg 5|29462||zj|1fx|o
+Deutsches Haus|h|||Hafenstraße 5|18347||bx5|bk7|o
+Dorint|h|4||Strandstraße 46|18347||byz|bhx|o
+Ferienzentrum am Plätlinsee|ah|||Strasener Chaussee 6|17255||38r|g0c|o
+Gasthaus + Pension  Zur Schleuse|mh|||Canower Allee 20|17255||33c|fhh|o
+Gasthaus Canow|mh|||Canower Allee 48|17255||32x|ffw|o
+Hedwig-Woermann-Haus|h|||Parkstraße 6|18347||bxn|bjc|o
+Hotel Heidekrug|h|4||Grünplan 14|17255||2zt|faa|o
+Hotelschiff "Stinne"|h|||Bäderstraße 13a|18347||bwu|bj6|o
+Landhaus Schlunt|mh||||||bxx|blf|o
+Landhotel Peters|h|||Canower Allee 21|17255||337|fha|o
+Moby Dick|h|||Strandstraße 54|18347||bz3|bh7|o
+Ostseehotel Wustrow|h||||||bsv|bcw|o
+Regenbogenhof|mh||||||zo|1tz|o
+Rossinis Ristorante|h|||Korreitz 1|29462||11y|1of|o
+Schimmels|mh||||||bxi|bjs|o
+Ferienhaus Fischlandmühle|ch||5|Ernst-Thälmann-Straße 52|18347||byu|blk|mo
+Dünenhaus|ch||4|Norderstraße 10a|18347||byp|bk3|mo
+Haus Anna|ch||4|Norderstraße 15b|18347||byl|bjt|mo
+Ferienhaus Moeller|ch||3|Norderstraße 20|18347||byv|bk0|mo
+Der Bungalow|ch||1|Barnstorfer Weg 1|18347||bvr|bm1|mo
+Abels Strandkoje|ap|||Schmiedestraße 3a|18347||byh|bk4|mo
+Albertinenlust|ch|||Am Canower See 3|17255||33a|fhz|mo
+Alte Dorfschule Blütlingen|ap||||||wr|1pm|mo
+Alte Räucherei|ap|||Barnstorf 5|18347||buu|bnu|mo
+Alte Seefahrschule Zwei Wasser Haus 1|ch||||||bxn|bi7|mo
+Alte Seefahrschule Zwei Wasser Haus 2|ch||||||bxp|bi1|mo
+Appartement Magdalena|ch|||Westerstraße 6|18347||by3|bi4|mo
+Appartement touristique (nom non renseigné)|ap||||||33n|fgz|mo
+Appartement touristique (nom non renseigné)|ap||||||3ay|fz0|mo
+Appartement touristique (nom non renseigné)|ap|||Schmiedestraße 5|18347||byi|bk8|mo
+Arche|ap|||Schmiedestraße 3|18347||byg|bk4|mo
+Barnstorf Hufe IV|ap|||Barnstorfer Weg 1|18347||bvt|bm4|mo
+Büdnerei Wustrow|ch|||Neue Straße 14|18347||bxd|bkg|mo
+Captain's Corner|ap|||Strandstraße 8|18347||byb|bjq|mo
+Chalet (nom non renseigné)|ch||||||32c|fln|mo
+Chalet (nom non renseigné)|ch||||||33z|fhy|mo
+Chalet (nom non renseigné)|ch||||||3eq|fln|mo
+Chalet (nom non renseigné)|ch||||||3ac|fnm|mo
+Chalet (nom non renseigné)|ch||||||38v|g2l|mo
+Dahlie|ch||||||33a|fi3|mo
+Drei Linden|ap|||Strandstraße 3|18347||by4|bjv|mo
+Eisvogel|ch||||||333|fi7|mo
+Erle|ch||||||334|fi9|mo
+Ferienpark Canow|ch|||Strandweg 2|17255||33u|fhr|mo
+Ferienwohnung Giertz|ap|||Dorfstraße Wustrow 26|17255||3an|fz9|mo
+Ferienwohnung Schwarzer Hahn e.V.|ap|||Am Rundling 1|29462||13c|1ch|mo
+Haus Ankerplatz|ap|||Parkstraße 21|18347||bxt|bi5|mo
+Haus Ostseenixe|ap|||Parkstraße 15|18347||bxs|bif|mo
+Haus Rose|ap||||||bxj|biq|mo
+Haus Wellenspiel|ap|||Parkstraße 13|18347||bxr|bii|mo
+Haus zu den Büschen|ap|||Hafenstraße 19|18347||bwt|bl7|mo
+Haus-Solveig|ap|||Westerstraße 3|18347||by1|bi2|mo
+Hof Peters|ap|||Barnstorfer Weg 2a|18347||bvn|bm9|mo
+Hof Zeesenblick|ap|||Barnstorfer Weg 3a|18347||bvc|bme|mo
+Kranich-Hof|ap|||Schmiedestraße 4|18347||byg|bki|mo
+Kurschus|ap||||||bxr|bkt|mo
+Nussbaum|ch||||||339|fi5|mo
+Pension „Oma + Opa“|ap||||||3b2|fyz|mo
+Plätlinseecamp Wustrow|ch|||Fischerweg 10|17255||38z|g2s|mo
+Rose|ch||||||33a|fi2|mo
+Schifferwiege|ch|||Ernst-Thälmann-Straße 2|18347||bx7|bjx|mo
+Schipperhaus 01|ch|||Neue Straße 6|18347||bx9|bk7|mo
+Schipperhaus 02|ch|||Neue Straße 6|18347||bx8|bk9|mo
+Seehaus Drosedow - Bungalow|ch|||Drosedow Bungalowsiedlung 6|17255||3dr|fk3|mo
+Tulpe|ch||||||339|fi1|mo
+Wildgans|ch||||||33d|fi5|mo
+Wohnpark Schmiedestraße|ap|||Schmiedestraße 18|18347||bym|bl0|mo
+Wustrow Hufe 1|ap|||Barnstorfer Weg 4|18347||bv5|bmn|mo

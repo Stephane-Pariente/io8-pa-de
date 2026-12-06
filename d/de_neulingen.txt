@@ -1,0 +1,3 @@
+@de_neulingen|48.8|8.6|de|Neulingen
+Gasthof-Hotel Goldener Ochsen|h|||Brettener Straße 1|75245||1bf|zj|o
+Landgasthof Adler|h|||Pforzheimer Straße 1|75245||1bc|zr|o

@@ -1,0 +1,4 @@
+@de_lauingendonau|48.4|10.3|de|Lauingen (Donau)
+Hotel Lodner|h|3||Imhofstraße 6|89415||1bc|10f|o
+Hotel Restaurant Kannenkeller|h|||Dillinger Straße 26|89415||1c0|11z|o
+Hotel Rose|h||||||1bx|10o|o

@@ -1,0 +1,10 @@
+@de_rosengarten|53.2|9.7|de|Rosengarten
+Waldhuuske|mh||5|Rosengartenstraße 2|21224||1lc|17a|o
+Gasthaus Erhorns|h|||Harburger Straße 18|21224||1sv|1ll|o
+Haus Emsen|ah|||Mienenbütteler Weg 1|21224||1ei|18q|o
+Hotel Böttchers Gasthaus|h|||Bremer Straße 44|21224||1dz|1ie|o
+Hotel Cordes|h|3||Sottorfer Dorfstraße 2|21224||1q8|1iu|o
+Hotel Zum Lindenhof|h|||Bremer Straße 55|21224||1dq|1ic|o
+Pension Evers|mh||||||17i|1r1|o
+Erhorns Apparetmentvermietung|ap||||||1sw|1li|mo
+Hôtel (nom non renseigné)|h|||Am Kiekeberg 5|21224||1uk|1jf|mo

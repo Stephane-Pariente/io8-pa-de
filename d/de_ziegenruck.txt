@@ -1,0 +1,7 @@
+@de_ziegenruck|50.4|11.5|de|Ziegenrück
+Hostel Ziegenrück|mh||4|Platz der Jugend 5|07924||1n9|15z|o
+Hotel am Schlossberg|h|||Paskaer Straße 1|07924||1mw|15g|o
+Hotel und Pension Heinke|mh|||Saalestraße 9a|07924||1lz|15p|o
+Thüringer Hof|h|||Straße der Einheit 9|||1ng|15v|o
+Appartement touristique (nom non renseigné)|ap|||Lobensteiner Straße 19|07924||1jk|17t|mo
+Ferienhaus am Naturcamping Plothental|ch||||||1my|17t|mo

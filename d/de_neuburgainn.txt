@@ -1,0 +1,5 @@
+@de_neuburgainn|48.4|13.3|de|Neuburg a.Inn
+Gästehaus Jahn|mh|||Sandberg 1|||sw|14l|o
+Hoftaferne|h|||Am Burgberg 5|||tw|15j|o
+Kreuzhuber|h|||Passauer Straße 36|94127||v0|12r|o
+Pension Innblick|mh||||||us|15c|o

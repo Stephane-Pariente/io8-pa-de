@@ -1,0 +1,10 @@
+@de_veldenz|49.7|6.9|de|Veldenz
+Gästehaus Sproß|mh|1|4|In der Trift 4|54472||1fb|xg|o
+Gasthof zur Grafschaft|h||||||1go|yc|o
+Gästehaus Dansauer|mh|||In den Banngärten 8|54472||1fq|xi|o
+Landgasthof Bottler|h|||Hauptstraße 29|54472||1gl|yc|o
+Pension "Auf der Olk"|mh|||Auf der Olk 4|54472||1gi|z2|o
+Weinhotel Platz|h|||Hollandstraße 12|54472||1h3|yk|o
+Bottler-Bohn|ap|||Am Schulgarten 2|54472||1fw|xk|mo
+Chalet (nom non renseigné)|ch||||||1ex|131|mo
+Haus Anna|ch|3||Schloßstraße 33|54472||1en|12z|mo

@@ -1,0 +1,8 @@
+@de_schipkau|51.4|13.8|de|Schipkau
+Drochower Landhof|h|||Feldstraße 7|01994||1b7|z5|o
+Gasthof Meuro|mh|||Dorfplatz 4|01994||15a|zu|o
+Hotel Arcade|h|3||Buchenstraße 8|01998||15g|vu|o
+Pension Dorfplatz|mh|||Dorfplatz 7,8|01994||158|101|o
+Pension am Lausitzring|mh|||Freienhufener Straße 23|01994||168|10h|o
+Roatel|mo||||||12g|v2|o
+Auberge de jeunesse (nom non renseigné)|ah||||||15d|vg|mo

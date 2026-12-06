@@ -1,0 +1,11 @@
+@de_crimmitschau|50.6|12.1|de|Crimmitschau
+Hotel "Villa Vier Jahreszeiten"|h||10|Gabelsberger Straße 12|08451||1p5|26r|o
+Regenbogenhof|h||10|Westbergstraße 120|08451||1my|20y|o
+Atrium Hotel|h||||||1nn|294|o
+Gasthof und Pension Lauenhain|mh|||Lauenhainer Hauptstraße 88|08451||1kj|2i4|o
+Haus des Gastes|h|||Schloßblickstraße 6a|08451||1je|1en|o
+Hotel Mauritius|h|||Herrengasse 11|08451||1nv|27s|o
+Landhotel Sperlingsberg|h|||Sperlingsberg 2|08451||1pf|2it|o
+Pension Stark|mh||||||1n6|29q|o
+Rüstzeitheim Lauenhain|ah|||Harthstraße 16|||1jy|2ja|o
+Sonnenhof im Paradiesgrund|mh||||||1o9|2h2|o

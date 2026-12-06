@@ -1,0 +1,24 @@
+@de_bischofsgrun|49.9|11.6|de|Bischofsgrün
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Biergarten|h|||Hauptstraße|95493||16d|1ib|o
+Ferienwohnung Häfner|mh|||Rangenweg 30|95493||179|1gx|o
+Ferienwohnungen Hopfennest|mh||||||16q|1n4|o
+Gasthof Wiesengrund|h|3|||||16f|1mm|o
+Gasthof zum Maintal|h||||||172|1d6|o
+Gästehaus Hohehaid|mh||||||190|1mb|o
+Gästehaus Zeh|mh||||||162|1jc|o
+Haus Edelweiss|mh|||Ochsenkopfstraße 25|95493||14w|1j1|o
+Hotel Kaiseralm|h|||Fröbershammer 31|95493||16q|1o6|o
+Hotel am Ochsenkopf|mh||||||165|1m6|o
+Hotel-Gasthof Siebenstern|h|||Kirchenring 6|95493||16s|1gz||1
+Kurhotel Puchtler|h||||||16m|1ih|o
+Landgasthof Waldlust|mh|||Waldlust 3|95493||15q|1l1|o
+Landhaus Tannenhof|mh|||Ochsenkopfstraße 27|95493||14q|1j2|o
+Landhotel Jägerhof|h|||Hauptstraße 12|95493||16d|1if|o
+Pension Hammerschmiede|pe|||Fröbershammer 8|95493||16c|1lz||1
+Puchtlers Deutscher Adler und Aktiv & Relax Hotel H***S|h|||Kirchenring 4|95493|||||1
+Ferienwohnung Ruckdeschel|x|||Birnstengel 11|95493||||m|1
+Ferienwohnungen Nelkel|ap|||An der Kellergasse 2|95493||16h|1jf|mo
+Ferienwohnungen Nelkel|ap||||||17b|1kc|mo
+Ferienwohnungen-Frosch|ap||||||16b|1ia|mo
+Panoramaapartment am Ochsenkopf|ap|||Gablonzer Weg 20|95493||15n|1kd|mo

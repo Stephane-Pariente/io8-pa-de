@@ -1,0 +1,8 @@
+@de_ubstadtweiher|49.0|8.5|de|Ubstadt-Weiher
+Gasthaus "Zum Ritter"|h||19|Ritterstraße 15|76698||1ef|yg|o
+Landgasthof Dittrich|h||||||19c|11a|o
+Pension "Am Hardtsee"|mh|||Ubstadter Straße 27|76698||1bp|x0|o
+Ferienwohnung Lioba Brecht|ap|||Lindenhof 1|76698||14t|y9|mo
+Ferienwohnung Wermke|ap||||||19h|10a|mo
+Ferienwohnung und Gästehaus Seiferling|ap||||||177|101|mo
+Ferienwohnung „Blaues Haus“|ap||||||1e8|yw|mo

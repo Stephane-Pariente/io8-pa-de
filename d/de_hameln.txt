@@ -1,0 +1,30 @@
+@de_hameln|51.9|9.1|de|Hameln
+Am Weserradweg|mh|||Im Stift 15|31789||19i|22l|o
+Apartmenthotel|h|||Türmerweg 8|31789||1eg|1to|o
+Christinenhof|h|||Alte Marktstraße 18|31785||1k4|1zl|o
+City Hotel garni|h|||Neue Marktstraße 9|||1ke|1zs|o
+DJH Jugendherberge Hameln|ah|||Fischbecker Straße 33|31785||1m9|1xk|o
+Gästehaus Am Parkweg|mh||||||1d4|1yw|o
+Hotel An der Altstadt|h|3||Deisterallee 16|31785||1kn|21c|o
+Hotel Bellevue|h||||||1jy|1vj|o
+Hotel Forum Garni|h|||Sandstraße 3A|||1kw|228|o
+Hotel Jugendstil|h||||||1lt|1zu|o
+Hotel La Principessa|h|3||Kupferschmiedestraße 2|31785||1kk|1yq|o
+Hotel Ohrberg|h|||Margeritenweg 1|31789||1d1|1wk|o
+Hotel Restaurant zur Krone|h||||||1kq|20c|o
+Hotel Stadt Hameln|h|||Münsterwall 2|31785||1jt|1yj|o
+Hotel Zur Börse|h||||||1kq|1zu|o
+Hotel garni Altstadtwiege|h|||Neue Marktstraße 10|31785||1ke|1zr|o
+Hotel garni Birkenhof|h||||||1jp|20o|o
+Landgasthaus Hesse|h|||Ostermark 16|31787||1z6|27e|o
+PARKHOTEL Hameln|h||||||1lb|212|o
+Pension Ragazzi|mh||||||1kp|1yu|o
+Pension Sünteltal|mh|||Pötzer Straße 7|31787||1wu|2ax|o
+Pension im Grünen|mh|||Wieselpfad 7|31789||1gu|1uy|o
+Schullandheim Riepenburg|ah|||Riepenburg 1|31787||1eo|1hf|o
+Schultheiss 52|h|||Süntelstraße 35|31785||1n8|20s|o
+Waldhof Hotel & Restaurant|h|||Waldhofweg 5|31787||1xd|2as|o
+Altstadt-Domizil|ap||||||1kd|202|mo
+Ferienwohnung Baatz|ap|||Ortsfeld 13|31787||1wd|2ap|mo
+Ferienwohnung Inselstraße 3|ap|||Inselstraße 3|31785||1kf|1xv|mo
+Ferienwohnung Weserberglandblick|ap|||Steinpilzweg 2|31787||1j7|1d6|mo

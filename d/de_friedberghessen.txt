@@ -1,0 +1,12 @@
+@de_friedberghessen|50.2|8.6|de|Friedberg (Hessen)
+Stadt Friedberg|h||50||||11j|14f|o
+Türinger Haus|mh||12||||15r|1gv|o
+Dorheimer Hof|h|||Wetteraustraße 70|61169||16a|1h6|o
+Hotel Goldenes Fass|h||||||11x|17w|o
+Hotel Heil|h||||||z7|1iw|o
+Hotel Trapp|h|||Kaiserstraße 84|61169||121|16s|o
+Gästehaus Hanni|ap||2|Beunestraße 4|61169||10k|yj|mo
+Luxstay|ap||||||12b|17e|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12x|16l|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15a|1gs|mo
+Moni|ap||||||11e|156|mo

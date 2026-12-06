@@ -1,0 +1,33 @@
+@de_heilbronn|49.0|9.0|de|Heilbronn
+City Hotel|h||26|Allee 40|74072||13x|1q1|o
+Altes Theater|h|3||Lauffener Straße 2|74081||wl|1ge|o
+Anker|mh|||Brückenstraße 6|74078||1ax|1kl|o
+B&B Hotel Heilbronn|h|||Mozartstraße 24|74072||13e|1ma|o
+Business Hotel Biberach|h|||Unterlandstraße 16|74078||1ho|13v|o
+Cafe & Wein|mh|||Hüttenäckerweg 10|74081||uq|1gh|o
+Gästehaus Kurz|mh|||Hüttenäckerweg 10|74081||ur|1gf|o
+Gästehaus Olgahof|mh|||Olgastraße 84|74072||120|1lh|o
+Gästehaus Sieglinde|mh|||Böckinger Straße 16|74078||1aq|1kb|o
+Harbr Hotel & Boardinghouse|h|||Im Zukunftspark 12|74076||16w|1m9|o
+Holiday Inn Express|h|||Kilianstraße 14|74072||133|1pe|o
+Home 2 stay|mh|||Urbanstraße 13|74072||11u|1ph|o
+Hotel Central|h|||Roßkampffstraße 15|74072||13d|1md|o
+Hotel Garni|h|||Obereisesheimer Straße 3|74078||1ao|1kr|o
+Hotel Newton|h|||Moltkestraße 52|74076||135|1s5|o
+Hotel Park Villa|h|||Gutenbergstraße 30|74074||11x|1s5|o
+Hotel TraumRaum|h|||Bahnhofstraße 31|74072||13m|1m8|o
+Hotel zur Post|h|3||Bismarckstraße 5|74072||12z|1qi|o
+Ibis|h|||Bahnhofstraße 5|74072||13k|1nb|o
+Insel-Hotel|h|||Willy-Mayer-Brücke 1|74072||13o|1nw|o
+Jugendherberge Heilbronn|ah|||Paula-Fuchs-Allee 3|74076||14n|1mj|o
+PLAZA INN Heilbronn|h|||Kastellstraße 64|74080||14e|1jc|o
+Parkhotel Heilbronn|h|||Gartenstraße 1|74072||13h|1q8|o
+Pension Arkade|mh|||Stuttgarter Straße 3|74074||10z|1re|o
+Pension am Theater|mh|||Nordbergstraße 13|74076||14p|1q1|o
+Premier Inn|h|||Platz am Bollwerksturm 2|74072||14k|1ok|o
+Stadthotel|h|||Neckarsulmer Straße 38|74076||16u|1q6|o
+Walderholungsheim Gaffenberg|ah||||||yc|1wx|o
+Wirtshaus Schäfersbeck|mh|||Klingenberger Straße 60|74080||11d|1h8|o
+Zum Rössle|h|3||Saarbrückener Straße 2|74078||180|1bx|o
+hogh Hotel|h|||Jakobgasse 9|74072||143|1pp|o
+Appartement touristique (nom non renseigné)|ap||||||16r|1p5|mo

@@ -1,0 +1,8 @@
+@de_seebruck|47.8|12.3|de|Seebruck
+Chiemsee-Pension-Seebruck|h|||Römerstraße 25|83358||10x|1cc|o
+Karlshof|mh|||16|83358||16d|1e3|o
+Landgasthof Lambach|h|||10|83358||z6|152|o
+Marksteinhof|mh|3||12|83358||10i|zj|o
+QC Hotel|h|||Traunsteiner Straße 35|83358||112|1f6|o
+SeeHotel Wassermann|h|3||Ludwig-Thoma-Straße 1|83358||112|1di|o
+Gästehaus Klinger|ap|||61|83358||12b|160|mo

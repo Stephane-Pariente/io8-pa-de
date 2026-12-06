@@ -1,0 +1,5 @@
+@de_swisttal|50.5|6.7|de|Swisttal
+Landidyll Hotel Weidenbrück|h|4|39|Nachtigallenweg 27|53913||1nx|1om|o
+Klosterstuben|h|||Kölner Straße 27|53913||1nt|1n9|o
+Zum Adler|h|||Flamersheimer Straße 2|||15c|1eh|o
+Appartement touristique (nom non renseigné)|ap||||||1pe|1n3|mo

@@ -1,0 +1,4 @@
+@de_heroldsbach|49.5|10.9|de|Heroldsbach
+Remise Thurn|mh||11|Schloßplatz 4|91336||1fz|sv|o
+Pension Froschkönig|mh||||||1gy|z2|o
+Schwarzer Amboss|h||||||1h4|11o|o

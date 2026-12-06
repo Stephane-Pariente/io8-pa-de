@@ -1,0 +1,5 @@
+@de_bordeland|51.8|11.5|de|Bördeland
+Landhotel 'Zu den Linden'|h|||Am Bahnhof 3|39221||1cs|1ia|o
+Werk 2 Biere|h|||Magdeburger Straße 1|39221||1c2|16k|o
+Zimmervermietung im Sportzentrum|mh|||Zenser Straße 1|39221||153|1vd|o
+Ferienwohnung Fischer|ap|||Große Straße 5|39221||1bx|176|mo

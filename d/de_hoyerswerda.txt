@@ -1,0 +1,13 @@
+@de_hoyerswerda|51.2|14.0|de|Hoyerswerda
+Bibelfreizeitheim Engedi|ah||5|Dorfstraße 82|02977||1su|12x|o
+"Zur Mühle"|h|3||An der Mühle 4|02977||1u5|1vz|o
+AKZENT Congresshotel|h|4||Dr.-Wilhelm-Külz-Straße 1|02977||1tx|218|o
+Cafe Pinguin|mh|||Spremberger Straße 31|02977||1uz|1w3|o
+City Hotel Hoyerswerda|h|||Bautzener Allee 1a|02977||1w1|1zn|o
+Landgasthof "Zur Kleinen Einkehr"|h|||Dorfaue 8|02977||1pp|250|o
+Pension Familie Kühnel|h||||||1ik|29m|o
+Pension Jaeger|h||||||1zo|1wr|o
+Pension Mark|h|||Kastanienweg 9|||1vg|25l|o
+Pension Ritz|mo||||||1ts|1tz|o
+Burghof Apartments Hoyerswerda|ap|||Burgplatz 2|02977||1tw|1wq|mo
+Chalet (nom non renseigné)|ch||||||1re|15n|mo

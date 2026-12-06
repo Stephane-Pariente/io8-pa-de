@@ -1,0 +1,9 @@
+@de_jerichow|52.3|11.9|de|Jerichow
+Hotel Grüner Baum|h|3|30|Stremmestraße 24|39307||yu|2ay|o
+Restaurant und Hotel „Am Meilenstein”|h||20|3|39319||uw|2jc|o
+Pension Landhäuser|h||12|Rosa-Luxemburg-Straße 21|39319||1hi|10i|o
+Pension am Kloster|mh||7|Lindenstraße 19B|39319||1jw|x7|o
+Landhof Liebsch|mh|||6|39319||1nh|133|o
+Poeges Hotel|h|||Johannes-Lange-Straße 1|39319||1jq|108|o
+Ferienwohnung Großwulkow|ap||||||1jd|1ql|mo
+Ferienwohnungen Kloster Jerichow|ap|||Am Kloster 1|39319||1k8|ws|mo

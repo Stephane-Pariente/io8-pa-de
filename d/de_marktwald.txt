@@ -1,0 +1,5 @@
+@de_marktwald|48.0|10.4|de|Markt Wald
+Gasthaus "Zum Hirsch"|h||||||13b|1fg|o
+Gasthof Rauch|h||||||tl|1zq|o
+Haus Sonnenhang|mh|||Am Sonnenhang 16|86865||12k|1fl|o
+Hackerhof|ap|||Karwendelstraße 4|86865||10p|1mn|mo

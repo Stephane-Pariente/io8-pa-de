@@ -1,0 +1,7 @@
+@de_grafenwohr|49.6|11.8|de|Grafenwöhr
+Hotel Böhm|h||||||x2|u2|o
+Hotel Gasthof zum Stich'n|h||||||x4|tq|o
+Rattunde|h|||Neue Amberger Straße 52|92655||wx|ug|o
+Tortuga Hotel|h|||Neue Amberger Straße 89|92655||wl|vo|o
+Tower View Inn|h||||||ug|sn|o
+Maison d'hôtes (nom non renseigné)|mh||||||xp|tk|mo

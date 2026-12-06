@@ -1,0 +1,89 @@
+@de_gunzenhausen|48.9|10.5|de|Gunzenhausen
+Parkhotel Altmühltal|h|4|67|Zum Schießwasen 15|91710||1mg|1yv|o
+Blauer Wolf|h||21|Marktplatz 9|91710||1nx|1yj|o
+Hotel-Gasthof Krone|h||16|Nürnberger Straße 7|91710||1om|1z1|o
+Landhotel Seerose|h||12|Mühlstraße 4|91710||1og|2ba|o
+Gasthof Gentner|h||7||||153|1ox|o
+Gasthof Jungmeier|mh||7|Ansbacher Straße 48|91710||1qw|1xl|o
+Pension Kirchdörfer|mh||6|35|91710||1io|1x8|o
+Pension Fischer|mh||5|Fichtenweg 10|91710||1q1|25b|o
+Pension "Hedi"|mh||3|Goldmayerstraße 10|91710||1nq|21m|o
+Privatunterkunft Wittmann|mh||3|Spitalstraße 25|91710||1oe|1y6|o
+Bauernhofpension Gulden|mh||2|23|91710||1rv|1if|o
+Pension Neuhäuser|mh||2|102|91710||1i8|1y9|o
+Pension Kamm|mh||1|Weißenburger Straße 51a|91710||1m7|1zu|o
+Freizeithaus Gunzenhausen|ah|||Spitalstraße 39|91710||1ok|1xg|o
+Frey Hannelore|mh|||Dr.-Heinrich-Marzell-Straße 9|91710||1m4|22b|o
+Gasthof und Pension "Zur Altmühltbrücke"|mh|||Oettinger Straße 6|91710||1nw|1y7|o
+Hotel Adlerbräu|h|||Marktplatz 10/12|91710||1np|1yb|o
+Hotel-Gasthof Arnold - Haus Linde|h|||Nürnberger Straße 4|91710||1oe|1yx|o
+Hotel-Gasthof Arnold - Haus Post|h|3||Bahnhofstraße 7|91710||1oa|1yq|o
+JGH Gunzenhausen|ah|||Spitalstraße 3|91710||1nw|1y3|o
+La Vigne|h|||Weißenburger Straße 36|91710||1mq|1z3|o
+Landgasthof Schnackensee|h|||2|91710||1xa|21w|o
+Pension Schnitzlein|mh|||1a|91710||1wy|221|o
+die Oe´s Ihr liebevolles Gäste- und Seminarhaus|mh|||Maicha 7 A|91710||1ht|1hw|o
+Ferienhäusle JoNa|ap||2||||1pr|1yw|mo
+"Altmühlfranken Romantikhaus"|ap||||||1hk|1qj|mo
+Appartement touristique (nom non renseigné)|ap|||21a|91710||1s9|1jq|mo
+Appartement touristique (nom non renseigné)|ap||||||1vb|1xl|mo
+Bioland Hans Röttenbacher|ap|||Eleonore-von-Lentersheim-Straße 17|91710||1lt|1rb|mo
+FEWO "Amelie"|ap|||Flurstraße 8|91710||1ow|245|mo
+FEWO "Anette"|ap|||Tulpenweg 10|91710||1kn|1sh|mo
+FEWO "Haus Carolin"|ap|||Ginsterweg 6|91710||1lu|22k|mo
+FEWO "Linda"|ap|||Waldstraße 23|91710||1pj|24e|mo
+FEWO - Haus "Rosarium"|ap|||Frickenfelder Straße 37|91710||1ow|252|mo
+FEWO Anita Scherb|ap|||17|91710||1sl|1jj|mo
+FEWO Birnbaum|ap|||Dompfaffenweg 11|91710||1kx|244|mo
+FEWO Brigitte|ap|||Emil-von-Behring-Straße 11|91710||1l4|23p|mo
+FEWO Camping Herzog|ap||||||1r5|1vu|mo
+FEWO Christa u. Jürgen Trieb|ap|||Mühlstraße 12|91710||1oa|2c1|mo
+FEWO Dieter Zinner|ap|||Märtelwiese 11|91710||1rz|1wt|mo
+FEWO Edmund Ebert|ap|||Spitalstraße 11|91710||1o3|1y6|mo
+FEWO Eva Koglin|ap|||Neuer Weg 12|91710||1ko|1s8|mo
+FEWO Grismajer|ap|||Schlesierstraße 1|91710||1ov|23t|mo
+FEWO Göttler|ap|||2|91710||1ju|1ez|mo
+FEWO Günther Meyer|ap|||Emil-von-Behring-Straße 3|91710||1l2|23n|mo
+FEWO Hannelore Lang|ap|||Laubenzedler Straße 25|91710||1s7|1x1|mo
+FEWO Hans Barthel|ap|||26|91710||1yl|1xc|mo
+FEWO Hans-Werner Schmidl|ap|||335|91710||1j3|1w6|mo
+FEWO Heinz Schachameyer|ap|||Leonhard-Kittsteiner-Straße 11|91710||1sb|1v5|mo
+FEWO Helga Völler|ap|||Lindleinswasenstraße 11|91710||1p1|22a|mo
+FEWO Hertlein/März|ap|||Osianderstraße 14|91710||1oe|1yi|mo
+FEWO Ingeborg Hoff|ap|||Katzenwasen 7a|91710||1re|1y1|mo
+FEWO Johann Rupp|ap|||77|91710||1vp|1xn|mo
+FEWO Klemann|ap|||Kranichweg 6|91710||1l0|24k|mo
+FEWO Lindenblüte|ap|||10|91710||1yk|1wt|mo
+FEWO Lothar Frankenberg|ap|||Steinkreuzstraße 89|91710||1p9|272|mo
+FEWO Luise Lacher|ap|||Dr.-Regelsberger-Straße 4|91710||1m7|22i|mo
+FEWO Martha Held|ap|||15|91710||1uh|1wy|mo
+FEWO Michaela Herrmann|ap|||85|91710||1hm|1qi|mo
+FEWO März|ap|||Dr.-Regelsberger-Straße 19|91710||1lq|220|mo
+FEWO Müller|ap|||Spitalstraße 21a|91710||1o4|1xy|mo
+FEWO Oskar und Gerda Lottmann|ap|||331|91710||1j1|1vz|mo
+FEWO Renate Stopfel|ap|||67|91710||1k0|1lp|mo
+FEWO Rolf Koglin|ap|||Justus-von-Liebig-Straße 6|91710||1km|1su|mo
+FEWO Sicka|ap|||Schmalespanstraße 23|91710||1mb|213|mo
+FEWO Ute Brenner|ap|||63|91710||1s2|1km|mo
+FEWO Walter Karg|ap|||Ringstraße 28|91710||1rl|1xw|mo
+FEWO Weger-Schneider|ap||||||1gm|18u|mo
+FEWO Willy Kränzlein|ap|||Hauptstraße 16|91710||1ly|1tb|mo
+FEWO-Bauernhof Ulrike Kleemann|ap|||2|91710||1nq|1gl|mo
+FEWOS Seefried|ap|||118|91710||1hj|19i|mo
+FH Baumann-Sonntag|ap|||Specksrothstraße 12|91710||1p1|241|mo
+Ferienbauernhof Schuler|ap|||7|91710||1re|1iu|mo
+Ferienhaus "Klee"|ap|||Flurstraße 2|91710||1ow|23y|mo
+Ferienhaus "Wormy"|ap|||32|91710||1ju|1ns|mo
+Ferienhaus Hollerbusch|ap|||44|91710||1if|1xp|mo
+Ferienhaus Meyer|ch|||52|91710||1vk|1xc|mo
+Ferienhaus Wechsler-Kerber|ch|||Am Steinfeld 9|91710||1ot|2br|mo
+Ferienwohngung Behnke|ch||||||1kd|23l|mo
+Ferienwohnung "Haus Gabriela"|ap|||97|91710||1hj|19p|mo
+Ferienwohnung Sonnenwald|ap|||Leonhardsruhstraße 27|91710||1n9|229|mo
+Ferienwohnungen Sonnengarten|ap|||42|91710||1vd|1xh|mo
+Gästehaus Karl|ap||||||1va|1x4|mo
+Haus "Liebevoll"- Bauwagen "Mäxle"|ap|||102|91710||1rz|1jz|mo
+Haus MAM|ap|||Zur Promenade 6|91710||1nj|1yd|mo
+Marktplatz-Apartment|ap||||||1nu|1yi|mo
+Reiterhof Altmühlsee|ap|||21|91710||1sf|1jr|mo
+Seehaus Hoyer|ap|||Katzenwasen 7|91710||1re|1xz|mo

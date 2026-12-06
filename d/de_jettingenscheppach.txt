@@ -1,0 +1,6 @@
+@de_jettingenscheppach|48.2|10.3|de|Jettingen-Scheppach
+Taste Hotel Jettingen|h||74|Robert-Bosch-Straße 3|89343||1m4|13c|o
+Cafe Burkhardt|mh|||Spechtweg 1|89343||1lp|14v|o
+Gasthof Adler|mh|||Hauptstraße 48|89343||1gd|11w|o
+Gasthof Sonne|mh|||Hauptstraße 75|89343||1gp|11p|o
+Ferienwohnung Bigelmayr|ap|||Am Pflanzgarten 8|89343||1g3|1ie|mo

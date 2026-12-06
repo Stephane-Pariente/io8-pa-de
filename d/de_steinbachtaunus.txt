@@ -1,0 +1,7 @@
+@de_steinbachtaunus|50.0|8.4|de|Steinbach (Taunus)
+Hotel Stadt Steinbach|h||26|Bahnstraße 28|61449||1az|1cm|o
+Alt Steinbach|h|||Bahnstraße 8|61449||1ar|1c1|o
+Hotel Bürgerhaus|h|||Hessenring 27|61449||1ab|1cy|o
+Zum Brunnen|h|||Bahnstraße 7|61449||1aq|1c5|o
+Bistro Ile De Ré|ap|||Eschborner Straße 21|61449||1a5|1bc|mo
+Quellenhof|ap|||Kirchgasse 9|61449||1as|1be|mo

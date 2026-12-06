@@ -1,0 +1,46 @@
+@de_wangels|54.1|10.6|de|Wangels
+Ostsee Baumhaushotel Schleswig-Holstein|h||5|Alte Landstraße 16|||1bt|19m|o
+4-Sterne-Strandhotel|h||||||1m9|1hm|o
+Gut Friederikenhof|h||||||1jy|12d|o
+Haus Stern|mh|||Birkenweg 2|23758||1b6|18x|o
+Haus Stern II|mh||||||1b4|18x|o
+Am Park Ferienwohnungen|ap||||||1mw|1ja|mo
+An der Düne|ap||||||1md|1i4|mo
+Appartement touristique (nom non renseigné)|ap|||Gut Friederikenhof|23758||1jw|12k|mo
+Appartement touristique (nom non renseigné)|ap|||Gut Friederikenhof|23758||1jz|11l|mo
+Appartement touristique (nom non renseigné)|ap||||||1mk|1j8|mo
+Appartement touristique (nom non renseigné)|ap||||||1lo|1i2|mo
+Appartement touristique (nom non renseigné)|ap||||||1m5|1iu|mo
+Bathke|ap|||Am Schmiedeberg 13|23758||1d0|14g|mo
+Baumhaus Lodge 10|ch|||10|||1bv|19i|mo
+Baumhaus Lodge 11|ch|||11|||1bv|19k|mo
+Baumhaus Lodge 12|ch|||12|||1bt|19g|mo
+Baumhaus Lodge 13|ch|||13|||1bt|19e|mo
+Baumhaus Lodge 14|ch|||14|||1bv|19d|mo
+Baumhaus Lodge 8|ch|||8|||1bx|19d|mo
+Baumhaus Lodge 9|ch|||9|||1bw|19f|mo
+Baumhaus Loft 1|ch||||||1c3|193|mo
+Baumhaus Loft 2|ch||||||1c1|192|mo
+Baumhaus Loft 3|ch||||||1c0|194|mo
+Baumhaus Loft 4|ch||||||1c3|197|mo
+Baumhaus Loft 5|ch||||||1c2|198|mo
+Baumhaus Loft 6|ch|||Baumhaus Loft 6|||1c1|198|mo
+Baumhaus Loft 7|ch|||7|||1by|19c|mo
+Chalet (nom non renseigné)|ch||||||1bk|19b|mo
+Chalet (nom non renseigné)|ch||||||1lu|1hl|mo
+Chalet (nom non renseigné)|ch||||||1b1|18w|mo
+Chalet (nom non renseigné)|ch|||Alte Landstraße 8a|23758||1bz|19w|mo
+Eule|ap||||||1c2|1af|mo
+Falk|ap|||Brammerkamp 3|23758||1g8|14w|mo
+Farver Mühle|ch||||||1gm|1hp|mo
+Ferienhaus 17|ch||||||1c0|19f|mo
+Ferienhaus Tatjana|ch|||Alte Landstraße 14a|23758||1bw|19q|mo
+Ferienhof Blöhs|ch|||An der Landstraße 5|23758||186|z5|mo
+Kuhstall|ap||||||1c0|1ag|mo
+Kälberstall|ap||||||1c1|1ag|mo
+Ostsee Ferienhaus Jenny|ch|||Alte Landstraße 16a|23758||1bx|19k|mo
+Schwalbe|ap||||||1c2|1ae|mo
+Spatz|ap||||||1c3|1af|mo
+Tiny House 18|ch||||||1c1|19e|mo
+Tutsch|ap|||Am Schmiedeberg 6|23758||1ct|14i|mo
+Unterm Sonnendach|ap|||Am Schmiedeberg 55-57|23758||1er|15c|mo

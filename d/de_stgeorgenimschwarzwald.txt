@@ -1,0 +1,10 @@
+@de_stgeorgenimschwarzwald|47.9|8.1|de|St. Georgen im Schwarzwald
+Freizeitheim Weißloch|ah|||Vogte 8|||1vs|1jy|o
+Storzjockelhof|mh||||||1nr|1lv|o
+Wanderheim Lindenbüble|ah|||3|78112||203|1fb|o
+Chalet (nom non renseigné)|ch|||Im Kressenbrunnen 4|78112||1kt|1uc|mo
+Ferienhof Gerda|ch|||Uhlbachweg 4|||1e8|1q4|mo
+Ferienwohnung Schartenschmiede|ap|||Waldhornweg 1|78112||1k8|1su|mo
+Jäckleshof|ap|||Obertal 3|78112||1lv|1j0|mo
+Kernenhof|ch|||Uhlbachweg 1|||1ff|1rs|mo
+Zuckerbauernhof|ap|||Vogte 6|78112||1wj|1hw|mo

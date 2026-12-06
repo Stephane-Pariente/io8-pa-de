@@ -1,0 +1,3 @@
+@de_kabelhorst|54.1|10.8|de|Kabelhorst
+Bauernhof-Kripke|ch|||Diekstraat 21|23738||zl|10g|mo
+Ferienhof Lunau|ch|||Masselberg 8/9|23738||101|yd|mo

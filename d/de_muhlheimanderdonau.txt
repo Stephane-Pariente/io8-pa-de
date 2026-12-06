@@ -1,0 +1,6 @@
+@de_muhlheimanderdonau|47.9|8.7|de|Mühlheim an der Donau
+Gasthof Hirsch|mh|||Hauptstraße 6|78570||yh|1gl|o
+Gasthof zum Lamm|h|||Rathausstraße 6|78570||xp|1cc|o
+Gästehaus Theresia|mh|||Schloßstraße 8|78570||yr|1gm|o
+Krone|h|||Tuttlinger Straße 1|78570||ya|1gb|o
+Feriendomizil Heuberg die grüne Oase|ap||||||16g|1f9|mo

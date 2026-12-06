@@ -1,0 +1,7 @@
+@de_schaprode|54.4|13.0|de|Schaprode
+Gutshaus Streu|mh|||Streu 8|||ux|1cw|o
+Gästehaus Schillings|mh|||Postweg 55|18569||ve|1a5|o
+Hotel "Zur alten Schmiede"|h|||Poggenhof 25|18569||zu|1d3|o
+Hotel Zura|h||||||zu|1d3|o
+Schafshorn|h|3||Streuer Weg 65a|18569||v4|1bc|o
+Villa Holm|mh|||Streuer Weg 65|18569||v8|1bc|o

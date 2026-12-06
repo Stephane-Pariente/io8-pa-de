@@ -1,0 +1,8 @@
+@de_neuzauche|51.8|13.8|de|Neu Zauche
+Gasthaus zum Oberspreewald|h|||Brunnenplatz 11|15913||zo|28l|o
+Hotzanhof|mh||||||14n|2df|o
+Pension Rosengarten|mh||||||1fm|1d1|o
+Pension am Storchennest|mh||||||1fp|1c8|o
+Spreewaldhof Romantik|h|3||Cottbuser Straße 17a|15913||yv|29r|o
+Chalet (nom non renseigné)|ch||||||1oi|1u8|mo
+Ferienzentrum Briesensee|ch|||Am See 16|15913||19u|1qp|mo

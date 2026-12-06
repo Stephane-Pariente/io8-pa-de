@@ -1,0 +1,5 @@
+@de_griesheim|49.7|8.4|de|Griesheim
+ACHAT Hotel Darmstadt Griesheim|h||101|Flughafenstraße 2|64347||19l|1h0|o
+Hotel Café Nothnagel|h||||||18l|19i|o
+Pension Postkutsche|mh|||Flughafenstraße 18|64347||18c|1h4|o
+Appartmenthaus Regina|ap|||Gerhart-Hauptmann-Straße 22|64347||1af|1f0|mo

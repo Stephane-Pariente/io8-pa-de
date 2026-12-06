@@ -1,0 +1,22 @@
+@de_hohenschwangau|47.4|8.7|de|Hohenschwangau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Müller|h||42|Alpseestr. 16|87645|||||1
+Hotel Villa Ludwig|h|4|19|Colomanstr. 12|87645|||||1
+Alpenhotel Allgäu garni|x||17|Schwangauer Str. 37|87645|||||1
+Hotel Alpenstuben|h||16|Alpseestr. 8|87645|||||1
+Hotel Garni Schloßblick|h|3|15|Schwangauer Str. 7|87645|||||1
+Romantic Pension Albrecht|pe||8|Pfleger-Rothut-Weg 2|87645|||||1
+Landhaus Nina|x||4|Pfleger-Rothut-Weg 8a|87645||||m|1
+Haus Schmid|x||2|Pfleger-Rothutweg 5|87645||||m|1
+Haus Sonnenblick|x||2|Schwangauer Str. 36|87645||||m|1
+Hohenschwangauer Landhaus|x|3|2|Pfleger-Rothut-Weg 14|87645||||m|1
+Familien Ferienhaus|x||1|Hofwiesenweg 25|87645||||m|1
+Ferienwohnung "Im Königswinkel"|x|3|1|Hofwiesenweg 4|87645||||m|1
+Ferienwohnung Aurora|x||1|Schwangauer Strasse 13|87645||||m|1
+Ferienwohnung Helga|x||1|Pöllatweg 17|87645||qv1|diu|m|1
+Ferienwohnung Hofwiese|x||1|Pfleger-Rothut-Weg 13|87645||||m|1
+Ferienwohnung MOMU|x||1|Pfleger-Rothut-Weg 14 A|87645||||m|1
+Ferienwohnung Neuschwanstein|x|3|1|Pfleger-Rothut-Weg 13|87645||||m|1
+Ferienwohnung Rades|x||1|Hofwiesenweg 18|87645||18g|fsf|m|1
+Fewo Am Schloss|x||1|Hofwiesenweg 18|87645||||m|1
+Landhaus Michaela|x||1|Pfleger-Rothut-Weg 11|87645||1eyg|1fo|m|1

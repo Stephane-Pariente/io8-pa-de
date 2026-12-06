@@ -1,0 +1,14 @@
+@de_vohenstrau|47.5|9.5|de|Vohenstrauß
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Zur Post|pe|||Bahnhofstraße 14|92648||gek|lwz||1
+Hotel Drei Lilien|h|||Friedrichstraße 15|92648||gdk|lxm||1
+Hotel-Gasthof Zum Schwarzen Bären|h|||Dorfstraße 8|92648||g96|lqp||1
+Landgasthof Zirlwirt|pe|||Erpetshof 9|92648|||||1
+Landhotel Fuchsbau|h|2||Braunetsrieth 6|92648||gc0|m8p|o
+Landhotel Lindenhof|h|||Braunetsrieth 12|92648|||||1
+Ferienhaus Kroll-Thiemen|ap|||Hangweg 94|92648||||m|1
+Ferienhof Weber|ap|||Propsteistraße 18|92648||192|1ir|m|1
+Ferienwohnung Bäuml|ap|||Wiesenstraße 20|92648||||m|1
+Ferienwohnung Eiber|ap|||Amselweg 17|92648||||m|1
+Ferienwohnung Schnupfhagn|ap|||Sperberweg 2|92648||||m|1
+Hôtel (nom non renseigné)|h|||Kleinschwander Straße 20|92648||fzh|lz3|mo

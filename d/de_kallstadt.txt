@@ -1,0 +1,6 @@
+@de_kallstadt|49.3|8.0|de|Kallstadt
+Cleo's Hotel & Café|h||||||1h2|1cm|o
+Hotel und Restaurant Weinhaus Henninger|h||||||1ha|1cl|o
+Landhotel Kallstadt|h|||Freinsheimer Straße 24|67169||1h5|1da|o
+Weinkastell „Zum Weissen Ross“|h|||Weinstraße 82|67169||1h6|1cn|o
+Maison d'hôtes (nom non renseigné)|mh||||||1fu|1dl|mo

@@ -1,0 +1,18 @@
+@de_mornsheim|48.7|10.8|de|Mörnsheim
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Zum Brunnen|h||8|Brunnenplatz 1|91804||1b2|1ll|o
+Mörnsheimer Hof|mh||4|Marktstraße 16|91804||1b2|1lf|o
+Pension Schneider|mh||3|Bachstraße 17|91804||1ab|1jz|o
+DPSG Jugendhaus Ensfeld|ah|||Kirchberg 7|91804||120|1p0|o
+Haus Christine|mh||||||1c1|1pt|o
+Raffelsteiner Hof|mh|||Lindenplatz 3|91804||18c|1hi|o
+Das Pinke Haus|ap|||Kirchenweg 7|91804||1ax|1l1|mo
+Ferienhaus Walburga|ch|||Solnhofer Straße 11|91804||194|1gh|mo
+Ferienwohnung "Amalienturm"|ap|||Burgberg 7|91804||1be|1kl|mo
+Ferienwohnung Hausmann|ap|||Kreisstraße 41|91804||1bc|1ka|mo
+Ferienwohnung Mühldorfer|ap|||Röglinger Straße 5|91804||19w|1df|mo
+Haus Plattenberg|ap|||Am Plattenberg 25|91804||17r|1i5|mo
+Haus Wenninger|ap|||Heroldstraße 2|91804||1be|1kb|mo
+Haus am "Mühlheimer Berg"|ap|||Mühlheimer Berg 1|91804||19e|1hl|mo
+Schäferwagendorf Hammermühle|cp|||Hammermühle 5|91804||||m|1
+Wohnmobilstellplatz Hammermühle|cp|||Hammermühle 5|91804||||m|1

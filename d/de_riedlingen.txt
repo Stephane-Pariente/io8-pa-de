@@ -1,0 +1,7 @@
+@de_riedlingen|48.0|9.3|de|Riedlingen
+Haus St. Raphael (Kloster Heiligkreuztal)|h||30||||11m|sn|o
+Hirsch|mh|||Lange Straße 17|88499||16f|1cf|o
+Hotel Gudrun|mh||||||16t|1b5|o
+Kleinstes Schloßhotel|mh|||Schloßberg 12|88499||za|1co|o
+Landgasthof Adler|mh|||Adlerberg 1|||1ao|17m|o
+Villa Flora|h|||Gammertinger Straße 26|88499||16y|1bc|o

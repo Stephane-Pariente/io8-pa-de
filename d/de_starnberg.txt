@@ -1,0 +1,10 @@
+@de_starnberg|47.8|11.2|de|Starnberg
+Das Starnbergers|h|||Seepromenade 1|||1hv|12w|o
+Ferienapartments Huber|mh|||Mathildenstraße 7|82319||1jo|11x|o
+Gasthaus zur Sonne|mh|||Hanfelder Straße 7|82319||1jy|139|o
+Gästehaus Mack|mh|||St.-Michael-Straße 14|82319||1pp|yc|o
+Hotel Fischerhaus|h|||Achheimstraße 1|82319||1im|12v|o
+Hotel Starnberger See|h|||Bahnhofplatz 6|82319||1im|13y|o
+Hotel Vier Jahreszeiten Starnberg|h|||Münchner Straße 17|82319||1k2|15s|o
+Residence (Klinikum)|h|||Oßwaldstraße 3a|82319||1l7|11b|o
+Ferienwohnung im Schneidergartl|ap|||Jägerweg 5|82319||1pn|x5|mo

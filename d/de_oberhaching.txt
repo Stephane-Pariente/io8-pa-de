@@ -1,0 +1,6 @@
+@de_oberhaching|47.9|11.4|de|Oberhaching
+3sine Deisenhofen|mh||6|Bahnhofplatz 1|82041||xe|1f1|o
+Abendruhe Hotel Garni|h|||Ludwig-Thoma-Straße 16|82041||wl|1fw|o
+Hachinger Hof|h||||||zy|1ig|o
+Pension Schelle|mh|||Tölzer Straße 65|82041||wg|1ir|o
+Weißbräu Deisenhofen|h|||Hubertusplatz 5|82041||wz|1h9|o

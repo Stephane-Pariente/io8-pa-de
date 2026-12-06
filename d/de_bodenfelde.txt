@@ -1,0 +1,4 @@
+@de_bodenfelde|51.5|9.4|de|Bodenfelde
+Weser Hotel Wahmbeck|h|||Bruchstraße 12|37194||zs|xl|o
+WeserWiese Wahmbeck|ah||||||zs|yx|o
+Freundeskreis Amelith|ch|||Hüttenplatz 2|37194||1hz|ur|mo

@@ -1,0 +1,11 @@
+@de_pirmasens|49.0|7.4|de|Pirmasens
+Emils Hotel|h||40|Luitpoldstraße 2|66954||1g7|19l|o
+Alt Pirmasens|h|3||Wittelsbacherstraße 26|66954||1iv|1iy|o
+Best Western Hotel|h|||Bahnhofstraße 35|66953||1kc|1jq|o
+DJH CityStar-Jugendherberge|ah|||Schützenstraße 12-14|66953||1kl|1jq|o
+Hotel Dorfschenke|h|3||Bottenbacher Straße 64|66954||1gc|1a5|o
+Hotel Schenk|h|||Rodalber Straße 91|66953||1md|1mf|o
+Hotel-Restaurant Kunz|h|4||Bottenbacher Straße 74|66954||1gc|19m|o
+Martz|h|||Blumenstraße 8|66953||1l1|1jq|o
+Naturfreundehaus Horbach|ah|||Horbachhalde 4|66955||1dk|1r4|o
+Naturfreundehaus Niedersimten|ah|||Gersbachtalstraße 100|66955||19d|1ha|o

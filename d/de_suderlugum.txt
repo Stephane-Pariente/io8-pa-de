@@ -1,0 +1,4 @@
+@de_suderlugum|54.7|8.8|de|Süderlügum
+Landhaus Smaga|h|||Hauptstraße 20|25923||1bn|tt|o
+Landhotel Tetens Gasthof|h|||Hauptstraße 24|25923||1bs|u2|o
+Chalet (nom non renseigné)|ch||||||1fc|180|mo

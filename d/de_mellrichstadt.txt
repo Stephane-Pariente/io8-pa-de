@@ -1,0 +1,7 @@
+@de_mellrichstadt|50.2|10.1|de|Mellrichstadt
+Gästehaus Storath|mh||||||1hi|1bc|o
+Gästezimmer Luise Euring|mh|||Hermannsfelder Straße 7|97638||21c|1oo|o
+Hotel Sturm|h|4||Ignaz-Reder-Straße 3|97638||1p1|1hq|o
+Stadthotel Reich|h|||Hauptstraße 25|97638||1rl|1kb|o
+Ferien am Turm|ap|||Am Turm 3|97638||1qf|1fu|mo
+Ferienwohnung Karlein|ap|||Gartenstraße 5|97638||1qj|1kc|mo

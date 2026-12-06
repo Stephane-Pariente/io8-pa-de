@@ -1,0 +1,6 @@
+@de_badboll|48.5|9.4|de|Bad Boll
+Badhotel Stauferland|h|||Gruibinger Straße 32|73087||112|1my|o
+Gasthof & Restaurant zur Krone|h|||Badstraße 12|73087||||o
+Landhotel Sonnenhalde|h|||Kornbergweg 1|73087||12l|1p1|o
+Rosa Zeiten|h|||Bahnhofallee 7|73087||13q|1ob|o
+Seminaris Hotel|h|||Michael-Hörauf-Weg 2|73087||12j|1in|o

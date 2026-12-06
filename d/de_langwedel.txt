@@ -1,0 +1,7 @@
+@de_langwedel|52.8|9.0|de|Langwedel
+GAP Hotel|mh|||Hauptstraße 70|27299||1ds|1bc|o
+Gästehaus Daverden|mh|||Hauptstraße 152|27299||1f6|16r|o
+Englisches Landhaus|ap|||5|24631||ay8|74h|mo
+Fischerhaus|ap|||7|24631||ay5|74k|mo
+Motel (nom non renseigné)|mo||||||1j2|1ea|mo
+Motel (nom non renseigné)|mo||||||1jn|1ea|mo

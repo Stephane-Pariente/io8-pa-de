@@ -1,0 +1,6 @@
+@de_nuthetal|52.2|13.0|de|Nuthetal
+Zimmervermietung Käpnick|mh||1|An der Waldkolonie 5|14558||ul|x4|o
+Ancienne Étable|ap||||||zd|19c|mo
+Appartement touristique (nom non renseigné)|ap||||||vm|y0|mo
+Ferienwohnung Thiele|ap|||Waldkolonie 4|14558||vh|wl|mo
+Gasthof zum Mühlengrund|ch|||Mühlenstraße 6|14558||xi|zz|mo

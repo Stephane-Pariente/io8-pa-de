@@ -1,0 +1,18 @@
+@de_hopferau|47.4|10.5|de|Hopferau
+Bauernhof Eberle|mh||||||1pp|yj|o
+Fritzhof|mh||||||1kf|14n|o
+Gasthof Engel|mh||||||1n6|10u|o
+Pension Cafe Keiss|mh|||Hauptstraße 14|87659||1ml|129|o
+Pension Moser|mh|||152|87659||1jy|130|o
+Schloss Hopferau|h|4||Schloßstraße 9-11|87659||1nd|10z|o
+Beim Maurer|ap||||||1mk|125|mo
+Ferienhaus Breyer|ap||||||1mv|12n|mo
+Ferienhof Fleischhut|ap||||||1ka|16u|mo
+Ferienhof Lipp|ap||||||1px|10k|mo
+Ferienhof Lochbihler|ap||||||1id|15c|mo
+Ferienhof Schweiger|ap||||||1kf|16l|mo
+Ferienhof Stiefenhofer|ap||||||1kc|14p|mo
+Haus Böck|ap||||||1kg|14z|mo
+Landhaus Brunner "Beim Veit"|ap||||||1pq|12c|mo
+Landhaus Hauser|ap|||150 1/2|87659||1k0|12r|mo
+Panoramahof Linder|ap||||||1iw|13t|mo

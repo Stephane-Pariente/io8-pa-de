@@ -1,0 +1,25 @@
+@de_papenburg|52.9|7.2|de|Papenburg
+Hotel Alte Werft Papenburg|h|4|122|Ölmühlenweg 1|26871||1g3|1g3|o
+Arkadenhaus - Friedrich Freiherr von Schwarzenberg Hotel|h||45|Hauptkanal links 68-70|26871||1dn|1i6|o
+Hotel Graf Luckner|h||28|Hümmlinger Weg 2 - 4|26871||1co|1mx|o
+Hotel Aquamarin|h||24|Feilings Goarden 7|26871||1dd|1fe|o
+Hotel Stubbe|h||22|Dieckhausstraße 122|26871||19d|1lc|o
+Altes Gasthaus Kuhr|h|||Hauptkanal rechts 62|26871||1dp|1hk|o
+Apartment-Hotel Rüther|h|||Bahnhofstraße 14|26871||1gl|1g4|o
+Best Western Plus Hotel Papenburg|h|||Hauptkanal rechts 7|26871||1fn|1g7|o
+Centralhof Hannen|h|||Mittelkanal rechts 67|26871||1e0|1s4|o
+Gasthof & Hotel Schmitz|h|||Herzogstraße 101|||z8|14v|o
+Hilling|h|||Mittelkanal links 94|26871||1dk|1uc|o
+Hotel Windjammer|h|3||Am Vosseberg 84|26871||1bu|1ps|o
+Jugendgästehaus Johannesburg|mh|||Kirchstraße 38|26871||1eg|1iy|o
+KEDI Hotel Papenburg|h|||Deverweg 33 - 37|26871||1f0|1ey|o
+Landhaus Gut Halte|h|||Halter Straße 6|26871||1lb|18g|o
+Landhaus Riedel|h|||Bokeler Straße 75|26871||19l|12m|o
+Parkhotel|h|3||Am Stadtpark 25|26871||1dz|1gb|o
+Restaurant Reiherhorst|h|||Halter Straße 6|26871||1la|18h|o
+Sporthotel Papenburg|h|||Barenbergstraße 75|26871||1ao|1tm|o
+Stövchen|h||||||1bh|1vw|o
+WH Hotel - Zentrum|h|3||Deverweg 27|26871||1f0|1fp|o
+Ferienwohnungen Obenende|ap||||||1ar|1wh|mo
+Haus "Im Fehn"|ch|||Margaretha-Meinders-Straße rechts 9|26871||1ff|1o1|mo
+Maison d'hôtes (nom non renseigné)|mh|||Mittelkanal rechts 97|26871||1dj|1u1|mo

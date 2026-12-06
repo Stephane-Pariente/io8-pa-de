@@ -1,0 +1,7 @@
+@de_schillingsfurst|49.1|10.1|de|Schillingsfürst
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Die Post|h|||Rothenburger Straße 1|91583||1fw|18c|o
+Gästehaus Giesela|mh|||1|91583||1co|19o|o
+Hotel-Gasthof Die Post - Schillingsfürst|h|||Rothenburger Str. 1|91583|||||1
+Bauernhof Boettlerhof|x|||Ziegelhütte 5|91583||||m|1
+Campingplatz Frankenhöhe|cp|||Fischhaus 2|91583||1c4|19z|m|1

@@ -1,0 +1,14 @@
+@de_egloffstein|49.5|11.1|de|Egloffstein
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension Mühle|mh||||||1k0|18n|o
+Zum Boderschmo|mh|||2|91349||1ql|1a1|o
+Zur Post|mh|||Talstraße 8|91349||1jw|18g|o
+Burg Egloffstein|ch||||||1k9|17o|mo
+Chalet Affalterthal|ch|||Affalterthal 124|91349||1ms|1cu|mo
+FeWo Deuerlein|ch|||70|91349||1kw|1db|mo
+Ferienwohnung Guetlein-Talblick|ap|||Kirchenweg 64|91349||1jx|17m|mo
+Ferienwohnungen Neumeyer|ap|||Talstraße 4|91349||1jt|18q|mo
+Gasthof Schlehenmühle|x|||Schlehenmühle 1|91349||1qa|18p|m|1
+Maison d'hôtes (nom non renseigné)|mh|||3|91349||1qn|1a6|mo
+Porisch Ferienwohnungen|ap|||Rabensteinstraße 88|91349||1ks|17p|mo
+Zum Burgblick|ap|||Paradiesweg 148|91349||1je|18e|mo

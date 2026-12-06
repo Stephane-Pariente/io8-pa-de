@@ -1,0 +1,164 @@
+@de_borkum|53.4|6.5|de|Borkum
+BSW Hotel Rote Erde Borkum|h|3|130|Strandstraße 30a|26757||1gk|18p|o
+Hotel Inselhof|h|4|42|Strandstraße 47|26757||1gg|187|o
+Villa Daheim|h|3|21|Rektor-Meyer-Pfad 4|26757||1fz|1ap|o
+Strandhotel Ostfriesenhof|h||20|Jann-Berghaus-Straße 23|26757||1g4|17y|o
+Villa Weststrand|h||19|Bismarckstraße 38|26757||1g2|185|o
+Hotel-Pension Loose|h||14|Isdobben 11|||1e8|1bc|o
+Pension Teerlings Hafen|mh||14||||1g1|1ad|o
+Haus Borkum|h||13|Hindenburgstraße 8|26757||1gi|19i|o
+Logierhaus K15 Appartement 5|mh||1|Kirchstraße 15|26757||1gd|1ad|o
+Aparthotel Kachelot|h|3||Goethestraße 18|26757||1g5|18j|o
+Arthotel Bakker|h|||Neue Straße 6|26757||1g5|1ah|o
+Bloemfontein|h|||Reedestraße 73|26757||1ev|1ed|o
+CVJM Freizeithaus MS Waterdelle|ah||||||1iz|1d9|o
+CVJM-Gästehaus Victoria|h|||Viktoriastraße 14|26757||1gs|18c|o
+Das Miramar|h|||Am Westkaap 20|26757||1h4|18q|o
+Familienferienstätte Blinkfüer|h|||Strandstraße 24-26|26757||1ge|19c|o
+Ferienhaus Kiewitt|mh|||Kiebitzdelle-Ostdünen 22|26757||1dq|1h0|o
+Ferienhaus Musika|h|||Jakob-van-Dyken-Weg 11|26757||1e9|1ek|o
+Fischerhaus Nordseeinsel Borkum|mh|||Harpunierstrate 18|26757||1ev|1f8|o
+Haus Detine|mh|||Süderstraße 8|26757||1fe|1a6|o
+Haus Eilers|mh|||Hindenburgstraße 25|26757||1he|19p|o
+Haus Ennen|h|||Hindenburgstraße 20|26757||1gu|19l|o
+Haus Helios|mh|||Süderstraße 5|26757||1fg|1ab|o
+Haus Victoria|h|||Viktoriastraße 14|26757||1gv|18a|o
+Haus Wopke|mh|||Neue Straße 8|26757||1g1|1af|o
+Haus am Park|h||||||1fx|19g|o
+Holiday-Residenz|mh|||Richthofenstraße 14-18|26757||1gr|1c3|o
+Hotel Atlantik|h|3||Bismarckstraße 6|26757||1g0|190|o
+Hotel Graf Waldersee|h|3||Bahnhofstraße 6|26757||1fy|19j|o
+Hotel Kleine Möve|h||||||1gk|19l|o
+Insel-Land-Hotel Michaelsen|h||||||1kv|1qp|o
+Inselhotel VierJahresZeiten|h|4||Georg-Schütte-Platz 4|26757||1g6|199|o
+Jugendherberge Borkum|ah|||Reedestraße 231|26757||1aj|1xg|o
+Kaap2|h||||||1hs|19z|o
+Nordsee Hotel|h|||Bubertstraße 9|26757||1g7|17y|o
+Oberlin|mh|||Kirchstraße 44|26757||1gl|19t|o
+Pension Amselhof|mh|||Neue Straße 15|26757||1fw|1a9|o
+Pension Haus Gutenberg|mh|||Neue Straße 9|26757||1fz|1af|o
+Pension Haus Seemannstreu|mh|||Kirchstraße 29|26757||1gj|19o|o
+Pension Maischolle|mh||||||1gt|19v|o
+Pension Souchon|h|||Norderreihe 4|26757||1gl|19y|o
+Rummeni|h|||Georg-Schütte-Platz 2|26757||1g8|19b|o
+Sandperle Gorch Fock|mh|||Gorch-Fock-Straße 1|26757||1gs|18x|o
+Selbstversorgerpension Haus Spinnrad|mh|||Wilhelm-Bakker-Straße 21|26757||1gb|1a2|o
+Strandhotel Hohenzollern|h|4||Jann-Berghaus-Straße 63|26757||1gx|18g|o
+Strandhotel Najade|h|||Randzelstraße 17|||1dn|1bo|o
+Strandhotel VierJahresZeiten|h|4||Bismarckstraße 40|26757||1g3|17y|o
+Strandhus|mh|||Hindenburgstraße 40|26757||1h9|19m|o
+Strandvilla Janine|h|||Strandstraße 38|26757||1gk|18e|o
+Strandwetter Dünenhotel|h|||Ostfriesenstraße 110|26757||1ja|1k3|o
+Upstalsboom Seehotel Borkum|h|||Viktoriastraße 2|26757||1gn|18u|o
+Villa Ariana|mh|||Neue Straße 27|26757||1fm|1a3|o
+Villa Cecilie|h|||Rektor-Meyer-Pfad 5|26757||1g2|1av|o
+Villa Ems|h|||Georg-Schütte-Platz 9|26757||1fz|19a|o
+Villa Erika|h|||Bismarckstraße 10|26757||1g0|18q|o
+Villa Gerhards|h|||Hindenburgstraße 10|26757||1gk|19j|o
+Villa Harmonies|h|||Neue Straße 11|26757||1fy|1ad|o
+Villa San Remo|h|||Kirchstraße 36|26757||1gh|1a5|o
+Weiße Düne|h|3||Georg-Schütte-Platz 13|26757||1fv|194|o
+Woge2 Appartement|mh|||Alte Schulstraße 2|26757||1g1|1a8|o
+Mare Aureum – Ferienwohnung|ap||3|Jakob-van-Dyken-Weg 16|26757||1e7|1ee|mo
+Lüttje Land|ap||2|Hindenburgstraße 13|26757||1gw|19b|mo
+Anni's Hus|ap|||Wiesenweg 27|26757||1fj|1az|mo
+Appartement touristique (nom non renseigné)|ap|||Wiesenweg 26|26757||1ff|1as|mo
+Appartement touristique (nom non renseigné)|ap|||Engel'se Pad 2a;2b|26757||1hf|19g|mo
+Appartement touristique (nom non renseigné)|ap|||Lüderitz 6|26757||1f1|199|mo
+Appartement touristique (nom non renseigné)|ap|||Norderstraße 1|26757||1gc|19u|mo
+Baron's Residenz|ch||||||1ec|1aq|mo
+Bootshaus Borkum|ap|||Reedestraße 50|26757||1ev|1df|mo
+Borkum Cottage|ap|||Reedestraße 51|26757||1f0|1d3|mo
+Borkum Ferienwohnung|ap|||Kiebitzdelle-Ostdünen 20|26757||1dq|1gy|mo
+Borkum-Ideal|ap|||Greune-Stee-Weg 71;71B|26757||1d9|1ei|mo
+Buhne 131|ap|||Greune-Stee-Weg 131|26757||1dk|1gs|mo
+Commendeurskoje|ch|||Commandeurstrate 16A|26757||1ex|1g3|mo
+Dünenschiff|ap|||Greune-Stee-Weg 15|26757||1dj|1cb|mo
+Ferienhaus Düneneck|ch|||Geert-Bakker-Straße 13a,13b|26757||1ht|1as|mo
+Ferienhaus Herzmuschel|ch|||Riffstraße 3b|26757||1h4|197|mo
+Ferienhaus Küther|ch|||Wilhelm-Feldhoff-Straße 9|||1ez|1en|mo
+Ferienhaus Migo|ch|||von-Frese-Straße 9|26757||1et|19p|mo
+Ferienhaus Perlmuschel|ch|||Riffstraße 3c|26757||1h4|198|mo
+Ferienhaus Schwertmuschel|ch|||Riffstraße 3a|26757||1h4|196|mo
+Ferienhaus Stamm|ch|||Kiebitzdelle-Dörloop 2|26757||1do|1dz|mo
+Ferienhaus Walter|ap|||Geert-Bakker-Straße 21|26757||1hu|1b1|mo
+Ferienhaus Westerems|ch|||Alte Schulstraße 10a|26757||1g4|1a1|mo
+Ferienhaus Wybrands|ch|||Jakob-van-Dyken-Weg 25|26757||1dw|1ep|mo
+Ferienhäuser Gerritzen|ap|||Geert-Bakker-Straße 33|26757||1hw|1bo|mo
+Ferienwohnung Bohlen|ap|||Hindenburgstraße 13|26757||1gw|19b|mo
+Ferienwohnung Krucker|ap|||Reedestraße 129|26757||1ea|1go|mo
+Ferienwohnung Tiedeken|ap|||Engel'se Pad 7|26757||1hn|19k|mo
+Ferienwohnungen Beckmann|ap||||||1hz|1cs|mo
+Ferienwohnungen Haus Ney|ap|||Isdobben 13|||1e9|1bg|mo
+Gästehaus Flandern|ap|||Alte Schulstraße 12|||1g3|19z|mo
+Haus 129|ap|||Greune-Stee-Weg 129|26757||1dk|1gm|mo
+Haus Achterlangs|ap|||Kiebitzdelle-Achterlangs 3|26757||1dv|1fi|mo
+Haus Astrid|ap|||Emsstraße 17|26757||1dv|1b9|mo
+Haus Baalmann|ap||||||1gt|19x|mo
+Haus Bruno|ch|||Kiebitzdelle-Dünen 34|26757||1dq|1g3|mo
+Haus Buntspecht|ap|||von-Frese-Straße 6|26757||1ew|19m|mo
+Haus Bülthörn|ch|||Greune-Stee-Weg 5|26757||1dl|1bt|mo
+Haus Dana|ch|||Kaapstraße 9|26757||1hn|19s|mo
+Haus Derk Juist|ap|||Alte Schulstraße 3|26757||1fz|19w|mo
+Haus Dortmund|ap|||Kiebitzdelle-Dünen 29|26757||1ds|1ft|mo
+Haus Dörloop|ap|||Kiebitzdelle-Dörloop 11|26757||1df|1e3|mo
+Haus Emma|ap|||Alter Damenpfad 1|26757||1fs|195|mo
+Haus Eveline|ch|||Kiebitzdelle-Dünen 1|26757||1dr|1er|mo
+Haus Goßling|ap||||||1ht|1be|mo
+Haus Greune Stee|ch|||Greune-Stee-Weg 11|26757||1dj|1c5|mo
+Haus Hansa|ap||||||1gf|19r|mo
+Haus Heide|ap|||Greune-Stee-Weg 115|26757||1dh|1g3|mo
+Haus Hima|ap|||Süderreihe 30|||1ez|1by|mo
+Haus Jan|ap|||Reedestraße 26a|26757||1f4|1cf|mo
+Haus Jelena|ap|||Reedestraße 20|26757||1fa|1c9|mo
+Haus Kormoran|ap|||Reedestraße 42|||1ew|1d7|mo
+Haus Laura|ch|||Süderstraße 3c|26757||1fg|1a8|mo
+Haus MaJoMi|ap|||Jakob-van-Dyken-Weg 45|26757||1dd|1eu|mo
+Haus Nati|ap|||Deichstraße 60|26757||1ei|1dm|mo
+Haus Nordhauk|ap|||Engel'se Pad 6|26757||1hl|19k|mo
+Haus Onnenga|ap|||Jakob-van-Dyken-Weg 3|26757||1ei|1eg|mo
+Haus Polarstern|ap|||Hindenburgstraße 46|26757||1ha|19s|mo
+Haus Primus|ap|||Jakob-van-Dyken-Weg 43|26757||1df|1eu|mo
+Haus Sandburg|ch|||Kiebitzdelle-Heide 2|26757||1dx|1gk|mo
+Haus Silbermöwe|ch|||Gödeke-Michel-Straße 7|26757||1ht|1bx|mo
+Haus Thilo|ap|||Wiesenweg 20a|26757||1fk|1aw|mo
+Haus Thun|ap|||Engel'se Pad 3|26757||1hh|19i|mo
+Haus Ulrike|ap|||Süderstraße 45|26757||1ev|1aw|mo
+Haus Waltraud|ap|||Jakob-van-Dyken-Weg 23|26757||1dy|1eo|mo
+Haus Wilhelmshöhe|ap|||von-Frese-Straße 41|26757||1e5|195|mo
+Heimliche Liebe|ap|||Süderstraße 91|26757||1dk|1a1|mo
+Huas Bölter|ap|||Jakob-van-Dyken-Weg 41|26757||1dh|1eu|mo
+Hus Antje|ap|||Isdobben 24|||1e2|1bu|mo
+Hus Kabbe|ap|||Isdobben 5|26757||1e8|1aw|mo
+Hus Kwittje|ch|||Kiebitzdelle-Leegde 11a|26757||1dq|1dr|mo
+Hus Nordhauk|ap|||Am Quabben 14|26757||1hr|1b4|mo
+Hus Strandloperke|ap|||von-Frese-Straße 18|26757||1eq|19h|mo
+Hus in Lee|ch|||Jakob-van-Dyken-Weg 17a;17b|26757||1e7|1el|mo
+Inselschatz|ch|||Süderstraße 32|26757||1f5|1au|mo
+Kiebitzdelle|ch|||Kiebitzdelle-Achterlangs 10|26757||1dv|1fy|mo
+Kiebitznest Borkum|ap|||Kiebitzdelle-Dünen 2|26757||1do|1eu|mo
+Landhaus Ostdünen 8|ap|||Kiebitzdelle-Ostdünen 8|26757||1dr|1gh|mo
+Monasteria am Südstrand|ap|||Greune-Stee-Weg 85|26757||1dd|1f8|mo
+Morgensonne|ap|||Bismarckstraße 57|26757||1fw|17x|mo
+Pension Likedeeler|ap|||Reedestraße 9|26757||1ft|1by|mo
+Pension Zum Bootsmann|ap|||Kiebitzdelle-Ostdünen 29|26757||1dt|1he|mo
+Pier32|ap|||Hindenburgstraße 32|26757||1gz|19j|mo
+Posthus Borkum|ap||||||1fv|18v|mo
+Rodehuus|ap||||||1g5|1aj|mo
+Schiffskoje|ap|4||Jakob-van-Dyken-Weg 16|26757||1e7|1ef|mo
+Seerose|ap|||Kiebitzdelle-Ostdünen 18|26757||1dq|1gv|mo
+Strandbude, Pension Borkum|ap|||von-Frese-Straße 27|26757||1ej|19h|mo
+Strandperle Borkum|ap|||Greune-Stee-Weg 33|26757||1df|1d1|mo
+Swarte Evert|ap|||Reedestraße 5|26757||1fv|1bu|mo
+Südstrandoase|ap|||Greune-Stee-Weg 39|26757||1de|1d9|mo
+Trientjes Ferienhaus|ch|||Harpunierstrate 8b|26757||1eo|1ey|mo
+Uhlenhuus|ap|||Jakob-van-Dyken-Weg 19|26757||1e3|1en|mo
+Villa Bruns|ap|||Reedestraße 2|26757||1fu|1bk|mo
+Villa Sophia|ap|||Alter Damenpfad 4|26757||1ft|197|mo
+Villa Walfisch|ch|||Roelof-Gerritz-Meyer-Straße 6|26757||1g3|1bt|mo
+Weiße Düne|ap|||Kiebitzdelle-Ostdünen 6|26757||1dr|1ge|mo
+Weißer Sand|ap|||Kiebitzdelle-Dünen 26A;26B|26757||1dp|1fr|mo
+Wohnung Muschel|ap|||Greune-Stee-Weg 109|26757||1dg|1fs|mo
+Wohnung Viola|ap|||Neue Straße 27a|26757||1fl|1a7|mo
+die Seevilla|ap|||Wiesenweg 37|||1fc|1av|mo
+et Lootsje|ap||||||1ei|1f6|mo

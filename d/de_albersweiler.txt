@@ -1,0 +1,4 @@
+@de_albersweiler|49.1|7.9|de|Albersweiler
+Hotel Berghof & Wirtshaus Hüttenzauber|h|||Schloßstraße 36|76857||ys|12x|o
+Traube|mh|||Trifelsring 11|76857||xy|112|o
+Ferienwohnung Fam. Bernhart|ap|||Trifelsring 10|76857||y5|118|mo

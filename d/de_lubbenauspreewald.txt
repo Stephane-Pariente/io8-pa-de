@@ -1,0 +1,68 @@
+@de_lubbenauspreewald|51.7|13.7|de|Lübbenau/Spreewald
+Hotel Nordic Spreewald ***|h|3|10|Hauptstraße 33|03222||18l|1sy|o
+Am Holzgraben|mh||7|Dammstraße 72|03222||19y|24b|o
+Spreehof Lehde|mh||4|An der Dolzke 42|03222||1a9|28y|o
+Tietzes Pension|mh||4|Dorfstraße 9|03222||197|28n|o
+AWO Touristenstation|ah|||Dammstraße 72|03222||1a2|24k|o
+An der Dolzke|mh|||An der Dolzke 4|03222||1a6|28u|o
+Best Western Spreewald|h|||LPG-Straße 1c|03222||160|1ld|o
+Charleston|h|||Ehm-Welk-Straße 38|03222||1ao|22m|o
+Dubkow Mühle|h|||Dubkow Mühle 1|03222||148|2ro|o
+Gästehaus Wenske|mh|||An der Dolzke 7|03222||1an|28y|o
+Haus anno 1750|mh|||11a|03222||19b|293|o
+Hotel & Pension Am Mühlenberg|h||||||15r|1nw|o
+Hotel Lausitzhof|h|||Ehm-Welk-Straße 20|03222||1ax|226|o
+Kanu-Bike-Hostel|ah||||||1a9|245|o
+Knidle|mh|||Bahnhofstraße 26|03222||19j|1zt|o
+LEAG Qualifizierungs- und Tagungszentrum|h||||||17f|1xc|o
+Logierhaus|h|||3b|03222||18x|28r|o
+Pension Erlenhof|mh|||Lindenstraße 5|03222||1at|1p0|o
+Pension Scherz|mh|||Bergstraße 9a|03222||1bd|20b|o
+Pension Spreewaldengel|mh|||Max-Plessner-Straße 22|03222||19o|226|o
+Pension Spreewelten|mh|||Bahnhofstraße 3d|||193|20i|o
+Pension im Spreewald|h|||Bergstraße 11|03222||1b9|20e|o
+SPREE.Hotel am Hafen|h|||Dammstraße 7|03222||1ad|23o|o
+Schloß Lübbenau|h|||Schloßbezirk 6|03222||1az|245|o
+Spree Chalet|mh|||Dammstraße 18|03222||19w|23v|o
+Spree Hotel in der Altstadt|h||||||1b0|21w|o
+Spreewald-Idyll|mh|||Spreestraße 13|03222||1ax|22v|o
+Spreewaldeck|h|||Dammstraße 31|03222||19i|22s|o
+Spreewaldhof|h||||||17u|2m3|o
+Spreewaldhotel Leipe|h|||Leiper Dorfstraße 29|03222||175|2o3|o
+Spreewelten Hotel|h|4||Alte Huttung 11|03222||178|1y6|o
+Spreezeit Hotel|h|||Nach Stottoff 1|03222||1a2|1yu|o
+Weinkeller Fischkasten|h|||An der Dolzke 6|03222||1ag|28p|o
+Zur Alten Feuerwehr|h||||||1b0|22r|o
+Zur alten Sensenschmiede|mh|||Lindengasse 1|03222||1bd|1dp|o
+Übernachten im Gurkenfass|h|||Dammstraße 59a|03222||18y|22o|o
+14|ch||||||1b7|25v|mo
+Apartments|ap||||||19d|22n|mo
+Appartement touristique (nom non renseigné)|ap||||||1ag|23e|mo
+Bludnik Ferienzimmer|ap|||4|03222||18s|28s|mo
+Chalet (nom non renseigné)|ch||||||1ac|25a|mo
+Chalet (nom non renseigné)|ch||||||172|16g|mo
+Chalet (nom non renseigné)|ch||||||1b8|25t|mo
+Das Spreewaldhaus|ch|||An der Dolzke 3|03222||19h|295|mo
+Ferienhaus Harting|ch||||||19i|231|mo
+Ferienhaus Hentschel|ch|||Am Neuen Fließ 1|03222||18l|28a|mo
+Ferienhaus Marlene Jedro|ch||||||17k|2mu|mo
+Ferienhaus Wenske|ch|||Dorfstraße 3|03222||19t|28t|mo
+Ferienhaus am Damm|ch||||||19q|23t|mo
+Ferienhaus und Ferienzimmer Filko|ch|4||2|03222||19h|29o|mo
+Ferienwohnung Mende 2|ap|||Hauptstraße 29c|03222||17w|1tu|mo
+Ferienwohnung Smiley|ap|||Ragower Straße 1|03222||1bf|1dv|mo
+Ferienwohnungen Familie Konzack "Am Sapollafließ"|ap||||||17z|2nn|mo
+Ferienwohnungen Stelter's Freizeitoase|ap|||Poststraße 29|03222||19c|20o|mo
+Gästezimmer Schneider|ch||||||1al|289|mo
+Haflingerhof Noack|ch|||Redlitzer Straße 6|03222||11d|1x9|mo
+Hannemann|ap||||||1bg|233|mo
+Haus Kalmus|ch|||An der Dolzke 7b|03222||1ap|28s|mo
+Hôtel (nom non renseigné)|h||||||17u|2m3|mo
+Kanuheim|ch||||||1ac|24h|mo
+Kaupen|ap||||||1a6|25k|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1as|1zl|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1am|1yk|mo
+Spreemilia Gurkenbude|ap||||||19g|22j|mo
+Spreewaldhaus Krüger|ch||||||199|28c|mo
+Wildbiene|ap|||Kleedener Straße 18a|03222||185|1tf|mo
+Zur Spreewälderin|ap|||Leiper Dorfstraße 5|03222||17k|2mk|mo

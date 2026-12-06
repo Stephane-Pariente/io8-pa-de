@@ -1,0 +1,10 @@
+@de_amtneuhaus|53.0|10.7|de|Amt Neuhaus
+Alteneichen|mh|||Elbstraße 16|19273||16g|35d|o
+Elvers|mh||||||1sc|1dv|o
+Gästezimmer Vockfey|mh||||||1pv|1tu|o
+Heils Hotel|h||||||1k4|17p|o
+Hotel Hannover|h||||||278|1rq|o
+Rautenkranz|mh||||||1u2|1hx|o
+Ferienhof Sumte|ch||||||28f|1d4|mo
+Maison d'hôtes (nom non renseigné)|mh|||Elbstraße 5|19273||1xc|1df|mo
+Maison d'hôtes (nom non renseigné)|mh|||Elbstraße 13|19273||1xb|1cq|mo

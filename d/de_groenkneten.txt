@@ -1,0 +1,12 @@
+@de_groenkneten|52.8|8.0|de|Großenkneten
+Fischbeck's|mh|3|5|Bahnhofstraße 47|26197||1gz|24t|o
+Ahlhorner Krug|h|||Wildeshauser Straße 6|26197||rw|1n6|o
+Altes Posthaus Ahlhorn|h|||Cloppenburger Straße 2|26197||ry|1m4|o
+Gasthaus Kempermann|h|||Hauptstraße 59|26197||14a|1zc|o
+Gut Moorbeck|h||||||13b|2ji|o
+Gästehaus Otte|mh|||Garreler Straße 16|26197||15e|1h3|o
+Appartement touristique (nom non renseigné)|ap|||Amelhauser Straße 58|26197||139|2j9|mo
+Chalet (nom non renseigné)|ch|||Bakenhuser Esch 21|26197||wo|21w|mo
+Ferienhof Frenzel|ch|||Hellbusch 11|26197||11v|24k|mo
+Ferienwohnung Heinefelde|ap||||||wg|2kb|mo
+Ferienwohnung Schuster|ap||||||ur|2ho|mo

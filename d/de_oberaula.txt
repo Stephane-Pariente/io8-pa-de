@@ -1,0 +1,14 @@
+@de_oberaula|50.7|9.3|de|Oberaula
+Gasthaus zur Post|mh||4|Aulastraße 6|36280||13z|17j|o
+Frühstückspension Schneider|mh|1||Friedigeröder Straße 1a|36280||182|1bf|o
+Hotel Stern|h|4||Hersfelder Straße 1|36280||17y|1bl|o
+Pension Maurer|mh|||Talweg 3|36280||16w|1g1|o
+Reiterhof Aumühle|mh|||Aumühle 1|36280||16a|1de|o
+Zur Linde|mh|||Marktstraße 7|36280||17t|1bc|o
+Ferienhaus "am Gänserasen"|ch|||Schwarzenbörner Straße 9|36280||17e|xf|mo
+Ferienhaus Klebe|ch|||Niederrheinische Straße 18|36280||17v|1af|mo
+Ferienpark Aulatal|ch|||Ferienpark|36280||14f|15o|mo
+Ferienwohnung Lipphardt|ap|||Zieleckstraße 8|36280||14u|16e|mo
+Ferienwohnung Maurer|ap|||Talweg 3|36280||16w|1g2|mo
+Ferienwohnung Schöne Aussicht|ap|||Schöne Aussicht 9|36280||176|xa|mo
+Ferienwohnungen Schönblick|ap|||An den Littersbäumen 11|36280||18s|1ai|mo

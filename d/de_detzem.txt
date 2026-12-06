@@ -1,0 +1,5 @@
+@de_detzem|49.7|6.7|de|Detzem
+Weingut-Straußwirtschaft Jörg Thul|mh||4|Neustraße 17|54340||yi|144|o
+Gästehaus Hoffmann|mh||||||y5|141|o
+Weingut Matthias Löwen|mh|||Neugartenstraße 3|54340||yg|14y|o
+Weinquartier Rauen|ap|||Hauptstraße 17|54340||y5|145|mo

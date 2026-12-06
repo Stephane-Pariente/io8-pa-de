@@ -1,0 +1,21 @@
+@de_furtwangenimschwarzwald|47.9|8.0|de|Furtwangen im Schwarzwald
+Gasthof zum Ochsen|h||32|Marktplatz 9|78120||168|1lg|o
+Berggasthof Brend|h|||Auf dem Brend 7|78120||1dp|17s|o
+Bubbletree|mh||||||zv|1od|o
+Ferienhaus Kastingerhäusle|mh|||6/2|78120||zc|1ou|o
+Gasthof Adler|mh||||||19t|1i5|o
+Goldener Rabe|h|||Rabenstraße 7|78120||19a|1d1|o
+Jagdschloss Wagnerstal|mh|||2|||u9|188|o
+Kolmenhof|h||||||1id|179|o
+Landgasthof Hirschen|mh|||1|78120||12i|1cd|o
+Naturfreundehaus Brend|ah|||Auf dem Brend 5|78120||1ec|18d|o
+Pension Waldblick|mh|||Hinterbreg 3 b;3b|78120||138|1gx|o
+ThälerHäusle|h|3||Unterbregenbach 1|78120||z6|19j|o
+Brendhütte|ch||4|Auf dem Brend 3|78120||1dv|18d|mo
+Chalet (nom non renseigné)|ch||||||y1|1p2|mo
+Chalet (nom non renseigné)|ch||||||yh|1nw|mo
+Chalet Karlshütte|ap||||||1a2|19i|mo
+Heidenschlössle|ch||||||1fp|18p|mo
+Lochmühle|ch||||||ys|15w|mo
+Seppjockelshof|ap|||Fuchsfallenweg 5|78120||1ij|22a|mo
+Zum Wilden Michel|ap|||Linach 6|78120||yk|1r0|mo

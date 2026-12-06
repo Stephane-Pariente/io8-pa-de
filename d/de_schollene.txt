@@ -1,0 +1,5 @@
+@de_schollene|52.5|12.0|de|Schollene
+Landgut Elshof|mh|||Nierow 1|14715||1ia|19t|o
+Naturfreundehaus Hopfen-Hof|mh|||Ferchels 30|14715||19e|1e9|o
+Alte Molkerei|ch|||Molkenberg 27|14715||1i9|1na|mo
+Naturfreundehaus Ferchels Hopfen-Hof|ch||||||19b|1eb|mo

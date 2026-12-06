@@ -1,0 +1,7 @@
+@de_herzlake|52.5|7.4|de|Herzlake
+Aselager Mühle|h|||Zur Alten Mühle 12|49770||1hm|1yl|o
+Hotel Flora|h|||Zuckerstraße 43|49770||1e2|1jz|o
+Landhaus Menke|h|||Hasestraße 1|49770||1em|1k6|o
+Appartement touristique (nom non renseigné)|ap|||Auf der Lohe 8|49770||1bx|1i5|mo
+Ferienwohnung Erber|ap|||Auf der Lohe 8|||1bv|1hy|mo
+Gut Aselage|ch|||Aselage 15|49770||1ft|211|mo

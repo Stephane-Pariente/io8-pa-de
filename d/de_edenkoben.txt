@@ -1,0 +1,17 @@
+@de_edenkoben|49.1|8.0|de|Edenkoben
+Hotel Ludwigs|h||9|Ludwigsplatz 13|67480||1ej|zr|o
+Ludwig´s Hotel / Restaurant|h||9|Ludwigsplatz 23|67480||1ej|zm|o
+Residenzhotel Garni Edenkoben|h||8|Privatstraße 10|67480||1e5|yt|o
+Gästehaus "Am Turm"|mh||6|Rhodter Straße 10|67480||1dl|z6|o
+Gästehaus Eden****|mh||4|Ludwigsplatz 3|67480||1eg|zj|o
+Gästehaus Berggasse - Weißmann|mh||3||||1ee|zd|o
+Ferienwohnung Damm|mh||||||1gf|ym|o
+Gutshof-Ziegelhütte|h|||Luitpoldstraße 79|67480||1fm|12o|o
+Gästehaus Schreieck|mh||||||1ew|yg|o
+Haus Sophia|mh||||||1e0|ym|o
+Jugendstilvilla-Oberhofer|mh||||||1dm|yg|o
+Luitpold|h|||Unter dem Kloster 1|67480||1eg|w4|o
+Pfälzer Hof|h|||Weinstraße 85|67480||1ek|zb|o
+Prinzregent|h|||Unter dem Kloster 1|67480||1eg|vx|o
+Villa Edenblick|h|||Weinstraße 99a|67480||1eu|zc|o
+Weingut Fitz-Schneider|mh||||||1f0|wk|o

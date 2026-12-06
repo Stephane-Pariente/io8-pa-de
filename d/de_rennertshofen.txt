@@ -1,0 +1,4 @@
+@de_rennertshofen|48.6|10.9|de|Rennertshofen
+Gästehaus Seefried|mh|||Finkenstraße 14|86643||156|vi|o
+Hager|mh|||Graspointstraße 19|86643||15z|18l|o
+Pension Herrenhof|mh|||Im Gewerbegebiet 4|86643||186|16l|o

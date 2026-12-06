@@ -1,0 +1,5 @@
+@de_freienorla|50.6|11.4|de|Freienorla
+Neles Nest|mh||1||||1cq|10s|o
+Pension Müller|mh|||Dorfstraße 61|07768||1b6|14b|o
+Pension Untermühle|mh|||Dorfstraße 14|07768||1b7|13f|o
+Farbenkinderhof|ap|||Dorfstraße 100|||19i|187|mo

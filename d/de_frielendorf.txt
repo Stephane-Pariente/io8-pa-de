@@ -1,0 +1,28 @@
+@de_frielendorf|50.8|9.1|de|Frielendorf
+Pension Knüll Sonne|mh||6|Knüllstraße 12|34621||130|22r|o
+Silbersee Sonne|mh||6|Hauptstraße 62|34621||1cs|1r4|o
+Carlchens Hütte|ah||||||1hp|1a6|o
+Hassia|h|3||Hauptstraße 5|34621||1cr|1pf|o
+Hotel Silbersee|h|3||Silbersee 300|34621||1df|1uh|o
+Pension Burg Sonne|mh|||Burgstraße 9a|34621||12v|23w|o
+Zum Schwarzen Adler|h|||Neuentaler Straße 7|34621||1c1|1k4|o
+Fachwerk 44|ap||3|Heinrich-Ruppel-Straße 44|34621||1ai|2c2|mo
+Ferienwohnung Helle|ap||3|Lindenstraße 4|34621||1ah|2bc|mo
+Landharmonie Knüll|ap||3|Am Klippenacker 8|34621||1b7|2an|mo
+Blockhaus am Silbersee|ch|||Silbersee 206|34621||1cl|1v9|mo
+Chalet (nom non renseigné)|ch|||Silbersee 171|34621||1db|1v0|mo
+Chalet (nom non renseigné)|ch|||Silbersee 200|34621||1cs|1v7|mo
+Chalet (nom non renseigné)|ch|||Silbersee 18|34621||1d9|1vp|mo
+Chalet (nom non renseigné)|ch|||Silbersee 51|34621||1db|1wf|mo
+Ferienhaus Hella|ch|||Silbersee 9|34621||1dd|1vf|mo
+Holzhaus am Silbersee|ch|||Silbersee 205|34621||1cm|1vf|mo
+Landhaus am Silbersee|ch|||Silbersee 170|34621||1d9|1v3|mo
+Lilly|ch|||Silbersee 62|34621||1d2|1wo|mo
+Mainz|ch|||Silbersee 200a|34621||1cr|1ve|mo
+Maison d'hôtes (nom non renseigné)|mh|||Gutshof 6|||11o|23j|mo
+Max und Jule|ch|||Silbersee 172|34621||1db|1uz|mo
+Schatz am Silbersee|ch|||Silbersee 29|34621||1d4|1vs|mo
+Tim|ch|||Silbersee 189|34621||1d5|1uv|mo
+Villa Ellen|ch|||Silbersee 59|34621||1d6|1wm|mo
+Waldblick|ch|||Silbersee 63|34621||1d1|1wo|mo
+Waldhaus|ch|||Silbersee 57|34621||1d8|1wm|mo

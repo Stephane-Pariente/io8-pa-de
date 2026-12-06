@@ -1,0 +1,31 @@
+@de_uhldingenmuhlhofen|47.6|9.1|de|Uhldingen-Mühlhofen
+Alpenblick Hotel garni|h|||Meersburger Straße 11|88690||xc|10s|o
+Bodenseehotel Sternen|h||||||12a|18p|o
+Gasthof Storchen|h|3||Aachstraße 17|88690||115|13q|o
+Gästehaus Heitzmann|mh||||||vn|12k|o
+Gästehaus Julia (www.bodense-ferien.info)|mh|||Seestraße 13b|88690||xl|10j|o
+Gästehaus Lamprecht|mh|||Seefelder Straße 34|88690||yv|100|o
+Gästehaus Mäder|mh|||Seefelder Straße 4a|88690||y5|10d|o
+Hafenstube|h|||Seefelder Straße 6|88690||y6|107|o
+Haus Aachblick|mh|||Im Öschle 13|88690||118|132|o
+Haus Pfahlbaublick|mh|||Seefelder Straße 42|88690||z5|103|o
+Haus Seefrieden|mh|||Seefelder Straße 44|88690||z6|106|o
+Hotel & Restaurant Seehof|h|||Seefelder Straße 8|88690||y8|106|o
+Hotel Knaus|h|||Seestraße 1|88690||xz|108|o
+Hotel Kreuz|h|3||Grasbeurer Straße 2|88690||12d|197|o
+Hotel Mainaublick|h|||Seefelder Straße 22|88690||yk|102|o
+Hotel Pilgerhof|h|||Birnau-Maurach 2|88690||13e|y6|o
+Hotel Rebmannshof|h|||Birnau-Maurach 3|88690||13f|xy|o
+Hotel Seehalde|h|||Birnau-Maurach 1|88690||139|y4|o
+Landhotel Fischerhaus|h|||Seefelden 3|88690||11r|zl|o
+Mediterra Hotel|h|||Seefelder Straße 2|88690||y3|108|o
+Pension Kessler|mh||||||107|12q|o
+Pension Zimmermann|mh|||Poststraße 18|88690||yl|117|o
+Seepark|mh||||||wd|11q|o
+Seevilla|h|||Seefelder Straße 36|88690||yy|100|o
+Strandpension Mäder|h|||Seefelder Straße 4|88690||y5|108|o
+Uhldinger Hof SOFRA|h|||Bahnhofstraße 24|||11v|156|o
+Zur Seepromenade|mh|||Seefelder Straße 14|88690||yd|106|o
+Pension Antje Ekert|ap||5|Seefelder Straße 3|88690||ym|zx|mo
+Appartement touristique (nom non renseigné)|ap|||Forellengang 6|88690||yl|107|mo
+Ferienwohnung Pension Blumenstein|ap||||||xy|10u|mo

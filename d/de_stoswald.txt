@@ -1,0 +1,8 @@
+@de_stoswald|48.7|13.3|de|St. Oswald
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Aktiv Residence|h|4||Klosterberg 2|94568||1hj|yw|o
+Hotel Waldblick|h|||Totenmanner Straße 57|94568||1ij|xs|o
+Appartement touristique (nom non renseigné)|ap||||||1ho|zt|mo
+Ferienchalet zum Lusen|ap|||Altschönauer Str. 1|94568||||m|1
+Ferienhaus Bär|ch|||Ebenweg 5|||1ho|zw|mo
+Oswoid Lodge|ap|||Am Klosterberg 2|94568||||m|1

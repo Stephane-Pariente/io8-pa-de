@@ -1,0 +1,8 @@
+@de_emmendingen|48.0|7.7|de|Emmendingen
+TAOme Feng Shui Stadthotel Breisgau|h||40|Karl-Friedrich-Straße 63/1|79312||y8|13e|o
+Landgasthaus Waldschänke|mh|||Schlegelhof 6|79312||xi|1dn|o
+Markgraf|h|||Markgrafenstraße 59|79312||wm|16n|o
+Parkhotel Krone|h|||Brandelweg 1|79312||zu|1fh|o
+Zum Eichbaum|h|||Eichholzstraße 13|79312||11k|12c|o
+Ferienwohnung Schumacher|ap|||Brandelweg 25|79312||104|1gt|mo
+Reiterhof Mundingen|ch|||Im Vogtstal 9|79312||111|12g|mo

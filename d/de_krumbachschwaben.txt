@@ -1,0 +1,14 @@
+@de_krumbachschwaben|48.0|10.2|de|Krumbach (Schwaben)
+Gästehaus Heiligmann|mh||6|Allgäuer Straße 10|86381||1qs|1dr|o
+Cafe-Hotel-Restaurant Postkeller|h|||Nattenhauser Straße 101|86381||1ut|15l|o
+Drexels Parkhotel am Schloss|h|||Karl-Mantel-Straße 53|86381||1w4|1a7|o
+Gasthof Munding|h|3||Augsburger Straße 40|86381||1vo|1bj|o
+Gästehaus Neue Sonne (Diem)|h||||||1vq|19g|o
+Heilbad Krumbad|h|||Bischof-Sproll-Straße 1|86381||1we|1gp|o
+Löwenhof|h|||Ursberger Straße 9|86381||1x2|1p6|o
+Traube|h|||Marktplatz|86381||1vg|19d|o
+Zum Engel (Diem)|h||||||1vp|19c|o
+Ferienhof Winzer|ap||||||1jq|1p0|mo
+Ferienwohnung Lochbrunner|ap||||||1gj|1pq|mo
+Ferienwohnungen Strobel|ap||||||1ex|1ox|mo
+Gästehaus Buberl|ap|||Haseltalstraße 34|86381||1xp|1nt|mo

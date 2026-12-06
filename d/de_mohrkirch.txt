@@ -1,0 +1,3 @@
+@de_mohrkirch|54.5|9.5|de|Mohrkirch
+Haus Malcha|mh|||Schmiedestraße 9|24405||1fe|1uf|o
+Ferienhof Baustrup|ch|||Baustrup 3|24405||1fn|1jf|mo

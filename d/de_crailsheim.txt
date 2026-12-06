@@ -1,0 +1,14 @@
+@de_crailsheim|49.0|9.9|de|Crailsheim
+Hotel Post Faber|h|3|57|Lange Straße 2|74564||123|1bi|o
+Bayrischer Hof|h|||Bahnhofstraße 48|||135|1a1|o
+CityHotel am McKeeplatz|h|||Sophie-Scholl-Straße 2|74564||13c|137|o
+Golden Nugget|h||||||1eo|1al|o
+Hotel Drei König|h|||Wilhelmstraße 30|74564||12q|1bd|o
+Hotel Garni zur Eisenbahn|h|||Haller Straße 4|74564||135|19f|o
+Hotel zum Hirsch|h|||Westgartshausener Hauptstraße 16|74564||yj|1pp|o
+LOOK Hotel &Rooms|h||||||12a|1ck|o
+Schwarzer Bock|h||||||12y|1al|o
+Stadthotel Crailsheim|h||||||11g|1ab|o
+TOPLOFT The Aparthotel|h|||Haller Straße 187|74564||139|12g|o
+Maison d'hôtes (nom non renseigné)|mh||||||133|1af|mo
+Motel (nom non renseigné)|mo||||||se|1ui|mo

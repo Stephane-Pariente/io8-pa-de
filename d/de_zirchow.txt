@@ -1,0 +1,68 @@
+@de_zirchow|53.7|14.0|de|Zirchow
+Am Wald|ch|||An der Promenade 5|17419||1c1|13j|mo
+Appartement touristique (nom non renseigné)|ap|||An der Kliffkante 5|17419||1c5|15x|mo
+Baltic Blue|ch|||Am Walde 1|17419||1ci|145|mo
+Baltic Huus|ch|||Am Fischerdorf 1C|17419||1ck|14d|mo
+Beach House Usedom|ch|||Fischerallee 4|17419||1cp|14b|mo
+Bella DeMare|ch|||Fischerallee 2|17419||1cg|146|mo
+Bellis perennis|ch|||Am Walde 5|17419||1cf|13r|mo
+Bria's Eck|ch|||An der Promenade 3c|17419||1bx|13i|mo
+Cape Lookout|ch|||Am Fischerdorf 6a|||1cm|13r|mo
+Cartina|ch|||Käptn's Gasse 1|17419||1c5|14e|mo
+Chalet (nom non renseigné)|ch|||Steuermanns Weg 2|17419||1bz|148|mo
+Chalet (nom non renseigné)|ch|||Steuermanns Weg 10|17419||1c8|13n|mo
+Chalet (nom non renseigné)|ch|||Am Kiefernwald 1G|17419||1cp|13s|mo
+Chalet (nom non renseigné)|ch|||Fischerallee 2a|17419||1ce|148|mo
+Chalet (nom non renseigné)|ch|||Zirchower Straße 2|17419||1cq|14h|mo
+Chalet (nom non renseigné)|ch|||Am Kiefernwald 7A|17419||1d2|144|mo
+Cottage|ch|||An der Promenade 6|17419||1c4|13l|mo
+Fischerhuus|ch|||Zirchower Straße 5|17419||1co|14j|mo
+Gute Stube|ch|||Am Fischerdorf 4A|17419||1ck|13u|mo
+Haff Cottage|ch|||Am Fischerdorf 1a|17419||1cl|141|mo
+Haff Side|ch|||Am Kiefernwald 7|17419||1d1|147|mo
+Haffglück|ch|||Zum Haffblick 1|17419||1c1|14i|mo
+Haffliebe|ch|||Zum Haffblick 4|17419||1c0|14m|mo
+Haffsommer|ch|||Zum Haffblick 3|17419||1c0|14l|mo
+Hafftraum|ch|||Zum Haffblick 2|17419||1c0|14i|mo
+Haus Anna|ch|||Käptn's Gasse 9b|17419||1cc|146|mo
+Haus Aurora|ch|||An der Promenade 1|17419||1bw|13u|mo
+Haus Ferdinand|ch|||Am Kiefernwald 6|17419||1cz|147|mo
+Haus Hardes|ch|||Käptn's Gasse 14|17419||1c7|14f|mo
+Haus Küstenseeschwalbe|ch|||Am Kiefernwald 2A|17419||1cr|140|mo
+Haus Lotosblume|ch|||Steuermanns Weg 20|17419||1c1|149|mo
+Haus Nordlicht|ch|||Am Walde 2|17419||1ch|142|mo
+Haus Schmusedom|ch|||Am Kiefernwald 4b|17419||1cv|13y|mo
+Haus Steuermann|ch|||Steuermanns Weg 7B|||1c3|13q|mo
+Haus Störtebeker|ch|||Am Fischerdorf 8|17419||1cm|14f|mo
+Haus unter den drei Bäumen|ch|||Käptn's Gasse 5|17419||1c9|141|mo
+Heimathafen|ch|||Am Fischerdorf 4|17419||1ck|13t|mo
+Im Kieferwäldchen|ch|||Am Kiefernwald 7C|17419||1d2|13v|mo
+Kiek in‘ Wald|ch|||Am Fischerdorf 6|||1cm|13r|mo
+Kleine Birke|ch|||Am Walde 3C|17419||1cg|13x|mo
+Kliffkieker|ch|||Steuermanns Weg 1|17419||1bz|14c|mo
+Kranichnest|ch|||Am Walde 3B|17419||1ci|13t|mo
+Käpt'n Kuddel|ch|||Käptn's Gasse 13a|17419||1c8|14b|mo
+Käptn 9a|ch|||Käptn's Gasse 9a|17419||1cf|143|mo
+Käptns Ferienhaus|ch|||Käptn's Gasse 12b|17419||1c9|14f|mo
+Leopold's Höh|ch|||An der Promenade 8|17419||1c0|13r|mo
+Lighthouse|ch|||An der Promenade 4|17419||1bz|13k|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1h1|12y|mo
+Meerle|ch|||Am Kiefernwald 1F|17419||1cp|13s|mo
+Meine kleine Sansibar|ch|||Am Walde 3A|17419||1ci|13y|mo
+Min Droom|ch|||Am Walde 3|17419||1ch|13y|mo
+Moin Moin|ch|||Am Fischerdorf 5A|17419||1ck|13r|mo
+Oogenstern|ch|||Am Kiefernwald 5|17419||1cw|146|mo
+Pine Hill Resort - Haus A|ap|||An der Haffküste 13|17419||1ci|15t|mo
+Pine Hill Resort - Haus C|ap|||An der Kliffkante 1|17419||1c5|15c|mo
+ReetSelig|ch|||Am Kiefernwald 2F|17419||1cr|13t|mo
+ReetTraum|ch|||Am Walde 2a|17419||1ch|141|mo
+Schwarzer Anker|ch|||An der Promenade 2|17419||1bx|13r|mo
+Seeadler|ch|||Käptn's Gasse 12a|17419||1ca|14a|mo
+Seeadler|ch|||Am Kiefernwald 7b|17419||1d2|140|mo
+Silbermöwe|ch|||Am Fischerdorf 1B|17419||1ck|149|mo
+Smuck Hus|ch|||Am Kiefernwald 2|17419||1cq|144|mo
+Stettiner Haffblick|ch|||Zum Haffblick 5|17419||1c0|14p|mo
+Tag-Träume|ch|||Am Fischerdorf 3|||1cm|13u|mo
+Versteck am Wald|ch|||Am Fischerdorf 5|17419||1ck|13q|mo
+Zweite Heimat|ch|||Zirchower Straße 6|17419||1cm|14i|mo
+de fiene Jule|ch|||Am Kiefernwald 2G|17419||1cs|13t|mo

@@ -1,0 +1,4 @@
+@de_birgel|50.2|6.5|de|Birgel
+Birgeler Hof|h|||Hauptstraße 31|54587||xp|xv|o
+Pension Assion|mh|||An der Ley 8|54587||xd|zl|o
+Ferienhaus Mühle Birgel|ch|||Hauptstraße 10|54587||xi|wq|mo

@@ -1,0 +1,18 @@
+@de_ehrenbergrhon|50.3|9.8|de|Ehrenberg (Rhön)
+Pension am Brunnen|mh||6|Hauptstraße 34|36115||1vw|1nr|o
+Pension Heckenhof|mh||4|1|36115||1hn|1gc|o
+Haus zur Wasserkuppe|h|||Schafsteiner Straße 25|36115||1je|1jg|o
+Lisas Welt|mh|||Tanner Straße 18|36115||1kf|1lg|o
+Appartement touristique (nom non renseigné)|ap||||||1g4|1mb|mo
+Ferienhaus Grösch|ch|||Am Gartenpfad 19|36115||1ih|1k9|mo
+Ferienhaus Kopf|ch|||Steinkopfstraße 5|36115||1i7|1jp|mo
+Ferienhaus Krenzer|ch|||Melpertser Weg 7|36115||1kt|1lm|mo
+Ferienhaus Reich|ap|||Neuer Weg 8|36115||1vn|1oc|mo
+Ferienhaus Schafsteiner Hof|ch|||Schafsteinerhof|36115||1jr|1f3|mo
+Ferienhaus Trapp|ch|||Am Gartenpfad 13|36115||1in|1kd|mo
+Happel|ch|||August-Spiegel-Straße 2|36115||1j5|1kr|mo
+Haus Beckenmühle|ch||||||1id|1go|mo
+Haus Frieda|ch|||Rhönstraße 66|36115||1ik|1jk|mo
+Haus Lydia|ap|||Schafsteinerhof 3|36115||1jl|1f7|mo
+Haus Ulstertal|ch|||Kirchweg 9|36115||1mx|1mv|mo
+Spiegelshof|ch|||Waldstraße 25|36115||1n9|1mm|mo

@@ -1,0 +1,7 @@
+@de_seehausenaltmark|52.7|11.6|de|Seehausen (Altmark)
+Gasthaus Pension Henkel|mh||7|Große Brüderstraße 12|39615||1gi|16n|o
+Pension Schäferei|mh|||Ostorfer Straße 2|39615||1u6|1h0|o
+Wische-Land-Ranch|mh|||Bahnstraße 30A|39615||1fp|148|o
+Zimmervermietung Lucas|mh|||Bergstraße 4|39615||1v0|1fx|o
+Hof Eichfeld|ap|||1|39615||1rz|1fl|mo
+Winckelmann Loft|ap||||||1hs|15c|mo

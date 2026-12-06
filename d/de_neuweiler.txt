@@ -1,0 +1,4 @@
+@de_neuweiler|48.5|8.5|de|Neuweiler
+Landhotel Talblick|h|3||Breitenberger Straße 15|75389||1cx|xp|o
+Pension Hirsch|mh||||||18k|13c|o
+Freizeitheim »Alte Säge«|ch|||Dielweg 25|75389||1ab|zj|mo

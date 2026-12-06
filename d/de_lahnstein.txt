@@ -1,0 +1,40 @@
+@de_lahnstein|50.1|7.5|de|Lahnstein
+Wyndham Garden Lahnstein Koblenz|h|4|228|Zu den Thermen 2|56112||1ka|12l|o
+Altes Haus|mh||19|Hochstraße 81|56112||1iz|tp|o
+Restaurant - Gasthof Koppelstein|mh||9|Braubacher Straße 71|56112||1fn|ze|o
+Boutique Hotel Altes Rathaus|h|||Johannesstraße 18|56112||1m5|si|o
+Burg & Bike|mh|||Adolfstraße 65|56112||1ju|tp|o
+Burg & Bike Ferienwohnung|h||||||1j7|ua|o
+Ehemaliges Kloster Allerheiligenberg – Haus Felsenwind|mh|||Am Allerheiligenberg 63|56112||1n1|x1|o
+Gasthaus Waldhaus|mh|||Am Rheinsteig 1|56112||1kh|11q|o
+Hotel Restaurant Ariston|h|3||Westallee 11|56112||1k9|sv|o
+Hotel Weisses Ross|h|||Johannesstraße 19|56112||1m3|sg|o
+Neubert's Gasthaus am Rhein|mh|3||Hochstraße 36|56112||1je|ta|o
+Rheinischer Hof|h|||Hochstraße 47|56112||1jh|ta|o
+Weiland|h|||Bürgermeister-Müller-Straße 3-7|56112||1jh|t3|o
+Apart-Privat|ap|||Jägerpfad 11|56112||1ky|wl|mo
+Ferienhaus 10|ch|||Am Rheinsteig 10|56112||1k8|11e|mo
+Ferienhaus 11|ch|||Am Rheinsteig 11|56112||1k7|11g|mo
+Ferienhaus 12|ch|||Am Rheinsteig 12|56112||1k7|11i|mo
+Ferienhaus 13|ch|||Am Rheinsteig 13|56112||1k9|11j|mo
+Ferienhaus 14|ch|||Am Rheinsteig 14|56112||1ka|11h|mo
+Ferienhaus 2 - Haus Rheinsteig|ch|||Am Rheinsteig 2|56112||1kd|11m|mo
+Ferienhaus 3 - Haus Lahneck|ch|||Am Rheinsteig 3|56112||1ke|11k|mo
+Ferienhaus 4|ch|||Am Rheinsteig 4|56112||1kf|11l|mo
+Ferienhaus 5|ch|||Am Rheinsteig 5|56112||1ki|11j|mo
+Ferienhaus 9|ch|||Am Rheinsteig 9|56112||1k9|11e|mo
+Ferienhaus Marlies|ch|||Oberheckerweg 35|56112||1hd|xt|mo
+Ferienhaus auf der Schleuseninsel|ch|||Emser Landstraße 19a|56112||1m8|ww|mo
+Ferienpark Rhein-Lahn|ch||||||1jp|147|mo
+Ferienwohnung Jaax|ap|||Schulstraße 41|56112||1jo|uh|mo
+Ferienwohnung Jansson|ap|||Am Eckwald 17|56112||1p1|vn|mo
+Ferienwohnung Jäger|ap|||Hirschsprung 6|56112||1jo|xe|mo
+Ferienwohnung Lutz|ap|||Schulstraße 51|56112||1ju|up|mo
+Ferienwohnung Mallmann|ap|3||Hinter Lahneck 24|56112||1mv|zz|mo
+Ferienwohnung Maul|ap|||Rheinhöhenweg 17|56112||1k8|vt|mo
+Ferienwohnung Renker|ap|||Martin-Luther-Straße 91|56112||1n0|zr|mo
+Ferienwohnung Salmen|ap|||Im Vorderen Diebig 1|56112||1m5|18b|mo
+Ferienwohnung Schwirzheim|ap|||Sebastianusstraße 31a|56112||1j2|w2|mo
+Ferienwohnung zur Lahn|ap|||Hans-Herrmann-Straße 15|56112||1nb|yf|mo
+Ferienwohnungen Meuser-Didian|ap|||Wilhelmstraße 7|56112||1l1|td|mo
+Luxboot|ch||||||1m7|wu|mo

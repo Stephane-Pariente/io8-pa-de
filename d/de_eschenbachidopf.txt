@@ -1,0 +1,7 @@
+@de_eschenbachidopf|49.6|11.6|de|Eschenbach i.d.OPf.
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Brauerei Püttner|h||||||1k4|118|o
+Gaststätte zum Rußweiher|mh||||||19t|1ig|o
+Glutschaufel|h|||1|92676||18a|1g9|o
+Hotel am See|h||||||16t|1mw|o
+Camping- und Freizeitanlage Rußweiher|cp|||Großkotzenreuth 5|92676||19b|1ig|m|1

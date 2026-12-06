@@ -1,0 +1,11 @@
+@de_putgarten|54.5|13.2|de|Putgarten
+"Kajüte"|mh|||Zum Nordstrand 17|18556||1cs|1p9|o
+Herrenhaus Nobbin|mh|||Nobbin 2|18556||16i|1fb|o
+Hier ist gut seyn|mh|||Dorfstraße 3|18556||1cq|1pf|o
+Hof Kracht|mh|||Goor 7|18556||17c|1kx|o
+Nordstrand|mh||||||1cs|1pc|o
+Sonnenkap|mh|||Arkonablick 8|18556||1cc|1pn|o
+Zum Kap Arkona|h|3||Dorfstraße 22a|18556||1c2|1ol|o
+Ferienwohnanlage Kap Arkona|ap|||Dorfstraße 33|||1bs|1n2|mo
+Ferienwohnung Kap|ap|||Arkona 3|18556||1dy|1sq|mo
+Fischerkätchen|ch|||Vitt 8|18556||1a2|1s2|mo

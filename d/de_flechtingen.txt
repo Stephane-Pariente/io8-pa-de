@@ -1,0 +1,7 @@
+@de_flechtingen|52.2|11.1|de|Flechtingen
+Pension 'Am Park'|mh||9|Behnsdorfer Straße 15|39345||10b|11y|o
+Heidi's Zimmervermietung|ah||||||115|137|o
+Herbergszimmer im Haus der Jugend und Vereine|ah||||||zp|10q|o
+Pension "Am Wald"|mh|||Hilgesdorfer Straße 2|39345||ym|yh|o
+Pension Seepromenade|mh|||Seepromenade 15|39345||z0|135|o
+Pension Steege|ah|||Neuer Weg 2|||z5|142|o

@@ -1,0 +1,14 @@
+@de_miltach|49.0|12.6|de|Miltach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Pfahlhof|h||||||125|12w|o
+Pension Brandner|mh|||Straubinger Straße 5|93468||x7|16f|o
+Chalet (nom non renseigné)|ch||||||168|10j|mo
+Chalets in der Forststraße|ap|||Forststraße 4|93468||||m|1
+Ferienbauernhof Hirschpertberg - Familie Eckl|x|||Obergschaidt 2|93468||||m|1
+Ferienhaus|ch||||||16c|10k|mo
+Ferienwohnung Regentalblick|ap|||Lindenstraße 68|93468||||m|1
+Haus Christophorus|ap|||Am Anger 6|93468||||m|1
+Landhaus am Schloss|ap|||Hans-Christoph-Weg 17|93468||||m|1
+Lommer Heinrich|x|||Schönprunnstraße 29|93468||||m|1
+Nummer 56|ch||||||16g|10n|mo
+Waldheimat|ap|||Schlossgasse, 2a|93468||||m|1

@@ -1,0 +1,4 @@
+@de_auggen|47.6|7.4|de|Auggen
+Hotel & Landhäuser Zur Krone|h||31|Hauptstraße 6|79424||1g3|1hg|o
+Landgasthof zur Sonne|mh|||Hauptstraße 21|79424||1g2|1i0|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1ir|1jq|mo

@@ -1,0 +1,6 @@
+@de_dillenburg|50.6|8.1|de|Dillenburg
+Liebezeit|h||12|Hüttenplatz 11|35683||12l|1gk|o
+Bartmann's Haus|h|||Untertor 1|35683||12d|1go|o
+Hotel Gasthaus Zum Schwan|h|||Wilhelmsplatz 6|35683||12c|1gk|o
+Hotel Kanzelstein|h||||||14d|1ns|o
+Pension Cristel Vopel|mh||||||11g|1fu|o

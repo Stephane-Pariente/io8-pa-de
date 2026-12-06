@@ -1,0 +1,6 @@
+@de_grafenthal|50.4|11.1|de|Gräfenthal
+Hotel Schloss Wespenstein|h||||||za|1k9|o
+Hotel „Steiger“|h|3||70|98743||101|1bh|o
+Pension Obere Juchhe|mh|||Obere Coburger Straße 21|98743||wa|1jf|o
+Ferienwohnung Franke|ap|||Alte Straße 10|98743||z1|1ln|mo
+Ferienwohnung Jahn|ap|||37|98743||yv|13i|mo

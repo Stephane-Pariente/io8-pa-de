@@ -1,0 +1,6 @@
+@de_neuburg|53.8|11.4|de|Neuburg
+Gutshaus Neu Farpen|mh||4||||159|1ag|o
+Gutshof Ilow|mh|||14|23974||18h|1sn|o
+Pension Prill|mh|||Dorfstraße 18|23974||1fh|1sz|o
+Appartement touristique (nom non renseigné)|ap||||||15a|1fs|mo
+Hôtel (nom non renseigné)|h||||||ws|1oa|mo

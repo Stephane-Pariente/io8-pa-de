@@ -1,0 +1,11 @@
+@de_freinsheim|49.4|8.0|de|Freinsheim
+Altes Landhaus|mh|||Hauptstraße 37|67251||to|1me|o
+Goldberghof|mh||||||tv|1cz|o
+Hornung|h|||Hauptstraße 18|67251||tr|1mp|o
+Hotel Altstadthof|h|||Hauptstraße 27|67251||tp|1mt|o
+Hotel Amtshaus|h||||||tp|1mp|o
+Landhotel Altes Wasserwerk|h|4||Burgstraße 9|67251||ta|1ne|o
+Wein- und Gästehaus Oßwald-Gaul|mh|||Bahnhofstraße 64|67251||s4|1kg|o
+Am Hahnenturm|ch||||||tr|1nr|mo
+Fewo Wilke|ch|4||Herzogstraße 1A|67251||tg|1n3|mo
+Villa Vigna|ap|||Auf dem Groß 30|67251||t5|1iu|mo

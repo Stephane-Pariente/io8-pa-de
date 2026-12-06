@@ -1,0 +1,16 @@
+@de_erbach|48.2|8.8|de|Erbach
+Cafe Best|mh|||Fortunastraße 64|64711||awo|1z4|o
+DJH Erbach|ah|||Eulbacher Straße 33|64711||bay|1jp|o
+Erbacher Tennishotel|h|||Carl-Benz-Straße 3|64711||bb8|1gr|o
+Hotel Garni am Zehntstadel|h||||||133|8su|o
+Hotel Wappenstube|h||||||b8s|1h2|o
+Hotel e Ristorante Da Vinci Gasthof Adler|mh|||Erbacher Straße 1|89155||vl|875|o
+Kögel|h||||||ya|8ew|o
+Landhaus Sonnenberg|h|||Ernsbacher Weg 8|64711||b4m|1ut|o
+Mümlingstube|h|||Hauptstraße 16|64711||b99|1hc|o
+Pension Steinle|mh|||Kirchenberg 12|89155||vr|866|o
+Schumbert|mh|||Schöllenbacher Weg 16|64711||avo|1xz|o
+Zur Linde|h|||Bahnhofstraße 8|89155||z0|8fx|o
+Ferienhof Günterfürst|ap||5|Sportplatzweg 14|64711||b3h|1dw|mo
+Ferienwohnung Spatz|ap||||||b9t|1is|mo
+Ferienwohnungen Steinle|ap||||||vu|865|mo

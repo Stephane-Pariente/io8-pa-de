@@ -1,0 +1,25 @@
+@de_bitterfeldwolfen|51.4|12.1|de|Bitterfeld-Wolfen
+Hotel Kaiserhof|h||59|Bahnhofstraße 1|06749||1pv|1oq|o
+Villa am Bernsteinsee|h||7|Mühlenboulevard 4|06749||1sg|1z4|o
+Bernsteinsee|h|||Binnengärtenstraße 13|06749||1p9|1rp|o
+Big Reisehotel Wolfen|h|||Damaschkestraße 8|06766||20t|18h|o
+Deutsches - Haus - Wolfen|h|||Leipziger Straße 94|06766||20b|1cw|o
+FeWo Kasperski|mh|||Friesenstraße 21|06749||1t8|1rz|o
+Garni|h|||Karlstraße 1|06749||1qq|1mg|o
+Hotel Bellevue|h||||||284|1bw|o
+Hotel Central|h|||Walther-Rathenau-Straße 67|06749||1q0|1re|o
+Hotel und Restaurant Bitterfelder Hof|h|3||Zörbiger Straße 47|06749||1q9|1iq|o
+Kastanienbaum Hotel|h||||||1so|1se|o
+Pension Harmonie|mh|||Jahnstraße 37|06766||1yo|1ak|o
+Pension am Rosengarten|mo||||||1y2|1as|o
+Pension irgit|ah|||Wittenberger Straße 21|06749||1r0|1ue|o
+Zur Gondel|h|||Zörbiger Straße 41|06749||1q8|1ji|o
+Zur Veste Coburg|mh||||||1nh|1mh|o
+Ferienwohung|ch||2|Heinrichstraße 1|06808||1i5|1k6|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Friesenstraße 25|06749||1tb|1rz|mo
+Feriendorf am Pegelturm|ch||||||1u4|1zn|mo
+Ferienwohnung Goitzsche|ap|||Wittenberger Straße 12A|06749||1r9|1tf|mo
+Hausbootvermietung Seeblick|ap||||||1o3|1w6|mo
+Janczak|ap|||Paupitzscher Straße 61|06808||1j6|1lw|mo
+Lodge Park|ch||||||1rz|1y8|mo
+Maison d'hôtes (nom non renseigné)|mh|||An der Hermine 5|||1tv|15h|mo

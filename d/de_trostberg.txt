@@ -1,0 +1,9 @@
+@de_trostberg|47.9|12.4|de|Trostberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Altstadthotel Pfaubräu|h|||Hauptstraße 2|83308|||||1
+Hotel zur Post|h|||Vormarkt 30|83308||zb|160|o
+Hotel-Gasthof Pfaubräu|h|||Hauptstraße 2|83308||zi|16o|o
+Wolke 8|h|||8|83308||yi|11b|o
+Deutscher Alpenvereins (D.A.V.) e.V. Sektion Trostberg|ch|||Hauptstraße 25|||zq|16x|mo
+Huber|ap|||Waldleite 6|83308||z3|13h|mo
+Turm zu Schloss Schedling|ap||||||101|17c|mo

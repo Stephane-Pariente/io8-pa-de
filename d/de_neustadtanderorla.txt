@@ -1,0 +1,7 @@
+@de_neustadtanderorla|50.5|11.6|de|Neustadt an der Orla
+Fischerhof Händelsmühle|mh||||||18x|z1|o
+Goldener Löwe|h|||Ernst-Thälmann-Straße 72|07806||1tl|14a|o
+Hotel Schloßberg|h|||Ernst-Thälmann-Straße 62|07806||1tl|14y|o
+Hotel Stadt Neustadt|h|||Ernst-Thälmann-Straße 1|07806||1tf|16s|o
+Reitverein ,,Zur Mühle" Breitenhain|mh|||Ortsstraße 16|07806||256|110|o
+Forsthaus Knau|ch|||Alte Försterei 2|07806||158|yh|mo

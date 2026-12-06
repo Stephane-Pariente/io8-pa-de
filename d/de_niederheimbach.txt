@@ -1,0 +1,4 @@
+@de_niederheimbach|49.9|7.6|de|Niederheimbach
+Gästehaus zur Heimburg|mh|||Heimbachtal 6|55413||11e|1l6|o
+Pension Zur Traube|mh||||||y1|1fb|o
+Weinberg-Schlösschen|h||||||yz|1ha|o

@@ -1,0 +1,13 @@
+@de_falkenberg|49.7|12.0|de|Falkenberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Jugendherberge Falkenberg|ah||5|Tannenlohe 1|95685||17p|1c5|o
+Gasthof zum Roten Ochsen|pe|||Schönfichter Straße 7|95685|||||1
+Gasthof zum goldenen Stern|pe|||Marktplatz 11|95685|||||1
+HotelBurg Falkenberg|h|||Burg 1|95685|||||1
+Pension Grewe|mh|||Eberswalder Straße 24|16259||nyj|f30|o
+Pension Höfer|mh||||||18f|1q7|o
+Ferienwohnung Bauer|ap|||Birkenweg 5|95685||||m|1
+Ferienwohnung Bork|ap|||Bodenreuther Weg 2|95685||||m|1
+Ferienwohnung Broichsdorf|ap|||Ernst-Thälmann-Straße 35|16259||o09|f10|mo
+Ferienwohnung und Sommerhaus unter der Burg|ap|||In der Schwaige 7|95685||||m|1
+Ferienwohnungen Hafnerkarl|ap|||Kindergartenweg 7|95685||||m|1

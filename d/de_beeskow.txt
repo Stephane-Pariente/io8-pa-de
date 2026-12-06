@@ -1,0 +1,8 @@
+@de_beeskow|52.0|14.1|de|Beeskow
+Zum Schwan|h||35|Berliner Straße 31|15848||1bs|14p|o
+Pension & Gasthof Storchennest|mh||5|Dorfstraße 23|15848||1mv|1b7|o
+Boootshaus Beeskow - Am Spreeufer|mh|||Uferstraße 18D|15848||1as|164|o
+Hotel "Märkisches Gutshaus"|h|||Frankfurter Chaussee 48|15848||1au|196|o
+Landcafé Rudolph|mh|||Lindenstraße 36|15848||1e2|1f5|o
+Pension Porath|mh||||||1b3|zg|o
+Ferienwohnung Barske|ap||||||1ax|15z|mo

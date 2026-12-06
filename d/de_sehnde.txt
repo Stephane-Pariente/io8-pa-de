@@ -1,0 +1,15 @@
+@de_sehnde|52.1|9.7|de|Sehnde
+Park-Hotel Bilm im Glück|h|3|50|Behmerothsfeld 6|31319||1uu|1nb|o
+Pension 29|mh||5|Müllinger Straße 29|31319||1ik|1l2|o
+Apart Hotel|h|||Peiner Straße 7|31319||1o8|21d|o
+Deutsches Haus|h|||Ferdinand-Wahrendorff-Straße 1|31319||1w6|1s2|o
+Hotel Garni Köhler's Hof|h|||Rethener Straße 25|31319||1p3|1sk|o
+Hotel Restaurant Kretschmanns|h|||Peiner Straße 18|31319||1nu|21y|o
+Hotel Steiner|h|||Sehnder Straße 21|31319||1wk|1rc|o
+Landhaus Bolzum|mh|||Schmiedestraße 10|31319||1j5|1vt|o
+Landhaus Schuster|mh||||||1iu|1wd|o
+Location|mh||||||1nn|24l|o
+Rautenberghof|h|||Kirchweg 3|31319||1os|1s3|o
+Sehnder Hof|h|||Peiner Straße 1|31319||1o8|210|o
+Zur Linde|h|||Professor-Plühr-Straße 6|31319||1xm|1gr|o
+Hôtel (nom non renseigné)|h||||||1xs|1ia|mo

@@ -1,0 +1,5 @@
+@de_marienfeld|51.8|8.1|de|Marienfeld
+Klosterpforte|h|||Klosterhof 3|33428||14t|1dz|o
+Landhotel Altes Bauernhaus|h|||Möllenbrocksweg 20|33428||167|1aq|o
+Meier-Westmeyer|h|||Bielefelder Straße 3|33428||14g|1c1|o
+Sporthotel 11|h||||||14y|1dd|o

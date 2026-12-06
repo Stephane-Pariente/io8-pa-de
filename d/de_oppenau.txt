@@ -1,0 +1,20 @@
+@de_oppenau|48.3|8.0|de|Oppenau
+Kalikutt Höhenhotel & Restaurant|h|3|28|Kalikutt 10|77728||1b6|x7|o
+Gasthaus Finken|h|||Schwarzwaldstraße 12|77728||1ah|198|o
+Gasthaus Rebstock|mh||||||1cg|19j|o
+Gasthof Blume|h|3|||||1he|1fm|o
+Gruppenhaus Barbarossa|mh|||Allerheiligen 8|77728||1tt|1hy|o
+Gästehaus Löwenherz|mh|||3|77728||1tv|1hz|o
+Hirsch|h|||Straßburger Straße 5|77728||1cg|19p|o
+Naturfreundehaus Kehl|ah|||2|77728||1c1|15u|o
+Villa Schauenburg|h|||3|77728||1tx|1hp|o
+Waldhotel Haus Wasserfall|h|||Lierbachstraße 11|77728||1pf|1ey|o
+Waldpension Hengsthof|mh||||||1ag|sn|o
+Langenhof|ch||5|Halleckle 4|77728||14d|1ac|mo
+Rebis Ferienwohnung|ap||4|Ziegelhüttenstraße 38|77728||1de|172|mo
+Appartement touristique (nom non renseigné)|ap||||||1aw|19y|mo
+Bader Almhütte|ch|||Hinter-Ibach 13|77728||17a|1iu|mo
+Bergblick|ap||||||15q|1n4|mo
+Christianshof|ap||||||171|1hd|mo
+Kimmig's Ferienhäusle|ch|||Vorderbühlweg 7|77728||1ac|186|mo
+Talblick|ap||||||15p|1n4|mo

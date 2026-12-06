@@ -1,0 +1,8 @@
+@de_bitburg|49.8|6.4|de|Bitburg
+Bitburger Hof|h||29|Trierer Straße 21|54634||1bc|yb|o
+Eifelbräu|h||28|Römermauer 36|54634||1cv|yn|o
+Zum Simonbräu|mh||5|Am Markt 7|54634||1cb|xz|o
+Eifelstern|h|||Charles-Lindbergh-Allee 6|54634||13y|13s|o
+Gasthaus Turmann|h||||||1j7|1bt|o
+Hotel Leander|h|||Am Markt 2|54634||1c5|xr|o
+Youtel Jugendhotel|ah|||Westpark 10|54634||13x|113|o

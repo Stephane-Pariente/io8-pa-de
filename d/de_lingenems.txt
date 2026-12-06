@@ -1,0 +1,20 @@
+@de_lingenems|52.3|7.1|de|Lingen (Ems)
+Hotel am Wasserfall|h||83|Am Wasserfall 2|49808||1bc|1l8|o
+Hotel Altes Landhaus|h||36|Lindenstraße 45|49808||1n3|1lt|o
+Hotel - Restaurant Veldschoten|h||20|Frerener Straße 4|49809||1pg|1u6|o
+Baccumer Mühle|ah|||Zur Baccumer Mühle 3|||1js|2b1|o
+Boardinghouse Lingen|h|||Forstweg 47|49808||1uw|1jx|o
+Burghotel Lingen|h|||Burgstraße 22|49808||1px|1or|o
+DJH Jugendherberge Lingen|ah|||Lengericher Straße 62|49811||1s5|22o|o
+Gasthaus Sperver|h|||Bremer Straße 11|49811||20c|218|o
+Gasthaus Thien|mh|||Forstweg 9|49808||1un|1in|o
+Gasthof Fehren|h|||Alte Dorfstraße 2|||1mc|27f|o
+Gästehaus Hubertushof|mh|||Nordhorner Straße 16|49808||1m6|1iv|o
+Hotel Looken Inn|h|4||Bernd-Rosemeyer-Straße 21|49808||1p2|1pa|o
+Hotel Lüken|h||||||1gs|zk|o
+Hotel Zum Märchenwald|h|||Vennestraße 25|49809||1lp|1r1|o
+Hubertushof|h|||Nordhorner Straße 18|49808||1m4|1ij|o
+Kolpinghaus Lingen|h|||Burgstraße 25|49808||1pt|1p7|o
+Ludwig-Windthorst-Haus|h|||Gerhard-Kues-Straße 16|49808||208|1fo|o
+Parkhotel|h|||Marienstraße 29|49808||1p6|1pd|o
+Waldhotel|h|||Lohner Straße 1|49808||1lt|1gi|o

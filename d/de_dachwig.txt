@@ -1,0 +1,4 @@
+@de_dachwig|50.9|10.7|de|Dachwig
+Alte Bäckerei|h|||Kirchplatz 1|99100||1d9|17r|o
+Mühlenhof Bosse|h|||Lange Straße 57|99100||1d7|19a|o
+Vier-Jahreszeiten-Hof|ch||||||1i9|1h3|mo

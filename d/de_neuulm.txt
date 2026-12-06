@@ -1,0 +1,22 @@
+@de_neuulm|48.2|9.8|de|Neu-Ulm
+Hotel Orange|h|3|145|Dieselstraße 4|89231||1fk|1jx|o
+PLAZA Premium Parkhotel Neu-Ulm|h|4|135|Silcherstraße 38|89231||1hq|1hd|o
+B&B Hotel Neu-Ulm|h|3|123|Memminger Straße 31|89231||1ga|1k6|o
+Hotel Sonnenkeller|h|3|41|Leipheimer Straße 97|||1lk|1w0|o
+Donau-Hotel Neu-Ulm|h|2|39|Augsburger Straße 34|89231||1ip|1k7|o
+NU Hotel|h|3|35|Max-Eyth-Straße 28|89231||1ie|1qe|o
+Hotel Stadt Lindau|h|2|21|Bahnhofstraße 10|89231||1hp|1k9|o
+City-Hotel Garni|h|3|19|Ludwigstraße 27|89231||1ht|1k8|o
+Hotel Schmid|h|2|14|Hauptstraße 67|89233||1mb|1u8|o
+Hotel im Glas|h||12|Kasernstraße 2|89231||1i4|1jz|o
+Brickstone Hostel|ah|||Schützenstraße 42|89231||1hk|1ik|o
+Gasthof Adler|h|||Memminger Straße 184|89231||1a4|1md|o
+Gasthof zur Post|h|||Reuttier Straße 172|89233||1dy|1ru|o
+Hotel Deckert|h|||Karlstraße 11|89231||1hn|1jx|o
+Hotel Hirsch|h|4|||||1ez|24z|o
+Hotel Posthorn|h|||Hermann-Köhl-Straße 18|89231||1hl|1jk|o
+Löwen|h|4|||||18b|1g9|o
+Pension Mitte 24|mh|||Kasernstraße 24|89231||1ib|1k9|o
+Rioca Neu-Ulm Posto 5|h|||Von-Hünefeld-Straße 15|89231||1h0|1in|o
+moveInn|h|2|||||1g2|1qv|o
+Ferienwohnung Wach|ap|||Ortsstraße 9|89231||1ke|1pm|mo

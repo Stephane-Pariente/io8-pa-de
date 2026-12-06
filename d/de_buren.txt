@@ -1,0 +1,12 @@
+@de_buren|51.4|8.4|de|Büren
+Zunft Stube|h||7|Eringerfelder Straße 10|33142||1ff|vu|o
+Bed & Breakfast|mh|||Auf der Alme 1|33142||1lq|1wu|o
+Das Lenni|h|||Marienstraße 59|33142||1hg|v7|o
+Hotel Ackfeld|h|||Bertholdstraße 9|33142||171|18o|o
+Jugendherberge Wewelsburg|ah|||Burgwall 17|33142||1lh|1xr|o
+Jägerhof|h|||Hauptstraße 24|33142||105|1rl|o
+Kretzer|h|||Wilhelmstraße 2|33142||17p|16u|o
+Köhlerhof in Ahden|mh|||Köhlerstraße 14|33142||1kg|1qy|o
+Margarethen-Hof|h||||||1ey|1gl|o
+Mc AiREA Airporthotel Paderborn|h|||Kötterweg 10|33142||1m2|1pl|o
+Pension Kaiser Route|mh|||Moosbruchstraße 22|33142||1iw|1r5|o

@@ -1,0 +1,7 @@
+@de_lampertheim|49.4|8.3|de|Lampertheim
+Hotel Darmstädter Hof|h||||||1if|195|o
+Hotel Restaurant Deutsches Haus|h|||Kaiserstraße 47|68623||1ip|1bp|o
+LPHHotel|h|||Wilhelm-Herz-Ring 4|68623||1pp|zo|o
+LPHHotel|h|||Wilhelm-Herz-Ring 18|68623||1py|z5|o
+Taste-Hotel|h|||Andreasstraße 4-6|68623||1k5|18v|o
+ates Hotel Lampertheim|h|||Industriestraße 25|68623||1hz|1ef|o

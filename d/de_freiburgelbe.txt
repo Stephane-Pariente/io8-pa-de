@@ -1,0 +1,4 @@
+@de_freiburgelbe|53.7|9.1|de|Freiburg (Elbe)
+Gut Schöneworth|h|||Landesbrücker Straße 42|21729||w2|1eu|o
+Kehdinger Hof|h|||Hauptstraße 25|||yv|1gn|o
+ADFC Bett+Bike Gastbetrieb|ap|||Neuensteden 25|21729||yh|1es|mo

@@ -1,0 +1,11 @@
+@de_plon|54.0|10.2|de|Plön
+Villa Steinberg über den Seen|mh||7|Steinberg 1|24306||18t|1xm|o
+Akademie am See|mh|||Koppelsberg 7|24306||15x|1gi|o
+DJH Jugendherberge Plön|ah|||Ascheberger Straße 67|24306||154|1hn|o
+Hotel Altes Fährhaus|h|||Eutiner Straße 4|24306||18e|1qo|o
+Hotel Plöner See Tulip Inn|h||||||17f|1wx|o
+Lake House Plön|h|||Fegetasche 1|24306||16k|1xl|o
+Landhaus Hohe Buchen|mh|||Lütjenburger Straße 34|24306||1aa|1s4|o
+Villa Thomsen|mh|||Seestraße 25|24306||17i|1ky|o
+Ferienhaus Petrea|ap|||Am Döhl 2|||1ex|1kc|mo
+Kruppa Immobilien GmbH|ap|||Strohberg 3|24306||18f|1p9|mo

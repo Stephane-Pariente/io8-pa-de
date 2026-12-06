@@ -1,0 +1,5 @@
+@de_ruhen|52.3|10.7|de|Rühen
+Am Rosenplatz|h|||Vorsfelder Straße 9|38471||1dp|1cw|o
+Anno Brechtorf|mh|||Nordstraße 1|38471||1du|1cm|o
+Hotel Rühen|h|||Am Ehrenmal 5|38471||1f5|1fc|o
+Zimmervermietung Pani Maria|h|||Giebelstraße 4|38471||1fp|1fr|o

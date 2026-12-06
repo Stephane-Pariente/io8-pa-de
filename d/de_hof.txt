@@ -1,0 +1,24 @@
+@de_hof|50.1|11.7|de|Hof
+Akropolis|h|||Sedanstraße 1 1/2|95028||1m2|1q7|o
+Brauereigasthof Falter|h|||Hirschberger Straße 6|95030||1tq|1i6|o
+Burghof|h|||Bahnhofstraße 53|95028||1ma|1p7|o
+Dormero Hotel Hof|h||||||1od|1ni|o
+Hotel Am Kuhbogen|h|||Marienstraße 88|95028||1n6|1ms|o
+Hotel Central|h|4||Kulmbacher Straße 4|95030||1p9|1ku|o
+Hotel Munzert|h|||Eppenreuther Straße 100|95032||1hi|1kq|o
+Hotel Qualitiy Inn / Hof|h||||||1q3|1ic|o
+Hotel Strauss Gästehaus|h|||Pfarr 8 1/2|95028||1ng|1o7|o
+Landgasthof Grüne Linde|h|||Alte Helmbrechtser Straße 30|95030||1lu|15w|o
+Landhotel Gut Haidt|h||||||1ue|1wu|o
+Maxplatz|h|||Maxplatz 7|95028||1pt|1p3|o
+Nevena|h|||Jaspisstein 19|95028||1o0|1qd|o
+Pension Zuber|mh||||||1j8|1rq|o
+Pilgerherberge Diakonie Hof|mh|||Klostertor 2|95028||1pe|1nj|o
+Posthorn|h|||Sedanstraße 8|95028||1m6|1qe|o
+Seehaus|h||||||1fb|1nl|o
+Strauss|h|||Bismarckstraße 31|95028||1ni|1nx|o
+Sächsischer Hof|h||||||1o6|1ny|o
+Chalet (nom non renseigné)|ch||||||1lg|1y4|mo
+Chalet (nom non renseigné)|ch||||||1xk|1lv|mo
+Ferienwohnung Leimitz|ap||||||1q9|1xy|mo
+HOFzimmer.de (Gästehaus+Ferienwohnungen)|ap|||Friedrichstraße 1|95028||1nh|1nq|mo

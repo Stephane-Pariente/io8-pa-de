@@ -1,0 +1,31 @@
+@de_badgriesbachirottal|48.3|13.0|de|Bad Griesbach i.Rottal
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+ActiVital Hotel|h|||Prof.-Baumgartner-Straße 1|94086||136|1ip|o
+Alte Mühle|mh||||||1ad|1vn|o
+Altstadthotel Griesbach|h|||Sparkassenstraße 6|94086||163|1hy|o
+Appartementhaus Rottalblick|h|||Thermalbadstraße 16|94086||zh|1fy|o
+Appartementhotel Griesbacher Hof|h|||Thermalbadstraße 24-26|94086||z0|1g3|o
+Berglehner Pension|mh|||Leithen 21|94086||158|1ge|o
+Das Aunhamer Suite & Spa|h|||Aunhamer Weg 48|94086||13h|1hm|o
+Drei Quellen Therme|h|||Thermalbadstraße 5|94086||zw|1g8|o
+Hartls Parkhotel Bad Griesbach|h|||Am Kurwald 10|94086|||||1
+Haus Rupert|h|||Thermalbadstraße 12|94086||zj|1fz|o
+Haus Sonnleiten|h|||Thermalbadstraße 12|94086||zl|1fy|o
+Hotel "Das Ludwig"|h|5||Am Kurwald 2|94086||107|1ga|o
+Hotel Birkenhof Therme|h|4||Thermalbadstraße 15-17|94086||zf|1g7|o
+Hotel Fürstenhof|h|||Thermalbadstraße 28|94086||yy|1g8|o
+Hotel Konradshof|h|||Thermalbadstraße 30|94086||z4|1ge|o
+Hotel garni|h||||||z3|1ge|o
+Hotelklinik St. Wolfgang|h|||Ludwigpromenade 6|94086||zh|1eu|o
+Jagdhof|h|||Thermalbadstraße 10|94086||zo|1fx|o
+Maximilian|h|5|||||109|1fc|o
+Parkhotel|h|||Am Kurwald 10|94086||zc|1gn|o
+Pension Sankt Georg|h||||||10v|1ft|o
+Summerhof|h||||||zx|1fy|o
+Victoria|h||||||17c|1hs|o
+Waldpension Jägerstüberl|h|||Steinkart 1|94086||15o|1m2|o
+Wohnheim|h|||Passauer Straße 39a|94086||17e|1hv|o
+Ferienhof Wimmer|ch||||||17d|1r6|mo
+Ferienwohnung am Kurwald|ap|||Bürgermeister-Lindinger-Str. 14|94086||||m|1
+Klosterhof St. Salvator|ap|||Klosterberg 15|94086||1l5|1i6|mo
+Theresienhof|ch||||||14w|1jl|mo

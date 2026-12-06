@@ -1,0 +1,8 @@
+@de_langballig|54.6|9.5|de|Langballig
+Alte Landschule|h|||Grundhofer Straße 1|24977||1h2|12u|o
+Hotel Ostsee-Anker|h||||||1pk|17p|o
+Lebenswerkstatt an der Ostsee|mh||||||1l4|10x|o
+Station L / Bahnhof Langballig|h|||Raiffeisenstraße 1|24977||1is|125|o
+Ferienwohnung Meerblick Langballig|ap|||Neue Straße 9|24977||1p7|15s|mo
+Ferienwohnung Ostsee Fördeblick|ap|||Neue Straße 8|24977||1p6|15p|mo
+Ostseehof.com|ch|||Klüft 4|24977||1pm|14o|mo

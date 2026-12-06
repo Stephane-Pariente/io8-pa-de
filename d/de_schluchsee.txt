@@ -1,0 +1,44 @@
+@de_schluchsee|47.6|7.9|de|Schluchsee
+Aparthotel Sonnenburg|h|||Faulenfürster Straße 4|79859||1o2|25x|o
+Appartementhaus Regina|mh|||Sonnhalde 22|79859||1pa|25z|o
+Bartlehof|h|||Dorfstraße 16|79859||1an|2do|o
+Berggasthof Rössle|h|||Äule 8|79859||1rw|1iz|o
+Boutique Hotel Mühle|h|||Unterer Mühlenweg 13|79859||1pf|28i|o
+Ferienwohnung Seelust|mh|||Dresselbacher Straße 13|||1ov|263|o
+Gästehaus Rehwinkel|mh|||Obere Ringstraße 17|79859||1p2|284|o
+Gästehaus Seewald|mh|4||Finkenwiese 3|79859||1jm|24s|o
+Haus Sonneck|mh|||Sommerseite 10|79859||1ia|21o|o
+Hotel Hochschwarzwaldhof|h|||Dresselbacher Straße 9|79859||1ow|25t|o
+Hotel Jägerhof|h|||Dresselbacher Weg 6|79859||1ol|25i|o
+Hotel Schiff am Schluchsee|h|||Kirchplatz 7|79859||1og|251|o
+Hotel-Gasthof Hirschen|h||||||1vt|20e|o
+Hotel-Restaurant Mutzel|h|||Im Wiesengrund 3|79859||1os|26e|o
+Höhengasthof-Pension Rössle|mh|||Zum Bildstöckle 1|79859||1lg|2fi|o
+Jugendherberge Schluchsee-Seebrugg|ah|||Seebrugg 9|79859||1jt|2a1|o
+Jugendherberge Schluchsee-Wolfsgrund|ah|||Im Wolfsgrund 28|79859||1o4|22i|o
+Kurhotel Schluchsee|h|||Am Riesenbühl 3|79859||1pv|25t|o
+Parkhotel Flora|h|||Sonnhalde 22|79859||1p6|25q|o
+Pension Simone|mh|||Dresselbacher Straße 17|79859||1oy|269|o
+Pension Tannenheim|mh|||Faulenfürster Straße 7|79859||1o9|26i|o
+Pension im Wiesengrund|mh|||Im Wiesengrund 6|79859||1oq|265|o
+Schlegel|mh|||Am Sommerberg 6|79859||1tm|1qd|o
+Seehotel Hubertus|h|||Seebrugg 16|79859||1l1|289|o
+Sunside Aparthotel|mh|||Lindenstraße 7|79859||1oz|24c|o
+Vier Jahreszeiten am Schluchsee|h|4||Am Riesenbühl 4|79859||1q4|268|o
+Wochners Hotel Sternen|h|||Dresselbacher Straße 1|79859||1ou|251|o
+Herrenhaus|ch||4|Talstraße 1|79859||1i1|25r|mo
+4allrooms|ap|||Obere Ringstraße 9|79859||1p3|27p|mo
+Altes Zollhüsli|ap|3||Finkenwiese 5|79859||1jz|24n|mo
+Appartement touristique (nom non renseigné)|ap||||||1vg|1zz|mo
+Appartement touristique (nom non renseigné)|ap||||||1o7|26s|mo
+Chalet (nom non renseigné)|ch||||||1vk|20g|mo
+Ferienhaus Gampp|ap|||In der Hausmatt 12|79859||1kv|2fd|mo
+Ferienhaus Huus Läggerli|ch|||Im Trempich 6|79859||1oa|27b|mo
+Ferienheim Isele, Thomas Isele Schreinerei & Innenausbau|ch|||Neuäcker 1|79859||1ls|2fb|mo
+Ferienwohnung am Steinkreis|ap|||Seewaldstraße 6|79859||1jq|256|mo
+Gästehaus Schnell|ch|4||Untere Ringstraße 26|79859||1oy|285|mo
+Hôtel (nom non renseigné)|h||||||1sy|1sp|mo
+Hôtel (nom non renseigné)|h||||||1q8|264|mo
+Lindenhof|ch|||Dresselbach 9|79859||1ru|2e7|mo
+Schluchseehuus|ch|||Seewaldstraße 10|79859||1js|24y|mo
+Strittmattergut|ch|||Eisenbreche 15|79859||1iy|24b|mo

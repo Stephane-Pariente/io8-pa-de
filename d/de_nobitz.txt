@@ -1,0 +1,6 @@
+@de_nobitz|50.8|12.2|de|Nobitz
+Gutshof Dippelsdorf|mh||||||179|268|o
+Landhotel Kertscher-Hof|h|||Gleina 1a|04603||12n|1hm|o
+Pension Kohl|mh|||Kotteritzer Straße 14|04603||1cr|25y|o
+Pension Scheibe|mh|||Kotteritzer Straße 19|04603||1co|25y|o
+Ferienhof Eichler|ap|||Jückelberger Straße 4|04603||123|387|mo

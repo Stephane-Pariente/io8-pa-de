@@ -1,0 +1,11 @@
+@de_arnstorf|48.4|12.7|de|Arnstorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Charlys Bistro|pe|||Marktplatz 10|94424|||||1
+Gasthof Meier|mh|||6|94424||za|y9|o
+Gästehaus Arnstorf|pe|||Gartenweg|94424|||||1
+Schlossbräu Mariakirchen|pe|||Obere Hofmark 3|94424|||||1
+Schlossparkhotel Mariakirchen|h|||Obere Hofmark 3|94424||1cw|197||1
+Schlossparkhotel Mariakirchen|h|||Obere Hofmark 3|94424||1cw|197||1
+Thalhauser Hof|pe|||Thalhausen 3|94424|||||1
+Ferienhaus Rabenbrunn|ap|||Rabenbrunn 1|94424||||m|1
+Ferienhaus Rabenbrunn|ap|||Rabenbrunn 1|94424||||m|1

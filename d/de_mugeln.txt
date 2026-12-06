@@ -1,0 +1,4 @@
+@de_mugeln|51.1|12.9|de|Mügeln
+Pension Rycerski|mh|||Öhninger Straße 36|04769||vs|wl|o
+Stall Poppitz|ah|||Fasanenweg 1|04769||11r|tu|o
+Torhaus Poppitz|mh|||Amselweg 1|04769||11w|u8|o

@@ -1,0 +1,12 @@
+@de_schorndorf|48.6|9.3|de|Schorndorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Reich an der Rems|h|4|36|Stuttgarter Straße 77|73614||1ky|1m7|o
+Boutique Hotel Pfauen|h||7||||1la|1rc|o
+BTS-Hotel|h|||Winterbacher Straße 52|73614||1j6|1ik|o
+Goldenes Lamm|h|||Kirchgasse 1|73614||1le|1qx|o
+Hotel Gasthof zum Türlinger|h|||Schloßstraße 5|93489||49i|pkx|o
+Hotel Gruber|h|||Remsstraße 2|73614||1lg|1p8|o
+Hotel an der Stadtmauer|h|||An der Mauer 1|73614||1l7|1qe|o
+Ferienhaus Hornauer|ap|||Eckenbergweg 1|93489||||m|1
+LOFT apartments|ap|||Gerberstraße 1|73614||1kw|1o7|mo
+Wastlhof|ap|||Am Lerchenfeld 7|93489||||m|1

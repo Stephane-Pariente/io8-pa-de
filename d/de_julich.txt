@@ -1,0 +1,14 @@
+@de_julich|50.7|6.2|de|Jülich
+Alte Post|h|||Baierstraße 4a|52428||1pw|185|o
+Burg Obbendorf|h||||||1il|1w3|o
+Gut Alte Burg|h|||Van-Gils-Straße 6|52428||1h9|1gg|o
+Gästehaus Science College|mh||||||1ux|uf|o
+Haus Gabriella|mh|||Dr.-Weyer-Straße 11|52428||1po|1a9|o
+Hotel Kronenhof|h||||||1qr|1jb|o
+Hotel Royal|h|||Dürener Straße 37a-c|52428||1nb|1ct|o
+Hotel am Hexenturm|h|||Große Rurstraße 94|52428||1pb|17e|o
+JUFA Energiewelt Indeland (Jugendgästehaus)|ah|||Rurauenstraße 13|52428||1qb|13t|o
+Stadthotel|h|||Baierstraße 1|52428||1pt|183|o
+Wohnlust Boarding Rooms|mh|||Lorsbecker Straße 11|52428||1o4|17z|o
+Zur Schlossmauer|mo|||Alte Dorfstraße 38|52428||1wl|12x|o
+Maison d'hôtes (nom non renseigné)|mh|||Franz-von-Sales-Straße 3|52428||1va|tu|mo

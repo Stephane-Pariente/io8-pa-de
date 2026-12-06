@@ -1,0 +1,4 @@
+@de_egingamsee|48.5|13.1|de|Eging am See
+Gasthaus Kirchner|mh||3|16|94535||1h6|vx|o
+Café und Pension Waldblick|mh|||Forellenweg 4|94535||1r5|1cu|o
+Haus am Kurbad|ap|||Mühlbergstraße 12a|94535||1on|1cf|mo

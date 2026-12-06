@@ -1,0 +1,11 @@
+@de_badessen|52.1|8.2|de|Bad Essen
+Gästehaus Hunte|ah||||||1g1|1p9|o
+Haus Wiehengebirge|ah|||Stiegestraße 47|49152||1fv|1p3|o
+Historisches Landhotel Garni Buchenhof|h|||Bergstraße 20-26|49152||1ou|11s|o
+Hotel Bueraner Hof|h||||||156|1kp|o
+Hotel Restaurant Haus Deutsch Krone|h|||Ludwigsweg 10|49152||1oe|11z|o
+Höger's Hotel & Restaurant GmbH|h|||Kirchplatz 25|49152||1p6|12y|o
+alte apotheke|h|||Nikolaistraße 28|49152||1p4|12c|o
+Alte Försterei|ch|||Westerdamm 51|49152||1ux|184|mo
+Jugendbegegnungsstätte Wiehenhorst|ch||||||1km|17f|mo
+Landhausvilla Schloss Ippenburg|ch|||Westerdamm 55|49152||1v5|17t|mo

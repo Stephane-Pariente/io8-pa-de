@@ -1,0 +1,18 @@
+@de_boblingen|48.5|8.8|de|Böblingen
+Elaya|h|4|116|Otto-Lilienthal-Straße 18|71034||1fm|1g1|o
+Centro Hotel|h|3|74|Wolf-Hirth-Straße 8/1|71034||1fb|1gv|o
+Zum Reussenstein|h||45|Kalkofenstraße 19|71032||1er|1ox|o
+A Lotus Hotel|h|||Poststraße 50|71032||1fb|1nj|o
+B&B Hotels|h||||||1gf|1kt|o
+Böhler|h|4||Postplatz 17|71032||1fl|1np|o
+City Hotel|h|3||Marktstraße 44|71032||1fa|1n8|o
+Hotel Am Schloßberg|h|||Steile Gasse 8|71032||1fm|1n1|o
+Hotel Decker|mh|||Marktstraße 40|71032||1fb|1n4|o
+Hotel Garni Böckle-Dannwolf|h|||Reußensteinstraße 6|71032||1el|1p1|o
+Hotel Rieth|h|||Tübinger Straße 157|71032||1b4|1mp|o
+List|h||||||1g8|1n5|o
+Panzer Hotel|h|||2905|71032||1ev|1w9|o
+Schlossberg|mh||||||1fc|1n2|o
+V Business Appartements Hotel|h|||Stuttgarter Straße 69|71032||1he|1pn|o
+V8 Hotel|h|4||Charles-Lindbergh-Straße 1|71034||1gu|1kw|o
+Hôtel (nom non renseigné)|h|||Stuttgarter Straße 69|||1he|1pn|mo

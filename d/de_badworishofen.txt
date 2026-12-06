@@ -1,0 +1,48 @@
+@de_badworishofen|47.8|10.4|de|Bad Wörishofen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Edelweiß|h|4|49|Bürgermeister-Singer-Straße 11-13|86825||1ky|1jx|o
+Kurhotel Garni Dornröschen|h||14|Bürgermeister-Singer-Straße 9|86825||1kw|1js|o
+Alpenhof|h|||Gammenrieder Straße 6|86825||1ji|1hl|o
+Alpenrose|h||||||1lx|1hs|o
+Cebulj|h||||||1kz|1h9|o
+Das Marienbad|h||||||1mc|1gg|o
+Der Sonnenhof|h|||Hermann-Aust-Straße 11|86825||1k2|1fa|o
+Eichwaldhof|mh||||||1n7|1ff|o
+Förch|h|||Irsinger Straße 11|86825||1lt|1jc|o
+Germania|h||||||1kv|1h5|o
+Golf & Spa Hotel Tanneck|h|4|||||1j4|1ek|o
+Haus Allgäu|h|||Altvaterstraße 19|86825||1lr|1ng|o
+Haus Bartholomäus|h|||Buchenweg 7|86825||1n2|1hb|o
+Haus Hubertus|h||||||1lw|1gs|o
+Hotel Amadeus|h|3||Hermann-Aust-Straße 10|86825||1kd|1gi|o
+Hotel Brandl|h|||Hildegardstraße 3|86825||1k9|1gs|o
+Hotel Garni La Maison|h|||Hartenthaler Straße 25|86825||1j8|1em|o
+Justina|h||||||1n3|1h6|o
+Kneipp-Kurhotel Roswitha|h||||||1kz|1hb|o
+Kneipp-Kurhotel STEINLE|x|3||Gärtnerweg 17|86825||1m4|1hi||1
+KurOase im Kloster|h||||||1kh|1hv|o
+KurOase im Kloster GmbH|h|||Klosterhof 1|86825|||||1
+Kurhotel Alexa|h||||||1k7|1g3|o
+Kurhotel Eichinger|h|||Hartenthaler Straße 22|86825||1ji|1ep|o
+Kurhotel Fontenay|h|5|||||1m3|1h3|o
+Kurhotel Kaiser|h|3||Peter-Dörfler-Straße 13|86825||1kb|1kd|o
+Kurhotel Roswitha|h|3||Denkmalplatz 1|86825|||||1
+Kurhotel Weber|h||||||1ms|1hm|o
+Kurhotel Wiedenmann|h|3||Am Wörthbach 4 Kurhotel Wiedenmann|86825||1m5|1hs||1
+Kurhotel-Schick|h||||||1kj|1ja|o
+Kurzpension Andrea|mh|||Bürgermeister-Singer-Straße 1|86825||1kt|1jf|o
+Landhotel Hartenthal|h||||||1eb|18b|o
+Marienhof|h||||||1ky|1h2|o
+PTI Hotel Eichwald|h|||Eichwaldstraße 20|86825||1mg|1gw|o
+Parkhotel Residence|h|4|||||1l3|1ip|o
+Sonnengarten Hotel & Restaurant|h||||||1lt|1gq|o
+Vitalhotel Sonneck|h|||Tannenbaum 1|86825||1lx|1cw|o
+Wellness-Ferienhof Lang|mh|||Kirchdorfer Straße 7 a|86825||1mg|1it|o
+das MAX Appartementhaus|h|||Max-Planck-Straße 10|86825||1q3|1ih|o
+die Villa|h||||||1jw|1hb|o
+Lieblingsplatz Apartments|ap||5||||1ke|1gx|mo
+Ferienwohnung Andreas|ap|||Oststraße 20|86825||1l7|1kp|mo
+Ferienwohnungen Rosenhag|ap||||||1lt|1hd|mo
+Gästehaus Bergsicht|ap||||||1jd|1jw|mo
+Hôtel (nom non renseigné)|h||||||1lx|1hy|mo
+Kur-Eck|ap||||||1l9|1i1|mo

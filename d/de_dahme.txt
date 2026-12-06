@@ -1,0 +1,36 @@
+@de_dahme|54.1|10.9|de|Dahme
+Hotel Meeresrauschen|h||||||ya|1fv|o
+Hotel Miramar|h|||Haakestraße 7|23747||wm|1g1|o
+Hotel Thode|h||||||x1|1gh|o
+Jugendherberge Dahme|ah|||Dahmeshöved 1|23747||tu|1gv|o
+Strandhotel|ap|||Seestraße 47|23747||xg|1gd|o
+Strandperle|h||||||x3|1gj|o
+Unter den Linden|mh|||Kellenhusener Weg 7|23747||w3|1fa|o
+Villa Wolkenlos|mh|||Kellenhusener Weg 3|23747||w6|1f9|o
+Haus Vivien|ch||4||||y7|1ff|mo
+Meerestraum|ap||3|Strandwiese 16|23747||z0|1f8|mo
+Appartement touristique (nom non renseigné)|ap||||||yw|1fa|mo
+Billiau Ferienwohnungen|ap|||Seestraße 48|23747||xa|1g8|mo
+Bungalow Merla - Kemnitz|ch|||Haakestraße 15a|23747||wh|1fn|mo
+Böttgerei|ch|||Strandstraße 5|23747||xw|1ft|mo
+Chalet (nom non renseigné)|ch||||||ya|1dw|mo
+Chalet (nom non renseigné)|ch|||Freiberger Platz 28|23747||13h|1dq|mo
+Deichkoje|ch|||Reinhold-Reshöft-Damm 40K|23747||12m|1e3|mo
+FeWo Merle (1), Beeke (2), Dortje (3), Enna (4) - Kemnitz|ap|||Memelstraße 12|23747||wz|1fy|mo
+Ferienhaus Müller|ch|||Haakestraße 1f|23747||wo|1gb|mo
+Gästehaus zur Seemöwe|ch|||Am Wittenwiewerbarg 4|23747||y4|1fa|mo
+Haus Haeger|ap|||Haakestraße 5|23747||wm|1g4|mo
+Haus La Paloma, Ferienwohnungen|ap||||||wk|1f7|mo
+Haus Marina - Kemnitz|ch|||Haakestraße 15a|23747||wj|1fm|mo
+Haus Marle - Kemnitz|ch|||Haakestraße 17|23747||wi|1fk|mo
+Haus Nordwest|ap|||Am Deich 25|23747||yo|1fq|mo
+Meeresbrise|ch|||Reinhold-Reshöft-Damm 40M|23747||12l|1dz|mo
+Nordlicht|ch|||Reinhold-Reshöft-Damm 40J|23747||12m|1e6|mo
+Ostseeurlaub Ferienhof Becker|ap|||Achter't Holt 6|23747||wl|162|mo
+Piratennest|ch|||Reinhold-Reshöft-Damm 40S|23747||12k|1e1|mo
+Sonne & Meer|ch||||||v9|1gp|mo
+Strandhus|ch|||Reinhold-Reshöft-Damm 40L|23747||12l|1e1|mo
+Surf Shack 1|ch|||Reinhold-Reshöft-Damm 40x|23747||12p|1eb|mo
+Surf Shack 2|ch|||Reinhold-Reshöft-Damm 40Y|23747||12o|1eb|mo
+Surf Shack 3|ch|||Reinhold-Reshöft-Damm 40Z|||12o|1eb|mo
+Villa Aurora - Kemnitz|ch|||Memelstraße 12|23747||wx|1fz|mo

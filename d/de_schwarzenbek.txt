@@ -1,0 +1,5 @@
+@de_schwarzenbek|53.4|10.3|de|Schwarzenbek
+Hotel Garni|h||||||sa|1f3|o
+Schröders Hotel|h||||||sn|1du|o
+Hôtel (nom non renseigné)|h||10||||13c|1cr|mo
+my-bed.eu|ap||||||sm|1fx|mo

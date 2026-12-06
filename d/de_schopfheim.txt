@@ -1,0 +1,16 @@
+@de_schopfheim|47.5|7.7|de|Schopfheim
+Hotel-Restaurant Löwen|h||21|Gündenhausen 16|79650||153|se|o
+Andi´s Steakhüsli|h||||||18q|11f|o
+City Hotel Schopfheim|h|||Friedrichstraße 3|79650||15v|yn|o
+Ev. Freizeithaus Gersbach|ah|||Panoramaweg 1|79650||1k7|1tk|o
+HIL - Hotel im Lus|h|||Hohe-Flum-Straße 55|79650||13x|uj|o
+Hohe Flum|h||||||z9|uz|o
+Korki's Motel|mo|||Lusring 7|79650||13j|vc|o
+Landhotel Mühle zu Gersbach|h|||Zum Bühl 4|79650||1if|1ry|o
+Naturfreundehaus Gersbacher Hörnle|ah|||Zum Hörnle 4|79650||1lp|1o3|o
+Appartement Müller|ap|||Langackerstraße 17a|79650||180|sm|mo
+Ferienwohnung Barth|ap|||Schulstraße 17|79650||18e|11t|mo
+Ferienwohnung Brutschin|ap|||Dorfstraße 18|79650||1e3|u2|mo
+Ferienwohnung Eidmann|ap|||Stabhalter-Flury-Straße 59|79650||187|12r|mo
+Ferienwohnung am Kanal|ap|||Walter-Faller-Weg 10|79650||15g|sh|mo
+Gersbach 1922|ch|||Rauschbachstraße 60|79650||1k5|1vw|mo

@@ -1,0 +1,4 @@
+@de_elgersburg|50.5|10.7|de|Elgersburg
+Hotel Am Wald|h|||Schmücker Straße 20|98716||1k9|14d|o
+Waldgasthaus Mönchhof|mh|||Mönchhof 1|98716||1d7|111|o
+Gästehaus Möller|ap|||Jägerstraße 18|98716||1kn|15l|mo

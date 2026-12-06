@@ -1,0 +1,15 @@
+@de_brauneberg|49.7|6.8|de|Brauneberg
+Brauneberger Hof|h|4|16|Moselweinstraße 136|54472||1m1|1ft|o
+Weingut Kurt & Heide Kranz|mh||5|Moselweinstraße 176|54472||1mc|1gy|o
+Gästezimmer Weingut Harald Konrad Fehres|mh||4||||1mc|1gg|o
+Weingut Tiliahof|mh||2||||1j9|1az|o
+Gutshotel Gehlen-Cornelius|h||||||1ja|1bq|o
+Hotel Lindenhof|h|||Lindenstraße 5|54472||1k6|1bl|o
+Pension Moselblick|mh|||Lindenstraße 6|54472||1k2|1b9|o
+Weingut Bastian|mh|||Weingartenstraße 35|||1jd|1bb|o
+Weingut Fehres|mh|||Nussbaumallee 9|54472||1mc|1gf|o
+Winzerstübchen|mh|||Moselweinstraße 68|54472||1lb|1du|o
+Zur Grafschaft|h|||Moselweinstraße 130|54472||1m2|1fp|o
+Weingut Christian Steinmetz "Juffer Flair"|ap|||Moselweinstraße 137|54472||1m6|1fw|mo
+Weingut Erz|ap||||||1j7|1aq|mo
+Weingut Kilburg|ap|||Moselweinstraße 13|54472||1jv|1bg|mo

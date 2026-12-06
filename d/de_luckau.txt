@@ -1,0 +1,8 @@
+@de_luckau|51.6|13.5|de|Luckau
+Landpension Freiimfelde|mh|||Freiimfelde 18|15926||273|28p|o
+Parkhotel|mo||||||1y9|1vb|o
+Pension Kolkwitz|mh||||||1p0|1ja|o
+Pension Spreewälder Gurkenwasser|mh|||Rietweg 16|15926||1zc|1ra|o
+Ferienwohnung "An der alten Mühle"|ap|||Crinitzer Straße 23|15926||17a|2cv|mo
+Ferienwohnung "Windmühlenberg"|ap|||Crinitzer Straße 25|15926||176|2cu|mo
+Private Zimmervermietung Hans-Peter Wolf|ap|||Lange Straße 54|15926||1xz|1nz|mo

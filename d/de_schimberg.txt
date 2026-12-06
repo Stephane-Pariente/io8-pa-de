@@ -1,0 +1,6 @@
+@de_schimberg|51.1|10.0|de|Schimberg
+Freie Jugendherberge Schloss Martinfeld|ah|||Bernteröder Straße 10|37308||1fz|1dz|o
+Gasthaus Diederich|h|||Provinzialstraße 68|37308||17f|19v|o
+Landhaus am Westerwald|h|||Ershäuser Straße|37308||1fe|1e3|o
+Zur Krone|mh|||Hauptstraße 20|37308||1g5|1eq|o
+Chalet (nom non renseigné)|ch||||||1fh|1eg|mo

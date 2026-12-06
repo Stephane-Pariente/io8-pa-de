@@ -1,0 +1,8 @@
+@de_raesfeld|51.6|6.7|de|Raesfeld
+Hotel am Tiergarten|h||10|Freiheit 28|46348||19f|zn|o
+Hotel am Schloss Raesfeld|h||5|Freiheit 21|46348||19l|zr|o
+Freiheiter Hof|h|||Freiheit 6|46348||19t|zt|o
+Hotel am Sterndeuterturm|h|||Freiheit 22a|46348||19i|zr|o
+Lieb&Wert|h|||Weseler Straße 71|46348||1ab|10f|o
+Reiterhof Erler Heide|h|||Alter Postweg 8|46348||150|1hp|o
+Raesfelder Rad-Haus|ap||1|Brinkstraße 32|46348||1bl|zx|mo

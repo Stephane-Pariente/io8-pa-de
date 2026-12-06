@@ -1,0 +1,6 @@
+@de_lambrechtshagen|53.9|11.9|de|Lambrechtshagen
+Ziegenkrug|h||62|Rostocker Straße 22|18069||1mc|vo|o
+Atrium Hotel Krüger|h|||Ostsee-Park-Straße 2|18069||1lh|12d|o
+Carls Scheune|mh|||Wilsener Straße 1|18198||1cv|119|o
+Feierscheune|mh|||Alt Sievershagen 16|18069||1nm|11f|o
+Zum Pappelhof|mo|||Allershäger Straße 15|||1j0|v7|o

@@ -1,0 +1,10 @@
+@de_rosrath|50.7|7.0|de|Rösrath
+Elmar|mh|||Hack 10|51503||1j5|1b7|o
+Forsbacher Mühle|h||||||1pq|1av|o
+Geno Hotel|h|||Raiffeisenstraße 10-16|51503||1pb|1aw|o
+Hotel Landgasthof "Zum Häuschen"|mh|||Schönrather Straße 141|51503||1h8|1ma|o
+Hotel Neo|h||||||1kv|14v|o
+Lehmbacher Hof|h||||||1sw|1hn|o
+Zimmer for You|mo|||Hans-Böckler-Straße 44|51503||1fc|1f4|o
+FeWo E. Berk|ap||||||1jc|1ad|mo
+Ferienwohnung Maas|ap|||Tannenweg 2a|51503||1jj|18j|mo

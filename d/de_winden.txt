@@ -1,0 +1,6 @@
+@de_winden|48.9|7.7|de|Winden
+Weingut Bitzel|mh||1|Hauptstraße 66|76872||1j3|37q|o
+Ferienhaus Haierwiese|ap|||Hauptstraße 34|56379||b35|10g|mo
+Vino Bianco|ap||||||1j2|37e|mo
+Vino Rossato|ap||||||1j2|37e|mo
+Vino Rosso|ap||||||1j2|37d|mo

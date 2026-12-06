@@ -1,0 +1,22 @@
+@de_amtcreuzburg|50.9|10.1|de|Amt Creuzburg
+Hotel “Graues Schloss”|h||8|Schlossallee 4|99831||1dg|1sc|o
+Gutshof|mh|||Uferstraße 3a|99831||1bz|1bw|o
+Gästezimmer Herold|mh|||Obere Lohfeldstraße 3a|99831||1dm|1v8|o
+Haus Kühmstädt|mh|||Michael-Praetorius-Platz|99831||16k|15a|o
+Heinemann|mh|||Bahnhofstraße 35|99831||163|13j|o
+Hotelrestaurant Alte Posthalterei|h|||Plan 1|99831||169|155|o
+Marx|mh|||Flurscheide 19|99831||1id|1d0|o
+PaddlerTreff|mh|||Auf dem Sand 1|99831||1dy|1ri|o
+Pension Rosengarth|mh|||Carl-Grübel-Straße 21|99831||1hi|1cj|o
+Probstei Zella|h|||Probsteizella 1|99831||1le|1ii|o
+Sandgut Mihla - Gasthof und Hotel|h|||Auf dem Sand 3|99831||1e3|1s7|o
+Stiftsgut Wilhelmsglücksbrunn|mh|||Wilhelmsglücksbrunn 1|99831||130|101|o
+Zimmervermietung Böttger|mh|||Plan 8|99831||168|15b|o
+Chalet (nom non renseigné)|ch||||||1lc|1ii|mo
+Ferienwohnung Bätzel|ap|||Ziegeleistraße 4|99831||1ce|1tg|mo
+Ferienwohnung Engel|ap|||Neustadtstraße 6|99831||1df|1td|mo
+Ferienwohnung Krause|ap|||Honiggraben 9|99831||1da|1tr|mo
+Ferienwohnung Nr. 18|ap|||Maßholder Weg 18|99831||1ch|1vt|mo
+Ferienwohnung maier|ap||||||1ia|1cq|mo
+Haus Hubertus|ap|||Neue Straße 1|99831||1gf|1l8|mo
+Motel (nom non renseigné)|mo||||||1i8|1cd|mo

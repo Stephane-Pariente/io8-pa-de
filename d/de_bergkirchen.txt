@@ -1,0 +1,4 @@
+@de_bergkirchen|48.1|11.2|de|Bergkirchen
+Amaro Budget plus|h|||Gadastraße 2|85232||12d|16c|o
+Feldl|h||||||17o|1hw|o
+Hotel Groß|h|||Mühlstraße 2|85232||16x|19l|o

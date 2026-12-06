@@ -1,0 +1,4 @@
+@de_windischleuba|50.9|12.3|de|Windischleuba
+DJH Jugendherberge Windischleuba|ah|2||Pestalozziplatz 1|04603||wa|1bx|o
+Landpension Bocka|mh|||Schmiedegasse 1|04603||tv|1q2|o
+Appartement touristique (nom non renseigné)|ap|||An der Mühle 10|04603||wu|1ce|mo

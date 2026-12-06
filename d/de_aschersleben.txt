@@ -1,0 +1,9 @@
+@de_aschersleben|51.6|11.3|de|Aschersleben
+Akademie Villa Westerberge|h||||||13r|1gu|o
+City Hotel|h|3||Bahnhofstraße 32|06449||16q|1ao|o
+Hotel Ascania|h|||Jüdendorf 1|06449||16w|16k|o
+Hotel Stadt Aschersleben|h|||Herrenbreite 17|06449||17z|18u|o
+Motel Monteur|mh|||Tuchmacherweg 1|06449||15a|19l|o
+Park Residenz|h|||Unterstraße 33-41|06449||182|1ah|o
+Seminarhotel "Lindenhof by NOVO-TECH"|h|||Schulplatz|06449||14v|1rk|o
+Weisse Taube|h|||Johannisplatz 6-7|06449||185|18u|o

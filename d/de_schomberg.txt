@@ -1,0 +1,13 @@
+@de_schomberg|48.6|8.5|de|Schömberg
+Appart-Hotel|h|||Ringstraße 58|75328||1l1|121|o
+Ehrich|h|||Schömberger Straße 26|75328||1jb|11i|o
+FeWo Haus Mitschele|mh||||||1eg|1b2|o
+Gasthof Grüner Baum|mh|||Höfener Straße 31|75328||1jd|107|o
+Gästehaus Bub|mh|||Höfener Straße 19|75328||1jk|10l|o
+Haus am Kurpark|h|||Parkstraße 13|75328||1fi|14n|o
+Hirsch|mh|||Forststraße 4|75328||1jz|11f|o
+Jägerhof|h|3||1|75328||1l6|1f4|o
+Pension Sommer|h|||Kiefernstraße 2-4|75328||1kq|115|o
+Schwarzwald-Sonnenhof|h|4||Salmbacher Straße 35|75328||1km|11x|o
+Ferienwohnung Danneberg|ap||2|Schillerstraße 54|75328||1ey|13o|mo
+Café Pension Waldblick|ch|||Zum Felsenmeer 3|75328||1j4|zw|mo

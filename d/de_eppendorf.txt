@@ -1,0 +1,4 @@
+@de_eppendorf|50.6|13.1|de|Eppendorf
+Erzgebirgshotel Freiberger Höhe|h|||Borstendorfer Straße 62|09575||1h7|zs|o
+Märchenpension "Rotkäppchen und der Wolf"|mh|4||Mittelsaidaer Straße 2|09575||1f3|1b3|o
+Pension Karasek|mh|||Freiberger Straße 128a|09575||1lg|15z|o

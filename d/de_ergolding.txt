@@ -1,0 +1,8 @@
+@de_ergolding|48.4|12.0|de|Ergolding
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Bettstadl|h|||Industriestraße 11a|||199|198|o
+Hotel Rosenhof|h|||Festplatzstr. 3|84030|||||1
+Meridian|h|||Landshuter Straße 69|||196|19b|o
+Pension Geiger|mh|||Industriestraße 15a|||18z|18m|o
+Pension Jagerwirt|pe|||Käufelkofen 11|84030||1kn|y0||1
+easy sleep Hotel|h|||Festplatzstraße 13|84030||18x|1a3|o

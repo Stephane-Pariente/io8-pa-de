@@ -1,0 +1,11 @@
+@de_wiltingen|49.5|6.4|de|Wiltingen
+Gästehaus Resch|mh||2||||18d|1gg|o
+Rosi´s Weinstube|mh||||||192|1gi|o
+Weingut Schmitz-Simon|mh||||||19e|1ho|o
+Ferienwohnung Burgzauber|ap||||||18c|1h0|mo
+Ferienwohnung Haus Rosenberg|ap|||Rosenbergstraße 147a|54459||18o|1hj|mo
+Ferienwohnung Haus Sonnenschein|ap|||Auf Probert 38|54459||170|1is|mo
+Ferienwohnung Johanneshof|ap|||Am Gongler 18|54459||18n|1i3|mo
+Ferienwohnung Sonnenhang|ap||||||16w|1hc|mo
+Ferienwohnung im Kelterhaus|ap|||Klosterbergstraße 108|54459||18w|1h2|mo
+Ferienwohnungen Borens|ap||||||175|1hd|mo

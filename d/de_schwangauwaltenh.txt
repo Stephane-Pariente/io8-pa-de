@@ -1,0 +1,4 @@
+@de_schwangauwaltenh|0|0|de|Schwangau-Waltenh.
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Appartement Julia|x||1|Ulrichstr. 3|87645||||m|1
+Ferienwohnung Ulrice|x||1|Martinstr. 5|87645||||m|1

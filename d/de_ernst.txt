@@ -1,0 +1,24 @@
+@de_ernst|50.0|7.1|de|Ernst
+Hotel Pollmanns|h||88||||149|z8|o
+Filla Andre Landgut-Hotel|h|3|20||||13e|w8|o
+Altes Pfarrhaus Landhotel-Restaurant|h||12|Moselstraße 61|56814||149|zu|o
+Haus Schwarzenberg|h||7|Moselstraße 24|56814||13u|xc|o
+Dax' Vinotel|mh|||Moselstraße 29|56814||13x|xp|o
+Ferienweingut Schausten-Gansen|mh|||Bergstraße 8|56814||13l|y0|o
+Ferienweingut Ulrich Göbel|mh|||Am Kehr 43|56814||13j|xy|o
+Hotel "Zur Winzergenossenschaft"|h|||Moselstraße 59|56814||14b|zp|o
+Moseltel|h|||Moselstraße 19-20|56814||13p|x7|o
+Weinbergs-Loge|mh|||Weingartenstraße 2|56814||13l|ww|o
+Appartement touristique (nom non renseigné)|ap|||Zehnthausstraße 12|56814||143|zt|mo
+Appartments Andre;Weingut Andre|ap|||Zehnthausstraße 6|56814||146|zu|mo
+Ferienhaus Niessner|ch|||Fährstraße 2|56814||13t|xn|mo
+Ferienweingut Kochems|ap|4||Brückenstraße 1|56814||13o|y6|mo
+Ferienweingut Zenz|ap|||Moselstraße 44|56814||149|yj|mo
+Gästehaus Bleser|ap|||Bergstraße 1|56814||13m|y5|mo
+Gästehaus Zwischen den Dörfern|ap|||Mittelstraße 12|56814||13r|yi|mo
+Weingut Göbel-Schausten|ap|||Moselstraße 36|56814||144|y1|mo
+Weingut Hommes|ap||||||146|ye|mo
+Weingut Leo Klaus|ap|||Moselstraße 60|56814||14a|zr|mo
+Weingut Reitz|ap|||Weingartenstraße 81|56814||141|zx|mo
+Weingut Thielmann & Schinnen|ap|||Weingartenstraße 75|56814||143|zl|mo
+Winneburger Hof|ap|||Raiffeisenstraße 1|56814||149|zi|mo

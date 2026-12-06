@@ -1,0 +1,4 @@
+@de_vogt|47.6|9.6|de|Vogt
+Gasthaus Rose|mh||||||1cp|1ao|o
+Gasthof Paradies|h|3||Ravensburger Straße 8|88267||1cq|19u|o
+Vogter Adler|h|||Ravensburger Straße 2|88267||1cq|1a3|o

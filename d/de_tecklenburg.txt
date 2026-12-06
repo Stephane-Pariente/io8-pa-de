@@ -1,0 +1,20 @@
+@de_tecklenburg|52.1|7.6|de|Tecklenburg
+Drei Kronen|h|||Landrat-Schultz-Straße 15|49545||x9|1n7|o
+Hotel Bismarckhöhe|h|||Am Weingarten 43|49545||xd|1k0|o
+Hotel Pension Budke|h|||Lengericher Straße 10|49545||wo|1p8|o
+Jagdschloss Habichtswald|h|||Am Habichtswald 12|49545||146|275|o
+Jugendbildungsstätte Tecklenburg|ah||||||wx|1pk|o
+Jugendherberge Tecklenburg|ah|||Am Herrengarten 5|49545||x1|1lv|o
+Landhaus Sundern|h|||Handal 53|49545||z0|1lw|o
+Pension und Ferienwohnung Bauernhof Bücker|mh|||Holthausen 30|49545||yk|1hl|o
+Ringhotel Teutoburger Wald|h|4||Im Bocketal 2|49545||zx|16s|o
+Schwermann|h||||||vr|26w|o
+Tecklenburger Land|mo|||Grafenstraße 19|49545||10i|24u|o
+Wasser-Werk|mh|||Wallen-Lienen 25a|49545||tn|18i|o
+Appartmentanlage Tecklenburger Altstadt|ap|||Altstadtparkplatz 7|49545||xb|1nj|mo
+Appartments Tecklenburger Augenblicke|ap|||Am Steinkamp 48|49545||yl|1nd|mo
+Ferienhof Grothmann|ch|||Leedener Straße 34|49545||109|1vl|mo
+Ferienwohnung Am Sundern|ap|||Wiesenstraße 1|49545||11v|1ns|mo
+Ferienwohnung Im Grund|ap|||Im Grund 7|49545||x4|1n3|mo
+Ferienwohnung Loose|ap|||Loose 5|49545||yz|2c1|mo
+Gästehaus Konermann|ap|||Landrat-Schultz-Straße 19|49545||x7|1n1|mo

@@ -1,0 +1,5 @@
+@de_breckerfeld|51.0|7.3|de|Breckerfeld
+Epscheider Mühle|ah|||In der Epscheid 3|||21a|1gx|o
+Haus Böving|h|3||Frankfurter Straße 45|58339||201|1aj|o
+Jugendherberge Glörsee|ah|||Glörtalsperre 1|58339||1ui|1gv|o
+Gästehaus Schwarzenbach|ch||||||1hd|1go|mo

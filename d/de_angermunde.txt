@@ -1,0 +1,28 @@
+@de_angermunde|52.8|13.7|de|Angermünde
+Pension "Im Forsthaus"|h|3|5|Am Wald 9|16278||1yd|1uk|o
+Pension Lehmann|mh||3|Kastanienallee 2|16278||1ko|233|o
+Ferienwohnung in der Altstadt|mh|||Jägerstraße 15|16278||1ox|2df|o
+Flair-Hotel Weiss|h|||Puschkinallee 11|16278||1m8|28v|o
+Försterhof Görlsdorf|mh||||||1yj|1w7|o
+Gut Kerkow|h||||||1tt|281|o
+Haus Jutta am See|mh|||Am Parsteinsee 1|16278||1a6|27f|o
+Haus Lindenstraße|mh||||||1dk|28x|o
+Hotel 1912|h|||Bahnhofsplatz 3|16278||1nx|2ao|o
+Hotel am Seetor|h|||Jägerstraße 25|16278||1p1|2cw|o
+Pension Köhler|mh|||Unterwall 4|16278||1oz|2dw|o
+Pension Rexin|mh|||Schmiedeberger Weg 23|16278||2ei|1l6|o
+Schullandheim Altkünkendorf|ah|||Pflasterdamm 6|16278||1lv|1d9|o
+Seminarhaus Breitenteicher Mühle|mh|||Breitenteicher Mühle 2|16278||268|2g2|o
+Zum Wiesengrund|mh|||Mürower Straße 6a|16278||246|2ly|o
+Appartement touristique (nom non renseigné)|ap||||||258|1rz|mo
+Bauernhof Kriegel|ap|||Steinhöfler Straße 1a|16278||29x|1jw|mo
+Buntspecht Logis|ap|||Birkenallee 18a|16278||1kw|26j|mo
+Ferienhaus Am Tanger|ch|||Siedlung 10|16278||2a3|1on|mo
+Ferienhaus Stadio|ch|||Altkünkendorfer Straße 8a|16278||1lp|1do|mo
+Ferienwohnung Franja|ap|||Seestraße 7|16278||1p5|2df|mo
+Ferienwohnung Küst|ap||||||1p4|2bq|mo
+Ferienwohnung Lötzke|ap|||Wirtschaftshof 17|16278||1ly|1c3|mo
+Ferienzimmer Kunstmann|ap|||Birkenallee 8|16278||1kr|264|mo
+Grünes Haus Uckermark|ch||||||1ml|1d2|mo
+Gut Wolletz|ap||||||1qk|1jm|mo
+Gutshaus Mon Plaisir|ap|||Wirtschaftshof 18|16278||1lx|1c9|mo

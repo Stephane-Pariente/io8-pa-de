@@ -1,0 +1,3 @@
+@de_tirpersdorf|50.3|12.1|de|Tirpersdorf
+Bahnwärterhaus|ch|||Dorfstraße 27|08606||13v|ux|mo
+Juchhöh Ferienwohnung|ap|||Hauptstraße 25|||15w|u6|mo

@@ -1,0 +1,4 @@
+@de_effelder|51.1|10.1|de|Effelder
+Klostermühle|h|||Klostermühle 1|37359||167|11l|o
+Landhotel zur Luttermühle|h|||Luttermühle 1|37359||171|12w|o
+Waldhotel - Klostermühle|h||||37359||167|11l|o

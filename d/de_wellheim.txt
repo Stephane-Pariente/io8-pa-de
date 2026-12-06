@@ -1,0 +1,5 @@
+@de_wellheim|48.7|10.9|de|Wellheim
+Konsteiner Hof|h|||Bahnhofstraße 11 A|91809||z1|1c1|o
+Landhotel Jurahöhe|h|||St.-Josef-Straße 8a|91809||xq|1qc|o
+Naturfreundehaus Konstein|ah|||Aicha 12|91809||zg|1hc|o
+Zur Jurahöhe|h|||St.-Josef-Straße 6|91809||xn|1q7|o

@@ -1,0 +1,9 @@
+@de_sarstedt|52.1|9.7|de|Sarstedt
+Hotel Heisede|h||18|Heiseder Straße 11|31157||18e|16g|o
+Aparthotel Sarstedter Hof|h|||Hildesheimer Straße 2|31157||115|17w|o
+Dua Hotel - Sarstedt|h|||Gutenbergstraße 10C|31157||14a|17q|o
+Froböse|mh|||Auf dem Schare 6B|31157||124|xq|o
+Hotel Messeblick|h|||Gutenbergstraße 10B|31157||14c|17q|o
+Hotel-Hof-Picker|h|||Dorfstraße 16|||17v|15b|o
+Kipphut|h|||Beethovenstraße 48|31157||13d|1ar|o
+Landhaus Heisede|h||||||18d|15l|o

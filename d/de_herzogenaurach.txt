@@ -1,0 +1,20 @@
+@de_herzogenaurach|49.4|10.7|de|Herzogenaurach
+Appart-Hotel|h|||Goethestraße 5|91074||1br|1ea|o
+Appart-Hotel|h|||Einsteinstraße 9|91074||1de|1fm|o
+Appart-Hotel|h|||Röntgenstraße 2|91074||1cr|1gi|o
+Atrium Garni|h|||Burgstaller Weg 19|91074||19n|1dy|o
+Gästehaus Herzogenaurach|h|2||Niederndorfer Hauptstraße 41|91074||18z|1n5|o
+Gästehaus in der Engelgasse|mh|||Engelgasse 2|91074||1b4|1ex|o
+Hotel Aurach|h|||Kellergasse 8|91074||1ad|1fr|o
+Hotel Garni Akazienhaus|h||||||18f|1c9|o
+Hotel Herzogs Park|h|||Beethovenstraße 6|91074||18o|1bv|o
+Impala|h|||Hans-Sachs-Straße 2a|91074||1bd|1ge|o
+NOVINA Hotel Herzo-Base|h|||Olympiaring 90|91074||1dy|1me|o
+Novina Sleep Inn|h|||Erlanger Straße 58-62|91074||19z|1ik|o
+Pension Eigensee|mh|||Spiegelgartenstraße 24|91074||19i|1ei|o
+Pension Franken|mh|||Blobenstraße 2|91074||1g4|1oo|o
+Schwalbennest|h|||Ansbacher Straße 24|91074||19v|1c0|o
+seven hotel + boarding house|h|||Erlanger Straße 28|91074||1ad|1gf|o
+the place|h|||Willy-Brandt-Platz 1/2|91074||1cx|1lx|o
+HERZO STUDIOS Studios & Apartments Herzogenaurach|ap||4|Niederndorfer Hauptstraße 8a|91074||193|1oi|mo
+Bonny Stay|ap|||Am Burgwald 5|91074||15e|1ep|mo

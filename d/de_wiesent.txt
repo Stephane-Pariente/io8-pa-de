@@ -1,0 +1,11 @@
+@de_wiesent|48.7|12.2|de|Wiesent
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus Fichtl|h||||||2d8|1dq|o
+Gaststätte Liebl|pe|||Schloßplatz 7|93109|||||1
+Gäste-Haus Rösch|pe|||Regensburger Straße 10|93109||2de|1d9||1
+Landgasthaus-Pension Krückl|mh||||||y5|asr|o
+Mayerhofer|h||||||y1|asv|o
+Ferienwohnung Stadler|ap|||Ettersdorfer Straße 9|93109||x8|asj|m|1
+Forsthaus Heilsberg|ap|||Heilsberg 1|93109||||m|1
+Motel (nom non renseigné)|mo||||||11k|apt|mo
+fewo Hoellbach|ap|||Petersberger Straße 17|93109||||m|1

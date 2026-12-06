@@ -1,0 +1,5 @@
+@de_94439robach|47.8|12.3|de|94439Roßbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus "Zur Post"|pe|||Münchsdorfer Str.||||||1
+Gasthaus Hofbauer|pe|||Schulstraße|||16l|1dz||1
+Gasthaus Maier|pe|||Untergrafendorf||||||1

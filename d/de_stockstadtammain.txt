@@ -1,0 +1,5 @@
+@de_stockstadtammain|49.8|8.9|de|Stockstadt am Main
+Goldener Engel|h|||Mauerheimstraße 16|63811||1e2|192|o
+Hotel Residenz|h|||Feuerwehrstraße 12|63811||1dg|18s|o
+R&R Apartments|h|||Hans-Böckler-Straße 11|63811||1ce|18p|o
+STO Hotel|h|||An der Frühlingslust 17|63811||187|1ck|o

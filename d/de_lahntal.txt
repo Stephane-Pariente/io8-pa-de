@@ -1,0 +1,7 @@
+@de_lahntal|50.7|8.5|de|Lahntal
+Hotel Pension Zur Lahnbrücke|h||10|An der Lahnbrücke 3b|35094||15k|1bq|o
+Blütenhotel Village|h|||Hauptstraße 38a|35094||1a3|1y1|o
+Gasthof-Pension Zur Aue|h|||Biedenkopfer Straße 14|35094||1c4|22f|o
+Gästehaus "Villa Lahnaue"|mh|||Obere Bahnhofstraße 3|35094||18m|1l3|o
+Wiskerhof|ap|||Heidestraße 10|35094||174|126|mo
+Zimmervermietung Stefan Metzger|ap|||Siegener Straße 21|35094||1av|1tx|mo

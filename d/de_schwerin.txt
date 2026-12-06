@@ -1,0 +1,57 @@
+@de_schwerin|52.0|11.1|de|Schwerin
+PLAZA Premium Schwerin|h|4|100|Bleicher Ufer 23|19053||cia|2bf|o
+Hotel Speicher am Ziegelsee|h|4|78||||cnx|2gv|o
+Boulevardhotel Schwerin|h||40|Klosterstraße 28|19053||ck2|2ev|o
+Biohotel Amadeus|h|4|12|Franz-Mehring-Straße 26|19053||cl2|2de|o
+Weinhaus Wöhler|h|3|12|Fischerstraße 2|19055||ckt|2fw|o
+Hotel Mueßer Hof|h||10|Zum Reppin 4|19063||ccj|2zo|o
+Pension Karina Schwerin|mh||5|Werderstraße 42|19055||clw|2hl|o
+Pension am Aubach|mh||4|Wismarsche Straße 208|19053||cn9|2dt|o
+Altstadthotel|h||||||cm3|2dx|o
+Avalon Hotel|h|||Bürgermeister-Bade-Platz 8|19055||cmw|2e4|o
+B&B Hotel Schwerin-Süd|h|||Eckdrift 8|19061||cbv|29j|o
+Best Western Seehotel Frankenhorst|h|4||Frankenhorst 5|||cx5|2m8|o
+Café Karina - Kneipe & Pension|mh|||Werderstraße 42|19055||clw|2hl|o
+Courtyard by Marriott|h|||Zum Schulacker 1|19061||cd4|29u|o
+Gutshaus Groß Brütz|mh||||||cpq|162|o
+Gästehaus Ikar|mh|||Friedensstraße 53|19053||clk|2c5|o
+Gästehaus zum weißen Haus|mh|||Grunthalplatz 16|19053||cm2|2dx|o
+Haus Schreiber|mh|||Ziegeleiweg 6a|19057||cq1|25d|o
+Haus am Pfaffenteich|h||||||clp|2fd|o
+Haus des Sports|h|||Wittenburger Straße 116c|19059||ck5|29o|o
+Hotel Am Schloß|h|||Heinrich-Mann-Straße 3|19053||cjd|2e3|o
+Hotel Arte Schwerin|h|4||Dorfstraße 6|19061||cbi|2cp|o
+Hotel Elefant|h|3||Goethestraße 39 - 41|19053||cj3|2dz|o
+Hotel Fritz|h||||||cb3|2ce|o
+Hotel am Hauptbahnhof|h||||||clw|2dx|o
+Intercity Hotel|h|3||Grunthalplatz 5-7|19053||cls|2dq|o
+Jugendherberge Schwerin|ah|||Waldschulweg 3|||ces|2mt|o
+Klabautermann|mh|||Speicherstraße 24|19055||cp1|2hd|o
+Niederländischer Hof|h||||||clr|2e9|o
+Nordlicht|h|||Apothekerstraße 2b|19055||cm6|2fm|o
+Pension Am Lewitztor|mh||||||c5i|2u8|o
+Pension Am Schloss|h|||Goethestraße 67|19053||cjm|2e4|o
+Pension Das Sudhaus|mh||||19055||clv|2g2|o
+Pension am Theater|mh|||Theaterstraße 1-2|19055||cjx|2fx|o
+Pension und Café Landhaus Schwerin|mh||||||cu2|2cl|o
+Sport-&Bikerhotel|h||||||cdv|275|o
+Weinhaus Uhle|h||||||ck8|2f6|o
+Zur Traube|h|||Ferdinand-Schultz-Straße 20|19055||cli|2hw|o
+Zweirad Hotel Lenné|h|||Lennéstraße 4|19053||cgl|2gk|o
+Alter Pferdestall, Hof-Ferien Medewege UG|ch|||Hauptstraße 10|19055||ct8|2a6|mo
+Appartement touristique (nom non renseigné)|ap||||||15l|jh7|mo
+Appartement touristique (nom non renseigné)|ap||||||ckd|2fi|mo
+Appartement touristique (nom non renseigné)|ap|||Wendenhof 3|19055||cvp|2hz|mo
+Appartement touristique (nom non renseigné)|ap|||Bornhövedstraße 89c|19055||cmp|2kj|mo
+Bio-Ferienwohnungen|ap|||Wallstraße 28|19053||cjb|2d0|mo
+Chalet (nom non renseigné)|ch|||Bornhövedstraße 95b|19055||cmn|2kk|mo
+Das Haus am See|ch|||Mueßer Bucht 1|19063||cce|2vw|mo
+Domblick Schwerin|ap||||||ckb|2ey|mo
+Feriendorf Mueß|ch||||||cc7|2xf|mo
+Ferienwohnung Röntz|ap|||Seestraße 56|15755||15k|jgy|mo
+Ferienwohnung am Schlossparkcenter|ap|||Wittenburger Straße 28|19053||cke|2df|mo
+Hangar19 Haus|ap|||Bornhövedstraße 89d|19055||cmr|2kl|mo
+Haus am See Ferienwohnungen|ap|||Seestraße 28|15755||16f|jjq|mo
+Hôtel (nom non renseigné)|h||||||cnx|2h0|mo
+Peberg|ap|||Schall-und-Schwencke-Weg 29|19055||cnj|2hn|mo
+Villa Backstein|ap||||||cn9|2cz|mo

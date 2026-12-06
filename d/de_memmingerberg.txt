@@ -1,0 +1,4 @@
+@de_memmingerberg|47.8|10.1|de|Memmingerberg
+Airportzimmer|h|||Am Flughafen 11|87766||1gx|yt|o
+Berger’s Airporthotel Memmingen|h|||Hauptwache 8|87766||1gk|xh|o
+FMM Hostel|h|||Am Flughafen 11|87766||1gu|yv|o

@@ -1,0 +1,5 @@
+@de_antweiler|50.2|6.7|de|Antweiler
+Burgschänke Aremberg|mh||||||1nt|u1|o
+Pension Klotz|mh|||Bergstraße 10|53533||1ks|108|o
+Pension Müscher Bahnhof|h||||||1fd|zg|o
+Traubenhof - Gruppenhaus No. 36|mh|||Ahrtalstraße 36|53533||1kf|10f|o

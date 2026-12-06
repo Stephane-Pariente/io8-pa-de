@@ -1,0 +1,15 @@
+@de_steinbachamwald|50.2|11.1|de|Steinbach am Wald
+Antikhotel Steinbacher Hof|h|||Kronacher Straße 3|96361||1sf|20h|o
+Ferienwohung Dütthorn|mh||||||1t3|1fh|o
+Gasthof und Pension Klemm|mh||||||1tc|1gf|o
+Gasthof und Pension Löffler|mh||||||1rk|1u9|o
+Gastwirtschaft Waldfrieden|mh||||||1gw|1yq|o
+Hotel Rennsteig|h|||Rennsteigstraße 33|96361||1v9|24v|o
+Schullandheim|ah|||Ludwigsstädter Straße 30|96361||1u5|22p|o
+Ferienwohnung Hering|ap||||||1vl|24n|mo
+Ferienwohnung Herrmann|ap||||||1v6|241|mo
+Ferienwohnung Steinbachblick|ap|||Höhenweg 13|96361||1sp|1zr|mo
+Ferienwohnung Welcome|ap|||Wiesenweg 5|96361||1rr|1zr|mo
+Ferienwohnungen Kremer|ap||||||1v8|247|mo
+Haus Ursula|ap|||Hauptstraße 27|96361||1s8|1u3|mo
+Rennsteigscheune|ap|||Flurstraße 3|96361||1tk|218|mo

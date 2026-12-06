@@ -1,0 +1,7 @@
+@de_wiesmoor|53.2|7.5|de|Wiesmoor
+Ferien Hotel Ostfriesland|h|||Uferstraße 1|26639||1mq|1o5|o
+Friesengeist|h|||Am Rathaus 1|26639||1mh|1rf|o
+Hotel Auerhahn|h|||Marktstraße 11|26639||1n8|1tn|o
+Hotel Restaurant Torfkrug|h|||Hauptstraße 174|26639||1nj|1t5|o
+Hotel-Restaurant Blauer Fasan|h|||Fliederstraße 1|26639||1ef|1s6|o
+Wiekenhuus Luise|ch|||Luisenwieke I 10|26639||1q6|1gy|mo

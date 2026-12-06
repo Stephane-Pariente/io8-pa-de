@@ -1,0 +1,6 @@
+@de_heimbuchenthal|49.7|9.1|de|Heimbuchenthal
+Hotel Lamm|h|4|72|St. Martinusstraße 1|63872||1ij|1kk|o
+Hotel Christel|h|3||Hauptstraße 3|||1iz|1kv|o
+Hotel Zum Wiesengrund|h|||Elsavastraße 9|63872||1he|1jv|o
+Landhotel Heimathenhof|h|||Heimathenhof 2|63872||1de|1dm|o
+Panorama Hotel|h||||||1eg|1g9|o

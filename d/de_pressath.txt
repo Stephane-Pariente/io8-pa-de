@@ -1,0 +1,6 @@
+@de_pressath|49.6|11.8|de|Pressath
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Heining|mh|||Bahnhofstraße 38|92690||1aa|11r|o
+Gasthof Weyh|h|||Hauptstraße 7|92690||1ay|119|o
+Landgasthof Kahrmühle|h|||Kahrmühlweg 1|92690||16u|12s|o
+Ferienwohnungen Schiffmann|ap|||Lindenstraße 3|92690||||m|1

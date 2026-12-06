@@ -1,0 +1,6 @@
+@de_eggensteinleopoldshafen|48.9|8.2|de|Eggenstein-Leopoldshafen
+Gasthof Goldener Anker|h|||Hauptstraße 18-20|76344||1dv|1gp|o
+Hotel Leo|h|||Mannheimer Straße 1|76344||1ik|1k2|o
+Mille Stelle|h|||Moltkestraße 21|76344||1cs|1hr|o
+Sporthotel First Service|h||||||1d3|1mi|o
+garbo zum Löwen Restaurant und Hotel|h|||Hauptstraße 51|76344||1dg|1g9|o

@@ -1,0 +1,4 @@
+@de_oberaurach|49.8|10.4|de|Oberaurach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Brauerei & Gasthaus Zenglein|mh|||Pfarrer-Baumann-Straße 23|97514||158|1in|o
+Der Moserhof|x|||Conrad-Vetter-Straße 14|97514||||m|1

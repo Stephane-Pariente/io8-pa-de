@@ -1,0 +1,4 @@
+@de_aub|49.4|9.9|de|Aub
+Gasthof Goldenes Lamm|h||7|Marktplatz 6|97239||16f|19u|o
+Gasthof Weißes Roß|mh|||Marktplatz 2|97239||16g|19x|o
+Ferienwohnungen Stelzenmühle|ap|||1|97239||15a|162|mo

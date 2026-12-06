@@ -1,0 +1,14 @@
+@de_strotzbusch|50.0|6.8|de|Strotzbüsch
+Ferienhof Am Berggarten|mh|||Siebenbachstraße 3|54552||up|1aq|o
+Zum Siebenbachtal|mh|||Dauner Straße 2|54552||up|19x|o
+Borsch|ap|||Im Berggarten 6|54552||us|1at|mo
+Eifel-Idylle|ap|||Gartenstraße 1|54552||ul|198|mo
+Neis|ap|||Im Berggarten 7|54552||uu|1ax|mo
+Rosa Diedrichs|ap|||Auf der Steinrausch 6|54552||v0|1al|mo
+Röder|ap|3||Im Berggarten 1|54552||uz|1ar|mo
+Schmitz|ap|||Im Hofgarten 13B|54552||ue|191|mo
+Schöne Aussicht|ap|||Im Berggarten 22|54552||ut|1bk|mo
+Strotzbüscher Mühle|ap|||1|54552||tg|1dy|mo
+Twente|ap|||Im Hofgarten 13|54552||ue|195|mo
+Villa Siebenbach|ch|||Siebenbachstraße 23|54552||uq|1bw|mo
+Vulkaneifeloase|ap|||Gartenstraße 8A|54552||uu|19k|mo

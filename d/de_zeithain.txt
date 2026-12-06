@@ -1,0 +1,4 @@
+@de_zeithain|51.2|13.1|de|Zeithain
+Hof Lange|mh||4|Alte Salzstraße 10|01619||16r|14m|o
+FeWo Bobersen|ap|||Mühlberger Straße 6|01619||yn|1jg|mo
+Kurze|ap||||||xf|1kx|mo

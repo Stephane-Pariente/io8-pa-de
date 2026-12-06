@@ -1,0 +1,12 @@
+@de_blieskastel|49.0|7.0|de|Blieskastel
+Klosterhotel Hornbach|h||48||||1g0|2uj|o
+Annahof - Hotel & Restaurant|h|||Annahof 1|66440||1wn|1gt|o
+Bellevue Biesingen|h|||Am Hölschberg 50|66440||1n5|1jg|o
+Blieskastel Hotel|h||||||1sa|22g|o
+Die Saarlänner|mh|||Gut Junkerwald 1|66440||1wy|1f8|o
+Gästehaus Puderer|mh|||Schloßbergstraße 3|||1u2|1zo|o
+Hotel Am Wildpark|h||||||1zz|19d|o
+Hotel Garni|h|||Gut Lindenfels 3|66440||1wv|1vh|o
+LandWohnung|mh|||Serrstraße 9|66440||1c6|2fq|o
+Appartement touristique (nom non renseigné)|ap|||Schloßbergstraße 11|66440||1u1|1zi|mo
+Kiefers Gästehaus|ch|||Im Großen Gunterstal 21|66440||1td|25l|mo

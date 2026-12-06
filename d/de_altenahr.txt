@@ -1,0 +1,16 @@
+@de_altenahr|50.3|6.8|de|Altenahr
+B&B Am Sahrbach|mh||5|Am Sahrbach 24|53505||1m2|1b1|o
+Gasthaus Assenmacher|mh||||||1o8|1h4|o
+Gästehaus Weingut Sermann|mh|||Seilbahnstraße 22|53505||1o7|1fn|o
+Hotel Caspari|h|||Mühlengasse 7|53505||1oa|1hh|o
+Hotel Lang|ap||||||1o1|1g7|o
+Hotel Winges|h||||||1oe|1he|o
+Hotel und Restaurant Ruland|h|||Brückenstraße 6|53505||1o6|1gz|o
+Hotel zum Rittersprung|h||||||1o6|1gv|o
+Hotel zur Traube|mh|||Roßberg 28|53505||1oo|1hp|o
+Hotel-Gästehaus Am Fels|mh||||||1m8|1dp|o
+Landgasthof Tannenhof|h||||||1c2|1g0|o
+Ahrpalais|ap|||Tunnelstraße 12|53505||1o8|1hl|mo
+Chalet (nom non renseigné)|ch||||||1ft|1ae|mo
+Chalet (nom non renseigné)|ch||||||1gw|176|mo
+Chalet (nom non renseigné)|ch||||||1h2|11z|mo

@@ -1,0 +1,4 @@
+@de_brietlingen|53.2|10.3|de|Brietlingen
+Landhotel Franck|h||||||103|14e|o
+Pension Heuer|mh|||Große Straße 37b|21382||10m|12z|o
+Löwengrube|ch|||Lycker Straße 24|21382||w9|130|mo

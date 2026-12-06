@@ -1,0 +1,5 @@
+@de_emmerthal|51.9|9.2|de|Emmerthal
+Grohnder Fährhaus|h|3|38||||wx|1qs|o
+Müllers Hof|mh|||Niependoor 2|31860||sb|1tv|o
+Pfeffermühle|h|||Berliner Straße 14|31860||14m|1gw|o
+Ferienwohnungen Ullmann|ap||2|Bohlweg 4|31860||wk|1w1|mo

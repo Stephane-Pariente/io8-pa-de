@@ -1,0 +1,6 @@
+@de_obrigheim|49.2|8.9|de|Obrigheim
+Eventlocation & Hotel Schloss Neuburg|h|||Schloßstraße 1|74847||140|1i7|o
+Gasthof Jägerstube|mh|||Langenrainstraße 24|74847||17c|1gz|o
+Landgasthof Schreckhof|h||||||199|1l9|o
+Wilder Mann|h||||||16f|1hs|o
+Steinbruchhof|ap|||Schubertstraße 17|74847||18f|1hv|mo

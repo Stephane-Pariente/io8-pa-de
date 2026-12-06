@@ -1,0 +1,5 @@
+@de_rhauderfehn|53.0|7.4|de|Rhauderfehn
+Appartement touristique (nom non renseigné)|ap|||Greter Straße 8|||17a|131|mo
+Ferienhof Schatteburg|ap|||Schatteburger Straße 52|26817||1da|134|mo
+Ferienwohnung Brauers Deele|ap|||Dorfstraße 52|26817||18r|1br|mo
+Ferienwohnung Fletemeyer|ap|||Franzosenweg 7|26817||1b2|1b5|mo

@@ -1,0 +1,9 @@
+@de_bibertal|48.3|10.0|de|Bibertal
+Gästehaus Sonnenschein|mh||||||z4|1h9|o
+Ferienhaus Gartenquartier|ch||||||zi|1i6|mo
+Ferienhaus „An der Biber”|ch|||Ulmer Straße 5|||xm|1es|mo
+Ferienhof Lohr|ap|4||Leipheimer Straße 5|89346||yy|1gt|mo
+Ferienwohnung "Bei den Eichen"|ap||||||xh|1gl|mo
+Ferienwohnung Angelika Stumm|ap||||||y2|1g1|mo
+Holunderhof Wiedemann|ap||||||z1|1i4|mo
+ferienwohnung Dachstüberl|ap||||||z8|1hp|mo

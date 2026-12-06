@@ -1,0 +1,32 @@
+@de_beuron|47.9|8.8|de|Beuron
+Gutshof Käppeler|mh||16|Hofstraße 22|88631||1h8|2d1|o
+Pension Buck|mh||8|Abteistraße 24|88631||16a|1b1|o
+Berghaus|mh||||||1gp|2ap|o
+Brigitte Wolf|mh||||||1bz|1oa|o
+Café Härtl|mh|||Wolterstraße 1|88631||15t|1bf|o
+Ferienhaus Donauschatz|mh||||||1gc|2ar|o
+Freizeitheim Schönbühl|ah||||||19n|1a1|o
+Gasthaus zur Mühle|mh|||Neidinger Straße 47|88631||1ie|21t|o
+Haus Donaugrund|mh||||||1gd|2as|o
+Haus Kornwachs|mh||||||1f3|1ta|o
+Haus Lara|mh||||||15f|1c8|o
+Haus Wagenburg|mh|||Panoramastraße 10|88631||1fg|1th|o
+Haus Ziegelbühl|mh||||||1go|2aa|o
+Hotel Gasthof Neumühle|h|||Neumühle 1|88631||1ef|25o|o
+Jack Rattles Piratenherberge|mh||||||1gp|2b1|o
+Kleiner Urlaub|mh|||Hofstraße 6|88631||1h5|2c1|o
+Landgasthof-Pension Murmeltier|mh|||Kirchstraße 9|88631||1f3|1tz|o
+Maria Trost|mh||||||17b|1al|o
+Pizzeria Mamma Mia|h||||||1ff|1uk|o
+Sonnenhaus Beuron|mh|||Sigmaringer Straße 42|88631||15h|1dg|o
+Talhof|mh|||Talhof 2|88631||1b7|1l1|o
+The Crossing|mh|||Bahnhof 2|88631||1e4|1qw|o
+Ferienhaus am Brunnen|ch||||||1id|1zl|mo
+Ferienwohnung "Hans"|ap||||||1f9|1uj|mo
+Ferienwohnung Haus Schwalbennest|ap||||||1fk|1uu|mo
+Haus Felsenblick|ch||||||1f3|1td|mo
+Haus Schreyäck|ch||||||1ft|1v2|mo
+Haus Wildensteinblick|ap|||Eichfelsenstraße 25|||1a6|1d9|mo
+Ingrid Hartmann|ap||||||1mm|2mp|mo
+Kasulke|ch||||||1fo|1tx|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1gl|2aj|mo

@@ -1,0 +1,11 @@
+@de_grebenhain|50.3|9.1|de|Grebenhain
+Deutsches Haus|h||30|Fuldaer Straße 5|36355||1c3|1nm|o
+Grünes Paradies|mh||13|Wiesenweg 10a|36355||1nt|1n1|o
+Zum Felsenmeer|mh||10|Jean-Berlit-Straße 1|36355||1ox|1ni|o
+Bertl's Bed & Breakfast|mh||4||||1fc|19z|o
+Restaurant Vogelsberger Hof|mh||2|Frankfurter Straße 19a|36355||1f4|1w8|o
+Frauenferienpension|mh|||Jean-Berlit-Straße 9|36355||1op|1n7|o
+Ferienhaus Kaline|ch|||Nieder-Mooser Straße 15|36355||1ey|2b0|mo
+Ferienhof "Wahls"|ch|||In der Aue 1|36355||1ep|2b2|mo
+Ferienwohnung Seibert|ap|||Märzwiesenweg 1|36355||1f5|1wt|mo
+Haus Astrid|ap|||Am Lüderbach 1|36355||1cc|1n1|mo

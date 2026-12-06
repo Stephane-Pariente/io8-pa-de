@@ -1,0 +1,36 @@
+@de_blankenburgharz|51.6|10.7|de|Blankenburg (Harz)
+Harzhotel Vogelberg|h||100|Vogelherd 10|38889||1f1|203|o
+Zum Klosterfischer|h||30||||1l4|1n3|o
+Pension Ziegenkopf|mh||14|Ziegenkopf 1|38889||1gd|1t1|o
+Schlossvlla Derenburg|h||13|Schloßstraße|38895||23d|1od|o
+Gasthaus & Pension "Weisser Adler"|mh||5|Wernigeröder Straße 1|38895||236|1lz|o
+Gut Voigtländer|h||||||1i1|1y3|o
+Harzer Ferienpension|mh|||Blankenburger Straße 31|06502||1bp|2bl|o
+Hotel St. Hubertus|h|||Waldesruh 4|38889||18f|1zj|o
+Hotel Villa Viktoria Luise|h|||Hasselfelder Straße 8|38889||1g3|20z|o
+Hotel Zander|h|||Elbingeröder Straße 2|38889||1q7|1m9|o
+Hotel-Pension Am Kurpark|h|3|||||1hs|1zx|o
+Jugendwaldheim Lindenberg|ah|||Am Lindenberg 4|38889||1lq|1qo|o
+Kur- und Wellnesshotel Fürstenhof|h|4||Mauerstraße 9|38889||1h0|1z3|o
+Naturfreundehaus Blankenburg|ah|||Heidelberg 14|38889||1g1|238|o
+Pension La Luna|mh|||Theaterstraße 9|38889||1h1|1yv|o
+Schlosshotel Blankenburg|h|||Schnappelberg 5|38889||1g0|20g|o
+Zum Sportforum|h|||Regensteinsweg 12|38889||1j4|1ye|o
+Zum weißen Mönch|h|||Michaelstein 3a|38889||1lb|1n6|o
+Appartement touristique (nom non renseigné)|ap||||||1by|1lp|mo
+Appartement touristique (nom non renseigné)|ap|||Nordstraße 31|38889||1ia|1x1|mo
+Chalet (nom non renseigné)|ch||||||1te|1an|mo
+Ferienhaus "Zur Teufelsmauer"|ch|||Bergstraße 6|06502||1c1|2cc|mo
+Ferienhaus Teufelsmauerblick|ch||||||1dj|20i|mo
+Ferienpark Mönchemühle|ch||||||1mj|1qy|mo
+Ferienwohnung "Ingeburg"|ap|||Blankenburger Straße 5|06502||1by|2ab|mo
+Ferienwohnung "Teufelsmauer"|ap|||Westerhäuser Straße 15|06502||1c0|2cz|mo
+Ferienwohnung Priesterjahn|ap|||Wilhelm-Pieck-Straße 51C|38889||1qi|1la|mo
+Ferienwohnung Stalter|ap|||Altenbraker Straße 2|38889||1ae|1kg|mo
+Ferienwohnung Vogt|ap|||Friedensstraße 3|38889||1im|1y4|mo
+Fewo am Tummelplatz|ap|||Katharinenstraße 9|38889||1gt|1yu|mo
+Halmi`s FeWo|ap|||Im Freien Felde 2|38895||25c|1ng|mo
+Haus "Bressel"|ap|||Westerhäuser Straße 29|06502||1c7|2dt|mo
+Prinzessinnenturm|ch||||||1fz|1zk|mo
+Villa Brema|ap|||Welfenstraße 25|38889||1gt|1wn|mo
+Villa an der Teufeslmauer|ch|||Timmenröder Straße 2|38889||1f5|22w|mo

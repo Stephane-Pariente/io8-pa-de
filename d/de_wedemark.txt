@@ -1,0 +1,12 @@
+@de_wedemark|52.4|9.4|de|Wedemark
+CVJM Freizeit- und Begegnungszentrum Abbensen|ah||31|Alte Zollstraße 33|30900||1cm|1it|o
+Brunnenhof|h|||Burgwedeler Straße 1|30900||y9|2r8|o
+Heide Hotel Klütz|h||||||19p|3he|o
+Jugend,-Gäste-und Seminarhaus|mh|||Am Jugendheim 7|30900||159|2ta|o
+Pension Beermann|mh|||Hermann-Löns-Straße 7|30900||145|2ie|o
+Pension Genat|ah||||||15l|2oc|o
+Pension Schuber|mh|||Dorfstraße 9|30900||1ao|2sa|o
+The Loft Boarding House|ah|||Am Bahngleis 7|30900||15z|2nb|o
+Zum Alten Zöllnerhaus|h|||Wiechendorfer Weg 1|30900||um|2it|o
+Zum Eichenkrug|h|||Kaltenweider Straße 38|30900||14i|2il|o
+Eichenkreuzburg|ch||||||si|2ui|mo

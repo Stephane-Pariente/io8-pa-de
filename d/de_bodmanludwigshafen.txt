@@ -1,0 +1,19 @@
+@de_bodmanludwigshafen|47.6|8.9|de|Bodman-Ludwigshafen
+Anker|h|||Kaiserpfalzstraße 24|78351||1k2|10o|o
+Bodenseehotel Krone|h|||Hauptstraße 25|78351||1os|182|o
+Cafe Hasler|h|||Kaiserpfalzstraße 65|78351||1jw|11o|o
+Evangelische Jugendbildungsstätte|ah||||||1oj|14a|o
+Fischerhaus|h|||Am Torkel 9|78351||1is|13u|o
+Galerie|ah||||||1ok|147|o
+Gasthaus Traube|mh|||Radolfzeller Straße 2|78351||1ob|17d|o
+Gästehaus Noller|mh||||||1o8|187|o
+Gästehaus Schacher|mh||||||1pb|17q|o
+Gästehaus Wagner|mh|||In der Stelle 42|||1ht|159|o
+Haus Thum|mh||||||1pa|17z|o
+Hotel Seehaus|h|||Kaiserpfalzstraße 21|78351||1kd|10u|o
+Rosmarin Hotel|h|||Überlinger Straße 26|78351||1nx|18t|o
+Seehotel Adler|h|4||Hafenstraße 4|78351||1nq|16v|o
+Seerose|h||||||1je|12y|o
+Ferienwohnungen Familie Schatz|ap|4||Kaiserpfalzstraße 73/1|78351||1jf|12m|mo
+Huber & Merk Ferienwohnungen|ap|||In der Stelle 44|78351||1i4|158|mo
+Sohm Ferienwohnung|ap|||Kaiserpfalzstraße 17|78351||1k9|10d|mo

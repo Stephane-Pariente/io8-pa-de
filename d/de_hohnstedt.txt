@@ -1,0 +1,4 @@
+@de_hohnstedt|51.4|11.6|de|Höhnstedt
+Pilgerhaus Gusenda|mh||3|Zum Kelterberg 6|||s5|11h|o
+Am Kelterberg|mh||||||s1|11d|o
+Zur Weintraube|mh||||||sq|112|o

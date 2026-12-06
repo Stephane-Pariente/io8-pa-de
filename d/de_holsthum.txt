@@ -1,0 +1,5 @@
+@de_holsthum|49.7|6.3|de|Holsthum
+Hotel "Haus am Berg"|h||||||1bh|12k|o
+Hotel Europa|h||||||1fs|x4|o
+Landgasthaus Oberbillig|h|||Wolsfelder Straße 11|54668||1hf|ve|o
+Zur Brücke|mh||||||1hh|v5|o

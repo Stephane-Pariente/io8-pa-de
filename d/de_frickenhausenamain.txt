@@ -1,0 +1,6 @@
+@de_frickenhausenamain|49.5|9.9|de|Frickenhausen a.Main
+Hotel Weingut Meintzinger|h||29|Babenbergplatz 2|97252||1bl|1hq|o
+Gästezimmer im Fürstenhof Meintzinger|mh|||Hauptstraße 7|97252||1bl|1h5|o
+Hotel Wilma|h|||Hauptstraße 42|97252||1be|1i0|o
+Chalet (nom non renseigné)|ch|||Valentin-Zang-Straße 1|97252||1bh|1i2|mo
+Maison d'hôtes (nom non renseigné)|mh|||Segnitzer Straße 39|97252||1bj|1jk|mo

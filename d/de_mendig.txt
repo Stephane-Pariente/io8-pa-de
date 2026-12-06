@@ -1,0 +1,12 @@
+@de_mendig|50.2|7.1|de|Mendig
+Hotel Felsenkeller|h||20|Bahnstraße 35|56743||1bc|1fk|o
+Deutsches Haus|h|||Heidenstockstraße 17|56743||1c5|1e5|o
+Gästehaus Klaus|mh|||Niederstraße 18|56743||1bi|1ds|o
+Hotel Hansa|h|3||Laacher-See-Straße 11|56743||1e8|1d7|o
+Hotel Laacher Lay|h|||Bahnstraße 66|56743||1b7|1fl|o
+Naturfreundehaus Laacherseehaus|ah|||Laacher-See-Straße 17|56743||1hc|19n|o
+Seehotel Maria Laach|h|4|||||1kp|168|o
+FeWo Fortysix|ap|||Aktienweg 12|56743||1cx|190|mo
+Ferienwohnung Villa Valerius|ap||||||15h|15s|mo
+Frau Müllers Ferienwohnung auf dem Elzerhof|ap|||Elisabethbrunnen 1|56743||194|16e|mo
+Vulkan Villa|ch|||Laacher-See-Straße 2|56743||1dh|1ej|mo

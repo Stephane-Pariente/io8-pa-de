@@ -1,0 +1,6 @@
+@de_dombuhl|49.1|10.1|de|Dombühl
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus Zur Linde - Bortenberg|pe|||Bortenberg 4|91601|||||1
+Gasthaus zur Linde|mh|||4|91601||150|1oi|o
+Wender|h||||||124|1ue|o
+Haus Kirchbuckblick|ch|||Bahnhofstraße 12|91601||16i|1g1|mo

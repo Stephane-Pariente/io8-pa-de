@@ -1,0 +1,4 @@
+@de_poppenhausenwasserkuppe|0|0|de|Poppenhausen (Wasserkuppe)
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Landgasthof zum Stern, Poppenhausen (Wasserkuppe)|x|||Marktplatz 5|36163||||m|1
+Wohnmobilstellplatz am Lüttergrund Poppenhausen (Wasserkuppe)|x|||Sebastian-Kneipp-Weg 6|36163||||m|1

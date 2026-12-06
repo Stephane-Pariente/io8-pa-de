@@ -1,0 +1,48 @@
+@de_monschau|50.4|6.1|de|Monschau
+DJH Jugendherberge Monschau-Hargard|ah||33|Hargardsgasse 5|52156||19m|16s|o
+DJH Jugendherberge Monschau - Burg Monschau|ah||20|Auf dem Schloß 4|52156||16m|12p|o
+Hotel Royal Garni|h||10|Stadtstraße 4|52156||16s|137|o
+Gästehaus Kuck|mh||7|Im Brand 50|52156||1az|v5|o
+Hotel Haller Monschau|h|3|6|Herbert-Isaac-Straße 20|52156||16k|11i|o
+Achat Hotel Monschau|h|||Laufenstraße 82|52156||18c|12g|o
+Alt Montjoie|h|||Stadtstraße 18|52156||16j|13e|o
+De Lange Man|h|||Dröft 3|52156||15b|1fe|o
+Eleganza Monschau|mh|||Eschbachstraße 45|52156||173|14f|o
+Ferienwohnung Am Heckenweg|mh||||||10k|19y|o
+Gasthof Hardthof|mh|||Auf der Hardt 2|52156||1fe|16k|o
+Haus Flosdorff|h|||Austraße 1|52156||175|13n|o
+Hotel Bellevue|h|||Eupener Straße 8-10|52156||1ar|100|o
+Hotel Bürgerhaus Monschau|h|||Stehlings 8|52156||175|138|o
+Hotel Graf Rolshausen|h||||||16l|139|o
+Hotel Haus Vennblick|h|||Hauptstraße 24|52156||12p|16g|o
+Hotel Hirsch|h|||Monschauer Straße 7|52156||xy|x9|o
+Hotel Horchem|h|||Rurstraße 14|52156||170|13b|o
+Hotel Perlenau|h||||||13l|12t|o
+Hotel zum Stern|h||||||177|13m|o
+Hubertusklause|h||||||18r|11g|o
+Jägersruh|h|||Trierer Straße 23|52156||1ge|171|o
+Lindenhof|h|||Laufenstraße 77|52156||18o|11y|o
+Luisenhof-Kalterherberg|mh|||Monschauer Straße 22|52156||yc|xa|o
+Venngasthof Zur Buche|mh|||Im Brand 39|52156||1ax|vr|o
+Villa Burgau|h|||Herbert-Isaac-Straße 16|52156||16n|11n|o
+Zum Stehling|mh|||Eupener Straße 64-66|52156||1ai|x3|o
+Zum müden Wandersmann|h|||Heidgen 44|52156||153|14i|o
+besttime Hotel - Monschau|h|||Bergstraße 1|52156||172|12s|o
+Bendsieferhof|ap|||Bahnhofstraße 12|52156||xn|wm|mo
+Brückenvilla|ch|||Auf den Planken 11|52156||16i|13j|mo
+Buch uns|ch|||Menzerath 25|52156||18k|173|mo
+Buchenhecke|ch|||Niessenstraße 10|52156||10r|17h|mo
+FeWo in Monschau by Heike|ap||||||18u|11e|mo
+Felsenhäuschen|ap|||Auf dem Schloß 2|52156||16p|12t|mo
+Ferienhaus Rotbuche|ch|||Alzerplatzweg 15a|52156||yt|1an|mo
+Ferienhaus Roter Schwede|ch|||Alte Straße 30|52156||11j|wz|mo
+Ferienhaus zum Vennbiber|ch||||||1a9|tp|mo
+Ferienwohnhaus zur Post|ch|||Hauptstraße 62|52156||11i|16f|mo
+Ferienwohnung|ap|||Hohestraße 20|52156||1g1|18a|mo
+Ferienwohnung Eifellust|ap||||||1d3|yn|mo
+Ferienwohnung Königreich Dreistegen|ap|||Dreistegen 2|52156||15b|zz|mo
+Haus Barkhausen|ap|||Eschbachstraße 53|52156||172|14v|mo
+Haus Panoramablick|ap||||||17r|12j|mo
+Kutscherhaus Monschau|ch|||Eschbachstraße 51|52156||171|14s|mo
+The Monschau Signature by BELSANTO-STAYS|ap|||Laufenstraße 25|52156||17b|12u|mo
+Äuchen am Rosenthal|ap||||||16p|14x|mo

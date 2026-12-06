@@ -1,0 +1,8 @@
+@de_twist|52.5|6.9|de|Twist
+Gasthof Robben|h||25|Hebelermeer 31|49767||1vo|1fc|o
+Hotel Drei Linden|h||14|Am Marktplatz 1|49767||11e|189|o
+Bed & Breakfast Hanzenhoeve plus theetuin|mh||3|Südstraße 54|49767||1k5|1j1|o
+Gasthof Brand|h|||Alt-Rühlertwist 4|49767||14o|1bd|o
+Landgasthof Backers|h|||Kirchstraße 25|49767||129|18r|o
+gazda|h|||Buchenweg 14|||11a|1lf|o
+Ferienhof-Korte|ap|||Neuringe 21|49767||102|11d|mo

@@ -1,0 +1,6 @@
+@de_aumuhle|53.4|10.2|de|Aumühle
+Fürst Bismarck Mühle|h|||Mühlenweg 3|21521||10c|us|o
+Hotel Italia|h||||||10b|vd|o
+Ristoranti Italia|h|||Am Mühlenteich 3|21521||109|v4|o
+Waldesruh am See|h|||Am Mühlenteich 2|21521||10g|vj|o
+mein.sachsenwald|h||||||109|136|o

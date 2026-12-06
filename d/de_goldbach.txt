@@ -1,0 +1,6 @@
+@de_goldbach|49.8|9.0|de|Goldbach
+Das Betthupferl|mh||6|Aschaffenburger Straße 23|63773||1if|1d7|o
+Bacchusstube|h||||||1hi|1c8|o
+Bleisteinmühle|h||||||1hh|1c5|o
+Hotel MaSell|h|3||Aschaffenburger Straße 54|63773||1is|1ee|o
+Restaurant Café Hotel Rußmann|h|||Hauptstraße 96|63773||1iw|1fl|o

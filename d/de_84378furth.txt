@@ -1,0 +1,5 @@
+@de_84378furth|48.5|11.5|de|84378Furth
+Gasthaus Berger|mh||8||||sg|zg|o
+Gasthof "Zur Post"|pe|3|8|Poststraße|||sl|zg|o
+Haimerlhof|h||||||si|zm|o
+Schloßhof|h||||||sl|yw|o

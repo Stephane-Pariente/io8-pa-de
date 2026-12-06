@@ -1,0 +1,4 @@
+@de_edemissen|52.2|10.1|de|Edemissen
+Naturfreundehaus Uhlenflucht|ah|||Rokusweg 9|31234||1e9|zm|o
+Hacke|ch||||||1qb|19b|mo
+Hofhansen|ap|||Peiner Straße 30|31234||1ey|184|mo

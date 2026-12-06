@@ -1,0 +1,5 @@
+@de_groraschen|51.4|13.8|de|Großräschen
+Reiterhof Barzig|mh||||||1j6|13j|o
+Seehotel Großräschen|h|4||Seestraße 88|01983||1cw|1m3|o
+FeWo Seenland|ap||4|Seestraße 8D|01983||1d6|1mn|mo
+Appartements Am Dorfkrug|ap|||Freienhufener Hauptstraße 20|01983||1ez|18k|mo

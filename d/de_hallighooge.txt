@@ -1,0 +1,25 @@
+@de_hallighooge|54.4|8.4|de|Hallig Hooge
+Hus Halligblick|mh||10|5|25859||1co|16a|o
+Ferienhof Volkertswarft|ah|||Volkerswarft 1|25859||1bz|xl|o
+Zum Blauen Pesel|mh||||||1cs|16g|o
+Standhaus Hooge|ap||3|2|25859||1dk|wd|mo
+Appartement touristique (nom non renseigné)|ap||||||1cq|16f|mo
+Bingehof|ap|||3|25859||1b8|zl|mo
+Chalet (nom non renseigné)|ch|||2|25859||1cj|wx|mo
+Ferienhaus Fir Frune|ap|||2|25859||1cj|wx|mo
+Fischerhaus Hooge|ap|||Ockenswarft 8|25859||186|199|mo
+Frerk's Buernhus|ap|||1|25859||1b8|z7|mo
+Frerks Buernhus|ap|||1|25859||1b8|z7|mo
+Fri Boysens Hus Groot|ap|||2|25859||1bb|zq|mo
+Fri Boysens Hus Kleen|ap|||2|25859||1bb|zn|mo
+Haus Helgoland|ap||||||1az|122|mo
+Haus Japsand|ap|||Ockelützwarft 5|25859||1b3|11z|mo
+Haus Norderoog|ap|||1|25859||1b8|zo|mo
+Haus Soltau|ap|||1|25859||1ct|16b|mo
+Haus Weitblick|ch|||2|25859||187|18v|mo
+Haus Westwind|ap||||||1cq|163|mo
+Haus am Landsende|ap|||Ockenswarft 6|25859||189|19b|mo
+Hus Fulei|ap|||1|25859||1dh|wc|mo
+Hus Halligland|ap|||Ockenswarft 3|25859||188|18z|mo
+Hus in Lee|ap||||||1cs|168|mo
+Watt’n Blick|ap|||2|25859||1b8|zb|mo

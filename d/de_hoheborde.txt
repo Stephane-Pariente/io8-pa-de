@@ -1,0 +1,6 @@
+@de_hoheborde|52.0|11.2|de|Hohe Börde
+Hotel Veltheimsburg|h||13|Burgstraße 16|39343||1ut|109|o
+Euro Rastpark Hohenwarsleben|h|||Zum Raukler 1|39326||1cg|29x|o
+Fendi Apartment|mh|||Magdeburger Straße 8|39167||1av|1ll|o
+Tagungshaus Mauritiushaus|ah|||Walther-Rathenau-Straße 19A|39167||118|29y|o
+Vierzeithof|mh|||Friedensstraße 36|39343||1u5|10t|o

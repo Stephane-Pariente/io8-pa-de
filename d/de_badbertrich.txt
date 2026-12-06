@@ -1,0 +1,39 @@
+@de_badbertrich|49.9|6.9|de|Bad Bertrich
+Bertricher Hof|h|||Am Schwanenteich 7|56864||1be|12s|o
+Beurener Mühle|mh||||||1b4|18s|o
+Gästehaus Weber|mh|||Bäderstraße 4|56864||1bg|11f|o
+Haus Ambiente|h|4||Kurfürstenstraße 74|56864||1bm|12a|o
+Haus Christa|h|3||Viktoriastraße 4|56864||1bm|120|o
+Haus Hohenzollern|h|3||Kurfürstenstraße 74|56864||1bl|12b|o
+Haus Lindental|h|||Am Schwanenteich 3|56864||1bf|12r|o
+Hotel Alte Mühle|h|||Bäderstraße 46|56864||1by|12c|o
+Hotel Cafe Residenz|h|||Am Schwanenteich 9|56864||1bf|12w|o
+Hotel Diana Garni|h|3|||||1bk|z7|o
+Hotel Restaurant Elfenmühle|h|||Kurfürstenstraße 1|56864||1c7|y5|o
+Hotel Restaurant Zumbusch|h|||Kurfürstenstraße 38|56864||1ba|11b|o
+Hotel Viktoria|h|||Kurfürstenstraße 68|56864||1bj|123|o
+Hotel am Schwanenweiher|h|3||Am Schwanenteich 2|56864||1bc|134|o
+Häcker's Fürstenhof Wellness & Spa Resort|h|||Kurfürstenstraße 36|56864||1ba|119|o
+Kurhotel Quellenhof|h|||Kurfürstenstraße 25|56864||1b4|10v|o
+Landhaus Bad Bertrich|h|3||Hauptstraße 42|56864||1g9|wr|o
+Parkhotel Bad Bertrich|h|4||Kurfürstenstraße 34|56864||1b7|10y|o
+Posthotel|h|||Kurfürstenstraße 60|56864||1bh|11x|o
+Alte Schmiede Ferienhaus|ap|||Hauptstraße 36|56864||1ge|x3|mo
+Ferien- und Seminarhaus "Haus am Berg"|ch|||Kurfürstenstraße 14|56864||1bn|zg|mo
+Ferienhaus Mette|ch|||Kurfürstenstraße 52|56864||1bg|11o|mo
+Ferienwohnung Bergblick|ap|||Viktoriastraße 7|56864||1bn|123|mo
+Ferienwohnung Domizil|ap|||Kurfürstenstraße 68|56864||1bk|123|mo
+Ferienwohnung Viktoria|ap|||Kurfürstenstraße 66|56864||1bi|122|mo
+Ferienwohnung Yvonne|ap|||Brückenweg 10|56864||1ba|12b|mo
+Ferienwohnungen Diana und Apollo|ap|||Kurfürstenstraße 41|56864||1b8|11c|mo
+Ferienwohnungen Schenk Schmitz|ap||||||1be|11n|mo
+Fewo Hoffmann|ap|||Birkenweg 1|56864||1gb|wt|mo
+Haus Alleegarten|ap||||||1b7|10h|mo
+Haus Rauen|ap|3||Bäderstraße 40|56864||1bu|123|mo
+Haus Schommers|ap||||||1bd|11n|mo
+Haus Schönblick|ap|3||Sonnenstraße 14|56864||1c0|11t|mo
+Im Eifel|ap||||||16h|11j|mo
+Landhaus Berres|ap|||Auf Braunshell 14|56864||1gm|yy|mo
+Landhaus am Sonnenberg|ap|||Sonnenstraße 22|56864||1c4|12b|mo
+Moni´s Ferienwohnung|ap|||Kurfürstenstraße 47|56864||1b9|11g|mo
+Romantika|ap||||||1b1|10s|mo

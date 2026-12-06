@@ -1,0 +1,4 @@
+@de_walpertskirchen|48.1|11.8|de|Walpertskirchen
+Landhotel Hallnberg|h||30|2|85469||15t|1fy|o
+Gasthaus Lex|mh||||||197|1bo|o
+Gästehaus Zehmerhof|mh|3||Hauptstraße 7a|85469||17v|1db|o

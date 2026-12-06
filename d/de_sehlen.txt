@@ -1,0 +1,4 @@
+@de_sehlen|54.2|13.2|de|Sehlen
+Gutshaus Kubbelkow|h||||||1kv|1e1|o
+Hotel zur Kastanie|h|||Groß Kubbelkow-Dorfstraße 24|18528||1j7|1c8|o
+Chalet (nom non renseigné)|ch|||Sehlen-Dorfstraße 73d|18528||1da|1gh|mo

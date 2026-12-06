@@ -1,0 +1,4 @@
+@de_hambergen|53.1|8.7|de|Hambergen
+Hamberger Krug|h||||||1jj|x8|o
+Hotel Deichgraf|h|||Windhornsweg 16|27729||1ja|10z|o
+Maison d'hôtes (nom non renseigné)|mh||||||1mu|yv|mo

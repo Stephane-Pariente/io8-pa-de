@@ -1,0 +1,69 @@
+@de_hagnauambodensee|47.5|9.2|de|Hagnau am Bodensee
+Gästehaus Stengele|mh||10||||1ci|wr|o
+Bodenseehotel Renn|h|||Hansjakobstraße 4|88709||1cu|ww|o
+Burgunderhof|h|||Am Sonnenbühl 70|88709||1d2|ze|o
+Drei-König-Hotel|h||||||1d0|xc|o
+Ferienhof Berger|mh||||||1d3|wu|o
+Fischerstüble|h||||||1d6|wd|o
+Fliegerhäusle|mh||||||1d4|we|o
+Gästehaus Ainser|mh||||||1cw|xf|o
+Gästehaus Merk|mh||||||1cz|xj|o
+Hagnauer Hof|h|||Hauptstraße 19/1|88709||1d4|w4|o
+Hagnauer Seeperle|h|||Seestraße 22|88709||1cd|wg|o
+Hotel Alpina|h|||Höhenweg 10|88709||1da|vi|o
+Hotel Hansjakob|h|||Hansjakobstraße 17|88709||1cq|w9|o
+Hotel Löwen|h|||Hansjakobstraße 2|88709||1cr|wz|o
+Hotel Panorama Garni|mh|||Kapellenstraße 2|88709||1cl|vs|o
+SEEHAUS Waldvogel|mh|||Seestraße 5|88709||1c7|wx|o
+Seeblick|h|||Seestraße 11|88709||1c6|wo|o
+Seehotel Belriva|h||||||1cb|wb|o
+Sonnenstube|h|||Seestraße 17|88709||1ca|wk|o
+Villa Neugarten|h|||Neugartenstraße 39|88709||1d8|u5|o
+Villa am See|h|||Meersburger Straße 4|88709||1cc|vf|o
+Weinberg|h|||Hauptstraße 34|88709||1d8|wa|o
+Weinberghof|mh|||Bucherweg 1|88709||1cq|z8|o
+Winzerhof Saupp|mh||||||1cc|wd|o
+Zum Fässle|mh|||Dr.-Fritz-Zimmermann-Straße 5|88709||1cf|wo|o
+Zur Winzerstube|h|||Seestraße 1|88709||1c5|x0|o
+freiSicht|h||||||1ck|yv|o
+s' Rebstöckle|h|||Seestraße 10|88709||1cb|wq|o
+Beatrice Seeberger|ap||||||1cz|vm|mo
+Bucherhof Hagnau|ap||||||1cn|zi|mo
+Bungalow am See|ch||||||1d5|tq|mo
+Erlenhof|ap||||||1db|11l|mo
+FeWo HausNo7 Hagnau|ap||||||1cg|wp|mo
+FerienResidenz über'm See|ap||||||1cq|yd|mo
+Feriendomizil Kreml|ap||||||1cd|w9|mo
+Feriendomizil am Bodensee|ap|||Hansjakobstraße 28|88709||1cv|vw|mo
+Ferienhaus Gotterbarm|ap||||||1cx|v9|mo
+Ferienhaus Leiss|ch||||||1cm|vj|mo
+Ferienhaus Losch|ap||||||1cl|uz|mo
+Ferienhof am Sonnenbühl|ap||||||1cw|ya|mo
+Ferienwohnung Müller Hagnau|ap||||||1d2|vg|mo
+Ferienwohnung Vogeler|ap||||||1cp|uw|mo
+Ferienwohnung Waldvogel|ap||||||1c9|ws|mo
+Ferienwohnung im Seegarten|ap||||||1cf|vx|mo
+Ferienwohnungen Haus im Horn|ap||||||1cj|uu|mo
+Ferienwohnungen Kopp Hagnau|ap||||||1cr|ws|mo
+Gästehaus Siebenhaller|ap||||||1ct|w7|mo
+Gästehaus Stärk|ap|||Hansjakobstraße 15|88709||1cq|wf|mo
+Haus Baden|ap||||||1cq|vb|mo
+Haus Gnädinger|ap||||||1cu|x8|mo
+Haus Götz am Bodensee|ap||||||1cw|uy|mo
+Haus Marion|ap||||||1d0|wt|mo
+Haus Megerle|ap||||||1cu|vt|mo
+Haus Meichle-Hiller|ap||||||1cd|wq|mo
+Haus Mirabelle|ap||||||1d3|ve|mo
+Haus Neumaier|ap||||||1cw|y7|mo
+Haus Rebhalde|ap||||||1cg|zs|mo
+Haus Schwörer|ap|||Hauptstraße 22|88709||1d1|x9|mo
+Haus am See|ap||||||1ct|ud|mo
+Keller|ap||||||1d5|xf|mo
+Landhaus Fritschi|ap||||||1cn|uu|mo
+Prima Klima|ap||||||1d4|y0|mo
+Rosenhof 2|ap||||||1ea|rt|mo
+Seehaus Matt|ap||||||1cf|v0|mo
+Strandhaus Hagnau|ap||||||1ca|wf|mo
+Strandhaus Ott|ap||||||1cc|vb|mo
+Weitblick|ap||||||1cy|xu|mo
+ausZeit Ferienwohnungen|ap||||||1cv|v4|mo

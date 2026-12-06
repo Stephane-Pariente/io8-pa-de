@@ -1,0 +1,3 @@
+@de_brodersdorf|54.2|10.1|de|Brodersdorf
+Appartement touristique (nom non renseigné)|ap|||Schönberger Straße 5|24235||1f8|15h|mo
+Chalet (nom non renseigné)|ch||||||1f5|15p|mo

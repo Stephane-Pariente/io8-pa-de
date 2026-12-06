@@ -1,0 +1,7 @@
+@de_reisbach|48.4|12.5|de|Reisbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel-Gasthof Schlappinger Hof|pe|||Marktplatz 40/42|94419||1bk|zn||1
+Landgasthof Hotel Sonnenhof|pe|||Untergries 1a|94419||12p|3rb||1
+Landgasthof Zum Späth|pe|||Dingolfinger Straße 94|94419|||||1
+Zum Späth|h|||Dingolfinger Straße 94|94419||1gg|vy|o
+Hofgut am Dobl|ap|||Thannenmais-Dobl 15|94419||12j|12i|mo

@@ -1,0 +1,7 @@
+@de_kirchensittenbach|49.4|11.3|de|Kirchensittenbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gästehaus des Postwirts|h|||Hauptstraße 21|91241||17m|xp|o
+Landidyll-Hotel „Zum Alten Schloss“|h|||Kleedorf 5|91241|||||1
+Landpension Postwirt|pe|||Hauptstraße 21|91241|||||1
+Wanderheim Hohenstein|ah|||9|91241||1fx|yf|o
+Zum alten Schloss|h|3||5|91241||11w|142|o

@@ -1,0 +1,4 @@
+@de_denzlingen|47.9|7.7|de|Denzlingen
+Haus Caroline|h|||Mauracher Straße 2|79211||1b7|1g3|o
+Rebstock-Stube|h|||Hauptstraße 74|79211||1b0|1cr|o
+Zur Krone|h|||Hauptstraße 44|79211||1bc|1bh|o

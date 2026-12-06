@@ -1,0 +1,8 @@
+@de_beetzsee|52.3|12.4|de|Beetzsee
+Seehotel Brandenburg a. d. Havel|h||82|Am Seehof 22e|14778||15f|17o|o
+Landhotel Radeweger Hof|ch||5||||1dm|1cu|o
+Beetzsee Terrassen|h|||Seestraße 4|14778||1at|1a5|o
+Haus am See|mh||||||18u|1cf|o
+Chalet (nom non renseigné)|ch|4||Am Molkenberg 15|14778||1el|1bq|mo
+Ferienhaus Beutel|ch|||Freiheitsweg 36|||15d|141|mo
+Urlaubsoase Radewege|ap|||Schmiedeweg 4|14778||1e5|1dd|mo

@@ -1,0 +1,5 @@
+@de_neckarbischofsheim|49.1|8.8|de|Neckarbischofsheim
+Hotel und Restaurant Drei Könige|h||||||1hx|18l|o
+Schlosshotel|h||||||1hi|18j|o
+Nonies Hof|ap||1|4|74924||1lc|1c1|mo
+Förstelhütte|ch||||||1se|1b0|mo

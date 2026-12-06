@@ -1,0 +1,111 @@
+@de_altenberg|50.6|13.5|de|Altenberg
+Hostel im Osterzgebirge|ah||25|Löwenhainer Straße 26|01778||16z|2b1|o
+Waldhotel am Aschergraben|h||21|Teplitzer Straße 36|01778||152|24u|o
+Ratskeller Geising|h||16|Hauptstraße 31|01778||18e|28t|o
+Erzgebirgshotel Misnia|h||14|Hubertusweg 3|01773||1hw|1ba|o
+Bergbaude Lug ins Land|mh||11|Neugeorgenfeld 23|01773||116|1xl|o
+Knappensaal Ferienwohnung Altenberg|mh||8|Dresdner Straße 10|01773||19l|1zy|o
+Pension Bergklause|mh||4|Hauptstraße 51|01773||1an|1i3|o
+Sachsenruh|mh||4|Matthäusweg 4|01773||1e3|1h7|o
+Beerenvilla|mh|||Neugeorgenfeld 25|01773||118|1xb|o
+Berghotel Friedrichshöhe|h|||Ahornallee 1|01773||1i6|1mv|o
+Berghotel Schellhas|h|||Altenberger Straße 14|01778||18w|26i|o
+Europark Altenberg|mh|||Zinnwalder Straße 5|01773||189|21v|o
+Gasthaus Falkenhain|mh|||Falkenhainer Straße 97|01773||1n2|1uf|o
+Gästehaus Liebscher|mh|||Talstraße 6|01773||zz|1k6|o
+Hammerschänke|mh|||Müglitztalstraße 1|01778||18v|2q8|o
+Haus Waldfrieden|mh|||Hubertusweg 10|01773||1hl|1bm|o
+Haus Wilma|mh|||Hirschsprunger Straße 1|01773||1a2|1ze|o
+Helenenhof|h|||Schulsteig 2|01773||1ie|1mz|o
+Hotel Lugsteinhof|h|||Neugeorgenfeld 36|01773||11o|1x5|o
+Hotel Waldeslust|h|||Am Donnerberg 12|01773||zs|1i1|o
+Hotel zum Bären|h|||Talblick 6|01773||1ja|1ld|o
+Hönig|mh|||Am Huthaus 6|01773||11i|20s|o
+JGH Zinnwald Jägerhütte|ah|2||Bergmannsweg 8|01773||13b|23l|o
+Jugendherberge Altenberg|ah|3||Dresdner Straße 70|01773||1bl|1ui|o
+Klügelhütte|ah|1|||||119|1ym|o
+Kobär|h|||Ahornallee 3|01773||1id|1mr|o
+Ladenmühle|h|||Bielatalstraße 1|01773||1gp|1vq|o
+Landhotel “Lockwitzgrund”|h|||Hauptstraße 50|01773||1an|1id|o
+Lugsteinbaude|mh|||Hochmoorweg 28|01773||10n|1wk|o
+Naturhotel Gasthof Bärenfels|h|||Alte Böhmische Straße 1|01773||1i8|1bp|o
+Pension "Haus Rehn"|mh|||Matthäusweg 2|01773||1dg|1hb|o
+Pension "Waldblick"|mh|||Waldidyller Weg 13|01773||1ia|1nw|o
+Pension Haus Pentacon|mh|||Hauptstraße 107|01773||1ee|1fc|o
+Pension Lydia|mh|||Böhmische Straße 19|01773||1hs|1cf|o
+Pension Rodelblick|mh|||Schulstraße 8|01773||19t|1zg|o
+Pension Sartor|mh|||Bärenstraße 7|01773||1i7|1bv|o
+Pension Sonnenhöhe|mh|||Böhmische Straße 11|01773||1hy|1c7|o
+Polderhof|mh|||Hauptstraße 32|01773||1af|1kd|o
+Riedelmühle|h|||Alte Hauptstraße 4|01773||1ge|1ir|o
+Schlossblick Lauenstein|mh|||Am Baderberg 17|01778||1ek|2h1|o
+Schwarzes Häusel|mh|||Hubertusweg 10|01773||1hl|1bk|o
+Schützenhaus-Lindenhof|h|||Dresdner Straße 25|01773||19y|1xo|o
+Weißeritzhütte|mh|||Hauptstraße 31|01773||1ab|1k7|o
+Weißes Häusel|mh|||Hubertusweg 10|01773||1hl|1bn|o
+Wildpark-Camp|mh||||||1dd|28t|o
+Zinnwaldbaude|mh|||Geisingstraße 4|01773||12c|21q|o
+Zum Erzgebirge|mh|||Zinnwalder Straße 1|01773||19c|20r|o
+Zur Bergwiese|mh|||Dorfstraße 14|01778||10q|2l9|o
+Zur Pinge|h|||Rathausstraße 2|01773||19m|20i|o
+Landhaus Büttner|ch||4||||19v|203|mo
+Ferienwohnung am Skihang Rehefeld|ap||2|Am Donnerberg 3|01773||zk|1jd|mo
+Ahornallee - Ferienappartements|ap|||Ahornallee 6|01773||1im|1mf|mo
+Bikehütte Rehnhäusl|ch|||Müglitztalstraße 11|01778||16w|2pq|mo
+Buschhaus|ch|||Alte Dresdner Straße 54|01773||1eo|1wn|mo
+Chalet (nom non renseigné)|ch|||Bachstraße 13|01773||19b|1zv|mo
+Chalet (nom non renseigné)|ch|||Zinnwalder Straße 12|01773||194|217|mo
+Chalet (nom non renseigné)|ch|||Bergstraße 18|01773||18c|20x|mo
+Chalet (nom non renseigné)|ch|||Waldidyller Weg 28|01773||1ik|1oe|mo
+Chalet (nom non renseigné)|ch||||||11s|1xw|mo
+Chalet (nom non renseigné)|ch||||||117|1yw|mo
+Die Bergresidenz Donnerberg|ap|||Am Donnerberg 4|||zl|1ja|mo
+Ferien-am-Waldrand.de|ch|||Böhmische Straße 54|01773||1fy|1di|mo
+Ferienhaus Am Skihang|ch|||Hauptstraße 100|01773||1dw|1fd|mo
+Ferienhaus Maaß|ch|||Kleinsiedlung 23|01778||163|2b3|mo
+Ferienhaus Tandler|ch|||Lindenallee 11|01778||16m|2aw|mo
+Ferienwohnung Brückner|ap|||Am Baderberg 15|01778||1eo|2h0|mo
+Ferienwohnung Bärenfels|ap|||Böhmische Straße 12|01773||1hx|1c1|mo
+Ferienwohnung Daude|ap|||Talstraße 3|01773||103|1kg|mo
+Ferienwohnung Fleischer|ap|||Schloßstraße 1|01778||1f5|2hq|mo
+Ferienwohnung Ihle|ap|||Steinbergweg 1|01773||125|1ik|mo
+Ferienwohnung Kubis|ap|||Rosengrund 8|01773||11x|23p|mo
+Ferienwohnungen|ap||||||1i3|1mw|mo
+Ferienwohnungen Rasehorn|ap|||Grenzstraße 7|01773||xl|1fs|mo
+Ferienwohnungen Rotter|ap|||Hauptstraße 95|01773||1dk|1fr|mo
+Freier Blick|ch|||Zimmerner Weg 1|01773||1j3|1kx|mo
+Friedrichshaus|ch|||Rathausstraße 22|01773||1a0|1zp|mo
+Grieser|ap|||Lange Straße 42a|01778||17f|295|mo
+Grumbtmühle|ch|||Rosengrund 13|01773||11x|23x|mo
+Gästehaus "Meierbaude"|ch|||Alter Schulweg 11|01773||101|1io|mo
+Haus Bergfried|ch|||Böhmische Straße 32|01773||1hi|1cg|mo
+Haus Elfriede|ch|||Talblick 18|01773||1jn|1ky|mo
+Haus Lebensfreude|ch|||Am Sonnenhang 5|01773||1je|1kn|mo
+Haus Sonnenhügel|ap|||Vorderbärenburger Weg 4|01773||1iq|1nv|mo
+Haus Tadeus|ch|4||Böhmische Straße 18|01773||1hq|1c9|mo
+Haus Tanneck|ch|||Matthäusweg 27|01773||1g9|1e8|mo
+Haus Waldeck|ap|||Böhmische Straße 31|01773||1hf|1cs|mo
+Haus am Gründel|ap|||Hauptstraße 59a|01773||1b7|1ig|mo
+Hentzschel|ch|||Teichstraße 3|01773||19l|1xj|mo
+Holfert|ch|||Kurplatz 3|01773||1i2|1n0|mo
+Kaden|ch|||Uferweg 2|01773||19g|203|mo
+Kater|ch|||Rathausstraße 9|01773||19n|209|mo
+Kirsten|ch|||Bergstraße 23|01773||187|214|mo
+Kur-Cafe & Konditorei Laubert|ch|||Ahornallee 17|01773||1j1|1m6|mo
+Kusnierz|ch|||Paul-Haucke-Straße 9|01773||19w|205|mo
+Landhaus Heimwiese|ch||||||1h5|1d8|mo
+Langer|ch|||Bergstraße 26|01773||186|210|mo
+Mayerhof|ch|||Waldidyller Weg 24|01773||1in|1o3|mo
+Milchschafhof|ch|||Feilenweg 3|01773||1lq|245|mo
+Rundum Natur|ap||||||19u|2lj|mo
+Schelle|ch|||Bergstraße 16|01773||18d|20w|mo
+Schirm|ch|||Paul-Haucke-Straße 11|01773||19v|208|mo
+Schulze|ch||||||1gu|1w1|mo
+Ski-Sonne-Rehefeld Ferienwohnungen|ap|||Grenzweg 11|01773||zn|1kq|mo
+Sorgenfrey|ap|||Am Donnerberg 6|01773||zt|1j2|mo
+Splitek|ch|||Rathausstraße 7|01773||19l|209|mo
+Uhlig|ap||||||1n6|27j|mo
+Villa Angelika|ap|||Tellkoppenstraße 5|||1kl|1d8|mo
+Villa Ursula|ch|||Waldidyller Weg 34|01773||1ik|1om|mo
+Walther|ch|||Marienstraße 3|01773||1a1|203|mo
+Ölschläger|ch|||Sportplatz Weg 1|01773||1i4|1nk|mo

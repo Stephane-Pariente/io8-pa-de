@@ -1,0 +1,13 @@
+@de_verdenaller|52.7|9.0|de|Verden (Aller)
+Akzent Hotel Höltje|h|4|62||||1p7|1rx|o
+Appartment Hotel Verden|h|||Berliner Ring 4|27283||1q8|1wu|o
+Haag's Hotel Niedersachsenhof|h|||Lindhooper Straße 97|27283||1rn|20s|o
+Hotel Maske|h||||||1nx|1o8|o
+Jugendherberge Verden|ah|||Saumurplatz 2|27283||1qg|1zu|o
+Landhaus Luttum GmbH|mh||||||1i6|2ak|o
+Landhaus Oelfkenhof|h|||Im Dicken Ort 17|27283||1ld|24w|o
+Schullandheim Verdener Brunnen|ah||||||1v7|1yl|o
+Thöles Stadt-Gut-Hotel Garni|h|3||Reeperbahn 1|27283||1p9|1r2|o
+Zur Linde|h|3||Thedinghauser Straße|27283||1pj|1hf|o
+Altstadt Apartments Verden|ap|||Strukturstraße 4|27283||1nz|1rc|mo
+Ferienwohnung / Gästezimmer Weserblick|ap||||||1q6|1ge|mo

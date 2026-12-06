@@ -1,0 +1,18 @@
+@de_boitzenburgerland|53.0|13.3|de|Boitzenburger Land
+KULTURIUM Warthe|mh||14|Jakobshagener Straße 3|17268||1nq|1or|o
+Seegut Blaue Blume|h||14|Buchenhain 32|17268||2dd|1wa|o
+Alte Rezeption|h|||Buchenhain 32|17268||2de|1wj|o
+Ferienhaus Thomsdorf SEE 3111|mh||||||27u|18m|o
+Gasthof zum grünen Baum|mh||||||214|2cl|o
+Gitti´s Finnhütten|mh|||Jakobshagener Straße 4|17268||1nq|1p0|o
+Haus Lichtenhain|mh|||Lichtenhain 25|17268||1sj|2ao|o
+Landgehöft am Feldrain|mh|||Buchenhain 23|17268||2du|1uk|o
+Landhaus Arnimshain|h|||Buchenhain 33|17268||2de|1wv|o
+Landhaus Luisenfelde|mh|||Luisenfelde 3|17268||1j8|1pq|o
+Schloss Boitzenburg|h|||Templiner Straße 13|17268||20f|2c1|o
+Seeziege|h|||An der Bleiche 10|17268||285|17z|o
+"Sommerland" Thomsdorf|ch|||Sommerland 1|17268||253|14f|mo
+Chalet (nom non renseigné)|ch|||Rosenow 13|17268||20i|1mv|mo
+Ferienhausvermietung Kiewitt|ch|||Jakobshagener Straße 2|17268||1nr|1oc|mo
+Rotes Haus Thomsdorf|ap||||||25s|18i|mo
+Vorwerk Krewitz|ch|||Krewitz 27|17268||2a7|23x|mo

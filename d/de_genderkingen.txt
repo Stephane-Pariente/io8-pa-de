@@ -1,0 +1,3 @@
+@de_genderkingen|48.6|10.7|de|Genderkingen
+Ferientenne Eichmühle|mh|||Eichmühle 1|86682||xp|1d5|o
+Gasthof Schilke|mh|||Hauptstraße 1|86682||tz|1dt|o

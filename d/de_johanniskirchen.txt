@@ -1,0 +1,4 @@
+@de_johanniskirchen|0|0|de|Johanniskirchen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienwohnung Kreiller|ap|||Probsteistraße 17|84381||||m|1
+Ferienwohnung Kreiller|ap|||Probsteistraße 17|84381||||m|1

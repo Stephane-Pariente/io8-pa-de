@@ -1,0 +1,13 @@
+@de_springe|52.0|9.4|de|Springe
+Berggarten|h|||Lange Straße 96|31832||1bh|21f|o
+Deisterhütte Naturfreundehaus|ah|||Philipp-Reis-Straße|31832||1pa|1dc|o
+Ferienhauses Calenberger Land|mh||||||1m6|2cu|o
+Hotel Deutsches Haus|h|||Zum Niederntor 29|31832||1m0|174|o
+Hotel Garni|h|||Zum Oberntor 9-11|31832||1lu|16e|o
+Lutherheim|mh|||Jägerallee 38|31832||1s7|149|o
+NKF-Hotel|h|||Philipp-Reis-Straße 13|31832||1or|1bs|o
+Ratskeller|h|||Lange Straße 62|31832||1bj|203|o
+Senfkorn|ah|||Pfarrstraße 9|31832||1bg|20y|o
+Zum Grafen Hallermunt|h|||Zum Niederntor 1|||1m8|17x|o
+Zum Weissen Ross|h|||In der Welle 21|31832||1ny|2bo|o
+e.u.[z.] Gästehaus|h||||||1bk|1qs|o

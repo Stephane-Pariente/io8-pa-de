@@ -1,0 +1,4 @@
+@de_sommerfeld|52.7|12.8|de|Sommerfeld
+Alte Weinschmiede|mh||||||sq|1s4|o
+Hotel & Spa Sommerfeld|h|||Beetzer Straße 1a|16766||v6|1pv|o
+Pension & Bauernhof Luchschänke|mh||||||yg|1du|o

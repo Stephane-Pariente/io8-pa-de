@@ -1,0 +1,5 @@
+@de_isenbuttel|52.3|10.4|de|Isenbüttel
+Hotel Rosenhof|h|||Malerstraße 24|38550||158|1e1|o
+Isenbütteler Hof|h|||Hauptstraße 3|38550||11f|1dj|o
+Meyers Hofcafe|mh|||Ringstraße 3|38550||11u|1cq|o
+Seehotel am Tankumsee|h|||Eichenpfad 2|38550||17g|1p2|o

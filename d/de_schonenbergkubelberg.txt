@@ -1,0 +1,5 @@
+@de_schonenbergkubelberg|49.3|7.2|de|Schönenberg-Kübelberg
+Die Brückenschänke|mh|||Glanstraße 38|66901||uk|1d2|o
+Hotel Landgut Jungfleisch|h||||66901||v1|1kv|o
+Ohmbachsee|ah|||Goethestraße 14|66901||vk|1hs|o
+Schleppi|mh|||Saarbrücker Straße 80|66901||tq|19k|o

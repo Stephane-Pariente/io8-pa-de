@@ -1,0 +1,9 @@
+@de_coesfeld|51.8|7.0|de|Coesfeld
+Hotel Brauhaus Stephanus|h||34|Overhagenweg 3|48653||11x|17k|o
+Sirksfelder Schule|ah||12|Sirksfeld 20|48653||17t|wo|o
+Zum Coesfelder Berg|h||6|Bergallee 51|48653||14x|1gu|o
+Burghof|h|||Große Viehstraße 35|48653||157|1au|o
+Haselhoff|h|||Ritterstraße 2|48653||13u|1ag|o
+Jägerhof|h|2||Süringstraße 48|48653||147|19b|o
+Ludgerirast|mh||||||14s|1tm|o
+Pension Heimann|h|||Schützenring 61|48653||14t|1bx|o

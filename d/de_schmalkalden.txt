@@ -1,0 +1,13 @@
+@de_schmalkalden|50.6|10.3|de|Schmalkalden
+Aktiv & Vital Hotel Thüringen|h|4||Notstraße 33|98574||sa|15j|o
+Gästehaus Liebaug|mh|||Salzbrücke 1|98574||xu|167|o
+Hotel „Grünes Tor”|h|||Weidebrunner Gasse 12|98574||ye|16e|o
+Pension Rau|mo|||Am Neuen Teich 12|98574||ze|15o|o
+Stadthotel Patrizier|h|3||Weidebrunner Gasse 9|98574||yj|16b|o
+Teichhotel|h|||Teichstraße 21|98574||zg|15z|o
+Waldhotel Ehrental|h|||Ehrental 2|98574||13h|11h|o
+Zur alten Schloßmühle|mh|||Weidebrunner Tor 2|98574||yq|16k|o
+Berggasthof Queste|ap|||Questenweg 5|98574||z8|19d|mo
+Ferienhaus Lupus|ap|||4|98574||tn|xp|mo
+Ferienwohnung Henkel|ap|||Questenweg 3|98574||yg|17w|mo
+Schaub|ap||||||zm|14e|mo

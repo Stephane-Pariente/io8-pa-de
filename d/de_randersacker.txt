@@ -1,0 +1,7 @@
+@de_randersacker|49.6|9.8|de|Randersacker
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+"Winzerhof und Gästezimmer"|mh||||||18f|1dl|o
+Bären|h|||6|97236||182|1e4|o
+Hotel Demling|h|||Ochsenfurterstraße 7|97236||17m|1eq||1
+Hotel Gasthof Krone|h|||Würzburger Straße 16|97236||18a|1du|o
+Löwen|h|||Ochsenfurter Straße 4|97236||17s|1eg|o

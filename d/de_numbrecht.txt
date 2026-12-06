@@ -1,0 +1,8 @@
+@de_numbrecht|50.7|7.3|de|Nümbrecht
+Bierenbacher Hof|h|||Schlenke 3|51588||1sl|21t|o
+Derichsweiler Hof|h|3|||||1jb|1w0|o
+Haus Sonnenhang|mh|||Vorbusch 9;9a|51588||1rv|27o|o
+Hotel "Zur Alten Post"|h||||||1ov|1i8|o
+Hotel Nümbrecht|h|||Lindchenweg 15|51588||1lb|1wd|o
+Parkhotel|h|||Parkstraße 3|51588||1kp|1vr|o
+W. Gehrmann|mh|||Friedhofstraße|51588||1kz|1uh|o

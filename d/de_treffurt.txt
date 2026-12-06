@@ -1,0 +1,16 @@
+@de_treffurt|50.9|10.0|de|Treffurt
+Hotel1601|h||13|Ziddelstraße 17a|99830||1tl|1tg|o
+Pension Veronika|mh||5|Flutgrabenstraße 1|99830||1nj|217|o
+Hotel Waldblick|h|||Heidewickchen 14|99830||1t6|1we|o
+Natur & Flair|mh|||Eisenacher Straße 24|99830||190|1eo|o
+Pension Klaus Höckel|mh|||Auf der Höhle 3e|99830||1u2|1a9|o
+Pension Weiherstraße|mh|||Weiherstraße 4|99830||1t2|1v7|o
+Pension Werratal|mh|||Dr.-Theo-Neubauer-Straße 27|99830||1nm|22y|o
+Zimmervermietung Engelhardt|mh||||||1u4|1rb|o
+Appartement touristique (nom non renseigné)|ap||3|Hessische Straße 8|99830||1tl|1tv|mo
+Ferienwohnung Meißner|ap||2|Gartenstraße 10|99830||1te|1sy|mo
+Familie Seelig|ap|||Hessische Straße 40|99830||1tl|1tn|mo
+Ferienhaus Chalet Hirschgarten|ch||||||11d|1eg|mo
+Ferienhaus Rosenbusch|ch|||Brunnenstraße 3|99830||1ue|1u2|mo
+Ferienhaus Schäferhaus|ch||||||11f|1eo|mo
+time out - Auszeit im Grünen|ap|||Friedensstraße 2|99830||19m|1cy|mo

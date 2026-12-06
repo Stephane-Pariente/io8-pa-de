@@ -1,0 +1,3 @@
+@de_giesensdorf|53.5|10.6|de|Giesensdorf
+Appartement touristique (nom non renseigné)|ap||||||1c6|yh|mo
+Maison d'hôtes (nom non renseigné)|mh|||Dorfstraße 15|23909||1g8|u5|mo

@@ -1,0 +1,14 @@
+@de_bermatingen|47.6|9.2|de|Bermatingen
+Landgasthaus Zollerstuben|h|3|20|Gartenstraße 20|88697||10a|13j|o
+Hotel Buchberg|ap|3|18|Buchbergstraße 13|88697||zl|16x|o
+Apartment Strawberry|ap||||||110|130|mo
+Chalet (nom non renseigné)|ch|||4|88697||142|195|mo
+Ferien im Fachwerk|ap||||||10g|15w|mo
+Ferienhof Buschle|ch|||Mühlbachstraße 3|88697||yw|y4|mo
+Ferienwohnung Altes Forsthaus|ap||||||12e|1cd|mo
+Fewo Weitblick|ap||||||z9|16s|mo
+Haus Geng|ap|||Mühlbachstraße 2|88697||ys|y8|mo
+Haus Harder|ap||||||113|16k|mo
+Haus Hinz|ap||||||10f|14r|mo
+Haus Koch|ap||||||yw|17p|mo
+Hofgut Wiggenweiler|ap||||||142|192|mo

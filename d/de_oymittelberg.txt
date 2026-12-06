@@ -1,0 +1,69 @@
+@de_oymittelberg|47.5|10.3|de|Oy-Mittelberg
+Oy Hotel|h||21|Gewerbepark 16|87466||170|18s|o
+Appartement-Hotel Allgayer|ap|4|6||||14b|165|o
+Ferien- und Seminarhaus Allgäu Scheune "Haus Haslach"|ah||||||zz|19z|o
+Ferienhof Alfons Ostheimer|mh||||||12g|1hy|o
+Ferienhof Böck|mh||||||102|14s|o
+Ferienhof Herz - Zimmer + Ferienwohnung|mh||||||10i|154|o
+Ferienhof Schmid - Zimmer + FeWo|mh||||||10d|14z|o
+Gasthaus Krone - Zimmer|mh||||||130|11h|o
+Gästehaus Eckstein|mh||||||12q|11d|o
+Gästehaus Hensel - Zimmer + FeWo|mh||||||10b|14t|o
+Gästehaus Karoline - Zimmer ü FeWo|mh||||||zx|19a|o
+Gästehaus Ute - Zimmer + FeWe|mh||||||zf|18s|o
+Haus Anny Schall|mh||||||12t|11j|o
+Hotel Am Sonnenhang|h|||Sebastian-Kneipp-Weg 2|87466||14b|16z|o
+Hotel Oyer Hof|h||||||14c|16m|o
+Hotel Rose|h|3|||||12q|111|o
+Kurhaus Oy|h||||||135|17b|o
+Parkotel Tannenhof|h|4|||||13n|15x|o
+Pension Allgäu|mh||||||13y|17b|o
+Pension Berghäusl|mh||||||10l|14x|o
+Pension Grüntensee|h|||Grüntenseestraße 11|87466||zz|18b|o
+Pension Ries - Zimmer + FeWo|mh||||||12w|11o|o
+Rössle - Zimmer|mh||||||14k|169|o
+Vitalhotel Die Mittelburg|h|||Mittelburgweg 1-3|87466||12x|12a|o
+Wertacher Hof|mh||||||zw|18b|o
+Allgäuer Kneipphof - Ferienwohnung|ap||||||13s|15m|mo
+Allgäuer Kneipphof - Ferienwohnungen|ap||||||13t|15h|mo
+Alpenloft Allgäu|ap|||Stich 11|87466||14z|1go|mo
+Alpenstern Finy - Ferienwohnungen|ap||||||12t|11p|mo
+Berglandhof - Ferienwohnungen|ap||||||127|12e|mo
+Christliches Gästehaus "Vaterhaus" _ FeWo|ap||||||10r|15i|mo
+Erich Müller - Ferienwohungen + Zimmer|ap||||||109|14x|mo
+Ferienhaus "Hannes"|ch||||||13m|17l|mo
+Ferienhaus Oy|ch||||||13n|189|mo
+Ferienhof Blenk - Ferienwohnungen|ap||||||12h|18a|mo
+Ferienhof Ettensperger - Ferienwohnungen|ap||||||127|10r|mo
+Ferienhof Fischer - FeWo|ap||||||10k|14n|mo
+Ferienhof Hindelang - Ferienwohnung|ap||||||132|1f6|mo
+Ferienhof Höhl - Ferienwohnung|ap||||||1fr|1f7|mo
+Ferienhof Lechleiter - Ferienwohnungen|ap||||||10s|150|mo
+Ferienhof Linder - Ferienwohnungen|ap||||||12o|10r|mo
+Ferienhof Zobel - Ferienwohnungen|ap||||||137|11o|mo
+Ferienwohnung "Griass di"|ap||||||153|17u|mo
+Ferienwohnung Allgäublume|ap||||||14n|160|mo
+Ferienwohnung Bader|ap||||||143|17f|mo
+Ferienwohnung Bergkiefer|ap|||Im Edlen Feld 2|87466||13k|18c|mo
+Ferienwohnung Dischler|ap||||||139|12p|mo
+Ferienwohnung Dischler Bergblick|ap||||||13u|155|mo
+Ferienwohnung Dischler Panoramablick|ap||||||13v|15b|mo
+Ferienwohnung Filleböck|ap||||||12x|10y|mo
+Ferienwohnung Fischer|ap||||||10i|14s|mo
+Ferienwohnung Klaus|ap||||||14o|15m|mo
+Ferienwohnung Müller|ap||||||12g|10w|mo
+Ferienwohnung Rosengart|ap||||||198|yo|mo
+Haus Alpenruh - Ferienwohnung|ap||||||10o|14d|mo
+Haus Anneliese - Ferienwohnungen|ap||||||12y|11n|mo
+Haus Berg- & Seepanorama - Ferienwohnungen|ap||||||105|15j|mo
+Haus Festner - Ferienwohnungen|ap||||||13h|11x|mo
+Haus Panorama - FeWo|ap||||||12w|10m|mo
+Landhaus Feil - Ferienwohnung|ap||||||10g|14r|mo
+Landhaus Hochstatt - Ferienhaus|ch||||||15g|148|mo
+Landhaus Martha - FeWo|ap||||||12u|122|mo
+Landhaus Sonnenbichl|ap|4|||||13j|164|mo
+Mühlegghof - Ferienwohnung|ap||||||zj|19a|mo
+Oyer Ferienhaus|ap||||||15e|185|mo
+Villa Hilde - FeWo|ap||||||156|17z|mo
+Wohnpark Alpenhöhe - Ferienwohnungen|ap||||||159|17n|mo
+Zwerger|ch|3|||||10o|14x|mo

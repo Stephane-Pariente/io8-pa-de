@@ -1,0 +1,6 @@
+@de_unterbreizbach|50.6|9.8|de|Unterbreizbach
+Becker|mh|||Heinrich-Heine-Straße 2|36414||1ls|1fr|o
+H. Raillon|mh|||Linsengasse 1|36414||1j2|19o|o
+Kelten-Hotel Goldene Aue|h|||Goldene Aue 1|36414||1hn|1qj|o
+Krone|mh||||||1j3|1wm|o
+R. Ißbrücker|mh|||Räsaer Tor 6|36414||1j9|1a1|o

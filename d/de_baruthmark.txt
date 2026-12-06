@@ -1,0 +1,16 @@
+@de_baruthmark|51.8|13.2|de|Baruth/Mark
+Gasthaus Reuner|mh||4|Hüttenweg 18|15837||1r7|2xq|o
+Appartement Jeschke|mh||||||1sy|2ju|o
+Eva Daus|mh||||||1gi|17f|o
+Evchens Pension|mh|||Parkstraße 29|||24y|27a|o
+Gutshaus Petkus|mh|||Merzdorfer Straße 36|15837||1go|189|o
+Haus Hoher Golm|mh|||Ließener Dorfstraße 15b|15837||1jm|11h|o
+Museumsherberge Glashütte e.V.|mh|||Hüttenweg 12|15837||1qx|2yq|o
+Pension Sonnenhof Baruth|mh||||||26h|1iv|o
+Wolfgang Winzer|mh||||||1ti|2jp|o
+Zimmer H. Kühn|mh|||Rudolf-Breitscheid-Straße 60|15837||1va|2do|o
+Zimmervermietung Jürgen und Ursula Micke|mh|||Wiesenweg 11|15837||1vq|2eu|o
+Zum Schöbendorfer Busch|h||||||1xp|1t5|o
+Zum kühlen Grunde|h||||||1jh|13z|o
+Chalet (nom non renseigné)|ch||||||1qw|2yj|mo
+Ferienbauernhof Neu-Domigk|ap|||Groß Zieschter Dorfstraße 2a|15837||1ga|27z|mo

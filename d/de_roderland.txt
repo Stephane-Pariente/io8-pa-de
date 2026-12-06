@@ -1,0 +1,5 @@
+@de_roderland|51.3|13.3|de|Röderland
+Central|mh|||Hauptstraße 48|04932||104|1hu|o
+Landgasthof und Hotel Schleusenhaus|h|||Riesaer Straße 158|04932||y8|1c8|o
+Museumsrestaurant ''Hotel Röderschänke''|h||||||12r|14n|o
+Ferienwohung Altes Pfarrhaus|ap|||Alte Dorfstraße 4|04932||19m|1a2|mo

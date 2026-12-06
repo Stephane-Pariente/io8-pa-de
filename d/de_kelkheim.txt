@@ -1,0 +1,5 @@
+@de_kelkheim|50.0|8.2|de|Kelkheim
+Schlosshotel Rettershof|h||35|Rettershof 5|65779||1b4|1rn|o
+Hotel Haus Rossert|h||22|Rossertstraße 1|65779||1be|1he|o
+Zum Wiesental|mh|||Langstraße 6a|65779||166|1pz|o
+FeWo Tante Mimi|ap|||Robert-Koch-Straße 80|65779||1ch|1js|mo

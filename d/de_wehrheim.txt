@@ -1,0 +1,19 @@
+@de_wehrheim|50.1|8.4|de|Wehrheim
+Limes Hotel|h||24|Bahnhofstraße 4|61273||1ki|1aw|o
+Gasthof Zum Engel|mh||10|Saalburgstraße 15|61273||1dx|13u|o
+Pension Diehl|mh|3|3|Saalburgstraße 16|61273||1dz|13y|o
+Pension Jahnel|mh|2|3|An der Hohl 5|61273||1kq|1cl|o
+Pension "Auwiese"|mh|3|2|In der Au 32|61273||1l0|196|o
+Ferienwohnung|ap|||Am Löschteich 11|61273||1dn|133|mo
+Ferienwohnung "Im Weihergarten"|ap|||Borngasse 10|61273||1rp|1mc|mo
+Ferienwohnung Budecker|ap|3||Breslauer Straße 12|61273||1k0|1c7|mo
+Ferienwohnung Erdmann|ap|3||Bruchwiesenweg 3|61273||1dn|139|mo
+Ferienwohnung Fischer|ap||||||1r2|1kn|mo
+Ferienwohnung Geißler|ap|||Feldbergstraße 1a|61273||1dw|13s|mo
+Ferienwohnung Landvogt|ap|||Obernhainer Weg 27|61273||1jh|19z|mo
+Ferienwohnung Lippold|ap||||||1rs|1ob|mo
+Ferienwohnung Mayer|ap|||Töpferstraße 52|61273||1lh|19a|mo
+Ferienwohnung Weber|ap|||Im Grund 8|61273||1ej|14o|mo
+Ferienwohnung Wroko|ap|||Banggartenweg 1|61273||1e6|140|mo
+Wanderheim|ch||||||1ng|1t7|mo
+Wellness-Ferienwohnung Nedwed|ap|5||Obernhainer Weg 29|61273||1jf|19x|mo

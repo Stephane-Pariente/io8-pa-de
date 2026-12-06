@@ -1,0 +1,7 @@
+@de_kahlammain|49.9|8.8|de|Kahl am Main
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Am Leinritt|h|||Am Leinritt 2|63796||19o|1h8|o
+Hotel Dörfler Garni|h|||Westring 10|63796||19o|1kl||1
+Hotel Villa Romana|h||||||1ag|1bg|o
+Hotel Zeller|h|||Aschaffenburger Straße 2|||1at|1l9|o
+Weller|h|||Aschaffenburger Straße 12|||1ak|1l7|o

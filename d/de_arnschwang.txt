@@ -1,0 +1,8 @@
+@de_arnschwang|49.1|12.7|de|Arnschwang
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Brunnerhof|h|||Kirchgasse 13|93473||1bo|w8|o
+Natur- Wohlfühlhotel Brunner Hof OHG|h|4||Kirchgasse 13|93473|||||1
+Natur- Wohlfühlhotel Brunner Hof OHG|h|||Kirchgasse 13|93473|||||1
+Natur- Wohlfühlhotel Brunner Hof OHG|h|4||Kirchgasse 13|93473|||||1
+Ferienwohnungen Baumgartner Alois|ap||||||1dp|wx|mo
+Trettingerbauer|ap|||Tretting 16|93473||||m|1

@@ -1,0 +1,8 @@
+@de_olbersdorf|50.7|14.6|de|Olbersdorf
+Haus am See|h|4||Südstraße 14|02785||1ht|1ek|o
+Hotel Bahnhof Bertsdorf|h|||Am Bahnhof Bertsdorf 1|02785||1b0|14s|o
+Olbersdorfer Hof|h|||Oybiner Straße 1|02785||19m|18b|o
+Appartement touristique (nom non renseigné)|ap||3|August-Bebel-Straße 168|02785||1ca|1bi|mo
+Hauserhütte|ch||2|Rosa-Luxemburg-Straße 56|02785||1ae|16o|mo
+Empfangsgebäude|ap|||Am Bahnhof Bertsdorf 2|02785||1at|14t|mo
+Ferienwohnung im "Kleinbahnhof"|ap||||||1bh|1aj|mo

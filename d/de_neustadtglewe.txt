@@ -1,0 +1,4 @@
+@de_neustadtglewe|53.2|11.4|de|Neustadt-Glewe
+Pension "Altes Burghotel"|mh|||Burgstraße 5|19306||1em|1fo|o
+Schlosshotel Neustadt-Glewe|h||||||1ep|1g8|o
+Hôtel (nom non renseigné)|h|||Schweriner Straße 43|19306||1fx|1an|mo

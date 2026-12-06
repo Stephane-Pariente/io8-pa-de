@@ -1,0 +1,4 @@
+@de_eggolsheim|49.6|10.9|de|Eggolsheim
+Brauereigasthof Pfister|h|||Eggerbachstraße 22|91330||1g5|1hd|o
+Landgasthof Zehner|h|||Feuersteinstraße 55|91330||1hy|1mi|o
+Chalet (nom non renseigné)|ch|||97|91330||1b9|1h1|mo

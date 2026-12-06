@@ -1,0 +1,4 @@
+@de_hudeoldenburg|53.0|8.2|de|Hude (Oldenburg)
+Chalet (nom non renseigné)|ch||||||y1|z4|mo
+Hof Heinemann|ap|||Neuenweger Reihe 18|27798||y1|z4|mo
+Hof Stolle|ch||||||ya|y9|mo

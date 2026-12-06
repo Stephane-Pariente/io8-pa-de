@@ -1,0 +1,7 @@
+@de_mulheimandermosel|49.8|6.9|de|Mülheim an der Mosel
+Weisser Bär|h||35|Moselstraße 7|54486||vp|uy|o
+Hotel Moseldomizil|h|3|18|Hauptstraße 52|54486||v9|uy|o
+Hotel zur Post|h|||Hauptstraße 65|54486||vc|uw|o
+Weingut Bottler|mh|||Hauptstraße 11|54486||v2|to|o
+Weinromantikhotel Richtershof|h||||||vd|vk|o
+Ferienhaus Birgit|ch|||Bergfried 5|54486||uu|vg|mo

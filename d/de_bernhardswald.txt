@@ -1,0 +1,8 @@
+@de_bernhardswald|0|0|de|Bernhardswald
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienhaus Auburger|ap|||Bosruck 3|93170||||m|1
+Ferienwohnung Bernhardswald|ap|||Im Burghof 4a|93170||||m|1
+Ferienwohnung Reisinger|ap|||Rammersberg 21|93170||||m|1
+Ferienwohnung Reisinger|ap|||Rammersberg 15|93170||||m|1
+Ferienwohnung Reisinger & Familie Weber|ap|||Rammersberg 17|93170||||m|1
+Ferienwohnung im ehemaligen barocken Pfarrhof|ap|||Wieden 3|93170||||m|1

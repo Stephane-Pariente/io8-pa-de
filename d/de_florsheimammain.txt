@@ -1,0 +1,6 @@
+@de_florsheimammain|49.9|8.3|de|Flörsheim am Main
+Flörsheimer Hof|h|||Alleestraße 18|65439||10p|zn|o
+Gästehaus am Kirschgarten|mh||||||zd|tj|o
+Karthäuser Hof|h|||Untermainstraße 19|65439||uo|z7|o
+Tor zum Rheingau|mh|||Rathausstraße 4|65439||zb|sg|o
+Waldesruhe|h||||||11u|zv|o

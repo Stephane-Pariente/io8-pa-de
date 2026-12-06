@@ -1,0 +1,3 @@
+@de_merenberg|50.4|8.0|de|Merenberg
+Pension Vöhler Weiher|mh|||Am Vöhler Weiher 1|||vx|1c1|o
+Ferienwohnung Neumühle|ap|||Neumühle 1|35799||wn|1gm|mo

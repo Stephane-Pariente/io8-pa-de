@@ -1,0 +1,16 @@
+@de_hansestadthavelberg|52.6|11.9|de|Hansestadt Havelberg
+Agnieszkas Pension|mh||||||1p7|1bk|o
+Alter Kornspeicher|mh||||||1q2|1cc|o
+Altstadtcafé|mh||||||1qt|1cc|o
+ArtHotel Kiebitzberg|h||||||1td|19j|o
+Erlebnispädagogisches Centrum Havelberg|ah|||Schulstraße 1|39539||1qc|1d0|o
+Fischerstube Warnau|mh|||Havelweg 7|39539||12k|29w|o
+Hotel am Hafen|h|||Bahnhofstraße 39|39539||1rj|1bc|o
+Pension Havelblick|mh|||Weinbergstraße 74|39539||1qn|1dz|o
+Pension an der Havel|mh|||Havelstraße 51|39539||1s4|1am|o
+Pension zur Schleuse|mh|||Ausbau Garzer Schleuse 1|39539||151|2ef|o
+Rittergut Todtenkopf|mh|||Waldfrieden 18|39539||1ut|2j1|o
+Zum Dorfkrug|mh|||Dorfstraße 34|39539||24v|16i|o
+Zur Alten Post|mh||||||1q4|1c7|o
+Ferienwohnung Püttmann|ap||||||163|2c3|mo
+Havelhöfe Garz|ap|||Alte Kirchstraße 5-6|39539||16n|2be|mo

@@ -1,0 +1,6 @@
+@de_ihlow|53.2|7.3|de|Ihlow
+Gästehaus am Ihler Meer|mh|||1. Kompanieweg 3A|26632||1md|12v|o
+Ferienhaus Gerti|ap|||Wieke 28|26632||1j1|ze|mo
+Ferienwohnung Kajüte|ap||||||1uk|zk|mo
+Ferienwohnung Ponywiese|ap|||Wieke 29|26632||1iv|xz|mo
+Ferienwohnung Sterrenberg|ap|||Bangsteder Weg 36|26632||1kz|10s|mo

@@ -1,0 +1,26 @@
+@de_treiskarden|50.0|7.1|de|Treis-Karden
+Hotel Brauer|h||35|Moselstraße 26|56253||1er|1k1|o
+Hotel Mayzer|h|3|30|Moselallee 13|56253||1cn|1jk|o
+Alte Weinstube Burg Eltz|mh||7||||1f5|1k2|o
+Gästehaus Weingut Knaup|mh|4|5||||1by|1jm|o
+Gästezimmer Ludmilla Quickert|mh||4|Kastellauner Straße 37|56253||1ce|1kw|o
+Gästehaus Barz|mh||1||||1ee|1jg|o
+Gästezimmer Löhr|mh||1|Kastellauner Straße 8|56253||1cg|1k5|o
+Bike Inn|mo|||Brückenstraße 17|56253||1ct|1k6|o
+Gasthaus Gräf|mh|||Lisbergstraße 2|56253||1c2|1k1|o
+Gästehaus "Am Markt"|mh|||Am Markt 1|56253||1c7|1jv|o
+Gästehaus "Villa Cornely"|mh|||Moselstraße 27|56253||1eo|1jz|o
+Gästehaus Hanna Fuhrmann|mh|||Forststraße 52|56253||1as|1l2|o
+Hotel Reis|h|||Moselallee 23|56253||1cd|1jd|o
+Hotel-Restaurant Ostermann|h|||Lützbachtal 1|56253||1en|1vs|o
+Hotel-Weinhaus Am Stiftstor|h||||||1et|1ju|o
+Landhaus "Unter den Weinbergen"|mh||||||1e6|1j8|o
+Pension Bartolini|mh|||Kirchstraße 2|56253||1c3|1jy|o
+Pension Neef|mh|||Auf der Hohl 12|56253||1ay|1lg|o
+Schloß-Hotel Petry|h|4||St.-Castor-Straße 80|56253||1e7|1jf|o
+Weingut Gästehaus Castor|mh||||||1bz|1jj|o
+Ferienhaus Apple Tree|ch|||Kernstraße 9|56253||1f5|1jz|mo
+Ferienhaus Barz|ch|||St.-Castor-Straße 62|56253||1ed|1ji|mo
+Ferienwohnung Barz|ap||||||1ee|1jf|mo
+Ferienwohnung Letsch|ap|||Lindenplatz 2|56253||1f0|1jt|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wildburgmühle 1|56253||19v|1iw|mo

@@ -1,0 +1,27 @@
+@de_heinsberg|50.9|5.9|de|Heinsberg
+Villa Glanzstoff|h||9|Boos-Fremery-Straße 63|52525||17z|1ve|o
+Dorfschänke|mh|||Talstraße 119|52525||14n|1bo|o
+Gasthof Haus Nobis|mh|||Grebbener Straße 46|52525||165|1tg|o
+Hotel Hansen|h|||Erkelenzer Straße 59|52525||14h|1xu|o
+Hotel Sarah|h|||Erkelenzer Straße 22|52525||13o|1xb|o
+Hotel-Restaurant Corsten|h|||Hochstraße 99|52525||191|1i6|o
+Hotel-Restaurant Corsten|h|3||Hochstraße 160|52525||1a0|1iq|o
+Pension am Dom|h|||Linderner Straße 15A|52525||17x|1hy|o
+Tin Inn|h|||Industriestraße 51|52525||18t|1nq|o
+Ferienhaus "Studiowohnung Max"|ch|||Karkener Straße 23|52525||1jr|1du|mo
+Ferienhaus Elisabeth|ch|||Seeufer 11|52525||1c4|1hk|mo
+Ferienhaus Katharina|ch|||Seeufer 22|52525||1bj|1he|mo
+Ferienwohnung "Am Klösterchen"|ap|||Aphovener Straße 67|52525||19w|1ee|mo
+Ferienwohnung "Anna"|ap|||Waldenrather Weg 26|52525||16g|1ge|mo
+Ferienwohnung "Astrid"|ap|||Graf-von-Galen-Straße 79|52525||188|1xl|mo
+Ferienwohnung "Auf dem Hühnerhof"|ap|||Ilbertzstraße 79|52525||14z|1qs|mo
+Ferienwohnung "Haus Frieda"|ap|||Kampstraße 50|52525||16s|1q9|mo
+Ferienwohnung Lenzen|ap|||Schafhausener Straße 109|52525||16v|1pg|mo
+Ferienwohnung Maria Jennissen|ap|||Hochfeld 20|52525||1hh|1jj|mo
+Ferienwohnung Maria Schröder|ap|||Geilenkirchener Straße 36|52525||17l|1hl|mo
+Ferienwohnung Oligschläger|ap|||Professor-Florax-Straße 10|52525||1dl|1cm|mo
+Gästehaus Cosima|ch|4||Kuhlertstraße 71|52525||170|1n9|mo
+Hans Fleischhauer|ch|||Rurtalstraße 87|52525||13m|24d|mo
+Haus Stolz|ch|||Girmen 29|52525||1dh|1r8|mo
+Horster Hof|ch|||Horster Hof|52525||1ep|1qs|mo
+Tierische Ferienwohnung|ap|||Dorath 2|52525||10b|1jg|mo

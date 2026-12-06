@@ -1,0 +1,36 @@
+@de_varel|53.2|7.9|de|Varel
+Hotel & Restaurant Zum Störtebeker|h||7|An der Rennweide 2|26316||1x1|1of|o
+Altes Posthaus - Pension|mh|||An der Rennweide 38|26316||1wr|1nf|o
+Cafe und Heuhotel Eyting|h|||Rahlinger Straße 40|26316||1m7|19q|o
+Cao Lai|mh||||||1l8|1n5|o
+Haus Ulricke|mh||||||1w7|1ol|o
+Hotel Friesenhof|h|||Neumarktplatz 4-6|26316||1ia|1v9|o
+Hotel Graf Bentinck|h|||Dauenser Straße 7|26316||1wi|1pu|o
+Hotel Up'n Diek|h|||Edo-Wiemken-Straße 58|26316||1wz|1oh|o
+Resthouse Hostel|ah|||Mühlenteichstraße 55|26316||1d7|1ig|o
+Schnitzelstube|mh||||||119|27y|o
+Upstalsboom Landhotel Friesland|h|4||Mühlenteichstraße 78|26316||1cz|1e2|o
+Varel Bay Hotel|h|||Oldenburger Straße 32|26316||1gr|1tf|o
+Vareler Brauhaus Hotel|h|||Zum Jadebusen 164|26316||1og|1lg|o
+Bauern- und Pferdehof Funke|ch|||Zum Jadebusen 169|26316||1sn|1ow|mo
+Chalet (nom non renseigné)|ch|||Hollwert 33i|26316||1wg|1ob|mo
+Chalet (nom non renseigné)|ch|||An der Rennweide 20|26316||1wu|1nv|mo
+Ferienhaus Kleiner Friese|ch|||Hollwert 18b|26316||1wi|1o4|mo
+Ferienhaus Unter der Buche|ap||||||1v1|1oo|mo
+Ferienhof Sauer|ch|||Südende 4|26316||1us|1ph|mo
+Ferienwohnung Gröning|ap|||An der Rennweide 16|26316||1wx|1nx|mo
+Ferienwohnung SeeKiste|ap|||Schmidt-Rottluff-Straße 14|26316||1x1|1qr|mo
+Haus Elona|ch|||Edo-Wiemken-Straße 56e|26316||1ww|1og|mo
+Haus Friesia|ch|||Hollwert 33f|26316||1we|1oc|mo
+Haus Marcus|ch|||Hollwert 33k|26316||1wg|1oa|mo
+Haus Mare|ch|||Hollwert 33m|26316||1wg|1o9|mo
+Haus Moorhausen|ap||||||1p1|1uh|mo
+Haus am Nordseestrand|ap||||||1x0|1ni|mo
+Haus am See|ch|||Altjührdener Straße 53|26316||14q|1cu|mo
+Hus Huntjebloem|ch|||Störtebekerstraße 13|26316||1wx|1qg|mo
+Nordsee-Idyll|ap|||Am Alten Deich 4-6|26316||1wy|1p2|mo
+Schönberg GbR Vermietungsservice|ap|||Auf der Gast 28|26316||1we|1q1|mo
+Strandhus 1|ap||||||1wx|1ni|mo
+Strandhus 2|ap||||||1wy|1nj|mo
+Watt n Hus|ap|||Schmidt-Rottluff-Straße 24|||1xd|1qs|mo
+Witthus|ch|||Edo-Wiemken-Straße 27|26316||1w2|1ol|mo

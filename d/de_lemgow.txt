@@ -1,0 +1,4 @@
+@de_lemgow|52.8|11.1|de|Lemgow
+Hof Heuer|mh||2||||up|1q6|o
+Hof Tilsner|mh||||||tl|1z2|o
+Pension "Schwarzer Peter"|mh|||Marienstraße 8|29485||xa|1gc|o

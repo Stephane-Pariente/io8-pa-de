@@ -1,0 +1,6 @@
+@de_ditzingen|48.7|8.9|de|Ditzingen
+Gaststätte Adler|h|||Schloßstraße 37|71254||140|10d|o
+Landgasthof Rose|h|||Schloßstraße 40-42|71254||143|10b|o
+PLAZA INN Blankenburg Ditzingen|h|4||Gerlinger Straße 27|71254||ym|1aw|o
+PLAZA INN Stuttgart-Ditzingen|h|||Stettiner Straße 27|71254||10a|18z|o
+PLAZA Residence Stuttgart-Ditzingen|h|||Stettiner Straße 25|71254||10b|195|o

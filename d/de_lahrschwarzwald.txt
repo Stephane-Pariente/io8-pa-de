@@ -1,0 +1,15 @@
+@de_lahrschwarzwald|48.2|7.7|de|Lahr/Schwarzwald
+Adler|h|||Reichenbacher Hauptstraße 18|77933||102|1qh|o
+City Hotel Eisberg|h|||Alte Bahnhofstraße 6|77933||12e|1ar|o
+Dammenmühle|h|||Dammenmühle 1|||yp|18n|o
+Freizeithof Langenhard|ah||||||vc|1lh|o
+Grüner Baum|h||||||14u|1ed|o
+Haus am See|mh||||||yo|18i|o
+Hotel Schwanen|h|||Gärtnerstraße 1|77933||13a|1d7|o
+Hotel Wacker|h||||||12k|1bh|o
+Hotel am Westend|h|||Schwarzwaldstraße 97|77933||12k|12e|o
+Euro Inn|ap||||||164|yo|mo
+Ferienwohnung "Am Schiessrain"|ap||||||149|1ae|mo
+Ferienwohnung Annemarie|ap||||||107|141|mo
+Maison d'hôtes (nom non renseigné)|mh||||||10o|yd|mo
+Palais Wunderlich|ap||||||139|1ah|mo

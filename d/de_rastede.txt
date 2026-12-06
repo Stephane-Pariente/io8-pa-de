@@ -1,0 +1,7 @@
+@de_rastede|53.1|8.0|de|Rastede
+Schlosspark-Hotel Hof von Oldenburg|h||38|Oldenburger Straße 199|26180||13o|1j4|o
+Akademiehotel|h||||||11e|1kl|o
+Gästehaus Hankhausen|h|||Loyer Weg 97|26180||10h|1pp|o
+Meyerei|h||||||195|1l9|o
+Residenz-Hotel Zum Zollhaus|h|4||Kleibroker Straße 139|26180||198|1lf|o
+Hôtel (nom non renseigné)|h||||||199|1l8|mo

@@ -1,0 +1,3 @@
+@de_schwentinental|54.1|10.1|de|Schwentinental
+Hotel Rosenheim|h|||Preetzer Straße 1-3|24223||1d4|14v|o
+Klausdorfer Hof|h|||Schwentinestraße 2|24222||1m9|vd|o

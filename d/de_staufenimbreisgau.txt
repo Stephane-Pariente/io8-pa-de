@@ -1,0 +1,39 @@
+@de_staufenimbreisgau|47.7|7.6|de|Staufen im Breisgau
+Die Krone|h||||||1ep|10e|o
+Gasthaus zum Löwen|h||||||1ei|10j|o
+Goethe Schwarzwald Boutiquehotel|h|||Hauptstraße 3|79219||1f6|10e|o
+Jägerhof|h|||Etzenbach 15|79219||19l|184|o
+Kreuz-Post|h||||||1ec|10b|o
+Landgasthaus Etzenbach|h|||Etzenbach 22|79219||19j|188|o
+Zum Hirschen|h||||||1es|10h|o
+Appartement Rosengarten|ap||||||1fd|11b|mo
+Ferienhaus am Kropbach|ap||||||19f|15x|mo
+Ferienwohnung "Am Schlossberg"|ap||||||1fp|zw|mo
+Ferienwohnung Burg-/Vogesenblick|ap||||||1ei|11r|mo
+Ferienwohnung Burgblick|ap||||||1f8|103|mo
+Ferienwohnung Bühler Avouac|ap||||||1e9|111|mo
+Ferienwohnung Dux|ap||||||1f1|11l|mo
+Ferienwohnung Ehrath|ap||||||1a3|16j|mo
+Ferienwohnung Fuss|ap||||||1ek|11b|mo
+Ferienwohnung Gill|ap||||||1ek|117|mo
+Ferienwohnung Grünmatten|ap||||||1fp|zb|mo
+Ferienwohnung Katharina|ap||||||1f9|zx|mo
+Ferienwohnung Leonie|ap||||||1ep|10h|mo
+Ferienwohnung Prisma|ap||||||1fy|xi|mo
+Ferienwohnung Romantika|ap||||||1a1|16b|mo
+Ferienwohnung Seeblick|ap||||||1fl|zd|mo
+Ferienwohnung Staufen-Vogesenblick|ap||||||1e7|11i|mo
+Gartenappartement am Schlossberg|ap||||||1f7|119|mo
+Gästehaus Erler|ap||||||1en|10o|mo
+Gästehaus Heiß|ap||||||1fe|zx|mo
+Gästehaus Winterhalter|ap||||||1a3|16e|mo
+Gästehaus Zähringer|ap||||||1eg|11q|mo
+Haus Barth|ap||||||1f9|yq|mo
+Haus Ditfurth|ap||||||1et|129|mo
+Haus God|ap||||||1fz|xr|mo
+Haus Kurzweg|ap||||||1ea|112|mo
+Haus Tunselweg 12|ap||||||1f8|y6|mo
+Hofgut Mayer-Mühle|ap||||||1fj|zt|mo
+Romantikappartements Staufen|ap||||||1eo|10p|mo
+Weinloft Staufen|ap||||||1f1|103|mo
+Weitblick|ap||||||1f2|121|mo

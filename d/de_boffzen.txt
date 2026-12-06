@@ -1,0 +1,4 @@
+@de_boffzen|51.6|9.2|de|Boffzen
+Gästehaus Lehne|mh|||Steinbreite 17|37691||16b|1i6|o
+Hotel Garni Alte Post Boffzen|h|||Obere Dorfstraße 40|37691||14m|1fx|o
+Landgasthaus Weike|mh|||Untere Dorfstraße 17|37691||16a|1g5|o

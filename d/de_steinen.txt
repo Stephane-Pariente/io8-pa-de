@@ -1,0 +1,10 @@
+@de_steinen|47.5|7.6|de|Steinen
+Hotel Lijo|h||41|Bahnhofstraße 22|79585||134|11w|o
+Hotel Landgasthof zum Pflug|h|3||Im Hofacker 2|79585||1mt|119|o
+Hotel Tannenhof|h|||Friedrichstraße 9/1|79585||12s|14b|o
+Hotel-Restaurant Zum fröhlichen Landmann|h|||Hausmatt 3|79585||1nc|16x|o
+Höllsteiner Hof|h|||Friedrichstraße 65|79585||12r|17s|o
+Ferienwohnung Ortmann|ap|3||Lindenstraße 27|56244||npg|1kr|mo
+Ferienwohnung Sprang|ap|||Häfnetstraße 11|79585||14q|13a|mo
+Fremdenzimmer Merkt|ap|||Im Rebgarten 2|79585||195|zv|mo
+Wiesental-Lounge|ap|||Kanderner Straße 37/1|79585||14d|13t|mo

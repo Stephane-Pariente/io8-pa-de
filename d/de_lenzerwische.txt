@@ -1,0 +1,8 @@
+@de_lenzerwische|52.9|11.1|de|Lenzerwische
+Alte Fischerkate|h|||Lenzener Straße 35|19309||1d8|28k|o
+Elbeglück -Pension am Elbdeich|mh|||Lenzener Straße 13|19309||1dv|2dv|o
+Landhaus Elbeflair|mh|||Ringstraße 10|19309||1as|1sk|o
+Landhaus Lenzener Elbtalaue|mh||||||1gd|1ia|o
+Elbferienhaus am See|ch||2|Pappelweg 17|19309||19t|1zs|mo
+Elbtaumel / Atemtiefe|ap|||Lenzener Straße 9|19309||1e2|2ek|mo
+Pfarrhaus Mödlich|ap|||Lenzener Straße 23|19309||1da|2a4|mo

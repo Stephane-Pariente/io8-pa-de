@@ -1,0 +1,8 @@
+@de_rohrdorf|47.6|12.0|de|Rohrdorf
+Gästehaus Poststadl|h|||Dorfplatz 11|83101||1iu|1b6|o
+Hotel Garni Christl|h|||Anzengruberstraße 10|83101||1kb|18r|o
+Hotel zur Post - Gasthof & Metzgerei|h|||Dorfplatz 14|83101||1io|1b3|o
+Huber Hof|mh||||||1lb|1sp|o
+Pension Mariandl|mh|||Hartseestraße 2|83101||1ma|1hu|o
+Ferienwohnung Rupp|ap|||Entbuch 4|83101||1hi|1p0|mo
+Schusterhäusl|ap||||||1eb|1n0|mo

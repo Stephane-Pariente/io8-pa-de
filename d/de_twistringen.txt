@@ -1,0 +1,5 @@
+@de_twistringen|52.6|8.5|de|Twistringen
+Classico|h|||Große Straße 21|27239||1jg|12l|o
+Das kleine Lokal|h||||||1is|129|o
+Wüppenhorst|mo||||||1ku|158|o
+Zur Börse|h|||Bahnhofstraße 71|27239||1hr|14h|o

@@ -1,0 +1,5 @@
+@de_stegen|47.8|7.8|de|Stegen
+Die Sonne|h|||Oberbirken 7|79252||1du|1bs|o
+Klausenhof|mh|||Hintereschbach 25|||1p8|1f5|o
+Landhotel Falken|h||||||1go|156|o
+Appartement touristique (nom non renseigné)|ap|||Scherlenzendobel 6|79252||1ot|1kb|mo

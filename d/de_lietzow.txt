@@ -1,0 +1,5 @@
+@de_lietzow|54.3|13.4|de|Lietzow
+Gästehaus Lietzow|h||23|Waldstraße 59a|||1f7|uo|o
+Project Bay|mh||||||1fn|tj|o
+Haus Seeburg|ch|||Waldstraße 51a|18528||1er|u9|mo
+Haus der Seeadler|ap|||Südstraße 4|18528||1kf|112|mo

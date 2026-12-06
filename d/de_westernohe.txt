@@ -1,0 +1,7 @@
+@de_westernohe|50.4|7.9|de|Westernohe
+Hans-Fischer-Haus|ah|||Zum Weitstein 50|56479||1hq|1m7|o
+Haus unterm Kissel|ah|||Zum Weitstein|||1hs|1mi|o
+Jagdhaus|ah||||||1ip|1nf|o
+Trupphaus|ah||||||1ik|1n8|o
+Chalet (nom non renseigné)|ch||5||||1ge|1zd|mo
+Chalet (nom non renseigné)|ch||||||1lg|1fj|mo

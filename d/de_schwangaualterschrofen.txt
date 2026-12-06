@@ -1,0 +1,15 @@
+@de_schwangaualterschrofen|47.4|10.6|de|Schwangau-Alterschrofen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Waldmann|h||20|Parkstr. 5|87645||19z|z3||1
+Hotel-Pension Schwansee|x||10|Parkstraße 9|87645||19r|ze||1
+Landhaus Alpenrose|x||5|Sonnenweg 1|87645||||m|1
+Ferienhaus Neuschwanstein|x||3|Pilgerschrofenweg 14|87645||||m|1
+Haus am Kienberg|x|5|3|Bullachbergweg 10|87645||1a6|z3|m|1
+Haus Sonnenweg|x||2|Sonnenweg 2|87645||||m|1
+Dr. Manfred Müller|x||1|Schlagsteinweg 8|87645||||m|1
+Ferienwohnung Alpenliebe|x|3|1|Schlagsteinweg 6|87645||||m|1
+Ferienwohnung Andrea Weiss|x||1|Säulingweg 1|87645||||m|1
+Ferienwohnung Merlet|x||1|Schlagsteinweg 7|87645||||m|1
+Ferienwohnung Schuh|x|4|1|Schlagsteinweg 4|87645||||m|1
+Ferienwohnung Vogt|x||1|Säulingweg 3|87645||||m|1
+Haus Bullachberg|x||1|Bullachbergweg 9|87645||||m|1

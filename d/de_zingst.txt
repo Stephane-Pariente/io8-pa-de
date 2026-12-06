@@ -1,0 +1,69 @@
+@de_zingst|54.3|12.5|de|Zingst
+Hotel Schlösschen Sundische Wiese|h|4|15||||10q|2bo|o
+Aparthotel Zingst|h||||18374||12z|1ex|o
+Boddenhus|h|||Hafenstraße 4|18374||10q|1gi|o
+Feriencamp Am Hafen|mh|||Werftstraße 9|18374||10q|1fo|o
+Haus 54|ah|||Hanshäger Straße 3a|18374||11r|1kw|o
+Haus Hugo|mh|||Landstraße 14a|18374||10t|1sj|o
+Haus Hugo Zingst|mh|||Landstraße 14|18374||10u|1sm|o
+Haus Strandeck|mh|||Darßer Weg 18|18374||12m|1dv|o
+Hotel & Pension Inselparadies|h|||Klosterstraße 20a|18374||12p|1et|o
+Hotel Am Deich|h|||Seestraße 79|18374||132|1bv|o
+Hotel Marks|h|||Weidenstraße 17|18374||10z|1io|o
+Hotel Restaurant Seebrücke|h|||Seestraße 53|18374||130|1f2|o
+Hotel STONE|h|||Inselweg 1-2|18374||11j|1km|o
+Hotel Vier Jahreszeiten|h|4||Boddenweg 2|18374||11a|1ki|o
+Kurmittelzentrum Zingst|mh||||||12d|1ho|o
+Meerlust|h|4||Seestraße 73|18374||130|1cw|o
+Pension Rheinland|mh|||Birkenstraße 3|18374||12z|1jb|o
+Residenz am Strand|h|4||Seestraße 70|18374||12z|1dm|o
+Strandhotel Zingst|h|4||Seestraße 60|18374||12y|1eb|o
+martas Gästehäuser Zingsthof|mh|||Landstraße 1|18374||12w|1pc|o
+Zeese Sabine|ap||5|Strandstraße 19|18374||11d|1en|mo
+Carpe Diem|ch||4|Lindenstraße 29|18374||11u|1hh|mo
+FeWo Sehnsucht Nr. 2|ap||3|Strandstraße 48|18374||128|1ex|mo
+FeWo Sehnsucht Nr. 4|ap||3|Strandstraße 48|18374||129|1ex|mo
+Blaues Haus|ap||2|Störtebekerstraße 4|18374||12n|1fr|mo
+Abendsonne 1 und 2|ap|||Sonneneck 8|18374||11g|1c5|mo
+Achtern Diek|ch||||||130|1sj|mo
+Appartement touristique (nom non renseigné)|ap|||Birkenstraße 15a|18374||129|1jk|mo
+Appartementgruppe "Zur Hanse"|ch|||Prerower Straße 4a|18374||12c|1eb|mo
+BSW Ostseeperle|ch|||Am Bahndamm 79|18374||12k|1bi|mo
+Bernsteinhaus|ch|||Seestraße 46|18374||133|1gc|mo
+Boddenkoje|ap|||Mühlenstraße 4|18374||10m|1fk|mo
+Chalet (nom non renseigné)|ch||||||12d|1e5|mo
+Chalet (nom non renseigné)|ch|||Lindenstraße 57|18374||121|1il|mo
+Deichhof Zingst|ap|||Hirtenweg 14|18374||z8|1d9|mo
+Ferienhaus Am Kurpark|ch|||Nehmzowsgang 6|18374||128|1fc|mo
+Ferienhaus Am Strand|ch|||Seestraße 5|18374||136|1k6|mo
+Ferienhaus Ankalath|ch|||Neue Reihe 11a|18374||11h|1e1|mo
+Ferienhaus Herzmuschel|ch||||||11h|1dw|mo
+Ferienhaus Meerle|ap||||||11h|1d9|mo
+Ferienhaus Mein Panama|ch|||Neue Reihe 15b|18374||11g|1dv|mo
+Ferienhaus Seatime Mare|ch|||Neue Reihe 3d|18374||11s|1dx|mo
+Ferienhaus Seatime Nauta|ch|||Neue Reihe 3b|18374||11t|1dx|mo
+Ferienhaus Seatime Navis|ch|||Neue Reihe 3c|18374||11s|1dx|mo
+Ferienhaus Seatime Portus|ch|||Neue Reihe 3e|18374||11r|1dy|mo
+Ferienhaus Sehnsucht|ch|||Störtebekerstraße 3e|18374||12q|1fl|mo
+Ferienhaus Sturmmöwe|ch|||Dorfstraße 11|18374||z0|1u0|mo
+Ferienhaus Sünneck|ch|||Likedeeler Weg 15|18374||124|1fo|mo
+Ferienhaus Unikate|ch|||Neue Reihe 13|18374||11h|1dz|mo
+Ferienhaus ZENO|ch|||Friedenstraße 12|18374||11v|1ef|mo
+Ferienvermietung Krause|ap|||Bahnhofstraße|18374||11s|1dj|mo
+Ferienwohnung Bölter|ap|||Neue Reihe 35|18374||113|1dw|mo
+Ferienwohnung Seeschwalbe Zingst|ap|||Friedenstraße 32a|18374||11x|1da|mo
+Ferienwohnung Villa Regulus|ap|||Neue Reihe 43|18374||10z|1e1|mo
+Ferienwohnungen Zingst - Birkmaase 12-18|ap||||||11i|1do|mo
+Haus Finkennest|ch|||Schulstraße 48|18374||116|1d9|mo
+Haus Kathrin|ch|||Darßer Weg 6|18374||12l|1e4|mo
+Hitzblech|ap|||Heideweg 4|18374||11x|1jr|mo
+Kiek över|ch||||||12z|1pt|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wiesenstraße 1|18374||10k|1e6|mo
+Silbermöwe Zingst|ch|||Wiesenstraße 69c|18374||10y|1c0|mo
+Strandrose|ap|||Rosenberg 39|18374||12y|1hz|mo
+Trafohaus Zingst|ap|||Lindenstraße 33|18374||11v|1hi|mo
+Tu Hus in Linde Eck (blaues Haus)|ch|||Lindenstraße 53a|18374||11x|1il|mo
+Tu Hus in Linde Eck (rotes Haus)|ch|||Lindenstraße 53|18374||11y|1il|mo
+Villa Deichgraf|ch|||43a|18374||133|1h2|mo
+Villa Regulus|ch|||Neue Reihe 43|18374||10z|1e1|mo
+Windflüchter|ch|||Seestraße 5a|18374||136|1k6|mo

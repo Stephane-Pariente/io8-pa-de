@@ -1,0 +1,8 @@
+@de_visselhovede|52.8|9.3|de|Visselhövede
+Jeddinger Hof|h|3|60|Heidmark 1|27374||1bd|1n9|o
+Hansenhof|h||20|Nindorfer Eichende 2|27374||1fm|1vt|o
+Hotel und Tagungszentrum Luisenhof|h|4||Worthstraße 10|27374||1ei|24k|o
+Kregers Hof|mh|||1|27374||119|1c3|o
+Ostermanns Hof|mh||||27374||11c|1e4|o
+Inge Seel|ch||||||1lb|2b1|mo
+Pferdehof Luessen|ap||||||14x|yi|mo

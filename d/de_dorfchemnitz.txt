@@ -1,0 +1,5 @@
+@de_dorfchemnitz|50.6|13.3|de|Dorfchemnitz
+Gaststätte & Pension "Alte Mühle°|mh|||Hauptstraße 204|09619||15p|y8|o
+Wolfsgrunder Festhof|mh|||Wolfsgrund 20|09619||1bp|v3|o
+Appartement touristique (nom non renseigné)|ap|||Hauptstraße 204b|09619||15h|ye|mo
+Ferienhaus Drechsel|ch|||Wolfsgrund 1A|09619||1bx|yf|mo

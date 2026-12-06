@@ -1,0 +1,34 @@
+@de_ulmen|50.0|6.8|de|Ulmen
+Bürgerstube|h|||Alter Postplatz 3|56766||1mb|1ds|o
+Eifelcottage - Haus Vulkan|mh|||Am Sonnenberg 22|56766||1im|196|o
+Eifelcottage - Rehwiese|mh|||Auf dem Kooten 34|56766||1j3|18v|o
+Eifelvereinshaus|mh|||Eifel-Maar-Park 13|56766||1mq|19g|o
+Gasthaus Kutscheid|mh|3||Üßbachtalstraße 2|56766||1je|181|o
+Pension Haus Christina|mh|||Wiesenstraße 12|56766||1on|1b7|o
+Schaaf|mh|||Winkelstraße 27|56766||1ln|1dy|o
+Ferienhaus Gitte|ch|4|6|Winkelstraße 17|56766||1lu|1dt|mo
+Chalet (nom non renseigné)|ch||4|Am Rothbaum 22|56766||1im|19j|mo
+Eifelcottage - Wildvogel|ch|||Am Sonnenberg 11|56766||1j0|18t|mo
+Ferienhaus am Maibüsch|ch|||Im Maibüsch 15|56766||1pq|19l|mo
+Ferienhaus am Waldrand|ch|||Im Maibüsch 13|56766||1pr|19q|mo
+Fewo Burgblick|ap|||Auf dem Acker 19|56766||1m1|1d5|mo
+Fewo Diederichs|ap|||In der Lay 6|56766||1ma|1e6|mo
+Fewo Dietzen|ap|||Mühlenweg 12|56766||1l7|1er|mo
+Fewo Eifel|ap|||Fronwiese 12|56766||1ld|1dt|mo
+Fewo Familie Weyers|ap|||Ulmener Straße 30|56766||1jv|18s|mo
+Fewo Hauprich|ap|||Floriansweg 15|56766||1kz|1df|mo
+Fewo Höfs|ap|||Im Großen Garten 37|56766||1lq|1fo|mo
+Fewo Jegen|ap|||Dechant-Bungart-Straße 24|56766||1kv|1dg|mo
+Fewo Laux|ch|||Furth 7|56766||1qu|18c|mo
+Fewo Lülsdorf|ap|||Im Großen Garten 70|56766||1me|1g1|mo
+Fewo Mindermann|ap|||Auf dem Höchst 10|56766||1lr|1d5|mo
+Fewo Naumann|ap|||Floriansweg 24|56766||1l2|1dd|mo
+Fewo Neuert|ap|||Kelberger Straße 15a|56766||1np|1bn|mo
+Fewo Thomas|ap|||Fronwiese 20|56766||1lb|1dg|mo
+Fewo Tunne - Eck|ap|||Bachstraße|56766||1mc|1dr|mo
+Fewo Wagner|ap|||Rosenstraße 7|56766||1nx|1p1|mo
+Haus André|ap|||Auf dem Kooten 5|56766||1jb|191|mo
+Haus Kleewiese|ch|||Kleewiesenweg 41|||1lx|1gw|mo
+Haus Tina|ap|||Waldstraße 11|56766||1ok|1b4|mo
+Maarhexenhaus|ap|||Bergweg 7|56766||1lz|1ga|mo
+Zur Burg|ch|||Burgfrieden 9|56766||1m2|1e7|mo

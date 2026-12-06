@@ -1,0 +1,12 @@
+@de_badgrund|51.6|10.0|de|Bad Grund
+Pension Talblick|mh||10|Grüne Tanne 26|||1lb|1se|o
+Bikerhotel Harmonie|h|||Pfarrwiese 56|37539||1lk|1y1|o
+Landgasthaus Kronprinz|mh||||||1jc|1gp|o
+Naturkost-Hotel Harz|h|||Von-Eichendorff-Straße 18|37539||1m8|1wc|o
+Parkhotel Flora|h|||Schurfbergstraße|37539||1mf|1uo|o
+Pension Haus Martha|mh|||Am Kurpark 2|37539||1lv|1vo|o
+Pension Rheingold Garni|mh|||Von-Eichendorff-Straße 4|||1ls|1w1|o
+Pension Villa Pusteblume|mh|||Am Kurpark 1|37539||1lu|1vq|o
+Pension Waldhaus|mh|||Hübichsteg 5|37539||1mv|1uc|o
+Harzverbunden Waldquartier|ch|||Kelchtal 41|37539||1ly|1rv|mo
+Naturfreundehaus Badenhausen|ch|||Am Breitenberge 10|37539||1ay|1ou|mo

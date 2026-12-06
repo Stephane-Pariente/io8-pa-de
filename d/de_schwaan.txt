@@ -1,0 +1,5 @@
+@de_schwaan|53.8|11.9|de|Schwaan
+Hotel Deutsches Haus|h||9|Mühlenstraße 1|18258||133|1la|o
+Gästehaus Schwaan|mh||||||11q|1js|o
+Speicher Pension|mh|||Kirchenstraße 1|18258||12u|1lf|o
+Apartment Grenzer Ökohof|ap||||||1al|v5|mo

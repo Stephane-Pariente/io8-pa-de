@@ -1,0 +1,14 @@
+@de_schloholtestukenbrock|51.7|8.5|de|Schloß Holte-Stukenbrock
+Gasthof zur Post|h|||Hauptstraße 13|33758||1mu|17v|o
+Holter Schloßkrug|h|||Schlossstraße 100|33758||1jg|s2|o
+Hotel Pension Sennetreff|h|||Lippstädter Weg 25|33758||1as|1dp|o
+Kösters|h|||Hauptstraße 4|33758||1mx|17d|o
+Moe’s Diner|h|||Bielefelder Straße 32|33758||1q1|wm|o
+Pension Dirkschnieder|mh|||Flugplatzstraße 18|33758||1nj|177|o
+Pension Ottenheide|h|||Ottenheide 56a|33758||1n3|19n|o
+Schniedermann|h|||Oerlinghauser Straße 33|33758||1n8|ue|o
+Senne-Hotel|h|||Bokelfenner Straße 11|33758||1n9|17n|o
+Westhoff|h|||Hauptstraße 24|33758||1ml|189|o
+Chalet (nom non renseigné)|ch||||||1ex|1d8|mo
+Chalet (nom non renseigné)|ch||||||1fb|1d5|mo
+Ferienwohnung Bories|ap|||Hubertusweg 6a|33758||1dq|1d2|mo

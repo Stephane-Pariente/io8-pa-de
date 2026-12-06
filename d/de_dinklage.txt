@@ -1,0 +1,8 @@
+@de_dinklage|52.5|7.9|de|Dinklage
+Landgasthaus Kathmann Gerling|h||25|Auf der Stadt 11|49413||xa|1oc|o
+Hotel Wiesengrund|h|||Lohner Straße 17|||18l|1xg|o
+Landgasthaus Krimpenfort|h|||Düper Straße 12|||117|21v|o
+Rheinischer Hof|h||||||18o|1rt|o
+Vila Vita Burghotel|h|||Burgallee 1|49413||17u|1u6|o
+Ökonomie|mh|||Burgallee 5|49413||16t|1t9|o
+Hackis Hütte|ch||||||1js|1ek|mo

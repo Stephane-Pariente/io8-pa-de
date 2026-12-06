@@ -1,0 +1,5 @@
+@de_eilenburg|51.3|12.4|de|Eilenburg
+Rialto|h||9|Torgauer Straße 45|04838||18n|1te|o
+Gasthaus und Pension Zum Heiteren Blick|mh|||Eilenburger Straße 7|04838||17v|1cf|o
+Pension "Am Park"|mh|||Bahnhofstraße 7|04838||17g|1t7|o
+Pension Heinzelberge|mh||||||184|1qf|o

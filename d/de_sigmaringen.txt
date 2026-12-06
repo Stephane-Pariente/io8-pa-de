@@ -1,0 +1,25 @@
+@de_sigmaringen|47.9|9.0|de|Sigmaringen
+Karls Hotel|h|4|70|In den Burgwiesen 7|72488||1gl|1ne|o
+Hotel Traube|h||18|Fürst-Wilhelm-Straße 19|72488||1fv|1o4|o
+BSW Wanderhaus Donautal|mh|||Furtäcker 30|72488||1ef|ta|o
+Backpackers Hostel an der Donau|ah|||Burgfeldenstraße 37/1|72488||1du|v5|o
+Bauernhaus mit Charme und Aussicht|mh||||||1dp|w8|o
+Donautalferien|mh|||Schiffgarten 3|72488||1e2|vw|o
+Eichamt|mh|||Donaustraße 15|72488||1fm|1n8|o
+Gasthof Donau|h|||Donaustraße 1|72488||1ft|1nl|o
+Goodstoneferien|mh||||||1dt|wb|o
+Gästehaus Pfefferle|mh||||||1ha|1m5|o
+Gästehaus Schmautz|h|||Im Muckentäle 33|72488||1gh|1hk|o
+Hof Hafersack|mh||||||1dp|wy|o
+Hohenzollern-Jugendherberge Sigmaringen|ah|||Hohenzollernstraße 31|72488||1ht|1pm|o
+Hotel Garni Jägerhof|mh|||Wentelstraße 4|72488||1hm|1od|o
+Hotel am Prinzengarten|h|||Bahnhofstraße 7|72488||1fv|1pq|o
+Ramsperger|mh||||||1dz|vo|o
+Zuhause mit Aussicht|mh||||||1d9|v3|o
+Apartment am Schloss|ap|||Fürst-Wilhelm-Straße 36|72488||1fy|1nu|mo
+Familie Seifried|ap||||||1dw|w2|mo
+Ferienwohnung Bahnhof Gutenstein|ap||||||1d7|xj|mo
+Gästehaus am Brunnenberg|ap||||||1i3|1oj|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wentelstraße 4/1|72488||1hk|1oe|mo
+Oberes Donautal|ch|||Gehrenweg 11|72488||1d1|w1|mo
+Schloss Suggenstein|ch|||Friedhofstraße 7|72488||1ds|1qh|mo

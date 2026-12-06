@@ -1,0 +1,5 @@
+@de_braak|53.5|10.1|de|Braak
+Stapelfelder Hof Christos Restaurant und Hotel|h||5||||t9|xe|o
+Braaker Krug|h|||Spötzen|22145||wa|128|o
+Hotel Garnilo|h||||||th|xm|o
+Zur Windmühle|h||||||u0|11t|o

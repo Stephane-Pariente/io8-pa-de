@@ -1,0 +1,5 @@
+@de_schwabstedt|54.2|9.0|de|Schwabstedt
+Hotel zur Treene|h|||An der Treene 5|25876||1i0|1fi|o
+Ferienwohnung Erhart|ap|||Burweg 22|25876||1i9|1gz|mo
+Ferienwohnung Lule|ap|||Schloßstraße 4|25876||1ij|1f0|mo
+Landhaus Seeth|ch|||Westerstraße 4|25878||1ad|18z|mo

@@ -1,0 +1,5 @@
+@de_uhlingenbirkendorf|47.6|8.2|de|Ühlingen-Birkendorf
+Gasthaus Zur Post|h|||Schwarzwaldstraße 77|79777||14h|w3|o
+Hirschen|h|||Schwarzwaldstraße 28|||15g|vc|o
+Pension Hilda Fechtig|mh|||Im Schelgen 1|79777||xq|ti|o
+Sonnenhalde|h||||||15v|tw|o

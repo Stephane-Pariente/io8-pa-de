@@ -1,0 +1,6 @@
+@de_hundsangen|50.3|7.8|de|Hundsangen
+Corners Inn|h||||||1ha|144|o
+ST. Hildegard von Bingen|h||||||1f2|179|o
+St. Hubertus|h||||||1f4|171|o
+Hôtel (nom non renseigné)|h||||||16u|1ft|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17h|1fl|mo

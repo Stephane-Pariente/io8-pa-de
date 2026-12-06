@@ -1,0 +1,11 @@
+@de_schelklingen|48.2|9.5|de|Schelklingen
+Albgarten|mh||||||1gi|1o5|o
+Birkenhaus|mh|||Langengasse 27|89601||1gh|1o3|o
+Freizeitheim Schlosshof|mh|||Kleemeisterei 1|89601||1dk|15h|o
+Gasthof Sonne|mh|||Marktstraße 9|89601||1ct|1sp|o
+Gasthof zum Hirsch|mh|||Hauptstraße 40|89601||19d|1o4|o
+Hgs3|h||||||1cm|1tp|o
+Rössle|mh|||Stummengäßle 2|||1gp|1nf|o
+Tagungshaus|mh|||Langengasse 27/1|89601||1gh|1o5|o
+Zur Sonne|mh|||Hauptstraße 50|89601||19l|1ns|o
+Brunnenhäusle|ch|||Langengasse 25|||1gi|1o4|mo

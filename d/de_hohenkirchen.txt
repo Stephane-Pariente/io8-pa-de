@@ -1,0 +1,33 @@
+@de_hohenkirchen|53.8|11.1|de|Hohenkirchen
+Zum Stein|mh||4|Groß Walmstorfer Straße 1b|23968||xl|19y|o
+Gutshaus Wohlenhagen|h||||||yx|15f|o
+Jugendherberge Beckerwitz mit design/Baumhausdorf und Zeltplatz|ah||||||117|1mj|o
+Pension Landidylle|mh||||||z6|15z|o
+Appartement touristique (nom non renseigné)|ap||||||14z|1vh|mo
+Appartement touristique (nom non renseigné)|ap|||Zum Leuchtfeuer 1|23968||13q|1sh|mo
+Appartement touristique (nom non renseigné)|ap|||1-5|||10m|1hd|mo
+Aurora Vista|ch||||||155|1sj|mo
+Chalet (nom non renseigné)|ch|||Birdieweg 1|23968||14t|1si|mo
+Chalet (nom non renseigné)|ch|||Wohlenberger Wiek 48|23968||117|1ik|mo
+Drochner|ch|||Wohlenberger Wiek 47|23968||119|1ii|mo
+Ferienanlage Seeblick KG|ch||||||14t|1sj|mo
+Gutshaus Gramkow|ap|||Altes Gutshaus 1|23968||xu|1od|mo
+Haus Aberdann|ch|||Meerleben 14|23968||yg|19w|mo
+Haus GEHTDOCH|ch|||Meerleben 5|23968||yb|19t|mo
+Haus ISSSOOO|ch|||Meerleben 6|23968||ya|19w|mo
+Haus JETZTDOCH|ch|||Meerleben 4|23968||y9|19u|mo
+Haus MALSEHN|ch|||Meerleben 7|23968||yc|19q|mo
+Haus NURSO|ch|||Meerleben 1|23968||y8|19p|mo
+Haus SEISDRUM|ch|||Meerleben 3|23968||ya|19q|mo
+Haus SONSTDOCH|ch|||Meerleben 12|23968||yf|1a0|mo
+Haus VIELLEICHTNOCH|ch|||Meerleben 9|23968||yd|19v|mo
+Haus WANNIMMER|ch|||Meerleben 10|23968||yd|19z|mo
+Haus WARUMNICHT|ch|||Meerleben 11|23968||ye|19s|mo
+Haus WASSONST|ch|||Meerleben 8|23968||yc|19y|mo
+Heimathafen|ch|||Wohlenberger Wiek 29a|23968||111|1ii|mo
+Kaulfersch|ch|||Wohlenberger Wiek 46|23968||11a|1ih|mo
+Küstenperle|ch|||Wohlenberger Wiek 29|23968||111|1ig|mo
+Landhaus Wohlbehagen|ap||||||yq|14w|mo
+Löper|ch||||||118|1im|mo
+Meerleben 2|ch|||Meerleben 2|23968||y8|19y|mo
+haus am mEer|ch|||Wohlenberger Wiek 35|23968||113|1ii|mo

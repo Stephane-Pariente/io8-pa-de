@@ -1,0 +1,4 @@
+@de_gedern|50.3|9.1|de|Gedern
+Schlosshotel Gedern|h|4|12|Schloßberg 5|63688||ya|sn|o
+Gasthaus Zur Linde|h||5|Volkartshainer Straße 1|63688||wy|11x|o
+Maison d'hôtes (nom non renseigné)|mh|||Amselweg 2|63688||yu|sv|mo

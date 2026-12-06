@@ -1,0 +1,8 @@
+@de_kirn|49.6|7.3|de|Kirn
+Haus Kyrburgblick|mh|3|3|Obersteiner Straße 65|55606||1dy|170|o
+Whisky Mansion Kirn|mh||3|Rottmannstraße 4|55606||1hw|16y|o
+Haus Marincel|mh|||Danziger Straße 26|55606||1fk|1bx|o
+Haus Panorama|mh|||Josef-Görres-Straße 88|55606||1jj|1a2|o
+Haus Vorbek|mh|3||Niederhof 5|55606||1ah|12d|o
+Hôtel (nom non renseigné)|h|3|14|Kallenfelser Straße 1|55606||1g9|17m|mo
+Ferienwohnung Allmann|ap|||Im Bollenbächer 12|55606||1ht|150|mo

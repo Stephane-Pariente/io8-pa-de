@@ -1,0 +1,6 @@
+@de_gleisweiler|49.1|7.9|de|Gleisweiler
+St. Annagut|mh||12|Sankt-Anna-Straße 203|||159|192|o
+Gasthaus & Pension Zur Post|mh|||Hauptstraße 15|76835||13e|1a2|o
+Hotel-Pension Weinberg|h|||Badstraße 18|76835||136|19d|o
+Landgasthof Zickler|h|||Badstraße 4|||13c|19r|o
+Waldglück Pfalz|ap||3|Badstraße 8|76835||13a|19k|mo

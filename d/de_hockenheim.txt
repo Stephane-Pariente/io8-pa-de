@@ -1,0 +1,9 @@
+@de_hockenheim|49.2|8.4|de|Hockenheim
+Hotel Motodrom|h||45|Am Motodrom 1|68766||zk|19p|o
+Achat Comfort Hotel|h|||Gleisstraße 8/1|68766||z9|12y|o
+Am Hockenheimring|mo||||||xh|1ap|o
+Hotel am Flugplatz|h|||Hinter den Bergen 1/1|68766||yg|10s|o
+Johanneshof|mh|4||Seewaldsiedlung 5|68766||15g|tb|o
+Pension Krone|mh||||||xj|14b|o
+Taste Hotel|h|||Heidelberger Straße 8|68766||x2|15i|o
+Hôtel (nom non renseigné)|h||||||zk|19r|mo

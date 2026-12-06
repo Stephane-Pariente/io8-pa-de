@@ -1,0 +1,4 @@
+@de_probstzella|50.4|11.2|de|Probstzella
+Bauhaushotel - Haus des Volkes|h|3||Bahnhofstraße 25|07330||zz|1em|o
+Pension Stapel|mh|||Marktstraße 6|07330||10s|1dt|o
+Boxis Ferienhaus|ch|||Marktstraße 8a|07330||10s|1dr|mo

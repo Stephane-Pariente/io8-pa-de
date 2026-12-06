@@ -1,0 +1,9 @@
+@de_sundhagen|54.1|13.0|de|Sundhagen
+Das "Bär"-sondere Haus|mh|||Niederhof 15|18519||170|1hq|o
+Fährmanns Hus|mh|||Am Sund 5|18519||113|27y|o
+Gutshof Falkenhagen|mh||||||ut|26a|o
+Gästehaus Niederhof|mh|||Niederhof 17|18519||17u|1iu|o
+Haus ÜberLand|h|||Borgwarthof 2|18519||xs|1sy|o
+Chalet (nom non renseigné)|ch||||||11z|24j|mo
+Engelswachter Bauernhof|ap|||Landstraße 3|18519||sg|1cw|mo
+Gutshof Groß Behnkenhagen|ap|||Groß Behnkenhagen 23|18519||sc|152|mo

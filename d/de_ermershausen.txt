@@ -1,0 +1,4 @@
+@de_ermershausen|50.1|10.4|de|Ermershausen
+Berggasthof Bayernturm|mh||||||1a7|1eq|o
+Haus Karin|mh|||Hauptstraße 17|96126||u2|1ra|o
+Wellness-Ferienwohnung|ch||||||1a4|1f5|mo

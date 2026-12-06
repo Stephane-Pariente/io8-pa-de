@@ -1,0 +1,5 @@
+@de_gilching|47.9|11.1|de|Gilching
+Hotel am Waldhang|h||12|Am Waldhang 22|82205||1l6|1p0|o
+Courtyard Oberpfaffenhofen|h|||Friedrichshafener Straße 3a|82205||1h9|1ea|o
+Schlöglhof|mh|||Dorfstraße 2a|82205||1km|1lj|o
+Schützenhaus|h|||Talhofstraße 22|82205||1kx|1g6|o

@@ -1,0 +1,11 @@
+@de_gartow|52.9|11.3|de|Gartow
+Das Grüne Haus|mh||||||sl|1fa|o
+Haus Rosenkamp|mh||||||yk|14g|o
+Hotel Seeblick|h|||Rosengasse 6|29471||z4|19f|o
+Appartement touristique (nom non renseigné)|ap||||||t8|1gv|mo
+Feriendorf Gartow|ch||||||xu|144|mo
+Ferienwohnung Luginbühl|ap|||Dorfstraße 6|29471||tt|1h4|mo
+Pension Pankow|ap||||||tz|1h3|mo
+Pension Rüdiger Timme|ap||||||xl|150|mo
+Schwedenhaus am See Haus A|ch|||Elsebusch 17A|29471||zp|15t|mo
+Tiny Haus Dorf Wendland|ch|||Elsebusch 121|29471||ze|16n|mo

@@ -1,0 +1,10 @@
+@de_pliening|48.0|11.6|de|Pliening
+Novitel|mh||14||||1jc|1jh|o
+Gasthof Stocker|mh|||Kirchheimer Straße 8|85652||1fy|1ck|o
+Gästehaus Simon|mh||||||1el|1ca|o
+Gästehaus Veit|mh|||Speicherseestraße 96|||1j6|1bj|o
+Königer|h||||||1g8|1d2|o
+Landgasthof Hotel Forchhammer|h|||Münchener Straße 2|85652||1j3|1j2|o
+Pension Bogner|mh|||Markt Schwabener Straße 19|85652||1iz|1mj|o
+Pension Dasch|mh|||Gewerbestraße 2|85652||1ee|1c9|o
+Pension Königseder|mh|||Schulstraße 15|85652||1g4|1bl|o

@@ -1,0 +1,10 @@
+@de_eppenschlag|48.7|13.1|de|Eppenschlag
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension Marlies|mh||||||1gr|1j4|o
+Zum Fürst‘n|mh|||Daxberg 1|94536||1lq|1nl|o
+Bauer`s Ferienhäuschen|ch|||Hohenthan 13|94536||1dj|1l7|mo
+Bayerwald-Ferienhof Schmid|ap|||Dorfstraße 7/OT Wolfertschlag|94536||||m|1
+Ferienbauernhof Weber|ch||||||1gk|1j2|mo
+Ferienhaus Sterl|ap|||Fürstberg 12|94536||||m|1
+Ferienhof Schmid|ch||||||1k9|1oj|mo
+Hôtel (nom non renseigné)|h||||||1gp|1it|mo

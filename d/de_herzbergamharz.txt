@@ -1,0 +1,12 @@
+@de_herzbergamharz|51.5|10.2|de|Herzberg am Harz
+Landgasthaus Schulze|h|3|20||||17h|114|o
+Harz Hotel Haus Iris|h|3|18|An der Sieber 102b|37412||1j5|1qr|o
+Englischer Hof|h||||||163|13q|o
+Hotel Harzer Hof|h|||Harzstraße 79|37412||zn|1ew|o
+Jägerhof|h||||||18e|15i|o
+Pension Andres|mh|||Klosterstraße 28|37412||v3|vc|o
+Pension Haus am Waldesrand|mh|||Mariental 40|||1hy|17x|o
+Zur Post|h|||König-Heinrich-Platz 1|37412||uh|xz|o
+Zur Quelle|h||||||1gw|182|o
+Ferienhaus Gänsewinkel|ch|||In den Birken 2|37412||x7|11f|mo
+Knollenblick|ap|||Sudermannstraße 6|37412||v4|xb|mo

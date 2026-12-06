@@ -1,0 +1,6 @@
+@de_drensteinfurt|51.6|7.5|de|Drensteinfurt
+Haus Volking|h||17||||14l|28w|o
+Hotel Geschermann|h||5||||22q|1tr|o
+Hotel Leib & Seele|h|||St.-Lambertus-Kirchplatz 16|48317||190|2a4|o
+Landhaus Rinkerode|h||||||1vn|1c1|o
+Lohmann|h|||Albersloher Straße 25|48317||1w7|1g6|o

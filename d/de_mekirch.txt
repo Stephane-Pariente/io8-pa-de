@@ -1,0 +1,8 @@
+@de_mekirch|47.8|8.9|de|Meßkirch
+Landhotel Brigel-Hof|h||12|Dorfstraße 1|88605||1xk|1l1|o
+Adler Alte Post|h|||Adlerplatz 5|88605||1i8|1mi|o
+Fewo Rumpelstilzchen|mh||||||1ac|249|o
+Spießmühle|mh|4||Zum Müller 15|88605||1cp|20l|o
+Ferienwohnung Gmeiner|ap||||||1f6|1jc|mo
+Rumpelstilzchen|ch||||||1ab|249|mo
+Rösslehaus|ap|||Rößleweg 8|||1hv|11o|mo

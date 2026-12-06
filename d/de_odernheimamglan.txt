@@ -1,0 +1,4 @@
+@de_odernheimamglan|49.6|7.6|de|Odernheim am Glan
+Bannmühle|mh||4|Staudernheimer Straße 1|55571||1ap|t2|o
+Winter|mh||||||1a1|th|o
+Fewo Hartmann|ch|||Maxdorf 26|55571||194|u8|mo

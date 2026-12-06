@@ -1,0 +1,8 @@
+@de_ichenhausen|48.2|10.1|de|Ichenhausen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Autenrieder Brauereigasthof|h|||Hopfengartenweg 2|89335||19q|170|o
+Pension Edith|mh||||||19y|1kz|o
+Pension Merkle|pe|||Kötzer Str. 27|89335||1gq|1m2||1
+RB Pension|mh||||||1gm|1m9|o
+Weißes Ross Garni|h|3|||||1bm|1kw|o
+Vista Apartments|ap|||Am Schmidfeld 6|||1lt|1mv|mo

@@ -1,0 +1,9 @@
+@de_hillesheim|50.1|6.5|de|Hillesheim
+Augustiner Kloster|h|||Augustinerstraße 2|54576||1h9|1b6|o
+Das Krimihotel|h|||Am Markt 14|54576||1hb|1bd|o
+Gästehaus Kloep|mh||||||1ha|1bm|o
+Zum Amtsrichter|h|||Kölner Straße 10|54576||1hm|1bz|o
+Chalet (nom non renseigné)|ch||||||1fx|1ak|mo
+Ferienwohnung Am Breitstein|ap|||1|54576||1g3|1fl|mo
+Seeblick|ch||||||1fz|1ak|mo
+Stadtmauer|ch||||||1g0|1ak|mo

@@ -1,0 +1,3 @@
+@de_wiesemscheid|50.2|6.7|de|Wiesemscheid
+Gasthaus Weber|h|||Neue Straße 1|53534||126|1hy|o
+Hotel Retterath am Nürburgring|h|3||Mittelstraße 14|53534||125|1ic|o

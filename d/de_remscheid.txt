@@ -1,0 +1,19 @@
+@de_remscheid|51.0|7.0|de|Remscheid
+Hotel Essential by Dorint|h||116|Jägerwald 4|42897||1ec|1uv|o
+Hotel König|h||21|Stockder Straße 31|42857||1e3|1a7|o
+Hotel Restaurant Kromberg|h||17|Kreuzbergstraße 24|42899||1ml|1ti|o
+Ascot Hotel|h|||Hastener Straße 100-102|42855||1il|1a4|o
+Berliner Hof|h|3||Mollplatz 1|42897||1hr|1z2|o
+Boutique Hotel Liman|h|||Engelbertstraße 5|42859||1c1|1mo|o
+Holiday Inn Express|h|||Lenneper Straße 164|42855||1dy|1r6|o
+Hotel Alt-Lennep|h|||Kölner Straße 93a|42897||1fp|1yu|o
+Hotel Restaurant Drosten|h|||Bergisch Born 137|42897||16x|21c|o
+Hotel Restaurant Fischer|h||||||1kp|1wg|o
+Motel Remscheid|mo||||||182|1rv|o
+Noll|h||||||1ea|1fh|o
+Serways Hotel Remscheid|h|||Talsperre 1|42859||188|1ry|o
+Wuppertaler Hof|h||||||1ib|1xv|o
+mk hotel remscheid|h|4|||||1do|1jf|o
+Alt-Remscheid, Ferienwohnung|ap||||||1im|1hh|mo
+Bergisches Haus - Ferienwohnungen in Remscheid|ap|||Haddenbacher Straße 157|42855||1ih|1hl|mo
+Hôtel (nom non renseigné)|h|||Poststraße 10|42897||1hl|1yx|mo

@@ -1,0 +1,11 @@
+@de_benz|53.8|13.9|de|Benz
+Golfhotel Balmer See|h||||||15n|uf|o
+Pension Nina|mh|||Lyonel-Feininger-Straße 19|17429||12q|120|o
+Schwalbennest|mh|||Fritz-Behn-Straße 33|17429||131|1d7|o
+Ferienwohnung Altes Lehrerhaus|ap|||Kirchstraße 7|17429||13l|1br|mo
+Ferienwohnungen Moll|ap|||Fritz-Behn-Straße 30|17429||12z|1co|mo
+Haus Krienker See|ap|||Am Balmer See 30|||150|v7|mo
+Haus Usedomer See|ap|||Am Balmer See 29|||152|v1|mo
+Haus Wolgastsee|ap|||Am Balmer See 28|||154|uu|mo
+Jugend Liebe Benz|ap|||Stobener Weg 3|17429||138|1c7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||110|1j4|mo

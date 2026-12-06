@@ -1,0 +1,31 @@
+@de_rottachegern|47.5|11.6|de|Rottach-Egern
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Haus Kaiser|mh|3|7||83700||1ia|18n|o
+Althoff Seehotel Überfahrt|h|||Überfahrtstraße 10|83700||1io|17w|o
+Angermaier|h||||||1gq|1kh|o
+Bachmair Weissach|h||||||1fs|17s|o
+Berghotel Wallberghaus|h|||2|83700||178|1gf|o
+Bethen|mh||||||1i0|172|o
+Fischerweber|h|||Überfahrtstraße 1|83700||1ic|185|o
+Gästehaus Liedschreiber|mh||||||1i2|17l|o
+Gästehaus Loy|mh|||Wotanstraße 11|83700||1go|1da|o
+Gästehaus Maier zum Bitscher|mh|||Alex-Gugler-Weg 2|83700||1ha|1bq|o
+Gästehaus Reiffenstuel|h|3|||||1ia|18p|o
+Gästehaus Sedelmayr|mh||||||1gd|1bu|o
+Haus Eder|mh||||||1if|18x|o
+Hotel Berlin Tegernsee|h|||Karl-Holl-Weg 3|83700||1ia|173|o
+Hotel Haltmaier am See|h|||Seestraße 35|83700||1i7|1a2|o
+Maier zum Kirschner|h||||||1i0|1ad|o
+Park-Hotel Egerner Höfe|h|||Aribostraße 21|83700||1hy|16p|o
+Seehotel Malerwinkel|h|||Überfahrtstraße 2|83700||1ie|183|o
+Seerose|h|||Stielerstraße 13|83700||1hp|1ak|o
+Stuferhof|mh|||Seestraße 81|83700||1i6|18a|o
+Suttenhütte|h|||63|83700||15z|1ue|o
+Walter's hof im malerwinkel|h||||||1i7|18h|o
+Almhaus Webermohof|ch||||||189|1rd|mo
+AquaMarie Appartments|ap||||||1f7|1lk|mo
+Blockhaus Florian|ap||||||1gl|1ei|mo
+Die Suttenhütte|x|||Sutten 63|83700||||m|1
+Gästehaus Pfatischer|ap|||Ludwig-Thoma-Straße 65|83700||1gi|1ej|mo
+Schmotz am See|ap|||Seestraße 61|83700||1ia|18t|mo
+See-Apartments Bachmair Weissach|ap||||||1ht|1b6|mo

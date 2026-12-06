@@ -1,0 +1,16 @@
+@de_dulmen|51.7|7.0|de|Dülmen
+Merfelder Hof|h||52|Borkener Straße 60|48249||10a|23a|o
+Weberei Bendix Hotel & Appartements|h||43|Lüdinghauser Straße 72|48249||z8|26w|o
+Landhotel Töns|h||12|Lavesumer Straße 21|48249||14x|1ld|o
+B&B Bruzinski|mh|||Dornenkamp 44|48249||13s|1zj|o
+Dülmener Hof|h|||Halterner Straße 178|48249||x6|216|o
+Ferienwohnung zur Wassermühle|mh||||||1ll|1ov|o
+Große Teichsmühle|h|3||Borkenbergestraße 78|48249||tb|20y|o
+Pension Kettermann|mh|||Welte 44|48249||1cg|1v0|o
+Pension MAAS|mh|||Letter Straße 8|48249||1jf|1vd|o
+Pension Schnieder|mh|||Bauerschaft 80|48249||15o|1ca|o
+Wildpferd|h|||Münsterstraße 54|48249||10r|25y|o
+Zum Weitberg|mh|||Hanrorup 18|48249||1n2|20o|o
+Oase Welte|ap||3|Welte 142|48249||19e|1s7|mo
+Herberge Broekhuijsen|ap||||||vh|2am|mo
+Zu den 2 Eulen|ap||||||1ul|26v|mo

@@ -1,0 +1,10 @@
+@de_saarburg|49.4|6.4|de|Saarburg
+Hotel Saar Galerie|h|3|33|Heckingstraße 12-14|54439||1lg|14h|o
+Hotel am Markt|h|||Am Markt 10-16|54439||1lv|15t|o
+Pension Saartal|mh|||Kruterberg 14|54439||1jg|169|o
+Rokokohaus am Wasserfall|mh||||||1lp|15x|o
+Saarburger Hof|h|||Graf-Siegfried-Straße 37|54439||1lv|15g|o
+Terra Saar Weinresort & Spa|h|||Schodener Straße|54439||1m5|18o|o
+Villa Keller|h|||Brückenstraße 1|54439||1lx|17u|o
+Wirtshaus zum Pferdemarkt|h||||||1lp|15n|o
+Ferienwohnung Wilhelmi|ap|||Erdenbach 9a|54439||1ns|181|mo

@@ -1,0 +1,12 @@
+@de_kaarst|51.0|6.4|de|Kaarst
+Gästezimmer Logierhaus 1.4|mh||100|Benatekstraße 14|41564||1i7|1jl|o
+Classic Hotel|h|||Friedensstraße 12|41564||1sb|1o2|o
+Dormitorium Kaarst|ah|||Giemesstraße 16|41564||1t3|1nx|o
+Hotel Garni Alt Büttgen|h|2||Kölner Straße 30|41564||1hx|1mi|o
+Kaiserhof|h||||||1u2|14u|o
+Landhaus Michels|h|||Kaiser-Karl-Straße 10|41564||1sz|1ob|o
+Living 28|h|||Novesiastraße 60|41564||1ib|1ns|o
+Mercure|h|||Königsberger Straße 20|41564||1p1|1tz|o
+Restaurant & Hotel Sportforum Kaarst-Büttgen|h|||Olympiastraße 5|41564||1k6|1l9|o
+tespo|h||||||1hq|1i7|o
+Motel (nom non renseigné)|mo|||Porschestraße 2-6|41564||1no|1su|mo

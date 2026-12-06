@@ -1,0 +1,26 @@
+@de_schotten|50.3|8.9|de|Schotten
+Haus Sonnenberg|h||45|Laubacher Straße 25|63679||1lv|1rf|o
+Parkhotel Schotten|h||40|Parkstraße 9|63679||1kw|1r3|o
+Landgasthaus Zur Birke|h|3|27|Niddergrund 7|63679||18s|2bf|o
+DJH Jugendherberge Hoherodskopf|ah|2|16|Am Hoherodskopf 1|63679||1o9|2hx|o
+Berggasthof Hoherodskopf|mh||13|Am Hoherodskopf 11|63679||1mj|2id|o
+Hochzeitshaus|h|4|4|Marktstraße 8|63679||1ke|1q7|o
+Pension Haus Ludwig|mh||3|Taufsteinstraße 26|63679||1mc|2df|o
+Haus Franz|mh|3|2|Auf der Weide 8|63679||1lz|2dx|o
+Lessing31|mh||2|Lessingstraße 31|63679||1hy|1lu|o
+Privat-Pension-Willi-Döll|mh||2||||1dn|2nf|o
+Altstadt Quartier|ah||||||1k7|1py|o
+Gasthaus Karl Hartmann|mh|||Karl-Theobald-Straße 12|63679||1pw|23x|o
+Kirchberghof|h||||||18o|2av|o
+Ludwig|mh|||Hoherodskopfstraße 28|63679||1m0|2db|o
+Pension Schottenring|mh|||Vogelsbergstraße 84|63679||1jo|1pe|o
+Stern|mh|||Weidestraße 1|63679||1ls|2db|o
+Zur Linde|mh|||Lindenstraße 2|63679||1d9|1ze|o
+Übernachten im Weinfass|mh|||Am Hoherodskopf 2|63679||1oc|2iu|o
+Ferienwohnung Naumann|ap||5|Höhenstraße 32|63679||1by|1d7|mo
+Appartement touristique (nom non renseigné)|ap|||Karl-Theobald-Straße 3|63679||1pt|24e|mo
+Bachmanns Ferienwohnungen|ap|||Breungeshainer Straße 13|||1kr|1zn|mo
+Ferienwohnung Beer|ap|||Am Schellmer 6|63679||1or|1q6|mo
+Ferienwohnung Braun|ap|||Forstgartenstraße 24|63679||17c|1pj|mo
+Ferienwohnung Rehagel|ap|||Dr.-Adolf-Schindler-Straße 19|63679||1l6|1tw|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1bd|2ig|mo

@@ -1,0 +1,4 @@
+@de_lonnerstadt|49.5|10.5|de|Lonnerstadt
+Brauereigasthof Zwanzger|mh||||||1bo|1pn|o
+Familie Kempf|mh|||Amselstraße 8|91475||1nh|1rv|o
+Jugendcamp|ah||||||1f3|181|o

@@ -1,0 +1,21 @@
+@de_donauworth|48.5|10.6|de|Donauwörth
+Stadthotel Donauwörth|h||66|Dr.-Friedrich-Drechsler-Straße 12|86609||1lf|18x|o
+Posthotel Traube|h||44|Kapellstraße 14-16|86609||1oe|1ei|o
+Boardinghouse Schellenberg|h||31|Parkstraße 21|86609||1r3|1h4|o
+Zu den Drei Kronen|h||29|Bahnhofstraße 25|86609||1nz|1c1|o
+Hotel zur Promenade|h||18|Spindeltal 3|86609||1p3|1e0|o
+Gasthof Mayer|mh||17|Schenkensteinerstraße 9|86609||1p6|1mc|o
+Hotel Donau|h||17|Augsburger Straße 6|86609||1nl|1ff|o
+Engelkeller|mh||12|Zirgesheimer Straße 14|86609||1nx|1gz|o
+Hotel im Ried|h||11|Hindenburgstraße 30|86609||1o6|1di|o
+Bed & Breakfast Jünger|mh||2|Schützenring 8|86609||1n4|1hj|o
+Deutschmeister|h|||Hochbruckerstraße 2|86609||1t4|1hh|o
+Donauwörther Hof|h||||||1jy|1ko|o
+Gasthof Goldener Hirsch|h|||Reichsstraße 44|86609||1oz|1dc|o
+Hotel M & S garni|h|||Andreas-Mayr-Straße 11|86609||1t0|1gf|o
+Hotel Schmidbaur|h|||Zollernweg 2|86609||1s6|z4|o
+Parkhotel Donauwörth|h|4||Sternschanzenstraße 1|86609||1pe|1fx|o
+Pension Buena Vista|mh||||||1o9|1dg|o
+Pension Dietenhauser|mh|||Rainer Straße 50|86609||1jt|1j4|o
+Pension Haus Gertrud|mh||||||1of|1g4|o
+Ferienhof Rothahnenschwaige|ap||||||1b1|109|mo

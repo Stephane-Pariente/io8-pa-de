@@ -1,0 +1,66 @@
+@de_inselhiddensee|54.4|12.9|de|Insel Hiddensee
+Apartementhaus Dornbusch|h|||Weißer Weg 2-3|18565||1fh|1m0|o
+Buhne XI|mh|||Norderende 104|18565||1bt|1kb|o
+Dünenhaus Vitte|h|||Süderende 76|18565||19r|1kb|o
+Enddorn|h|||Dorfstraße 6|18565||1h7|1r4|o
+Galerie am Hügel|ah|||Hügelweg 8|18565||1fu|1l6|o
+Godewind|h|||Süderende 53|18565||19y|1km|o
+Haus Buchholz|mh||||||1fv|1ls|o
+Haus Hiddensee|h|||Kirchweg 31|18565||1ft|1ln|o
+Hitthim|h|||Hafenweg 8|18565||1fi|1mq|o
+Hochland 1|mh|||Zum Hochland 1|18565||1fj|1kz|o
+Hotel Zur Post Hiddensee|h|||Wiesenweg 26|18565||19w|1ln|o
+Hotel zur Ostsee|h||||||1ah|1km|o
+Lachmöwe|mh|||Wallweg 5|18565||1aq|1ld|o
+Lange Ort|mh||||||1bo|1m4|o
+Logierhaus Zur Post|mh|||Mühlberg 17|18565||1fo|1lu|o
+No18|mh|||Norderende 18|||1cr|1kr|o
+Norderende|mh|||Norderende 80|18565||1bx|1la|o
+Pension Inselidyll|mh|||Siedlung 23|18565||1gf|1m7|o
+Seemannshus|h|||Schulweg 1|18565||1ai|1kt|o
+Stranddistel|mh|||Plogshagen 15|18565||xx|1fj|o
+Strandhotel|h|||Sprenge 22|18565||1a9|1m1|o
+Töwerland|h|||Wiesenweg 8|18565||1ap|1l8|o
+Wieseneck|h|||Kirchweg 18|18565||1fg|1l4|o
+Zum Hiddenseer|mh|||Wiesenweg 22|18565||1a1|1ln|o
+Zum Klausner|h|||Im Dornbuschwald 1|18565||1is|1nr|o
+Alexander/Shirly|ch||||||1iq|1no|mo
+Erika|ch||||||1iu|1nm|mo
+Feiernwohnung Familie Albrecht|ch|||Siedlung 19|18565||1ge|1ly|mo
+Feriendorf Heiderose|ch||||||14z|1kw|mo
+Ferienhaus Lacky|ch|||Dorfstraße 42|18565||1ho|1rw|mo
+Ferienhaus Moritz|ch|||Dorfstraße 40|18565||1ho|1rv|mo
+Ferienhaus Weide|ch|||Mühlberg 8|18565||1fl|1m2|mo
+Ferienwohnung Boddenblick|ap|||Dorfstraße 42|18565||1hm|1rx|mo
+Ferienwohnung Karin Wenzlaff|ap|||Birkenweg 23|18565||1gh|1m5|mo
+Ferienwohnung Leuchtturmblick|ap|||Dorfstraße 42|18565||1hn|1rx|mo
+Ferienwohnung Ramona Mann|ch||||||1hn|1rw|mo
+Ferienzimmer Flori|ap|||Am Reedsal 6a|18565||1fs|1n3|mo
+Ferienzimmer Soul|ap|||Am Reedsal 6a|18565||1fr|1n2|mo
+Fuchsbau|ap||||||1ao|1ko|mo
+Haus Bach 1|ch|||Kirchweg 33|18565||1fx|1lu|mo
+Haus Bach 2|ch|||Kirchweg 33|18565||1fx|1lw|mo
+Haus Bach 3|ch|||Kirchweg 33|18565||1fx|1lv|mo
+Haus Bach 4|ch|||Kirchweg 33|18565||1fx|1lw|mo
+Haus Birkenblick|ap|||Birkenweg 23|18565||1gi|1m8|mo
+Haus Capri A|ch|||Biologenweg 2a|18565||1fl|1kz|mo
+Haus Meerblick|ch|||Norderende 22|18565||1cp|1kk|mo
+Haus Seeschwalbe|ap|||Wiesenweg 32b|18565||19r|1ll|mo
+Hexenberghaus|ch|||Siedlung 21|18565||1gf|1m1|mo
+Hiddensee-Ferienhaus mit FeWo Arne, Bjarne, Clara, Dana|ch|||Mühlberg 13a|18565||1fm|1lv|mo
+Inselhaus Hiddensee|ch|||Süderende 185|18565||18v|1kn|mo
+Klaus|ch|||Im Dornbuschwald|||1iw|1nt|mo
+Mona|ch||||||1iv|1np|mo
+Nordische Horizonte|ch|||Siedlung 17|18565||1gf|1lw|mo
+Oskar/Rüpel|ch||||||1iq|1np|mo
+Refugium 1|ch|||Siedlung 10a|18565||1ga|1lz|mo
+Refugium 2|ch||||||1g9|1m0|mo
+Refugium 3 - Weinlaube|ch||||||1g9|1ly|mo
+Sonneneck|ch|||Sprenge 30a|18565||1a5|1m8|mo
+Sonnenhof|ch|||Leuchtturmweg 3|18565||1g7|1ml|mo
+Steilküste 1 - Anna Hucke|ap||||||1fv|1kc|mo
+Steilküste 2 - Anna Hucke|ap||||||1fu|1kc|mo
+Steilküste 3 - Anna Hucke|ap||||||1fu|1kd|mo
+Striesow|ap|||Schabernack 3|18565||zo|1g2|mo
+Süderhof|ch|||Süderende 169|18565||18y|1kk|mo
+Villa Putbrese|ch|||Sprenge 19|18565||19y|1mk|mo

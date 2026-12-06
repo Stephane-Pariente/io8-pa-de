@@ -1,0 +1,3 @@
+@de_trescherberg|48.0|12.1|de|Trescherberg
+Wagnerhof|mh|||12|83546||1f6|1mu|o
+Gozmanhof|ap||||||1k4|1f3|mo

@@ -1,0 +1,98 @@
+@de_bonn|50.5|6.9|de|Bonn
+Radisson Blu Hotel, Bonn|h||330|Platz der Vereinten Nationen 4|53113||1oy|1pr|o
+Dorint Hotel Bonn|h|4|252|Berliner Freiheit 2|53111||1u5|1lb|o
+Hotel Königshof|h|4|129|Adenauerallee 9|53111||1sw|1lv|o
+DJH Jugendherberge Bonn|ah||91|Haager Weg 42|53127||1jf|1h7|o
+Insel Hotel|h|4|65|Theaterplatz 5-7|||1ez|1yl|o
+Waldcafe|h|3|48|Am Rehsprung 35|53229||1vb|22n|o
+Boarding-Haus an der Heussallee|mh||46||||1oi|1q9|o
+Hotel Aigner|h|3|42|Dorotheenstraße 12|53111||1ud|1i5|o
+Hotel Baden|h|3|25|Graurheindorfer Straße 1|53111||1v9|1in|o
+Hotel Savoy|h|3|23|Berliner Freiheit 17|53111||1tx|1kt|o
+Garten Hotel|h|3|9|Siegburger Straße 107a|53229||1vn|1t7|o
+500 Miles: Apartments & Ankommen|mh||||||1oy|1ir|o
+Apartmenthotel Kaiser Karl Bonn|h|||Vorgebirgsstraße 56|53119||1uo|1fx|o
+B&B Hotel|h|||Vorgebirgsstraße 33|53119||1uh|1fy|o
+B&B Hotel Bonn|h|2||Heinrich-Böll-Ring 7|53119||1u4|1di|o
+BaseCamp Bonn|ah|||In der Raste 1|53129||1lo|1q6|o
+Bed and Breakfast Wieler|ah|||Mechenstraße 68|53129||1mq|1ll|o
+Beethoven Hotel Dreesen|h|3||Bonngasse 17|53111||1to|1jt|o
+Belmont Classic|h|||Oxfordstraße 14-16|53111||1u2|1jf|o
+Boardinghouse Haus Castell|ah|||Kalkuhlstraße 16|53227||1nr|20k|o
+Boardinghouse K314|h||||||1r3|1ws|o
+Bonnox Boardinghouse & Hotel|h|||In der Raste 5|53129||1li|1qe|o
+Butscheit's|mh|||Hubertusstraße 1|53125||1i1|1bh|o
+CJD Tagungs- und Gästehaus Bonn|h|||Graurheindorfer Straße 149|53117||1xg|1h5|o
+City Pension Bonn|mh|||Goethestraße 33|53113||1qi|1l3|o
+Das Boutique-Hotel - Villa Godesberg|h||||||1fv|21s|o
+Derag Hotel Kanzler|h|||Adenauerallee 148|53113||1pv|1n3|o
+Domicil|h|4|||||1tg|1i6|o
+Dorint Hotel Venusberg Bonn|h|4||An der Casselsruhe 1|53127||1lt|1jm|o
+Drachenburg|h|||Mainzer Straße 152|53179||192|28q|o
+Friesdorfer Hof|h|||Bernkasteler Straße 46|53175||1is|1rx|o
+GHOTEL living|ah|||Schulplatz 7|53175||1ik|1q6|o
+GZ Hostel Bonn|ah|||Hohe Straße 57|53119||1vg|177|o
+Gasthof Henseler|mh||||||12d|1hy|o
+Gästehaus Hotel zur Post|h|||Königswinterer Straße 311|53227||1r9|1wp|o
+Haus Annaberg, Tagungsstätte|ah|||Annaberger Straße 400|||1h3|1nd|o
+Haus Berlin|h|3||Rheinallee 40|53173||1g8|21g|o
+Haus Müllestumpe|h|||An der Rheindorfer Burg 22|53117||1zg|1eb|o
+Haus Oberkassel Boardinghouse Bonn|mh|||Jakobstraße 22|53227||1ng|217|o
+Haus Sonnenhag|mh||||||15s|29y|o
+Hostel 45|ah|||Kölnstraße 45|53111||1ui|1ji|o
+Hotel 83|h|||Sandkaule 3a|53111||1u5|1kc|o
+Hotel Alexander|h|3|||||1nk|14q|o
+Hotel Astoria|h|||Hausdorffstraße 105-113|53129||1nt|1lx|o
+Hotel Bonn Voyage|h|||Langgasse 10|53111||1uc|1jz|o
+Hotel Collegium Leoninum|h|4||Noeggerathstraße 34|53111||1t8|1hj|o
+Hotel Deutsches Haus|h|3||Kasernenstraße 19-21|53111||1ui|1jd|o
+Hotel Dieck|h|||Adelheidisstraße 91|53225||1x0|1qo|o
+Hotel Eden|h|||Am Kurpark 5a|53177||1ep|1yg|o
+Hotel Eden|h|||Am Hofgarten 6|53113||1sa|1kl|o
+Hotel Europa|h|3||Thomas-Mann-Straße 7-9|53111||1to|1if|o
+Hotel Florin|h|||Ölbergweg 17|53227||1qw|1tl|o
+Hotel Garni Bergmann|h||||||1ug|1ja|o
+Hotel Garni Kluth|h|||Rochusstraße 221|53123||1nj|14w|o
+Hotel Görres|h|3|||||122|1hj|o
+Hotel Kronprinzen|h|||Rheinallee 29|53173||1g9|21a|o
+Hotel Kurfürstenhof|h|||Baumschulallee 20|53115||1s1|1i9|o
+Hotel Löhndorf|h|2||Stockenstraße 6|53113||1t6|1kg|o
+Hotel Maritim Bonn|h|||Kurt-Georg-Kiesinger-Allee 1|53175||1kw|1t9|o
+Hotel Mercedes|h|||Maarflach 17a|53113||1s0|1l8|o
+Hotel Mozart|h|||Mozartstrasse 1|53115||1sl|1gy|o
+Hotel Nettekoven|h|3||Rochusstraße 301|53123||1ng|13d|o
+Hotel Rheinland|h|||Berliner Freiheit 11|53111||1tx|1kx|o
+Hotel am Roonplatz|h|||Argelanderstraße 91|53115||1qa|1je|o
+Hotel garni Kottenforst|h|||Reichsstraße 67|53125||1cj|1ap|o
+Hotel mySüdstadt|h|||Kaiserstraße 221|53113||1pc|1my|o
+Hotel zum Adler|h|3|||||1f3|1yw|o
+Hotel zum Löwen|h|||Von-Groote-Platz 1|53173||1fd|204|o
+Kaiserhof|h|4||Moltkestraße 64|53173||1f3|1zr|o
+Kameha Grand Hotel|h|||Am Bonner Bogen 1|53227||1om|1y6|o
+Kommende Ramersdorf (Schloßhotel)|h|||Oberkasseler Straße 10|53227||1qn|20d|o
+Max Hostel|ah|||Maxstraße 7|53111||1u6|1hh|o
+Mercure Hotel Bonn City Center|h|4||Quantiusstraße 22|53115||1sg|1ic|o
+Motel One|h|||Am Hauptbahnhof 12|53111||1sr|1ia|o
+Motel One Bonn-Beethoven|h|||Berliner Freiheit 36|53111||1u2|1kl|o
+Pension Iris|h||||||1c9|1at|o
+Pension Oberkasseler Hof|mh|||Königswinterer Straße 613|53227||1nx|20w|o
+Platzhirsch|h|||Rochusstraße 235|53123||1ne|14j|o
+Portofino|h|||Sankt Augustiner Straße 129|53225||1w6|1q0|o
+President Hotel|h|4||Clemens-August-Straße 32-36|53115||1pz|1gh|o
+Prizeotel Bonn-City|h|3||Erzbergerufer 15|53111||1up|1l4|o
+Rheinhotel Dreesen|h|4||Rheinstraße 45-49|53179||1f1|24k|o
+Sebastianushof|h|||Waldburgstraße 34|53177||1ei|1v9|o
+Sternhotel|h|4||Markt 8|53111||1te|1kb|o
+Tante Almas's Bonner Hotel|h|3||Wallfahrtsweg 4|53115||1pa|1fu|o
+V Hotel|h|4||Haager Weg 44|53127||1j7|1hc|o
+Vienna House|h|||Bernkasteler Straße 2|53175||1hk|1tm|o
+Waldhäuschen|mh|||Kiefernweg 26|53127||1je|1ja|o
+acora Hotel und Wohnen|h|||Westpreußenstraße 20-30|53119||1xg|15u|o
+guestified MILO NOEL|h||||||1sq|1o2|o
+home2share|h|||Schmittenpfädchen 5|53121||1qr|1b1|o
+numa bona|h|||Kölnstraße 360-364|53117||1xk|1di|o
+tinytwice hotel|h|||Am Kurpark 1|53177||1ez|1yz|o
+Bonnaparte|ap|||Hochkreuzallee 8|53175||1ip|1uo|mo
+Hôtel (nom non renseigné)|h|||Bonner Straße 29-31|53173||1g0|1y2|mo
+Hôtel (nom non renseigné)|h|||Auf dem Godesberg 5|53177||1fg|1xl|mo
+iboarding|ap|||Maximilianstraße 17|53111||1sp|1ij|mo

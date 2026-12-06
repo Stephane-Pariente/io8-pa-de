@@ -1,0 +1,16 @@
+@de_iserlohn|51.2|7.5|de|Iserlohn
+Vier Jahreszeiten|h||130|Seilerwaldstraße 10|58636||1ha|1mi|o
+Stadthotel|h||38|Theodor-Heuss-Ring 54|58636||1cr|1kk|o
+Zum Dorfkrug|mh||8|Imhofstraße 2-6|58642||1be|10t|o
+Campus Garden|h|4||Reiterweg 36|58636||1fd|1pt|o
+Gut Rheinen|h|||Dorfstraße 2|58640||1vu|zo|o
+Hotel Engelbert|h|||Poth 4|58638||1ce|1ic|o
+Hotel Peiler|h||||||1cn|19g|o
+Hotel Restaurant Korth|h|||In der Calle 5|||1i9|1lu|o
+Pension Heidi's Lennemuehle|mh|||Oeger Straße 71|58642||16b|s3|o
+Restaurant Daute|h||||||11z|1lj|o
+Romantikhotel Neuhaus|h||||||15f|17e|o
+Sauerländer Hof|h|2|||||1c1|1lb|o
+Villa Iserlohn|mh|||Karnacksweg 28|58636||1cj|1ls|o
+Ferienwohnung Schäfers|ap|||Am Burgberg 9|58642||1b6|11j|mo
+Pension & Ferienwohnung Am Burgberg|ap|||Am Burgberg 7|58642||1b7|11m|mo

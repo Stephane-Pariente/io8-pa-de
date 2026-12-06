@@ -1,0 +1,10 @@
+@de_allershausen|48.2|11.4|de|Allershausen
+An der Glonn|h|||Robert-Koch-Straße 2|85391||1rx|1h9|o
+Eichinger|h|||Mozartstraße 4|85391||1rp|1hn|o
+Gasthaus Obermeier|mh|||Dorfstraße 16|85391||1ln|1fv|o
+Haus am Bach|mh|||Uhlandstraße 1|||1sa|1ia|o
+Hotel A9 Am Kreisverkehr|h||||||1rl|1fk|o
+Huberhof|h|||Freisinger Straße 18|85391||1ry|1jz|o
+Hörger Biohotel|h||||||1gm|1c1|o
+Mooseder|mo||||||1rs|1iv|o
+Zimmer Kreitmair|mo|||Mozartstraße 7a|85391||1rn|1hw|o

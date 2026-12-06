@@ -1,0 +1,60 @@
+@de_esens|53.5|7.4|de|Esens
+Aquantis Hotel|h|||Taddigshörn 200|26427||1c9|1bw|o
+Drostenhof Krog|h|||Vor dem Drostentor 9|26427||13t|1n4|o
+Gästehaus Strandmuschel|mh||||||15p|1q1|o
+Heeren's Hotel|h||||||1cj|1cw|o
+Hotel Garni "Benser Watt"|h||||||1cz|1e4|o
+Hotel Schiffer|h||||||1d3|1e2|o
+Hotel-Pension Störtebeker|h||||||1cv|1e6|o
+JGH Esens-Bensersiel Ewald-Neemann|ah|||Grashauser Flage 2|26427||16z|1m4|o
+Kröger's Hotel|h|3||Bahnhofstraße 18|26427||134|1mw|o
+Nolting|h|||Bahnhofstraße 29|26427||12x|1n5|o
+Nordseehotel Benser-Hof|h|4||Hauptstraße 9|26427||1cc|1cm|o
+Pension Martha|mh||||||13z|1m2|o
+Pension Nordkap|mh||||||1cs|1e7|o
+Pension am Kurgarten|mh|||Hauptstraße 2|26427||1cd|1dl|o
+PensionNordlicht|mh||||||163|1mu|o
+Vier Jahreszeiten|h||||||1cg|1ca|o
+Wieting's Hotel|h||||||14p|1mq|o
+Wietings Hotel|h||||||14r|1mp|o
+Bärenstuben|ap||5|Vor dem Drostentor 7|26427||13v|1n5|mo
+Ferienwohnung Iggena- Familienwohnung|ap||4|Marienburger Straße 5|26427||17f|1ry|mo
+Ferienwohnungen Iggena- Zentrale Wohnung|ap||3|Willehadstraße 6|26427||13n|1md|mo
+Ferienwohnungen Iggena/ Kirchturmwohnung|ap||3|Westerstraße 8|26427||150|1mu|mo
+Ferienwohnungen Iggena/ Wellnesswohnung|ap||3|Marienburger Straße 5|26427||17f|1rx|mo
+Ferienwohnungen Iggena/ Appartement Westerstraße|ap||1|Westerstraße 8|26427||151|1ms|mo
+Alleenhof Esens|ap|||Jüchertor 63|26427||15z|1pu|mo
+Am Sieltor|ap|||Alter Sielweg 1|26427||1c8|1cl|mo
+Appartement touristique (nom non renseigné)|ap|||Am Tief 5|26427||1c2|1dc|mo
+Chalet (nom non renseigné)|ch||||||174|1mj|mo
+Deichhäuser Anna Küste|ap|||Taddigshörn 212-215|26427||1c1|1c5|mo
+Deichhäuser Anna Küste 1|ap|||Taddigshörn 212|26427||1c6|1c5|mo
+Deichhäuser Anna Küste 2|ap|||Taddigshörn 213|26427||1c3|1c6|mo
+Deichhäuser Anna Küste 3|ap|||Taddigshörn 214|26427||1c1|1c9|mo
+Deichhäuser Anna Küste 4|ap|||Taddigshörn 215|26427||1by|1ca|mo
+Deichhäuser Anna Küste 6|ap|||Taddigshörn 206|26427||1c2|1bl|mo
+Deichhäuser Anna Küste 7|ap|||Taddigshörn 207|26427||1bz|1bm|mo
+Deichhäuser Anna Küste 8|ap|||Taddigshörn 208|26427||1bx|1bq|mo
+Feriendomizil am Kurpark|ap||||||1cx|1dj|mo
+Ferienhaus Dünenrose|ch|||Taddigshörn 319|26427||1bi|1cm|mo
+Ferienhaus Strandgut|ch||||||1bk|1cu|mo
+Ferienhof Nordorfer Grashaus|ap||||||195|1kc|mo
+Ferienwohnungen Ferienhof „Westend“|ap|||Westbense 6|26427||1ce|1fx|mo
+Fischerhus|ch|||Hauptstraße 4|26427||1ch|1d0|mo
+Haus An Deck|ap|||Lammertshörn 13|26427||1ci|1e3|mo
+Haus Annegrete|ap|||Seestraße 6|26427||1cj|1dr|mo
+Haus Baumann|ap||||||169|1j8|mo
+Haus Ehlert|ap|||Seestraße 16|26427||1co|1e9|mo
+Haus Heimathafen|ap||||||168|1mh|mo
+Haus Nordsee|ap|||Seestraße 4|26427||1ci|1dn|mo
+Haus Pirola|ch|||Am Tief 1|26427||1ca|1d3|mo
+Haus Vier Nordlichter|ap|||Seestraße 10|26427||1cl|1dz|mo
+Haus Windliese|ap|||Seestraße 12|26427||1cm|1e3|mo
+Haus nummer 11 Ferienwohnung|ch||||||175|1m9|mo
+HausMeereswind.de|ap||||||168|1jb|mo
+Hayungshaus|ap||||||16g|1iz|mo
+Junkerhof Bensersiel|ch|||Junkerweg 2|26427||1b9|16g|mo
+Marenor|ch|||Taddigshörn|26427||1bt|1c9|mo
+Residenz an der Nordseetherme|ap|||Schulstraße 6|26427||1cz|1dp|mo
+Timo's Landhuus|ch|||Warfsweg 1|26427||1bt|18e|mo
+chez Britta|ap||||||173|1mw|mo

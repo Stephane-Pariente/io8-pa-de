@@ -1,0 +1,20 @@
+@de_garlstorf|53.1|9.9|de|Garlstorf
+Gasthaus Isernhagen|h||||||zs|1pe|o
+Haus Otte|mh|||Egestorfer Landstraße|||11d|1is|o
+23a|ch||||||11x|16h|mo
+23b|ch||||||11x|16i|mo
+25a|ch||||||11z|16h|mo
+25b|ch||||||11z|16i|mo
+27a|ch||||||121|16h|mo
+27b|ch||||||121|16i|mo
+29a|ch||||||122|16h|mo
+29b|ch||||||122|16i|mo
+3a|ch||||||11x|169|mo
+3b|ch||||||11x|169|mo
+5a|ch||||||11x|16d|mo
+5b|ch||||||11x|16d|mo
+7a|ch||||||120|16d|mo
+7b|ch||||||120|16d|mo
+9a|ch||||||122|16d|mo
+9b|ch||||||123|16d|mo
+Chalet (nom non renseigné)|ch||||||11y|164|mo

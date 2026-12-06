@@ -1,0 +1,4 @@
+@de_untermunkheim|49.0|9.6|de|Untermünkheim
+Landhotel Steigenhaus|h||21||||1a6|wf|o
+Landgasthof Krone|h|||Kirchstraße 2|74547||18r|17c|o
+Traube|h|||Hohenloher Straße 40|74547||16l|112|o

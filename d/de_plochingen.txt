@@ -1,0 +1,5 @@
+@de_plochingen|48.6|9.3|de|Plochingen
+Grüner Baum|mh|||Am Markt 6|||ul|wy|o
+Hotel A2 GASTwerk.|h|||Esslinger Straße 81|73207||wh|vc|o
+Hotel Princess|h|||Widdumstraße 3|73207||v3|vo|o
+Schurwald Hotel|h||||||uq|we|o

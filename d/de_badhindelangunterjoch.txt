@@ -1,0 +1,5 @@
+@de_badhindelangunterjoch|47.4|10.3|de|Bad Hindelang/ Unterjoch
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Edelsberg|h||27|Am Edelsberg 10|87541|||||1
+Bergbauernhof Weber|x||2|Steinebergweg 31|87541||139|12s|m|1
+Steineberger Hof|ap||||||139|13b|mo

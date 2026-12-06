@@ -1,0 +1,13 @@
+@de_michendorf|52.1|12.9|de|Michendorf
+Fliederhof|mh||3|Stückener Dorfstraße 21|14552||140|1eh|o
+Forelle|h|||Dr.-Albert-Schweitzer-Straße 4a|14552||1s7|1al|o
+Fresdorfer Landpension|mh|||Kähnsdorfer Straße 9|14552||1b8|1bl|o
+Haus Sankt Georg Michendorf|mh|||Langerwischer Straße 27a|14552||1n2|119|o
+Hundeschule & -Pension|ah||||||1sy|1i1|o
+Landhaus "Zu Stücken"|mh|||Stückener Dorfstraße 6|14552||14f|1dw|o
+Tannenhäuschen|mh|||An der Trift 25|14552||1qu|1av|o
+Zur Linde|h|||Kunersdorfer Straße 1|14552||1f1|18v|o
+Maison d'hôtes (nom non renseigné)|mh|||Am Fichtenberg 10|14552||1qv|1at|mo
+Maison d'hôtes (nom non renseigné)|mh|||An den Bergen 115|14552||1t1|1bo|mo
+Maison d'hôtes (nom non renseigné)|mh|||An der Aue 41|14552||1re|152|mo
+del Rose|ch|||Rosenweg 10|14552||1rr|1b6|mo

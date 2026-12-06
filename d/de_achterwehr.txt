@@ -1,0 +1,4 @@
+@de_achterwehr|54.2|9.8|de|Achterwehr
+Beckmanns Gasthof|h||8|Dorfstraße 16|24239||vq|19n|o
+Griesenbötel|mh|||Am Griesenbötel 2|24239||su|1nd|o
+Hotel Kiel by MELIO|h||||||v9|1r9|o

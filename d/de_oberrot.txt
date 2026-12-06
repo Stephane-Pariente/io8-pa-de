@@ -1,0 +1,8 @@
+@de_oberrot|48.9|9.5|de|Oberrot
+Landhotel Ulenhof|h||||||zl|1du|o
+Seminarhaus Stiersbach|mh|||1|74420||wu|1hi|o
+Ferienwohnung Bürk|ap|||Kornberg 5|74420||11z|13s|mo
+Ferienwohnung Schließmann|ap|||Kaffeebergstraße 6|74420||vq|196|mo
+Ferienwohnung Schoch|ap|||Marhördt 1|74420||12p|v4|mo
+Ferienwohnung Speck/Altvater|ap|||Burgstraße 31|74420||xs|13i|mo
+Ferienwohnung Zwilling|ap|||Fichtenstraße 2|74420||w7|1bc|mo

@@ -1,0 +1,4 @@
+@de_steinheimamalbuch|48.5|9.9|de|Steinheim am Albuch
+Hotel zum Kreuz|h|4|46|Hauptstraße 26|89555||1hh|19i|o
+Pension Croonen|h||||||1fu|1h6|o
+Sontheimer Wirtshäusle|mh|||Sontheimer Wirtshäusle 1|89555||1c6|1b0|o

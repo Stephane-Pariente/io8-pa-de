@@ -1,0 +1,10 @@
+@de_dudeldorf|49.8|6.5|de|Dudeldorf
+Eifel Arms Inn|h||||||1dj|1g5|o
+Hotel Waldhaus Eifel|h||||||19b|wp|o
+Terra Ventura|h||||||19y|yg|o
+ferienhaus rob|h||||||1cd|12r|o
+Heidi Braun|ap||||||1ci|11z|mo
+Hôtel (nom non renseigné)|h|||Herrengasse 2|54647||1ch|12c|mo
+Living-in-history: Historic charm and modern design|ap|||Kirchstraße 14|54647||1ci|11y|mo
+Living-in-history: Modern Country Cottage|ap|||Kirchstraße 47|||1cg|12a|mo
+Living-in-history: The Witch Cottage|ap|||Kirchstraße 47a|||1cg|12a|mo

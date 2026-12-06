@@ -1,0 +1,3 @@
+@de_konken|49.4|7.2|de|Konken
+Haus Gerlach|h|||Hauptstraße 39|66871||u3|16i|o
+Heuhotel|h|||Rundwieserhof 1|66871||sh|12q|o

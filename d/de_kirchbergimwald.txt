@@ -1,0 +1,3 @@
+@de_kirchbergimwald|51.9|9.4|de|Kirchberg im Wald
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienwohnung Landliebe|ap|||Reichertsried 1b|94259||u0|15s|m|1

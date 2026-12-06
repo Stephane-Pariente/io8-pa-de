@@ -1,0 +1,70 @@
+@de_philippsreut|48.7|13.5|de|Philippsreut
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Almberghütte|h|||Alpe 8|94158||1fo|13p||1
+Apartement 270 Sporthotel|ap||||||1i9|148|o
+Appartementhaus Almberg|h|||Am Dorfplatz 1|94158|||||1
+Ferienwohnung Birne im Appartementhotel "Zur Alm"|ap|||Alpe 8, Mitterfirmiansreut|94158||1fo|13q||1
+Fewo "Sportalm-Hideaway"|h|||Schmelzler Str. 29|94158||1hk|15l||1
+Forellenhof|ah||||||1a5|1d8|o
+Gasthaus-Pension Kellhammer|mh||||||1hc|16i|o
+Gasthof-Pension Alpe|pe|||Alpe 2|94158||1ff|13y||1
+Haus Wolfsteiner Hütte|ah|||Bischof-Firmian-Straße 24|94158||1hg|15g|o
+Hotel Almberg - das familiäre Sporthotel|h|||Schmelzlerstraße 27, Mitterfirmiansreut|94158|||||1
+Hotel Restaurant - Bärenhof|h|||Lindenstraße 9|94158||1kw|120|o
+Hunderesort Waldeck - Urlaub mit Hund im Bayerischen Wald|h|||Alzenbergstraße 9, Mitterfirmiansreut|94158|||||1
+Jens Andreas Althaus Frühstückspension|mh||||||1kw|11y|o
+Landhotel Haus Waldeck|h|3||Alzenbergstraße 9|94158||1i1|13l|o
+Landhotel Sportalm|h|||Bischof-Firmian-Straße 21|94158||1hd|15j|o
+Landhotel Sportalm/Natururlaub mit Hund|h|||Bischof-Firmian-Straße 21, Mitterfirmiansreut|94158|||||1
+Pension & Blockhausurlaub " zum Pfenniggeiger " -Am Goldsteig-|mh|||Hauptstraße 12|94158||19r|1d5|o
+Pension & Wanderherberge "zum Pfenniggeiger"|pe|||Hauptstraße 12|94158|||||1
+Pension Kricklsäge|pe|||Obermoldauer Str. 1|94158||19f|1fk||1
+Woidglück|h|||Schmelzler Str. 29|94158|||||1
+Woidliebe|h|||Schmelzler Str. 29|94158||1hk|15l||1
+Apartmán k pronájmu|ap||||||1i8|14d|mo
+Apartmány Šumava Mitterdorf|ap||||||1ia|149|mo
+App. 7 in Ferienwohnungen Almberg|x|||Schmelzlerstr. 29|94158||||m|1
+Appartement touristique (nom non renseigné)|ap||||||1fd|16r|mo
+Bayerwaldblockhaus|ap||||||19s|1dc|mo
+Bärenhof|ap|||Lindenstraße 9, Hinterfirmiansreut|94158||||m|1
+Chata Mytinka|ap||||||1ht|15n|mo
+Edelstein Ferienwohnung Philippsreut|x|||Fichtenweg 2|94158||||m|1
+Edelstein Philippsreut|ap|||Fichtenweg 2|94158||1au|1e8|mo
+FeWo Almberg - Appartement 7|ap||||||1hk|15k|mo
+FeWo Eberle|ap|||Schmelzler Straße 18, Mitterfirmiansreut|94158||1h0|16t|m|1
+Ferienhaus Altenstrasser|x|||Am Ferienpark 8|94158||1hu|15p|m|1
+Ferienhaus Baier|ap|||Dorfstraße 5|94158||1do|19n|m|1
+Ferienhaus Mitterdorf|ap|||Am Ferienpark 5, Mitterfirmiansreut|94158||1i0|15e|m|1
+Ferienhaus Peehs|ap|||Alzenbergstraße 17, Mitterfirmiansreut|94158||1i0|13f|m|1
+Ferienhaus Schmidt|ap|||Alzenbergstraße 13|94158||||m|1
+Ferienhaus Waldblick Mitterdorf|ch||||||1gq|16w|mo
+Ferienhaus Zur Linde|ap|||Lindenstraße 19, Hinterfirmiansreut|94158||1km|12x|m|1
+Ferienwohnung - Haus Monika|ap|||Dorfstr. 1a|94158||1d6|1a7|m|1
+Ferienwohnung Anna|ap|||Dorfstraße 7, Vorderfirmiansreut|94158||||m|1
+Ferienwohnung Anni|ap|||Dorfstraße 10|94158||1dl|19u|mo
+Ferienwohnung Elvira|ap|||Kapellenweg 5, Mitterfirmiansreut|94158||1fk|16n|m|1
+Ferienwohnung Haus Alex|ap|||Am Steinberg 1|94158||1aw|1e1|m|1
+Ferienwohnung Haus Annemarie|ap|||Schmelzlerstraße 8, Mitterfirmiansreut|94158||||m|1
+Ferienwohnung Knaus|ap|||Hochsteiner Weg 1, Vorderfirmiansreut|94158||1ek|17q|m|1
+Ferienwohnung NeighbourWood|x|||Sportplatzstr. 7|94158||||m|1
+Ferienwohnung Pfenniggeiger|ap||||||19y|1cp|mo
+Ferienwohnung Pfenniggeiger-Hütte|ap||||||19q|1cs|mo
+Ferienwohnung Pfotenglück|x|||Böhmerwaldstr. 7|94158||||m|1
+Ferienwohnung Schäfer im Landhaus Almberg App. 11|x|||Schmelzlerstr. 29|94158||1hk|15j|m|1
+Ferienwohnung am Almberg|ap|||Schmelzler Straße 29|94158||||m|1
+Ferienwohnungen Erhard Eder|ap|||Bischof-Firmian-Straße 45, Mitterfirmiansreut|94158||1i2|148|m|1
+Ferienzimmer Smazik|x|||Alpe 8|94158||1fp|13p|m|1
+FitApartman|ap||||||1i9|14b|mo
+Gasthaus am Dorfplatz|ap|||Bischof-Firmian-Straße 28, Mitterfirmiansreut|94158||||m|1
+Haus Centa|x|||Bischof-Firmian-Straße 30, Mitterfirmian|94158||1ho|151|m|1
+Haus Waldblick|ap|||Schmelzler Straße 12|94158||||m|1
+Haus Waltraud|ap|||Bischof-Firmian-Straße 5, Mitterfirmiansreut|94158||||m|1
+Jagdhaus|ap||||||19s|1d9|mo
+Martínkovic apartmán|ap||||||1ia|146|mo
+NeighbourWood - Waldesruh|ap||||||1ao|1d5|mo
+Prima apartmány|ap||||||1hl|15f|mo
+Sigrid's Ferienwohnung|ap|||Schmelzlerstraße 16, Mitterfirmiansreut|94158||1gx|16u|m|1
+Two Apartments Almberg|ap|||Schmelzler Straße 27|94158||1hj|15p|mo
+Woidrausch´n|x|||Bischof-Firmian-Str. 5|94158||1gw|16m|m|1
+Zoihäusl|ch||||||1l5|11j|mo
+Zoihäusl (ehem. FH Wild)|x|||Geißbergstr. 2|94158||||m|1

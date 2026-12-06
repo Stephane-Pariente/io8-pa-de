@@ -1,0 +1,9 @@
+@de_pfalzgrafenweiler|48.4|8.3|de|Pfalzgrafenweiler
+Gästehaus Edelweiler|mh||26||||12a|1vs|o
+Gasthof-Pension Linde|mh||||||yy|21z|o
+Hotel Hirsch|h||||||ub|1se|o
+Hotel Schwanen|h|4||Große Tannenstraße 10|72285||11z|1ho|o
+Waldsägmühle|h|4||1|72285||z6|1ov|o
+Ferienwohnung Bihler|ap||3|Killweg 35|72285||y9|230|mo
+Ferienhof Hirschfeld|ap|||Teichweg|72285||12c|1v7|mo
+Ferienwohnung Haus Volz|ch||||||12i|1bd|mo

@@ -1,0 +1,5 @@
+@de_wertherwestf|51.9|8.2|de|Werther (Westf.)
+Best Western Amedia Werther|h|3|38|Engerstraße 61|33824||1dw|1q3|o
+Gasthof Weinhorst|h|||Engerstraße 123|33824||1iu|1y1|o
+Hotel Bergfrieden|h|||Isingdorfer Weg 33|33824||15c|1nw|o
+Pension Schebaum|mh|||Egge 29|33824||1cx|1ig|o

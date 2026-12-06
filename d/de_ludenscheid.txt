@@ -1,0 +1,15 @@
+@de_ludenscheid|51.1|7.4|de|Lüdenscheid
+Rathmecker Grill - Essen Trinken Schlafen|mh||5|Altenaer Straße 257|58513||171|1sb|o
+Brauhaus Schillerbad GmbH & Co. KG - Hotel|h|||Jockuschstraße 3|58511||vx|1s4|o
+Hotel Kattenbusch|h|||Leifringhauser Straße 53|58511||wv|21u|o
+Hotel Mercure Lüdenscheid|h|||Parkstraße 66|58509||wp|1mq|o
+Hotel Restaurant Passmann Lüdenscheid|h|||Volmestraße 83|58515||u6|1bk|o
+Hotel Sportalm Gipfelglück|h|||Kalver Straße 36|58511||ve|22a|o
+Hotel Stadt Lüdenscheid|h|||Honseler Straße 7|58511||xz|1w4|o
+Hotel Zur Altstadt|h|||Grabenstraße 20|58511||vx|1t0|o
+Hotel garni "Zur Linde"|h|||Horringhauser Straße 1|58511||zq|1xc|o
+Hotel-Restaurant Alexandros|h|||Werdohler Straße 239|58511||zl|1x2|o
+Hotel-Restaurant Zum Markgrafen|h|||Altenaer Straße 209|58513||14i|1p6|o
+Schiller's Hotel und Bistro|h|||Schillerstraße 7|58511||vx|1sk|o
+Ferienwohnung Busenius in Lüdenscheid|ap|||Zum Schierey 5|58509||yp|1gt|mo
+Ferienwohnung Röse|ap||||||xq|23v|mo

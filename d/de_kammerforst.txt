@@ -1,0 +1,6 @@
+@de_kammerforst|51.0|10.3|de|Kammerforst
+Rennstieg-Hotel Rettelbusch|h|||Eichsfelder Straße 6|99986||xv|y1|o
+Ferienwohnung Hainichschäferei|ap|||Hohle Gasse 6|99986||xj|xa|mo
+Ferienwohnung Hamsternest|ap|||Hamstergasse 9|99986||xg|x8|mo
+Ferienwohnung Landleben|ap|||Eichsfelder Straße 78|99986||y4|yr|mo
+Zimmervermietung Müller|ap|||Feldstraße 3c|99986||y8|10n|mo

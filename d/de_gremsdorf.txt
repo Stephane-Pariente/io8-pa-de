@@ -1,0 +1,4 @@
+@de_gremsdorf|49.5|10.7|de|Gremsdorf
+Landgasthof Scheubel|h||27|Hauptstraße 1|91350||1iu|11z|o
+Gasthof Göb|h|||Hauptstraße 14|91350||1ik|10v|o
+Gasthof zum Vogelsberg|h|||31|91350||1f4|12f|o

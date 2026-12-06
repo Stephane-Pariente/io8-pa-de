@@ -1,0 +1,5 @@
+@de_grube|54.1|10.9|de|Grube
+Bungalow Gartenzauber|ap|3||Singelkamp 3|23749||116|124|mo
+Ferienwohnung Sonnenblume|ap|3||Singelkamp 3|23749||116|127|mo
+Kleine Perle|ch||||||112|11n|mo
+Stranddorf Augustenhof|ch|||Rosenfelder Strand 5|23749||15n|1do|mo

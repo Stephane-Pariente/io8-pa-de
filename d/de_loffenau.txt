@@ -1,0 +1,3 @@
+@de_loffenau|48.6|8.2|de|Loffenau
+Hotel-Restaurant zur Sonne|h|||Obere Dorfstraße 4|76597||1cb|1fx|o
+Ferien- und Monteurwohnung Steinberger|ap|||Schulgasse 10|76597||1c6|1fu|mo

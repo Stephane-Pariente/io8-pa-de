@@ -1,0 +1,4 @@
+@de_barweiler|50.2|6.7|de|Barweiler
+Hotel Agnesen-Hof|h||15|Hauptstraße 77|53534||17k|1bs|o
+Hüllen|h|||Hauptstraße 22|53534||17s|19t|o
+Red House on the Hill Bed & Breakfast|mh|||Nordstraße 37|53534||181|19z|o

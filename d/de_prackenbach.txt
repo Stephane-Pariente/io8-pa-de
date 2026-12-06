@@ -1,0 +1,6 @@
+@de_prackenbach|49.0|12.6|de|Prackenbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Jugendhaus Kugelbach|ah|||Am Kugelbach 1|94267||xr|1hy|o
+Kugelbach|ah||||||xp|1hy|o
+Pension zur kleinen Rast|mh||||||yx|1ht|o
+Haus Amann|ap|||Am Anger 7|94267||||m|1

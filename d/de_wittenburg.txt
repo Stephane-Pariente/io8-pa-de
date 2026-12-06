@@ -1,0 +1,11 @@
+@de_wittenburg|53.3|10.9|de|Wittenburg
+Am Teich|mh|||Unter den Linden 16|19243||1g5|x0|o
+Augustenhof|mh|||Unter den Linden 36|19243||1gp|zb|o
+Casilino Hotel A24|h|||Alter Wölzower Weg 2|19243||1k8|1jc|o
+Die Kantine Wittenburg|mh|||Pappelweg 3|19243||1ka|1fc|o
+Landhaus|h|||Steintor 41|19243||1lk|1dm|o
+Schloss Dreilützow|ah||||||1sj|1oa|o
+Schwanenhof|h|||Bahnhofstraße 12|19243||1ml|1do|o
+Van der Valk Hotel Hamburg-Wittenburg|h||||||1le|1i3|o
+Hôtel (nom non renseigné)|h||||||1ld|1i3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1k4|s3|mo

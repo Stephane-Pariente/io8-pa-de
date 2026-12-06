@@ -1,0 +1,13 @@
+@de_bayerbach|48.3|13.0|de|Bayerbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof zur Mühle|pe|||Mühlstraße 3|94137||vg|131||1
+Holzhammer Hof|pe|||Steinberg 17|94137|||||1
+Landgasthof Winbeck|pe|||Holzham 5|94137|||||1
+Pension Rottaler Bienenhof|pe|||Steinberg 28|94137|||||1
+Chalets am Duschl-Hof|ap|||Huckenham 9 a|94137||||m|1
+Chalets am Duschl-Hof|ap|||Huckenham 9 a|94137||||m|1
+Feriendorf Rottal Höhe|ap||||||v3|101|mo
+Ferienhof Geiginger|ap|||Langwinkler Straße 3|94137||||m|1
+Ferienwohnungen Margaretenhof|ap|||Huckenham 5|94137||wt|zq|mo
+Margaretenhof|ap|||Huckenham 5|94137||||m|1
+Mesnerhof|ap|||Huckenham 4a|94137||||m|1

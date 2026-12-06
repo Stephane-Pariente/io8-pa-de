@@ -1,0 +1,9 @@
+@de_konigsfeldimschwarzwald|48.0|8.2|de|Königsfeld im Schwarzwald
+Gästehaus Linde|mh|||Dörfle 26|78126||18v|1dc|o
+Gästehaus Regenbogen|h|||Mozartweg 4|78126||12n|1mz|o
+Il David|h|||Hermann-Voland-Straße 15|78126||12r|1nm|o
+Neuhausbauernhof|mh|||Weilerstraße 4|78126||16b|1wk|o
+Schwarzwald Park Hotel|h|||Klimschpark 1|78126||11x|1m2|o
+Ferienwohnung Hettich|ap|||Weilerstraße 11/1|78126||16f|1wm|mo
+Maison d'hôtes (nom non renseigné)|mh|||Weilerstraße 9|78126||16d|1we|mo
+Nonnenmühle|ap|||Haldenweg 5|78126||17i|1t3|mo

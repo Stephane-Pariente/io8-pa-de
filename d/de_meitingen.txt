@@ -1,0 +1,4 @@
+@de_meitingen|48.4|10.7|de|Meitingen
+Gasthaus "Neue Post" Meitingen|mh||33|Hauptstraße 31|86405||141|15n|o
+ME Hotel|h||27|Via Claudia 2a|86405||178|163|o
+Naturfreundehaus Vinzenz-Behr-Hütte|ah|||Fischerweg 34|86405||z0|1b0|o

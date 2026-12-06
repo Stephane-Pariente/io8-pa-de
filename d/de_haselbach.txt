@@ -1,0 +1,4 @@
+@de_haselbach|50.9|12.3|de|Haselbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension "Zum Dorfkrug"|mh|||Altenburger Straße 4|04617||1af|125|o
+Ferienhaus/Ferienwohnung am Dachsberg|ap|||Weißendachsberg 2a|94354||||m|1

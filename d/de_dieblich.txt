@@ -1,0 +1,5 @@
+@de_dieblich|50.2|7.3|de|Dieblich
+Kachelburg|h||14|Kegelbahnstraße 15|56332||w4|1ax|o
+Burg Voigt|h||||||ve|1a4|o
+Gasthaus-Pension Moselgruss|h|||Hauptstraße 56|56332||vy|1bi|o
+Hotel Pistono|h|||Hauptstraße 30|56332||vr|1b6|o

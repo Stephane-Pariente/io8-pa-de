@@ -1,0 +1,10 @@
+@de_felsberg|50.9|9.3|de|Felsberg
+BDP-Bildungsstätte Vogtscher Hof e.V.|ah||10|Beuernsche Straße 2|34587||1rh|12f|o
+Landgasthof Schwarz|mh||10|Lindenstraße 16|34587||1sx|1ex|o
+Gäste- und Seminarhaus "Die Ruthen"|mh||6|Untergasse 29|34587||1t5|xq|o
+Gasthaus Stock|mh||4|Wolfershäuser Straße 9|34587||230|12t|o
+Gasthof Heßlar|mh||3|Rückweg 2|34587||1sl|1ff|o
+Burghotel Heiligenberg|h|||Heiligenberg 1|34587||1sc|18p|o
+Hotel "Zum Rosenhof"|h|||Rockshäuser Straße 9|34587||1h7|z4|o
+Pension Altenburg|h||||||1p2|uh|o
+Pension Wagner|mh|||In der Hagengasse 2|34587||1ts|vg|o

@@ -1,0 +1,13 @@
+@de_bannewitz|50.8|13.6|de|Bannewitz
+Hotel Bannewitz|h||21|Kreischaer Straße 2h|01728||1ao|vl|o
+Eutschützer Mühle|mh|||Mühlenweg 2|01728||1i5|z8|o
+Hähnel|h|||Hauptstraße 30|01728||19x|uv|o
+Pension Hänichen|mh|||Bruno-Philipp-Straße 5|01728||1df|xe|o
+Pension Kempe|mh|||Dresdner Straße 8|01728||1du|wg|o
+Pension Otto|mh|||Dresdner Straße 11|01728||1dr|wr|o
+Pension am Kirschberg|mh|||Nöthnitzer Hang 27|01728||1ky|10p|o
+Auberge de jeunesse (nom non renseigné)|ah|||Schachtstraße 12|01728||1ii|su|mo
+Chalet (nom non renseigné)|ch||||||1nc|zf|mo
+Ferienwohnung "Zur alten Schule"|ap||||||1fo|vu|mo
+Ferienwohnung Rudolph|ap|||August-Bebel-Straße 96|01728||1ek|vw|mo
+Ferienwohnung in Possendorf|ap|||Simons Wiese 6|01728||1av|wz|mo

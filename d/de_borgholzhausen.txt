@@ -1,0 +1,7 @@
+@de_borgholzhausen|51.9|8.1|de|Borgholzhausen
+Atelier- und Gästehaus Winkelshütten|mh||4|Brincker Weg 26|33829||1o4|1wz|o
+Landgasthof Potthoff|h|||Barnhauser Straße 3|33829||1kx|1sv|o
+Pension Brune|mh|||Stockkämper Straße 18|33829||1al|1h6|o
+Pension Süß|mh|||Goethestraße 8|33829||1jf|1ii|o
+Plaza|mh|||Königsberger Straße 13|33829||1j3|1hm|o
+Stöbe Ferienwohnung|ap|||Faßbrink 20|33829||1jp|1o3|mo

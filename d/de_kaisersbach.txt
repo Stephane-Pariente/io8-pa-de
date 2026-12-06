@@ -1,0 +1,11 @@
+@de_kaisersbach|48.7|9.4|de|Kaisersbach
+Schwaben Resort Ebnisee - Wald Hotel|h|4|43|Winnender Straße 10|73667||1ot|1lz|o
+Freizeitheim Hofgut Schmalenberg|ah||||73667||1ix|1jt|o
+Waldakademie Mönchhof|ah|||100|73667||1rb|200|o
+Ebnisee Apartments|ap|||Klösterle 4|73667||1q3|1jf|mo
+Ferienwohnung Braun|ap|||Ahornstraße 37|73667||1rx|1tv|mo
+Ferienwohnung Maier|ap|||Panoramaweg|73667||1na|27a|mo
+Ferienwohnung Menzles|ap|||Menzles 15|73667||1qg|29z|mo
+Gästehaus Bruch|ch|||Bruch 30|73667||1vr|1ts|mo
+Gästehaus Ingrid|ap|||Lauchersfeld 12|73667||1pj|1io|mo
+Gästehaus Marion|ap|||Voggenfeld 8|73667||1pp|1io|mo

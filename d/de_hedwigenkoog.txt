@@ -1,0 +1,8 @@
+@de_hedwigenkoog|54.0|8.7|de|Hedwigenkoog
+Pension Nordwind|mh|||Koogchaussee 12|25761||1df|13e|o
+Chalet (nom non renseigné)|ch|||Westerkoog 13|25761||1di|wx|mo
+Ferienhof Annies|ap|||Westerkoog 11|25761||1dp|wq|mo
+Ferienhof Deichkieker|ap|||Koogchaussee 11|25761||1d7|13c|mo
+Ferienhof Folger|ap|||Westerkoog 14|25761||1dm|wk|mo
+Haus Deichblick|ap|||Westerkoog 12|25761||1do|wf|mo
+Haus Holle|ap|||Westerkoog 17|25761||1df|x1|mo

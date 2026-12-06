@@ -1,0 +1,8 @@
+@de_vogtei|51.0|10.3|de|Vogtei
+Brauereigasthof Marktmühle|h|||Bahnhofstraße 18|99986||19g|xv|o
+Blaues Haus|ch||||||1a5|11t|mo
+Ferienhäuser Oberdorla|ch|||Am Bahnhof 4|99986||1a9|120|mo
+Ferienwohnung Alte Bäckerei|ap|||Hauptstraße 13|99986||18s|15h|mo
+Grünes Haus|ch||||||1a3|11v|mo
+Güterschuppen|ap||||||1a7|11y|mo
+Rotes Haus|ch||||||1a4|11w|mo

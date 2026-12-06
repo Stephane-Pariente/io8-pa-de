@@ -1,0 +1,4 @@
+@de_baumholder|49.5|7.2|de|Baumholder
+Hotel Restaurant Berghof|h||||||wb|12m|o
+Hotel Restaurant Westrich|h||||||wi|11z|o
+Zum Stadtkrug|h|||Poststraße 12|55774||wf|122|o

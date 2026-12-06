@@ -1,0 +1,18 @@
+@de_landstuhl|49.2|7.4|de|Landstuhl
+Cafe Konditorei Hotel Goldinger|h|||Von-Richthofen-Straße 18|66849||1nd|1ba|o
+City-Appartment-Hotel|h|||Eisenbahnstraße 12|66849||1ny|1a1|o
+Goldinger|h|||Von-Richthofen-Straße 20|66849||1ng|1bb|o
+Grüne Laterne|h|||Am Alten Markt 7|66849||1mk|1b4|o
+Hotel Avalon|h||||||1mp|1bt|o
+Hotel Christine|h||||||1no|1ab|o
+Hotel Merkur|h||||||1p9|196|o
+Hotel-Restaurant Ölmühle|h|3||Mühlstraße 2|66849||1ln|1bn|o
+Landhaus Schattner|h||||||1nl|1f8|o
+Pfälzer Stuben|h|||Langwiedener Straße 3|66849||1js|19l|o
+Schloss Hotel|h||||||1m4|1cm|o
+airhotel Royal|h|||Gartenstraße 9|66849||1na|1az|o
+Mumo's Inn TLA|ap||2|Beethovenstraße 37A|66849||1iv|18n|mo
+Stay Eden MOONSTONE|ap|||Pont-à-Mousson Ring 8|66849||1lp|1fh|mo
+Stay Eden TOPAZ – TDY / TLA Apartment|ap|||An der Halde 7|66849||1l3|1eu|mo
+TLA Office|ap|||Zur Melkerei 38|66849||1lh|1f4|mo
+TLA Office|ap|||Mühlstraße 55|66849||1kz|1cj|mo

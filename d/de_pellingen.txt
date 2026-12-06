@@ -1,0 +1,6 @@
+@de_pellingen|49.5|6.5|de|Pellingen
+Gasthaus Thiel|mh|||Trierer Straße 5|54331||1cz|1bb|o
+Friederike Scholz|ap||3|Buchenweg 2|54331||1cd|1ag|mo
+Ferienwohnung Josefine Lehnert|ap||||||1cj|1aq|mo
+Ferienwohnung Stefanie Schmitt|ap||||||1co|1a6|mo
+Pellinger-Hof|ap|||Trierer Straße 9a|54331||1cr|1bh|mo

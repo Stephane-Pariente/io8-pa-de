@@ -1,0 +1,12 @@
+@de_hallewestf|51.9|8.2|de|Halle (Westf.)
+Hotel Grünwalde|h||35|Wertherstraße 84|33790||1bx|19s|o
+B&B Rosindell-Cottage|mh||7|Lange Straße 4|33790||19e|178|o
+Court Hotel|h|4||Roger-Federer-Allee 6|33790||19i|15v|o
+Hollmann|h|||Alleestraße 20|33790||171|17f|o
+Hotel Rehkitz|h|||Ascheloher Weg 72|33790||14t|1k8|o
+Landgasthof Pappelkrug|h|||Pappelstraße 4|33790||10a|185|o
+Landhotel Jäckel|h|||Dürkoppstraße 8|33790||11e|1fw|o
+Pension Hettrich|mh|||Eggeberger Straße 9|33790||1ev|192|o
+Pension Kley|mh|||Osnabrücker Straße 36|33790||1bc|157|o
+St. Georg|h|||Winnebrockstraße 2|33790||176|178|o
+Zum Ententurm|h||||||rx|13w|o

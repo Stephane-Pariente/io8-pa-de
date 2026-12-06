@@ -1,0 +1,12 @@
+@de_lembruch|52.4|8.2|de|Lembruch
+Schlicks Dümmer Kojen|h||5|Wagenfelder Straße 5|49459||xx|1c1|o
+Dümmerhotel Strandlust|h|3||Seestraße 51|49459||xw|194|o
+Hotel Zur Alten Post|h|||Große Straße 36|49459||y6|1bm|o
+Stratmanns Haus am See|h|3||Birkenallee 41|49459||yx|18j|o
+Marissa Ferienpark Am Fischteich|ch||||||wx|1bn|mo
+Marissa Ferienpark Am Strand|ch||||||wo|19u|mo
+Marissa Ferienpark Auf der Wiese|ch||||||wg|1b3|mo
+Marissa Ferienpark Im Garten|ch||||||x3|1ar|mo
+Marissa Ferienpark Im Park|ch||||||wl|1bm|mo
+Marissa Ferienpark Im Wald|ch||||49459||wc|1al|mo
+Marissa Ferienpark Zwischen den Hügeln|ch||||||wp|1am|mo

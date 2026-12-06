@@ -1,0 +1,4 @@
+@de_mickhausen|48.1|10.5|de|Mickhausen
+Gästehaus Staudenschloss|mh|||Kleestraße 14|86866||13c|132|o
+Ferienhof zur Mühle|ap|||Mühlweg 4|86866||wg|15e|mo
+Ferienwohnungen Birkethof|ap|||Schweinbachstraße 2|86866||u3|xw|mo

@@ -1,0 +1,5 @@
+@de_niemegk|51.9|12.5|de|Niemegk
+Zum alten Brauhaus|h||15|Lindenstraße 1|14823||1bg|1gq|o
+Hotel Zum alten Ponyhof|h||||||1em|1ia|o
+Landhaus Alte Schmiede|h|||Dorfstraße Lühnsdorf 13|14823||1e8|12h|o
+Großkopfs Turmwindmühle|ap|||Wittenberger Straße 23|||17r|1i1|mo

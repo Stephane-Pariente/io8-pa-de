@@ -1,0 +1,10 @@
+@de_bernburg|51.6|11.5|de|Bernburg
+SL'otel im Parforcehaus|h||85||||1gh|1la|o
+Askania Hotel|h|3|47||||1ja|1te|o
+Gasthof Bernburger Point|mh|||Dessauer Straße 35|06406||1jc|23f|o
+Hotel Wippertal|h|||Bernburger Straße 20|||1i1|1ep|o
+Jugendherberge Bernburg|ah|||Krumbholzallee 2|06406||1i2|1qd|o
+Pension "Bauer Heinemann"|h||||||14e|1ep|o
+Pension am Werder|mh|||Am Werder 11|06406||1k4|1uy|o
+SL´otel - BudgetHotel|h|||Breite Straße 62|06406||1kl|1rd|o
+Haus am See|ap|||An der Strenge 5|06406||1ee|1ja|mo

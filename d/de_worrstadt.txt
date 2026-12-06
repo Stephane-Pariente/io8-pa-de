@@ -1,0 +1,12 @@
+@de_worrstadt|49.7|7.9|de|Wörrstadt
+Roatel Wörrstadt|mo||4||||12t|1vc|o
+Bed & Breakfast bei Ursel Becker|mh|||Am Somborn 17|55286||xv|1hj|o
+Böhms Weingewölbe|mh||||||13p|1nh|o
+Gästehaus Jung|mh||||||v4|1r8|o
+Hotel Lehn|h||||||1ct|1wg|o
+Hotel Rheinhessen Inn|h||||55286||136|1rc|o
+N8-Hotel|h||||||15t|1p1|o
+N8-Hotel|h|||Spiesheimer Weg 43|55286||124|1qd|o
+Weingut und Gästehaus Mussel|h|||Rommersheimer Straße 40|55286||12k|1mt|o
+Villa Doerr|ap|||Drususwall 1|55286||15c|1qb|mo
+Weingut Ulmer|ap|||Hauptstraße 5|55286||y9|1gd|mo

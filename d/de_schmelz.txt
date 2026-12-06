@@ -1,0 +1,6 @@
+@de_schmelz|49.3|6.7|de|Schmelz
+Bürgerstuben|h||||||tu|1lc|o
+Frischbier's Hotel Restaurant|h|||Lebacher Straße 54|66839||v2|16p|o
+Gästehaus Temeka|mh|||Grübchenstraße 27|66839||xf|126|o
+Piräus|ah||||||tq|1kf|o
+Weihermühle|h|||Im Appelstal 8|66839||ze|13r|o

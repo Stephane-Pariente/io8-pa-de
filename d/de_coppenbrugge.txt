@@ -1,0 +1,5 @@
+@de_coppenbrugge|51.9|9.4|de|Coppenbrügge
+Hotel am Bahnhof|h|||Bahnhofstraße 33|31863||1p0|127|o
+Jolly Jumper|ch|||Am Brink 12|31863||1tg|1b5|mo
+Lucky Luke|ch|||Am Brink 12|31863||1th|1b3|mo
+Zur Bergziege|ap|||Lange Straße 12|31863||1fc|s5|mo

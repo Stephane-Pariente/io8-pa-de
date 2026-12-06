@@ -1,0 +1,18 @@
+@de_nideggen|50.5|6.3|de|Nideggen
+DJH Jugendherberge Nideggen|ah||52|Im Effels 10|52385||1fh|1ep|o
+Haus Friedenstal|h||||||1bh|1d5|o
+Haus Mühlbach|h|||Mühlbachstraße 2|52385||1be|1di|o
+Heinrich Contzen Haus|mh|||In der Trift 8|52385||15u|vy|o
+Hotel Cafe Haus Seeblick|h|||Monschauer Straße 55|52385||17r|s7|o
+Hotel Roeb|h|||Monschauer Straße 1|52385||183|ud|o
+Pension Rosenzweig|mh||||||1bh|1dj|o
+Ratskeller Hotel & Restaurant|h|||Markt 1|52385||1gp|1eg|o
+Rosenflora|h|||Kirchstraße 2|52385||1e1|1ot|o
+Schmidter Bauernstube|h|||Heimbacher Straße 53|52385||17g|w6|o
+Tor Hotel|h|||Hindenburgstraße 8|||1gy|1eo|o
+Blockhaus Eifel|ap|||Im Jungholz 14b|52385||1id|1bd|mo
+Eifel Ferienwohnung Mathilde|ch|||Heimbacher Straße 94|52385||179|x1|mo
+Eifelstübchen|ch|||Palander Straße 11|52385||1bu|1dr|mo
+Ferienhaus im Wiesental|ch|||Im Wiesental 80|52385||17a|yr|mo
+Ferienhaus-für-Alle|ch|||Heimbacher Straße 98|52385||17a|x7|mo
+Gut Kallerbend|ch|||1|52385||1ir|182|mo

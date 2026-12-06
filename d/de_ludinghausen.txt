@@ -1,0 +1,25 @@
+@de_ludinghausen|51.6|7.2|de|Lüdinghausen
+Hotel No. 11|h||7|Hermannstraße 11|59348||1bk|1wd|o
+Bauernpension Loebbert|mh|||Leversum 19|59348||1bb|19c|o
+Becks|mh|||Am Dorn 29|59348||190|1je|o
+FeWo Beermann|mh|||Leversum 13|59348||1bx|1df|o
+Gasthaus zum Steverstrand|h|||Ermen 60|59348||13t|24i|o
+Gästehaus Heitkamp|mh|||Mühlenstraße 94|59348||1br|1yq|o
+Haus Bohmert|mh|||Dülmener Straße 38|59348||1a8|1gc|o
+Hof Spöde|mh||||||160|1kj|o
+Hotel zur Post|h|||Wolfsberger Straße 11|59348||1b0|1vo|o
+Jugendbildungsstätte "Baustelle"|ah||||||1pt|1c3|o
+LandKATE|mh|||Westrup 5a|||1am|23j|o
+Landhotel Naudrup's Hof|h||||||19p|1gw|o
+Mutter Siepe|h|||Träppken 1|59348||198|1ik|o
+Pension Hof Hegemann|mh||||||1qp|1c6|o
+Stay Easy|mh|||Münsterstraße 17|59348||1c0|1w3|o
+Steverbett|h|||Borg 26|59348||1c0|1vk|o
+Appartement touristique (nom non renseigné)|ap|||Berenbrock 51|59348||1ln|1kl|mo
+FeWo Am Wiesengrund|ap||||||17f|1xw|mo
+Ferienbauernhof - Ferienwohnung Schrey|ap|||Emkum 49|59348||159|vi|mo
+Ferienwohnung am Marderweg|ap||||||19f|1mx|mo
+Finkeshaus|ap|||Mühlenstraße 59|||1bi|1xp|mo
+Gästehaus Tülli|ap||||||11v|1wg|mo
+Maison d'hôtes (nom non renseigné)|mh|||Halterner Straße 24|59348||195|1gk|mo
+Penthouse am Wolfsberg|ap|||Wolfsberger Straße 5|59348||1b8|1vm|mo

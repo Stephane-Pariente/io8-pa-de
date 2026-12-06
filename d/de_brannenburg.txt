@@ -1,0 +1,5 @@
+@de_brannenburg|47.6|12.0|de|Brannenburg
+COR-Resort|h||||||11t|ue|o
+Ferienhaus Fanny Buchberger|mh||||||10r|sd|o
+Haus "Grüne Idylle"|mh||||||11z|tw|o
+Obermairhof|mh||||||10u|sd|o

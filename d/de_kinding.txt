@@ -1,0 +1,16 @@
+@de_kinding|48.8|11.2|de|Kinding
+Krieglmeier|mh||6|5|85125||1e7|1f8|o
+Altmühlblick|mh|||7|85125||1oj|1ze|o
+Gasthaus Heid|mh|||Dorfstraße 5|85125||1kx|1w8|o
+Gästehaus Biedermann|mh|||Kipfenberger Straße 10|85125||1jn|1fa|o
+Haus Rixner|mh|||Hauptstraße 2|85125||1i9|19q|o
+Hotel Gasthof Heckl|h|||Hauptstraße 25|85125||1hm|19t|o
+Hotel Gasthof Krone|h|3||Marktplatz 14|85125||1jm|1ez|o
+Hotel zum Bräu|h|3||Rumburgstraße 1a|85125||1hc|19i|o
+Häckl|mh||||||1e1|1ff|o
+Landgasthof Wagner|h|||5|85125||1h0|1t4|o
+Pension FeWo Elisabeth Roth|mh|||Beilngrieser Straße 17|85125||1k4|1g2|o
+Pension Martina Hackner|mh|||Hauptstraße 4|85125||1i9|19l|o
+Zum alten Wirt|mh|||Hauptstraße 22|85125||1hd|19r|o
+zum Bayerischen|mh|||Seestraße 2|85125||1nv|1lw|o
+Polster|ap|||Mühlweg 10|85125||1k9|1yd|mo

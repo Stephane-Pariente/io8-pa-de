@@ -1,0 +1,5 @@
+@de_rodewisch|50.4|12.3|de|Rodewisch
+Hotel am Wernesbach|h||||||10t|10m|o
+Mini-Hotel Rodewisch|h|||Dr.- Goerdeler-Straße 4|08228||zy|st|o
+Ferienwohnung Rodewisch|ap||||||10j|u5|mo
+Hôtel (nom non renseigné)|h|||Wernesgrüner Straße 39D|08228||10u|10l|mo

@@ -1,0 +1,14 @@
+@de_grafenberg|48.4|9.1|de|Gräfenberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienhof in Hirtengärtl / Genusshof Pingold|mh|||4|91322||9j5|gvs|o
+Gasthaus Linden-Brauerei|mh|||Am Bach 3|91322||9m1|gku|o
+Gasthaus Schmitt|mh|||17|91322||9j5|gw8|o
+Hotel Schloßberg|h|3||Haidhof 5|91322||9xy|gd6|o
+Pension Strehl|mh|||9|91322||9or|gaq|o
+Schmon|mh||||||1a3|1jh|o
+Waldheim (CVJM Erlangen)|mh||||||9l0|gcs|o
+Apartmenthaus Gundelfinger|ap|||Bahnhofstraße 30|||9lg|gku|mo
+Fünf Sterne am Grafenberg|ap|||Bergstraße 29/3|72661||1b1|1l0|mo
+GenussHof Familie Pingold|x|||Lilling 4|91322||||m|1
+GenussHof Pingold|x|||Lilling 4|91322||||m|1
+Leitsberghaus|ch||||||9w7|gg5|mo

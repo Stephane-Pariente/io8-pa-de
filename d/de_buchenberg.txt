@@ -1,0 +1,4 @@
+@de_buchenberg|47.5|10.0|de|Buchenberg
+Pension Gasthof Kreuz|mh||8|Dorfstraße 1|87474||1ny|x7|o
+Landhaus Sommerau|h||||||1jb|1rm|o
+Juwel im Allgäu (Ferienhaus)|ch|||Freitags 78|87474||1gj|1hu|mo

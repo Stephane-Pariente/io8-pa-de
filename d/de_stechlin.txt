@@ -1,0 +1,16 @@
+@de_stechlin|52.9|12.9|de|Stechlin
+Haus Brandenburg|mh|||Stechlinseestraße 11|16775||1ws|16a|o
+Luisenhof Logis|h|||Stechlinseestraße 8|16775||1wq|15l|o
+Pension Fontanehaus|mh|||Fontanestraße 1|16775||1wp|153|o
+Pension Stechlinsee|mh|||Stechlinseestraße 14|16775||1wv|178|o
+Seelig's Gast- und Logierhaus|mh|||Dorfstraße 47|16775||1d9|vf|o
+Villa am Stechlin|mh|||Am Hirschberg 2|16775||1x5|14s|o
+Wanderquartier Humbold|mh|||Zeltplatzweg 2|16775||1yk|15l|o
+Chalet (nom non renseigné)|ch||||||1xt|14k|mo
+Ferienanlage am Stechlinsee|ch||||||1xj|14r|mo
+Ferienwohnung am Friedensplatz|ap|||Lindenstraße 11|16775||1kf|161|mo
+Ferienwohnungen Jens Hahn|ap|||Stechlinseestraße 3|16775||1ws|14w|mo
+Landhaus Labes|ap|||Stechlinseestraße 9|16775||1wr|15w|mo
+Radstation Menz|ap|||Berliner Straße 22|16775||1iw|16v|mo
+Yogahaus am Stechlinsee|ap|||Stechlinseestraße 2|16775||1wq|14j|mo
+Zaunkönig|ap|||Am Vogelsang 5|16775||1wd|14v|mo

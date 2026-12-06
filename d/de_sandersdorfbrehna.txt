@@ -1,0 +1,4 @@
+@de_sandersdorfbrehna|51.4|12.0|de|Sandersdorf-Brehna
+Hotel Bavaria|h||142|Otto-Lilienthal-Straße 6|06796||164|1im|o
+Anhalt|h|||Max-Planck-Straße 19|06796||14o|1hs|o
+Best Western Parkhotel|h|||Thiemendorfer Mark 2|06796||173|1i2|o

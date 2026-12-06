@@ -1,0 +1,4 @@
+@de_bruel|53.5|11.5|de|Brüel
+Schloss Kaarz|h||25||||1j5|1re|o
+Golchener Hof|h|4||Golchener Hof 1|19412||1n3|1eu|o
+Gut Alt Necheln|ap|||An der Warnow 6|19412||1jk|1kc|mo

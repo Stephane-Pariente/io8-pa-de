@@ -1,0 +1,11 @@
+@de_coswiganhalt|51.7|12.2|de|Coswig (Anhalt)
+Fichtenbreite|h|||Fichtenbreite 5|06869||1fx|1ll|o
+Ingrid Küttner|mh|||Zerbster Straße 21|06869||1ep|1xa|o
+Jagdschloss Hubertusberg|ah||||||1mb|2fw|o
+Waldschlösschen|h|||Waldschlößchen 40|06869||1o3|1zd|o
+Waldschlößchen|h|3||Kliekener Hauptstraße 10|06869||1gn|1ce|o
+Weinhof Karl-Heinz Krause|mh|||Zerbster Straße 62|06869||1ex|1vp|o
+Chalet (nom non renseigné)|ch||||||1eb|1td|mo
+Havenburg|ch||||||1eb|1t9|mo
+ML Ferienwohnung Flämingbad|ap|||Antonienhüttenweg 24 B|06869||1i4|1ud|mo
+Pension und Ferienwohnung Elbstraße|ap||||||1eo|1uc|mo

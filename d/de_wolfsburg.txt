@@ -1,0 +1,46 @@
+@de_wolfsburg|52.2|10.5|de|Wolfsburg
+Hotel Global Inn|h||233|Kleiststraße 46|38440||1qn|254|o
+Courtyard by Marriott Wolfsburg|h|4|152|Allerpark 8|38448||1t6|2ef|o
+Alter Dorfkrug "am Kanal"|h|||Knüppeldamm 9|38442||1r7|1yy|o
+Aparthotel Pumpengasse|h||||||1ut|2li|o
+Boutique Hotel Wolfsburg|mh||||||1he|1yl|o
+DJH Jugendherberge Wolfsburg|ah|||Kleiststraße 18-20|38440||1qn|26t|o
+Fallersleben Spieker|h|||Am Spieker 8|38442||1ox|1ny|o
+Galeria|h||||||1uo|2lo|o
+Goldene Henne|h||||||1qi|26r|o
+Hazienda El Toro|h||||||1sd|2or|o
+Hoffmannhaus|h|||Westerstraße 4|38442||1oj|1np|o
+Hotel & Restaurant Brackstedter Mühle|h|||Zum Kühlen Grunde 2|38448||278|232|o
+Hotel & Restaurant Jott wie Jäger|h|||Stellfelder Straße 42|38442||1ru|1wu|o
+Hotel An der Wasserburg|h|||An der Wasserburg 2|38446||1nq|2rd|o
+Hotel Goya|h||||||1qy|271|o
+Hotel INNSiDE Wolfsburg by Melia|h|||Heinrich-Nordhoff-Straße 2|38440||1rf|284|o
+Hotel Restaurant Blume|h|||Zu dem Balken 11|38448||1wc|25s|o
+Hotel Restaurant Conni|h|||Neuhäuser Straße 19|38448||1s9|2or|o
+Hotel Simonshof|h|||Braunschweiger Straße 200|38444||1jv|1yb|o
+Hotel Strijewski|h|||Rostocker Straße 2|38444||1ly|1uq|o
+Hotel Wolfsburg Centrum by Melia|h|||Willy-Brandt-Platz 2|38440||1rf|27r|o
+Hotel am Drömling|h|||Sudammsbreite 45a|38448||1tk|2sq|o
+Landhaus Dieterichs|h|||Krugstraße 36|38444||18e|1vi|o
+Leonardo Hotel Wolfsburg City Center|h|||Rathausstraße 1|38440||1og|273|o
+Ludwig im Park|h||||||1om|1lz|o
+Neue Stuben|h|3||Bahnhofstraße 13|38442||1p1|1oa|o
+Parkhotel Wolfsburg|h|||Unter den Eichen 55|38446||1nm|2ct|o
+Pension Riedel|mh|||Brunsroder Straße 8|||1jv|1hw|o
+Pension-Wob 2|mh||||||1qy|25e|o
+Porsche Pension|h||||||1qb|280|o
+Premier Inn|h||||||1rm|2bc|o
+Primas|h|3||Alessandro-Volta-Straße 18|38440||1qq|290|o
+Schafstall|h||||||1uy|2bt|o
+Schlafplatz|mh|||Zum Hasenwinkel 5|38446||10u|2l1|o
+Schützenhaus Vorsfelde|h||||||1w4|2nq|o
+Stadt-Bett|h||||||1qt|27b|o
+Stayery. (Penthouse Hotel)|h||||||1qs|269|o
+The Ritz-Carlton|h|||Parkstraße 1|38440||1sr|28m|o
+WOB Hotel|h|||Kaufhofpassage 2A|||1q3|27r|o
+Zeus|h|||Unter den Eichen 2a-b|38446||1od|2cl|o
+Dornsiek|ch||||||14j|2sj|mo
+Engels-Hof|ap|||Burgallee 6|38446||1nq|2qw|mo
+Gästewohnung Detmerode|ap|||Graf-Stauffenberg-Ring 28|38444||1fh|1x5|mo
+Ipartment|ap|||Amtsstraße 47|38448||1uv|2l6|mo
+Mühlenberg Hof Zimmervermietung|ap|||Mühlenbergstraße 1|38446||10q|2l1|mo

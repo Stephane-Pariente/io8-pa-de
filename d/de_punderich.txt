@@ -1,0 +1,31 @@
+@de_punderich|49.9|7.0|de|Pünderich
+Weingut Johann Lenz|h||17||||12o|10n|o
+Gästehaus Kühn's Weinschenke|mh||10||||13c|109|o
+Ferienweingut Walter Gippert|mh||||||12k|z9|o
+Gästehaus Elfriede Engel|mh||||||13a|zd|o
+Gästehaus Ernestine Klaes|mh||||||12l|zi|o
+Gästehaus Franzen|mh||||||13e|10b|o
+Gästehaus Gertrud Simon|mh|||Düppelstraße 2|56862||134|zq|o
+Gästehaus Pauly|mh||||||13a|zr|o
+Gästehaus Schwickardt|mh||||||12z|10v|o
+Gästehaus Siegbert Lay|mh|||Springiersbacherstraße 29|56862||13o|zm|o
+Gästehaus Ute Lenz|mh||||||12q|10k|o
+Landidyll Hotel.Restaurant ‚Zur Marienburg‘|h||||||12w|10h|o
+Pension „Marianne“|mh|||Rieslingweg 8|56862||12z|z7|o
+Weingut Benedikt Nilles|mh|||Im Wingert 19|56862||12i|zt|o
+Weingut Heinrich Busch|mh|||Springiersbacherstraße 33|56862||13m|zs|o
+Weingut Werner Lay|mh||||||139|103|o
+Weingut und Gästehaus Clemens Blum|mh||||||139|zi|o
+Ferienhaus Linker|ch||||||132|z1|mo
+Ferienweingut Hans Wirtz-Peters|ap||||||12i|zd|mo
+Ferienweingut Hillen|ap|||Schulstraße 16|56862||13o|zb|mo
+Ferienwohnung Landhaus Schneiders|ap||||||139|z0|mo
+Ferienwohnung Nonnekehr|ap||||||13g|135|mo
+Gästehaus Marianne Wondra|ap|||Rathausstraße 13|56862||13g|109|mo
+Vias Ferienwohnung|ap||||||12w|116|mo
+Villa "auf der Buche"|ch||||56862||10e|yv|mo
+Weingut Markus Busch|ap||||||13d|ze|mo
+Weingut Roman Simon|ap||||||136|yr|mo
+Weingut Simonis|ap||||||12n|11g|mo
+Welcome Moselhaus|ch||||||139|zu|mo
+Ökoweingut Frank Brohl|ap||||||12p|yr|mo

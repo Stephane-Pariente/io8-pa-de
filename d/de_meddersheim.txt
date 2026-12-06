@@ -1,0 +1,9 @@
+@de_meddersheim|49.6|7.5|de|Meddersheim
+Gästehaus Biller|mh||4|Kirschrother Straße 33|55566||1cp|us|o
+Gästehaus Weber|mh||4|Im Wiesengrund 77|55566||1d0|yv|o
+Privatpension Nöldner|mh||3|Lindenweg 22|55566||1d9|xt|o
+Privatpension Grasso|mh||2|Ahornweg 3|55566||1ca|vt|o
+Privatpension Grossart|mh||2|Neugasse 11|55566||1db|vt|o
+Haus am Altenberg|mh||1|Kirschrother Straße 35|55566||1co|ur|o
+Gästehaus G & R. Seibel|mh|||Auf der Hohl 13|55566||1d0|us|o
+Menschels Vitalresort|h|4||Naheweinstraße 65|55566||1ek|sc|o

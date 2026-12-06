@@ -1,0 +1,36 @@
+@de_sondershausen|51.2|10.5|de|Sondershausen
+Erlebnisbauernhof Kleinberndten|ah||9|Steingasse 4|99706||1cj|18t|o
+Herberge "Jugendbegegnungsstätte"|mh||9|St. Johannisstieg 5|99706||1cr|18n|o
+Am Schacht|mh|||Schachtstraße 34|99706||1hc|2jm|o
+Bebraer Teiche|mh||||||173|2kg|o
+Bungalowdorf|mh|||Auf dem Possen|99706||12c|2ra|o
+Burg Großfurra|mh|||Schlossstraße 8|99706||1he|2an|o
+Dorfliebe|mh||||||156|3au|o
+Gästehaus Thüringer Landesmusikakademie|mh|||Lohberg 1|99706||1bl|2tl|o
+Haus Waldheim|mh|||Erfurter Straße 29|99706||1a5|2on|o
+KiEZ Ferienpark Feuerkuppe|ah|||Zur Feuerkuppe 2|99706||1hd|1xm|o
+Pension Engel|mh|||Zur Aue 1|99706||158|3b8|o
+Pension Glückauf|mh|||Salzstraße 17|99706||1he|2lf|o
+Pension Schweizerhaus|mh||||||1c4|2ry|o
+Pension und Reiterhof Nucke|mh|||Gerhart-Hauptmann-Straße 19|99706||1cj|2qh|o
+Schlossblick|mh|||Hauptstraße 32|99706||1bi|2vj|o
+Thüringer Hof|h|3||Hauptstraße 30|||1bg|2vh|o
+Waldhaus|h||||||1i3|1wc|o
+Zum Frauenberg|mh|||Oberstraße 61|||1c6|2lf|o
+Zur Sonne|mh|||Conrad-Röntgen-Straße 11|99706||1b8|2t7|o
+Ferienwohnung Scheve|ap||4||||1ar|2t6|mo
+Am Göldner|ap||||||19x|2u2|mo
+Ferienhaus Am Försterweg|ch|||Greußener Straße 39|99706||188|2m9|mo
+Ferienwohnung Beer|ap||||||1aj|2xg|mo
+Ferienwohnung Wölke|ap|||Bahnweg 11b|99706||1ch|2q7|mo
+Ferienwohnungen Mandy & Uwe Pforr|ap|||Stadtweg 24|99706||1bz|2mw|mo
+Helbehaus|ch||||||1e1|vu|mo
+Kleines Landhaus|ch||||||1e7|31d|mo
+Privatvermieter Kindler|ch|||August-Bebel-Straße 25|99706||1b9|2sj|mo
+Privatzimmer Klaus Töppe|ap|||Jechaburger Weg 24|99706||1br|2rh|mo
+Schlossblick|ap||||||1ae|2t7|mo
+Schwarzburg Appartments|ap|||Borntalstraße 44|99706||19n|2ws|mo
+Waldhaus|ch||||||1b1|14h|mo
+Zimmervermietung Constabel|ap|||Hospitalstraße 89|99706||1cz|2ui|mo
+Zimmervermietung Grüneberg|ch||||||1a3|2s2|mo
+Zur Alten Stellmacherei|ch|||Auf der Heide 2|99706||1kz|2d4|mo

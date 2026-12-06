@@ -1,0 +1,23 @@
+@de_burghausen|48.0|8.3|de|Burghausen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Arkaden Hotel|h||37||||ggs|16l|o
+DJH Jugendherberge Burghausen|ah|3|36|Kapuzinergasse 235|84489||16t|yxb|o
+Kelkheimer Hof|h|3|24||||ghq|166|o
+Hotel Post|h|4|18|Stadtplatz 39|84489||ggs|17c|o
+Altstadtpension|mh|||In den Grüben 138|84489||17j|yyt|o
+Bayerischer Hof|h|||Stadtplatz 45-46|84489||185|yz0|o
+DorMero|h|||Robert-Koch-Straße 15|84489||1bq|yym|o
+Gartenhotel Salzach|h|3||Hans-Stiglocher-Str. 22|84489||16o|yvj||1
+Hotel Glöcklhofer|h|||Ludwigsberg 4|84489||1a6|yz0||1
+Hotel Klostergasthof Raitenhaslach|h|4||Raitenhaslach 9|84489|||||1
+Hotel Lindacher Hof OHG|h|4||Mehringer Straße 47|84489|||||1
+Hotel-Restaurant "Zum goldenen Löwen"|h|3||Alte Königsteiner Straße|||gev|19c|o
+Jugendgästehaus|mh|||Einsteinstraße 3-5|84489||1cr|yzy|o
+Jugendherberge Burghausen|ah|||Kapuzinergasse 235|84489|||||1
+Kaffeemühle|h||||||173|yxo|o
+Lindacher Hof|h|4||Mehringer Straße 47|84489||1bc|yxb|o
+Salzburger Hof|mh|||In den Grüben 190|84489||173|yya|o
+Haus 113 – Apartments & Ferienwohnungen|ap||4|Robert-Koch-Straße 113|84489||19y|yw2|mo
+Ferienwohnung Hortensiengarten|x|||Holzfelderweg 35|84489||||m|1
+Mesnerhaus Burghausen|x|||Heilig Kreuz 25|84489||||m|1
+Wohnmobil-Stellplätze Burghausen|cp|||Berghamer Str. 1|84489||||m|1

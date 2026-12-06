@@ -1,0 +1,3 @@
+@de_starkenburg|49.8|7.0|de|Starkenburg
+Weingut Starkenburger Hof|mh||4|Starkenburger Hof 1a|56843||14r|14b|o
+Gästehaus Franz|mh||2|Sponheimer Straße 5|56843||178|12v|o

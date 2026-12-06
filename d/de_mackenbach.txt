@@ -1,0 +1,8 @@
+@de_mackenbach|49.3|7.4|de|Mackenbach
+Beck|mh|||Hauptstraße 18|67686||1c1|1g5|o
+General Cannon Hotel|h||||||16x|1dy|o
+Villagio Golfhotel|h|||Am Hebenhübel 1|67686||1bx|1cg|o
+Stay Eden EMERALD|ap|||Wagnergasse 12|67686||1ak|1e8|mo
+Stay Eden SUNSTONE|ap|||Sandäcker 2|67686||1dd|1ga|mo
+TLA Office|ch|||Hermannstraße 1a|67686||1be|1fh|mo
+TLA Office|ch|||Auf der Platte 117a|67686||1dj|1f9|mo

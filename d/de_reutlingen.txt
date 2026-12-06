@@ -1,0 +1,21 @@
+@de_reutlingen|48.3|9.0|de|Reutlingen
+Fortuna Hotel Reutlingen|h|4|147|Carl-Zeiss-Straße 75|72770||1je|15t|o
+RiKu Hotel Reutlingen|h||140|Burkhardt+Weber-Straße 24|72760||1ir|1m4|o
+Gasthof Achalm|mh||14|Mauerstraße 20|72764||1hq|1my|o
+Achalm.Hotel|h|4||Achalm 3|72766||1h2|1um|o
+Alte Post|mh||||||1io|1co|o
+Aspire Elements|h|||Kaiserpassage 5|72764||1hn|1np|o
+City Hotel Fortuna|h||||||1fy|1op|o
+Die günstige Hotelalternative|h|||Rappenhaldestraße 4|72762||1hj|1ip|o
+Dormero|h|||Kaiserstraße 33|72764||1i4|1ni|o
+Garni Kurtz|h|||Rappenhaldestraße 11|72762||1hp|1in|o
+Germania|h|3||Unter den Linden 20|72762||1ii|1ld|o
+Hotel in Laisen|h|||36a|||1lb|1qd|o
+Kolpinghaus|ah|||Liststraße 26|72764||1jd|1nh|o
+Landgasthof Adler|h|3||Hohenstaufenstraße 11|72768||1sm|1eo|o
+Ursula Meyer|mh|||Alexanderstraße 85|72764||1fc|1nj|o
+Wachtraum|h||||||1h4|1m1|o
+Württemberger Hof|h|||Bahnhofstraße 12|72764||1in|1mn|o
+Achalm Hof|ap||||||1o7|1ws|mo
+Boesmann´s|ap|||Bösmannstraße 12|72762||1hs|1im|mo
+Chalet/Mobilheim|ch|||Rappenhaldestraße 4|72762||1hi|1ip|mo

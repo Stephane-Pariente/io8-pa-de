@@ -1,0 +1,20 @@
+@de_eching|48.1|11.4|de|Eching
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Höckmayr|h||19|Obere Hauptstraße 2a|85386||1il|1p7|o
+Boardinghouse Dietersheim|mh||||||1eh|252|o
+Courtyard by Marriott|h||||||19u|23m|o
+Echinger Hof|h|||Strogenweg 8|84174||2zb|4qn|o
+Frühstücks-Pension Johann Riedmeir|mh|||Wildweg 7|85386||1mr|1dx|o
+Gasthaus Forster am See|h|||Stauseestraße 1|84174||347|52h|o
+Grasslhof|mh|||Echinger Straße 6|85386||1e2|24a|o
+Hotel Garni Angermeier|h|||Goethestraße 1|85386||1jc|1qy|o
+Hotel Olymp Munich|h|||Wielandstr. 3|85386|||||1
+Landgasthof & Landhotel Wild|h|||Bucher Straße 6|84174||2vz|4z3|o
+McDreams Hotel München-Airport|h|||Dieselstraße 26|85386||1mf|1we|o
+Olymp|h|||Wielandstraße 3|85386||1j8|1qn|o
+Schloßwirtschaft Kronwinkl|pe|||Hofmark 1|84174|||||1
+Stellaris Apartment Hotel|h||||||19q|23k|o
+ApartHome Eching 10|ap||||||1ii|1mw|mo
+Boardinghaus Eching|x|||Obere Hauptstr. 10e|85386||||m|1
+D-Homes Vermietung von Appartements und Zimmern|ap||||||1e4|24b|mo
+Gästehaus Handschuh Appartments|ap||||||1en|24m|mo

@@ -1,0 +1,14 @@
+@de_rheurdt|51.3|6.3|de|Rheurdt
+Eichenkreuzheim|ah||10|Neufelder Straße 205|47509||y2|1l5|o
+Gästezimmer Klassen(T)raum|h|||Hauptstraße 50|47509||13l|1e6|o
+Hotel Schloss Leyenburg|h|||Leyenburg 3|47509||11t|1ox|o
+Landhaus Vluyner Stuben|h||||||11l|1rs|o
+Bed & Breakfast im Bauernhaus|ap|||Heideweg 49|47509||198|1do|mo
+Ferienwohnung "Am Forellenhof"|ap|||Kengen 41|47509||18o|ya|mo
+Ferienwohnung "Fleischer"|ap|||Landwehrweg 104|47509||1e8|1c3|mo
+Ferienwohnung "Herwix-Hof"|ap|||Lind 40|47509||10y|1eq|mo
+Ferienwohnung "Kaminblick"|ap|||Rheurdter Straße 91|47509||15f|1ec|mo
+Ferienwohnung "Niederrhein"|ap|||Bahnstraße 21|47509||1a6|1cd|mo
+Gaststätte "Hauser"|ap|||Tönisberger Straße 1-3|47509||13h|1f2|mo
+Herwix Hof|ap||||||10r|1ep|mo
+Naturfreundehaus Kullhaus|ch||||||yo|1nj|mo

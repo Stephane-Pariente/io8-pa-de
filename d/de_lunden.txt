@@ -1,0 +1,4 @@
+@de_lunden|54.2|8.9|de|Lunden
+Dithmarscher Hof|h|||Am Gänsemarkt 8|25774||101|zc|o
+Hotel Lindenhof|h|||Friedrichstraße 39|25774||102|ye|o
+Ferienhaus Westwind|ch|||Nordbahnhofstraße 1b|25774||10o|ye|mo

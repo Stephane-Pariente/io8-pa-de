@@ -1,0 +1,5 @@
+@de_lowenbergerland|52.7|13.0|de|Löwenberger Land
+Hof Landlust|h||||||1qy|2el|o
+Löwenberger Hof|h||||||1ht|16r|o
+Schloss und Gut Liebenberg|h|||Parkweg 1|16775||1i0|1zu|o
+Seehaus|h||||||1jo|1vk|o

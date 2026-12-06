@@ -1,0 +1,27 @@
+@de_bergen|47.6|7.3|de|Bergen
+Alpin-Gästehaus|mh|||Bahnhofstraße 24|83346||1mb|14tu|o
+Anke · Hotel · Restaurant|h||||||146y|kl2|o
+Apartments Olympia|h|||Dorfplatz 1|83346||1ln|14tn|o
+Bergener Hof|mh|||Staudacher Straße 12|83346||1jg|14sn|o
+Chiemgau-Hotel Viktoria|h||||||1qj|14vv|o
+Das Bährenhaus|h|||Baumschulenweg 4|29303||146e|kik|o
+Desperados|h|||Lukenstraße 6|29303||146q|kj0|o
+Ferienwohnung "Alte Schule Bollersen"|mh|||Bollersen 19|29303||142g|kpn|o
+Gasthof Alpenblick|h|||Schönblickstraße 6|83346||1s3|14ow|o
+Hotel Mariandl|h|||Hochfellnstraße 44|83346||1ju|14td|o
+Landhaus Averbeck|h|||Hassel 3|29303||13m4|kqz|o
+Landhotel Michaelishof|h||||||13wl|ko9|o
+Pension Huster|mh|||Freiberger Straße 14|08626||l45|11pk|o
+Ristorante PIANO|mh||||||13vp|l4i|o
+Rosenhof|h|||Hauptstraße 24|29303||13uz|kny|o
+Salzburger Hof|h|||Brunnweg 4|83346||1kp|14tq|o
+Seminarhotel Schulz|h|||Ziegeleiweg 10|||147v|kkd|o
+Toskana im Hunsrück|mh|||Wäschenweg 3|55608||gtz|wm|o
+Zum Triebeltal|h|||Obertriebeler Straße 2|||ld6|116n|o
+Appartement touristique (nom non renseigné)|ap|||Arnsgrüner Weg 6|||l3n|11sg|mo
+Ferienhaus Howe|ch|||Hassel 7|29303||13lp|kn6|mo
+Ferienhaus ingrid|ch|||Freiberger Straße 19|||l4r|11ph|mo
+Gästehaus Berghof Bergen|ap|||1|83346||1le|14yx|mo
+Schützenverein Bollersen|ch||||||142k|kpx|mo
+Sonnenhof|ch|||Siegsdorfer Straße 13|83346||1ks|14ui|mo
+guestinbohemia|ch|||Gettengrüner Straße 3|||l3w|11ql|mo

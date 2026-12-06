@@ -1,0 +1,12 @@
+@de_briedern|50.0|7.1|de|Briedern
+daslenz - Hotel|h||26|Moselstraße 11|56820||u6|v5|o
+Gästehaus Arnoldi|mh|||Wiesengrund 1|56820||tz|ve|o
+Gästehaus Brodam|mh|||Im Hofgraben 12|56820||ug|tu|o
+Gästehaus Mönch|mh|3||Moselstraße 3|56820||ty|vh|o
+Haus Christa|mh|||Römerstraße 37|56820||us|ts|o
+Mosel-Landhaus am Moselufer|h|||Moselstraße 19|56820||ug|ur|o
+Pension Mosellablick|mh|||Moselstraße 16|56820||ud|uw|o
+Weingut & Gästehaus Brauer|mh|||Birkenweg 12|56820||uh|tq|o
+Zum Moselstrand|h|3||Moselstraße 20|56820||ui|up|o
+Ferienwohnung Moselterrasse|ap|||Moselstraße 15|56820||ua|uy|mo
+Weingut Otto Görgen|ap|||Römerstraße 30-32|56820||ul|uf|mo

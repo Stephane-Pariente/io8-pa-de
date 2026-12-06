@@ -1,0 +1,5 @@
+@de_garching|48.1|11.5|de|Garching
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Olympia "Olympia - Schiessanlage"|h|||Ingolstädter Landstraße 110|85748||10b|sh|o
+Unterkunft Landgasthof Holzhauser|x|||Pirzlöd 11|84518||||m|1
+Wohnmobil-Stellplätze Garching a. d. Alz|cp|||Rathausplatz 1|84518||||m|1

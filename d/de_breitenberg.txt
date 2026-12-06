@@ -1,0 +1,12 @@
+@de_breitenberg|48.5|13.6|de|Breitenberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Edlgütl|h||9|Reschnweg 15|94139||1m8|17c|o
+Breitenberger Hof|h|||Bergsiedlung 2|94139||1k9|1hw|o
+Jagdhof|mh||||||1lc|1hq|o
+Landgut Tiefleiten|h|||Tiefleiten 16|94139||1g3|1eg|o
+Villa Breitenberg|h|||Pausenweg 21|||1lr|1hx|o
+Edlgütl, Erdhaus|ch|||Reschnweg|94139||1ma|17a|mo
+Edlgütl, Hoizhaus|ch|||Reschnweg|94139||1ma|17c|mo
+Edlgütl, Ursprungshaus|ap|||Reschnweg 17|94139||1m8|179|mo
+Ferienhaus Zinnöcker|ch||||||1im|1s3|mo
+Joslheisl Breitenberg|ap|||Gollnerbergstr. 21|94139||||m|1

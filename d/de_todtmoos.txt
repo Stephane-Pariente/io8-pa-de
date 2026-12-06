@@ -1,0 +1,26 @@
+@de_todtmoos|47.5|7.8|de|Todtmoos
+Haus Schönbühl|mh||7|Forsthausstraße 15|79682||1uy|1jb|o
+Charly's B&B|mh||4|Salesiaweg 8|79682||1u5|1k2|o
+Haus Soder|mh||1|Freiburger Straße 6|79682||1wv|1k7|o
+Antico Mulino|h|||Kirchbergstraße 25|79682||1ut|1iy|o
+Café Zimmermann|h|||Kurparkweg 2|79682||1uj|1jj|o
+Chalet Moos|h||||||1v2|1kv|o
+Das Schwarzwaldhotel|h|||Alte Dorfstraße 29|79682||1z2|1g2|o
+Europäisches Gästehaus|h|||Kirchbergstraße 2|79682||1um|1jq|o
+Familien- und Ferienhaus Todtmoos Mättle|ah|||Sonnenweg 20|79682||1wc|1gw|o
+Fichtenhof|mh|||Am Wasserfall 9|79682||1ys|1lg|o
+Gasthaus Sternwarte|mh|||Gatterweg 18|79682||1oy|1f5|o
+Gästehaus Roseneck|mh|||Hauptstraße 7|79682||1ur|1ke|o
+Haus Tanne|mh|||Mattenweg 16|79682||1xy|1lb|o
+Hotel Maien|h|||Hauptstraße 2|79682||1v0|1kp|o
+Hotel Schwarzwaldgasthof Rößle|h|||Kapellenweg 2|79682||1xq|1jm|o
+Hotel am Kurpark|h|||Salesiaweg 2|79682||1u8|1ju|o
+Kirchberg-Hütte|ah|||Am Skilift 3|79682||1xt|1j1|o
+Landgasthof Sternen|mh|||Hangstraße 4|79682||1pi|1g6|o
+Löwen|ah|||Hauptstraße 23|79682||1ui|1jx|o
+Waldwinkel|h||||||1vg|1ko|o
+Appartement touristique (nom non renseigné)|ap||||||1v8|1lv|mo
+Ferienwohnung Marchiano|ap||||||1nd|1ik|mo
+Haus Akelei|ap|||Forsthausstraße 45|79682||1vk|1hm|mo
+Haus Monika|ap|||Schwarzenbacher Straße 1|79682||1tk|1jk|mo
+Pfadfinderheim St. Raphael|ch|||Bergstraße 18|79682||1i5|1eb|mo

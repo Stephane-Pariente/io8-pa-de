@@ -1,0 +1,37 @@
+@de_sanktmartin|49.1|7.9|de|Sankt Martin
+Arens Hotel 327mNN|h|3|63|Oberst-Barrett-Straße 1|67487||1ke|1jl|o
+Consulat des Weines|h||38|Maikammerer Straße 42|67487||1jc|1lu|o
+Wiedemann's Weinhotel|h|4|33|Einlaubstraße 62|67487||1ja|1hu|o
+St. Martiner Castell|h||24|Maikammerer Straße 2|67487||1jf|1kk|o
+Apartmenthaus Consulat des Weins|mh||19|Riedweg 7|67487||1iy|1m2|o
+Hotel Winzerhof|h|3|19|Maikammerer Straße 22|67487||1jc|1l4|o
+Landhotel Gernert|h||17|Maikammerer Straße 39|67487||1jg|1le|o
+Vinotel Schreieck|h||17||||1jd|1l5|o
+Gästehaus-Weingut Schreieck|mh||12|Friedhofstraße 8|||1jo|1l2|o
+Chalet Raabe|mh||9|Emserstraße 4|67487||1jd|1k0|o
+Grüner Baum|h||9|Tanzstraße 2|67487||1jc|1ki|o
+Landhaus Christmann|mh||9|Riedweg 1|67487||1iy|1ma|o
+Pension Bergel|mh||8|Talstraße 5|67487||1jl|1j9|o
+Gästehaus Palatinum|mh||7||||1k7|1kr|o
+Hotel Dalberg|h||7|Tanzstraße 18|67487||1ji|1ka|o
+Wirtshaus Im Wolsel|mh||6|Totenkopfstraße|||1l9|1d3|o
+Gästehaus Waltraud Gerst|mh||4|Richard-Platz-Straße 3|67487||1k4|1mc|o
+Pension an der Kropsburg|mh||4|An der Kropsburg 5|67487||1ij|1ic|o
+St. Martiner Wein- Und Gästehaus|mh||4||||1k1|1lr|o
+Weingut Platz|mh||4|Wooggasse 1|67487||1jd|1jl|o
+Gästehaus Anslinger|mh||3|Jahnstraße 25|67487||1kb|1kz|o
+Gästehaus Christmann|mh||3|Talstraße 32|67487||1jk|1i4|o
+Gästehaus Hermann Christmann|mh||3|Hornbrücke 3|67487||1j7|1l1|o
+Gästehaus Schreieck|mh||3|Maikammerer Straße 24|67487||1jb|1l6|o
+Gästehaus Christel Schneider|mh||2|Am Pfarrgarten 1|67487||1jj|1kt|o
+Gästehaus Scherr Heide|mh||2|Jahnstraße 27|67487||1kc|1l1|o
+Gästehaus Klärle Weiß|mh||1|Finsterlandstraße 5|67487||1js|1kv|o
+Hotel & Gasthaus Grafenstuben|h||||||1j1|1l4|o
+Ferienapartments im Hintergässel|ap||2|Hintergasse 9|67487||1jl|1k5|mo
+Baumhaus Sankt Martin|ch||||||1j2|1hr|mo
+Ferienhaus Lieblingsplätzl|ch|||Maikammerer Straße 47|67487||1jh|1ls|mo
+Ferienhaus am Bellachini|ap||||||1jq|1g8|mo
+Fewo Sankt Martin|ap|||Jahnstraße 6|67487||1k1|1ks|mo
+Molls Ferienhäusel|ch|||Kreuzweg 12|67487||1j3|1jf|mo
+Weingut Aloisiushof|ap|||Mühlstraße 2|67487||1jg|1k0|mo
+Weingut Gilda Moll|ap||||||1k0|1ll|mo

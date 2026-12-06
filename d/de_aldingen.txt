@@ -1,0 +1,3 @@
+@de_aldingen|47.9|8.6|de|Aldingen
+Hotel Aurelia|h|4|47|Hauptstraße 11-13|78554||1i2|sb|o
+Das Q|h|||Spaichinger Straße 1|78554||1io|va|o

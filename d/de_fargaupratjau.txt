@@ -1,0 +1,6 @@
+@de_fargaupratjau|54.2|10.3|de|Fargau-Pratjau
+Krohnprinzenhof|h||12|Im Dorf 20|24256||10a|vy|o
+Chalet (nom non renseigné)|ch|||Sophienhof 6|24256||13l|to|mo
+Chalet (nom non renseigné)|ch||||||10m|w0|mo
+Das alte Backhaus|ch|||Sophienhof 13|24256||13y|td|mo
+Landhaus Sophienhof|ch|||Sophienhof 1|24256||13y|un|mo

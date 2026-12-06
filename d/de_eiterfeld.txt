@@ -1,0 +1,5 @@
+@de_eiterfeld|50.6|9.6|de|Eiterfeld
+Gasthof "Zur Sonne"|h|||Reckröder Weg 9|36132||19n|1f5|o
+Meissmers|h|||Marktstraße 18|||191|1i4|o
+Pension am Amtsgericht|mh||||||18u|1j2|o
+Schloss Buchenau|h||||||1e5|1a0|o

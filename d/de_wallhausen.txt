@@ -1,0 +1,10 @@
+@de_wallhausen|49.7|7.6|de|Wallhausen
+Dotzauer|mh||4|Am Gräfenbach 6|55595||1gh|1a0|o
+Kreckel|mh||2|Beethovenstraße 29|55595||1fp|1au|o
+Vinothek Wallhäuser Weintreff|mh||1|Hauptstraße 82|55595||1go|1a1|o
+Gästehaus Eckes|mh||||||1gf|1a9|o
+Keber|mh|||Hinter Zeine 5|55595||1gw|1af|o
+Mindnich|mh|||Soonwaldblick 45|55595||1fl|18t|o
+Mädler|mh|||Am Rotenberg 12|55595||1gm|1bz|o
+Ferienhaus am Schloss|ch||||||1gk|19l|mo
+Weingut Johannishof|ap||||||1go|1as|mo

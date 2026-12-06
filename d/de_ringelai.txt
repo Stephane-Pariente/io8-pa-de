@@ -1,0 +1,21 @@
+@de_ringelai|48.6|13.3|de|Ringelai
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Eggerlhof|pe|||Kühbach 5|94160|||||1
+Hotel Stark|h|||Dorfstraße 22|94160||1nh|1bk|o
+Kapellenhof|mh|||Kapellenhof 1|94160||1g3|18k|o
+Kapellenhof Ringelai|pe|||Kapellenhof 1|94160|||||1
+Landpension & Gasthaus Monika|pe|||Wolfersreut 11|94160|||||1
+Pension Monika|h|||11|94160||1pf|1ey|o
+Chalet (nom non renseigné)|ch||||||1qc|1bv|mo
+Ferienhaus Bayerwald|ap|||Wasching 35|94160||||m|1
+Ferienwohnung "Am Sonnenhang"|ap|||Lichtenau 5|94160||||m|1
+Ferienwohnung "Brigitte"|ap|||Kaltenbergstraße 4|94160||||m|1
+Ferienwohnung "Im Schmalzdobl"|ap|||Kühbach1|94160||||m|1
+Ferienwohnung "Ohetalblick"|ap|||Eckertsreut 7|94160||||m|1
+Ferienwohnung Gabreta|ap|||Wamberg 21|94160||||m|1
+Ferienwohnung Graßl|ap|||Waldbrunn 3|94160||||m|1
+Ferienwohnung Trauner|ap|||Wamberg 41|94160||||m|1
+Kräuterhof|ap|||Eckertsreut 3|94160||1mc|17w|m|1
+Ohetalblick|ap|4||7|94160||1ml|17i|mo
+Scariak|ch||||||1qh|1c0|mo
+Wensauer Hof|ap|||Lichtenau 10|94160||||m|1

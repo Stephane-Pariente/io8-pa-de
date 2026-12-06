@@ -1,0 +1,6 @@
+@de_weilheiminoberbayern|47.6|11.0|de|Weilheim in Oberbayern
+Pöltner Hof|h|4|41||||1tr|12s|o
+Altstadthotel Bachbräu|h||14|Pöltnerstraße 4|82362||1ua|13d|o
+Oberbräu|mh|||Obere Stadt 31|82362||1u9|14s|o
+Vollmann|h||||||1uo|13h|o
+Heger Berghof|ch|4|||||1i1|t8|mo

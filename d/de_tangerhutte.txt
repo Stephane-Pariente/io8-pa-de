@@ -1,0 +1,18 @@
+@de_tangerhutte|52.2|11.5|de|Tangerhütte
+elbeins|mh||8|Elbstraße 1|39517||1m1|3kt|o
+Bungalow Alte Ziegelei|mo||||||yp|2l7|o
+Elbschloss Kehnert|mh|||Schlossstraße 1|39517||12g|2pg|o
+Gitti`s Zimmer|mh|||Griebener Chausseestraße 10|39517||1td|3ju|o
+Griebener Hof|mh|||Griebener Breite Straße 28|39517||1u7|3kr|o
+Gutshof Ottersburger|mh|||Ottersburger Gutshof 1|39517||2g4|1ij|o
+Haus Elbblick|mh|||Elbstraße 20|39517||1mr|3l8|o
+Hotel & Restaurant am Rathaus|h|||Bismarckstraße 12|39517||1t4|2d9|o
+Evangelisches Tagungs- und Begegnungszentrum|ap|||Klein Schwarzloser Dorfstraße 9|39517||2a7|295|mo
+Ferienhaus Boomhackerhus|ch|||Straße der Freundschaft 42|39517||2df|1vc|mo
+Ferienhaus Uhlenhorst|ch|||Straße der Freundschaft 40|39517||2dg|1vd|mo
+Ferienhof-Duwe|ap|||Am Bahnhof 1|39517||2fx|2qh|mo
+Ferienwohnungen Specht|ap|||Breite Straße 16|39517||1sr|2cl|mo
+Gutshaus Birkholz|ap|||Birkholzer Schulstraße 5|39517||1o7|2n9|mo
+Hôtel (nom non renseigné)|h||||||27v|up|mo
+Isi Inn|ap|||Klein Schwarzloser Dorfstraße 27|39517||2a8|29i|mo
+Jagdunterkunft “Mahlpfuhler Fenn“|ap|||Schernebecker Weg 1|39517||1rv|20a|mo

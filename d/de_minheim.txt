@@ -1,0 +1,17 @@
+@de_minheim|49.7|6.8|de|Minheim
+Hotel "Zur Brücke"|h||7|In der Olk 12|54518||19q|117|o
+Bed & Breakfast Koenen|mh||4||||1a4|128|o
+Gästehaus Koenen|mh||4|Moselweinstraße 43|54518||19n|11j|o
+Weingut Thielen-Schunk & Sohn|mh|4|3||||1a5|12k|o
+Gästehaus Hoffmann|mh|4|||||19s|11f|o
+Weingut Herrenhof|mh||||||19v|120|o
+Weingut Kreuz-Bauer|mh||||||19l|125|o
+Weingut Schmitges|mh||||||19t|11a|o
+Beckers Eckhaus|ch||2|Am Rosenberg 7 C|54518||1a2|11a|mo
+Eulenhof|ap||||||19t|11p|mo
+Ferienwohnung Ferres|ap||||||19y|119|mo
+Ferienwohnung Hammes-Diedrich|ap||||||1ad|121|mo
+Ferienwohnung Rößler|ap||||||1a7|122|mo
+Ferienwohnung Scholtes|ap||||||1a7|12i|mo
+Weingut Bollig-Fischer|ap||||||19t|127|mo
+Weingut Johanneshof|ap||||||19s|111|mo

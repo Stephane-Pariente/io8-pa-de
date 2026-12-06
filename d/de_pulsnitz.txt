@@ -1,0 +1,9 @@
+@de_pulsnitz|51.0|13.8|de|Pulsnitz
+Gästezimmer Klinikblick|mh||||||1eh|1nb|o
+Harlekin|mh|||Julius-Kühn-Platz 2|01896||1el|1nr|o
+Pension Panitzke|mh|||Dresdener Straße 43|01896||1do|1k0|o
+Pension Teichblick|mh||||||1b9|17k|o
+Ratskeller|ah|||Am Markt 2|01896||1ek|1n8|o
+Schützenhaus Pulsnitz|mh|||Wettinplatz 1|01896||1fd|1o5|o
+Waldblick|h|||Königsbrücker Straße 119|01896||1j7|1l0|o
+Gästezimmer bei Anders|ap|||Dr.-Wilhelm-Külz-Straße 55|01896||1g6|1px|mo

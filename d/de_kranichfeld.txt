@@ -1,0 +1,17 @@
+@de_kranichfeld|50.7|11.0|de|Kranichfeld
+Ferienzimmer Kremser|mh|||Am Schönblick 9|99448||14s|1jm|o
+Ferienzimmer Neubauer|mh|||Am Schönblick 11|99448||14r|1jo|o
+Ferienzimmer Sägling|mh|||Am Schönblick 10|99448||14u|1jp|o
+Privatvermieter Apel|mh|||Rittersdorfer Straße 21|99448||15t|1la|o
+Privatvermieter Morche|mh|||Schloßgasse 19|99448||16b|1kr|o
+Chalet (nom non renseigné)|ch||||||16k|1kp|mo
+Ferienhaus Elsa|ch|||Obere Arnstädter Straße 8a|99448||17n|1j8|mo
+Ferienhaus Gebind|ch|||Große Gebind 4|99448||169|1jb|mo
+Ferienhaus Krahmann|ch|||Rittersdorfer Straße 19|99448||15u|1l9|mo
+Ferienhaus Zweiburgenblick|ch|||Schloßgasse 11|99448||16j|1kp|mo
+Ferienhäuser Prokopp|ch||||||18g|1hw|mo
+Ferienwohnung Born|ap|||Gänseleite 66c|99448||11x|1b2|mo
+Ferienwohnung Böhm|ap|||Am Neuen Mahle 9|99448||14h|1kn|mo
+Ferienwohnung Kunstgalerie|ap|||Alexanderstraße 4|99448||16b|1k3|mo
+Ferienwohnung Noack|ap|||Am Schönblick 17|99448||14k|1jr|mo
+Ferienwohnungen Ilmradweg|ap|||Anger 10|99448||161|1jj|mo

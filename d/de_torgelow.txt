@@ -1,0 +1,5 @@
+@de_torgelow|53.5|13.9|de|Torgelow
+Goldener Adler|h|||Pasewalker Straße 32|17358||zv|w6|o
+Internationale Jugendbildungsstätte|ah||||||zr|vf|o
+Oase "Haus an der Schleuse"|h|||Schleusenstraße 5b|17358||10m|wp|o
+Pension auf Carlsfelde|mh|||Karlsfelder Straße 48|17358||11c|w9|o

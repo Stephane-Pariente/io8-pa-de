@@ -1,0 +1,17 @@
+@de_andernach|50.3|7.1|de|Andernach
+Parkhotel Am Schänzchen|h||28|Konrad-Adenauer-Allee 1|56626||13d|2aa|o
+Hotel Rheinkrone|h||25|Konrad-Adenauer-Allee 26|56626||136|2bk|o
+Hotel "Zum Anker"|h||20|Konrad-Adenauer-Allee 28|56626||136|2bp|o
+Stilvoll - Hotel & Restaurant|h||14|Markt 12|56626||12i|2ay|o
+Andernacher Hof|h|||Breite Straße 83|56626||11b|2cf|o
+Hotel Am Römerpark Einstein|h||||||138|2au|o
+Hotel Garni Am Martinsberg|h|2||Frankenstraße 6|56626||11b|2b3|o
+Hotel Villa am Rhein|h|||Konrad-Adenauer-Allee 3|||13b|2al|o
+Hotel am Helmwartsturm|h|||Am Helmwartsturm 4,6|56626||12e|2b5|o
+Hotel am Ochsentor|h|||Schafbachstraße 20-24|56626||12d|2ar|o
+Monte Mare|h||||||z4|278|o
+Purs|h|||Steinweg 30-32|56626||12l|2am|o
+Rhein Hotel Andernach|h|||Konrad-Adenauer-Allee 30|56626||136|2bt|o
+Schmökermühle|h|||Brohltalstraße 123|56626||181|1ir|o
+Gecko 2|ap||||||yq|2fm|mo
+Rheinblick|ap||||||121|2c1|mo

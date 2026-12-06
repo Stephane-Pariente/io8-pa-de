@@ -1,0 +1,4 @@
+@de_renchen|48.4|7.9|de|Renchen
+Hotel Kreuz Renchen|h|||Hauptstraße 31|77871||1g1|vi|o
+Haus Sandra|ap|||Weingartenstraße 69|77871||1dy|19m|mo
+Hôtel (nom non renseigné)|h||||||1e0|156|mo

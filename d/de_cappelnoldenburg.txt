@@ -1,0 +1,4 @@
+@de_cappelnoldenburg|52.7|7.9|de|Cappeln (Oldenburg)
+Ferienwohnung 1|ap|||Nuttelner Straße 1|49692||ue|18b|mo
+Ferienwohnung 2|ap|||Nuttelner Straße 1|49692||ue|18b|mo
+Monteurzimmer|ap|||Nuttelner Straße 1|49692||ud|18b|mo

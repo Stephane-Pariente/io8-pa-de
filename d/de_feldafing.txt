@@ -1,0 +1,5 @@
+@de_feldafing|47.8|11.1|de|Feldafing
+Hotel Alte Linde|h|3|40||||16t|1at|o
+Hotel Residence Starnberger See|h|4||Possenhofener Straße 29|82340||16g|1js|o
+Kaiserin Elisabeth|h|||Tutzinger Straße 2|82340||15k|1j0|o
+Chalet (nom non renseigné)|ch|||Pöckinger Fußweg 12a|82340||16e|1iq|mo

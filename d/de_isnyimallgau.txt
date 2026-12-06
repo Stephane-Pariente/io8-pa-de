@@ -1,0 +1,18 @@
+@de_isnyimallgau|47.5|9.8|de|Isny im Allgäu
+Berghotel Jägerhof|h|||Jägerhof 1|88316||1n3|1lw|o
+Brauereigasthof Engel|h|||Bahnhofstraße 36|88316||1im|1vj|o
+Gasthof Zum Schwarzen Grat|h|||Talstraße 1|88316||1c7|2et|o
+Gasthof-Hotel-Hirsch|h|||Bergtorstraße 2|88316||1ha|1un|o
+Gästehaus Tasch|mh||||||1em|2p4|o
+Gästehaus VisaVi|mh|||Weidenhalde 2|88316||1c9|2eq|o
+Hohe Linde|h|||Lindauer Straße 75|88316||1g7|1rq|o
+Hotel Restaurant Bären|h|||Obertorstraße 9|88316||1h6|1ud|o
+Schloß Neutrauchburg|h|||Schloßstraße 11|88316||1lo|1sx|o
+Bodos-Auszeit|ap||||||19h|2ae|mo
+Chalet (nom non renseigné)|ch|||Alpenblickweg 1|88316||1lc|1oz|mo
+Ferienhof Ortmann|ap||||||1mq|1gg|mo
+Ferienhof Schad|ch|4||1|88316||1px|2fg|mo
+Ferienwohnung Rotmoosblick|ap|||Hohe Linde 23|||1g9|1qx|mo
+Ferienwohnungen Burghof im Allgäu|ap||||||1vi|1fl|mo
+Hollenmoos|ap||||||1va|1ic|mo
+Ohmayerhof|ap|||Hof-Ohmayer-Weg 10|88316||1gt|1qw|mo

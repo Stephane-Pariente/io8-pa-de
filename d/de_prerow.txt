@@ -1,0 +1,100 @@
+@de_prerow|54.3|12.4|de|Prerow
+Alter Bahnhof|h|3||Kirchenort 6|18375||154|1g1|o
+Appartementhaus Dittrich|h|||Bebelstraße 8|18375||148|1c2|o
+Bio-Hotel Ginkgo Mare|h|||Buchenstraße 39|18375||14e|16v|o
+Eichenhof|mh|||Dammstraße 11|18375||14u|166|o
+Ferienwohnung Bernsteintraum|ah|||Bernsteinweg 7|18375||15e|17h|o
+Fotogalerie und Fewo Mayer|h|||Küsters Allee 4 a|18375||15i|191|o
+Haus Kranich|h|||Waldstraße 38|18375||14w|19h|o
+Haus Linden|h|||Gemeindeplatz 3|18375||151|1by|o
+Haus Nelke|h|||Strandstraße 16 b|18375||14c|1d0|o
+Haus Windjammer|h|||Mühlenstraße 21 a|18375||13x|1b7|o
+Hotel Bernstein Prerow|h|||Buchenstraße 42|18375||149|159|o
+Hotel Rennhack|h|||Hagenstraße 1|18375||15c|18t|o
+Landhaus Lange|h||||||13q|1dx|o
+Ostseehotel Waldschlösschen|h|4||Bernsteinweg 9|18375||15n|17f|o
+Ostseeurlaub Leddin|mh|||Marienstraße 8|18375||155|19t|o
+Pension Bernsteininsel|h|||Küsters Allee 5|18375||15e|19f|o
+Pension Frieseneck|h|||Bebelstraße 7a-d|18375||146|1bx|o
+Pension Grosser|h|||Grüne Straße 7 a|18375||13k|18x|o
+Pension Grosser|h|||Grüne Straße 7 a|18375||146|19v|o
+Pension Linde|mh||||||152|19k|o
+Pension Restaurant Tannenheim|mh||||18375||14w|170|o
+Pension Sternengucker|mh|||Schulstraße 15|18375||13l|1bk|o
+Pension Windrose|mh|||Lange Straße 6|18375||140|1ee|o
+Strandburg|h|||Waldstraße 40|18375||14v|198|o
+Strandeck|h|||Waldstraße 15|18375||14y|1aq|o
+Störtebeker|mh||||||149|1co|o
+Zimmervermittlung Prerow|mh||||||158|19j|o
+Zum Windflüchter|h||||||13k|1b6|o
+carpe diem|h|||Grüne Straße 31b|18375||13n|176|o
+fewo Im mühlenpark|h|||Mühlenstraße 10|18375||13w|1bm|o
+Achtern - Stems Haus 2|ch|||Buchenstraße 26|18375||146|17g|mo
+Achtern Stems - Ferienwohnung|ap|||Buchenstraße 26|18375||14a|17f|mo
+Achtern Stems - Haus 1|ch|||Buchenstraße 26|18375||147|17f|mo
+Amber|ch|||Bebelstraße 6b|18375||14d|1c5|mo
+Ammerlandhaus|ch|||Niege Reeg 13a|18375||13h|18w|mo
+An der Sonnenwiese|ap||||||158|19h|mo
+Ankerplatz|ch||||||142|1c4|mo
+Appartement Alte Apotheke|ap|||Lange Straße 7|18375||13s|1e2|mo
+Bunte Villa|ch||||||12v|19e|mo
+Chalet (nom non renseigné)|ch|||Hafenstraße 3a|18375||146|1e9|mo
+Chalet (nom non renseigné)|ch|||Buchenstraße 20|18375||14f|183|mo
+Darss Vital|ap|||Am Deich 1|18375||14c|1dz|mo
+De Strandlöper|ch||||||14v|1bf|mo
+Deichblick-6 Whg. 2|ch|||Küsters Allee 6|18375||15d|196|mo
+Deichblick-6-Whg. 1|ch|||Küsters Allee 6|18375||15d|198|mo
+FeWo Haus Bernstein|ap|||Küsters Allee 10|18375||15g|18j|mo
+FeWo Haus Buhneneck|ap|||Buchenstraße 9d|18375||14j|18q|mo
+FeWo Haus Westrand|ap|||Langseer Weg 6|18375||12m|18e|mo
+FeWo Rennhack|ap|||Waldstraße 2|18375||14p|1bo|mo
+FeWo Ulbricht|ap|||Buchenstraße 16|18375||14g|18m|mo
+Fehnhus|ch|||Niege Reeg 13|18375||13g|18v|mo
+Ferienanlage Deichblick|ch|||Küsters Allee 6a|18375||15c|190|mo
+Ferienhaus Darßkönig|ch|||Dammstraße 8a|18375||14e|167|mo
+Ferienhaus Fuchs|ch||||18375||13f|193|mo
+Ferienhaus Hanni|ch|||Grüne Straße 35-3|18375||13h|16r|mo
+Ferienhaus Meerliebe|ch|||Grüne Straße 35-4|18375||13h|16t|mo
+Ferienhaus Ostseeperle|ch|||Grüne Straße 35|18375||13f|16r|mo
+Ferienhaus Prerow - Treibholz|ch|||Langseer Weg 22a|18375||12j|176|mo
+Ferienhaus Schmidt|ch|||Grüne Straße 35c|18375||13h|16x|mo
+Ferienunterkünfte|ch||||||13h|14o|mo
+Ferienwohnanlage Deichhof|ch|||Küsters Allee 9d|18375||15f|18v|mo
+Ferienwohnung Schneider|ap|||Lange Straße 84|18375||12v|1ax|mo
+Ferienwohnung „Darß Glück“|ap||||18375||14m|18a|mo
+Ferienwohnungen in Prerow an der Ostsee|ap|||Mühlenstraße 9|18375||141|1bn|mo
+Fewo Eichenpark|ch|||Waldstraße 66|18375||14v|16l|mo
+Fewo Romantischer Winkel|ch|||Waldstraße 60a|18375||14u|17f|mo
+Haus Anna|ap|||Bebelstraße 14|18375||140|1c6|mo
+Haus Deichrose|ap|||Küsters Allee 9e|18375||15c|18m|mo
+Haus Franzi|ap|||Lenzallee 1|18375||14g|1dt|mo
+Haus Hygge|ch|||Grüne Straße 35-1|18375||13f|16t|mo
+Haus Nordstrand|ch|||Im Schüning 4|18375||155|1ar|mo
+Haus Sommerliebe|ch||||||14v|1a2|mo
+Haus Sonne|ch||||||14q|1bg|mo
+Haus Störtebeker|ch||||||152|184|mo
+Haus Weidenhof|ap|||Grüne Straße 26d|18375||13h|18h|mo
+Haus Wiesenau|ch|||Grüne Straße 37|18375||13f|16m|mo
+Haus am Deich|ap|||Hafenstraße 1|18375||146|1eh|mo
+Haus hinter den Dünen|ch|||Bernsteinweg 6|18375||16g|17h|mo
+Herberge an der Hertesburg|ch|||Am Schlaat 1|||12m|1o3|mo
+Hexenhaus|ch|||Bebelstraße 15|18375||13h|1cb|mo
+Küstenwind|ch||||||137|18o|mo
+Landhaus Zwei Eiben|ap|||Waldstraße 62|18375||14w|177|mo
+Luisenlund|ch|||Niege Reeg 12|18375||13j|18s|mo
+Maison d'hôtes (nom non renseigné)|mh|||Lange Straße 6|18375||13z|1ej|mo
+Mein Lieblingshaus|ap||||||14a|1bw|mo
+Min Diern|ch|||Bebelstraße 6d|18375||14c|1c2|mo
+Min Jung|ch|||Bebelstraße 6e|18375||14b|1c0|mo
+Min Leefste|ch|||Bebelstraße 6c|18375||14d|1c4|mo
+Ostseeeiche|ch|||Niege Reeg 15|18375||13e|18o|mo
+Pension Oma & Opa|ch|||Lange Straße 90a|18375||12u|1ai|mo
+Pension Seeadler|ch|||Grüne Straße 64|18375||13c|14w|mo
+Pension Sommerlust|ch||||||136|1dw|mo
+Piratenhus|ch|||Bebelstraße 6f|18375||14b|1bz|mo
+Refugium|ch|||Grüne Straße 35a|18375||13j|16q|mo
+Residenz Kormoran|ch||||||13l|15o|mo
+Schatzinsel|ch|||Lange Straße 28b|||13e|1d3|mo
+Schwarzdorn|ch|||Grüne Straße 42|18375||13b|169|mo
+Strandhafer|ch|||Stückweg 52|18375||13c|19r|mo
+Wellenbrecher|ch||||||14s|1aa|mo

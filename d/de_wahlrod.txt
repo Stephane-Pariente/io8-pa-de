@@ -1,0 +1,5 @@
+@de_wahlrod|50.5|7.6|de|Wahlrod
+Haus Wiesental - Pension Euteneuer|mh||||||1ai|u2|o
+Hammermühle|ap|||Hammermühle 3|57614||17o|10u|mo
+Seeblick|ap||||||17n|110|mo
+Sophienthaler Hof|ch||||||18y|183|mo

@@ -1,0 +1,6 @@
+@de_altduvenstedt|54.2|9.5|de|Alt Duvenstedt
+Bett & Kök|h||8|Dorfstraße 7a|24791||180|13k|o
+Seehotel Töpferhaus|h|||Am See 1|24791||1e7|1dc|o
+App. Weideblick|ap||||||1dc|16o|mo
+Ferienhof Bannick|ap||||||1if|1l2|mo
+Maison d'hôtes (nom non renseigné)|mh|||Dorfstraße 37|24791||19h|15a|mo

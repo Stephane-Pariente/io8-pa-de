@@ -1,0 +1,10 @@
+@de_werbach|49.5|9.4|de|Werbach
+3 Lilien|h|||Hauptstraße 14|||1an|1ut|o
+Berghof|h||||||1lk|1zn|o
+Grüner Baum|mh|||Uissigheimer Straße 2|97956||1hs|1jp|o
+Gästehaus Braun|mh|||Liebfrauenbrunnstraße 28|97956||1ay|1wg|o
+Gästehaus Kettner|mh||||||1au|1vr|o
+Gästehaus Martin|mh||||||1hs|1ip|o
+Hotel Belle Maison|h|||Oberes Tor 7|97956||1bu|1u5|o
+Bahnhof Gamburg|ap||||||1j2|1ib|mo
+Ferienwohnung "Uff de Höh"|ap|||Leonhardstraße 4|||1ed|1ab|mo

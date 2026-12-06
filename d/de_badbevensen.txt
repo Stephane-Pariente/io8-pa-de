@@ -1,0 +1,34 @@
+@de_badbevensen|52.9|10.4|de|Bad Bevensen
+Carissa Sport Hotel|h|3|18|Römstedter Straße 8|29549||1em|1h5|o
+Landhaus Erika|mh||15|Römstedter Straße 21a|29549||1er|1hn|o
+AS Hotel & Restaurant Vital|h|||Rosengarten 2|29549||1en|1dx|o
+Akzent Hotel Berlin|h|3||Alter Wiesenweg 11|29549||1f4|1g1|o
+Forest|mh|||Haberkamp 6|29549||1g0|1gv|o
+Fortuna|h|||Haberkamp 8|29549||1g5|1gw|o
+HEIDE-Pension Lugano|h||||||1fv|1g8|o
+Haus Roseneck|h|||Rosengarten 5|29549||1ek|1do|o
+Heidehotel|h|||Alter Mühlenweg 7|29549||1g2|1hj|o
+Heidehotel Bad Bevensen|h|||Alter Mühlenweg 7|29549||1g2|1hk|o
+Heimathafen Bad Bevensn|h|||Im Hagen 7|29549||1ee|1dw|o
+Hotel Heidestern|h|||Am Klaubusch 1|29549||1fa|1g3|o
+Hotel Ilmenautal|h|||Am Klaubusch 11|29549||1fp|1f2|o
+Hotel Pension Elfi|h|||Amselstieg 27|29549||1fo|1hs|o
+Hotel Pension Sabine|h|3||Zur Amtsheide 18|29549||1fs|1g3|o
+Kieferneck|h||||||1fs|1hb|o
+Landhaus Hotel garni Strampenhof|h|||An der Aue 10|29549||1de|1e8|o
+Landhaus Teuteberg|mh|||Römstedter Straße 15a|29549||1eh|1hh|o
+Landhaus Zum Heidewanderer|h|||Rosengarten 4|29549||1en|1dt|o
+Landhaus zur Aue|h|||An der Aue 1a|29549||1e6|1er|o
+Parkhotel Bad Bevensen|h|||Alter Wiesenweg 2|29549||1eu|1fv|o
+Pension Haus Heiderose|mh|||Gollerner Weg 5|29549||1e1|1h7|o
+Ringhotel Fährhaus|h|4||Alter Mühlenweg 1|29549||1gd|1g9|o
+Vitalhotel Ascona|h|||Zur Amtsheide 4|29549||1fi|1g9|o
+Zum Goldenen Hirsch|h||||||1fs|1gb|o
+10|ch||||||1gc|1fg|mo
+11|ch||||||1gc|1fd|mo
+Chalet (nom non renseigné)|ch|||Alter Mühlenweg|29549||1gf|1fc|mo
+Ferienwohnung Rosalie|ap||||||1ei|1di|mo
+Ferienwohnungen "Zur alten Dachdeckerei"|ap|||Im Hagen 2A|29549||1ea|1dl|mo
+Ferienwohnungen Haus Bahlo|ap|||Birkenweg 1|29549||1ew|1gn|mo
+Haus Curwage|ap|||Bäckergang 2|29549||1dr|1du|mo
+Lindhofer|ap|||Römstedter Straße 5|29549||1e2|1gy|mo

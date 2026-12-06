@@ -1,0 +1,5 @@
+@de_rutesheim|48.7|8.8|de|Rutesheim
+Hotel Rössle|h||21|Leonberger Straße 7|||u1|14o|o
+Gästehaus Kübler|mh||||||14x|yu|o
+Hotel 2050|h|||Drescherstraße 46|71277||ud|101|o
+Hotel Am Neuenbühl|h|||Im Neuenbühl 21|||y3|v1|o

@@ -1,0 +1,8 @@
+@de_weienhorn|48.1|10.0|de|Weißenhorn
+RiKu HOTEL Weißenhorn|h||29|Kirchplatz 6|89264||1kp|181|o
+Garni Promenade|h|2|11||||1l3|189|o
+B&S Hotel|h|||Günzburger Straße 53|89264||1nc|17d|o
+Hotel Gasthof zum Löwen|h|3||Martin-Kuen-Straße 5|89264||1kt|17s|o
+Hotel-Gasthof Zur Rose|h|||Memminger Straße 64|89264||1ip|18k|o
+Neumaiers Hirsch Braugasthof und Hotel|h|||Römerstraße 31|89264||1r3|18f|o
+Pension Chefle|mh||||||1k6|18k|o

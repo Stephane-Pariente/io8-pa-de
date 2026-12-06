@@ -1,0 +1,9 @@
+@de_haloch|49.2|8.1|de|Haßloch
+Ferienhaus Elisabeth|mh|||Kirchgasse 112 a|67454||17l|17s|o
+Gasthaus Pension Hubertushof|h||||||14k|14q|o
+Gästehaus Haßloch|mh|||Siemensstraße 2|67454||14q|120|o
+Landgasthof IVA|h||||||17t|1ak|o
+Landgasthof Zum Schwanen|h|||Langgasse 138|67454||19d|191|o
+Naturfreundehaus Haßloch|ah|||An der Fohlenweide 55|67454||14l|19p|o
+Pälzer Buwe|h|||Rathausplatz 2|67454||197|17o|o
+Sägmühle|h||||||14r|171|o

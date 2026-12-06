@@ -1,0 +1,18 @@
+@de_troisdorf|50.6|6.9|de|Troisdorf
+ibis Styles Cologne Airport Troisdorf|h|3|88|Larstraße 1|53844||1lj|1sb|o
+B&B Hotels Köln-Troisdorf|h|||Poststraße 64|53840||1ni|1xs|o
+Butcher's|h|||Frankfurter Straße 166|53840||1n2|26m|o
+Central Hotel|h|||Kölner Straße 94-96|53840||1nz|1yl|o
+Förster|mh|||Brahmsstraße 6|53844||1m0|1kj|o
+GZ Hotel Airport Köln Bonn|h|||Flughafenstraße 45|53842||1zq|2aj|o
+Haus Matu|mh|||Flughafenstraße 19|53842||1zq|29e|o
+Holiday Inn Express|h|||Echternacher Straße 4|53842||1ou|1n0|o
+Hotel Kronprinz|h|3||Poststraße 87|53840||1ng|1y6|o
+Hotel Primula|h|3||Am Bürgerhaus 16|53840||1ng|1yt|o
+Maikammer|h|||Taubengasse 101|53840||1p0|25f|o
+Montana Hotel|h|3|||||1nh|1zh|o
+Tim Frazer|h|||Farnweg 1|53842||1t6|1og|o
+Touch Down|mo|||Bach 4|53797||22q|2ci|o
+Wald-Hotel|h|||Altenrather Straße 49|53840||1pk|21w|o
+Ferien bei Anja|ch|||Bergstraße 30|53844||1c6|1hc|mo
+Lupe|ch|||Grabenstraße 2|53844||1jf|1qo|mo

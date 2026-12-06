@@ -1,0 +1,8 @@
+@de_berge|52.4|7.5|de|Berge
+Gasthof Zu den Hünensteinen|h|||Hekeser Straße 50|49626||1ip|25a|o
+Schloss Neuhausen|mh|||Neuhofer Straße 20|19348||6ck|xiw|o
+ThreeBs bed&breakfast|mh|||Fienenmoorweg 2|49626||1qi|1w6|o
+Ferienhof Rietbrock|ap|||Neue Beeke 2|49626||1ql|250|mo
+Ferienwohnung Backhaus|ch||||||1qm|24z|mo
+Hôtel (nom non renseigné)|h||||||1iq|255|mo
+Villa Huhn|ch|||Börstel|49626||1xm|1hz|mo

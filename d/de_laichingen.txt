@@ -1,0 +1,8 @@
+@de_laichingen|48.3|9.5|de|Laichingen
+Gasthof Hotel zum "Älblerstüble"|h|||Olgastraße 33|89150||1hm|1f2|o
+Gästehaus Post|mh|||Ennabeurer Gässle 10|89150||1cn|z5|o
+Hotel Krehl|h||||||1gx|1fw|o
+Hotel Landgasthof Lamm|h||||||1cw|yw|o
+Hotel Post|h|3||Lange Straße 60|89150||1cu|z7|o
+Roomingtons|h|||Wilhelm-Maybach-Straße 17|89150||1ha|1lx|o
+Maison d'hôtes (nom non renseigné)|mh|||Lange Straße 51|89150||1cx|z8|mo

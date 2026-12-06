@@ -1,0 +1,8 @@
+@de_pielenhofen|48.9|11.7|de|Pielenhofen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Klosterwirtschaft|h||||||1c1|1zm|o
+Klosterwirtschaft Pielenhofen|pe|||Klosterstraße 6|93188|||||1
+Max Motel|mo||||||1fu|1gx|o
+Historischer Pfarrhof Pielenhofen|ap|||Rogeriusstraße 4|93188||||m|1
+Susanne's Ferienwohnung|ap|||Bergstraße 2|93188||||m|1
+haus-nummer-8|ap|||Uferbreite 8|93188||||m|1

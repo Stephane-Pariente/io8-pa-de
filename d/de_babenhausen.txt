@@ -1,0 +1,15 @@
+@de_babenhausen|48.0|8.8|de|Babenhausen
+Landhotel Zur Bretzel|h||19|Bürgermeisterstraße 2|64832||eur|15m|o
+Toscana|h||8|Fahrstraße 1|64832||f4v|16q|o
+Pension Sofie Zint|mh||2|Lindenberg 51|87727||12g|b8o|o
+BA-Hotel|h|||Tirolerstraße 2|87727||13f|b82|o
+Gasthof zur Traube|h||||||xv|azi|o
+Gästhaus Rosi|mh|||Gänsberg 32|87727||15a|b61|o
+Haus Pannek|mh|||Evangelikreuz 15|87727||137|bag|o
+Hotel Deutscher Hof|h|||Bismarckplatz 4|64832||f45|176|o
+Hotel Residenz Babenhausen|h||||||f4p|129|o
+Hotel Ziegelruh|h||||||f4o|12b|o
+Jugendübernachtungshaus am Fuggerweiher|mh|||Weiherweg|87727||111|b50|o
+Residenz|h|||Ziegelhüttenstraße 51a|64832||f4p|12g|o
+Zum Adler|h|||Amtsgasse 28|64832||f4z|15y|o
+Fewo Jürgen und Conny|ap|||Lindenstraße 12|87727||14n|b9x|mo

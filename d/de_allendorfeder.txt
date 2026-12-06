@@ -1,0 +1,5 @@
+@de_allendorfeder|50.9|8.4|de|Allendorf (Eder)
+Romantikhof "Alte Wiesen"|h||16|Alte Wiesen 2|35108||1c9|1vs|o
+AE Hotel|h|||Im Ried 15|35108||y5|22x|o
+Landgasthof Steuber|h|||Neuludwigsdorf 20|35108||1dp|1g6|o
+Ferien- und Gästehaus Kay|ch|||Luisenstraße 10|35108||zb|23r|mo

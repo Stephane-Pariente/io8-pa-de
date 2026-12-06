@@ -1,0 +1,6 @@
+@de_ibach|47.6|7.9|de|Ibach
+Hotel Hirschen|h|3|15|Mutterslehen 16|79837||18r|1b0|o
+Haus Blasi|mh|3||Steige 2|79837||13q|1aw|o
+Hochtalblick|ap|||Hofrain 8|79837||13v|1a5|mo
+Hof Wälderblick (Ferienwohnungen Waldgeflüster, Gartenblick, Heimatnest)|ap||||||13x|1ah|mo
+Kuckucks Hideaway|ap|||Schulbühl 3|79837||13u|1as|mo

@@ -1,0 +1,46 @@
+@de_tangermunde|52.3|11.8|de|Tangermünde
+Schloss Storkau|h||107|Im Park 1|39590||2fx|1jz|o
+Hotel Schwarzer Adler|h||60||||1v7|1bv|o
+Schulzens Hotel|h||47|Lange Straße 34|39590||1vm|1cq|o
+Hotel und Restaurant Sturm|h||27|Arneburger Straße 37Q|39590||1yq|1du|o
+Quartier Langer Hals|h||20|Lange Straße 40|39590||1vj|1cb|o
+Exempel-Schlafstuben|h|3|18|Lange Straße 24|39590||1vd|1cb|o
+Hotel am Rathaus Adii|h||14|Lange Straße 70|39590||1uw|1b2|o
+Pension am Schrotturm|mh||7|Lindenstraße 5|39590||1v1|1an|o
+Aragon-Hotel|h||6|Fritz-Schulenburg-Straße 6|39590||1wg|1cz|o
+Café & Pension JL|mh||4|Fritz-Schulenburg-Straße 5|39590||1wf|1d1|o
+Pension "Zum Wohlfühlen"|mh||3|Lindenstraße 82|39590||1vb|1as|o
+Zimmervermietung Wüstenberg|mh||2|Magdeburger Straße 56|39590||1tx|19g|o
+Dependance Königin Luise|h|||Schloßfreiheit 2|39590||1vm|1cv|o
+Heuherberge Buch|ah|||Bucher Querstraße 22|39590||1fo|15n|o
+Pension Güldenpfennig|mh|||Bucher Kirchstraße 15|39590||1g9|152|o
+Pension Heizmann|mh|||In den Töpferstiegen 3A|39590||1wc|1b4|o
+Pension Luisenhof|mh|||Luisenstraße 38|39590||1uz|19g|o
+Pension Zedler|mh|||Bucher Kirchstraße 13|39590||1g5|15a|o
+Pension am Buhnenkopf|mh|||Lange Fischerstraße 16|39590||1up|1bn|o
+Ringhotel Schloss Tangermünde|h|||Amt 1|39590||1vj|1dh|o
+Stadt Braunschweig|mh||||||2fe|1u0|o
+Zimmervermietung Jeberien|mh|||Magdeburger Straße 39|39590||1ts|18l|o
+Brezelhaus|ch||8|Kirchstraße 3A|39590||1un|1b1|mo
+Ferienhaus Marktstraße|ch||5|Marktstraße 11|39590||1up|1br|mo
+Elbblick|ch||3|Lange Fischerstraße 46|39590||1v7|1cj|mo
+Elbfischerhaus|ch||3|Zollensteig 11|39590||1vy|1df|mo
+Ferienhaus ElbTanger|ch||3|Neue Straße 51|39590||1vk|1c0|mo
+Töpferhof 1|ch||2|Töpferstraße 1|39590||1ve|1bz|mo
+Töpferhof 2|ch||2|Töpferstraße 2|39590||1ve|1bz|mo
+Ferienhaus Hof Albrecht|ch|||Stendaler Straße 41|39590||1uq|1af|mo
+Ferienwohnung "Am Markt"|ap|||Kirchstraße 17|39590||1uw|1bm|mo
+Ferienwohnung "Im Wachturm"|ap|||Mauerstraße 27B|39590||1v3|1aw|mo
+Ferienwohnung Lukas|ap|||Lange Straße 15|39590||1v3|1br|mo
+Ferienwohnung am Rathaus|ap|||Kirchstraße 18|39590||1uw|1bm|mo
+Ferienwohnungen Altmark|ap||||||1gc|149|mo
+Fewo Blume|ap|||Stendaler Straße 70|39590||1uq|1aj|mo
+Haus Edith|ap|||Scheunenstraße 14|39590||1uv|1as|mo
+Haus Martha|ap|||Scheunenstraße 16|39590||1uw|1at|mo
+Haus zur Eselsbrücke|ap|||Lange Fischerstraße 45|39590||1v8|1ck|mo
+Hôtel (nom non renseigné)|h||||||1vl|1ch|mo
+Iglu Camp|ch|||Klosterberg 11|39590||1u0|1ad|mo
+Maison d'hôtes (nom non renseigné)|mh|||Billberger Straße 22|39590||2ep|1jg|mo
+Markt 1 am Rathaus|ap|||1|39590||1ux|1bk|mo
+Reuterhäuschen|ch|||Reuterstraße 1-2|39590||1v0|1bz|mo
+Schrot-Kontor|ch|||Mauerstraße 32|39590||1uy|1am|mo

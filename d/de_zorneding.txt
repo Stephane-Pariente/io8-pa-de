@@ -1,0 +1,5 @@
+@de_zorneding|47.9|11.7|de|Zorneding
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Birgit Glasl-Luz|h|4||Münchner Straße 11|85604|||||1
+Glasls Landhotel|h|||Münchner Straße 11a|85604||1eq|yb|o
+Hotel und Gasthof Neuwirt|h|3||Münchner Straße 4|85604||1eu|yk|o

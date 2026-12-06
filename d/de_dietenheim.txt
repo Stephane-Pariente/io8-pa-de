@@ -1,0 +1,4 @@
+@de_dietenheim|48.1|9.9|de|Dietenheim
+Gasthaus zum Hosenmann|h|||Brandenburger Straße 21|89165||13d|18b|o
+Kloster Brandenburg|h||||||12b|18y|o
+Sporthotel Ihle|h||||||1a2|1dh|o

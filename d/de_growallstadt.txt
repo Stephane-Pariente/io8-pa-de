@@ -1,0 +1,5 @@
+@de_growallstadt|49.7|9.0|de|Großwallstadt
+Sporthotel Großwallstadt|h||59|Am Neubergsweg 6-10|63868||1e6|15f|o
+Gästehaus Schnabel|mh||5|Nibelungenstraße 44|63868||1fb|195|o
+Zum Adler|mh||5||||1dl|187|o
+Café Böhnchen|mh||4|Hauptstraße 34|63868||1da|183|o

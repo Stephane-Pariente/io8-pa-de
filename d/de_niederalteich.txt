@@ -1,0 +1,9 @@
+@de_niederalteich|48.6|8.6|de|Niederalteich
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension "Zum Glück"|mh|||Donaustraße 14a|94557||19o|y4a|o
+Pension Habereder|mh|||Uferstraße 13|94557||191|y4h|o
+Pension Holzer|mh|||Gundelauer Straße 30|94557||190|y63|o
+Pension Kainz|mh|||Donaustraße 7|94557||19o|y4m|o
+Pension Mayrhofer|mh|||Odilostraße 5|94557||18y|y5v|o
+Ferienwohnung Geier|x|||Bachstraße 10|94557||5sp|1cp|m|1
+Ferienzimmer Frank|ap|||Gundelauer Straße 28|||193|y5w|mo

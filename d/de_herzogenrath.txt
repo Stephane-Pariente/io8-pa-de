@@ -1,0 +1,3 @@
+@de_herzogenrath|50.7|5.9|de|Herzogenrath
+Nell-Breuning Haus|h|||Wiesenstraße 17|52134||19p|1hl|o
+Ferienwohnung Sodermanns|ap|||Kirchrather Straße 164|52134||1fy|1o4|mo

@@ -1,0 +1,5 @@
+@de_sauerlach|47.8|11.5|de|Sauerlach
+Gästehaus Burgmayr|mh|||Oberlandstraße 59|82054||15e|146|o
+Hotel Neuwirt|h|4||Bahnhofstraße 13|82054||1c1|15z|o
+Landhotel Schmuck|h|||Oberhamer Straße 3a|82054||12y|14q|o
+Pension Schmuck|mh|||Michelistraße 6|82054||14c|13o|o

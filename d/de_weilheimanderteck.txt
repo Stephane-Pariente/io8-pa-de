@@ -1,0 +1,4 @@
+@de_weilheimanderteck|48.5|9.4|de|Weilheim an der Teck
+Hotel Engelhof|h|||Kirchheimer Straße 20|||wi|11u|o
+Hotel zur Post|h|||Marktplatz 12|73235||w4|124|o
+Krimmelhof Ferienwohnungen|ap||||||vg|18w|mo

@@ -1,0 +1,8 @@
+@de_jesteburg|53.1|9.7|de|Jesteburg
+Ferienhof Rademacher|mh|||Thelstorf 3|21266||1dl|1jd|o
+Hotel Niedersachsen|h||||||1m7|1zz|o
+Hotel und Restaurant Meinsbur|h||||||1v2|227|o
+Jesteburger Hof|h|||Kleckerwaldweg 1|||1mo|20j|o
+Pension Schmitt|mh||||||1z3|1st|o
+Zum grünen Jäger|h|||Itzenbütteler Waldweg 35|21266||1qw|1u9|o
+Ferienwohnung am Sandbarg|ap|||Sandbarg 15|21266||1lp|1y4|mo

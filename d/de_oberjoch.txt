@@ -1,0 +1,7 @@
+@de_oberjoch|47.4|10.3|de|Oberjoch
+Haus Pepis|mh||||||w3|tg|o
+Hotel Alpengasthof Löwen|h||||||w0|td|o
+Hotel Lanig|h||||||wd|sz|o
+Hotel Zum Senn|h||||||vx|t4|o
+Landhaus Hosp|ap||||||vy|sv|mo
+Mountain Lodge|ap|||Paßstraße 19|87541||vw|tk|mo

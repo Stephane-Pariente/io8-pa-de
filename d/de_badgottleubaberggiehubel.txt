@@ -1,0 +1,12 @@
+@de_badgottleubaberggiehubel|50.7|13.8|de|Bad Gottleuba-Berggießhübel
+Sächsisches Haus|h||31|Sebastian-Kneipp-Straße 11|01816||1cj|14v|o
+Berghotel Augustusberg|h||28|Augustusberg 15|01816||13t|17a|o
+Gasthof Hillig|mh|3|8|Markt 13|01816||15f|139|o
+Pension & Restaurant "Am Goethepark"|mh||8|Badstraße 17|01816||167|15b|o
+Gasthof und Pension Grüner Wald|h||6|Ladenberg 13|01816||1d8|15q|o
+Herberge Bahra|ah|||Waldstraße 7|01816||1a1|1j6|o
+Pension Bienenhof|mh||||||tr|15e|o
+Pension Schönbach|mh|||Markt 15|01816||15i|13a|o
+djo-Jugendbildungsstätte Spukschloss Bahratal|ah|||Buchenhain 34f|01816||12y|1jd|o
+FeWo Aus-Zeit auf dem Lande|ap||||||uz|10p|mo
+Ferienanlage am Buschbach|ch|||Birkenallee 1|01816||zj|1fi|mo

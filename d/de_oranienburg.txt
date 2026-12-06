@@ -1,0 +1,19 @@
+@de_oranienburg|52.6|13.0|de|Oranienburg
+DJH Jugendherberge Sachsenhausen|ah|3|11|Bernauer Straße 162|16515||19z|24f|o
+Pension Anny|mh||8|Berliner Straße 254|16515||zh|1wv|o
+Carmen Malzahn|mh||||||107|2zs|o
+Havelidyll|mo||||||xu|1xl|o
+Hotel Da Gianni|h|||Veltener Straße 44|16515||15a|1bv|o
+Hotel an der Havel|h|||Albert-Buchmann-Straße 1|16515||15z|1uq|o
+Landhaus Rux|mh|||Schäfereiweg 3|16515||1gh|2su|o
+Landhotel Classic|h|||Hauptstraße 66|16515||176|2vi|o
+Pension Eden|mh|||Struveweg 102|16515||15r|1lr|o
+Pension Märkische Heide|mh|||Am Bahndamm 15|16515||14u|1ft|o
+Stadthotel Oranienburg|h|||André-Pican-Straße 23|16515||16q|1yw|o
+Waldhavel|ap||1|Wittenberger Straße 19A|16515||1qj|2ov|mo
+Appartement touristique (nom non renseigné)|ap|||Wittenberger Straße 12|16515||1qg|2p6|mo
+Chalet (nom non renseigné)|ch|||Lerchenweg 2B|16515||134|201|mo
+Chalet (nom non renseigné)|ch|||Gebrüder-Grütter-Straße 15|16515||15h|247|mo
+Ferienwohnung "Flora 3"|ap|||Florastraße 3|16515||13z|20t|mo
+Hôtel (nom non renseigné)|h|||Robert-Koch-Straße 67|16515||12j|1yd|mo
+PodLodge 26|ch||||||1c6|2lp|mo

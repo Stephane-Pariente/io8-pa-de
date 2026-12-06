@@ -1,0 +1,7 @@
+@de_nieheim|51.6|8.8|de|Nieheim
+Bildungsstätte Himmighausen|ah|||Am Bahnhof 3|33039||1kh|1jg|o
+Hotel / Restaurant Berghof|h|||Piepenborn 17|33039||1k0|2gi|o
+Pension Haus am Park|mh|||Am Park 8|33039||1jn|2dn|o
+Superior Hotel Ambiente|h|3||Am Park 6|33039||1js|2dm|o
+Ferienwohnungen Reineke|ap|||Natur Ferienpark 31|33039||1jc|2g2|mo
+Natur-Ferienpark|ch|||Natur Ferienpark 31|33039||1jm|2g7|mo

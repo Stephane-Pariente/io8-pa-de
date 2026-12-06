@@ -1,0 +1,72 @@
+@de_trier|49.6|6.4|de|Trier
+Park Plaza Hotel Trier|h||142|Nikolaus-Koch-Platz 1|54290||17l|1ua|o
+Best Western Hotel Trier|h||127|Kaiserstraße 29|54290||15w|1to|o
+B&B Hotel Trier|h||122|Güterstraße 66|54295||17q|1yq|o
+Mercure|h|4|106|Porta-Nigra-Platz 1|54292||18i|1vy|o
+Vienna House Easy|h|4|105|Metzer Allee 6|54295||147|1w0|o
+Fourside Plaza Hotel Trier|h|4|102|Zurmaiener Straße 164|54292||1c8|21i|o
+Deutscher Hof|h||100|Südallee 25|54290||15l|1tm|o
+Altstadt Hotel|h||76|Christophstraße 27|54290||187|1w2|o
+Eurener Hof|h||69|Eurener Straße 171|54294||137|1mi|o
+Robert Schuman Haus|mh||62|Auf der Jüngt 1|54294||19h|1ql|o
+Blesius Garten|h|4|61|Olewiger Straße 135|54295||13u|207|o
+Gästehaus Barmherzigen Brüder Trier|mh||49|Nordallee 1|||198|1u6|o
+Coffee Fellows Hotel|h||46|Aachener Straße 5|54294||16c|1qf|o
+Hotel Villa Hügel|h||45|Bernhardstraße 14|||14b|1v2|o
+Aulmann|h|3|36|Jakobsspitälchen 1|54290||170|1ts|o
+Schroeders Wein-Style-Hotel|h||32|Keuneweg 7|54295||17u|260|o
+Hotel Vinum|h||28|Bahnhofsplatz 7|54292||17n|1xs|o
+Schroeders Stadtwaldhotel|h||27|Am Gillenbach 12|54293||1ac|1pg|o
+Vintage Hotel Petrisberg|h||26|Sickingenstraße 11|54296||15y|1yz|o
+Hotel Paulin|h|3|23|Paulinstraße 13|54292||18l|1wc|o
+Hotel Kugel|h||20|Kirchenstraße 17|54294||xv|1ds|o
+Residenz am Zuckerberg|h||20|Frauenstraße 7|54290||179|1ta|o
+Garni|h||18|Kantstraße 4|54294||xc|1ed|o
+Hotel Frankenturm|h||12|Dietrichstraße 3|54290||17m|1un|o
+Pension-Garni Schons|mh||11||||uu|1ig|o
+Gästehaus NADABEI|h||8|Moselstraße 9-10|54290||188|1uq|o
+Siebenglück|mh||8|Speestraße 7|54290||15b|1rq|o
+Astoria Hotel|h|||Bruchhausenstraße 4|54290||18h|1ua|o
+Becker's Hotel|h|4||Olewiger Straße 206|54295||13g|22c|o
+Berghotel Kockelsberg|h|||Kockelsberg 1|54293||1ct|1qz|o
+Boutiquehotel Kloster Pfalzel|h|3||Klosterstraße 10|54293||1e5|2a3|o
+Casa Chiara|h|3||Engelstraße 8|54292||18q|1vo|o
+Casa Verde|h|||Hermeskeiler Straße 1|54292||1fk|2dw|o
+DJH Römerstadt-Jugendherberge Trier|ah|4||An der Jugendherberge 4|54292||1ao|1us|o
+Ehranger Hof|h|3|||||1k9|275|o
+Estricher Hof|h|3||Estricher Hof 85|54296||y5|1pi|o
+Evergreen Hostel|ah||||||16o|1ws|o
+Handelshof|h|||Lorenz-Kellner-Straße 1|54290||16a|1sj|o
+Haus am Berg|h|||Drosselweg 25|54293||1j2|266|o
+Holiday Inn Express|h|||Nikolaus-Leis-Straße 32|54292||1ax|1vr|o
+Hotel Am Ufer|h|||Zurmaiener Straße 81-83|54292||1ag|1uy|o
+Hotel Deutschherrenhof|h|||Deutschherrenstraße 32|54290||18i|1tz|o
+Hotel Feilen-Wolff|h|||Kölner Straße 22|54294||195|1rf|o
+Hotel Porta Nigra|h|||Paulinstraße 7|54292||18j|1w6|o
+Hotel Porta Nigra Victus|h|||Porta-Nigra-Platz 6|54290||189|1w0|o
+Hotel Schütz|h||||||139|1la|o
+Hotel Zur Post|h|||Ruwerer Straße 18|54292||1en|2cx|o
+Im Gartenfeld|h|||Trierer Straße 5|54298||1fx|1ho|o
+Keiser's Hotel Trier|h|3||Eurener Straße 190a|54294||134|1m4|o
+Kolpinghaus Warsberger Hof|ah|||Dietrichstraße 42|54290||17s|1uh|o
+Limehome|h||||||1at|1vf|o
+MEA Hotel|h||||||16r|1ur|o
+Nells Park Hotel Trier|h|4||Dasbachstraße 12|54292||1bf|22w|o
+Pension Lübeck|mh||||||13o|2bb|o
+Rick's City Hotel|h||||||17t|1uy|o
+Romantikhotel zur Glocke|h|4||Glockenstraße 11|54290||17s|1vj|o
+Schroeders Appartement Hotel|h|||Rudi-Schillings-Straße 35|54296||171|23v|o
+Schroeders City-Style-Hotel|h||||||170|1t8|o
+Z&B Hotel|h|||Simeonstraße 1|54290||189|1vx|o
+ante porta - DAS STADTHOTEL|h|||Paulinstraße 66|54292||198|1x4|o
+frau siska|ch||4||||1gs|1h4|mo
+Appartement touristique (nom non renseigné)|ap|||Eurener Straße 179|54294||135|1mb|mo
+Ferienhaus Am Mattheiser Wald|ap|||Am Irscher Hof 20|54294||zq|1um|mo
+Ferienwohnung An der Schellenmauer|ap|||Mustorstraße 7|54290||16r|1wd|mo
+Ferienwohnung Ewald|ap|||Eberhardstraße 36|54290||152|1sx|mo
+Ferienwohnung Ewald-Trier|ap|||Wechselstraße 13|54290||15x|1uf|mo
+Ferienwohnung Grete|ap|||Im Wolfsgalgen 11|54294||x0|1cr|mo
+Ferienwohnung Große Eulenpfütz|ap|||Große Eulenpfütz 5|54290||16s|1wb|mo
+Hôtel (nom non renseigné)|h|||Karl-Marx-Straße 31|||16b|1sh|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1my|296|mo
+Weingut Georg Fritz von Nell|ap|4|||||12e|1zp|mo

@@ -1,0 +1,6 @@
+@de_bischofsheim|49.8|8.2|de|Bischofsheim
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Garni Bischofsheimer Hof|h|||Kasteler Straße 7a|65474||1hj|150|o
+Motel Terminalpark|h|||Neben dem Mühlweg 12-16|65474||1ch|1e6|o
+PuzzleHotel|h||||||1ca|1fm|o
+Altstadtstudio|ap|||Sackgasse 4|97653||||m|1

@@ -1,0 +1,4 @@
+@de_abenberg|49.1|10.8|de|Abenberg
+Hotel Burg Abenberg|h|4|22|Burgstraße 16|91183||13w|19c|o
+Landhaus Kaiser|h||||||13r|170|o
+Hôtel (nom non renseigné)|h||||||13v|19c|mo

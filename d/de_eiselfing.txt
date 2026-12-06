@@ -1,0 +1,6 @@
+@de_eiselfing|47.9|12.0|de|Eiselfing
+Osteria da Christian|h||2|Hauptstraße 6|83549||104|1ug|o
+Gartlacher Hof|mh|||1|83549||121|2a0|o
+Gasthof Höhensteiger|h|||Ameranger Straße 10|83549||135|1w3|o
+Wasserburg Hotel|h||||||13o|1pm|o
+Ferienwohnung Ranesberger|ap||||||zc|1eu|mo

@@ -1,0 +1,4 @@
+@de_eresing|47.9|10.9|de|Eresing
+Gasthof-Pension Wiedmann|mh|||Hauptstraße 31|86922||1ge|y0|o
+Pension Klotz|mh||||||1or|1sb|o
+Hofgut Algertshausen|ch||31|1|86926||1f0|1b3|mo

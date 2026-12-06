@@ -1,0 +1,5 @@
+@de_stepfershausen|50.4|10.1|de|Stepfershausen
+Träbeser Bauernstube|h|||Neue Straße 2|98617||1e9|1fq|o
+Chalet (nom non renseigné)|ch||||||1az|1jn|mo
+Haberkorn|ch||||||1bg|1jw|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1gg|1br|mo

@@ -1,0 +1,5 @@
+@de_abstatt|48.9|9.1|de|Abstatt
+Das Wildeck: Hotel-Restaurant Abstatt|h|||Heilbronner Straße 16|74232||1b1|1hq|o
+Hiller|h|||Beilsteiner Straße 20|74232||1ac|1gy|o
+Landgasthof Sonne|h|||Gottlieb-Härle-Straße 6|74232||1fm|1j7|o
+Gästeappartements Haus Kohler|ap|||Auensteiner Straße 21|74232||1a5|1fh|mo

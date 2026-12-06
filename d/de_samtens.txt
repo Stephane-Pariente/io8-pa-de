@@ -1,0 +1,6 @@
+@de_samtens|54.2|13.1|de|Samtens
+Casa Muhlitz|mh|||Muhlitz 5|18573||14m|1d1|o
+Landhotel Rügen|h|3||Stönkvitz 2A|18573||1cg|1u0|o
+Rügener Hof|mh|||Stralsunder Straße 11|18573||170|1he|o
+SOIBELMANNS Hotel Rügen|h|||Bergener Straße 1|18573||19d|1k0|o
+Hôtel (nom non renseigné)|h||||||19a|1kc|mo

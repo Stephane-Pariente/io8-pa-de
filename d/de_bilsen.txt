@@ -1,0 +1,4 @@
+@de_bilsen|53.6|9.7|de|Bilsen
+Romantik Hotel Jagdhaus Waldfrieden|h|||Kieler Straße 1|25485||171|1ea|o
+Zur Bilsener Mühle|h|||Kieler Straße 25|25485||1c2|1cq|o
+Das Landhaus|ap||8|Kieler Straße|25485||175|1ej|mo

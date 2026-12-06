@@ -1,0 +1,13 @@
+@de_wesertal|51.4|9.4|de|Wesertal
+Ferienhaus am Reinhardswald|mh|||Neustadtstraße 17|34399||1ir|14r|o
+Gasthaus Zensing|h||||||1ua|17w|o
+Gasthaus Zur Krone|mh||||||1uo|17m|o
+Gästehaus Zeiss|mh||||||1du|1ft|o
+Haus Hieronymus|h||||||1qc|17i|o
+Herman-Nohl-Haus|ah|||Klosterhof 3|34399||1qj|17j|o
+Kronenhof|h||||||1he|1hc|o
+Landhotel "Zum Anker"|h||||||1qe|16a|o
+Pension Niemeyer|mh|||Alte Schule 3|34399||1hj|1hl|o
+Zum Lindenwirt|h||||||1a3|1hm|o
+Zur Krone|mh|||Mündener Straße 3|34399||1gm|1ic|o
+Maison d'hôtes (nom non renseigné)|mh||||||1qq|18k|mo

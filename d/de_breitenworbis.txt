@@ -1,0 +1,5 @@
+@de_breitenworbis|51.3|10.3|de|Breitenworbis
+Hotel Restaurant Yiamas|h|||Ringstraße 1|37339||s2|1cx|o
+Weiße Mühle|h||||||vj|17b|o
+Hôtel (nom non renseigné)|h|||Halle-Kasseler-Straße 8|37339||um|yx|mo
+Schlafwagon|ch||||||yv|1df|mo

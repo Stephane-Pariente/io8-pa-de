@@ -1,0 +1,44 @@
+@de_undeloh|53.0|9.7|de|Undeloh
+Bauenhof Pension Cord Overbeck|mh|||Zum Loh 5|21274||1j6|24g|o
+Ferienhof Marquardt|mh|||Zur Dorfeiche 3|21274||1iy|23y|o
+Gasthof Pension Heidelust|mh|||Weseler Dorfstraße 9|21274||1r5|1oz|o
+Hillmers Hoff|mh||||||1rf|1p3|o
+Hotel Heiderose|h|||Wilseder Straße 13|21274||1i3|252|o
+Hotel Undeloher Hof|h|||Wilseder Straße 22|21274||1hl|24s|o
+Landhaus Calluna|mh|||Heimbucher Straße 36|21274||1hz|223|o
+Landhaus Heideschmiede|mh|||Heimbucher Straße 27|21274||1hy|22v|o
+Pension Peethof|mh|||2|21274||1n9|1e5|o
+Appartement touristique (nom non renseigné)|ap|||Wilseder Straße|21274||1i0|24s|mo
+Ferienhaus Fachwerkhäuschen|ch|||Osterdiecksfeld 19|21274||1jk|260|mo
+Ferienhaus Haus Dampi|ch||||||1j6|25g|mo
+Ferienhaus Haus Waldblick|ch|||Wilseder Straße 22|21274||1hk|24n|mo
+Ferienhaus Huus ton witten Barg|ch|||Meninger Weg 36|21274||1py|1oz|mo
+Ferienhaus Perl|ch|||Osterdiecksfeld 13|21274||1jh|25i|mo
+Ferienhaus Rosenbrock|ch|||Meninger Weg 18|21274||1qf|1p8|mo
+Ferienhäuser Kröger|ch|||Meninger Weg 4|21274||1qx|1p4|mo
+Ferienwohnung "Am Eichengrund"|ap|||Am Brink 15|21274||1ik|23a|mo
+Ferienwohnung Alte Schmiede|ap|||Radenbachweg 2|21274||1j1|262|mo
+Ferienwohnung Bosselmann|ap|||Wehlener Weg 24a|21274||1q3|1mc|mo
+Ferienwohnung Burmester|ap|||Neunstücken 3a|21274||1jg|26c|mo
+Ferienwohnung Cordes|ap|||Weseler Dorfstraße 17|21274||1rm|1oi|mo
+Ferienwohnung Ferienhof Heins|ap|||Zur Dorfeiche 12|21274||1iw|255|mo
+Ferienwohnung Franz|ap|||Zur Dorfeiche 23|21274||1j4|25n|mo
+Ferienwohnung Garbers Hof|ap|||Zur Dorfeiche 4|21274||1iq|245|mo
+Ferienwohnung Haus Heckenrose|ap|||Radenbachweg 3|21274||1j0|26l|mo
+Ferienwohnung Haus Heideblick|ap|||Wilseder Straße 10|21274||1ia|24p|mo
+Ferienwohnung Haus Heidegarten|ap|||Wilseder Straße 21|21274||1hl|254|mo
+Ferienwohnung Haus Hördinghausen|ap|||Lehmkuhle 14|21274||1j9|271|mo
+Ferienwohnung Heidehof|ap|||Zur Dorfeiche 22|21274||1j4|268|mo
+Ferienwohnung Hof Hartig|ap|||Wilseder Straße 6|21274||1ij|24j|mo
+Ferienwohnung Hof Meningen|ap|||Meningen 1|21274||1m5|1rt|mo
+Ferienwohnung Hof Schröder|ap|||Zur Dorfeiche 21|21274||1j1|25e|mo
+Ferienwohnung Koch|ap|||Zur Dorfeiche 5|21274||1iv|245|mo
+Ferienwohnung Meyer|ap|||Zur Dorfeiche 41|21274||1jf|271|mo
+Ferienwohnung Retslag in Undeloh|ap|||Zur Dorfeiche 33|21274||1jc|26k|mo
+Ferienwohnung Rosenbrock|ap|||Meninger Weg 23a|21274||1q5|1pr|mo
+Ferienwohnung Wischhof|ap|||Weseler Dorfstraße 4a|21274||1r1|1pp|mo
+Ferienwohnung am Heidschnuckenweg|ap|||Zur Dorfeiche 49|21274||1ji|27b|mo
+Ferienwohnungen Haus Uhlchen|ap|||Osterdiecksfeld 4|21274||1j7|25b|mo
+Haus Petersen Ferienwohnungen|ap|||Radenbachweg 1|21274||1j2|26g|mo
+Landhaus Undeloher Hof|ch|||Wilseder Straße 17|21274||1hs|257|mo
+Loh Apartements|ap|||Zum Loh 13|21274||1jg|24c|mo

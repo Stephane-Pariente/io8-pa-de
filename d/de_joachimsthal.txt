@@ -1,0 +1,21 @@
+@de_joachimsthal|52.8|13.5|de|Joachimsthal
+Hotel Wenzelhof|h||12|Schönebecker Straße 24|16247||1cz|1u6|o
+ART HOUSE am WerbellinSee|mh|||Jägerberg 3|16247||185|1xg|o
+Bed & Breakfast bei Familie Buch|mh|||Schwarze Bahn 4|16247||19y|1vw|o
+Fahrradpension Joachimsthal|mh|||Töpferstraße 4|16247||1dr|1wc|o
+Feriendorf am Grimnitzsee|mh|||Angermünder Straße 20|16247||1b6|212|o
+Frau Bergmann|mh|||Schönebecker Straße 35|16247||1cu|1ta|o
+Jagdschloss Hubertusstock|h|||Hubertusstock 1|16247||xf|1a3|o
+Pension "Zum Kaiserbahnhof"|mh|||Bahnhof Werbellinsee 4|16247||19m|1yl|o
+Pension zur Schorfheide|mh|||Zorndorfer Straße 12|16247||1ec|1tq|o
+Ringhotel Schorfheide|h|||Hubertusstock 2|16247||wq|1a2|o
+Haus Waldgeflüster|ap||2|Zorndorfer Straße 15|16247||1ez|1qn|mo
+Bungalows|ch||||||1bi|21z|mo
+Bungalows 13-20|ch||||||1bp|21l|mo
+Bungalows 21-28|ch||||||1bv|21c|mo
+Bungis 1-4|ch||||||1b6|20x|mo
+Bungis 5-8|ch||||||1b8|20y|mo
+Bungis 9-12|ch||||||1b9|211|mo
+Chalet (nom non renseigné)|ch|||Hubertusstock|16247||xj|19z|mo
+Feriendorf Grimnitzsee|ch|||Angermünder Straße 20|16247||1bt|20m|mo
+Ferienwohnungen am Werbellinsee|ap|||Jägerberg 1|16247||181|1x0|mo

@@ -1,0 +1,5 @@
+@de_oldenswort|54.2|8.8|de|Oldenswort
+Davidshof|mh|||Davidsweg 4|25870||1fd|u4|o
+Isi-Urlaub-Eiderstedt|mh|||Davidsweg 6|25870||1ff|tj|o
+Ferienhof Hansen Norderhörn an de Warft|ap|||Osterender Chaussee 22|25870||1d7|138|mo
+Hof Olde Warft|ap|||Osterende 5|25870||1ec|15j|mo

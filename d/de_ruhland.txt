@@ -1,0 +1,5 @@
+@de_ruhland|51.3|13.7|de|Ruhland
+Hotel zum Stern|h|||Markt 7|01945||18a|1a4|o
+Schützengrill|h|||Bahnhofstraße 5|01945||17y|1as|o
+Zimmervermietung 1 A|mh|||Querstraße 1a|01945||17g|1c5|o
+Zur Mühle|h||||||ze|18r|o

@@ -1,0 +1,15 @@
+@de_dreieich|49.8|8.5|de|Dreieich
+Turm Hotel Rhein-Main|h||41|Kabelstraße 6|63303||1k9|1jo|o
+Alte Bergmühle|h|||Geißberg 25|63303||1jh|1pf|o
+Aparthotel Longhouse|h|||Rostädter Straße 26|63303||1n2|1ga|o
+Christinenhof|h|2||Fischäcker 2|63303||1lk|1oj|o
+DIWOTEL / Frankfurt Airport Dreieich|h|||Robert-Bosch-Straße 5|63303||1sp|1jk|o
+Gästehaus Lenhardt|mh||||||1l4|1vz|o
+Herrnbrod & Ständecke|h|||Hauptstraße 29|63303||1oa|1ic|o
+Hotel Henry|h|||Eisenbahnstraße 35|63303||1o4|1go|o
+Hotel Krone|h|||Wallstraße 2|||1j0|1t9|o
+Hotel Zur Dreieichstadt|h||||||1hv|1r9|o
+L´Escala|h|||Hauptstraße 57|63303||1oq|1ie|o
+Naturfreundehaus Dreieichenhain|ah|||Eschenweg 14|63303||1ih|1ls|o
+Offenthaler Hof|h|||Mainzer Straße 6|||1dq|1vy|o
+Alma Laforsch|ap|||Heckenweg 3|63303||1kb|1kv|mo

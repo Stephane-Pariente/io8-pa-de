@@ -1,0 +1,22 @@
+@de_ribnitzdamgarten|54.1|12.2|de|Ribnitz-Damgarten
+Freie Jugendherberge-Tanzhaus|ah||19|Am Wasserwerk 1|18311||11t|1rq|o
+Bed&Bike|ah||||||12v|172|o
+Boddenblick|h|||Grüne Straße 9|18311||142|1sq|o
+Landhotel Zum Honigdieb|h|||Bäderstraße 6a|18311||13e|192|o
+Pension Fabricius|h|||Strübingsberg 2|18311||137|22r|o
+Pension am Bodden|mh|||Körkwitzer Weg 21b|18311||14m|1nl|o
+Perle am Bodden|h|||Fritz-Reuter-Straße 15|18311||146|1u7|o
+Reiterhof|h||||||12w|12g|o
+Siedlerklause|mh||||||12n|1pw|o
+Sunshine Ferienpark|mh|||An der Bäderstraße 22|18311||17j|1bf|o
+Willhelmshof|h|||Lange Straße 22|18311||13l|1t9|o
+vorm Darß|mh|||Zum Forsthof 1|18311||127|xt|o
+Bed & Bike|ch||||||17g|23f|mo
+Chalet (nom non renseigné)|ch||||||12w|129|mo
+City Urlaub|ap||||||13j|1tr|mo
+FeWo Boddenperle|ap|||Büttelstraße 19|18311||147|1sd|mo
+Ferienhaus Brose|ap||||||13f|1sh|mo
+Ferienwohnung|ap|||Barther Straße 21|18311||16r|246|mo
+Hôtel (nom non renseigné)|h||||||142|1st|mo
+Ostsee-Ferienhaus Richter|ch|||Mittelweg 20|18311||13b|1un|mo
+Schloss Pütnitz|ap|||Pütnitzer Straße 16|18311||16f|21h|mo

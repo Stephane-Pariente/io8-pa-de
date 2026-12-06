@@ -1,0 +1,88 @@
+@de_freyung|48.6|7.8|de|Freyung
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Privatpension Erich Simeth|mh||5|Lusenstraße 15|94078||1ld|18ba|o
+Gasthaus-Restaurant Uhrmann|pe|||Solla 15|94078|||||1
+Gasthof Brunnhölzl|mh|||Schulgasse 4|94078||1lr|18ca|o
+Kiblbeck - Url.a.d.Bauernhof|pe|||Kreuzberg 14|94078|||||1
+Landhotel-Gasthof Brodinger|h|||Zuppingerstraße 3|94078||1l3|18a8||1
+Pension "Haus Regina"|pe|||Geyersberg 8|94078|||||1
+Pension Ingeborg|pe|||Neureut 81|94078||1hy|17y0||1
+Pension Zum Lebzelter|pe|||Kreuzberg 1|94078||1u9|18e6||1
+Pension Zum Schmidbäcker|pe|||Böhmerwaldstr. 27|94078||1mn|18df||1
+Stadtpension Brodinger|h|||Schulgasse 15|94078|||||1
+Tafernwirtschaft, Café und Naturpension Danibauer|mh|||2|94078||1lx|183t|o
+Appartement touristique (nom non renseigné)|ap|||1|94078||1k9|1839|mo
+Auf die 12 - Auf die 13|ap|||Ferienpark Hermannsau 12 und 13|94078||||m|1
+Familienfreundliche Ferienwohnung Bayerischer Wald mit Pool|ap|||Geyersberg 30 / 32|94078||||m|1
+Ferien-Appartement "Vier Jahreszeiten"|ap|||Geyersberg 29 App. L 80|94078||||m|1
+Ferienchalets Zum Lebzelter - Chalets Birkenstubn|ap|||Kreuzberg 1|94078||||m|1
+Ferienchalets Zum Lebzelter - Chalets Hofgarten|ap|||Kreuzberg 1|94078||||m|1
+Ferienhaus Endl|ap|||Solla 13|94078||||m|1
+Ferienhaus FREYNEST|ap|||Ferienpark Hermannsau 48|94078||||m|1
+Ferienhaus Hajek|ap|||Bergstr. 49|94078||||m|1
+Ferienhaus Keller|ap|||Geyersberg 8 a|94078||||m|1
+Ferienhaus Kleeblatt|ap|||Kreuzberg 106|94078||obm|1enp|m|1
+Ferienhaus Pusteblume|ap|||Kranewitweg 1|94078||xd0|14e|m|1
+Ferienhaus Sonnenblume|ap|||Kreuzberg 106|94078||||m|1
+Ferienhaus Sternschnuppe|ap|||Winterberger Straße 44|94078||||m|1
+Ferienhaus Toso|ap|||Hermannsau 17|94078||||m|1
+Ferienhaus Woidzauber|ap|||Kreuzberg 257|94078||||m|1
+Ferienhäuser 6 + 24|ap|||Ferienpark Hermannsau|94078||||m|1
+Ferienpark Geyersberg|ap|||Geyersberg 27-41|94078||1hc|189b|m|1
+Ferienpark Solla-Hermannsau|ap|||Hermannsau 66|94078||||m|1
+Ferienwohnung "Gaby"|ap|||Puchbergerweg 2|94078||||m|1
+Ferienwohnung "Traumblick Bayerischer Wald"|ap|||Geyersberg 31 App. G 168|94078||||m|1
+Ferienwohnung Bärbel|ap|||Waldvereinsweg 33|94078||||m|1
+Ferienwohnung Emerenz|ap|||Geyersberg 27-41 / Haus B|94078||||m|1
+Ferienwohnung Fernblick|ap|||Kreuzberg-Anger 64|94078||||m|1
+Ferienwohnung Fernblick Bayerischer Wald|ap|||Geyersberg 40|94078||||m|1
+Ferienwohnung Foith|ap|||Nelkenweg 4|94078||||m|1
+Ferienwohnung Francesco|ap|||Geyersberg 27|94078||||m|1
+Ferienwohnung Gashi Geyersberg|ap|||Geyersberg 38|94078||||m|1
+Ferienwohnung Geyersberg inkl. aktivCARD Bayerischer Wald|ap|||Geyersberg 33|94078||||m|1
+Ferienwohnung Gipfelblick|ap|||Geyersberg 31|94078||||m|1
+Ferienwohnung Hupka im Ferienpark Geyersberg|ap|||Geyersberg 41|94078||||m|1
+Ferienwohnung Hurmer|ap|||Adalbert-Stifter-Straße 7|94078||||m|1
+Ferienwohnung Kathi|ap|||Geyersberg 30|94078||||m|1
+Ferienwohnung Kreuzberg|ap|||Kreuzberg 7|94078||||m|1
+Ferienwohnung Neth|ap|||Perlesöd 3b|94078||||m|1
+Ferienwohnung Obstgartenträume|ap|||Ort 32|94078||||m|1
+Ferienwohnung Pauli|ap|||Neureut 71|94078||31v|bxv|m|1
+Ferienwohnung Reinhold|ap||||||21n|188t|mo
+Ferienwohnung Rita am Geyersberg|ap|||Geyersberg 39 App. 115|94078||||m|1
+Ferienwohnung Sahm|ap|||Bergstr. 18|94078||||m|1
+Ferienwohnung Schätzl|ap|||Geyersberg 39 App. M 103|94078||||m|1
+Ferienwohnung Stella|ap|||Grafenauer Straße 9|94078||t86|13i5|m|1
+Ferienwohnung Toni|ap|||Böhmerwaldstraße 35|94078||||m|1
+Ferienwohnung Weber|ap|||Kreuzberg 10|94078||||m|1
+Ferienwohnung Woidruh|ap|||Geyersberg 27 App. J 8|94078||||m|1
+Ferienwohnungen Adria im Ferienpark Geyersberg|ap|||Geyersberg 28-40|94078||||m|1
+Ferienwohnungen Bayerwaldblick im Ferienpark Geyersberg|ap|||Geyersberg 40|94078||||m|1
+Ferienwohnungen Inge Kaspar|ap|||7|94078||1ik|18ol|mo
+Ferienwohnungen Lusenblick|ap|||Kreuzberg 130|94078||||m|1
+Ferienwohnungen Traumblick im Ferienpark Geyersberg|ap|||Geyersberg 30|94078||||m|1
+Ferienwohnungen Ute am Geyersberg inkl. AktivCard Bayrischer Wald|ap|||Geyersberg 39 / 40|94078||||m|1
+Ferienwohnungen Weishäupl|ap|||Rotbach 528|94078||||m|1
+Ferienwohnungen in Neureut|ap|||Neureut 72|94078||||m|1
+Freyunger Berghaus|ap|||Bergstraße 19|94078||||m|1
+Freyunger Nurdachhaus|ap|||Solla 10|94078||||m|1
+Haus A|ap|||Geyersberg 38|94078||1h8|1898|mo
+Haus Heidi|ap|||Fichtenweg 3|94078||||m|1
+Haus J|ap|||Geyersberg 27|94078||1hi|189l|mo
+Haus K|ap|||Geyersberg 28|94078||1hh|189l|mo
+Haus M|ap|||Geyersberg 39|94078||1hc|1896|mo
+Haus N|ap|||Geyersberg 40|94078||1hd|1893|mo
+Haus Sternenblick 22|ap|||Hermannsau 22|94078||||m|1
+Hütte 19|ap|||Hermannsau 19|94078||||m|1
+Josefi-Hof Manzenberger|ap|||Kreuzberg 45|94078||||m|1
+Kleine familienfreundliche Ferienwohnung Bayerischer Wald mit Pool|ap|||Geyersberg 30 / 32|94078||||m|1
+Landhaus am Burgberg|ap|||Geyersberg 5|94078||||m|1
+Nurdachhaus am Geyersberg|ap|||Hermannsau 36|94078||||m|1
+Ranzinger Hof|ch||||||1fl|18wb|mo
+Sammerhof|ap|||Winkelbrunn 24|94078||1jy|18nh|m|1
+Sofias Alpenpanorama inkl. Aktivcard Bayerischer Wald|ap|||Geyersberg 33 App. E 108|94078||||m|1
+Sternstube – Appartement mit traumhaftem Weitblick|ap|||Geyersberg 30|94078||||m|1
+Waidla-Studio|ap|||Bahnhofstraße 14|94078||||m|1
+Wohnmobilstellplatz Freyung-Solla|cp|||Solla 2a|94078||||m|1
+Wohnmobilstellplatz auf dem Geyersberg|cp|||Geyersberg 25|94078||||m|1
+Wolfsteiner Bergchalets|ch|||Solla 9a|94078||1im|18as|mo

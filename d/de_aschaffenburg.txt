@@ -1,0 +1,36 @@
+@de_aschaffenburg|49.8|9.0|de|Aschaffenburg
+Hotel Wilder Mann|h||73|Löherstraße 51|63739||1bo|13u|o
+Zum Goldenen Ochsen|h||38|Karlstraße 16|63739||1dk|134|o
+Hotel Classico|h|3|24|Geschwister-Scholl-Platz 10|63741||19l|xo|o
+Altes Sudhaus|h|||Schweinheimer Straße 117|63743||18f|195|o
+Aschaffenburger Hof|h|||Frohsinnstraße 11|63739||1dj|14r|o
+B&B Hotel Aschaffenburg|h||||||1eg|138|o
+City-Hotel Aschaffenburg|h|||Frohsinnstraße 23|63739||1dv|148|o
+Dormero|h|||Goldbacher Straße 29|||1ds|15y|o
+Garner Hotel Post Aschaffenburg|h|||Goldbacher Straße 19-21|63739||1dm|15q|o
+Goldener Karpfen|h|||Löherstraße 20|63739||1bp|13s|o
+Gästehaus Klier|mh|||Obernauer Straße 140|63743||16i|yo|o
+Haus am Janusbrunnen|mh|||Neben der Großen Metzgergasse 7|63739||1bx|13z|o
+Hotel Dalberg|h|||Pfaffengasse 12-14|63739||1cg|14d|o
+Hotel am Stiftsberg|h|||Löherstraße 35|63739||1bw|14i|o
+Konventchen am Stiftsberg|mh|||Stiftsgasse 13|63739||1bw|142|o
+Milchhof Apartments|mh|||Auhofstraße 8|63741||1f4|17s|o
+Olive Inn|h|||Würzburger Straße 99|63743||1an|1ac|o
+Pfaffenmühle|h|||Glattbacher Straße 44a|63741||1ft|15i|o
+Primacasa|h|||Christian-Schad-Straße 2|63743||1a3|17r|o
+ibis Styles|h|||Elisenstraße 21|||1dt|152|o
+Adrian|ap|||Bahnhofstraße 52|63743||11z|12r|mo
+Auf dem Heuboden|ch|||Sodener Straße 22|63743||170|1al|mo
+Ferienwohnung Gertrud Braun|ap||||||1gt|12q|mo
+Ferienwohnung Rosenberger|ap|||Klingertweg 3|63743||155|1kp|mo
+Ferienwohnung Schlosser|ap|||Friedenstraße 16|63743||12e|125|mo
+Ferienwohnung Weigert|ap|||Aschaffenburger Straße 23|63743||14p|1l9|mo
+Ferienwohnung Weiher|ap|||Klingertweg 2|63743||154|1kk|mo
+Ferienwohnung im Maulaff|ap|||Metzgergasse 1|63739||1c4|13x|mo
+Ferienwohnung mit Comfort|ap||||||1gz|14j|mo
+Hofgarten Apartments|ap||||||1c6|17b|mo
+Konventchen Bed & Breakfast|ap||||||1by|13y|mo
+Park Apartments|ap||||||1do|12j|mo
+Post Apart|ap||||||1c6|156|mo
+Rienecker Höfe|ap|||Pfarrgasse 8|63739||1ca|13q|mo
+Strietpartment|ap||||||1g6|vl|mo

@@ -1,0 +1,4 @@
+@de_dinkelscherben|48.2|10.4|de|Dinkelscherben
+Finkls Heimat|h|||Marktstraße 2|86424||155|1gv|o
+Jugendhaus Reischenau|ah|||Burggasse 98|86424||17c|1hq|o
+Pension Zusamblick|h||||||147|1id|o

@@ -1,0 +1,4 @@
+@de_steinhofel|52.2|14.0|de|Steinhöfel
+Pilgerherberge|mh||||||1rq|1md|o
+Schloss Steinhöfel|h|||Am Schloßweg 4|||1iv|1a3|o
+Hundsrose|ap||||||1xq|19q|mo

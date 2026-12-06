@@ -1,0 +1,6 @@
+@de_wallenborn|50.0|6.5|de|Wallenborn
+Bed & Breakfast Floris|mh|||In der Holl 3|54570||179|1q0|o
+Landhaus am Brubbel|h|||Weidenbacher Straße 3a|54570||16p|1pd|o
+Pension Hermes|mh||||||179|1ox|o
+Ferienwohnung Eifelblick|ap||||||16m|1fz|mo
+Ferienwohnung Schneiders|ap||||||16l|1gb|mo

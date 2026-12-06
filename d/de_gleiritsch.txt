@@ -1,0 +1,3 @@
+@de_gleiritsch|0|0|de|Gleiritsch
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienwohnungen Ferienhaus Straub am Mühlweiher|ap|||Kroau 2|92723||||m|1

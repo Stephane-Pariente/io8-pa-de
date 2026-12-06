@@ -1,0 +1,14 @@
+@de_buchenodenwald|49.3|9.1|de|Buchen (Odenwald)
+Hotel Prinz Carl|h||30|Hochstadtstraße 1|74722||1pq|1py|o
+Ferienhof Pfeiffer|mh|||Im Hammelsbusch 4|74722||1bo|1m9|o
+Gästehaus Lena|mh||||||1t2|sg|o
+Hotel Ringpark|h|||Von-Leiningen-Straße 3|74722||1pb|1nc|o
+Hotel zur Schmiede|h|||Holunderstraße 4|74722||1nv|1eb|o
+Kettenmühle|mh||||||1rv|1mh|o
+Landgasthof Linkenmühle|mh|||Hornbacher Landstraße 21|74731||2cr|1ht|o
+Morretalhof|ah|||Morretalstraße 23|74722||25p|195|o
+QC5 Pension|mh||||||1pn|1qm|o
+Zum Schwanen|h|||Hornbacher Straße 4|74722||1ug|1ry|o
+Fuchsbau|ch||2|Eicholzheimer Straße 22|74722||1bn|1mb|mo
+Kuckucksnest|ch||2|Eicholzheimer Straße 22|74722||1bl|1mb|mo
+Bärenhöhle|ch|||Eicholzheimer Straße 22|74722||1bm|1md|mo

@@ -1,0 +1,5 @@
+@de_kronburg|47.7|10.0|de|Kronburg
+Gästehaus Schloss Kronburg|mh|||Woringer Straße 5|87758||1kb|18m|o
+Schloss Lautrach|h||||||1io|wb|o
+d'Kammer|mh|||Memminger Straße 14|87758||1ki|y4|o
+Ferienhaus Landliebe|ch||||||1hm|1fq|mo

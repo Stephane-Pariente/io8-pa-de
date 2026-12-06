@@ -1,0 +1,12 @@
+@de_gmund|47.6|11.6|de|Gmund
+Blyb|h|||Tegernseer Straße 41|83703||12z|12g|o
+Gasthaus am Gasteig|mh|||Münchner Straße 14|83703||169|12k|o
+Gasthof Hotel Eder|h|||Am Eisweiher 4|83703||1b7|y1|o
+Gasthof Weidenau|h||||||16p|ww|o
+Gut Schwärzenbach, BMW Bildungsstätte|h|||Schwärzenbach 1|83703||164|174|o
+Kapler Alm|h||||||1g6|yc|o
+Landgasthof Mehringer|h||||||1gp|1bk|o
+Tegernseer Hof|h|||Kaltenbrunner Straße 2|83703||166|xp|o
+Hôtel (nom non renseigné)|h|||Tegernseer Straße 41|83703||12z|12g|mo
+Jägerhof|ap|||1|83703||17k|18u|mo
+Stoibhof|ap||||||17l|vn|mo

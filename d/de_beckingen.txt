@@ -1,0 +1,7 @@
+@de_beckingen|49.2|6.5|de|Beckingen
+MZG Hotel|mo||24|Rehlinger Straße 17a|66701||1fp|1hx|o
+Fischerberghaus|mh||||66701||1j1|1f9|o
+Gottlieb|ah||||||1hz|1jt|o
+Landgasthaus Wilscheider Hof|ah|||Zum Wilscheider Hof 1|66701||1qu|218|o
+Gestüt Schlenderhannes|ap|||Auf dem Langenfelde 10|66701||1ou|20l|mo
+Hôtel (nom non renseigné)|h|||Zur Hellwies 11|66701||1s3|1v2|mo

@@ -1,0 +1,6 @@
+@de_schortens|53.4|7.8|de|Schortens
+Mühleneck Hotel Garni|h|3|15|Mühlenweg 2|26419||134|155|o
+Gästehaus Olympia|mh||||||yk|1u4|o
+Hotel Garni Zum Friesländer|h|||Stettiner Straße 13|26419||yr|1tq|o
+Fewo Lüpke|ap||2|An d’ Logeree 21|26419||1dk|1e3|mo
+Ferienhaus Hollekuhl|ch|||Hollekuhl 7a|26419||12q|16w|mo

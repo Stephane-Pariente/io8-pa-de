@@ -1,0 +1,10 @@
+@de_georgsmarienhutte|52.0|7.9|de|Georgsmarienhütte
+Gasthaus zum Dörenberg|h|||Osnabrücker Straße|49186||1bn|18x|o
+Hotel Herrenrest Restaurant|h|||Teutoburger-Wald-Straße 110|49124||1di|19a|o
+Hotel Rittergut Osthoff|h|||Rittergut Osthoff 3|49124||1pn|179|o
+LandGut-Dionysiushaus|mh|||Voxtruper Straße 2|49124||1ot|1tp|o
+Rose|h||||||1om|1mt|o
+Annettes Rosengarten|ch|||Haunhorstweg 15|49124||1nx|u1|mo
+Ferienwohnung "An der Waldbühne"|ap|||Schürffeld 14|49124||1ko|1lc|mo
+Maison d'hôtes (nom non renseigné)|mh|||Borgloher Straße 102|||1cu|1e9|mo
+Maison d'hôtes (nom non renseigné)|mh|||Teutoburger-Wald-Straße 53|49124||1gj|1ao|mo

@@ -1,0 +1,41 @@
+@de_ellenzpoltersdorf|50.0|7.1|de|Ellenz-Poltersdorf
+Hotel Vergissmeinnicht|h||30|Weinstraße 20|56821||tu|zg|o
+Pension Basten|mh||10|Auf Mertesborn 13|56821||wp|105|o
+Ferienweingut Peters|mh||4|Weinstraße 15|56821||tz|yz|o
+Gästehaus Portugall|mh||4|Im Bernert 8|56821||u3|zc|o
+Gästehaus Boos|mh||2|Hauptstraße 75|56821||x0|106|o
+Gästehaus Fuhrmann|mh||2|Auf der Burg 9|56821||vo|111|o
+Alte Weinschänke|mh|||Kurfürstenstraße 35|56821||u2|y3|o
+Alte Weinstuben - Steinfelder Hof|mh|||Hauptstraße 21|56821||w1|111|o
+Ellenzer Goldbäumchen|h|||Moselweinstraße 17|56821||wc|111|o
+Ferienweingut Hermes|mh|4||Gartenstraße 14|56821||wc|10j|o
+Ferienweingut Kirsch|mh|||Gartenstraße 13|56821||w6|10m|o
+Ferienweingut Klaus Thiesen|mh|||Auf Mertesborn 22|56821||wx|zz|o
+Ferienweingut Könen-Klaus|mh|||Goldbäumchenstraße 5a|56821||ub|yc|o
+Ferienweingut Peter Dieterichs|mh|||Goldbäumchenstraße 11|56821||u9|yh|o
+Ferienweingut Schinnen-Boos|mh|||Brunnenstraße 1|56821||wm|10p|o
+Ferienweingut Schneider|mh|||Am Stausee 2|56821||x3|zv|o
+Gasthaus Könen|mh|||Moselweinstraße 8|56821||vx|11j|o
+Gästehaus - Weingut Elfriede Fuhrmann|mh|||Hauptstraße 17|56821||vx|110|o
+Gästehaus Cilli Freimuth|mh|||Weingartenstraße 12|56821||vc|112|o
+Gästehaus Preuß|mh|||Auf Mertesborn 9|56821||wm|104|o
+Gästehaus Sachs|mh|||Schulstraße 22|56821||ve|10l|o
+Haus Hermes|mh|||St. Sebastianusstraße 9|56821||wd|10o|o
+Haus Lenartz|mh|||Goldbäumchenstraße 10|56821||u7|yi|o
+Hotel Dehren|h|3||Kurfürstenstraße 30|56821||u0|y4|o
+Hotel Weinhaus Fuhrmann|h|3||Moselweinstraße 21|56821||wj|10t|o
+Mosel Village Resort|h||||||vg|11t|o
+Pension Schausten - Feldhausen|mh|||Kurfürstenstraße 15|56821||u3|xj|o
+Villa Hausmann|mh|||Neustraße 4/7|56821||vw|11f|o
+Weingut Alfons Lenz|mh|||Weinstraße 25|56821||tx|zb|o
+Weingut Reinhold Burg|mh|||Kurfürstenstraße 26|56821||u0|xw|o
+Weingut Willi Fett & Gästehaus Anne|mh|||Goldbäumchenstraße 26|56821||u6|z9|o
+Weingut und Gästehaus Clemens|mh|||Weinstraße 8|56821||tv|z1|o
+Weingut Fuhrmann & Sohn|ap||6|Gartenstraße 7-9|56821||w2|10q|mo
+Domus Vini|ap|4||Moselweinstraße 19|56821||wg|10y|mo
+Ferienwohnung Mosel Schmitt|ap||||||tt|yc|mo
+Ferienwohnungen Weingut Fuhrmann-Burg|ap|||Hauptstraße 20|56821||w2|114|mo
+Metzgerei Walter Schmitt|ap|||Kirchstraße 1|56821||ts|yb|mo
+Weingut Pies|ap|||Goldbäumchenstraße 31|56821||u8|z7|mo
+Weingut im Moselkrampen|ap|||Am Stausee 3|56821||x1|zy|mo
+Zur Alten Weinkelter|ap||||56821||we|10p|mo

@@ -1,0 +1,33 @@
+@de_volkach|49.7|10.0|de|Volkach
+Domizil Escherndorf|mh||8|Bocksbeutelstraße 47|97332||18d|1bp|o
+Weingut B. u. B. Meusert|mh||4|Am Sportplatz 18|97332||1c3|1ar|o
+Das Hochrein|h||||||1af|1qq|o
+Eichelmann|mh||||||1gr|1rh|o
+Elgersheimer Hof|mh|||Elgersheimer Hof 1|97332||1bp|1cu|o
+Gasthof "Zum Storchen"|h|||Hauptstraße 54|97332||1aj|1qn|o
+Goldener Löwe|h||||||1gs|1qs|o
+H27|h||||||1a9|1qt|o
+Hotel Belle Vue|h|||Hauptstraße 29|97332||1aa|1qs|o
+Hotel Neuhauser|h|||Hauptstraße 19|97332||1a6|1qu|o
+Hotel Vier Jahreszeiten|h|4||Hauptstraße 31|97332||1ad|1qr|o
+Hotel am Torturm|h|||Hauptstraße 41|97332||1ah|1ql|o
+Pension Rebstock|mh|||Weinstraße 9|97332||1ae|1r2|o
+Sonnenhotel Weingut Römmert|h|4||Erlachhof 1a|97332||191|1vp|o
+Tuchhaus - Hotel und Geniesserei|h|||Marktplatz 5|97332||1a3|1qt|o
+Turmdieb|h||||97332||19q|1r1|o
+Vogelsburg|h||||||1ah|1ez|o
+Weingasthof Hotel Rose|h|||Oberer Markt 7|97332||19j|1r4|o
+Weingut Braun|mh||||||1d5|1al|o
+Weingut und Gästezimmer Voll|mh|||Pfarrgasse 9|97332||195|1cr|o
+Weinhotel Rose|h|||Dimbacher Straße 1|97332||19h|1r8|o
+Zur Mainfähre|mh||||||1ct|19m|o
+Zur Mainschleife|mh||||||1ci|1ae|o
+Zur Schwane|h|||Hauptstraße 12|97332||19v|1r2|o
+Alte Schloßgärtnerei|ap||||||1gv|1ps|mo
+Chalet (nom non renseigné)|ch|||Maingasse 13|97332||1dc|19v|mo
+Ferienwohnung Hallburg|ap|||Erlachweg 41|97332||18p|1v5|mo
+Ferienwohnung Reblaus|ap|||Friedenstraße 1c|97332||19a|1s4|mo
+Ferienwohnung Stefanie|ap|||Am Sambühl 3|||1ay|1px|mo
+Hôtel (nom non renseigné)|h|4||Hauptstraße 31|97332||1ad|1qn|mo
+Villa Weber|ap|||Gartenstraße 4|97332||19x|1rw|mo
+Weingut Franz Kirch|ap||||||1d3|1bh|mo

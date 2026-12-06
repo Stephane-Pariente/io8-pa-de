@@ -1,0 +1,22 @@
+@de_markkleeberg|51.1|12.2|de|Markkleeberg
+Jugendherberge Markkleeberg|ah||58|Wildwasserkehre 2|||180|1rk|o
+Restaurant City|h||3||||1eb|1ce|o
+Atlanta Hotel International Leipzig|h|4||Südring 21|04416||1eg|1rb|o
+Landpension Pleißenaue|mh|||Krobitzschstraße 6|04416||1ck|1ig|o
+Markkleeberger Hof|h|||Städtelner Straße 122-124|04416||1a8|1c6|o
+Pension Küfner|h||||04416||1ah|1db|o
+Pension Völkerschlacht 1813|h|3||Markkleeberger Straße 60-62|04416||1d1|1s6|o
+da Marcello|h||||||1dc|182|o
+Appartement touristique (nom non renseigné)|ap||2||||1bk|1jg|mo
+Alte Dorfschule|ch||||||17j|1w7|mo
+Altes Kantorat|ap|||Lauersche Straße 12|04416||1dx|17g|mo
+Brot & Kees|ap|||Kees'scher Park 1|04416||1dy|17d|mo
+Chalet (nom non renseigné)|ch|||Zöbigkerstraße 44|04416||193|1ae|mo
+Ferienhaus Kaiserhof|ap|||Bauernhofstraße 21|04416||1ce|1sg|mo
+Ferienwohnung Cospuden|ap|||Querstraße 9|04416||1av|17d|mo
+Ferienwohnung Kellerberg|ap|||Gorkistraße 7|04416||1cd|1ka|mo
+Ferienwohnung Wiesner|ap|||Gorkistraße 11|04416||1ca|1ka|mo
+Ferienwohnung am Bootshaus Zöbigker|ap|||Koburger Straße 210|04416||1a6|165|mo
+Ferienwohnungen am Pier 1 Cospudener See|ap||||||19r|14c|mo
+Maison d'hôtes (nom non renseigné)|mh||||||19n|142|mo
+Seepark Auenhain (Feriendorf)|ch|||Am Feriendorf 2|04416||18w|1r8|mo

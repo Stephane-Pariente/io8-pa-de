@@ -1,0 +1,16 @@
+@de_leonberg|47.6|8.6|de|Leonberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Brigittes Fremdenzimmer|mh|||Glemseckstraße 40|71229||95x|36w|o
+Café Deuble|mh||||||99i|33e|o
+Gasthof Finkenstich|pe|||Themenreuth 7|95666|||||1
+Glemseck|h|||1|71229||90c|3ej|o
+Gästehaus Sonne|h|||Rilkestraße 2|71229||9am|38q|o
+Hotel Hirsch|h|||Hindenburgstraße 1|71229||96g|357|o
+Ochsen|h||||||99o|36y|o
+PLAZA INN Leonberg|h|||Römerstraße 102|71229||985|370|o
+Sonne|h|||Stuttgarter Straße 3|71229||9a2|37t|o
+Weinstube Alt Eltingen|h|||Carl-Schmincke-Straße 32|71229||96b|356|o
+Wohnheim (W)|ah|||Fockentalweg 14|||9ao|34n|o
+Ferienwohnung Burger|ap|||Themenreuth 22|95666||12f|1dm|m|1
+Ferienwohnung Ernstberger|ap|||Hofteich 18|95666||||m|1
+Ferienwohnungen Eckert|ap|||Zirkenreuth 18|95666||||m|1

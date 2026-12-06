@@ -1,0 +1,9 @@
+@de_simmershofen|49.3|10.0|de|Simmershofen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Camping Paradies Franken|cp|||Walkershofen 40|97215||1pm|yb|m|1
+Ferienbauernhof Storchen-Häusle|x|||Hohlach 35|97215||||m|1
+Ferienwohnungen Storchenhäusle|ap|||35|97215||1lu|151|mo
+Ferienwohnungen auf dem KrämersBug|x|||Equarhofen 48|97215||||m|1
+Hellbachhof|x|||Equarhofen 29|97215||1hr|vs|m|1
+Kraemer Ökologischer Wein- & Landbau|ch|||Lange Dorfstraße 24|97215||1q1|sz|mo
+KrämersBug|ap|||48|97215||1i5|v7|mo

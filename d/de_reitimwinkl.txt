@@ -1,0 +1,279 @@
+@de_reitimwinkl|47.5|12.3|de|Reit im Winkl
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Berghotel Birkenhof|h||||||1d2|16x|o
+Berghotel Birkenhof GmbH|h|||Birnbacherstrasse 29|83242|||||1
+Bichlhof|h|3||Alte Grenzstraße 1-3|83242||1cd|18q|o
+Chalet Viol|mh|||Schwimmbadstraße 28|83242||1d9|1d5|o
+DEVA Hotel Kaiserblick|h|||Chiemseestraße 25|83242||1cx|1fa|o
+DEVA Villa Mittermaier|h|||Chiemseestraße 2a|83242||1cp|1er|o
+Demelhof|mh|||Blindauer Straße 43|83242||19b|1bq|o
+Eichhof|mh|||Dorfstraße 37|83242||1cu|1cy|o
+Eschenhof|mh|||Eschenweg 1|83242||1c6|18d|o
+Gut Steinbach|h|4||Steinbachweg 10|83242||1af|1ee|o
+Gästehaus Alpenrose|mh|||Walmbergstraße 11|83242||1dk|1db|o
+Gästehaus Altenburger Hof|mh|||Frühlingstraße 3|83242||1cs|1c4|o
+Gästehaus Am Hauchen|h|||Am Hauchen 5-7|83242||1d9|1cs|o
+Gästehaus Am Kurparkweg|mh|||Dorfstraße 1|83242||1dc|1bi|o
+Gästehaus Angerer|mh|||Birnbacher Straße 1|83242||1d9|1aq|o
+Gästehaus Annemarie|mh|||Brunnenstraße 14|83242||1cz|1bf|o
+Gästehaus Breitenlohner|mh|||Walmbergstraße 2|83242||1de|1d1|o
+Gästehaus Flora|mh|3||Dorfstraße 23|83242||1cz|1c6|o
+Gästehaus Hellwig|h|||Chiemseestraße 9|83242||1cw|1er|o
+Gästehaus Höflinger|mh|||Schwimmbadstraße 19|83242||1dd|1d3|o
+Gästehaus Kaiserwinkl|mh|||Birnbacher Straße 37|83242||1dq|150|o
+Gästehaus Karoline|mh|||Dosbachweg 2|83242||1do|1df|o
+Gästehaus Knapphof|mh|||Blindauer Straße 27|83242||199|1cr|o
+Gästehaus Lechner|mh|||Waldbahnstraße 6 b|83242||1bc|1ed|o
+Gästehaus Münchner Kindl|mh||||||1cy|1a3|o
+Gästehaus Pretzner|mh||||||1da|1be|o
+Gästehaus Schwarzlofer|mh|||Waldbahnstraße 6 c|83242||1bc|1ea|o
+Gästehaus Sonnenbichl|mh|||Rosenweg 5|83242||1d0|1ec|o
+Gästehaus Sonnenhang|mh|||Birkenweg 2|83242||1cm|197|o
+Gästehaus Sonnenzeit|mh|||Birnbacher Straße 10|83242||1dm|1aj|o
+Gästehaus Tanneck|mh|||Lärchenweg 3|83242||1cr|192|o
+Gästehaus Widhölzl|mh|||Oberbichler Straße 4|83242||1ch|14e|o
+Gästehaus Wiesegg|mh|||Frühlingstraße 12|83242||1ck|1cd|o
+Gästehaus zum Wurm|mh||||||1d5|1bm|o
+Haus Bartlweber|mh|||Loferaustraße 46|83242||1ba|1aq|o
+Haus Bergheim|mh|||Hausbergstraße 14|83242||1dy|1bm|o
+Haus Christl|mh|||Dosbachweg 5|83242||1do|1d9|o
+Haus Elfriede|mh|||Walmbergstraße 16|83242||1dq|1e0|o
+Haus Flechsig|mh|||Kaiserweg 5|83242||1cs|1b6|o
+Haus Florian|mh|||Ötzweg 9|83242||197|1dk|o
+Haus Leiter|mh|||Haselnußweg 4|83242||1d2|1fm|o
+Haus Mühlberger|mh|||Loferaustraße 38|83242||1be|1b0|o
+Haus Obinger|mh|||Unterbichler Straße 7|83242||1by|16m|o
+Haus Olympia|mh|||Lärchenweg 25|83242||1ck|184|o
+Haus Rübezahl|mh|||Ahornstraße 9|83242||1ct|19b|o
+Haus Schneidereck|mh|||Hausbergstraße 16|83242||1dz|1bh|o
+Haus Wildbach|mh|||Seegatterl 1|83242||17s|1u8|o
+Haus Zauner|mh|||Berberitzenweg 1|83242||1cz|1fn|o
+Hotel Almrausch|h|||Dorfstraße 15|83242||1d5|1br|o
+Hotel Edelweiß|h|3||Am Grünbühel 1|83242||1dq|1b8|o
+Hotel Löwen|h|||Tiroler Straße 1|83242||1d5|1ay|o
+Hotel Sonnleiten|h|||Holunderweg 1|83242||1d1|1f9|o
+Hotel Unterwirt|h|4||Kirchplatz 2|83242||1dg|1bh||1
+Höflinger Gusti|mh|||Chiemseestraße 33|83242||1cv|1g0|o
+Jugendberghaus Walmkogel|ah|||Jederer 2|83242||1ee|1go|o
+Jugendbildungshaus Wiedhölzlkaser|ah|||6|83242||1c9|1xi|o
+Knapphof Reit im Winkl|pe|4||Blindauer Str. 27|83242|||||1
+Landhaus Lengg|mh||||||1dc|1bq|o
+Landhaus Lenzenhof|mh|||Kirchplatz 8|83242||1dm|1bb|o
+Menkenhof|mh|||Klausenbergweg 6|83242||191|1cu|o
+Münchner Hof|mh|||Frühlingstraße 7|83242||1cp|1cd|o
+Oberschmied|h|3||Hausbergstraße 1|83242||1dq|1bc|o
+Pension Louise|mh|||Tiroler Straße 42|83242||1c8|18i|o
+Schusterbauer|mh|||Chiemseestraße 31|83242||1cy|1fx|o
+Sonneck|h|||Blindauer Straße 5|83242||1af|1d4|o
+SonnenAlm|h|3||Klammweg 2|83242||17h|26d|o
+Sonnhof Reit im Winkl|h|||Kaiserweg 1a|83242||1cn|1bb|o
+Sotter-Hof|mh|||Chiemseestraße 6|83242||1cq|1f7|o
+Theresenhof|h|3||Hausbachweg 3|83242||1df|1au|o
+Wastl-Häusl|mh|||Rosenweg 3|83242||1cx|1ea|o
+Weißes Rössl|mh|4||Dorfstraße 19|83242||1d1|1c1|o
+Zum Klasenbauer|mh|||Blindauer Straße 39|83242||19g|1bw|o
+Zum Postilion|h|3||Dorfstraße 32-34|83242||1ct|1cc|o
+beim Nuihausa|mh|||Dorfstraße 9|83242||1da|1bi|o
+Gästehaus Bergwinkl Ferienwohnungen|ap||9|Kaiserweg 4a|83242||1cu|1bb|mo
+Ferienwohnung Kaiserfeld|ap||2|Tiroler Straße 46 a|83242||1c4|187|mo
+Almhäuschen (Sonnenalm)|ap|||Dürrnbachhornweg 4|83242||17v|26c|mo
+Almrose|ap|||Ahornstraße 1|83242||1cx|19y|mo
+Alpchalet|ap|||Frühlingstraße 4|83242||1cr|1by|mo
+Alpenchalet Reit im Winkl|ap|||Rosenweg 4|83242||1cw|1ee|mo
+Alpenchalet Sol Alpium|ap|||Alte Grenzstraße 4|83242||1ch|18s|mo
+Alpenchalets - Reit im Winkl|ap|||Ahornstraße 12|83242||1cy|19n|mo
+Alpine Mietservice - Landhaus Fichtenweg|ap|||Fichtenweg 3|83242||1d3|19i|mo
+Altes Forsthaus|ap|||Weitseestraße 33|83242||1bt|1d8|mo
+Am Hausberg|ap|||Sommerpointweg 2|83242||1dj|1a6|mo
+Appartement Alpenhip|ap|||Am Waldbahnhof 2 c|83242||1bc|1f1|mo
+Appartements Zirbelstube|ap||||||1d7|1d0|mo
+Backhäusl Ferienappartments|ap|||Dorfstraße 59|83242||1ct|1e3|mo
+Beim Draxl|ap|||Blindauer Straße 44|83242||19h|1bq|mo
+Beim Fegg|ap|||Weitseestraße 27a|83242||1c8|1bt|mo
+Beim Foidlmoar|ap|||Rathausplatz 8|83242||1db|1b2|mo
+Beim Gstatter|ap|||Hagebuttenweg 3|83242||1cp|1fh|mo
+Beim Hanslbauer|ap|||Birnbacher Straße 26|||1do|15k|mo
+Beim Rottmeister|ap|||Weitseestraße 20|83242||1cn|1bl|mo
+Beim Schutzbichler|ap|||Schmiedweg 4|83242||1bp|1c5|mo
+Beim Wimmerbauer|ap|||Wimmerkreuzweg 4|83242||1cq|1bt|mo
+Berghof|ap|||Hausbergstraße 7a|83242||1dx|1bc|mo
+Bergidyll|ap|||Eschenweg 2|83242||1c8|18f|mo
+Chalet Bavaria|ap|||Unterbichler Straße 1|83242||1bw|17r|mo
+Chalet Chiemgau|ch|||Birkenweg 1|83242||1ck|193|mo
+Chalet Dr. Datz|ap|||Weitseestraße 29|83242||1c6|1bw|mo
+Chalet Mirabell|ap|||Weinleiten 10 a|83242||1da|198|mo
+Chalet am Walmberg|ch|||Walmbergstraße 4|83242||1dh|1d6|mo
+Chalet unter weissblauem Himmel|ch|||Ahornstraße 26|83242||1d1|18z|mo
+Diesl|ap|||Weitseestraße 9|83242||1cy|1bo|mo
+Dreimädelhaus|ap|||Ahornstraße 22|83242||1cy|190|mo
+Evi's Wohnung|ap|||Tiroler Straße 54a|83242||1bv|17q|mo
+Feichtenhof|ap|||Blindauer Straße 37|83242||19h|1c1|mo
+Ferienhaus Heimfriede|ap|||Schwimmbadstraße 3|83242||1d6|1bx|mo
+Ferienhaus Kaiserwinkl|ap|||Walmbergstraße 23|83242||1dn|1dr|mo
+Ferienhaus Landenhammer|ap|||Walmbergstraße 15|83242||1dm|1di|mo
+Ferienhaus UIla|ch|||Weitseestraße 44|83242||1bv|1cs|mo
+Ferienhaus Wolfenstetter|ap|||Hagebuttenweg 4|83242||1co|1fd|mo
+Ferienhaus Zur Sonne|ap|5||Frühlingstraße 9|83242||1cn|1cg|mo
+Ferienwohnung ,,Ferienglück''|ap|||Ahornstraße 2|83242||1cz|1a0|mo
+Ferienwohnung Artesana|ap|||Weinleiten 7|83242||1d7|192|mo
+Ferienwohnung Bergamo|ap|||Blindauer Straße 12|83242||19f|1cv|mo
+Ferienwohnung Birkenhof|ap|||Birnbacher Straße 29|83242||1d0|16u|mo
+Ferienwohnung Brack|ap|||Unterbergstraße 2|83242||1cj|1bj|mo
+Ferienwohnung Breitschaft-Mühlberger|ap|||Brunnenstraße 4|83242||1d2|1b6|mo
+Ferienwohnung Emma|ap|||Am Dürrach 2|83242||18y|1d8|mo
+Ferienwohnung Erika|ap|||Gschwendtweg 4|83242||19i|1db|mo
+Ferienwohnung Ferdinand von Wrede|ap|||Alte Grenzstraße 27|83242||1cl|18y|mo
+Ferienwohnung Ina|ap|||Alte Grenzstraße 25|83242||1ck|18u|mo
+Ferienwohnung Kronshage|ap|||Waldbahnstraße 8a|83242||1bc|1et|mo
+Ferienwohnung Mann Egbert|ap|||Birkenweg 3|83242||1cn|192|mo
+Ferienwohnung Marietta|ap|||Tannenweg 2 a|83242||1d5|19v|mo
+Ferienwohnung Panoramablick|ap|||Walmbergstraße 33|83242||1ds|1dl|mo
+Ferienwohnung Schmankerl|ap|||Entfeldner Straße 13|83242||1cd|1ge|mo
+Ferienwohnung Schober|ap|||Sonnenweg 1|83242||1dh|1ad|mo
+Ferienwohnung Verbert|ap|||Blindauer Straße 11 b|83242||19q|1d9|mo
+Ferienwohnung Vierbach|ap|||Birkenweg 4|83242||1co|195|mo
+Ferienwohnung van Hees|ap|||Steinbachweg 8|83242||1aw|1dw|mo
+Ferienwohnungen Beim Hausbacher|ap|||Ahornstraße 4|83242||1d3|19z|mo
+Ferienwohnungen Haus Christl|x|||Dosbachweg 5|83242||||m|1
+Ferienwohung Diener|ap|||Tiroler Straße 26|83242||1cv|19q|mo
+Fewo Zahmer Kaiser|ap|||Weitseestraße 25|83242||1ca|1bq|mo
+Frühlingshof|ap|||Frühlingstraße 1|83242||1cu|1c1|mo
+Gut Steinbach Chalets|ch||||||1a5|1e6|mo
+Gästehaus Benzmühle|ap||||||1am|1c3|mo
+Gästehaus Bergstüberl|ap|||Schwimmbadstraße 21|83242||1db|1db|mo
+Gästehaus Edi Lengg|ap|||Schwimmbadstraße 8|83242||1d7|1c6|mo
+Gästehaus Else|ap|||Chiemseestraße 17|83242||1cw|1f4|mo
+Gästehaus Hanna|ap|||Weitseestraße 21|83242||1ci|1bo|mo
+Gästehaus Hanna Teifel|ap|||Gartenstraße 9|83242||1cz|1b8|mo
+Gästehaus Hausenbauer|ap|||Illmauer Weg 2|83242||1bj|15n|mo
+Gästehaus Heidi Hipper|ap|||Ahornstraße 14 a|83242||1d0|19h|mo
+Gästehaus Klara|ap|||Seerosenweg 7|83242||1du|1ar|mo
+Gästehaus Liebl|ap|||Blindauer Straße 23|83242||199|1d2|mo
+Gästehaus Petersen|ap|||Walmbergstraße 3|83242||1dg|1d0|mo
+Gästehaus Sankt Florian|ap|||Chiemseestraße 1|83242||1ct|1eg|mo
+Gästehaus Schlagbauer|ap|||Weitseestraße 19|83242||1ck|1bp|mo
+Gästehaus Schönfeld|ap|||Klausenbergweg 10|83242||18t|1cs|mo
+Gästehaus Speicher|ap|||Sonnenweg 3|83242||1df|1a7|mo
+Gästehaus am Maibaum|ap|||Dorfstraße 36|83242||1ct|1ci|mo
+Haus Achental|ap|||Dorfstraße 35|83242||1cu|1cv|mo
+Haus Alpenblick|ap|||Sommerpointweg 1|83242||1dk|1a9|mo
+Haus Alpenland|ap|||Frühlingstraße 5|83242||1cq|1c9|mo
+Haus Anna Maria|ap|||Alte Grenzstraße 12|83242||1ce|18g|mo
+Haus Bavaria|ap|||Hausbergstraße 5|83242||1dt|1be|mo
+Haus Bella Vista|ap|||Unterbichler Straße 14a|83242||1cd|16o|mo
+Haus Bergblick|ap|||Gartenstraße 5|83242||1cv|1bd|mo
+Haus Bergkristall|ap|||Unterbergstraße 6|83242||1cl|1bf|mo
+Haus Brunhilde|ap|||Alte Grenzstraße 14|83242||1ce|18d|mo
+Haus Böckl|ap||||||1bn|1di|mo
+Haus Charly|ap|||Hausbergstraße 18|83242||1dz|1bd|mo
+Haus Christina|ap|||Sommerpointweg 3|83242||1di|1a4|mo
+Haus Davis|ap|||Am Dürrach 10|83242||18r|1d0|mo
+Haus Dippold|ap|||Seerosenweg 1|83242||1dp|1aj|mo
+Haus Döllerer|ap|||Loferaustraße 2a|83242||1bw|1bv|mo
+Haus Egger|ap|||Blindauer Straße 29|83242||19d|1cs|mo
+Haus Eva-Maria|ap|||Kaiserweg 8|83242||1cz|1b4|mo
+Haus Evelin|ap|||Tannenweg 3|83242||1d7|19n|mo
+Haus Feichtner|ap|||Kirchplatz 6|83242||1de|1b2|mo
+Haus Fellhorn|ap|||Klausenbergweg 9|83242||18s|1cw|mo
+Haus Gneuß|ap|||Birnbacher Straße 36|83242||1ds|15c|mo
+Haus Hagen|ap|||Gschwendtweg 19|83242||198|1db|mo
+Haus Hager|ap|||Schwimmbadstraße 14|83242||1db|1cf|mo
+Haus Hannelore|ap|||Fliederweg 3|83242||1cy|1ev|mo
+Haus Harasser|ap||||||1ae|1cx|mo
+Haus Heini Mühlberger|ap|||Chiemseestraße 49|83242||1d5|1hg|mo
+Haus Heistracher Reinhard|ap|||Klausenbergweg 13|83242||18n|1cu|mo
+Haus Huber|ap|||Gartenstraße 2|83242||1cr|1bk|mo
+Haus Hubertus|ap|3||Am Grünbühel 2|83242||1ds|1b9|mo
+Haus Höger|ap||||||1bm|1gh|mo
+Haus Illmau|ap|||Illmauer Weg 5|83242||1bj|15z|mo
+Haus Julia|ap|||Dorfstraße 30|83242||1cu|1c6|mo
+Haus Kaindl|ap|3||Schwimmbadstraße 2-4|83242||1d5|1c0|mo
+Haus Katharina|ap|||Weitseestraße 34|83242||1c4|1bp|mo
+Haus Kersting|ap|||Heideweg 1|83242||1di|19z|mo
+Haus Kirchplatz|ap|||Hausbachweg 2a|83242||1dk|1aw|mo
+Haus Klauser|ap|||Birnbacher Straße 36 b|83242||1dt|159|mo
+Haus Krautloider|ap|||Krautloider 1|83242||1az|19j|mo
+Haus Lofertal|ap|||Schmiedweg 8|83242||1bq|1cc|mo
+Haus Lux|ap|||Sonnenweg 5|83242||1dg|1a1|mo
+Haus Neumaier|ap|||Schwimmbadstraße 26|83242||1da|1d2|mo
+Haus Nothegger|ap|||Dorfstraße 29|83242||1cx|1cp|mo
+Haus Panorama|ap|||Primelweg 8|83242||1cy|1dl|mo
+Haus Plafinger|ap|||Gschwendtweg 23|83242||193|1d9|mo
+Haus Pröchel|ap|||Unterbichler Straße 2a|83242||1bz|17v|mo
+Haus Pürner|ap|||Kirchplatz 9|83242||1dl|1bg|mo
+Haus Ranker|ap|||Tiroler Straße 4|83242||1d6|1at|mo
+Haus Regner|ap|||Dorfstraße 45|83242||1cr|1di|mo
+Haus Reifträger|ap|||Birnbacher Straße 13|83242||1di|1ai|mo
+Haus Reiterbauer|ap|||Dorfstraße 51|83242||1cs|1dp|mo
+Haus Renate by DEVA|ap|||Fliederweg 1|83242||1cv|1ev|mo
+Haus Rita|ap|||Ahornstraße 5|83242||1cv|19h|mo
+Haus Roseneck|ap|||Loferaustraße 40|83242||1bd|1aw|mo
+Haus Seerose|ap|||Seerosenweg 12|83242||1dv|1aw|mo
+Haus Sichert|ap|||Am Dürrach 9|83242||18q|1d7|mo
+Haus Simonbauer|ap|||Unterbichler Straße 22|83242||1c7|16d|mo
+Haus Sonja|ap|||Tiroler Straße 48|83242||1c6|184|mo
+Haus Sonneck|ap|||Walmbergstraße 29|83242||1dq|1dq|mo
+Haus Sonnenrose|ap|||Ahornstraße 11|83242||1cv|199|mo
+Haus Sonnenschein|ap|3||Primelweg 6|83242||1d1|1dl|mo
+Haus Sonnwies|ap|||Unterbergstraße 5|83242||1ch|1bd|mo
+Haus St. Markus|ap|||Fichtenweg 2|83242||1d5|19i|mo
+Haus St.Michael|ap|||Am Grünbühel 4|83242||1dt|1bc|mo
+Haus Unterberg|ap|||Unterbergstraße 3|83242||1ch|1bg|mo
+Haus Vogelnest|ap|||Ahornstraße 36|83242||1d4|18x|mo
+Haus Walter Vogel|ap|||Weitseestraße 43|83242||1bo|1dp|mo
+Haus Wiesenblick|ap|||Rosenweg 2|83242||1ct|1ee|mo
+Haus Wildbachblick|ap|||Steinbachweg 5|83242||1b0|1df|mo
+Haus Wilder Kaiser|ap|||Birnbacher Straße 40|83242||1du|154|mo
+Haus Willfert|ap|||Unterbergstraße 17|83242||1cr|1ax|mo
+Haus am Aifang|ap|||Klausenbergweg 18|83242||18k|1cn|mo
+Haus am Dürrach|ap|||Am Dürrach 13|83242||18n|1d2|mo
+Haus am Gletscherfeld|ap|||Weitseestraße 31|83242||1c0|1d0|mo
+Haus am Schmiedweg|ap|||Schmiedweg 6|83242||1bq|1c8|mo
+Haus am Wiesbach|ap|||Fichtenweg 1|83242||1d0|19o|mo
+Haus am Wiesengrund|ap|||Entfeldner Straße 9|83242||1cl|1gc|mo
+Haus im Kurpark|ap|||Schwimmbadstraße 5|83242||1d8|1bu|mo
+Haus in der Loferau|ap|||Loferaustraße 5|83242||1bo|1bu|mo
+Herz im Winkl|ap|||Tiroler Straße 3|83242||1d1|1aw|mo
+Häusle Thimlefi|ch|||Lärchenweg 20 a|83242||1co|181|mo
+Höflinger Michael|ap|||Chiemseestraße 26|83242||1cs|1g2|mo
+Kaiser|ap|||Kaiserweg 11|83242||1ct|1b0|mo
+Kaiser Residenz|ap||||||1cu|1bm|mo
+Kaisereck|ap|||Weitseestraße 18|83242||1cp|1bm|mo
+Kaiserhof|ap|||Waldbahnstraße 10|83242||1bg|1el|mo
+Katerbaum|ap|||Entfeldner Straße 3|83242||1cs|1ga|mo
+Kur-Cafe Ferienwohnungen|ap|||Brunnenstraße 2a|83242||1d3|1b4|mo
+Landhaus Alpenschatz|ap|||Loferaustraße 42|83242||1bb|1aw|mo
+Landhaus Andrea|ap|||Tiroler Straße 6a|83242||1d8|1ai|mo
+Landhaus Bauhofer|ap|||Birnbacher Straße 23|83242||1dg|18q|mo
+Landhaus Bellecote|ap|||Alte Grenzstraße 5|83242||1cc|18m|mo
+Landhaus Buchenhain|ap|||Ahornstraße 25|83242||1cz|18t|mo
+Landhaus Franziskus|ap|||Sonnenweg 4|83242||1de|1a3|mo
+Landhaus Gstatter|ap|||Dorfstraße 22|83242||1cy|1bv|mo
+Landhaus Hefele|ap|||Weinleiten 8 a|83242||1d7|198|mo
+Landhaus Heuchen|ap|||Heuchen 1|83242||17v|1by|mo
+Landhaus Knauer|ap|||Dosbachweg 9|83242||1dt|1de|mo
+Landhaus Kunz|ap|||Holunderweg 4|83242||1d4|1f9|mo
+Landhaus Mooshäusl|ap|||Oberbichler Straße 3|83242||1ck|15k|mo
+Landhaus Pretzner|ap|||Unterbergstraße 15|83242||1cp|1b0|mo
+Landhaus Pröchel|ap|||Eschenweg 3|83242||1c8|18a|mo
+Landhaus Sonnenblick|ap|||Dorfstraße 49|83242||1cv|1dl|mo
+Landhaus am Golfplatz|ap|||Unterbichler Straße 8|83242||1c1|17k|mo
+Landhaus am Letten|ap|||Hausbergstraße 9|83242||1e1|1bb|mo
+Liebertingerhof|ap|||Lieberting 1|83242||1b2|1gi|mo
+Masererhof|ap|||Auf der Maser 1|83242||1h3|1iz|mo
+Residenz Cristallo|ap|||Weitseestraße 32|83242||1c7|1bn|mo
+Residenz Sonnwinkl|ap|||Kaiserweg 12|83242||1cy|1az|mo
+Rohr|ap|||Ötzweg 4|83242||19a|1dg|mo
+Schmaus|ap|||Blindauer Straße 42|83242||198|1bo|mo
+Schmuck Marianne|ap|||Blindauer Straße 3 b|83242||1aj|1d1|mo
+Schmuckhäusl|ap|||Am Glapfgraben 1|83242||1c8|183|mo
+Schuster|ap|||Steinbachweg 2|83242||1az|1d7|mo
+Sonnhof's Ferienresidenz|x|||Kaiserweg 1 + 1a|83242||1cp|1b9|m|1
+Stoibhof|ap|||Birnbacher Straße 33|83242||1do|157|mo
+Villa Pia|ap|||Weitseestraße 30|83242||1cb|1bk|mo
+Villa Wanderlust|ap|||Schwimmbadstraße 23|83242||1d8|1dl|mo
+Weber am Gasteig|ap|||Blindauer Straße 6|83242||1a6|1cz|mo
+Wohnresidenz Alpenhof Budde|ap|||Tiroler Straße 54 b|83242||1bu|17m|mo
+Zum Schmiedhainzer|ap|||Rathausplatz 3|83242||1d9|1ba|mo
+hbm Ferienwohnungen|ap|||Waldbahnstraße 9|83242||1bd|1el|mo
+valley view inn|ap|||Primelweg 1|83242||1d3|1dr|mo

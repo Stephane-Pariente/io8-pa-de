@@ -1,0 +1,6 @@
+@de_reitwein|52.3|14.4|de|Reitwein
+Rüstzeitheim Reitwein|ah||8|Hathenower Weg 4|15328||1jj|1do|o
+Pension Gräfliche Villa|mh|4|5|Hathenower Weg 6|15328||1jj|1df|o
+Zum Weissen Hirsch|mh|||Birkenweg 7|15328||1km|1ej|o
+Zur Alten Scheune|mh|||Fischerstraße 10|15328||1k8|1f3|o
+Maison d'hôtes (nom non renseigné)|mh||||||1bk|18o|mo

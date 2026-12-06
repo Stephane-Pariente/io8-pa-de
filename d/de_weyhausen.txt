@@ -1,0 +1,6 @@
+@de_weyhausen|52.3|10.6|de|Weyhausen
+Weyhotel Apartment Hotel|h||3|Gifhorner Straße 5|38554||19e|vi|o
+B&B Hotels|h|||An der Klanze 18|38554||196|zk|o
+Gästehaus Politz|mh|||Lustiger Strumpf 7|||18l|10q|o
+Mahlzeit|h||||||193|vn|o
+Privathotel Alte Mühle|h|||Wolfsburger Straße 72|38554||18y|zs|o

@@ -1,0 +1,3 @@
+@de_schorssow|53.5|12.4|de|Schorssow
+Residenz|h|||Am Haussee 3|17166||1e0|183|o
+Schloss Schorssow|h|4||Am Haussee 5|17166||1e2|18f|o

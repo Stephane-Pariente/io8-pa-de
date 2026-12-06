@@ -1,0 +1,34 @@
+@de_lenggries|47.4|11.3|de|Lenggries
+Flesslers|h||114|Münchner Straße 25|83661||27j|23q|o
+Jugendherberge Lenggries|ah||21||||28p|24j|o
+AWO Kinderferienheim Vorderriß|ah||7|Vorderriß 2|83661||17z|134|o
+Alte Grenzstation Vorderriß|mh|||31|83661||16e|11u|o
+Altwirt|h|||Marktstraße 13|83661||26j|24p|o
+Ferienhof Zum Sagschneider|mh|||6|83661||1uo|25q|o
+Gasthaus Post Vorderriß|h|||Vorderriß 5|83661||186|11t|o
+Gästehaus Holzgroß|mh|||Jachenauer Straße 62|83661||20s|254|o
+Hotel Jäger von Fall|h|||Ludwig-Ganghofer-Straße 8|83661||1bd|1sa|o
+Jugendgästehaus Isarwinkel|ah|||Münchner Straße 21|83661||27c|23t|o
+Landerermühle|mh|||2|83661||1uj|255|o
+Landgasthof zum Papyrer|h|||Fleck 5|83661||1xu|28c|o
+Lenggrieser Hof|h|||Münchner Straße 3|83661||26m|23x|o
+Neuwirt|mh|||Tölzer Straße 5|83661||26s|24k|o
+Blomberg|ch||||||25y|211|mo
+Brauneck|ch||||||25w|20x|mo
+Demmelspitz|ch||||||25v|20y|mo
+Ferienhaus Streidl|ch|4||Gilgenhöfe 2a|||25q|21m|mo
+Ferienwohnung St. Anton|ap||||||215|24m|mo
+Ferienwohnungen Glaesemer|ap|||Tölzer Straße 42|83661||284|23y|mo
+Geigerstein|ch||||||25y|213|mo
+Geißalm|ch||||||1ff|2ji|mo
+Gästehaus Sonnleit'n|ap|||Sonnleitenstraße 9|83661||284|24k|mo
+Haus Kyreinweg|ap||||||25q|25m|mo
+Haus Marter|ap|||Winkel 27|83661||1te|29z|mo
+Haus Rampf|ap||||||25y|226|mo
+Heiglkopf|ch||||||25y|20z|mo
+Koglberg|ch||||||25x|20x|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1rk|2a8|mo
+Maison d'hôtes (nom non renseigné)|mh|||23|83661||16o|11r|mo
+Sonndrach|ch||||||25z|214|mo
+Urige Hütte|ch|||Leger|83661||1sg|21z|mo
+Zum Hanslkaspar|ch|||3|83661||1wc|28u|mo

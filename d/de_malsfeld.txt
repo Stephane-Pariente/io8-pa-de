@@ -1,0 +1,8 @@
+@de_malsfeld|50.9|9.3|de|Malsfeld
+Freizeitheim "Hof Largesberg"|ah||10||34323||179|1kz|o
+Jugendheim Dagobertshausen|ah||8|Hilgershäuser Straße 5|34323||1ea|1ma|o
+Herberge am Lindenring|h|||Lindenring 2|34323||1ds|1dq|o
+Landhotel Jägerhof|h|||Kirchstraße 1|34323||1hi|1uf|o
+Pension Kellner|mh|||Bergstraße 1|34323||1e0|1wp|o
+Ferienwohnung BrauWerkstatt|ap||1|Brauereistraße 6|34323||1gz|1w1|mo
+Ferienwohnung Schmelz|ap|||Finkenweg 16|34323||1f4|1ww|mo

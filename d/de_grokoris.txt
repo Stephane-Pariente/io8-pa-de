@@ -1,0 +1,10 @@
+@de_grokoris|52.0|13.5|de|Groß Köris
+Der Rankenhof|h|||Zemminerseestraße 6|15746||194|139|o
+Eichenhof|h|||Eichenweg 34|15746||14l|1dp|o
+Hotel Seenot|h|||Lindenstraße 75|15746||19q|18a|o
+Jugendherberge Klein Köris|ah|||Am Klein Köriser See 5|15746||1az|1e5|o
+Pension Fontanehaus|mh|||Chausseestraße 19|15746||1ay|1hs|o
+Pension Schwalbennest|mh|||Am Karbuschsee 2-3|15746||1f5|174|o
+Seeschlösschen|h|||Berliner Straße 41|15746||17r|145|o
+Auberge de jeunesse (nom non renseigné)|ah|||Pätzer Straße 36|15746||1c4|17f|mo
+Ferienwohnung Seeidyll|ap|||Schulstraße 8|15746||1bi|185|mo

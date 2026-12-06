@@ -1,0 +1,29 @@
+@de_badhomburgvdhohe|50.1|8.4|de|Bad Homburg v. d. Höhe
+Steigenberger Bad Homburg|h|5|169|Kaiser-Friedrich-Promenade 69-75|61348||z2|1pt|o
+Maritim Kurhaushotel Bad Homburg|h|4|148|Ludwigstraße 3|61348||za|1oi|o
+Parkhotel|h|4|122|Kaiser-Friedrich-Promenade 53-55|61348||zb|1p1|o
+B&B Hotel Bad Homburg|h||84|Horexstraße 26|61352||x8|1pa|o
+DJH Jugendherberge Bad Homburg|ah|3|60|Mühlweg 17|61348||yw|1mf|o
+Comfort Hotel Am Kurpark|h|4|43|Ferdinandstraße 2-4|61348||yv|1q1|o
+Hardtwald Hotel|h||31|Philosophenweg 31|61350||125|1qd|o
+Hotel Molitor|h|3|26|Rotlaufweg 31|61350||165|1od|o
+Hotel Villa am Kurpark|h|3|24|Kaiser-Friedrich-Promenade 57|61348||zb|1p8|o
+Hotel Villa Kisseleff|h||15|Kisseleffstraße 19|61348||z9|1pw|o
+Hotel zum Löwen|h||15|Obergasse 14|61348||10d|1mw|o
+Hotel Garni Haus von Noorden|mh||8|Kälberstücksweg 41|61350||11k|1ei|o
+Hotelrestaurant Homburger Hof|h||6|Frankfurter Landstraße 126|61352||xf|1v3|o
+Zur Traube|h|2|6|Schwedenpfad 4|61348||zi|1o6|o
+Boarding Haus|h||||||x7|1oz|o
+Dellon|h|||Audenstraße 4|61348||zm|1ns|o
+Erlenbacher Hof|h|||Ober-Erlenbacher Straße 16|61352||z4|269|o
+Gluck's Stuben|mh|||Kirdorfer Straße 38|61350||11s|1me|o
+Gästehaus City Central|h|||Kaiser-Friedrich-Promenade 15|61348||100|1ns|o
+Haus Daheim|h|3||Elisabethenstraße 42|61348||zr|1o1|o
+Haus Miramonte|h|||Kaiser-Friedrich-Promenade 3|61348||zr|1o7|o
+Hotel Haus am Park|h|||Paul-Ehrlich-Weg 3|61348||10e|1q6|o
+Lyght Residences|h||||||zr|1mx|o
+Rendeler Hof|mh||||||x7|1wv|o
+Zum Adler|h|||Lindenallee 2|61350||131|1fj|o
+Zur Alten Brücke|h|||Bornstraße 69|61352||yw|266|o
+Zur Sonne|h|3||Landwehrweg 3|61350||12r|1fg|o
+Gästehaus Sahr|ap|||Kisseleffstraße 12|61348||z3|1ph|mo

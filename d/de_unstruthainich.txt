@@ -1,0 +1,10 @@
+@de_unstruthainich|50.9|10.3|de|Unstrut-Hainich
+Hotel am Baumkronenpfad|h||13|Am Baumkronenpfad|99991||1ek|1np|o
+10|ch||||||1jz|1me|mo
+Chalet (nom non renseigné)|ch||||||1jn|1m7|mo
+Chalet (nom non renseigné)|ch||||||1k6|1m8|mo
+Ferienhaus "Ringelwiese"|ch|||An der Ringelwiese 9|99991||1p4|23c|mo
+Ferienwohnung "Am Brauwasser"|ap|||Hauptstraße 29|99991||1po|258|mo
+Haus "Dachs" WaldResort Hainich|ch|||Hainichstraße 12|||1jw|1mb|mo
+WaldResort - Am Nationalpark|ch|||Hainichstraße 5-11|99991||1jw|1m5|mo
+hainichhöfe|ch||||||1m8|1cd|mo

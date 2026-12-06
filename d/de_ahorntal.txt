@@ -1,0 +1,7 @@
+@de_ahorntal|49.7|11.2|de|Ahorntal
+Burg Rabenstein|h||||||xx|1bf|o
+Gasthof und Pension Neumühle|mh|||31|95491||y5|1br|o
+Gästehaus Bauerschmitt|mh|||46|95491||v3|16l|o
+Gästehaus Seemannsruh|mh||||||1gb|2dq|o
+Ferienhaus Toni|ch|||19|95491||15r|1w1|mo
+Steile Stiege|ap|||5a|95491||v7|16w|mo

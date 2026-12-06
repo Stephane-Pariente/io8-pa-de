@@ -1,0 +1,29 @@
+@de_maierhofen|47.5|9.9|de|Maierhöfen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienclub Hotel "Das Allgäu"|h|||Stockach 1|88167||15u|1ax|o
+Gasthof Argentobelbrücke|mh|||Hauptstraße 3|88167||13u|zu|o
+Landhotel zur Grenze|h|||Schanz 2|88167||1d9|12m|o
+Naturlandhaus Krone|h|||Kirchweg 2|88167||16d|160|o
+Sontheim's Naturhotel & Spa GmbH & Co.KG|h|3||Reute 7|88167|||||1
+Sontheim’s Naturhotel & Spa|h|||Reute 7|88167||15z|12g|o
+Zum Bayrischen Wirt|h|||Schweinebach 2|88167||1fr|y5|o
+Allgäuer Hüttenstube|ap||||||101|161|mo
+Bengelhof|ap||||||1a3|11s|mo
+Bio-Bauernhof Johannishof|ap||||||154|10m|mo
+Bio-Ferienhof Wagner|ap||||||1cc|wn|mo
+Biohof Bilger|ap||||||xq|17h|mo
+Ferienhof Hofer|ap||||||1bg|xm|mo
+Ferienhof Müller|ap||||||18b|zg|mo
+Ferienwohnung Hans Leuchtle|ap||||||1en|19r|mo
+Ferienwohnung Hörger|ap||||||1ci|130|mo
+Ferienwohnung Specht|ap||||||17c|126|mo
+Ferienwohnung Wild|ap||||||197|z6|mo
+Große Ferienwohnung Schneckenhaus|ap||||||zb|1ch|mo
+Gschwendhof|ap||||||1cx|15g|mo
+Gästehaus Faltner|ap|||81|||13b|yw|mo
+Haus "Lichtblick"|ap||||||16d|xw|mo
+Haus Wabersich|ap||||||y5|177|mo
+Heim's Häusle|ap||||||16p|16c|mo
+Prinzenhof|ap||||||1b0|xn|mo
+Rezeption Ferienclub Maierhöfen|ch|||Stockach 1|88167||15y|1b2|mo
+Villa ROC|ap||||||10w|19k|mo

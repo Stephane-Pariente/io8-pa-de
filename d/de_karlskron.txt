@@ -1,0 +1,3 @@
+@de_karlskron|48.5|11.3|de|Karlskron
+Landgasthof Haas|h|||Hauptstraße 33|85123||1di|uv|o
+Das Quartier|ap|||Hauptstraße 40|85123||1de|uv|mo

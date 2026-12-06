@@ -1,0 +1,6 @@
+@de_welzow|51.4|14.0|de|Welzow
+City Hotel Welzow|h|||Poststraße 10|03119||1ew|1bu|o
+Ly-Thang|mh||||||1dz|1c8|o
+Pension Alte Hütte|mh|||Cottbuser Straße 43a|03119||1g6|1ba|o
+Pension Gudrun|mh|||Schillerstraße 1|03119||1fx|1cu|o
+Ferienhaus Elfi|ch|||Spremberger Straße 96|03119||1g4|1d8|mo

@@ -1,0 +1,4 @@
+@de_diebach|49.1|10.0|de|Diebach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienhof am Mühlbuck|mh|||1|91583||1i8|1hi|o
+Landgasthof Schwarzer Adler - Unteroestheim|x|||Würzburgerstr. 8|91583||||m|1

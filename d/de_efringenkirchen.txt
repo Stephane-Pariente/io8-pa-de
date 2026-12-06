@@ -1,0 +1,11 @@
+@de_efringenkirchen|47.5|7.4|de|Efringen-Kirchen
+Traube|h||9|Alemannenstraße 19|79588||1h0|12u|o
+Gasthaus Blume|h||||||1g9|yg|o
+Gästehaus Maria|mh||||||1gx|y9|o
+LÖ Hotel|h|||Am Gehält 11|79588||1ec|yk|o
+Walsers|h|||Bahnhofstraße 34|79588||173|19f|o
+Walsers Art Hotel|h|||Nikolaus-Däublin-Weg 1|79588||171|195|o
+Weingut Ziereisen|mh||||||170|18b|o
+Zum alten Salzfaß|h||||||16x|183|o
+Le Rossignol APART & GÄSTEHAUS|ap||8|Alemannenstraße 40/2|79588||1h1|12c|mo
+Haus Chalice|ch|||Basler Straße 13|79588||156|1ac|mo

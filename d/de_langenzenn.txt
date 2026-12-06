@@ -1,0 +1,10 @@
+@de_langenzenn|49.3|10.6|de|Langenzenn
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Landhotel Seerose|h||35||||1hm|1pa|o
+Dorfweiher|mh||||||1ac|1cz|o
+Landhotel und Gasthof Seerose|h|||Weiherstr. 6|90579|||||1
+Pension Hardhof|mh|||Wiesenweg 2|||1in|1fh|o
+Pension Rangau|mh||||||1ii|1jl|o
+Seerose|h|||Gräfenweg 13|90579||1hk|1oo|o
+Campingplatz Eichensee|cp|||Eichensee 1|90579||1c1|18w|m|1
+Fewo zum Wohlfühlen mit Flair|x|||Tulpenstr. 3|90579||||m|1

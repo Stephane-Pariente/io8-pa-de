@@ -1,0 +1,5 @@
+@de_meyenburg|53.2|12.1|de|Meyenburg
+Landjugendhaus St. Bonifatius|mh||7|Freyensteiner Straße 44|16945||vo|14o|o
+Eisenbahnromantikhotel BR 50|h|||Freyensteiner Straße 7|16945||vk|15e|o
+Hotel Germania|h||||||vc|13z|o
+Pension Pusteblume|h||||||xn|12w|o

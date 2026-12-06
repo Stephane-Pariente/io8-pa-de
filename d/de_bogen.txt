@@ -1,0 +1,20 @@
+@de_bogen|48.7|12.5|de|Bogen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension Wurm|mh||15|Bärndorf 7|94327||1ni|1pw|o
+Radlerpension|mh||6||||1mj|1fw|o
+Gasthaus Plötz|pe|||Großlintach 29|94327|||||1
+Gasthof Primbs|mh||||||1nm|1va|o
+Hotel-Pension Sandl|h|||Brandlberg 23|94327||1r4|1dz||1
+Landgasthof Wurm|pe|||Bärndorf 7|94327|||||1
+Pension Familie Eberth|mh||||||1jc|1ql|o
+Pension Schreiber|mh|||Stadtplatz 23|94327||1lo|1hp|o
+Pension zum Donauufer|pe|||Pfelling 23|94327||1eh|1vx||1
+Übernachtung im nostalgischen Bahnwaggon|pe|||Bahnhofstr. 26|94327|||||1
+Ferienhof Geiger - an der Donau|ap|||Pfelling 19|94327||||m|1
+Ferienwohnung Breu|ap|||Adolph-Kolping-Straße 34|94327||||m|1
+Ferienwohnung Langgartner|ap|||Hörabach 28|94327||||m|1
+Ferienwohnung Mosandl|ap|||Straubinger Str. 2|94327||||m|1
+Ferienwohnung Mosandl Bogen|ap|||Straubinger Straße 2|94327||1mi|1fe|mo
+Naturstammhaus Brunner|ap|||Iglhaft 2|94327||||m|1
+Privatpension Eberth|x|||Breitenweinzier 1|94327||||m|1
+Reiterhof Hexental|ap|||Rainfurt 2|94327||||m|1

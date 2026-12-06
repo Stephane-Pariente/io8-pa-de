@@ -1,0 +1,4 @@
+@de_meezen|53.9|9.6|de|Meezen
+Dornröschenhaus|ch|||Waldhütten 1|24594||16o|129|mo
+Försterhaus|ch|||Waldhütten 6|24594||15t|14v|mo
+mittlere Karte|ch|||Waldhütten 4|24594||16c|13d|mo

@@ -1,0 +1,16 @@
+@de_tuttlingen|47.8|8.6|de|Tuttlingen
+Légère EXPRESS|h||95|Am Seltenbach 2-3|78532||1fl|1pd|o
+Apartment Ilaria|h||||||1fg|1oe|o
+Berg-Gasthof Witthoh|h||||||10z|1pn|o
+Donau Pension|mh||||||18d|19u|o
+Donaupark|h|||Donaustraße 7|78532||1fj|1ou|o
+Gasthof Rössle|h|||Honbergstraße 8|78532||1fg|1ov|o
+Hotel & Restaurant Seltenbacher Hof|h|||Äußerer Talhof 2|78532||164|213|o
+Hotel Adler|h||||||zw|1y2|o
+Hotel Restaurant Schlack|h|||Bahnhofstraße 53-59|78532||1ev|1n2|o
+Hotel Rosengarten|h|||Königstraße 17|78532||1fg|1pj|o
+Hotel Stadt Tuttlingen|h|||Donaustraße 30|78532||1fj|1ol|o
+Légère Hotel Tuttlingen|h|||Königstraße 25|78532||1fi|1pz|o
+Naturfreundehaus Donauversickerung|ah|||Außer Ort 10|78532||17c|16t|o
+Zum Löwen|h|||Mittlere Gasse 4|78532||17u|19e|o
+Maison d'hôtes (nom non renseigné)|mh|||Äußerer Talhof 1|78532||16d|20s|mo

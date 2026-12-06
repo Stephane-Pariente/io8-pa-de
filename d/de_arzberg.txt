@@ -1,0 +1,5 @@
+@de_arzberg|49.9|12.0|de|Arzberg
+Gasthof "Im Gsteinigt"|mh||||||14p|1ce|o
+Hotel - Zur Post|h|||Zimmermannstraße 7|95659||16v|1hf|o
+Hotel Schloss Triestewitz|h|||Schlossstraße 37|04886||cll|8hc|o
+Schloß Pülswerda|h||||||cjq|89m|o

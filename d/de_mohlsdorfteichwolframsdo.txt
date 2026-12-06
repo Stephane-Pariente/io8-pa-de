@@ -1,0 +1,11 @@
+@de_mohlsdorfteichwolframsdo|50.5|12.0|de|Mohlsdorf-Teichwolframsdorf
+Pension Zum Kühlen Morgen|mh||7|Greizer Straße 14|07987||1b7|21y|o
+Dorfchronik Heuhotel|mh|||Waltersdorfer Dorfstraße 41|07987||1pk|1h1|o
+Hotel Gudd|h|||Raasdorfer Straße 2|07987||1bq|1yi|o
+Pension Elferhof|mh|||Pohlitzer Straße 16|07987||1bz|1w7|o
+Waldpension Baarz|mh|||An der Gänseleite 13|07987||1bb|23h|o
+Zimmervermietung Zum Schwarzen Bär|mh|||Dorfstraße 3|07987||18i|29d|o
+Ferienwohnung Fernblick|ap|||Dorfstraße 47a|07987||16s|26k|mo
+Ferienwohnung Rittergut Reudnitz|ap|||Werdauer Straße 15|07987||1d2|270|mo
+Pension Gottesgrün|ap||||||1bs|2dn|mo
+Pölscheneck|ap||||||1uf|17a|mo

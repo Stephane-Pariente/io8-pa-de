@@ -1,0 +1,489 @@
+@de_munchen|47.9|11.3|de|München
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hilton Munich City|h|4|483|Rosenheimer Straße 15|81667||1ru|29b|o
+Sofitel Munich Bayerpost|h|5|396|Bayerstraße 12|80335||1uj|1zc|o
+The Flag München M.|h||334|Gneisenaustraße 24|80992||25f|1st|o
+Vonder Munich|h||331|Clarita-Bernhard-Straße 16|81249||1ui|ub|o
+Holiday Inn München Süd|h|4|320|Kistlerhofstraße 142|81379||1i6|1nx|o
+Novotel München City|h|4|307|Hochstraße 11|81669||1rq|28d|o
+Gambino Hotel|h||303|Atelierstraße 7|81671||1qm|2d6|o
+Hotel Vier Jahreszeiten Kempinski München|h||295|Maximilianstraße 17|80539||1ug|26c|o
+Steigenberger Hotel München|h|4|292|Berliner Straße 85|80805||24a|28o|o
+Holiday Inn Munich - Leuchtenbergring|h|4|288|Leuchtenbergring 20|81677||1tg|2fg|o
+Hampton by Hilton Munich City North|h||258|Ingolstädter Straße 44|80807||28i|279|o
+Courtyard Marriott|h|4|247|Schwanthalerstraße 37|80336||1tx|204|o
+Scandic München Macherei|h||234|Berg-am-Laim-Straße 109|81673||1rv|2i5|o
+Hampton by Hilton Munich City West|h|3|228|Landsberger Straße 114|80339||1ux|1tc|o
+Grand Hotel Palladium|h||217|Perchtinger Straße 12|81379||1ic|1me|o
+Leonardo Hotel Munich City East|h||215|Carl-Wery-Straße 39|81739||1fu|2o8|o
+Ibis München City West|h||208|Westendstraße 181|80686||1t7|1q5|o
+H2 Hotel München Olympiapark|h||205|Moosacher Straße 82|80809||27n|1wa|o
+ibis München City Arnulfpark|h|2|204|Arnulfstraße 55|80636||1w5|1un|o
+Tulip Inn München Messe|h||188|Zamdorfer Straße 120|81677||1u8|2oh|o
+Holiday Inn München - Westpark|h|4|185|Albert-Roßhaupter-Straße 45|81369||1o6|1s9|o
+aloft|h||184|Bayerstraße 37|80335||1ud|1zy|o
+Ibis Styles|h||172|Thomas-Dehler-Straße 13|81737||1jo|2o7|o
+Hotel Europa|h|4|162|Dachauer Straße 115|80335||1y0|1z6|o
+SMARTments business|h||162|Walter-Gropius-Straße 11|80807||25e|29v|o
+Leonardo City South|h||159|Hofmannstraße 1|81379||1k7|1rx|o
+ACHAT Premium Hotel München-Süd|h|4|147|Perchtinger Straße 3|81379||1if|1n1|o
+Hampton|h||143|Hermann-Weinhauser-Straße 71|81673||1su|2k3|o
+Hilton Garden Inn Munich City West|h|4|128|Landsberger Straße 112|80339||1uw|1th|o
+Harry's Home|h||125|Bunzlauer Platz 5|80992||25k|1l5|o
+Jugendherberge München-Park|ah||121|Miesingstraße 4|81379||1jc|1vl|o
+GS Hotel|h||120|Zielstattstraße 12|81379||1kb|1s2|o
+Life Style|h||82|Passauerstraße 183|81369||1kh|1s7|o
+Hotel Mercure München Altstadt|h||80|Hotterstraße 4|80331||1tv|23a|o
+Hotel CREO MUNICH City|h|3|65|Kürnbergstraße 29|81369||1ni|1sg|o
+Hotel Aurbacher Hof|h|3|60|Aurbacherstraße 5|81541||1q0|28p|o
+Jedermann|h||55|Bayerstraße 95|80335||1ud|1xq|o
+Rivoli|h|3|53|Albert-Roßhaupter-Straße 18|81369||1ob|1tb|o
+Boardinghouse Henschelstraße|h||48|Henschelstraße 15|81249||250|tf|o
+Hotel Astor München|h|3|46|Schillerstraße 24|80336||1tt|20g|o
+Hotel Ambassador|h|3|42|Plinganserstraße 102|81369||1m2|1ui|o
+Innspire Hotel|h||40|Limesstraße 59|81243||1x1|xq|o
+Hotel Krone|h||30|Theresienhöhe 8|80339||1tf|1wo|o
+Hotel Westside|h||21||||2bo|180|o
+Zur Allacher Mühle|h||19|Eversbuschstraße 173|80999||2aw|17t|o
+Kriemhild Garni|h|3|18|Guntherstraße 16|80639||1y1|1mr|o
+Hotel Münchner Kindl|h||16|Damenstiftstraße 16|80331||1tq|22k|o
+Landgasthof Deutsche Eiche|h|3|16|Ranertstraße 1|81249||25d|tp|o
+Hotel im Hof|h||12|Schellingstraße 127|80798||1yg|212|o
+Munich Rooms|h||8|Herzogstraße 51|80803||20y|256|o
+25hours hotel|h|||Bahnhofplatz 1|||1un|20m|o
+A&O Hostel|ah|2||Arnulfstraße 102|80636||1w9|1uy|o
+A&O München Hauptbahnhof|ah|||Bayerstraße 75|80335||1ud|1yg|o
+A&o|ah|||Landsberger Straße 338|80687||1vt|1i6|o
+A1 Apartments Moosach|ah|||Alzeyer Straße 2|||27j|1qo|o
+AWA Hotel|h|4||Schillerstraße 10|80336||1u7|20h|o
+Abasto Feldmoching|h|||Paul-Preuß-Straße 2|80995||2fa|1uu|o
+Adagio Access Hotel|h|||Am Oberwiesenfeld 20|80809||286|1vj|o
+Adina Hotel Munich|h|||Atelierstraße 22|81671||1qb|2d7|o
+Advastay by KING's|h|||Dachauer Straße 12|80335||1vh|20b|o
+Ahorn Hotel|h|||Verdistraße 137|81247||21g|18i|o
+Alpami Glockenbach|h|||Fraunhoferstraße 32|||1rk|24b|o
+Alpen Hotel|h|4||Adolf-Kolping-Straße 14|80336||1u6|20u|o
+Alpina|h||||||1tn|1zq|o
+Alter Wirt|h||||||1jp|1w3|o
+Am Sendlinger Tor|h|||Oberanger 47|80331||1sv|22m|o
+Amber Econtel Hotel München|h|||Bodenseestraße 227|81243||1vf|yz|o
+Ambiente|h|3||Schillerstraße 12|80336||1u5|20h|o
+Ameron|h|||Am Ausbesserungswerk 8|80939||2ab|2d2|o
+Amiga|h|||Friedenspromenade 13a|||1lh|2uh|o
+Andaz Munich Schwabinger Tor|h|5||Leopoldstraße 170|80804||23l|27k|o
+Andra|h|||Goethestraße 38|80336||1te|1zr|o
+Aparthotel Pine Living|ap||||||26l|1ru|o
+Arabest Aparthotel|ap||||||1tx|1zs|o
+Ars Vivendi|h|||Anglerstraße 19|80339||1sm|1u4|o
+Arthotel ANA Munich Messe|h|||Marieluise-Fleißer-Bogen 14|81737||1j6|2sj|o
+Arthotel ANA im Olympiapark|h|4||Helene-Mayer-Ring 12|80809||26a|1ya|o
+Arthotel Munich|h|||Paul-Heyse-Straße 10|80336||1u5|1z1|o
+Atlas|h|4|||||1tn|1za|o
+Atrium|h|4||Landwehrstraße 59|||1tn|1zi|o
+Augusten Hotel|h|||Augustenstraße 2|80333||1vv|207|o
+Aurora|h|3|||||1wf|xt|o
+B&B Hotel|h|||Ungererstraße 139|80805||24e|2ay|o
+B&B Hotel|h|||Kreillerstraße 200|81825||1pq|2sd|o
+B&B Hotel München City-West|h|||Tübinger Straße 5|80686||1ss|1qf|o
+B&B Hotel München-City|h|||Schillerstraße 28|80336||1tr|20e|o
+B&B Hotel München-Hbf|h|||Landwehrstraße 77|80336||1tl|1yp|o
+B&B Hotel München-Moosach|h|||Bunzlauer Straße 5|80992||25t|1lf|o
+B&B Hotel München-Olympiapark|h|||Pelkovenstraße 156|80992||268|1tg|o
+B&B Hotels|h|||Wasserburger Landstraße 49|||1p3|2wc|o
+B&B-Hotel München Nord|h||||||27r|2d4|o
+BOLD Hotel|h|||Aschauer Straße 12|81549||1lc|2b8|o
+Batu Apart Hotel|h|||Dachauer Straße 2|||1v5|20f|o
+Bavaria Boutique Hotel|h|3||Gollierstraße 9|80339||1tg|1wc|o
+Bayer's|h|||Bayerstraße 13|80335||1ug|20z|o
+Bayer's Hotel|h||||||1tx|1zt|o
+Bayernland|h||||||1ud|1ye|o
+Belle Blue|h|||Schillerstraße 21|||1tt|20j|o
+Belo Sono|mh||||||1th|1uw|o
+Best Western Arabellapark München|h||||||1xl|2gx|o
+Beyond by Geisel|h|||Marienplatz 22|80331||1ts|24i|o
+Biederstein|h|||Keferstraße 18|80802||20w|29u|o
+Bob W.|h|||Schwanthalerstraße 61|80336||1tx|1za|o
+Bob W.|h|||Fallmerayerstraße 22|80796||20v|23k|o
+Bob W.|h|||Baaderstraße 1|80469||1su|26a|o
+Bob W.|h|||Hohenzollernstraße 9|80801||203|26s|o
+Bold|h|||Lindwurmstraße 70a|80337||1qw|1xw|o
+BonApartHotel|h|||Pelkovenstraße 42|80992||263|1n6|o
+Buddy|h|||Sonnenstraße 2|80331||1u6|21i|o
+Campanile München Sendling|h||||||1kz|1u2|o
+Carl Hostel|ah|||Lehrer-Götz-Weg 11|||1q8|2ud|o
+Carmen|h|||Hansastraße 146|81373||1op|1su|o
+Central Hotel-Apart|h|||Josephsburgstraße 26|||1qw|2jo|o
+Centro Hotel Mondial|h|3||Pettenkoferstraße 2|80336||1t0|21o|o
+Citadines Arnulfpark|h|4||Arnulfstraße 51|80636||1w0|1v8|o
+Cocoon Hauptbahnhof|h|||Mittererstraße 9|80336||1u4|1zk|o
+Cocoon Theresienwiese|h|||Theresienhöhe 40|80339||1r8|1vv|o
+Conlon House Lower Eastside|mh||||81539||1nn|25p|o
+Cortiina|h||||||1ts|25m|o
+Creatif Hotel Elephant|h|||Lämmerstraße 6|80335||1vb|1zx|o
+Creo Munich Süd Hotel|h||||||1go|1lc|o
+Cvjm|h||||||1tm|20z|o
+DO & CO Hotel|h|||Filserbräugasse 1|80333||1u7|24d|o
+Daniel|h||||||1u6|21t|o
+Das Schreder|h|||Auf den Schrederwiesen 27|80995||2bq|1i7|o
+Das kleine Hotel|h|||Sandstraße 21|||1x5|1z5|o
+Deutsche Eiche|h|||Reichenbachstraße 13|80469||1sn|24s|o
+Doria Am Leopoldpark|h|||Hohenstaufenstraße 12|80801||1z9|25g|o
+Edelweiss Parkvilla Garni|mh|||Hintermeierstraße 1|80999||27h|190|o
+Eden Hotel Wolff|h|||Arnulfstraße 4|80335||1v5|200|o
+Elaya Hotel München Schwabing|h|||Domagkstraße 26|80807|||||1
+Empress Hotel|h|||Würmtalstraße 99|81375||1nq|1dz|o
+Euro Youth Hostel Munich|ah|||Senefelderstraße 5|80336||1u9|20b|o
+Europäischer Hof|h|||Bayerstraße 31|80335||1ue|207|o
+Eurostars Book Hotel|h|4||Schwanthalerstraße 44|80336||1u0|1zj|o
+Eurostars Grand Central|h|4||Arnulfstraße 35|80636||1vp|1we|o
+Falkenturm Boutique Hotel|h|||Falkenturmstraße 3|80331||1ub|25s|o
+Feldmochinger Hof|h|||Feldmochinger Straße 389|80995||2fc|1rf|o
+Fidelio|h|||Schwanthalerstraße 82|80336||1u0|1y8|o
+FirstSleep Boardinghouse|h|||Griesfeldstraße 10|81677||1tp|2ok|o
+Fleming's Hotel München Schwabing|h|||Leopoldstraße 130|80804||22d|27n|o
+Fleming’s Hotel München-City|h|||Bayerstraße 47|80335||1ud|1zf|o
+Four Points by Sheraton Munich Arabellapark|h|||Arabellastraße 5|81925||1xs|2gg|o
+Frederics München City Olympiapark|h||||||22h|1r4|o
+Germania|h|||Schwanthalerstraße 28|80336||1u1|20a|o
+Grafinger Hof|h|||Zenettistraße 31|80337||1qj|1yp|o
+Grünwald|h|||Altostraße 38|81245||20b|vw|o
+Gästehaus Obermenzing|ah||||||21m|1bc|o
+Gästehaus Unterdill|mh|||Forstenrieder Allee 305|81476||1cn|1fx|o
+Gästezimmer in München|mh|||Echardinger Straße 103|81671||1oc|2gr|o
+H.ome Serviced Apartments|h|||Am Oberwiesenfeld 7|80809||27s|1wa|o
+H2 Hotel München Messe|h|||Olof-Palme-Straße 12|81829||1to|30a|o
+H4 Hotel München Messe|h|||Konrad-Zuse-Platz 14|81829||1tv|305|o
+Hapimag|h|||Landwehrstraße 21|80336||1tm|20q|o
+Haus Im Tal|h|||Tal 24|80331||1th|25o|o
+Helvetia Hotel|h|||Schillerstraße 6|80336||1ub|20i|o
+Holiday Inn Express|h||||||27k|1u4|o
+Holiday Inn Express|h||||||28l|277|o
+Holiday Inn Express|h|||Friedenheimer Brücke 15|80639||1vz|1oz|o
+Holiday Inn Express München City Ost|h||||||1sc|2j6|o
+Holiday Inn Munich - City Centre|h|||Hochstraße 3|81669||1s3|28k|o
+Holiday Inn München City Ost|h||||||1sj|2j5|o
+Homaris Appartements München Laim|h|||Aindorferstraße 82|80689||1s8|1k2|o
+Hotel & Gaststätte zum Erdinger Weißbräu|h|4||Heiglhofstraße 13|||1n6|1dp|o
+Hotel 5|h|||Schillerstraße 5|80336||1u9|20l|o
+Hotel Admiral München|h|4||Kohlstraße 9|80469||1sd|265|o
+Hotel Adria|h|||Liebigstraße 8a|80538||1uz|281|o
+Hotel Alfa|h|||Hirtenstraße 22|80335||1ve|1zk|o
+Hotel Altmünchen|h||||||1ss|22n|o
+Hotel Amalienburg|h|||Amalienburgstraße 24|81247||21e|1g7|o
+Hotel Amba|h|||Arnulfstraße 20|80335||1v8|1zm|o
+Hotel Amenity München|h|3||Passauerstraße 28|81369||1ng|1sv|o
+Hotel Antares|h|||Amalienstraße 20|80333||1wl|24s|o
+Hotel Arena Stadt München|h|||Schlößlanger 10|80939||2ch|2ed|o
+Hotel Atlanta|h|2||Sendlinger Straße 58|80331||1t5|22j|o
+Hotel Augustin|h|||Am Bavariapark 16|80339||1si|1w9|o
+Hotel Bauer|h|3||Kidlerstraße 32|81371||1ou|1v6|o
+Hotel Bayerischer Hof|h|||Promenadeplatz 6|80333||1ut|23t|o
+Hotel Blutenburg|h|||Verdistraße 130|81247||21m|18t|o
+Hotel Brack|h|||Lindwurmstraße 153|80337||1qq|1xu|o
+Hotel Brunnenhof|h|||Schillerstraße 36|80336||1ti|20f|o
+Hotel Carlton Astoria|h|||Fürstenstraße 12|80333||1wo|252|o
+Hotel Cocoon|h|3||Lindwurmstraße 35|80337||1s5|20q|o
+Hotel Cocoon Stachus|h|||Adolf-Kolping-Straße 11|80336||1u4|20q|o
+Hotel Condor|h|||Zweigstraße 6|80336||1uc|20v|o
+Hotel Demas City|h||||||1tm|20t|o
+Hotel Deutsches Theater Landwehrstraße|h|||Landwehrstraße 18|80336||1to|20x|o
+Hotel Deutsches Theater Stadtmitte|h|||Schwanthalerstraße 15|80336||1tw|20x|o
+Hotel Domus|h|||Sankt-Anna-Straße 31|80538||1uy|27i|o
+Hotel Drei Löwen|h|4||Schillerstraße 8|80336||1u9|20h|o
+Hotel Eder|h|||Zweigstraße 8|80336||1ub|20u|o
+Hotel Erzgießerei Europe|h|4||Erzgießereistraße 15|||1xj|1ye|o
+Hotel Excelsior|h|4|||||1um|20t|o
+Hotel Galleria|h||||||1k2|1uv|o
+Hotel Garni Villa Waldperlach|h|4||Putzbrunner Straße 250|81739||1fp|2vp|o
+Hotel Giesing|h|||Balanstraße 238|81549||1jx|2d0|o
+Hotel Gio|h|||Häberlstraße 9|80337||1re|1zu|o
+Hotel Goethe|h|||Goethestraße 18|||1tu|1zs|o
+Hotel Graf Lehndorff|h|3||Graf-Lehndorff-Straße 4|81829||1uy|2xm|o
+Hotel Gutshof Menterschwaige|h|||Menterschwaigstraße 4|81545||1ee|1w5|o
+Hotel Gästehaus Englischer Garten|h|||Liebergesellstraße 8|80802||20o|29p|o
+Hotel Gästehaus Forum am Westkreuz|h|||Friedrichshafener Straße 17|81243||1x0|13n|o
+Hotel Hahn|h|3||Landsberger Straße 117|80339||1un|1sk||1
+Hotel Hauser|h|||Schellingstraße 11|80799||1xd|254|o
+Hotel Heigl|h|3||Bleibtreustraße 15|81479||1ct|1ng|o
+Hotel Imperial|h|||Landsberger Straße 463|81241||1w5|1ay|o
+Hotel Isartor|h|3||Baaderstraße 2|80469||1sv|265|o
+Hotel Kraft|h|||Schillerstraße 49|80336||1t5|20i|o
+Hotel Königstein|h|||Frankfurter Ring 30|80807||27t|240|o
+Hotel Laimer Hof|h|3||Laimer Straße 40|80639||1ye|1ku|o
+Hotel Leopold|h|||Leopoldstraße 119|80804||22f|27d|o
+Hotel Ludiwg|h|||Untermenzinger Straße 16|80997||262|1kj|o
+Hotel Lutter|h||||||28p|18d|o
+Hotel Mariahilf|h||||||1r0|26w|o
+Hotel Metropol|h|||Mittererstraße 7|80336||1u6|1zk|o
+Hotel Miano|h|3||Planegger Straße 2|81241||1wf|184|o
+Hotel Mio by Amano|h|||Sendlinger Straße 46|80331||1t7|22o|o
+Hotel Mirabell München|h|||Landwehrstraße 42|||1tp|1zw|o
+Hotel Mons|h|2|||||1rm|1zu|o
+Hotel Munich City|h|||Schwanthalerstraße 112-114|80339||1u3|1wx|o
+Hotel München City Center|h|||Paul-Heyse-Straße 24|80336||1tm|1yz|o
+Hotel Neuner|h|3||Bergsonstraße 13a|81245||21l|16m|o
+Hotel New Fair Munich|h||||||1sy|2ul|o
+Hotel New Orly|h|3||Gabrielenstraße 6|80636||1x8|1uc|o
+Hotel Nymphenburg|h|3||Nymphenburger Straße 141|80636||1xt|1u2|o
+Hotel Obermaier|h|||Truderinger Straße 304b|81825||1pm|2uq|o
+Hotel Occam|h|||Occamstraße 7|80802||20r|28e|o
+Hotel Olympia|h|||Maxhofstraße 23|81475||1fp|1d9|o
+Hotel Olympic|h|||Hans-Sachs-Straße 4|80469||1rz|22z|o
+Hotel Opéra|h|||Sankt-Anna-Straße 10|80538||1uc|27q|o
+Hotel Pegasus|h|||Wolfratshauser Straße 211|81479||1by|1p7|o
+Hotel Pension Christl|h||||||1r4|2ae|o
+Hotel Pension Köberl|h|||Bodenseestraße 222|81243||1vr|z3|o
+Hotel Pension Lechner|mh|||Fasangartenstraße 92|81549||1h4|2fb|o
+Hotel Perlach Allee|h|||Therese-Giehse-Allee 76|81739||1g4|2mq|o
+Hotel Prinz|h|4|||||1qc|27h|o
+Hotel Prinzregent|h|||Riemer Straße 350|81829||1uu|2y2|o
+Hotel Präsident|h||||||1u0|20n|o
+Hotel Pullman|h|4||Theodor-Dombart-Straße 4|80805||23o|29t|o
+Hotel Restaurant Neumayr|h|||Heiglhofstraße 18|81377||1n3|1de|o
+Hotel Rothof|h|4||Denninger Straße 114|81925||1wu|2i5|o
+Hotel Rotkreuzplatz|h|3||Rotkreuzplatz 2|80634||1y5|1su|o
+Hotel Royal|h|||Schillerstraße 11a|80336||1u1|20l|o
+Hotel Schleuse|h|||Zehentstadelweg 12|81247||21y|182|o
+Hotel Schlicker|h|||Tal 8|80331||1tj|25b|o
+Hotel Schweiz|h||||||1tm|1zs|o
+Hotel Seibel|h|||Theresienhöhe 9|80339||1td|1wm|o
+Hotel Senator|h|3||Martin-Greif-Straße 11|80336||1u4|1xg|o
+Hotel Sollner Hof|h|||Herterichstraße 63|81479||1cv|1nj|o
+Hotel Stadt Pasing|h||||||1tq|18q|o
+Hotel Staffelseestraße|h||||||1hg|1lt|o
+Hotel Südstern|h|||Wolfratshauser Straße 149|||1ed|1ru|o
+Hotel Thalmair|h|||Heiglhofstraße 3|||1nj|1dq|o
+Hotel Uhland|h|||Uhlandstraße 1|80336||1t1|1yu|o
+Hotel Verdi|h|||Verdistraße 123|81247||21h|19c|o
+Hotel Villa am Schlosspark|h||||||20y|1ec|o
+Hotel Wallis|h|||Schwanthalerstraße 8|80336||1u0|216|o
+Hotel Waltram garni|h|||Waltramstraße 1|81547||1ld|25t|o
+Hotel Wasserburg|h|||Wasserburger Landstraße 145|81827||1og|30n|o
+Hotel Wetterstein|h|||Grünwalder Straße 16|81547||1ls|23t|o
+Hotel am Hachinger Bach|h|3|||||1ek|2if|o
+Hotel am Markt|h|||Heiliggeiststraße 6|80331||1tf|24z|o
+Hotel am Moosfeld|h|4||Am Moosfeld 31|81829||1so|2sh|o
+Hotel am Nockherberg|h|||Nockherstraße 38a|||1p5|25m|o
+Hotel am Viktualienmarkt|h|||Utzschneiderstraße 14|||1sw|24o|o
+Hotel an der Oper|h|||Falkenturmstraße 10|80331||1u9|25t|o
+Hotel du train|h|3||Herzog-Wilhelm-Straße 23|80331||1tg|228|o
+Hotel garni Jedermann Jenke GmbH & Co. KG|h|||Bayerstraße 95|80335|||||1
+Hotel im Bunker|h||||||28c|1ad|o
+Hotel marc|h|||Senefelderstraße 12|80336||1u4|207|o
+Hotel marc münchen|h|4||Senefelderstr. 12|80336|||||1
+Hotel-Pension am Siegestor|h|||Akademiestraße 5|80799||1y3|260|o
+Hyperion|h|||Truderinger Straße 13|81677||1tt|2hk|o
+Ibis Budget München City Olympiapark|h|||Am Oberwiesenfeld 22|80809||286|1vf|o
+Ibis Budget München City Süd|h|||Tegernseer Landstraße 174b|81539||1lj|25q|o
+Ibis München City|h|||Dachauer Straße 21|80335||1vs|204|o
+Ibis München City Süd|h|||Raintaler Straße 47|81539||1mp|255|o
+Ibis München Parkstadt Schwabing|h|||Lyonel-Feininger-Straße 20|80807||25p|29g|o
+Igewo|mh|||Weinbergerstraße 98|81241||1ux|186|o
+Innside Premium Hotel|h|4||Mies-van-der-Rohe-Straße 10|80807||24z|29f|o
+Insel Mühle|h|4||Von-Kahr-Straße 87|80999||24u|192|o
+Italia|h||||||1tv|20k|o
+Jagdschloss Residenz|h|||Alte Allee 21|81245||1z6|16b|o
+Jams|h|||Stubenvollstraße 2|81667||1sk|28y|o
+Jugendgästehaus der Salesianer|mh||||||1q9|29t|o
+Jugendherberge München-City|ah|||Winthirplatz 8|||1y6|1rh|o
+Jugendwohnheim Salesianum|mh||||||1qj|29i|o
+Jägers Hotel - Hostel Mc Bed|ah|||Senefelderstraße 3|80336||1ub|20b|o
+K1 - my second home|h|||Ottobrunner Straße 12a|81737||1mt|2g5|o
+Kerschensteiner Kolleg|ah||||||1s8|275|o
+King's Hotel Center|h|||Marsstraße 15|80335||1vi|1zs|o
+King's Hotel First Class|h|4||Dachauer Straße 13|80335||1vl|207|o
+Koenigshof|h|||25|80335||1uk|21h|o
+Koos|h|3||Sonnenstraße 18b|80331||1tm|21h|o
+Kreis Residenz München|h|||Am Moosfeld 15b|81829||1t8|2rm|o
+La Maison|h|||Occamstraße 24|80802||211|28p|o
+Landhaus Ambiente|h|||Lerchenauer Straße 145|80935||290|1x2|o
+Landhotel Martinshof|h|||Martin-Empl-Ring 8|81829||1uk|2xz|o
+Langwieder See|h|||Kreuzkapellenstraße 89|81249||2ah|vv|o
+Le Méridien|h|5||Bayerstraße 41|80335||1ue|1zo|o
+Leonardo - München City West|h|4||Brudermühlstraße 33|81371||1mv|1wq|o
+Leonardo Boutique Hotel|h|4||Amalienstraße 25|80333||1wr|24s|o
+Leonardo Hotel|h|4||Dachauer Straße 421|80992||25w|1my|o
+Leonardo Hotel & Residenz München|h|4||Heimgartenstraße 14|81539||1ne|26u|o
+Leonardo Hotel Munich Arabellapark|h|4||Effnerstraße 99|81925||208|2gx|o
+Leonardo Hotel Munich City Olympiapark|h|3||Dachauer Straße 199|80637||20h|1w3|o
+Leonardo Hotel München City Center|h|4||Senefelderstraße 4|80336||1uc|208|o
+Leonardo Royal|h|4||Moosacher Straße 90|80809||27q|1vh|o
+Litty's Hotel|h|||Landwehrstraße 32c|80336||1to|207|o
+Living Hotel|h|||Frauenstraße 4|80469||1t4|24n|o
+Living Hotel Prinzessin Elisabeth|h|||Geyerstraße 52|80469||1pw|21l|o
+Living Hotel am Deutschen Museum|h|||Rablstraße 10|81669||1r8|28e|o
+Living Hotel am Olympiapark|h|3||Paschstraße 46|80637||21q|1t0|o
+Louis|h|||Viktualienmarkt 6|||1tk|24m|o
+MASEVEN München Messe Trudering|h||||||1t4|2tm|o
+Maison Schiller|h|||Schillerstraße 20|80336||1tw|20g|o
+Mandarin Oriental|h|||Neuturmstraße 1|80331||1tx|25z|o
+Margit|mh||||||1ub|1xz|o
+Mariandl|h|||Goethestraße 51|80336||1st|1zx|o
+Marias Platzl Hotel|h|3||Mariahilfplatz 4|81541||1qv|274||1
+Maritim Hotels|h|4||Goethestraße 7|||1u9|201|o
+Marriott Courtyard|h|||Orleansstraße 83|||1sb|2dn|o
+Marriott München|h|4||Berliner Straße 93|80805||249|29b|o
+Marriott Residence Inn|h|||Orleansstraße 81-83|||1s6|2dg|o
+Max|h||||||1we|24o|o
+Maximilian|h|||Hochbrückenstraße 18|80331||1tw|26c|o
+Meininger Hotel München Olympiapark|h|||Landshuter Allee 174|80637||21k|1u8|o
+Meininger München Zentrum|ah|||Landsberger Straße 20b|||1uk|1w2|o
+Mercure Hotel München Neuperlach Süd|h|4||Rudolf-Vogel-Bogen 3|81739||1hd|2nm|o
+Mercure Hotel München Süd Messe|h|||Karl-Marx-Ring 87|81735||1k8|2rz|o
+Mercure München City Center|h|4||Senefelderstraße 9|80336||1u4|20b|o
+Mercure München am Olympiapark garni|h||||||1zt|1w4|o
+Mercure München-Schwabing|h|||Leopoldstraße 120|80802||222|27l|o
+Moma1890|h|||Orleansplatz 6a|81667||1rl|2cj|o
+Mona Lisa|h|||Robert-Koch-Straße 4|80538||1um|28e|o
+Montree|h|||Dachauer Straße 91|80335||1xs|1zh|o
+Moosbichl|h||||||265|1ko|o
+Motel One|h|||Willy-Brandt-Platz 8|81829||1sl|30f|o
+Motel One München Hauptbahnhof|h|||Schillerstraße 3-3a|80336||1uc|20o|o
+Motel One München-Campus|h|||Tegernseer Landstraße 165|81539||1m5|25m|o
+Motel One München-Deutsches Museum|h|||Rablstraße 2|81669||1ra|285|o
+Motel One München-East Side|h|||Orleansstraße 87|||1sg|2dv|o
+Motel One München-Haidhausen|h|||Rosenheimer Straße 110|81669||1qi|2b7|o
+Motel One München-Olympia Gate|h|3||Petra-Kelly-Straße 4|80797||20s|1zg|o
+Motel One München-Parkstadt Schwabing|h|||Anni-Albers-Straße 10|80807||25a|295|o
+Motel One München-Westend|h|3||Landsberger Straße 79|80339||1ul|1tu|o
+Motel One Sendlinger Tor|h|||Herzog-Wilhelm-Straße 28|80331||1t7|224|o
+Moxy Munich Ostbahnhof|h|||Grafinger Straße 7|81671||1qj|2ej|o
+Munich Deluxe Hotel|h||||||1u3|1wu|o
+Munich Inn Design Hotel|h|||Goethestraße 15|80336||1tv|1zw|o
+München Marriott Hotel City West|h||||||1ux|1qr|o
+München Palace|h|5||Trogerstraße 21|81675||1uo|2bp|o
+NH Collection München Bavaria|h|4||Arnulfstraße 2|80335||1v4|20a|o
+NH Messe|h|4||Eggenfeldener Straße 100|81929||1uk|2n9|o
+Nom|h|||Schillerstraße 32|80336||1tl|20f|o
+Novitel Boardinghouse|h|||Dachauer Straße 112c|80636||1zu|1x9|o
+Novotel München City Arnulfpark|h|4|||||1w7|1ud|o
+Novotel München Messe|h|4|||||1sn|30z|o
+Numa Blend|h|||Schwanthalerstraße 26|80336||1u0|20c|o
+Numa München Obersendling|h||||||1hk|1ul|o
+Numa Stays|h|||Rosenheimer Straße 145k|81671||1pa|2da|o
+Nyx Hotel|h|||Hofmannstraße 2|81379||1k7|1rt|o
+PLAZA Premium München|h|||Frankfurter Ring 228a|80807||27g|2db|o
+PM Room|ah|||Elsenheimerstraße 15|80687||1uk|1oz|o
+Park Hotel Laim|h|||Zschokkestraße 55|80686||1t9|1mu|o
+Parkhotel Obermenzing|h|||Menzinger Straße 103|80997||22l|1ff|o
+Pension Am Knie|mh||||||1vx|1a2|o
+Pension Asta|mh|||Seidlstraße 2a|80335||1vf|1zb|o
+Pension Atlas|mh||||||1w5|1bh|o
+Pension Central|h||||||1uf|1z1|o
+Pension Eberl|mh|||Josef-Frankl-Straße 56|80995||2fm|1s0|o
+Pension Fleischmann|h|||Bischof-Adalbert-Straße 10|||26k|21i|o
+Pension Gärtnerplatz|mh|||Klenzestraße 45|80469||||o
+Pension Haus Wendelstein|mh|||Wendelsteinstraße 4|81541||1o5|267|o
+Pension Haydn|mh|||Haydnstraße 9|80336||1s4|1za|o
+Pension Isabella|h|||Isabellastraße 35|||1zy|23m|o
+Pension Locarno|h|||Bahnhofplatz 5|80335||1v3|20h|o
+Pension Mainburg|mh|2||Mainburger Straße 62|81369||1mf|1p4|o
+Pension Maruan|mh|||Am Moosfeld 55|81829||1sg|2t6|o
+Pension Mayr|ah|||Rathochstraße 77|81247||21q|19l|o
+Pension Reuter|mh|||Scherzerstraße 2|81476||1fb|1gf|o
+Pension Schmellergarten|mh|||Schmellerstraße 20|80337||1qi|1ya|o
+Pension am Hauptbahnhof|mh||||||1u2|20g|o
+Platzl Hotel|h|||Sparkassenstraße 10|||1u4|25i|o
+Platzl Hotel München|h|4||Sparkassenstraße 10|80331|||||1
+Premier Inn München City (Zentrum)|h|||Sonnenstraße 25|80331||1te|21u|o
+Premier Inn München City Ost|h|||Kronstadter Straße 6-8|81677||1tv|2ow|o
+Premier Inn München City Schwabing|h|||Frankfurter Ring 182|80807||27x|294|o
+Premier Inn München City West|h|||Landsberger Straße 270|80687||1vj|1ll|o
+Prähofer Appartementhaus Hotel Garni|h|||Kistlerhofstraße 137|81379||1hz|1ny|o
+Prähofer Hotel Garni|h|||Kistlerhofstraße 135|81379||1hz|1o0|o
+Ramada Encore|h||||||1ta|2uk|o
+Regent Hotel|h|||Seidlstraße 2|80335||1vb|1zd|o
+Residence Inn|h|4||Schwanthalerstraße 111|80339||1tz|1ws|o
+Residence Inn München Ostbahnhof|h|||Grafinger Straße 5|81671||1qi|2ee|o
+Revo|h|||Carl-Wery-Straße 35|81739||1g4|2nz|o
+Rilano 24/7|h||||||1tx|20k|o
+Rioca Munich - Posto 3|h|||Baierbrunner Straße 38|81379||1i4|1s5|o
+Ritzi|h|||Maria-Theresia-Straße 2a|81675||1tq|2ag|o
+Rosewood|h|||Kardinal-Faulhaber-Straße 1|80333||1uz|248|o
+Ruby Lilly|h|||Dachauer Straße 37|80335||1we|1zy|o
+Ruby Rosi|h|||Bayerstraße 21|80335||1ug|20p|o
+Sahara Falcon Aparthotel|h|||Freseniusstraße 1|81247||21g|1dp|o
+Schwabinger Wahrheit|h|||Hohenzollernstraße 5|80801||202|26x|o
+Schwan Locke|h|||Landwehrstraße 75|80336||1tn|1yt|o
+Seibel's Park-Hotel|h|||Maria-Eich-Straße 32|81243||1v6|15e|o
+Servus Apartments|h|||Sankt-Martin-Straße 38|81541||1ob|28r|o
+Smart Stay Hotel Station|h|||Schützenstraße 7|80335||1ul|20z|o
+Splendid-Dollmann|h|||Thierschstraße 49|80538||1ue|285|o
+Stachus|h||||||1uf|215|o
+Star G Business|h|||Weimarer Straße 4|80807||278|27z|o
+Star G Premium|h|||Weimarer Straße 2|80807||273|282|o
+Styles Hotel München Messe|h||||||1u3|2or|o
+Suite Novotel|h|||Lyonel-Feininger-Straße 22|80807||25r|29i|o
+Sunnyside Apartments|ah|||Perhamerstraße 78|||1vd|1he|o
+Super 8 Munich City North|h|||Am Nordring 4|80807||285|28z|o
+Sure|h|3||Arnulfstraße 12|80335||1v7|1zs|o
+Säntis|h|||Waldfriedhofstraße 90|81377||1n1|1kn|o
+The 4You|ah|||Hirtenstraße 18|80335||1vc|1zn|o
+The Base|h|||Schätzweg 1|80935||29t|21h|o
+The Charles Hotel|h|||Sophienstraße 28|80333||1vh|20x|o
+The DOT|mh|||Albert-Roßhaupter-Straße 64|81369||1oa|1rz|o
+The Dean Munich, Autograph Collection|h|||Landsberger Straße 68|80339||1un|1uu|o
+The Flag Meiller Gärten|h|||Margarete-Steiff-Straße 1|80997||25u|1ju|o
+The Tent|ah|||In den Kirschen 30|||22h|1k7|o
+The Westin Grand München|h|||Arabellastraße 6|81925||1y1|2g0|o
+Timehouse München|h||||||24c|27g|o
+Torbräu|h|4||Tal 41|80331||1tf|268|o
+Unsöld's Factory Hotel|h|||Unsöldstraße 10|80538||1v8|27m|o
+Vi vadi|h|3||Marsstraße 6|80335||1vk|1zy|o
+Vienna House Easy by Wyndham Munchen|h|||Nymphenburger Straße 136|80636||1xz|1u1|o
+Villa Solln|h|||Wilhelm-Leibl-Straße 16|81479||1bo|1nl|o
+Villa am Park|mh|||Bodenseestraße 282|81249||1vb|wv|o
+Weichandhof|h|||Betzenweg 81|81247||229|17v|o
+Welcome to Munich by Martina (International)|h|||Killerstraße 2e|80999||29f|16v|o
+Westend Hotel|h|||Schwanthalerstraße 121|80339||1u2|1w4|o
+Wichernhaus|h|||Mathildenstraße 4|80336||1tk|213|o
+Wohnheim-Central|mh||||||1wy|186|o
+Wombat's City Hostel Munich Hauptbahnhof|ah|||Senefelderstraße 1|80336||1ud|20b|o
+Wombat’s City Hostel Munich “Werksviertel”|ah|||Atelierstraße 20|81671||1qa|2d5|o
+Wyndham Garden Munich Messe|h|||Stahlgruberring 4|81829||1sp|2sy|o
+Yours Truly|h|||Schützenstraße 1|80335||1uj|218|o
+budget & business Munich Hotel Tessin|h|||Landsberger Straße 291|80687||1ve|1kr|o
+das Hotel|h|||Türkenstraße 35|80799||1xc|24g|o
+elaya hotel munich city|h|||Sandstraße 7|80335||1wn|1ys|o
+elaya hotel munich schwabing|h|4||Domagkstraße 26|80807||26q|29n|o
+fab Hotel|h|||Pfanzeltplatz 11|81737||1jg|2ju|o
+gambino hotel CINCINNATI|h|||Auguste-Kent-Platz 4|81549||1hq|2cs|o
+goethe|mh||||||1wj|1le|o
+guenstigschlafen24|ah|||Verdistraße 104|81247||21m|19x|o
+guenstigschlafen24|ah|||Verdistraße 21|81247||21a|1e9|o
+guenstigschlafen24.de|ah||||||21l|1aw|o
+guenstigwohnen24.de|h|||Neufeldstraße 20|81243||1w8|15r|o
+ibis Hotel Muenchen City Ost|h|2||Berg-am-Laim-Straße 125|81673||1rs|2iv|o
+k+k Hotel|h|||Albert-Roßhaupter-Straße 4|||1oa|1u8|o
+mk|h||||||1tr|20k|o
+mk Hotel|h|2||Einsteinstraße 34|81675||1tf|2bh|o
+my Hostel|ah|||Stahlgruberring 15|||1sm|2tz|o
+myMinga 13|h|||Lindwurmstraße 13|80337||1sh|21g|o
+myMinga 14|h|||Lindwurmstraße 13|80337||1se|21g|o
+myMinga 4|h|||Fliegenstraße 4|80337||1sj|21p|o
+relexa hotel|h|||Schwanthalerstraße 58-60|80336||1u1|1z0|o
+the niu Brass|h|||Moosacher Straße 45|80809||27j|203|o
+the niu Loco|h|||Frankfurter Ring 228|80807||27c|2d8|o
+vi vadi hotel bayer 89|h||||||1ud|1y0|o
+2-Rent|ap|||Aubinger Straße 162|81243||1yr|y2|mo
+AMH Wohnen auf Zeit|ap|||Wasserburger Landstraße 47|81825||1p2|2w8|mo
+Appartment München Isartor|ap|||Ländstraße 6|80538||1sx|27e|mo
+Boarding@D9 GmbH|x|||Dorpater Str. 9|81927||||m|1
+Brera Serviced Apartments|ap|||Petra-Kelly-Straße 3|80797||20q|1z6|mo
+Carl Appartements|ap||||||1py|2va|mo
+CityHome Ferienwohnungen|ap|||Karlstraße 44|80333||1w1|20l|mo
+Concept Living Munich|ap|||Pfälzer-Wald-Straße 2|81539||1nn|2ay|mo
+DD Suites|ap|||Flößergasse 5|||1l8|1u3|mo
+EasyStreet Munich City East|ap||||||1iu|2o8|mo
+El Patio|ap|||Zillertalstraße 29|||1p4|1s8|mo
+Gästeapartment groß, wagnisART|ap|||Fritz-Winter-Straße 12|||26u|2aw|mo
+Gästeapartment klein, wagnisART|ap|||Fritz-Winter-Straße 12|||26t|2av|mo
+Hôtel (nom non renseigné)|h||||||1zy|26w|mo
+Kalm Stay|ap|||Pfanzeltplatz 12|81737||1jj|2jo|mo
+Kempinski Royal Residence Nymphenburg|ap||||||205|1ly|mo
+Lumen Homes|ap|||Herrnstraße 13|80539||1tj|26k|mo
+Max Lodging|ap|||Krüner Straße 33|||1op|1qh|mo
+Südwink Studentenapartments|ap|||Constanze-Hallgarten-Straße 6|81379||1i5|1lv|mo
+Timehouse|x|||Leopoldstraße 204a|80804||||m|1
+WiFi Hotspot|ap|||Renatastraße 14|||1x5|1rp|mo
+Wunderlocke Sendling|ap|||Hofmannstraße 45|81379||1ir|1rh|mo

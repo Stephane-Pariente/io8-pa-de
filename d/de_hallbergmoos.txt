@@ -1,0 +1,18 @@
+@de_hallbergmoos|48.2|11.6|de|Hallbergmoos
+Hampton by Hilton Munich Airport South|h||240|Am Söldnermoos 2|85399||10k|12z|o
+Airport Hotel Regentpark|h|4||Wilhelmstraße 1;5|85399||z2|15i|o
+Alter Wirt Hotel|h|||Hauptstraße 66|85399||uk|14n|o
+Arthotel ANA Munich Airport|h|||Lilienthalstraße 9|85399||zz|11w|o
+B&B Munich Airport Hotel|h|||Messerschmittstraße 1|85399||10a|101|o
+Flightgate Munich Airport|h|||Zeppelinstraße 1|85399||10n|129|o
+Gästehaus am Flughafen|h|||Ismaninger Straße 98|85399||13a|10o|o
+Hallbergerhof|h|||Theresienstraße 50|85399||xv|14z|o
+Hotel Daniel´s|h|||Hauptstraße 11|85399||uv|169|o
+Hotel Garni »Haus zum Gutenberg«|h|||Tassiloweg 18|85399||z6|16y|o
+Mövenpick Hotel München Airport|h|4||Ludwigstraße 43|85399||10j|13k|o
+Neuwirt|h|||Hauptstraße 51|85399||ua|13b|o
+Premier Inn Munich Airport Süd|h|||Ludwigstraße 2|85399||102|16i|o
+Regent Park Appartements|h|3||Karlstraße 5|85399||zb|14q|o
+Soller Business Hotel|h|||Lilienthalstraße 1-3|85399||zs|12g|o
+ibis München Airport Süd|h|||Ludwigstraße 42|85399||10w|138|o
+prizotel München-Airport|h|||Lilienthalstraße 13|85399||104|11j|o

@@ -1,0 +1,6 @@
+@de_heist|53.5|9.5|de|Heist
+Haselauer Landhaus Hotel & Restaurant|h||18|Dorfstraße 10|||18v|y3|o
+Hasenkampf Ferienwohnung|mh|||Hauptstraße 78|25492||179|1as|o
+Holsteiner Hof|h|||Großer Ring 51|25492||175|16f|o
+Hotel Lindenhof|h|||Großer Ring 7|25492||16n|17j|o
+Pension Daniela Roth|mh|||Hauptstraße 49|25492||16t|17z|o

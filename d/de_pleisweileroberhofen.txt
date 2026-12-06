@@ -1,0 +1,5 @@
+@de_pleisweileroberhofen|49.0|7.9|de|Pleisweiler-Oberhofen
+Gästezimmer Hammer|mh||3||||wm|sq|o
+Landhotel Hauer|h|||Hauptstraße 31|76889||x7|v1|o
+St. Urbanshof Gästehaus Walter|mh||||||x5|uk|o
+Ferienwohnungen Karl Klein|ap||||||vz|sn|mo

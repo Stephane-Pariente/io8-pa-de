@@ -1,0 +1,10 @@
+@de_heringen|50.7|9.8|de|Heringen
+Pension am Werraufer|h||8|Apothekerstraße 13|36266||1h0|1kn|o
+Gästehaus Mäder-Trieschmann|mh||7|Hersfelder Straße 13|36266||1lp|1nl|o
+Hotel Gunkel|h||6|Wagnersgasse 6|36266||1ge|1lf|o
+Pension Blüthgen|mh||6|Oberland 3|36266||1fn|1kw|o
+Alt Heringen|mh||4|Fuldische Aue 7|36266||1gs|1mb|o
+Gästezimmer Heger|mh||3|Festplatz 3|36266||1nv|1ma|o
+Pension Winkelhardt|mh|||Langenthaler Straße 22|36266||17r|1i0|o
+Thüringer Hof|h|||Hauptstraße 46|36266||1gm|1mi|o
+Weber's Eck|mh|||Landecker Straße 20|36266||19e|1if|o

@@ -1,0 +1,24 @@
+@de_achim|52.8|8.8|de|Achim
+Gieschens Hotel|h||50|Obernstraße 12|28832||1n8|1sl|o
+Bootshaus|h|4|45|Uesener Weserstraße 17|28832||1it|1xg|o
+Haberkamp|h|3|31|Uphusener Dorfstraße 1|28832||1ri|1bh|o
+Landhaus Wesermarsch|h|3|25|Verdener Straße 114|28832||1j2|24l|o
+Hotel Bremer Kreuz|h||12|Uphuser Heerstraße 76|28832||1ro|1ak|o
+Pension Dohrmann|mh||5|Philosophenweg 18|28832||1n7|1qs|o
+Radler-Pension Bormann|mh||2|Rilkestraße 9|28832||1ky|1xt|o
+Best Western Hotel Achim Bremen|h|3||Zum Klümoor 7|28832||1sx|18i|o
+Gasthaus Gerken|h|||Uphuser Heerstraße 55|28832||1rq|1at|o
+Gestüt Buchenhof|mh||||||1ma|146|o
+Gästehaus Schlossgarten|h||||||1i5|2fb|o
+Pension Aukamp-Dancker|mh||||||1m4|1vr|o
+Pension Carmela Gäde|mh||||||1oq|1mo|o
+Privatpension Fischer|mh||||||1os|1jw|o
+Gästehaus Sonnenberg|ap||3|Auf dem Sonnenberg 12A|28832||1is|29k|mo
+Ferienwohnung "Am Werder"|ap||2|Am Werder 61|28832||1mh|1o5|mo
+Haus Vogelsang|ap||2|Hünenburg 28|28832||1iz|1zs|mo
+Moritz an der Weser|ap||2|Meßterfeld 14|28832||1iv|22e|mo
+Haus Mühlenberg|ap||1|Am Alten Mühlenberg 7|28832||1jc|24w|mo
+FeWo Ingrid Helmich|ch||||||1no|1ve|mo
+FeWo Margit Köstens|ch||||||1mr|1wt|mo
+Ferienwohnung Hogrefe|ap||||||1nl|1vp|mo
+Haus Sonnengarten|ch||||||1sh|1ag|mo

@@ -1,0 +1,16 @@
+@de_roetgen|50.5|6.0|de|Roetgen
+Gut Marienbildchen|h||7||||17s|1g6|o
+Ferienhaus Mende|mh||||||12c|1o0|o
+Ferienhäuser Petra & Martina|mh||||||13m|1n2|o
+Gästehaus Hotel Eifelsteig|h|||Bundesstraße 20|52159||14q|1fd|o
+Gästehaus Plum|mh||||||13y|1mf|o
+Hotel am Eifelsteig|h||||||14n|1fa|o
+Pension Britta|mh||||||157|1gf|o
+Auenland Mulartshütte - Familien- und Jugendbildungshof|ch||||||1k5|1s3|mo
+Eifelbarn|ch|||Schwerzfelder Straße 40a|52159||122|1fu|mo
+Ferienhaus Marienkapelle|ch|||Hauptstraße 103|52159||15w|1jp|mo
+Ferienwohnung Haus Gabriele|ap||||||168|1j2|mo
+Ferienwohnungen am Eifelsteig|ap||||||16b|1il|mo
+Maison d'hôtes (nom non renseigné)|mh|||Zweifaller Straße 53|52159||1k2|1s5|mo
+Zum Kraßen Landhaus|ap||||||12i|1ga|mo
+Zur Buche|ap||||||12b|1mn|mo

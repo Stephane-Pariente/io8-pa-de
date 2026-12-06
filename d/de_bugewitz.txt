@@ -1,0 +1,6 @@
+@de_bugewitz|53.6|13.7|de|Bugewitz
+Ferienhof Gerd Wagner|mh|||Dorfstraße 29|17398||1h5|100|o
+Haus Lena|mh||||||1bv|1hv|o
+Appartement touristique (nom non renseigné)|ap||||||1wj|xh|mo
+Ferienanlage Kamp|ap|||Kamp 10|17398||1ve|15p|mo
+Ferienwohnung Jatho|ap|||Dorfstraße 36a|||1gs|10g|mo

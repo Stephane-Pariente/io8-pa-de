@@ -1,0 +1,9 @@
+@de_altenbeken|51.6|8.7|de|Altenbeken
+Hotel Pension Mertens|h|2|11|Christian-Schütze-Straße 1|33184||19c|1up|o
+Gästezimmer Lueke|mh|||Bahnhofstraße 4|33184||19p|1v6|o
+Wolfram Schultz - Stille & Kraft|ah|||Dumberg 1|33175||1au|1iq|o
+Zum Uhlengrund|h|||Osningstraße 17|33184||un|1wg|o
+Appartement touristique (nom non renseigné)|ap|||Hüttenstraße 100|33184||176|1y1|mo
+Egge-Resort|ap|||Rehbergstraße 7-7g|33184||19n|1x3|mo
+Ferienwohnung Brigitta|ap|||Peter-Hille-Weg 12|33184||19g|1yu|mo
+Vogelvilla|ap|||Eggering 80a|33184||18r|1z8|mo

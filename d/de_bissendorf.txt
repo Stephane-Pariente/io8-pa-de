@@ -1,0 +1,15 @@
+@de_bissendorf|52.1|8.0|de|Bissendorf
+AR Artroom Boarding Apartment|h||||||11m|1a3|o
+Catharina Hoeve Bed & Breakfast|mh|||Schledehauser Straße 16|49324||18u|29v|o
+Haus Ossenbrock|mh|||Ossenbrocker Weg 1|49143||1gp|1m3|o
+Hünerbein´s Posthotel|h|||Bergstraße 2|49143||1el|1uh|o
+Sommerfrische im Grünen|mh|||Zu den Höfen|49143||13v|15x|o
+Apartement Rosengarten|ch|||Am Eistruper Berg 11|49143||140|13a|mo
+Drees|ch|||Kuhweg 14|49143||xg|1g8|mo
+Ferienwohnung Am Südhang|ap|||Niederberger Mark 35|49143||19i|1wv|mo
+Ferienwohnung Am Tulpenbaum|ap|||Am Tulpenbaum 9|49143||1e4|1tf|mo
+Ferienwohnung Gladiolenfarm|ap|||Hauptweg|49143||1k6|1yl|mo
+Ferienwohnung Heuers Hof|ap|||Langewandweg|49143||188|1xr|mo
+Kiesel-Schubert|ch|||Wamhofsweg 5|49143||x3|1gx|mo
+Mandrella|ch|||Kottenkamp 3|49143||1ky|1y9|mo
+Mozartstraße|ch|||Mozartstraße 6|49143||111|1a8|mo

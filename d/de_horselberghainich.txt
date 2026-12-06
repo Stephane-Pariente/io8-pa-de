@@ -1,0 +1,10 @@
+@de_horselberghainich|50.8|10.3|de|Hörselberg-Hainich
+Pension Ponyhof|h|||Weiße Gasse 7|99820||1q4|1ml|o
+Schlosshotel am Hainich|h|||Hauptstraße 98|99820||1pu|1nf|o
+Talstation B&B|mh||||||21h|1gs|o
+Zum Bärenjäger|mh|||Am Hörselberg 2|99820||13n|18s|o
+Zum Herrenhaus|h|||Schloßstraße 10|99820||1qj|19k|o
+Ferienhaus am Hainich|ap||||||21f|1i2|mo
+Ferienhof am Biberbach|ap||||||1qk|19w|mo
+Ferienhäuser Hainichhöhe|ch|||Schloßgasse 76|99820||214|1gu|mo
+Gerstels Ferienhof|ap||||||21i|1gx|mo

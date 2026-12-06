@@ -1,0 +1,5 @@
+@de_stutzengrun|50.4|12.3|de|Stützengrün
+Lichte Aue|h|||Bärenwalder Straße 14|08328||15v|1vc|o
+Zum Torfstich|mo|||Hauptstraße 43|08328||16t|27s|o
+Appartement touristique (nom non renseigné)|ap||||||13x|1vk|mo
+Berggasthof Kuhberg|ap|||Schönheider Straße 90a|08328||xh|1j9|mo

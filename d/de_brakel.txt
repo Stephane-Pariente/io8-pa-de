@@ -1,0 +1,5 @@
+@de_brakel|51.5|9.0|de|Brakel
+Brakeler Hof|mh|||Am Markt 1|33034||1oe|1f5|o
+Hotel Waldschänke|h|||Brunnenallee 80|33034||1sp|1fd|o
+Schloß Gehrden|h|||Schloßstraße 6|33034||16k|x3|o
+Chalet (nom non renseigné)|ch||||||23j|1fq|mo

@@ -1,0 +1,9 @@
+@de_burrweiler|49.1|7.9|de|Burrweiler
+Weinhotel und Kellerei Am Schloßberg|h||14|Am Schloßberg 1|76835||15z|1ds|o
+Gästehaus "Am Schäwer"|mh||4|Am Schäwer 4|76835||14y|1c2|o
+Burrweilerhaisl|ap|||Gaisbergstraße 3|76835||15r|1cp|mo
+Burrweilerhof|ap|||Gaisbergstraße 1|76835||15r|1cn|mo
+Ferienwohnung unter der Kapelle|ap||||||169|1c8|mo
+Gästehaus Eberle|ap|||Böchinger Straße 3|76835||14s|1e3|mo
+Haus Schlossbergblick|ap|4||Im Immengarten 6|76835||16g|1cd|mo
+Wein- u. Sektgut Klemens Weber|ap|||Hirtenstraße 3|76835||16d|1c0|mo

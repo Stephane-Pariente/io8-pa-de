@@ -1,0 +1,9 @@
+@de_rottenbach|49.0|10.8|de|Röttenbach
+Fischküche Fuchs|mh|||Hauptstraße 62|91341||556|yd|o
+Hotel Krebs|h|||Mühlbergstraße 6|91341||54f|ye|o
+Landhauspension Babs|mh|||Sandstraße 26|91341||53b|z5|o
+Ferienwohnung Familie Wahl|ap|||Bachstraße 4|91341||55l|zl|mo
+Ferienwohnung Fuchs|ap||||||52v|vo|mo
+Ferienwohnung Karola Alker|ap|||Bachstraße 2|91341||55m|zh|mo
+Modern Living|ap|||Sandacker 4|91341||53m|wg|mo
+Sonnentag West|ap|||Am Obstgarten 6|91187||16s|1nw|mo

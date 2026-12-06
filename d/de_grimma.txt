@@ -1,0 +1,18 @@
+@de_grimma|51.0|12.5|de|Grimma
+Zur Linde|mh||7||||1kl|2k0|o
+Gasthaus und Pension zur Loreley|mh||5|Straße des Kindes 1|04668||1y6|22a|o
+Freizeit- und Pfadfinderheim Höfgen|ah|||Höfgener Dorfstraße 11|04668||1m6|1yn|o
+Garni Altstadthotel|h|||Brückenstraße 12|04668||1u1|1s1|o
+Gasthof zu Förstgen|mh||||||1gx|27i|o
+Goldenes Schiff|h|||Leipziger Platz 6|04668||1sl|1qk|o
+Gästehaus Kloster Nimbschen|mh|||Nimbschener Landstraße 2|04668||1nw|1ve|o
+Hospitalschenke|mh||||||1s5|1up|o
+Hotel Kloster Nimbschen|h|||Nimbschener Landstraße 1|04668||1o3|1ux|o
+Obstland-Hotel Sachsenperle|h||||||1lr|2si|o
+Pension Scheibe|mh|||Alte Salzstraße 12|04668||1k1|1j2|o
+Pension am Rittergut Grimma|mh|||Bahrener Straße 9c|04668||1yc|1v3|o
+Schloss Gattersburg|h|||Colditzer Straße 3|04668||1ri|1qi|o
+Zur Schiffsmühle|h|3|||||1nq|1xi|o
+Alte Käserei|ch|||Feldseite 3|04668||1en|27u|mo
+Ferienwohnung Heller|ap|||Am Grünen Winkel 22|04668||249|26w|mo
+Ferienwohnung Stieler|ap|||Mittelstraße|04668||1ya|1ue|mo

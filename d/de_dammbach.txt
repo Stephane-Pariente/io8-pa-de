@@ -1,0 +1,13 @@
+@de_dammbach|49.7|9.2|de|Dammbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension Waldfrieden|mh||21|Wildensee 74|||10n|17b|o
+Aubachtal|mh|||Hof Wildensee 6|||xq|17f|o
+Ferschenmühle|h|3|||||19s|12x|o
+Geißhöhe|mh||||||13t|wl|o
+Haus Martin|mh|||Hof Wildensee 3|||xi|17a|o
+Hotel-Landgasthof Oberschnorrhof|pe|||Oberschnorrhof 3|63874|||||1
+Oberschnorrhof|h||||||19c|151|o
+Pension Tannenhof|mh|||Wildensee 73|||zz|177|o
+Wald Hotel Heppe KG|h|3||Heppe 1|63874|||||1
+Waldhotel Heppe KG|h|3||Heppenweg 1|63874||12m|13d|o
+Tinyhouse im Wald|x|||Heppe 1|63874||||m|1

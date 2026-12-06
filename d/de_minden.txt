@@ -1,0 +1,23 @@
+@de_minden|49.7|6.3|de|Minden
+Lindgart Hotel|h|4|101|Lindenstraße 52|32423||jy1|k67|o
+Victoria Hotel|h|4|32|Markt 11|32423||jyw|k73|o
+Simeons Herberge|ah||3||||jye|k5t|o
+Gästehaus Exquisit|mh||||||k2z|k0o|o
+Gästehaus Neises|mh|3||Hauptstraße 20|54310||yn|1aw|o
+Hotel "FairSchlafen"|h|||Hermannstraße 46|32423||k17|k9m|o
+Hotel Bad Minden|h|||Portastraße 36|||jvq|k2n|o
+Hotel Exquisit|h|3||In den Bärenkämpen 2a|32425||k33|k0p|o
+Hotel Koch-Schilt|h||||||14p|17b|o
+Hotel Kronprinz|h|||Friedrich-Wilhelm-Straße 1-3|32423||jzc|kb9|o
+Hotel Marbella|h|||Marienglacis 45|32427||k0f|k69|o
+Hotel Silke|h|||Fischerglacis 21|||k0b|k80|o
+Hotel-Restaurant An der Sauer|h|||Edinger Straße 12|54310||y2|1c5|o
+Marienresidenz|mh|||Marienstraße 70a|32427||k1t|k6s|o
+Naturfreundehaus Häverstädt|ah|||Am Hang 5|32429||jpk|ju1|o
+Pension Ferring|mh|||Hauptstraße 7|54310||ye|1as|o
+Zum Golfstuebchen|h||||||vn|10r|o
+Zum Kühlen Grunde|h|||Königstraße 245|32427||k0z|jtp|o
+Zur Quelle|h|||Petershäger Weg 52|32427||k2i|jsx|o
+Zur alten Bäckerei|h|||Kutenhauser Dorfstraße 24|32425||kbw|k28|o
+Appartement touristique (nom non renseigné)|ap||||||15y|18j|mo
+Maison d'hôtes (nom non renseigné)|mh||||||jum|jtt|mo

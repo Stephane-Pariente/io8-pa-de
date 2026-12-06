@@ -1,0 +1,8 @@
+@de_utzerath|50.1|6.8|de|Utzerath
+Bahnhof Utzerath|ch||8|Am Bahnhof 1|54552||118|10e|mo
+Broste-Haus|ap|||Auf dem Zaumerich 1|54552||xk|114|mo
+Chalet (nom non renseigné)|ch||||||um|112|mo
+Eifel erleben|ap|||Darscheider Straße 8|54552||xv|11h|mo
+Eifelromantik|ap|||Auf dem Zaumerich 4|54552||xk|110|mo
+Gestüt Pfauenhof|ap|||Bahnhofstraße 19|54552||yj|11b|mo
+Reiterferien in der Eifel|ap||||54552||x1|10m|mo

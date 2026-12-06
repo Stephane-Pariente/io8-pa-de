@@ -1,0 +1,6 @@
+@de_heikendorf|54.2|10.0|de|Heikendorf
+Strandhotel Seeblick|h|||Uferweg 2|24226||1dt|1ip|o
+Appartement touristique (nom non renseigné)|ap|||Memelstraße 8|24226||1d6|1lc|mo
+Probsteier Ferienhäuser|ch|||Teichtor 8|24226||1at|1k8|mo
+Witt-Huus Möltenort|ap|||Strandweg 8|24226||1d5|1il|mo
+Zur Schönen Aussicht|ch|||Uferweg 5|24226||1dx|1j7|mo

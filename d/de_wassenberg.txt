@@ -1,0 +1,22 @@
+@de_wassenberg|50.9|6.0|de|Wassenberg
+Alma|h|||Steinkirchener Straße 3|41849||1px|sa|o
+Burg Wassenberg|h|||Auf dem Burgberg 1|41849||1jp|17t|o
+Effelder Bürgerstube|h|||Mückenstraße 19|41849||1r6|t5|o
+Hotel Restaurant Zur Post|h|||An St. Martinus 18|41849||1fr|156|o
+Hotel-Restaurant Alt Wassenberg|h|||Roermonder Straße 2|41849||1ji|17a|o
+Landhaus Effeld|h|||Dorfstraße 11|41849||1q9|sm|o
+Narasinga|h|||Dorfstraße 9|41849||1qa|sj|o
+Ohlenforst "Vis à Vis" Aparthotel|ap|||Kreuzstraße 5|41849||1q4|s3|o
+Ferienhaus "Gitstapper Hof"|ch|||Gitstapper Hof|41849||1ts|ui|mo
+Ferienhaus Crämer|ch||||||1qh|t4|mo
+Ferienhaus Elsum|ch|3||Elsumer Weg 29|41849||1my|146|mo
+Ferienwohnung "Am alten Bahnhof"|ap|3||Bahnhofstraße 9|41849||1kq|17h|mo
+Ferienwohnung "Casadimoma"|ap||||||1ja|17j|mo
+Ferienwohnung Busch|ap|||Mückenstraße 18|41849||1r4|ta|mo
+Ferienwohnung Cremers|ap|2||Lendenweg 2|41849||1rd|tc|mo
+Ferienwohnung Hilgers|ap|3||Steinkirchener Straße 31|41849||1p5|s4|mo
+Ferienwohnung Küppers|ap|4||Ohe 4A|41849||1i1|114|mo
+Ferienwohnung von der Forst|ap|||Tannenwaldstraße 23|41849||1ku|19c|mo
+Ferienwohnungen "Am alten Roßtor"|ap|||Am Roßtor 14|41849||1jl|171|mo
+Ferienwohnungen Thissen|ap|||Steinkirchener Straße 27A|41849||1p6|sa|mo
+Ponyhof am Obstsortengarten|ch|||Auf der Hees 1|41849||1no|1fr|mo

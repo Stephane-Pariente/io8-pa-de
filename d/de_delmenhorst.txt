@@ -1,0 +1,7 @@
+@de_delmenhorst|52.9|8.5|de|Delmenhorst
+City Hotel|h||45|Bahnhofstraße 16|27751||166|100|o
+Hotel Goldenstedt|h||||||11b|16c|o
+Hotel Gut Hasport|h||||||ym|193|o
+Pension Kawa|h||||||14m|17j|o
+Thomsen|h|||Bremer Straße 186|27751||16k|194|o
+Zum Burggrafen|h|||Brauenkamper Straße 28|27753||144|t4|o

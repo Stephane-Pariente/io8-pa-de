@@ -1,0 +1,6 @@
+@de_sulzbachandermurr|48.8|9.3|de|Sulzbach an der Murr
+Eschelhof|ah||||||1dd|1mf|o
+Gasthof Krone|h|||Haller Straße 1|71560||1kb|1jw|o
+Sulzbacher Hof|h|||Flurstraße 2|71560||1km|1hz|o
+Ferienwohnung Fischbachhof|ap|||Fischbachweg 70|71560||1mp|1k0|mo
+Ferienwohnung Weishaar|ap|||Im Märchengarten 22|71560||1in|1tp|mo

@@ -1,0 +1,25 @@
+@de_falkenstein|48.9|8.2|de|Falkenstein
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Bernstein Schloss Meisdorf (Neueröffnung 2025)|h|||Allee 5|06463||lmj|nt1|o
+Cafe Gruber|mh||||||1iw|x2b|o
+Ferienresidenzen Falkenstein|pe|||Regensburger Straße 16-18 und Arracher Weg|93167|||||1
+Gasthaus Simmel Richard|pe|||Woppmannszell 5|93167|||||1
+Hotel am Schlosspark|h|3||Rodinger Straße 5|93167||1jf|x2m|o
+Hotel-Gasthof Zur Post|pe|||Marktplatz 8|93167||1j1|x2i||1
+Marias Cafe Pension|h|||Kaiserweg 11|93167||1i1|x30|o
+Marias Restaurant Pension|pe|||Kaiserweg 11|93167|||||1
+Pension Schwarz|mh||||||1hv|x28|o
+Wagner Bauernhof|pe|||Kirchstraße 9|93167|||||1
+Maison d'hôtes (nom non renseigné)|mh||6|Gartenhaus|06543||lfq|nsi|mo
+Ferien mit Mau und Wau|ap|||Badstr. 1-5|93167||||m|1
+Ferienhaus Am Waldrand|ap|||Badstr. 1-5|93167||||m|1
+Ferienhaus Brandt|ap|||Badstraße 1-5, Haus 22|93167||103f|1cn|m|1
+Ferienhaus Casa Pasquetti|ap|||Badstr. 1-5, Haus 1|93167||||m|1
+Ferienhaus Dreiklang|ap|||Badstraße 1-5|93167||||m|1
+Ferienhaus NaturPur|ap|||Badstr. 1 - 5, Haus 25|93167||||m|1
+Ferienhaus Staib|ap|||Badstraße 1-5, Ferienpark Haus 27|93167||||m|1
+Ferienpark Falkenstein|ap|||Badstraße 1-5|93167||1it|wyp|m|1
+Ferienwohnung - Am Goldsteig ****|ap|||Steinerstraße 2|93167||||m|1
+Forellenhof Adlmühl|ap|||Mühlweg 11a|93167||||m|1
+KnallerbsenHof|ch|||2|93167||1ej|xct|mo
+Mistlhof|ap|||Mistlhof 4|93167||||m|1

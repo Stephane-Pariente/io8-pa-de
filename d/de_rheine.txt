@@ -1,0 +1,21 @@
+@de_rheine|52.1|7.3|de|Rheine
+Freye|h||30|Emsstraße 1a|48431||1di|12b|o
+Landhotel Hopster|h||17|Alte Hopstener Straße 26|48429||1i9|1ax|o
+Altes Gasthaus Rielmann|h|||Bergstraße 229|48429||1ky|1bu|o
+Altstadt Hotel|h|||Tiefe Straße 30|48431||1e2|11u|o
+Cascada Hotel Rheine (by Hackmann)|h|||Humboldtplatz 8|48429||1ec|12y|o
+DJH Jugendherberge|ah||||||1dd|17l|o
+Die Villa|h|||Feuerstiege 13|48432||10f|1hf|o
+Golfhotel Reine-Mesum|h|3|||||uz|1a0|o
+Hotel & Restaurant Borcharding|h|||Alte Bahnhofstraße 13|48432||zi|1gp|o
+KUBUS Tagungshaus Bentlage|h||||||1j9|wt|o
+Kloster Bentlage|h||||||1k4|zx|o
+Landgasthaus Eggert|h|||Schwanenburg 7|48432||13i|1pz|o
+Lücke|h|||Heiliggeistplatz 1a|48431||1dx|12u|o
+Zum Alten Brunnen|h|||Dreierwalder Straße 25-27|48429||1f4|14y|o
+Appartement touristique (nom non renseigné)|ap|||Reidstraße 15|48429||1ke|1a9|mo
+Appartement touristique (nom non renseigné)|ap|||Haarskamp 8|48429||1k6|1b8|mo
+Ferienhaus Wüller|ch|||Südstraße 53|48432||10b|1o4|mo
+Ferienwohnung "Waldblick"|ap|||Am Kellersberg 29|48432||14k|1qf|mo
+Ferienwohnung Elter Sand|ap|||Hellhügelweg 30|48432||11l|1nr|mo
+Ferienwohnung Elter Wassermühle|ap|||Zum Hermannsweg 16|48432||13c|1r1|mo

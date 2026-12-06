@@ -1,0 +1,13 @@
+@de_prenzlau|53.1|13.6|de|Prenzlau
+Gäste-und Seminarhaus UckerWelle|h|||Brüssower Allee 48a|17291||1pi|24n|o
+Hopsis Radlerglück|mh|||Dorfstraße 65|17291||24l|1x9|o
+Hotel Overdiek|h|3||Baustraße 33|17291||1ng|20t|o
+Hotel Uckermark|h|3||Friedrichstraße 2|17291||1ni|20c|o
+Pension Sonnenschein|mh|||Friedhofstraße 21|17291||1ky|21f|o
+Pension Uckerblick|mh|||Mühlenpforte 1|17291||1mv|1x8|o
+Pension am Tanger|h|||Basedower Straße 10|17291||1zj|1hr|o
+Wendenkönig|h|||Neubrandenburger Straße 66|17291||1oy|1wi|o
+Zimmervermietung "Zum Ollen Voss"|mh|||Schwedter Straße 32|17291||1m1|22j|o
+Auf Müllershof|ch|||Ewaldshof 7|17291||1fp|2k8|mo
+Ferienhaus Weidemeier|ch|||Zum Gutshof 17|17291||1n9|1m6|mo
+Gästehaus Meilicke|ch|||Siedlungsstraße 39a|17291||1qo|25a|mo

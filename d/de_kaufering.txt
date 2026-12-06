@@ -1,0 +1,5 @@
+@de_kaufering|47.9|10.7|de|Kaufering
+Hotel Rid|h||80|Bahnhofstraße 24|86916||1ej|16x|o
+Gasthaus Förg|mh||||||1h8|1ne|o
+Gasthof zur Brücke|mh|||Brückenring 1|86916||1h3|1cm|o
+Ferienhaus am Lech|ch|||Mühlgasse 12|86916||1hp|1c3|mo

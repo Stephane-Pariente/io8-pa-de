@@ -1,0 +1,6 @@
+@de_bosel|52.8|7.8|de|Bösel
+Hotel Sommer|h|||Bahnhofstraße 11|26219||1kc|16l|o
+Ferienwohnung Haus am Sportzentrum|ap|||Jahnstraße 6|26219||1ks|17l|mo
+Ferienwohnung Stratmann|ch|||Neuland 10|26219||1mf|1c9|mo
+Haus "Am Reiherweg"|ap|||Azaleenstraße 7|26219||1ka|14m|mo
+Petra's Gästehaus|ap|||Beethovenstraße 3|26219||1ia|168|mo

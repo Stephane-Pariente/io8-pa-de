@@ -1,0 +1,10 @@
+@de_badlangensalza|50.9|10.5|de|Bad Langensalza
+Alpha Hotel|h|||Kurpromenade 1|99947||1lk|166|o
+Bergstube|h|||Bergstraße 7|99947||1mh|145|o
+Eichenhof|mh|||Schulgasse 42|99947||1b7|1dx|o
+L.A.-Chicago|h||||||1k5|1ca|o
+Pension "Zur Lohgerberei"|mh||||||1mm|14r|o
+Pension am Stiftsgut|mh|||An der Unstrut 6|99947||1lr|1n7|o
+Sante Royale Hotel|h|||Parkstraße 1|99947||1nh|14d|o
+Zur Weintraube|h|||Mühlhäuser Straße 11|99947||1m6|13u|o
+Residenz am Kurpark|ap|||Grabenweg 5|99947||1n2|15h|mo

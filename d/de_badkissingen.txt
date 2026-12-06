@@ -1,0 +1,40 @@
+@de_badkissingen|50.0|9.8|de|Bad Kissingen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+DJH Jugendherberge Der Heiligenhof|ah|3|88|Alte Euerdorfer Straße 1|97688||1dv|21p|o
+Dappers Hotel / Spa / Genuss|h|4|27|Menzelstraße 21|97688||1i8|265|o
+Kurparkhotel "Das Kleinod"|h||11|Kurhausstraße 18|97688||1i2|256|o
+Am Ballinghain|mh||||||1fw|27q|o
+Aparthotel Hohenzollern|h|4||Kurhausstraße 29|97688||1hm|25c|o
+Apartmenthotel New Angela|h|||Rosenstraße 1|97688||1iz|237|o
+Bayerischer Hof|h||||||1jy|240|o
+Bristol Hotel Bad Kissingen|h||||||1j7|23k|o
+Gästehaus Salfner|h|||Kurhausstraße 24|97688||1hm|256|o
+Haus Hotel Frankenland|h|||Frühlingstraße 11|97688||1iz|25l|o
+Haus Vay|mh||||||1jz|246|o
+Hotel & Restaurant Bayerischer Hof|h|||Maxstraße 9|97688|||||1
+Hotel Fontana|h|||Marbachweg 2|97688||1jb|22w|o
+Hotel Frankenland|h|4||Frühlingstraße 11|97688||1j5|25x|o
+Hotel Krone am Park|h|||Kurhausstraße 14|97688||1i5|258|o
+Hotel Pension Villa Arnold|h|||Menzelstraße 23|97688||1i3|263|o
+Hotel Saxonia|h|3||Bergmannstraße 5|97688||1hu|266|o
+Hotel Sonneneck|h|||Rosenstraße 18|97688||1jb|22o|o
+Hotel Sonnenhügel Bad Kissingen|h|3||Burgstraße 15|97688||1gz|28e|o
+Hotel Weißes Haus|h|||Kurhausstraße 11a|97688||1i9|25b|o
+Jugendhaus am Ludwigsturm|ah||||||1k4|1zn|o
+Kaiserhof Victoria|h|||Am Kurgarten 5-7|97688||1iq|253|o
+Kurvilla "Am Park"|h|||Bismarckstraße 46|97688||1hs|23l|o
+Parkhotel Cup Vitalis|h|||Menzelstraße 19|97688||1hz|26k|o
+Parkwohnstift Bad Kissingen|h|||Heinrich-von-Kleist-Straße 2|97688||1iy|1yr|o
+Pension Münchner Kindl|mh|||Grabengasse 3|97688||1je|24w|o
+Residenz am Rosengarten|h|||Theresienstraße 8|97688||1jm|23w|o
+Rhönkitz|h|||Martin-Luther-Straße 1|97688||1j7|25j|o
+Romantik Laudensacks Parkhotel|h|||Kurhausstraße 28|97688||1h0|253|o
+Villa Amber|h|||Schönbornstraße 20|97688||1is|22b|o
+Villa Spahn|h|||Boxbergerstraße 5|97688||1jh|22o|o
+Villa Thea|h|||Theresienstraße 12|97688||1jk|23z|o
+Vital-Hotel Erika|h|||Prinzregentenstraße 23|97688||1ig|25x|o
+Westpark Hotel|h|||Rosenstraße 2|97688||1j2|23c|o
+Bella Flora|ap||4|Schönbornstraße 3b|97688||1ir|238|mo
+Ferienturm "Zur ehemaligen Umspannstation Poppenroth"|ap|||Poppenrother Straße 44a|97688||1rj|1h7|mo
+Haus Mittmann|ap||||||1gk|24v|mo
+Haus Rhönblick|ap|||Menzelstraße 14|97688||1ie|264|mo

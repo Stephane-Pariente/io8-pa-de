@@ -1,0 +1,5 @@
+@de_grunwald|47.9|11.4|de|Grünwald
+Alter Wirt|h|3|50|Marktplatz 1|82031||12w|y6|o
+Appartement-Hotel Hölzl|h|||Rathausstraße 4|82031||134|xy|o
+Gästehaus Sedlmair|h|||Wendelsteinstraße 13|82031||10l|yj|o
+Schloßhotel Grünwald|h|||Zeillerstraße 1|||13l|x9|o

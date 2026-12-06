@@ -1,0 +1,53 @@
+@de_mirow|53.1|12.6|de|Mirow
+Landhotel "Am Peetscher See"|h||15|Peetsch 23|17252||16t|1x2|o
+Restaurant & Café Hotel Seepromenade|h||11|Rudolf-Breitscheid-Straße 49|17252||1do|1ns|o
+Pension Fischerhaus|mh||3|1|17252||209|2lr|o
+14 a+b|mh||||||1dv|1jm|o
+Alte Schlossbrauerei|h|||Schloßinsel 3|17252||1cv|1m4|o
+Aparthotel Seepanorama|h|||Seestraße 7|17252||1k6|1lw|o
+Biohof Diemitz|mh|||Dorfstraße 28|17252||sd|1r8|o
+Gasthaus & Pension Ex|mh|||Retzower Straße 8|17252||1dz|1je|o
+Gästehaus Biohof Diemitz|mh||||||s8|1qo|o
+Herrenhaushotel Fleether Mühle|h|||Fleether Mühle 1|17252||xi|207|o
+Hotel Vita|h||||||1cn|1nz|o
+Jugendbegegnungsstätte Forsthof Schwarz|mh||||||ts|1kr|o
+Jugendherberge Bildungsstätte Fleeth|ah|||Fleeth 3|17252||vv|1y1|o
+Jugendherberge Mirow|ah|||An der Clön 2|17252||1gv|1i6|o
+Sommerhof|mh|||Seestraße 4|17252||1k2|1ls|o
+Strandhotel & Strandrestaurant Mirow|h|||Strandstraße 20|17252||1ei|1mk|o
+Zur Alten Schule|mh|||Qualzow 22|17252||1sq|21g|o
+Appartement touristique (nom non renseigné)|ap||2|Retzower Straße 1|17252||1bx|1k0|mo
+Fererienhaus am Labussee Nr.1|ch||2||||tu|23a|mo
+Fererienhaus am Labussee Nr.2|ch||2||||tt|23a|mo
+Fererienhaus am Labussee Nr.3|ch||2||||tr|23a|mo
+Fererienhaus am Labussee Nr.4|ch||2||||tq|23a|mo
+Fererienhaus am Labussee Nr.5|ch||2||||tp|23a|mo
+Fererienhaus am Labussee Nr.6|ch||2||||tp|23a|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1dp|1ns|mo
+Blaue Maus|ch|||Schloßstraße 11|17252||1ci|1nk|mo
+Blockhaus direkt am Vilzsee|ch|||Fleeth 10|17252||v8|1xd|mo
+Bootshäuser Petschsee|ap||||||tt|211|mo
+Bungalow|ch||||||y8|1tq|mo
+Fereienwohnung Seeblick|ap||||||1c3|1m5|mo
+Ferienhaus Dürkop|ap||||||1xt|2i3|mo
+Ferienwohnungen Biberhof|ap|||Diemitz Schleuse 5|17252||tu|20o|mo
+Ferienwohnungen Petschsee|ap||||||tq|20w|mo
+Großes Ferienhaus Biberhof|ap|||Diemitz Schleuse 5|17252||ts|20p|mo
+Hütte 1|ch||||||y6|1u6|mo
+Hütte 10|ch||||||y8|1te|mo
+Hütte 2|ch||||||y6|1u4|mo
+Hütte 3|ch||||||y6|1u1|mo
+Hütte 4|ch||||||y5|1u1|mo
+Hütte 5|ch||||||y6|1ty|mo
+Hütte 6|ch||||||y9|1tp|mo
+Hütte 7|ch||||||y9|1to|mo
+Hütte 8|ch||||||y8|1tl|mo
+Hütte 9|ch||||||y8|1tf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1dv|1jx|mo
+Maison d'hôtes (nom non renseigné)|mh|||Fleether Mühle 5|17252||xf|1z9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||18q|1n6|mo
+Maison d'hôtes (nom non renseigné)|mh|||Fleether Mühle 1|17252||xg|1zy|mo
+Oase am Vilzsee|ch|||Dorfstraße 43|17252||sv|1ug|mo
+Schullandheim Diemitz|ap|||Diemitz 36|17252||sq|1th|mo
+Schäferwagen Burg|ch||||||tm|22f|mo
+Strandhaus|ch||||||va|1xk|mo

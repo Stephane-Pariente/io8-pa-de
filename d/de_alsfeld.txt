@@ -1,0 +1,17 @@
+@de_alsfeld|50.6|9.1|de|Alsfeld
+hôtel villa raab|h||38|Altenburger Straße 60|36304||140|1bz|o
+Hotel Zum Schäferhof|h|3|20|Ziegenhainer Straße 30|36304||1al|1gy|o
+Seehotel Michaela|h|4|12||||1c5|sk|o
+Gasthaus Graulich|h|||Hintergasse 8|||w3|1si|o
+Haus Hehlgans|mh|||Vorstadt 20|36304||15h|1vb|o
+Hotel Klingelhöffer|h|||Hersfelder Straße 47|36304||163|1ct|o
+Hotel Pfefferhöhe|h|||2|||11c|13a|o
+Hotel Zur Schmiede|h|||Ziegenhainer Straße 26|36304||1ai|1gq|o
+Krone|h|||Schellengasse 2|||16j|1bg|o
+Märchenhaftes Bed & Breakfast|mh||||||15t|1bs|o
+Pension Lippert|mh|||Vorstadt 27|36304||15m|1v4|o
+Stadt Hotel Alsfeld|h|||Grünberger Straße 26|36304||153|1a2|o
+VillaAdel.es|mh|||Hochstraße 13|36304||163|193|o
+Zum Schwalbennest|h|||Pfarrwiesenweg 12-14|36304||16m|1ck|o
+Appartement touristique (nom non renseigné)|ap||||||165|1cn|mo
+Green.House|ap||||||15r|1bs|mo

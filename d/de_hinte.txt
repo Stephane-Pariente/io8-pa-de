@@ -1,0 +1,4 @@
+@de_hinte|53.2|7.0|de|Hinte
+Haus am Burggraben|mh|||Brückstraße 36|26759||1nx|1hv|o
+Hotel Novum|h|||Am Tennistreff 1|26759||1mg|1jc|o
+Appartement touristique (nom non renseigné)|ap||||||1hy|1l1|mo

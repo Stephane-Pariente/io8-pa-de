@@ -1,0 +1,4 @@
+@de_ehlscheid|50.4|7.3|de|Ehlscheid
+Park-Hotel Framke|h||15|Parkstraße 17|56581||wg|1az|o
+Landhotel Westerwald|h|||Parkstraße 3-5|||w4|1b6|o
+Ferienhaus Jagdhaus Gommerscheid|ch||||||ty|14z|mo

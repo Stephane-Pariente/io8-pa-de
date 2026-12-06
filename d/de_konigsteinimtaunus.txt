@@ -1,0 +1,5 @@
+@de_konigsteinimtaunus|50.0|8.3|de|Königstein im Taunus
+Bold Campus|h||218|Ölmühlweg 65|61462||1fp|13i|o
+Falkenstein Grand|h|5|112|Debusweg 6-18|61462||1he|1dz|o
+Villa Rothschild|h|||Im Rothschildpark 1|61462||1f0|1cb|o
+Ferienwohnung Hufler|ap|||Wiesbadener Straße 83|61462||1c9|1ah|mo

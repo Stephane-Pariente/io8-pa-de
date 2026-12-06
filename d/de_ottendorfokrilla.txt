@@ -1,0 +1,8 @@
+@de_ottendorfokrilla|51.0|13.6|de|Ottendorf-Okrilla
+Röderhaus|mh||2|Radeburger Straße 57 a|01458||1ea|1na|o
+Altes Teichhaus|mh|||Teichstraße 4|01458||1f1|1we|o
+Jägerklause|mh|||Am Schmerlenteich 1|01458||17u|1pu|o
+Pension Doris|mh|||Am Winkel 3|01458||1b6|1iz|o
+Pension Papiermühle|mo|||Dresdner Straße 34|01458||1a5|1ob|o
+Pension Schwesinger|mh|||Dresdner Straße 51|01458||1cu|1ql|o
+Zwei Linden|h|||Radeberger Straße 42|01458||1ez|1vo|o

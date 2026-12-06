@@ -1,0 +1,16 @@
+@de_schwarzenbergerzgeb|50.4|12.6|de|Schwarzenberg/Erzgeb.
+Pension Bernhardt|mh||4|Schulstraße 1|08340||xl|1e6|o
+Bergidyll|mh|||Breitenbrunner Straße 28|08340||t2|1ff|o
+Hotel Ratskeller Schwarzenberg|h|||Markt 1|08340||128|1f5|o
+Neustädter Hof|h|4||Grünhainer Straße 24|08340||14y|1f8|o
+Parkhotel|h|||Klempnerweg 13|08340||14a|1j1|o
+Sonnenhotel HOHER HAHN|h|4||Gemeindestraße 92|08340||x5|1a6|o
+Ferienwohnung am Schwarzwasser|ap||5|Uferstraße 4|08340||11o|1f5|mo
+Ferienhaus Fam. Süß|ch|||Am Hohen Rad 3|08340||w4|1ji|mo
+Ferienhaus am Friedrichsbach|ch|||Zum Kalkofen 4a|08340||vg|1pq|mo
+Ferienwohnung "Alte Stepperei"|ap|||Uferstraße 4|08340||11q|1f5|mo
+Ferienwohnung Bergidyll|ap|||Breitenbrunner Straße 34|08340||t1|1f5|mo
+Ferienwohnung Hähnert|ap|||Meisenweg 13|08340||vc|1gk|mo
+Ferienwohnungen Weißflog|ap|||Zum Hahnel 11|08340||t0|1ny|mo
+Landlust|ch|||Schulstraße 1|08340||xj|1ea|mo
+Talblick|ch|||Schulstraße 1|08340||xj|1e7|mo

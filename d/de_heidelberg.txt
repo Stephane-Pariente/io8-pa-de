@@ -1,0 +1,120 @@
+@de_heidelberg|49.2|8.4|de|Heidelberg
+Staycity Aparthotels|h||299||||1j9|24q|o
+Marriott Heidelberg|h|4|248||||1m5|23p|o
+Hilton Heidelberg|h|4|244|Kurfürsten-Anlage 1|69115||1ld|294|o
+IntercityHotel Heidelberg|h||198|Kurfürsten-Anlage 81|69115||1kv|247|o
+NH Collection Heidelberg|h|4|174|Bergheimer Straße 91|69115||1lm|26i|o
+ibis Heidelberg Hauptbahnhof|h|2|170|Willy-Brandt-Platz 3|69115||1kj|250|o
+Premier Inn Heidelberg City (Zentrum)|h||152|Kurfürsten-Anlage 23|69115||1l6|27h|o
+Europäischer Hof|h|5|100|Friedrich-Ebert-Anlage 1|69117||1ls|2a2|o
+Meininger Heidelberg Hauptbahnhof|h|3|100|Carl-Benz-Straße 2/1|69115||1j8|258|o
+Gästehaus der SRH|h|3|96|Bonhoefferstraße 9|69123||1mv|1yr|o
+Jugendherberge Heidelberg International|ah||88|Tiergartenstraße 5|69120||1o2|204|o
+Candlewood Suites|h||61|Felix-Wankel-Straße 4|69126||1et|265|o
+Exzellenz Hotel|h|3|54|Rohrbacher Straße 29|69115||1kw|29b|o
+Qube Hotel|h||45|Bergheimer Straße 74|69115||1lt|265|o
+Hotel Central|h|3|44||||1kn|25t|o
+hotelo|h|3|44|Czernyring 42|69115||1j9|260|o
+Kulturbrauerei Heidelberg|h|3|43||||1n7|2f2|o
+Guesthouse Heidelberg|mh||40|Bergheimer Straße 24|69115||1m0|28g|o
+Holländer Hof|h|3|39|Neckarstaden 66|69117||1n7|2dw|o
+Hotel Heidelberg|h|3|39|Heuauer Weg 35-37|69124||1cv|20h|o
+Bayrischer Hof|h|3|38|Rohrbacher Straße 2|69115||1m0|297|o
+Panorama|h|3|32|Bismarckstraße 19|69115||1mm|292|o
+Hip Hotel|h|4|27|Hauptstraße 115|69117||1mr|2cm|o
+Heidelberg Suites|h||26|Neuenheimer Landstraße 12|69120||1ns|2d7|o
+Backmulde|h|3|25|Schiffgasse 11|69117||1my|2cd|o
+Boardinghotel Heidelberg|ap||25|Haberstraße 15|69126||19t|262|o
+Goldener Falke|h|3|25|Hauptstraße 204|69117||1mv|2ec|o
+Arthotel Heidelberg|h|4|24|Grabengasse 7|69117||1m8|2d7|o
+Hotel am Schloss|h|3|24|Zwingerstraße 20|69117||1mp|2eo|o
+Weisser Bock|h|3|23|Große Mantelgasse 24|69117||1my|2d0|o
+Zum Pfalzgrafen|h|2|22|Kettengasse 21|69117||1mi|2dr|o
+Hotel Elite|h|2|20|Bunsenstraße 15|69115||1ky|28z|o
+Hotel Rose|h|3|20||||1dz|27w|o
+Hotel am Kornmarkt|h|2|20||||1mv|2eo|o
+am Rathaus|h|3|20|Heiliggeiststraße 1|69117||1n1|2ec|o
+Denner Hotel|h|3|18|Bergheimer Straße 8|69115||1m5|295|o
+Hotel Acor|h|3|18|Friedrich-Ebert-Anlage 55|69117||1m2|2cf|o
+Schönberger Hof|h|3|18|Untere Neckarstraße 54|69117||1my|2bp|o
+Villa Marstall|h|3|18|Lauerstraße 1|69117||1n9|2d1|o
+Hotel Anlage|h|2|17|Friedrich-Ebert-Anlage 32|69117||1lv|2b4|o
+Tannhäuser|h|3|17|Bergheimer Straße 6|69115||1m5|297|o
+Hotel Monpti|h|3|14|Friedrich-Ebert-Anlage 57|69117||1m2|2ch|o
+Zur Alten Brücke|h|3|14|Obere Neckarstraße 2|69117||1n8|2e4|o
+Goldener Hecht|h|3|13||||1n7|2dz|o
+Hackteufel|h|3|12||||1n4|2e1|o
+Boardinghouse|h|3|11|Belfortstraße 1|69115||1kr|25w|o
+Hotel Schnookeloch|h|3|11||||1n5|2ds|o
+Cafe Hotel Frisch|h|3|10|Jahnstraße 34|69120||1n5|25b|o
+Astoria|h|4|7|Rahmengasse 30|69120||1nw|28r|o
+Heidelberg Appartements|mh||2|Gerhart-Hauptmann-Straße 17|69120||1ni|25o|o
+Hostel ’68|ah||2||||1mr|2eh|o
+Aparthotel Adagio|h|||Kurfürsten-Anlage 83|69115||1kz|241|o
+Apartments & Hotel Kurpfalzhof|h|||Kurpfalzhof 10|69124||1ch|1np|o
+Atlantic Hotel Heidelberg|h|||Europaplatz 1|69115||1kg|243|o
+Auerstein Dependance|h|||Dossenheimer Landstraße 61|69121||1rx|26f|o
+B&B Hotel Heidelberg|h|||Rudolf-Diesel-Straße 7|69115||1ir|24d|o
+BS Boutique Hotel|h||||||1nm|298|o
+Berggasthof Königstuhl|h|||Königstuhl 2|69117||1kl|2iz|o
+Bergheim 41|h|||Bergheimer Straße 41|69115||1lv|288|o
+Boarding House Heidelberg|ah||||||1kw|296|o
+Boardinghotel Premium|h|||Karlsruher Straße 96|69126||1dy|27q|o
+Classic Inn|h|3||Belfortstraße 3|69115||1kq|25v|o
+Das Lamm|h|4|||||1qu|283|o
+DenRiKo|h|||Hertzstraße 12|69126||19y|270|o
+EMBL Guesthouse Südstadt|mh|||Römerstraße 119|69126||1gj|27p|o
+Ferienbauernhof Fießer|mh||||||1bj|1xv|o
+Goldene Rose|h|3|||||1m5|29q|o
+Grenzhof|h|||Grenzhof 8|69123||1oh|1ii|o
+Grenzhof Hotel & Restaurant|h|||Grenzhof 9|69123||1oi|1ib|o
+Gästehaus Mina & Jakob|mh||||||1oj|1im|o
+Gästezimmer GZ|h||||||1lk|25h|o
+Heidelberg Hospitality|h||||||1kx|26k|o
+Heidelberger Hof|h|3||Plöck 1|69117||1m2|29q|o
+Hemingway's Hostel|mh|||Fahrtgasse 1|69117||1mq|29v|o
+Hotel & Restaurant Sudpfanne|h|||Hauptstraße 221|69117||1n5|2f6|o
+Hotel Auerstein|h|||Dossenheimer Landstraße 82|69121||1s9|26k|o
+Hotel B54|h|3||Blumenstraße 54|69115||1ks|26u|o
+Hotel Ballmann|h||||||1kw|296|o
+Hotel Mille Stelle|h|||Goethestraße 2|69115||1l3|28i|o
+Hotel Neckarlux|h|||In der Neckarhelle 33-35|69118||1oe|2q5|o
+Isg|h|||Im Eichwald 19|69126||1bc|2cy|o
+Jeske|mh|3||Mittelbadgasse 2|69117||1ms|2e9|o
+Knopf Motorradreisen Bed & Breakfast|mh|||Hardtstraße 78|69124||1d2|249|o
+Kranich|h|||Kranichweg 37a|69123||1ii|1vo|o
+Krokodil|h|3||Kleinschmidtstraße 12|69115||1ku|27q|o
+Kurpfalz-Residenz|h|||Vangerowstraße 7|69115||1lz|267|o
+Leonardo Hotel|h|4||Bergheimer Straße 63|||1lr|27o|o
+Leonardo Hotel Heidelberg|h|||Pleikartsförster Straße 101a|69124||1fy|20k|o
+Leone d'Oro|h|||Karlsruher Straße 95|69126||1dw|27v|o
+Lotte - The Backpackers|ah|||Burgweg 3|69117||1mp|2er|o
+Molkenkur|h|||Klingenteichstraße 31|69117||1lh|2f5|o
+Neckartal|h|3||Im Hofert 28|69118||1mj|2v9|o
+Neu Heidelberg|h|||Kranichweg 15|69123||1jq|1v6|o
+PLAZA Premium Heidelberg|h|||Sofienstraße 6-8|69115||1lw|29m|o
+Parkhotel Atlantic|h|||Schloss-Wolfsbrunnenweg 23|69118||1ny|2jj|o
+Pension Berger|mh|3||Erwin-Rohde-Straße 8|69120||1ol|28a|o
+Perkeo|h||||||1mn|2bl|o
+Premier Inn Heidelberg City Bahnstadt|h|||Czernyring 26-28|69115||1jh|25h|o
+Qube Bahnstadt|h|||Grüne Meile 21|69115||1kl|21u|o
+Rafaela Hotel|h|||Lutherstraße 17|69120||1no|28l|o
+Regina|h|3|||||1m7|28z|o
+Residenz Heidelberg|mh|||Rathausstraße 45|69126||1dr|292|o
+Steffis Hostel Heidelberg|ah|||Alte Eppelheimer Straße 50|69115||1le|24i|o
+Suytes Business Studios|h|||Czernyring 40|69115||1ja|25x|o
+The Dubliner|h|3|||||1mp|2c2|o
+Vier Jahreszeiten|h|||Haspelgasse 2|69117||1n9|2dt|o
+Zum Waldhorn|h|||Peter-Wenzel-Weg 11|69118||1w0|2qu|o
+sevenDays|h|||Eppelheimer Straße 14|69115||1lb|21h|o
+Landcafé Gästehaus Walnuss|ch||4|5|69123||1oo|1ih|mo
+Looks Inn|ap||4||||1il|26f|mo
+Appartement touristique (nom non renseigné)|ap||||||1fx|2l7|mo
+Appartement touristique (nom non renseigné)|ap||||||1mt|2dp|mo
+Appartement touristique (nom non renseigné)|ap|||Sickingenstraße 5|69126||1f2|285|mo
+Connie's House|ap|||Boxbergring 12|||1ci|2cc|mo
+Fährmannshaus|ap|||Schlierbacher Landstraße 110|69118||1o1|2mj|mo
+NeuHeidelberg|ap||||||1ik|1vo|mo
+Nomad Serviced Apartments|ap||||||1kq|29g|mo
+Philosophenhöhe|ap||||||1no|2ap|mo
+Zum Löwen|ch|||Wilhelmsfelder Straße 72|69118||1vv|2qe|mo

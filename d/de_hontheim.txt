@@ -1,0 +1,4 @@
+@de_hontheim|49.9|6.8|de|Hontheim
+Gasthaus "Der Stamm"|mh|||Wittlicher Straße 8|54538||1al|1he|o
+Mieke's Landhaus|mh|||Dorfstraße 3|54538||15o|1g6|o
+Schneider Hof|ap||||||15v|1es|mo

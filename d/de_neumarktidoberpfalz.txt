@@ -1,0 +1,20 @@
+@de_neumarktidoberpfalz|49.1|11.3|de|Neumarkt i.d. Oberpfalz
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Park Inn by Radisson Neumarkt|h|4|105|Nürnberger Straße 4|92318||1eu|17g|o
+Stadthotel Neumarkt Mitte|h||44|Obere Marktstraße 32|92318||1du|18b|o
+AlmRefugio Landhotel|h|||Am Höhenberg 5|92318|||||1
+Berghotel Sammüller|h|||Schafhofstraße 25|92318|||||1
+Gästehaus Feihl|pe|||Pöllinger Hauptstr. 50|92318|||||1
+Gästehaus Walkmühle|mh||||||1gu|19p|o
+Hotel Dietmayr|h|||Bahnhofstraße 4|92318|||||1
+Hotel Lehmeier|h|||Obere Marktstraße 12|92318||1dl|187||1
+Hotel Mehl|h|||Viehmarkt 20|92318||1dh|17x||1
+Metzgerei-Hotel-Gasthof Wittmann|h|||Bahnhofstraße 21|92318|||||1
+N+S City Hotel Neumarkt|h|||Nürnberger Straße 48|92318|||||1
+Nürnberger Hof Hotel & Tagung|h|||Nürnberger Straße 28a|92318|||||1
+Tagungs- und Gästehaus im Kloster St. Josef|h|||Wildbad 1|92318|||||1
+Tagungs- und Seminarhotel Schönblick|h|||Am Höhenberg 12|92318|||||1
+Ferienhaus Martin u. Monika Matschiner GbR|ap|||Mozartstr. 11 a|92318||||m|1
+Ferienwohnung "Am Kapellenäcker"|ap|||Kapellenäcker 21|92318||||m|1
+Ferienwohnung Gretl & Xaver|ap|||Eberhard-Faber-Straße 6|92318||||m|1
+Gästehaus Neumarkt|ap|||Regerstraße 3|92318||||m|1

@@ -1,0 +1,7 @@
+@de_egglham|48.4|12.9|de|Egglham
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Biohof Hausberg|pe|||Haag 10|84385|||||1
+Wampendobler Paradies|pe|||Wampendobl 1|84385||zl|11e||1
+Eva´s Paradieswinkel|ap|||Peisting 20|84385||||m|1
+Gästehaus Wildgehege Wilhelm 1|ap|||Wilhelm 1|84385||||m|1
+Gästehaus Wildgehege Wilhelm 1|ap|||Wilhelm 1|84385||||m|1

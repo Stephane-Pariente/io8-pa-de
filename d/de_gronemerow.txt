@@ -1,0 +1,14 @@
+@de_gronemerow|53.3|13.0|de|Groß Nemerow
+Hotel Bornmühle|h|4|97|Bornmühle 35|17094||1cn|1in|o
+Seehotel Heidehof|h||42|Seestraße 11|17094||1gj|1nl|o
+"MV Seenplatte"|ch|||Am Ziegelerberg 20|17094||1bd|1f0|mo
+"MeckPomm"|ch|||Am Ziegelerberg 22|17094||1bc|1ey|mo
+"Müritz"|ch|||Am Ziegelerberg 12|17094||1bg|1f7|mo
+"Ostsee"|ch|||Am Ziegelerberg 14|17094||1bf|1f6|mo
+"Rügen"|ch|||Am Ziegelerberg 16|17094||1bf|1f4|mo
+"Tollensesee"|ch|||Am Ziegelerberg 10|17094||1bh|1f9|mo
+"Usedom"|ch|||Am Ziegelerberg 18|17094||1be|1f2|mo
+BlaukehlchenBleibe|ap|||7|17094||156|1p8|mo
+Feriencamp Cammin am See|ch||||||11h|2bp|mo
+Kugelhäuser am See|ch|||Kanalweg|17217||1d5|17j|mo
+Tollense Ferienwohnungen|ap||||||1fx|1o6|mo

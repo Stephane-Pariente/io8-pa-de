@@ -1,0 +1,2 @@
+@de_grub|48.8|13.1|de|Grub
+Hôtel (nom non renseigné)|h|||52|94269||103|yx|mo

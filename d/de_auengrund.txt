@@ -1,0 +1,4 @@
+@de_auengrund|50.3|10.7|de|Auengrund
+Gasthof Weidmannsruh|h||10||||1k8|y0|o
+Gasthaus und Pension “Zur Eisenbahn“|mh|||Bahnhofstraße 40|98673||1fr|11i|o
+Schützenhof XXL|h|||Waisagrundstraße 23|98673||165|1f3|o

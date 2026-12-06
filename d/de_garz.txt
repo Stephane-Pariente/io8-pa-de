@@ -1,0 +1,17 @@
+@de_garz|53.7|14.0|de|Garz
+Appartement touristique (nom non renseigné)|ap|||An der Haffküste 4a|17419||1cd|16l|mo
+Biberburg am Haff|ch|||An der Kliffkante 8|17419||1c4|16e|mo
+Designervilla Am Haff|ch|||An der Haffküste 6c|17419||1c5|17j|mo
+Haffhaus 1|ap|||An der Haffküste 6e|17419||1ca|17s|mo
+Haffhaus 2|ap|||An der Haffküste|17419||1c8|17s|mo
+Küsten Kiste|ch|||An der Haffküste 16|17419||1c7|19r|mo
+Lagunenperle|ap|||An der Kliffkante 7|17419||1c5|168|mo
+Neu Meltewitz|ch|||MTS-Straße 5|||1eh|1an|mo
+Oase am Haff - Haus 1|ap|||An der Haffküste 6|17419||1c7|174|mo
+Oase am Haff - Haus 2|ap|||An der Haffküste 6i|17419||1c4|175|mo
+Oase am Haff - Haus 3|ap|||An der Haffküste 6a|17419||1c5|17a|mo
+Oase am Haff - Haus 4|ap|||An der Haffküste 5a|17419||1c6|16z|mo
+Oase am Haff - Haus 5|ap|||An der Kliffkante 10|17419||1c4|16t|mo
+Oase am Haff - Haus 6|ap|||An der Kliffkante 9|17419||1c7|16o|mo
+Oase am Haff - Haus 7|ap|||An der Kliffkante 9A|17419||1c5|16k|mo
+Oase am Haff - Haus 8|ap|||An der Haffküste 6d|17419||1c5|17o|mo

@@ -1,0 +1,8 @@
+@de_abensberg|48.6|11.7|de|Abensberg
+Alja Hotel|h|||Werkstraße 2|93326||1kt|1cj|o
+Altstadhotel Kneitinger|h||||||1nw|144|o
+Altstadthotel Kneitinger|h|||Stadtplatz 5|93326||1nv|14d|o
+Hotel Garni Salleck|h|||Bahnhofstraße 23|93326||1oq|14j|o
+Jungbräu|h|||Weinbergerstraße 8|93326||1nv|14v|o
+Appartement touristique (nom non renseigné)|ap||||||1o5|18u|mo
+Haus am Sallingbach|ch|||Dorfstraße 5|||1gz|1qj|mo

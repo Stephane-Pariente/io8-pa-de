@@ -1,0 +1,7 @@
+@de_treuen|50.4|12.1|de|Treuen
+Gästezimmer Treuen|mh||4|Markt 2|08233||12n|1lg|o
+Flechsig Hanna Ferienhaus, Zimmer|mh|||Goldene Höhe 14|08233||174|1an|o
+Hotel Wettin|h|||Bahnhofstraße 18A|08233||140|1k5|o
+Landgasthof u. Pension "Waldeck"|h|||Wetzelsgrün 26|08233||11r|1ev|o
+Pension Goldene Höhe|h|||Goldene Höhe 3|08233||16y|1bk|o
+Zum Erzgebirge|ch||||||139|1jr|mo

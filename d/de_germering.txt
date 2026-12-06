@@ -1,0 +1,12 @@
+@de_germering|48.0|11.2|de|Germering
+Hotel Amper|h|3|147||||10g|1bq|o
+Hotel Fruth|h|||Landsberger Straße 9|82110||11a|1ff|o
+Hotel Mayer|h|||Augsburger Straße 45|82110||129|19i|o
+Naturfreundehaus Pasinger Hütte|ah|||Burgweg 16|82110||11f|12h|o
+Paintner|mh|||Dorfstraße 62-64|82110||106|15z|o
+Pension Barbara|mh|||Landsberger Straße 55|82110||100|18s|o
+Pension Lenz|mh|||Eisenbahnstraße 59a|82110||10r|1fl|o
+Regerhof|h|||Dorfstraße 38|82110||11j|16i|o
+St. Jakob|mh|||Sankt-Jakob-Straße 13|82110||zz|16a|o
+Huber Living|ap||||||zx|19c|mo
+Maison d'hôtes (nom non renseigné)|mh|||Landsberger Straße 55|82110||100|18s|mo

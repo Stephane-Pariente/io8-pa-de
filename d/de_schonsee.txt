@@ -1,0 +1,20 @@
+@de_schonsee|49.3|12.3|de|Schönsee
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Lindauer Wirt|mh||10||92539||1w1|1y8|o
+Bienchen & Lu's Ferienparadies|mh|||2|92539||1cm|1es|o
+Dietersberger Scheune|mh|||Dietersberg 1|92539||1oy|1zw|o
+Gaisthaler Hof|h|3||Schönseer Straße 16|92539||1dk|1jw|o
+Gasthaus Pension Haberl|mh|||Hauptstraße 9|92539||1md|1x8|o
+Hotel Buchberg|h|||Frauensteinstraße 2 - Gaisthal|92539|||||1
+Hotel-Pension Drei Seerosen|h|||Seerosenweg 4|92539||1m3|1vy|o
+Landgasthof Lindauer Wirt|pe|||Hintere Lindau 3|92539|||||1
+Landhaus Pension Sperl|mh|||Dietersdorfer Hauptstraße 70|92539||1r9|23e|o
+Nature Community - Hotel St. Hubertus|h||||||1nc|1sz|o
+Nature Community eG|h|||St. Hubertusweg 1|92539|||||1
+Pension-Ferienwohnungen Reichenberger|pe|||Hauptstraße 19|92539||1mb|1ww||1
+Ferienhaus Fröhlich|ap|||Lindau 2 1/2|92539||||m|1
+Ferienwohnung im Künstlerhaus KUSCH|ap|||Kirchstraße 15|92539||||m|1
+Gästehaus Andreas|ap|||Freyung 16|92539||||m|1
+Hanauerhof|ap|||Schönthanner Straße 1|92539||||m|1
+Haus Gräbner|x|||Dietersdorfer Hauptstraße 12|92539||||m|1
+Haus an der Ascha|ap|||Jochelweg 19|92539||||m|1

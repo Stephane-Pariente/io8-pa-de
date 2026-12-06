@@ -1,0 +1,81 @@
+@de_bernkastelkues|49.8|6.9|de|Bernkastel-Kues
+JUFA Bernkastel Kues|h||63|Peter-Kremer-Weg 1|54470||yp|19e|o
+Deinhard's|h||54|Gestade 14|54470||vw|1cn|o
+Zur Post|h|3|47|Gestade 17|54470||vp|1cl|o
+Bären|h||30|Schanzstraße 9|54470||vc|1c8|o
+Bernkasteler Hof|h||28|Hebegasse 1|54470||wd|1cm|o
+Doctor Weinstube|h||28||||we|1cs|o
+Hotel Binz|h|3|22|Markt 3|54470||w4|1co|o
+Hotel Römischer Kaiser|h||22|Markt 2|54470||w1|1cl|o
+Moselblümchen|h|3|21|Schwanenstraße 10|54470||wa|1cr|o
+Dolce Vita|h||20|Arndtstraße 9|54470||wm|1af|o
+Christiana's Wein&ArtHotel|h|3|17||||yz|18t|o
+Hotel-Café Ernst|h||17||||xu|152|o
+Gästehaus Esslinger|mh||16|Nachtigallenweg 7-9|54470||y1|14c|o
+Märchenhotel|h||15|Kallenfelsstraße 27|54470||w0|1df|o
+Hotel Sonnenuhr|h||14|Uferallee 3|54470||141|12h|o
+Hotel-Restaurant Kastel|h||10|Karlstraße 3-4|54470||vy|1cw|o
+Alter Posthof|h||9|Burgstraße 26|54470||vm|1di|o
+Gasthaus Huwer|mh||9|Römerstraße 35|54470||w0|1da|o
+Hotel-Garni "Haus Weiskopf"|h||9|Karlstraße 14|54470||vt|1cr|o
+Alt Cues|h||8|Nikolausufer 48|54470||uf|18o|o
+Burkard|h||7|Burgstraße 1|54470||vz|1df|o
+Wein- und Gästehaus "Halfenhof"|mh||7||||13f|149|o
+Weingut & Gästehaus Schmitz-Bergweiler|mh||7||||w5|1d4|o
+Gästehaus BonGarden|mh||5|Schanzstraße 32|54470||vg|1c8|o
+Gästehaus Margot Port|mh||5|Weingartenstraße 57|54470||uy|17j|o
+Feriengut Bohn|mh|4|4|Goldbachstraße 7|54470||ul|130|o
+Ferienweingut E. Keifer|mh||4||||12x|147|o
+Haus Bonsai|mh||4|Burgstraße 53|54470||uu|1dk|o
+Wein- und Gästehaus Schwab|mh||4||||v0|183|o
+Weingut-Pension Leo Schwab|mh||4||||vq|1b3|o
+Gästehaus Schmidt|mh||3|Burgstraße 48a|54470||uz|1dj|o
+Kelterhaus|mh||3|Burgstraße 85|54470||vr|1de|o
+Wein- und Gästehaus H. Port|mh||3||||yx|188|o
+Zum Rebstock|mh||3|Burgstraße 16|54470||vs|1dh|o
+Gästehaus Kiesgen-Mendgen|mh|3|2||||ut|182|o
+Gästehaus Robbecke|mh||2|Friedrichstraße 11|54470||vl|1ag|o
+Gästezimmer Gertrud Boes|mh||2|Neue Straße 4|54470||128|143|o
+Salon Keil|mh||2|Brückenstraße 8|54470||13a|13t|o
+Gästehaus Rita Stefan|mh||1||||yu|17t|o
+Schendels Suite|mh||1||||wm|19y|o
+Alter Klosterhof|mh|||Burgstraße 95-96|54470||vw|1db|o
+Augustus-Hotel|h||||||z7|17r|o
+Burgblickhotel|h|||Goethestraße 29|54470||vb|19f|o
+Gästehaus Ingeborg|mh||||||13e|14c|o
+Gästehaus Veronika Braun|mh||||||v6|17u|o
+Gästehaus am Schloßberg|mh|||Burgstraße 18-20|54470||vq|1dj|o
+Gästehaus-Weingut P.J. Hauth|mh||||||um|18z|o
+Hotel Carola Garni|h|||Birkenweg 3|54470||ye|18b|o
+Hotel Moselauen|h|||Saarallee 5|54470||vv|1bc|o
+Hotel Ristorante Spinelli|h||||||w3|1b6|o
+Hotel Sankt Maximilian|h|3||Saarallee 12|54470||vu|1b6|o
+Hotel-Restaurant Sonnenlay|h||||||13u|11t|o
+Hotel-Restaurant-Café Rosi|h||||||uo|19o|o
+Kleine Altstadt Oase|h|||Hebegasse 6|54470||wd|1cu|o
+Kölchens|h||||||xs|14k|o
+Margret|mh|||Burgstraße 90|54470||vu|1dc|o
+Panorama|h||||||ye|18j|o
+Pension Haus Coen|mh|||Im Viertheil 2|54470||vs|19y|o
+Pension Haus Dorothea|mh||||||yd|18s|o
+Pension Haus Irene|mh||||||yp|18z|o
+Rieslinghaus|h|||Hebegasse 11|54470||wc|1cm|o
+Rosengarten|h||||||xs|14y|o
+Wein- und Gästehaus Herges, Brunnenhof|mh||||||v4|18n|o
+Wein- und Landhaus R. Prüm KG|mh|||Uferallee 25-26|54470||135|14w|o
+Weingut R. Hettgen|mh||||||wy|1al|o
+Weinquartier 11|mh||||||vg|19v|o
+Zum Kurfürsten|h||||||xp|14o|o
+Gästehaus Barbara|ch||4||||12v|13r|mo
+Alte Kirche|ch||||||13g|13u|mo
+Altes Eichamt|ap|||Nikolausufer 22|54470||uq|19t|mo
+Ferienhaus Schuck|ap|||Burgstraße 78|54470||vo|1dg|mo
+Ferienwohnung Moselblüte|ap||||||t7|14p|mo
+Ferienwohnung im Kirschfeld|ap||||||t8|14o|mo
+Ferienwohnungen Haus Constanze|ap|||Auf der Trift 30|54470||x4|19j|mo
+Ferienwohnungen Haus Goethe|ap|||Goethestraße 17a|54470||vf|19o|mo
+Gästehaus Ehses|ap||||||12l|14w|mo
+Haus am Hang|ap|||Burgstraße 55|54470||uo|1dk|mo
+Moselbleibe Winzerhaus Kues|ap||||||vj|19n|mo
+Peter Busch|ap||||||12j|14e|mo
+Weingut Anton Zimmermann|ap|||Friedrichstraße 13|54470||vi|1a9|mo

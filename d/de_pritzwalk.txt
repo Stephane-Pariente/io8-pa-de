@@ -1,0 +1,9 @@
+@de_pritzwalk|53.0|12.0|de|Pritzwalk
+Hotel - Restaurant Birkenwäldchen|h|||Havelberger Straße 48|16928||143|1cp|o
+Hotel und Restaurant Falkenhagen|h|||Rapshagener Straße 2|16928||1nc|1nl|o
+Hotel- Restaurant Forsthaus Hainholz|h|||Hainholz 2|16928||1am|1hi|o
+Land & Scheune|mh||||||1pj|26c|o
+Landhotel & Brauhaus Prignitzer Hof|h|||Hauptstraße Buchholz 4|16928||xe|1ek|o
+Schönhagener Mühle|h|||Schönhagener Mühle 10|16928||19b|zs|o
+Stadthotel Prignitzer Hof|h||||||16f|1bt|o
+Zum Torwächter|h||||||16q|1dl|o

@@ -1,0 +1,9 @@
+@de_saerbeck|52.0|7.5|de|Saerbeck
+CAJ Bildungswerk|ah||||||15c|1g2|o
+Dam's Hof|h||||||1ck|116|o
+Hotel Gasthof Waldesruh|h|||Westladbergen 85|48369||13a|1ew|o
+Hotel-Restaurant Stegemann|h|4||Westladbergen 71|48369||165|1f4|o
+Landhaus Bruckmann GmbH & CO. KG|h|||Eichengrund 8|48369||1aw|10o|o
+Pension Gildehaus GbR|mh|||Middendorf 27|48369||1e1|un|o
+Hôtel (nom non renseigné)|h||||||1ck|117|mo
+Plaumann Ferienwohnung|ap||||||1br|10b|mo

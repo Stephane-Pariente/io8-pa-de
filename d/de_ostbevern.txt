@@ -1,0 +1,9 @@
+@de_ostbevern|51.9|7.6|de|Ostbevern
+Brand, Martha|mh|||Im Kirchesch 3|48346||120|1t8|o
+GehöftOase Haverkamp|ah|||Loburg 39|48346||16y|244|o
+Hotel Alte Post|h|||Hauptstraße 32|48346||11t|1uq|o
+Hotel Beverhof|h|||Hauptstraße 35|48346||122|1v8|o
+Landhotel Beverland|h|||Beverland-Platz 1|48346||1ao|1lo|o
+Mersbäumer|h|||Loburg 47|48346||13u|24r|o
+van Teeffelen|mh||||||13n|1so|o
+Ferienhof Haselheide|ap||||||1c4|1bl|mo

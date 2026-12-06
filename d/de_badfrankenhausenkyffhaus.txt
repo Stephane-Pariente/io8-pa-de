@@ -1,0 +1,21 @@
+@de_badfrankenhausenkyffhaus|51.2|10.9|de|Bad Frankenhausen/Kyffhäuser
+Pension Zur Linde|mh||6|Hauptstraße 15|06567||1co|215|o
+Alte Hämmelei|h|||Bornstraße 33|06567||17t|1kx|o
+Grabenmühle|mh||||||17w|1j2|o
+Hotel Residenz|h|4||Am Schlachtberg 3|06567||18k|1kx|o
+Hotel garni Anger 5|h|||Anger 5|06567||186|1jg|o
+Hotel und Restaurant „Straube“|h|||Erfurter Straße 20|06567||17k|1k1|o
+Thüringer Hof|h|||Am Anger 14-15|06567||17y|1jt|o
+Toskona|mh|||Kurstraße 10|06567||18d|1jv|o
+Waldgaststätte & Hotel Sennhütte|h|2||Napptal 2|06567||1aa|1ih|o
+Zur Quelle|mh||||||16z|1j9|o
+Alter Ackerbürgerhof|ap|||Kurstraße 18|06567||189|1js|mo
+Am Schiefen Turm|ch|||Oberkirchgasse 45|06567||18e|1kw|mo
+Ferienhaus Dani|ch|||Nordhäuser Straße 12|06567||18d|1ii|mo
+Ferienhaus Weber Bad Frankenhausen|ch|||Rottlebener Straße 33|06567||18r|1h8|mo
+Ferienwohnung "Am Kurpark" Deppe|ch|||Erfurter Straße 4|06567||17r|1jw|mo
+Ferienwohnung HaSi I|ap|||Erfurter Straße 9|06567||17r|1jx|mo
+Ferienwohnung HaSi II|ap|||Erfurter Straße 9|06567||17t|1jy|mo
+Haus Feldmühle|ch|||Am Kyffhäuserbach 13|06567||1dv|1z1|mo
+Siegmann|ap|||Zinkestraße 7|06567||187|1ix|mo
+Villa 1896|ap|||Goethestraße 8|06567||18m|1jh|mo

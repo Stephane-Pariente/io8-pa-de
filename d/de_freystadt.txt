@@ -1,0 +1,8 @@
+@de_freystadt|49.0|11.2|de|Freystadt
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof-Hotel Pietsch|h|||Marktplatz 55|92342||1jh|z9||1
+Gästehaus Aßlschwang|mh|||Aßlschwang A 10|92342||1op|ym|o
+Pension Marianne Blomenhofer|pe|||Viscardistraße 13|92342|||||1
+Auszeitoase Freystadt|ch|||Am Stadtgraben 32|92342||1jo|zw|mo
+Carola´s Unterkunft|ap|||Breitling 7|92342||||m|1
+Ferienwohnung Elisabeth Brodocz|ap|||Rohr Nr. 39|92342||||m|1

@@ -1,0 +1,41 @@
+@de_erding|48.1|11.7|de|Erding
+Hotel Victory|h|4|128|Thermenallee 1a|85435||1go|1gk|o
+Ibis Budget München Airport Erding|h||106|Johann-Auer-Straße 5|85435||1lc|1g5|o
+Kastanienhof|h|4|87|Am Bahnhof 7|||1ks|1ms|o
+Hotel am Schlossberg|h|4|76|Schlossallee 26|85435||1bz|1gw|o
+Parkhotel Erding|h|4|64||||1kv|1n1|o
+Azimut Hotel Erding|h||55|Schlossallee 1|85435||1cp|1i2|o
+Hotel Arooma|h||35|Pferdeschwemmgasse 1-3|85435||1kn|1lg|o
+Aparthotel Sebastian|mh||12|Glockengießerstraße 43|85435||1nl|1kd|o
+Die Glaskuppel|h|2|9||||1f9|1ih|o
+Hotel Garni Schmidbauer|h||8|Zollnerstraße 7|85435||1l1|1ls|o
+Gästehaus Nina|mh||3|Michael-Ferstl-Straße 3|85435||1nw|1lt|o
+Bed & Beakfast bei Taferners|mh|||Wagnerstraße 6|85435||1l7|1rl|o
+Best Western München Airport|h|4||Robert-Koch-Straße 10|85435||1fr|1i8|o
+Bett3|h|||Wendelsteinstraße 22|||1g8|1ju|o
+Döllelhof|mh|||An der Lukasmühle 1|||1id|1l5|o
+Erdinger Weissbräu|h|4||Lange Zeile 1-3|85435||1lg|1lh|o
+Gasthaus Pfanzelt|mh|||Alte Römerstraße 169|85435||1s0|1ql|o
+Gästehaus Lutz|mh|||St.-Johannes-Straße 19|85435||1of|1kh|o
+Gästehaus an der Sempt|mh|||25|85435||1ay|1lf|o
+Holiday Inn Express|h|||Freisinger Straße 25|85435||1mc|1l7|o
+Hotel Apfelbaum|h|||Robert-Koch-Straße 13|||1fk|1ih|o
+Hotel Apfelrot|h||||||1g7|1jm|o
+Hotel Henry|h|4||Dachauer Straße 1|85435||1k6|1jk|o
+Motel Einstein|mo|||Albert-Einstein-Straße 8|85435||1fl|1hs|o
+Nummerhof|h|3||Waldstraße 2|85435||1di|1he|o
+Pension Constantin|h||||||1l2|1n8|o
+Pension Ganser|mh|||Alte Römerstraße 21|85435||1my|1p2|o
+Pension Zweck|h|3||Merowingerstraße 1|85435||1ik|1j2|o
+Pension-Gästehaus Fischer|mh|||Geislinger Straße 2|85435||1wl|1q2|o
+Rudolf Linner|mh|||Melkstattstraße 17|||1n5|1ki|o
+Sperlhof|h|||Parkstraße 31|||1id|1ks|o
+Stadthotel|h|||Lange Zeile 14|||1lo|1ll|o
+Victory Gästehaus|h|||Thermenallee 1e|85435||1h7|1gp|o
+ama Airport-Messe-Apartementhotel|h|||Lange Zeile 26|85435||1lv|1lo|o
+Übernachtungen Seim|mh|||Alte Römerstraße 111|85435||1q6|1q2|o
+Linner|ap||7|Freisinger Straße 32b|85435||1n5|1kq|mo
+Appartement touristique (nom non renseigné)|ap||||||1db|1ln|mo
+Appartement touristique (nom non renseigné)|ap||||||1o4|1kv|mo
+banesa agimit|ap||||||1dg|1lj|mo
+banesa rejhanit|ap||||||1o3|1kw|mo

@@ -1,0 +1,57 @@
+@de_walsrode|52.7|9.3|de|Walsrode
+Anders|h|||Gottlieb-Daimler-Straße 11|29664||1a9|2i7|o
+Düshorner Hof|mh|||Fallingbosteler Straße 14|29664||10t|2k4|o
+Forellenhof|h|4||Hünzingen 3|29664||1j3|285|o
+Gästehaus|mh||||||tb|2p6|o
+Hans Kamermann|mh|||Ahornring 2|29664||164|27z|o
+Hof Brandt|mh|||Rödershöfen 3|29664||14u|2jj|o
+Hotel Boitzer Hof|h|||4|29664||10h|1g2|o
+Hotel Hannover|h|2||Lange Straße 5|29664||18i|29s|o
+Hotel Walsroder Hof|h|||Lange Straße 48|29664||18q|28f|o
+Hotel Zum Domkreuger|h|||33|29664||zg|1gw|o
+Jugendhaus|ah||||||t7|2pw|o
+Landhaus Walsrode|h|||Oskar-Wolff-Straße 1|29664||199|26b|o
+Pension Johannshof|mh|||Kirchstraße 6|29664||10a|2kb|o
+Pescheks Tagungshaus Walsrode|h|||Am Vogelpark 2|29664||1en|2ac|o
+Stadtschänke|h|||Lange Straße 73|||18s|27s|o
+Villa Wolff|h|||August-Wolff-Straße 15|29699||1lh|2te|o
+Volmers Hof|mh|||Rödershöfen 2|29664||14k|2jm|o
+Weidengrund|mh||||||17a|29m|o
+Wildungs Hof|mh|||Dorfallee 4|29664||19p|2jy|o
+Appartement touristique (nom non renseigné)|ap||||||1de|26n|mo
+Bio-Hof Leutnant|ap|||Grenzweg 32|29699||1jk|2bm|mo
+Blankenhof|ap|||4|29664||19t|zr|mo
+Chalet (nom non renseigné)|ch|||Gut Grasbeck 1|29664||179|2dx|mo
+Chalet (nom non renseigné)|ch|||Hof Meinerdingen|29664||17y|2k6|mo
+Eitzmanns Ferienhäuser|ch|||Celler Straße 15|29664||10m|2li|mo
+Eitzmanns Ferienhäuser|ch||||||10z|2lz|mo
+FeWo Abenrieb|ch||||||sf|2qg|mo
+FeWo Ahrens|ch|||Ellinghausen 9|29664||10c|2hb|mo
+FeWo Am Eichenwäldchen|ch|||Dorfallee 110|29664||19h|2kg|mo
+FeWo Brinkmann|ch|||Celler Straße 16|29664||10c|2lx|mo
+FeWo Lauter|ch||||||sg|2qc|mo
+FeWo Scharmach|ch|||105|29664||vf|2qy|mo
+Ferienhaus 17|ch||||||16k|2em|mo
+Ferienhaus Abenrieb|ch||||||se|2sr|mo
+Ferienhaus Löwe|ch|||Bockhorn 34|29664||zg|2uy|mo
+Ferienhaus Mindermann|ch|||Kotte Kamp 7|29664||yt|2kn|mo
+Ferienhof Holste|ap|||44|29664||18m|zz|mo
+Ferienhof Honerdingen|ch|||Honerdingen 124|29664||1a3|2k0|mo
+Ferienhof Meinerdingen|ap|||Hof Meinerdingen 1|29664||184|2k9|mo
+Ferienhof Plesse|ch|||Düsterweg 2|||10o|2kd|mo
+Ferienwohnung Ehlers|ap||||||15v|1yg|mo
+Haus 10|ch||||||172|2fg|mo
+Haus Kröger|ch|||Bockhorn 16|29664||zw|2vg|mo
+Haus Muche|ch|||Mühlenstraße 10|29664||103|2kx|mo
+Hibbens-Hof|ap|||1|29664||1lf|245|mo
+Hof Köhne|ch|||Bockhorn 3|29664||zd|2vj|mo
+Hof Lüdecke|ch|||Kirchstraße 1|29664||10b|2jv|mo
+Niemeyers Ferienwohnungen|ap|||Celler Straße 45|29664||106|2o3|mo
+Sonnenhof|ap|||56|29664||103|1h9|mo
+Spargelhof Bostel|ap|||7|29664||111|266|mo
+Wohnungen 1,2,3,4|ch||||||16x|2fb|mo
+Wohnungen 11, 12, 13|ch||||||170|2e8|mo
+Wohnungen 14, 16|ch||||||173|2fq|mo
+Wohnungen 18, 19|ap||||||16g|2es|mo
+Wohnungen 5,6,9|ch||||||16l|2fd|mo
+Wohnungen 7,8,15|ch||||||16v|2e4|mo

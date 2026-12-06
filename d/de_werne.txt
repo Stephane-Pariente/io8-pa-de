@@ -1,0 +1,14 @@
+@de_werne|51.5|7.5|de|Werne
+Tillas Hof|h||16||||1i5|1se|o
+Ferienhof Dahlkamp|mh|||Feldstraße 1|59368||1cj|1ie|o
+Gästehaus Kreis Unna|mh||||||138|xk|o
+Gästehaus Marina-Nord|mh||||||13x|135|o
+Hotel Am Solebad|h|||Lünener Straße 2|59368||18q|10f|o
+Hotel Baumhove|h|||Markt 2|59368||193|11o|o
+Hotel Ickhorn|h|||Markt 1|59368||194|11q|o
+Hotel am Kloster|h||||||18r|121|o
+Pension Rasche|mh|||Sandbochumer Weg 2|59368||1bn|1kq|o
+Stadthotel im Kolpinghaus Werne|h|||Alte Münsterstraße 12|59368||1a1|12b|o
+Stockumer Hof|h|||Werner Straße 125|59368||1c2|1kp|o
+Time 4 U|h||||||196|12r|o
+Hof Bleckmann|ap||||||1gf|12b|mo

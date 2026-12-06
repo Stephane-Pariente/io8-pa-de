@@ -1,0 +1,5 @@
+@de_menslage|52.5|7.6|de|Menslage
+Hotel Bodemann-Overbeck|h|||Hauptstraße 2|49637||1co|1ov|o
+Hof Hülsmann Ferienwohnungsvermietung|ch|||Nortruper Straße 17|49637||141|1wx|mo
+Hof im Artland|ap|||Sachsenweg 4|49637||1c7|1sn|mo
+Unikate|ch|||An der Rottriede 3|49637||1ah|1hh|mo

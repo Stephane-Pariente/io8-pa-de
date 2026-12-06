@@ -1,0 +1,6 @@
+@de_hilzingen|47.6|8.6|de|Hilzingen
+Hotel am Kellhof|h||30|Dietlishofer Straße 13|78247||197|1dh|o
+Dietrich|h||||||1a2|1db|o
+Hegauhaus|h||||||1fd|1n2|o
+Landgasthof Linde|mh|||Hegaustraße 19|78247||1h3|1gu|o
+Ferienwohnung Nordlicht|ap|||Bergstraße 24|78247||19w|15m|mo

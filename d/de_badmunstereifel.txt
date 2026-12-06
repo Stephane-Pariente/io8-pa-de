@@ -1,0 +1,23 @@
+@de_badmunstereifel|50.4|6.6|de|Bad Münstereifel
+DJH Jugendherberge Bad Münstereifel|ah||39|Herbergsweg 1-5|53902||16s|1cn|o
+Ambienta Wellness Hotel|h|||Sebastian-Kneipp-Promenade 28|53902||17i|18p|o
+An der Rauschen|h|||Heisterbacher Straße 1|53902||16p|18v|o
+Apartment Stumpfgasse|mh|||Stumpfgasse 17|53902||16e|196|o
+Boutique Hotel Marielle|h|||Unnaustraße 14|53902||16l|18y|o
+Golf-Hotel Breuer|h||||||17j|1ae|o
+Hotel Oberfollmühle|h||||||10i|1d6|o
+Kurhaus Uhlenberg|h||||||19c|18v|o
+Pension Haus zum Wilden Weg|mh||||||t8|1gw|o
+Pension Helga Welter|mh||||||18d|17u|o
+Residenz Tanneck|h||||||154|16c|o
+Sonnenhof|h|||Schleidtalstraße 23|53902||18o|1cc|o
+Steinsmühle|h|||Kölner Straße 122|53902||19y|19z|o
+Wolfsschlucht|h||||||16g|19e|o
+Ferienwohnung Sternenzauber|ap|||Letherter Landstraße 1 b|53902||x4|20q|mo
+Ferienwohnung am Nachtigallenweg|ap||||||192|18u|mo
+Ferienwohnung am Wald|ap|||Wilhelmstraße 33a|53902||y1|13n|mo
+N8Quatier Eifel|ap|||Wilhelmstraße 34|53902||xu|13z|mo
+N8Quatier Eifel - Chalet|ch|||Rainerstraße 7|53902||xj|14b|mo
+Norwegisches Blockhaus|ch|||Wilhelmstraße 36|53902||xx|13z|mo
+Solveigs Ferienwohnung|ap|||Blomendalstraße 11|53902||1ah|17i|mo
+Wittscheiderhof|ap|||Wilhelmstraße 23|53902||xl|13m|mo

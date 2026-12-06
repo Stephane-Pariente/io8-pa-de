@@ -1,0 +1,29 @@
+@de_geisenheim|49.8|7.8|de|Geisenheim
+Hotel Neugebauer|h|3|21|Haus Neugebauer 1|65366||1ny|1ba|o
+Winzerhaus Johannisberg|mh||7|Rosengasse 25|65366||1l2|1du|o
+Burg Schwarzenstein|h|1|6|Rosengasse 32|65366||1lx|1d8|o
+Gästezimmer Schloss Schönborn|mh||2|Winkeler Straße 64|65366||1fa|1aq|o
+Landgasthaus König|mh|||Brühlstraße 2-4|65366||1t8|14q|o
+Musik- und Ferienhaus|mh|||Am Heuert 3|65366||1tk|15s|o
+Waldhotel Rheingau|h|||Marienthaler Straße 20|65366||1md|150|o
+Zur Post|mh|||Rüdesheimer Straße 35|65366||1es|19x|o
+Appartement touristique (nom non renseigné)|ap|||Am Rosengärtchen 25|65366||1kb|184|mo
+Ferienwohnung "Am Schulhaus"|ap|||Winkeler Straße 70|65366||1fl|1bb|mo
+Ferienwohnung "Rheingauhaus"|ap|||Im Flecken 20|65366||1kf|1dy|mo
+Ferienwohnung Boos|ap||||||1t8|162|mo
+Ferienwohnung Das Alte Forsthaus|ap|||Waldstraße 10|65366||1sq|165|mo
+Ferienwohnung Familie Pohl|ap|||Birkenweg 3|65366||1ls|14k|mo
+Ferienwohnung Klein|ap|||Dippehäuser Straße 2a|65366||1lh|16r|mo
+Ferienwohnung Kretschmer|ap|||Buchenweg 10|65366||1lk|157|mo
+Ferienwohnung Krumpholz|ap|||Oberbachstraße 16|65366||1ti|14o|mo
+Ferienwohnung Ritter|ap|||An den Drei Weisen 18|65366||1kl|18r|mo
+Ferienwohnung Rosi van Roessel|ap||||||1t8|169|mo
+Ferienwohnung Stephanshausen|ap|||Hauptstraße 47|65366||1sm|15y|mo
+Ferienwohnung Sterzel|ap||||||1tg|15w|mo
+Ferienwohnung Weingut werk2|ap|||Behlstraße 8|65366||1fa|1ad|mo
+Ferienwohnung Weis-Santoni|ap|||Schulgraben 6|65366||1t9|15l|mo
+Ferienwohnung im Rheingau|ap|||Im Flecken 45a|65366||1kf|1do|mo
+Fewoamschloss|ap|||Kanzler-Metternich-Straße 7|65366||1kc|1eb|mo
+Hofgut Nonnenmühle|ap||||65366||1j1|123|mo
+Maison d'hôtes (nom non renseigné)|mh|||Grund 19-21|65366||1ik|1e2|mo
+Maison d'hôtes (nom non renseigné)|mh|||Nothgottesstraße 33|65366||1h3|15z|mo

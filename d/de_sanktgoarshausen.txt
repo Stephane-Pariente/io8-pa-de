@@ -1,0 +1,13 @@
+@de_sanktgoarshausen|50.0|7.6|de|Sankt Goarshausen
+Deutsches Haus|h||||||17g|vc|o
+Gasthaus & Pension "Herrmanns-Mühle"|mh|||Forstbachstraße 46|56346||16z|10e|o
+Haus Loreley|mh|||Wellmicher Straße 95|56346||19e|ti|o
+Hotel Colonius|h|||Bahnhofstraße 35-37|56346||17a|vk|o
+Hotel Erholung|h|||Nastätter Straße 15|56346||17w|wj|o
+Ferienwohnung Familie Fink|ap|||Nastätter Straße 27|56346||180|wt|mo
+Ferienwohnung Familie Zöller|ap|||Rheinuferstraße 4|56346||1a9|sg|mo
+Ferienwohnungen an Sauerweins-Mühle|ap|||Nocherner Bach 17|56346||1bu|10o|mo
+Haus Hasenbach|ch|||Nastätter Straße 21|56346||17y|wl|mo
+Loreley Hills|ap|||Loreleyring 26|56346||15e|10u|mo
+Mühle Braun|ch|||Nocherner Bach 15|56346||19y|y8|mo
+Mühle-Maus|ch|||Nocherner Bach 7|56346||193|xl|mo

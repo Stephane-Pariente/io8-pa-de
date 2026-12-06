@@ -1,0 +1,5 @@
+@de_ingersleben|52.1|11.0|de|Ingersleben
+Arpartment Puell|mh|4||Müggenburg 33|39343||wv|1jn|o
+Ferienwohnung & Gästezimmer Walther|mh|||Schulstraße 69|39343||xp|1jl|o
+Pension Morsleben|mh||||||wy|ua|o
+der Allerhof|h|||Hauptstraße 2|39343||vd|12z|o

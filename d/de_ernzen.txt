@@ -1,0 +1,3 @@
+@de_ernzen|49.7|6.3|de|Ernzen
+Eifeler Hof|h|||Büchelstraße 7|54668||195|tp|o
+destinature Dorf Südeifel|h|||Weilerbacher Straße 37|54668||12o|wh|o

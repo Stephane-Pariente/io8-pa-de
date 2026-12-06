@@ -1,0 +1,5 @@
+@de_gablenz|51.4|14.5|de|Gablenz
+Landhaus Max|h|||Dorfstraße 50|02953||11m|19v|o
+Das Kavalierhaus|ch|||Halbendorfer Straße 6|02953||122|10t|mo
+Maison d'hôtes (nom non renseigné)|mh|||Halbendorfer Straße 3a|02953||127|102|mo
+kromlauer Schloss|ch||||||12b|10r|mo

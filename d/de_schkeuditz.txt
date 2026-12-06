@@ -1,0 +1,26 @@
+@de_schkeuditz|51.2|12.0|de|Schkeuditz
+Campanile Hotel|h||150|Terminalring 8|04435||1pe|1q1|o
+Zum Waldmeister|mh||1||||1bb|1k0|o
+Aparthotel Flughafen Leipzig|h|||Hauptstraße 47a|||1po|226|o
+Blue Cottage|h||||||1gq|1pi|o
+Das Lehmhaus am Anger|mh|||Am Oberen Anger 9|04435||1q1|29y|o
+Garnihotel "Leipzig West"|h|||Westringstraße 83|04435||153|1hc|o
+Gasthof Wehlitz|mh|||Merseburger Straße 153|04435||1h2|1ha|o
+Globana Airport Hotel|h|4||Frankfurter Straße 4|04435||1j7|1il|o
+Holiday Inn|h||||||16p|1c6|o
+Ibis Styles|h|||Am Unteren Anger 18|04435||1q5|2bj|o
+Magnet|h|||Westringstraße 91|04435||159|1h9|o
+Pension Flughafen Leipzig|mh|||Hauptstraße 5|04435||1pv|24b|o
+Pension Hayna|h|||Mittelstraße 28|04435||1ry|2eb|o
+Pension Oberthau|mh||||||1g2|147|o
+Primotel Leipzig|h|||Westringstraße 205|04435||15i|1jv|o
+RegioHotel Halle / Leipzig Airport|h|||Siebelstraße 24|04435||1wb|1sg|o
+Zum Gutshof|h||||||21g|22f|o
+ibis Styles Leipzig|h|||Haynaer Weg 15|04435||1q1|2be|o
+Appartement touristique (nom non renseigné)|ap|||Grünstraße 14|04435||1vs|1pt|mo
+Haus 1|ch||||||1tw|2ns|mo
+Haus 2|ch||||||1tv|2nq|mo
+Haus 3|ch||||||1tu|2np|mo
+Haus 4|ch||||||1tt|2nq|mo
+Haus 5|ch||||||1ts|2nq|mo
+Mobilheim Ballum|ch||||||1tt|2nm|mo

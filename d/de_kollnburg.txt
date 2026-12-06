@@ -1,0 +1,24 @@
+@de_kollnburg|48.9|8.3|de|Kollnburg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Am Mehlbach|h|||Mehlbach|94262||10l|zku|o
+Berggasthof Hochpröller|pe|||Hinterviechtach 11/ Hochpröller 1|94262|||||1
+Burggasthof|h|||Burgstraße 11|94262||14y|z6x|o
+Burggasthof Hauptmann|pe|||Burgstr. 11|94262|||||1
+Ferienanlage Waldschlößl Ayrhof|h|||Ayrhof 2|94262||13w|zrx|o
+Hotel Zum Bräu|h|4||Viechtacher Str. 6|94262||156|z7e||1
+Landgasthof Ayrhof|h|||Ayrhof 1|94262||144|zrc|o
+Raklerhof-Einödbiohof|pe|||Raklern 1|94262|||||1
+Appartement Sonnenblick|ap|||Raiffeisenstr. 27|94262||hkz|zq|m|1
+Ferienbauernhof Mehlbach|ap|||Mehlbach 1|94262||||m|1
+Ferienhaus Pottmeyer|ap|||Berging 3|94262||||m|1
+Ferienhaus Weidhaus|ap|||Weidhaus 4|94262||||m|1
+Ferienhaus Woidhaus|ap|||Nößling 10|94262||||m|1
+Ferienwohnung Holzapfel|ap|||Allersdorf 45|94262||||m|1
+Ferienwohnung Schaupp|ap|||Einweging 6|94262||||m|1
+Ferienwohnung Weindl Lucia|ap|||Kirchenweg 6|94262||||m|1
+Haus Talblick|ch||||||hkt|ze|mo
+Quellenhof Kollnburg|ch|||Haberbühl 6|94262||ts|za2|mo
+Richterhof|ap|||15|94262||111|z8p|mo
+Romantik am Hof im STERN|ap|||Hof 2|94262||||m|1
+Waldpension + Fewo|ap|||Schulweg 1|94262||||m|1
+Woidzeit by Sigl|ap|||Hochstraß 1|94262||||m|1

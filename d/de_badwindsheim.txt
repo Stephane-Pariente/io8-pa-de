@@ -1,0 +1,45 @@
+@de_badwindsheim|49.3|10.2|de|Bad Windsheim
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Altstadt Pension Garni|mh|||Johanniterstraße 16|91438||1kx|1ny|o
+Arvena Reichsstadt|h|||Pastoriusstraße 5|91438||1kf|1o8|o
+Arvena Reichsstadt Hotel - Bad Windsheim|h|||Pastoriusstraße 5|91438|||||1
+Bad Windsheim: Reichel's Parkhotel - Schnuppertage|h|3||Am Stauchbrunnen 7-9|91438|||||1
+Bad Windsheim: Reichel's Parkhotel - Thermen-Traum-Tage|h|3||Am Stauchbrunnen 7-9|91438|||||1
+FeWo Schuh|mh||||||1or|246|o
+Ferienbauernhof Hauschka|mh|||Unterntief 6|91438||1uu|1om|o
+Ferienhaus Kur & Golf|h|||Oberntiefer Straße 62|91438||1ms|1kk|o
+Flair Hotel zum Storchen|mh|||Weinmarkt 6|91438||1jv|1oc|o
+Gasthaus goldenes Kreuz|h|||Hauptstraße 34|91438||1dk|1su|o
+Gasthof Zum Birnbaum|h|||Knörrgasse 5|91438||1jz|1ot|o
+Goldene Traube|h|||Metzgergasse 42|91438||1ko|1oy|o
+Gästehaus Schulz|mh|||An der Neuen Weed 2|91438||1kl|1nn|o
+Hotel Garni Goldener Schwan|h|||Rothenburger Straße 5|91438||1js|1o0||1
+Hotel Gasthof zum Storchen|h|||Weinmarkt 6|91438||1jv|1oc|o
+Hotel Späth|h|4||Oberntiefer Straße 40|91438||1lw|1lh|o
+Hotel-Garni Goldener Schwan|h|3||Rothenburger Straße 5|91438||1js|1o0||1
+Kurhotel Pyramide|h|||Erkenbrechtallee 6|91438||1mx|1ng|o
+Le Anfore|h|||An der Alten Weed 10|91438||1km|1nw|o
+Pastoriushaus|mh|||An der Heuwaag 1|91438||1kb|1n9|o
+Pension Heidi|mh||||||16a|20v|o
+Pension Pastoriushaus - Bad Windsheim|pe|||An der Heuwaag 1|91438|||||1
+Pension zur Wolfsschlucht|mh|||Uffenheimer Straße 6|||166|219|o
+Reichel's Parkhotel - Bad Windsheim|h|||Am Stauchbrunnen 7-9|91438|||||1
+Reichel’s Parkhotel|h|||Am Stauchbrunnen 7-9|91438||1mn|1mw|o
+Residenz Hotel & Spa|h|||Erkenbrechtallee 33|91438||1ne|1mn|o
+Vital Hotel an der Therme|h|||Erkenbrechtallee 14|91438||1np|1nl|o
+Vital Hotel an der Therme GmbH Caroline Weigand|h|4||Erkenbrechtallee 14|91438|||||1
+Vital Hotel an der Therme, Garni - Bad Windsheim|h|||Erkenbrechtallee 14|91438|||||1
+Zur Solequelle Kurhaus für Mutter und Kind|h|||Zur Solequelle 2|91438||1md|1n9|o
+das windsHEIM - Altstadt-Appartements by Vital Hotel an der Therme GmbH|h|||Schimmelgasse 9|91438|||||1
+ARVENA REICHSSTADT GmbH & Co. KG|x|4||Pastoriusstraße 5|91438||||m|1
+Braumeister Döbler- Ferienwohnungen|ap|||Seegasse 20|91438||1js|1p0|mo
+Campingplatz am Dr.-Hans-Schmotzer-Bad|cp|||Westheimer Str. 22|91438||1ht|1mq|m|1
+FeWo Deininger|ap|||Immelmannstraße 4|91438||1kn|1m5|mo
+FeWo Dietlein|ap|||Wiebelsheim 13|91438||1jc|1c0|mo
+FeWo Nebenan|ap|||Johanniterstraße 1|91438||1kq|1o4|mo
+Ferien im Baudenkmal - Bad Windsheim|x|||Weedgasse 4, 8 und 12|91438||||m|1
+Ferienhaus Kur & Golf - Bad Windsheim|x|||Oberntiefer Str. 62|91438||||m|1
+Ferienwohnung Binder - Schloßgasse 4 in Ickelheim|x|||Schlossgasse 4|91438||||m|1
+Ferienwohnungen Deininger|ap|||Immelmannstraße 4|91438||1kn|1m5|mo
+Gäste Oase Familie Hauschka|x|||Unterntief 6|91438||||m|1
+das windsHEIM|x|||Schimmelgasse 9|91438||||m|1

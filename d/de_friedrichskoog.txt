@@ -1,0 +1,36 @@
+@de_friedrichskoog|53.8|8.7|de|Friedrichskoog
+Aparthotel Wattwurm|h|||Hafenstraße 42|25718||1ms|1hj|o
+Ferienhof Buhmann|mh|||Altfelder Weg 44|25718||1ld|1bc|o
+Friesenhof|h|||Altfelder Weg 16|25718||1kl|1cj|o
+Haus Sonnenschein|h|||Schulstraße-West 16|25718||1r2|1cb|o
+Hinterm Nordseedeich|mh|||Strandweg 1|25718||1ud|1ad|o
+Landhaus Nordsee Peerhuus|mh|||Hauptstraße 17|25718||1ig|1hk|o
+Landhaus Nordseekieker|mh|||Hauptstraße 15|25718||1iz|1gf|o
+Möven-Kieker|h|||Strandweg 6|25718||1tj|143|o
+Haus Seedeich »Fynn«|ch||3|Buschsand 13a|25718||1t1|13y|mo
+Haus Seedeich »Lea«|ch||3|Buschsand 13d|25718||1t1|140|mo
+Chalet (nom non renseigné)|ch|||Sandboll 19|||1tn|157|mo
+Chalet (nom non renseigné)|ch|||Queller 24b|25718||1s3|13n|mo
+De Seekobb|ch|||Norderpiep 19|25718||1te|15i|mo
+Dein Ankerplatz|ap|||Koogstraße 96|25718||1ns|1ht|mo
+Die Küstenhäuser - Regentütenstieg 13|ch|||Regentütenstieg 13|||1tz|16b|mo
+Ferienhaus "An der Spitze"|ch|||Miele 4b|||1qs|13i|mo
+Ferienhaus Alice|ch|||Regentütenstieg 52|||1u8|16l|mo
+Ferienhaus Friedrichskoog|ch|||Große Balje 26|25718||1r0|13q|mo
+Ferienhaus Regentüte|ch|||Regentütenstieg 33|||1u5|16q|mo
+Ferienhaus direkt am Deich|ch||||||1q1|14t|mo
+Ferienhof Beckmann|ap|||Koogstraße 32|25718||1kb|1pf|mo
+Ferienhof Bock|ap|||Koogstraße 31|25718||1lb|1on|mo
+Ferienhof Soeth|ap|||Koogstraße 30|25718||1k9|1qw|mo
+Ferienhäuser "Seemannsgarn"|ch|||Möwenweg 6|||1u5|15y|mo
+Ferienkate am Deich|ch|||Sandboll 17|||1tp|159|mo
+Haus Hafenblick|ap|||Schleusenweg 8|25718||1kk|1e6|mo
+Haus Sandboll|ch|||Sandboll 9|||1tt|15h|mo
+Haus am Hafen|ap|||Hafenstraße 123|25718||1lf|1e4|mo
+Haus am Strand|ap|||Strandweg 7|25718||1tk|14a|mo
+Meiburg|ap|||Koogstraße 18|25718||1j4|1t4|mo
+Nordsee-Ferienhaus|ch|||Koogstraße 98|||1nu|1ho|mo
+Regentütenstieg 44|ch|||Regentütenstieg 44|||1u5|16i|mo
+Regentütenstieg 50|ch|||Regentütenstieg 50|||1u6|16j|mo
+Tötel 1b|ch|||Tötel 1b|||1ty|15c|mo
+Zur kleinen Meerjungfrau|ap|||Westerstieg 3|25718||1r4|1c4|mo

@@ -1,0 +1,3 @@
+@de_altbach|48.6|9.2|de|Altbach
+Altbacher Hof|h||57|Kirchstraße 11|73776||yf|1dk|o
+Hotel Carle|h||||||vi|1dn|o

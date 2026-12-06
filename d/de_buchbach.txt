@@ -1,0 +1,7 @@
+@de_buchbach|47.5|12.1|de|Buchbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Begegnungsstätte|ah||9|1|84428||6be|1fu|o
+AmVieh Theater|h|||Schafdorn 1|84419||633|1ol|o
+Hotel Renner|h|3||Veldener Straße 1|84428||6a2|1c1||1
+Bergerhof|x|||Kastenberg 2|84428||1iv|1ci|m|1
+Haus Hamberger|ap||||||1j4|1cq|mo

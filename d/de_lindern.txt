@@ -1,0 +1,3 @@
+@de_lindern|52.7|7.6|de|Lindern
+Hotel Dröge|h|||Werlter Straße 28|49699||14c|1c4|o
+alte Molkerei|mh|||Mühlenweg 6|49699||13n|1dp|o

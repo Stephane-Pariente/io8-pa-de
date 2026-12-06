@@ -1,0 +1,4 @@
+@de_speicher|49.8|6.5|de|Speicher
+Gasthaus Zum Grünen Baum|mh||||||11b|12p|o
+Hotel Cafe Berrens|h|||Bahnhofstraße 1|54662||11s|124|o
+Wiedenhof Palace|ch||63||||zy|13e|mo

@@ -1,0 +1,9 @@
+@de_neuenburg|47.7|7.4|de|Neuenbürg
+Gasthaus Cafe Hirsch|mh||||||8nl|8w8|o
+Gasthaus Grüner Baum|mh|||Flößerstraße 7|75305||8u0|96v|o
+Gasthof Pension Pflug|mh||||||8nf|8vl|o
+Hotel zum Kreuz|h|||Rheinstraße 37|||1bs|1gr|o
+Landgasthof Ochsen|h|||Schwarzwaldstraße 7|||8y7|8zv|o
+Wanderheim am Schlossberg|h|||Hintere Schloßsteige 34|75305||8un|98o|o
+Zur alten Mühle|h|||Im Gänzbrunnen 1|75305||8n6|937|o
+Ferienwohnung Dennach|ap|||Wagenweg 5|75305||8no|8ww|mo

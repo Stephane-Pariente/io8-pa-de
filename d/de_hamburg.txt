@@ -1,0 +1,502 @@
+@de_hamburg|53.2|9.6|de|Hamburg
+Radisson Blu|h||556|2|20355||2sg|2zm|o
+the niu Yen|h|3|437|Nordkanalstraße 46|||2pa|39e|o
+Holiday Inn Hamburg - City Nord|h||297|Kapstadtring 2a|22297||33h|3av|o
+Conrad Hamburg|h||283|Bugenhagenstraße 8|20095||2pg|340|o
+Reichshof Hamburg|h|4|278|Kirchenallee 35|20099||2qk|35i|o
+Premier Inn Hamburg City Berliner Tor|h||274|Wikingerweg 4|20537||2pm|3bz|o
+Radisson Blu Hotel, Hamburg Airport|h||266|Flughafenstraße 1-3|22335||3c4|35f|o
+The Westin|h||244|Platz der Deutschen Einheit 2|20457||2mv|2yv|o
+NYX Hotel Hamburg|h||236|Frankenstraße 16|20097||2ot|3a7|o
+Previer|h||234|Kirchenpauerstraße 28-30|20457||2l4|399|o
+Lindner Hotel Hamburg Am Michel|h|4|225|Neanderstraße 20|20459||2ph|2x0|o
+IntercityHotel Hamburg-Barmbek|h||221|Fuhlsbüttler Straße 101|22305||2zu|3fs|o
+Jufa Hotel|h|4|220|Versmannstraße 12-14|20457||2mh|35r|o
+Arcotel Rubin|h||217|Steindamm 63|20099||2qs|37i|o
+ARCOTEL Onyx|h||215|Reeperbahn 1a|20359||2p2|2u5|o
+the niu Bricks|h||192|Christoph-Probst-Weg 33|20251||32h|2wh|o
+Leonardo Hotel Hamburg Altona|h||191|Beerenweg 1a|22761||2ta|2he|o
+Ibis Budget Hotel Hamburg St. Pauli|h|1|188|Simon-von-Utrecht-Straße 64|20359||2ph|2ts|o
+ibis Styles Hamburg-Barmbek|h||188|Fuhlsbüttler Straße 24|22305||2za|3g6|o
+Leonardo Hotel Hamburg City Nord|h||182|Mexikoring 1|22297||33i|39p|o
+Cab20|h||176|Brennerstraße 20|20099||2qp|379|o
+PLAZA INN Hamburg Horner Rennbahn|h||172|Rennbahnstraße 90|22111||2rp|3pu|o
+25hours Hotel Hamburg HafenCity|h||170|Überseeallee 5|20457||2mv|32u|o
+Ibis Hamburg St. Pauli Messe|h|2|162|Simon-von-Utrecht-Straße 63|20359||2ph|2tz|o
+Hampton by Hilton Hamburg City Centre|h|3|161|Nordkanalstraße 18|20097||2or|37g|o
+B&B Hotel Hamburg-Nord|h||160|Habichtstraße 62/64|22305||30w|3in|o
+Courtyard by Marriott Hamburg Airport|h||159|Flughafenstraße 47|22415||3ea|36g|o
+Park Hotel Hamburg Arena|h|3|157||||2za|2ka|o
+Fraser Suites Hamburg|h|5|154|Rödingsmarkt 2|20459||2os|2z9|o
+Leonardo Hotel Hamburg-Stillhorn|h||150|Stillhorner Weg 40|21109||25k|39z|o
+Egon Hotel Hamburg City|h|2|148|Königstraße 4|22767||2p7|2qd|o
+the niu Fusion|h|3|144||||2qi|37c|o
+Fore|h||143|Kapstadtring 1|22297||33q|3aq|o
+Villa Viva|h||140|Schultzweg 4|20097||2os|35u|o
+REVERB by Hard Rock Hamburg|h||134|Feldstraße 66|20359||2r1|2uq|o
+The Fontenay|h|5|130|Fontenay 10|20354||2ti|32k|o
+Best Western Plus Hotel St. Raphael|h|4|118|Adenauerallee 41|20097||2q2|37o|o
+B&B Hotel Hamburg-Wandsbek|h||114|Brauhausstraße 24|22041||2vf|3jt|o
+Leonardo Hotel Hamburg Elbbrücken|h|4|93|Sieldeich 5-7|20539||2j3|397|o
+Hotel Boutique 125 by INA|h||71|Langenhorner Chaussee 125|22415||3f4|36l|o
+Alt Lohbrügger Hof|h|4|67|Leuschnerstraße 76|21031||2bz|4oe|o
+Hotel Blankenese|h|2|63|Schenefelder Landstraße 164|22589||2w1|1q9|o
+Hotel Zollenspieker Fährhaus|h|4|61|Zollenspieker-Hauptdeich 141|21037||1jc|4im|o
+Novum Hotel Hagemann|h|3|60|Vogelhüttendeich 87|21107||2fy|30y|o
+SMARTments business|h||60|Schottweg 9|22087||2sr|396|o
+25hours Hotel Altes Hafenamt|h||49|Osakaallee 12|20457||2n3|32q|o
+Kleinhuis|h||47|Mellingburgredder 1|22395||3mk|3ue|o
+Elbbrücken Hotel|h|3|40|Billhorner Mühlenweg 28|20539||2ld|3c8|o
+Hotel Cockpit|h||40||||3fw|36h|o
+Hotel Zollhof|h||40|Wandsbeker Zollstraße 71-73|22041||2wh|3oz|o
+Kleines Hotel Heimfeld|h||40|Heimfelder Straße 91-93|21075||20v|2ox|o
+Business & More|h|4|37|Frohmestraße 110-114|22459||3b3|2jy|o
+Hotel Denbu|h|3|37|Traute-Lafrenz-Straße 171|22297||383|34b|o
+Leonardo Inn Airport|h|3|37|Zeppelinstraße 12|22335||3a2|365|o
+Motel Hamburg|mo||34|Hoheluftchaussee 117-119|20253||2yf|2ul|o
+Haus Rissen Gästehaus|mh||30||||2wk|1bs|o
+Hotel Ausspann|h||30|Holsteiner Chaussee 428|22457||3h7|2dg|o
+Apartments A7|h||29|Stader Straße 298a|21075||23d|2hu|o
+Auszeit Garni Hotel Hamburg|h||29|Bauernweide 11|21149||23a|1xm|o
+Aussen Alster|h|4|27|Schmilinskystraße 11-13|20099||2rv|36g|o
+Hamburger Alm|ah||23||||2p7|2t3|o
+Entrée Gross Borstel Garni Hotel|h|3|20|Borsteler Chaussee 168|22453||35n|2wi|o
+Hotel Deutsches Haus|h||20|Hohenwischer Straße 157|21129||2dh|21c|o
+Pension Just Sleep|h||16|Mexikoring 7|22297||33m|39j|o
+Strandhotel Blankenese|h||14|Strandweg 13|22587||2r1|1lv|o
+Hotel am Deich|h||10|Allermöher Werftstegel 3|21037||23n|4f0|o
+Zum Bramfelder Hof|h||8|Bramfelder Chaussee 217|22177||36b|3nl|o
+Budapester Hof|mh||5|Hegarstraße 2|22761||2s4|2dz|o
+Zum alten Bahnhof|h||5|Odemanns Heck 5|21039||1x1|4so|o
+Haus Anna Elbe|mh||4|Altengammer Hauptdeich 82|21039||1tw|5f2|o
+Bed & Breakfast Grindel|mh||2|Grindelallee 145a|20146||2uu|2x3|o
+Hafenkran Hamburg by Floatel (Hideaway)|h||2|Am Sandtorkai 60-62|20457||2n2|2zw|o
+Hostel West|ah||1|Talstraße 7|20359||2p8|2s0|o
+1/2/sleep|ah|||Letzter Heller 11|22111||2no|3rr|o
+2. Haus Boardinghouse St. Pauli|h||||||2oy|2q5|o
+32/Gästehaus 2|mh|||Im Quantenfeld 32a,32b|||2vp|264|o
+33/Gästehaus 3|mh|||Im Quantenfeld 33a,33b|||2vo|26d|o
+A&O Hamburg Hauptbahnhof|ah|||Amsinckstraße 2-10|20097||2oj|362|o
+A&O Hamburg Reeperbahn|ah|2||Reeperbahn 154|20359||2p7|2rn|o
+A&O Hostel Hamburg City|ah|||Spaldingstraße 160|20097||2pf|39g|o
+A&O Hotel Hamburg Hammer Kirche|h|||Hammer Landstraße 170|20537||2qg|3jv|o
+AMERON Hotel Speicherstadt Hamburg|h||||||2nh|31u|o
+Adina Apartment Hotel Hamburg Michel|h|||Neuer Steinweg 26|20459||2pa|2wh|o
+Adina Apartment Hotel Hamburg Speicherstadt|h|||Willy-Brandt-Straße 25|20457||2oh|32l|o
+Ahoi Hostel|ah|||Großmoordamm 1|21079||1zn|312|o
+Airport Hostel Hamburg|ah|||Alsterkrugchaussee 439|22335||399|35x|o
+Alpha|h|2||Koppel 4|20099||2qy|35f|o
+Alster Au|h|||Duvenstedter Damm 6|22397||3wp|3zp|o
+Alster-Hof|h|||Esplanade 12|20354||2rc|30n|o
+Alsterblick|h|4||Schwanenwik 30|22087||2tv|37u|o
+Alsterkrug Hotel|h|||Alsterkrugchaussee 277|22297||36q|32r|o
+Alt Hamburg|h||||||2ow|2s4|o
+Alt Nürnberg|h|||Steintorweg 15|20099||2q4|35q|o
+Altan Hotel|h|||Beim Grünen Jäger 23|20359||2ro|2sz|o
+Altes Landhaus|h||||||3j3|4pu|o
+Altstadthotel Harburg|h|||Neue Straße 61|21073||21a|2xm|o
+Aparthotel Adagio access Hamburg|h|3|||||2sm|3ad|o
+Aparthotel Rahl|h||||||31x|48o|o
+Apartment Hotel am Sand|h||||||20i|2xr|o
+Apartment-Hotel|h|||Borstelmannsweg 133|20537||2op|3hd|o
+Appartello|h|||Sportallee 4|22335||375|33a|o
+Apricot Hotel|h|||Hammer Landstraße 216|20537||2qb|3kx|o
+Arcade Hostel|ah|||Kieler Straße 385|22525||30d|2jl|o
+Arena Hostel Hamburg|ah||||||31z|2cb|o
+Astoria|h|||Brennerstraße 17|20099||2qq|373|o
+Atlantic|h|||An der Alster 72|20099||2r7|34h|o
+Auto-Parkhotel|h|||Lincolnstraße 8|20359||2oz|2rd|o
+B&B Hotel Hamburg-Altona|h|||Stresemannstraße 318|22761||2sx|2jn|o
+B&B Hotel Hamburg-Harburg|h||||||20s|2zf|o
+B&B Hotels|h|||Anckelmannstraße 9|20537||2px|3b1|o
+BO Hotel Hamburg|h|||Ausschläger Weg 68|20537||2p2|3db|o
+Backpackers St. Pauli|ah|||Bernstorffstraße 98|||2r8|2rm|o
+Baseler Hof|h|||Esplanade 11|20354||2rb|30q|o
+Basement Rotherbaum|mh|||Rappstraße 8|20146||2us|2xx|o
+Baurspark|h|||Elbchaussee 573|22587||2rn|1n5|o
+Bed & Breakfast Thaden 88|mh|||Thadenstraße 88|22767||2r6|2ri|o
+Bee Fang|h||||||2qt|356|o
+Best Western Raphael Hotel Altona|h|3||Präsident-Krahn-Straße 13|22765||2q7|2lf|o
+Bettenburg|h|||Oberer Landweg|||27z|4j5|o
+Blessed Hamburg|h|||Bernhard-Nocht-Straße 59|20359||2oe|2s8|o
+Boardinghouse Rosenstraße|h||||||2q5|33q|o
+Boardinghouse St. Pauli|h||||||2p2|2q7|o
+Boardinghouse Stay Hotel|h|||Kreuzweg 12|20099||2qa|36w|o
+Boston Hotel Hamburg|h|4||Missundestraße 2|22769||2sm|2q1|o
+Boulevard Hotel|h|||Hofweg 73|22085||2w7|37c|o
+Boutique Hotel|h|||Brennerstraße 72|||2r6|384|o
+Bridge Inn|h|||Billwerder Neuer Deich 4|20539||2ld|3bl|o
+Buch-ein-Bett|ah||||||2pg|2tb|o
+Bundt's|h|||Hasselwerder Straße 85|21129||2h4|1nd|o
+Cabo Hotel|h|||Holstenstraße 119|||2rw|2p6|o
+Camping Buchholz|mh|||Kieler Straße 374|22525||30c|2jz|o
+Centro Hotel City Gate|h|||Steindamm 49|20099||2qm|379|o
+Centro Hotel Hamburg|h|||Kirchenallee 53|20099||2q4|35l|o
+Chez Ronny|mh||||||2p1|2rv|o
+Citadines Michel Hamburg|h|||Ludwig-Erhard-Straße 7|20459||2ou|2xu|o
+City Apartment Hotel Hamburg|h|||Schröderstraße 35-35a|22087||2s7|39s|o
+City Hostel Hamburg|ah|||Heinrich-Hertz-Straße 142|22083||2w0|3ak|o
+City MeetPoint|h|||Brennerstraße 21|20099||2qr|375|o
+Cityhotel Monopol|h|3||Reeperbahn 48-52|20359||2p7|2t7|o
+Clipper Elb-Lodge Hamburg|h||||||2np|2o9|o
+Condi-Hotel|h|||Brillkamp 10|||3fd|3gg|o
+Continental|h|3||Kirchenallee 37|20099||2qi|35h|o
+Courtyard by Marriott Hamburg City|h|||Adenauerallee 52|20097||2q4|387|o
+Crowne Plaza|h|||Graumannsweg 10|22087||2ss|38j|o
+Cvjm|h|||An der Alster 40|20099||2rq|35u|o
+DARZ GästeZimmer|h|3||Schellingstraße 79|22089||2v1|3ig|o
+Das Gästehaus|h|||Manteuffelstraße 39|22587||2s9|1r0|o
+Das Nest Boardinghouse|mh|||Emmy-Beckmann-Weg 28|22455||3ej|2qg|o
+Das Weisse Hotel|h|3||Elbchaussee 279|22605||2of|23l|o
+Das kleine Schwarze|h|||Tornquiststraße 25|20259||2vh|2r4|o
+Davin City Appartments|h||||||2uw|3b4|o
+Deutsches Haus|h|3||Bergheide 1|21149||22a|1yo|o
+Deutsches Seemannsheim Hamburg|ah|||Krayenkamp 5|20459||2os|2xo|o
+Die Inselpension|h|||Am Veringhof 21|21107||2fa|2z0|o
+Dorint-Hotel|h|||Martinistraße 72|20251||2zx|2vs|o
+Drei Eichen|mh||||||36u|2x5|o
+Eda Pension|mh|||Industriestraße 114|21107||2fc|2y5|o
+Elbgalerie|h||||||2mt|3cn|o
+Elbhus Hamburg|h||||||20j|3hb|o
+Eleazar Novum|h|3||Bremer Reihe 12-14|20099||2q8|360|o
+Empire Riverside Hotel|h|4||Bernhard-Nocht-Straße 97|20359||2oh|2sx|o
+Europäischer Hof|h|4||Kirchenallee 45|20099||2qc|35k|o
+Excellent Hotel Hamburg|h||||||3go|4dh|o
+Frauenhotel Hanseatin|h|||Dragonerstall 11|20355||2qq|2y0|o
+Fritz im Pyjama|h|||Schanzenstraße 101|20357||2t4|2tg|o
+Fährhaus Tatenberg|h||||||2a0|3qg|o
+Fürst Bismarck|h|||Kirchenallee 49|20099||2q6|35k|o
+GINN Hotel Hamburg Elbspeicher|h||||||2nm|2ow|o
+Garner Hotel Hamburg Nord|h|||Steilshooper Allee 53|22309||35l|3ha|o
+Gasthaus Riege|h||||||2e8|394|o
+Generator Hostel|h|||Steintorplatz 3|20099||2pz|35p|o
+Gossler-Suite|h|||Barkhausenweg 6|22339||3gd|3jg|o
+Grand Elysee|h|5||Rothenbaumchaussee 10|20148||2sy|30i|o
+Gästehaus Behrens|mh||||||1vo|4fj|o
+Gästehaus Freiluftschule Bunthausspitze|ah|||Moorwerder Hauptdeich 31|21109||20t|3jw|o
+Gästehaus Kirchwerder|mh|||Süderquerweg 433|21037||1q1|464|o
+Gästehaus Möller|mh||||||23t|48s|o
+Gästehaus Witt|mh||||||25f|45i|o
+Gästehaus an der Messe|ah|||Grindelallee 43|20146||2ts|2xx|o
+Gästhaus Picklapp|mh||||||34d|2ab|o
+H4 Hotel Hamburg-Bergedorf|h|4||Holzhude 2|21029||27k|4p9|o
+HIAMO Hotel Hamburg-Bergedorf|h|||Weidenbaumsweg 9|21029||28e|4ox|o
+HS Hotel|h||||||2gz|38g|o
+HUB Apartments - Harburg|h|||Knoopstraße 35-37|21073||1zr|2x4|o
+HUB Apartments - St. Georg|h|||Stiftstraße 46|20099||2qs|38b|o
+HYPERION Hotel Hamburg|h|||Amsinckstraße 39|20097||2om|373|o
+Hadley's bed and breakfast|mh|||Beim Schlump 85|20144||2uv|2ww|o
+Hamburg Inn|h|||Möllner Landstraße 187a|22117||2mi|44b|o
+Hamburg Room|h|2||Rostocker Straße 20|20099||2qy|371|o
+Hamburger Hostel|ah||||||2u6|3jn|o
+Hansa Residence|h|||Steilshooper Straße 301|||34t|3ic|o
+Hansehof|h|2||Simon-von-Utrecht-Straße 81|20359||2ph|2t3|o
+Hansehus|h|||Cuxhavener Straße 124|21149||23k|29r|o
+Hansezimmer|ah||||||31b|2iy|o
+Hapimag|h|||Steinstraße 12|20095||2pb|33r|o
+Haus Warwisch|ah|||Wrauster Bogen 54|21037||1r2|43u|o
+Haus am Schüberg|ah||||||3r3|4f5|o
+Heikotel - Hotel Am Stadtpark|h|||Flüggestraße 5|22303||2z6|3bz|o
+Heikotel Wiki|h|3||Lauensteinstraße 15|22307||32z|3dx|o
+Heikotel – Hotel Stadtpark Residenz|h|||Flüggestraße 6|22303||2z7|3c3|o
+Heikotel – Hotel Windsor|h|3||Werner-Otto-Straße 10|22179||333|3me|o
+Heimat St. Pauli|h||||||2oq|2s4|o
+Henri Hotel|h|||Bugenhagenstraße 21|20095||2pe|33s|o
+Holiday Inn|h|||Wikingerweg 2|20537||2pr|3bu|o
+Holiday Inn Express Hamburg City Centre|h|||Lübecker Straße 109|22087||2sq|3c1|o
+Holiday Inn Hamburg - HafenCity|h|||Überseeallee 15|20457||2mr|34f|o
+Homaris|ah|||Nagels Allee 8|22769||2ti|2rl|o
+Hood House|h|||Poßmoorweg 6|22301||2z2|35a|o
+Hostel|ah||||||2mx|3t5|o
+Hostel Centrum|ah|||Hohenfelder Straße 20|22087||2sr|3bl|o
+Hostel Fangdieck|ah|||Fangdieckstraße 55|22547||326|2bn|o
+Hostel Margot|ah||||||2y2|2kj|o
+Hotel 66|h||||||2q6|2sx|o
+Hotel Alameda|h|||Colonnaden 45|20354||2ra|30b|o
+Hotel Altenwerder Hof|h|||Kleinfeld 16|21149||23p|1ze|o
+Hotel Am Dammtor|h|3||Schlüterstraße 2|20146||2t7|2zt|o
+Hotel Amsterdam|h|3||Moorweidenstraße 34|20146||2t5|2zl|o
+Hotel Barceló Hamburg|h|4||Ferdinandstraße 15|20095||2qe|33c|o
+Hotel Behrmann|h||||||2sf|1pa|o
+Hotel Bellmoor|h|3||Moorweidenstraße 34|20146||2t5|2zi|o
+Hotel Boritzka|h|||Schäferkampsallee 67|20357||2uk|2t8|o
+Hotel Budapester Hof|h|||Budapester Straße 43|20359||2qm|2t7|o
+Hotel Böttcherhof|h|||Wöhlerstraße 2|22113||2lw|3q8|o
+Hotel Central|h|2||Präsident-Krahn-Straße 15|22765||2q9|2lf|o
+Hotel City House|h|4||Pulverteich 25|20099||2q6|37c|o
+Hotel City Inn|h|3||Hammer Deich 8|20537||2o8|3eh|o
+Hotel Class|h||||||2gm|358|o
+Hotel Commerz|h|2||Lobuschstraße 26|22765||2p9|2kl|o
+Hotel Commodore|h|3||Budapester Straße 20|20359||2px|2to|o
+Hotel Condor|h|||Steintorweg 17|20099||2q5|35r|o
+Hotel Cristobal|h|3||Dorotheenstraße 52|22301||2y9|35j|o
+Hotel Cult|h|||Talstraße 4|||2p8|2s3|o
+Hotel Domicil|h|4||Stresemannstraße 62|22769||2s0|2ro|o
+Hotel Eggers|h|||Rahlstedter Straße 78|22149||328|49r|o
+Hotel Elbinsel|h|||Ostfrieslandstraße 2|21129||2kg|25d|o
+Hotel Engel|h|||Niendorfer Straße 55-59|22529||34v|2qs|o
+Hotel Eulenkrug|h|||Moorfleeter Straße 45|22113||2i6|3sm|o
+Hotel Fresena|h|3||Moorweidenstraße 34|20146||2t5|2zk|o
+Hotel Garner|h||||||2vl|3m6|o
+Hotel Gastwerk|h|4||Beim Alten Gaswerk 3|22761||2sr|2gm|o
+Hotel Graf Moltke|h|3||Steindamm 1|20099||2q1|35w|o
+Hotel Greven|h|||Grevenweg 81|20537||2pn|3ep|o
+Hotel Hafen Hamburg|h|||Seewartenstraße 9|20459||2oe|2uo|o
+Hotel Hafentor|h|||Hafentor 3|20459||2o3|2vl|o
+Hotel Hamburg Altona|h|2||Hahnenkamp 8|22765||2q9|2kl|o
+Hotel Hamburg International (Best Western)|h|3||Hammer Landstraße 200 - 202|20537||2qd|3kg|o
+Hotel Hamburger Perle|h|||Kastanienallee 27|20359||2ot|2t4|o
+Hotel Hanseat|h||||||29i|4m4|o
+Hotel Hansen|h|||Tonndorfer Hauptstraße 102|22045||2zl|432|o
+Hotel Hanseport Hamburg|h|3||Erichstraße 18|||2ol|2sf|o
+Hotel Harburger Hof|h|3|||||20y|2y4|o
+Hotel Heimhude|h|||Heimhuder Straße 16|20148||2tg|316|o
+Hotel Helgoland|h|||Kieler Straße 173-177|22525||2wa|2m0|o
+Hotel Imperial|h|||Millerntorplatz 3-5|20359||2pb|2u3|o
+Hotel International|h|||Billwerder Neuer Deich 14|20539||2l1|3bh|o
+Hotel Jeta|h||||||20q|2ys|o
+Hotel Kastanie|h|||Specksaalredder 14|22397||3wb|3z3|o
+Hotel Keese|h||||||2p9|2ts|o
+Hotel Kiek-In Grani|h||||||2jf|201|o
+Hotel Kröger|h|||Holstenhofkamp 10|22041||2xg|3w2|o
+Hotel Lafayette|h|||Holstenstraße 3|22767||2pd|2qw|o
+Hotel Lilienhof|h|||Ernst-Merck-Straße 4|20099||2qn|357|o
+Hotel Lore|h||||||32k|3nu|o
+Hotel Louis C. Jacob|h||||||2pc|1vq|o
+Hotel Lucky´s Inn|h|||Reeperbahn 97-99|||2p0|2sd|o
+Hotel Lumen|h|3||Steindamm 19|20099||2q8|36c|o
+Hotel Marco Polo|h|||Börnestraße 14|22089||2v4|3je|o
+Hotel Mare|h|||Armgartstraße 14|22087||2td|38n|o
+Hotel Marienthal|h|||Am Husarendenkmal 33|22043||2t9|3nz|o
+Hotel Meyer|h|||Rohrweihenweg 9|21147||25d|28e|o
+Hotel Michaelishof|h|||Herrengraben 4|20459||2ow|2yd|o
+Hotel Milano|h||||||2vl|39v|o
+Hotel Mittelweg|h||||||2x4|319|o
+Hotel Neugrabener Hof|h|||Cuxhavener Straße 369|21149||23q|1wk|o
+Hotel Nevada|h||||||2pl|3eq|o
+Hotel Nord|h|||Bremer Reihe 22|20099||2qb|367|o
+Hotel North|h||||||2pa|2tw|o
+Hotel Novum Hamburg|h|||Steindamm 29|20099||2qd|36m|o
+Hotel Pacific|h|||Neuer Pferdemarkt 31|20359||2rc|2tc|o
+Hotel Panorama Classic|h|||Billstedter Hauptstraße 44|22111||2md|3v9|o
+Hotel Panorama Hamburg - Harburg|h|4||Harburger Ring 8-10|21073||1zx|2yy|o
+Hotel Panorama Inn und Boardinghaus|h||||||2mg|3ut|o
+Hotel Polo|h|3||Adenauerallee 7|20097||2py|36h|o
+Hotel Preuß|h|3||Moorweidenstraße 34|20146||2t5|2zh|o
+Hotel Residence|h|||Steindamm 26|||2q6|36j|o
+Hotel Richter|h|||Hermann-Buck-Weg 5|22309||34q|3hl|o
+Hotel Rosengarten|h|||Poppenbüttler Landstraße 10b|22391||3g1|3rr|o
+Hotel Sachsentor|h|||Bergedorfer Schloßstraße 10|21029||282|4qm|o
+Hotel Schmidt|h|||Reventlowstraße 60|22605||2rp|27z|o
+Hotel SleepInn Volkspark|h|||Försterweg 163|22525||2zu|2gv|o
+Hotel St. Annen|h|||Annenstraße 5|20359||2qc|2t2|o
+Hotel St. Joseph|h|4||Große Freiheit 22|||2pg|2rh|o
+Hotel Stadion Stadt|h||||||30l|2jv|o
+Hotel Stadt Altona|h|||Louise-Schroeder-Straße 29|22767||2po|2p2|o
+Hotel Stella Maris|h|||Reimarusstraße 12|20459||2nz|2w7|o
+Hotel Stephan|h|||Schmarjestraße 31|22767||2ox|2m4|o
+Hotel Süderelbe|h||||||20n|2yq|o
+Hotel Village|h|||Steindamm 4|20099||2pz|365|o
+Hotel Volksschule|h||||||2qa|3k3|o
+Hotel Vorbach|h|||Johnsallee 63|20146||2tp|2zt|o
+Hotel Wagner|h|3||Moorweidenstraße 34|20146||2t5|2zm|o
+Hotel Zum Studio|h|2|||||30e|41b|o
+Hotel am Beatles-Platz|h|||Nobistor 8|22767||2p9|2r5|o
+Hotel am Elbufer|h|||Focksweg 40a|21129||2m1|245|o
+Hotel am Holstenwall|h||||||2pd|2w0|o
+Hotel am Museum|h|||Rothenbaumchaussee 71|20148||2uh|2zt|o
+Hotel am Rothenbaum|h|||Rothenbaumchaussee 107|20148||2v7|2zu|o
+Hotel an der Bille|h|||Billwerder Steindamm 18|20537||2nr|3e7|o
+Hotel du Nord|h||||||3gt|4dr|o
+Hotel du Nord|h|||Hofweg 75|22085||2w9|37b|o
+Hotel my-bed.eu|h|||Kurfürstendeich 41|21037||22a|4l5|o
+Hotel nh Altona|h|||Stresemannstraße 369|22761||2t7|2hb|o
+Hotel-Pension Gabriele Wiechmann|mh|||Simrockstraße 52|22589||2tv|1pv|o
+Ibis|h|||Pappelallee 61|22089||2uh|3k5|o
+Ibis Budget Hamburg City Ost|h|||Wandsbeker Zollstraße 25-29|22041||2wa|3ny|o
+Innside Hamburg Hafen|h|||Recha-Lübke-Damm 30|20097||2nz|37a|o
+Instant Sleep|ah|||Max-Brauer-Allee 277|22769||2t1|2rv|o
+IntercityHotel Hamburg Dammtor-Messe|h|||St. Petersburger Straße 1|20355||2s1|2xv|o
+IntercityHotel Hamburg Hauptbahnhof|h|||Glockengießerwall 14-15|20095||2qb|33z|o
+IntercityHotel Hamburg-Altona|h|3||Paul-Nevermann-Platz 17|22765||2pz|2la|o
+Jollyday Inn Hostel St. Pauli|ah|||Budapester Straße 44|20359||2qn|2t7|o
+Jugendherberge Hamburg - Horner Rennbahn|ah||||||2se|3pk|o
+Jugendherberge Hamburg „Auf dem Stintfang“|ah|||Alfred-Wegener-Weg 5|20459||2o9|2v9|o
+K&M Hostel|ah|||Elsässer Straße 4|22049||2z0|3jm|o
+Kieler Hof|h|||Bremer Reihe 15|20099||2qb|35x|o
+Kiezbude|ah||||||2p1|2rh|o
+Kocks|h|||Langenhorner Chaussee 79|22415||3e8|36n|o
+Kronprinz Novum|h|3||Kirchenallee 46|20099||2qa|35l|o
+Kuhberg|h|||Wiebekingweg 2a|21029||27z|4pv|o
+Kupferkrug|h||||||2ef|38s|o
+LV13 Feuerschiff Hotel|h||||||2nf|2x7|o
+Landhaus Flottbek|h|||Baron-Voght-Straße 179|22607||2th|24d|o
+Landhaus Jenischpark|h|||Jürgensallee 124|22609||2r5|21l|o
+Landhaus Ohlstedt|h|||Alte Dorfstraße 5|22397||3tp|45k|o
+Le Royal Méridien|h|||An der Alster 52|20099||2rk|35b|o
+Leonardo Hotel Hamburg Airport|h|||Langenhorner Chaussee 183|22415||3g8|360|o
+Lühmanns Bed & Breakfast|h|||Blankeneser Landstraße 29|22587||2t0|1lt|o
+M & M Hotels|h||||||26d|30v|o
+M & M Hotels|h|||Stader Straße 5n|21075||22v|2sf|o
+MAC City Hostel|ah||||||2q2|39f|o
+Madison Hotel|h|4||Schaarsteinweg 2|20459||2o7|2xu|o
+Majestätische Aussicht|h|||Ehestorfer Weg 215|21075||1yb|2i7|o
+Marriott Hotel|h|||ABC-Straße 52|20354||2qk|2zm|o
+Meiendorfer Park|h|||Meiendorfer Straße 101|22145||39j|4db|o
+Mein Hotel|h|||Langenhorner Chaussee 99|22415||3el|36g|o
+Meininger|h|||Goetheallee 11|22765||2qi|2lw|o
+Mercedes|h|||Steindamm 51|20099||2qn|37a|o
+Mercure Hamburg City|h|4||Amsinckstraße 53|20097||2ny|389|o
+Mercure Hotel Hamburg Mitte|h|4||Schröderstiftstraße 3|20146||2ta|2wr|o
+Mercure Hotel Hamburg am Volkspark|h|||Albert-Einstein-Ring 2|22761||2w7|28g|o
+Miramar|h|3||Armgartstraße 20|22087||2tf|38y|o
+Motel One Hamburg am Michel|h|||Ludwig-Erhard-Straße 26|20459||2p6|2w6|o
+Motel One Hamburg-Airport|h|||Alsterkrugchaussee 455-459|22335||39i|360|o
+Motel One Hamburg-Alster|h|||Steindamm 102|20099||2r2|38p|o
+Motel One Hamburg-Altona|h|||Kieler Straße 171|22525||2w5|2m5|o
+Motel One Hamburg-Fleetinsel|h|||Admiralitätstraße 55|20459||2oc|2ye|o
+Moxy|h||||||2lm|1w8|o
+Moxy Hamburg Altona|h|||Kühnehöfe 8|22761||2so|2jw|o
+Moxy Hotel|h|||Anckelmannstraße 11|20537||2q1|3b7|o
+Musa's Grüne Tanne|h|||Bremer Straße 307|21077||1uo|2nm|o
+My Bed|h|||Holstenhofweg 11|22041||2x8|3vs|o
+My Place Hotel|h|||Lippmannstraße 5|22769||2rz|2sj|o
+My-Bed|h|||Volksdorfer Weg 129|22393||3fa|408|o
+Mövenpick|h|||Sternschanze 6|20357||2t5|2v3|o
+MüdeMöwe|mh|||Sperberhorst 25|22459||3c7|2rn|o
+NH Collection Hamburg City|h|4||Feldstraße 53-58|20357||2r5|2vw|o
+NH Hamburg Mitte|h|4||Schäferkampsallee 49|20357||2ui|2tk|o
+New Living Home|h|||Julius-Vosseler-Straße 40|22527||31j|2o5|o
+Nord Elbe-Hostel|mh|||Ausschläger Allee 185|20539||2jy|3kg|o
+Norddeutscher Hof|h|||Kirchenallee 24|20099||2qq|355|o
+Novotel Hamburg Central Station|h|||Steinstraße 1|20095||2p6|34n|o
+Novotel Hamburg City Alster|h|4||Lübecker Straße 3|22087||2rr|3a1|o
+Novum Hotel Alster|h|3||St. Georgstraße 10|20099||2r1|34x|o
+Novum Savoy|h||||||2qe|373|o
+Numa Hamburg St Georg|h|||Lübeckertordamm 2|20099||2r7|38y|o
+Obsthof Brackenburg|mh|||Hinterdeich 8|21129||2bj|24z|o
+Overnight Hotel|h|||Steindamm 79|20099||2qv|37t|o
+PHNX Aparthotel Hamburg|h|||Hannoversche Straße 88|21079||1ys|30g|o
+PLAZA INN Hamburg City Nord|h|||Alsterdorfer Straße 575a|||38s|3c6|o
+Pampilo|mh||||||2mv|4cj|o
+Park Hotel am Berliner Tor|h|4||Borgfelder Straße 1-9|20537||2q7|3as|o
+Park-Hotel Hagenbeck|h|||Hagenbeckstraße 150|||31c|2mm|o
+Pauli Hostel|ah||||||2oy|2o2|o
+Pension Bürgerstuben|mh|||Haldesdorfer Straße 1|22177||32l|3le|o
+Pension Langenhorn|mh|||Oehleckerring 6|22419||3jx|34n|o
+Pension Sonntag|mh|||Neubertstraße 24a|22087||||o
+Pension Villa Bergmann|mh|||Köppenstraße 5|22453||35a|2x9|o
+Pension am Rathaus|h|||Rathausstraße 14|20095||2p6|31x|o
+Perle Hotel|h|||Bramfelder Chaussee 476|22175||3bp|3rs|o
+Pierdrei|h||||||2ne|320|o
+Poppenbütteler Hof|h|||Poppenbütteler Weg 236|22399||3j9|3qx|o
+Premier Inn|h|||Lübecker Straße 109|22087||2sp|3c5|o
+Premier Inn - Hamburg City Hammerbrook Hotel|h|||Nordkanalstraße 20|20097||2or|37j|o
+Premier Inn Hamburg City (Zentrum)|h|||Willy-Brandt-Straße 21|20457||2oi|331|o
+Premier Inn Hamburg City Klostertor|h|||Hammerbrookstraße 37|20097||2p4|396|o
+Premier Inn Hamburg City Millerntor|h|||Simon-von-Utrecht-Straße 39a|20359||2pk|2tx|o
+Premier Inn Hamburg St. Pauli|h|||Simon-von-Utrecht-Straße 41|20359||2pk|2u9|o
+Privathotel Lindtner|h|||Heimfelder Straße 123|21075||20b|2mi|o
+Prize by Radisson Hamburg City|h|2||Recha-Lübke-Damm 28|20097||2o2|36x|o
+Prizeotel Hamburg-St. Pauli|h|||Holstenstraße 7|22767||2pf|2qx|o
+Pyjama Park Hotel & Hostel St. Pauli|h||||||2p8|2ti|o
+Pyjama Park Schanzenviertel|h|||Bartelsstraße 12|20357||2sk|2td|o
+Rahlstedter Hof|h|2||Friedrich-Ebert-Damm 200|22047||309|3w2|o
+Raphael Hotel Wälderhaus|h|3|||||2a9|340|o
+Relexa Bellevue|h|||An der Alster 14|20099||2s5|36p|o
+Renaissance|h|||Große Bleichen 36|20354||2py|2zp|o
+Residence Inn Hamburg Altona|h|||Kühnehöfe 10|22761||2sm|2jt|o
+Ruby Lotti Hotel Hamburg|h||||||2ph|2z4|o
+SIDE Hotel|h|||Drehbahn 49|20354||2r4|2zf|o
+Scandic Hamburg Emporio|h|||Dammtorwall 19|20355||2qx|2y9|o
+Schanzenstern Altona|ah||||||2q8|2jq|o
+Schanzenstern Bio-Restaurant|h|||Kleine Rainstraße 24|22765||2q8|2jq|o
+Schiffshotel Kanal 77|h|||Lotsekai 8|21079||22c|2yv|o
+Schlaflounge|h|||Vereinsstraße 54b|20357||2u7|2sb|o
+Seemannsmission|h|||Große Elbstraße 132|22767||2np|2o0|o
+Senator|h|4||Lange Reihe 18|20099||2qt|35q|o
+SiR Nikolai Hamburg|h||||||2o5|310|o
+Signature East Hotel Apartment|h|||Rahlstedter Weg 82|22159||33c|42t|o
+Sleephotels|h|||Steindamm 52|||2qc|371|o
+Sleephotels Cosmos|h||||||2qh|36x|o
+Sohre|h||||||27q|37o|o
+Sporthotel Racket Inn|h||||||3hs|2gx|o
+St. Pauli Lodge|mh|||Thadenstraße 94|22767||2r7|2rf|o
+Stacey|ah|||Eppendorfer Weg 270|20251||2yq|2xc|o
+Stadthaushotel|h|||Holstenstraße 118|22767||2rh|2p0|o
+Stadthotel Hamburg|h|||Normannenweg 16|20537||2pi|3bo|o
+Stahmer's Gasthof Zimmervermietung|mh|||Hasselwerder Straße 94|21129||2h7|1mu|o
+Stay|h|||Weidenstieg 7|20259||2va|2rz|o
+Steen's Hotel|h|||Holzdamm 43|20099||2qw|34t|o
+Steigenberger Hotel|h|||Heiligengeistbrücke 4|20459||2p0|2z4|o
+Steigenberger Hotel Treudelberg|h|||Lemsahler Landstraße 45|22397||3no|3se|o
+Studio Feuerfest|mh||||||2zd|3gl|o
+Superbude Hotel, Hostel, Home|h|||Paul-Dessau-Straße 2|22761||2sx|2fq|o
+Superbude St. Georg|h|||Spaldingstraße 152|20097||2pe|396|o
+Superbude St. Pauli|h|||Juliusstraße 1-7|22769||2s3|2s0|o
+Süllberg: Restaurant, Hotel + Boardinghaus|h||||||2rx|1jv|o
+Terminus|h|3||Steindamm 5|20099||2q2|361|o
+The Cloud One Hamburg-Kontorhaus|h|||Willy-Brandt-Straße 22|20457||2on|32x|o
+The George|h|4||Barcastraße 3|22087||2sb|378|o
+The Hostel|h|||Kieler Straße 645|||340|2e9|o
+The Scotty Hotel Hamburg|h|3||Kurt-Schumacher-Allee 14|20097||2pr|383|o
+Tortue|h|||Stadthausbrücke 10|20355||2pm|2zc|o
+UNO Smart Hamburg Central 056|h|3||Kirchenallee 56a|20099||2q1|35l|o
+Urban Heaven|h||||||2z4|2u2|o
+Urban Home Hotel|h||||||2g1|30f|o
+Vienna House|h|||Ellmenreichstraße 20|20099||2qe|35u|o
+Vier Jahreszeiten|h|||Neuer Jungfernstieg 9|20354||2qt|30p|o
+Vierlandentor|h|||Curslacker Deich 375|21039||21n|4n3|o
+Villa Wandsbek Hotel Garni|h|||Bärenallee 6|22041||2ui|3kk|o
+Wedina|h|||Gurlittstraße 21|20099||2rj|35s|o
+Winkinger Hof|h|||Steindamm 53|20099||2qn|37b|o
+Wira Hostel|ah|||Königstraße 16a|22767||2oy|2o2|o
+YoHo - the young hotel|h|||Moorkamp 5|20357||2us|2tu|o
+Zentral Hotel|h||||||20b|2xm|o
+Zimmervermietung an der Messe|mh|||Rentzelstraße 48|20146||2th|2wv|o
+Zleep Hotel Hamburg Volkspark|h|||Farnhornstieg 8|22525||315|2bv|o
+Zum Eichbaum|h|||Moorfleeter Deich 477|21037||280|3w7|o
+Zum Zeppelin|h|||Frohmestraße 123|22459||3b2|2ke|o
+Zur alten Vierländer Bäckerei|ah||||||1jy|4dr|o
+b&b Hotels|h|||Alsterkrugchaussee 445|22335||39d|35y|o
+baltica Hamburg Altona|h||||||2ow|2p6|o
+bedpark|h||||||30f|2gh|o
+east Hotel|h|||Simon-von-Utrecht-Straße 31|20359||2pl|2to|o
+elaya hotel|h|||Hein-Saß-Weg 40|21129||2mo|210|o
+ibis Hamburg Alster Centrum|h|2||Holzdamm 4-12|20099||2r3|34b|o
+ibis Hamburg City|h|||Amsinckstraße 3|20097||2or|35r|o
+ibis Styles Hamburg Alster City|h|2||Holsteinischer Kamp 59|22081||2w7|3f0|o
+ibis budget Hamburg Altona|h|||Holstenkamp 3|22525||2vm|2mf|o
+ibis budget Hamburg City|h|||Amsinckstraße 1|20097||2or|35k|o
+my house hamburg|mh||||||2op|3x8|o
+myApartment Hotel|h||||||2uk|41k|o
+mybrand Boardinghouse|ah|||Buchenring 53|22359||3hs|4i0|o
+sleephotels|h||||||2q2|36a|o
+sylc Apartmenthotel|h|||Kronsaalsweg 88|22525||329|2gn|o
+the niu|h||||||229|2xv|o
+the niu Keg|h|||Brauhausstraße 44|22041||2vp|3jt|o
+Ökotel|h|||Holsteiner Chaussee 347|22457||3er|2dv|o
+Larisa's Ferienwohnungen|ap||8|Finkenwerder Norderdeich 51|21129||2kp|234|mo
+Larisa's Ferienwohnungen|ap||6|Steendiek 10|21129||2kk|258|mo
+Das Ferienhäuschen St. Pauli|ch||3|Paul-Roosen-Straße 7a|22767||2pz|2rt|mo
+Acora City Apart|ap|3||Steintorweg 9|20099||2q3|35q|mo
+Apartment040|ap|||Schrötteringksweg 16|22085||2uw|39p|mo
+Apartmenthaus Hamburg|ap|||Gärtnerstraße 60|20253||2y3|2ti|mo
+Apartmenthaus Hamburg Eppendorfer Weg|ap||||||2xq|2ud|mo
+Appartement touristique (nom non renseigné)|ap|||Steendiek 10|21129||2kk|258|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Moorwerder Hauptdeich 31|21109||20p|3jw|mo
+CitySuite Hamburg|ap|||Horner Landstraße 369|22111||2nz|3ru|mo
+DPØ7 Seefunk|ap|||Estedeich 84|21129||2l0|1dh|mo
+Ferienwohnung 'Am Tierpark'|ap|||Basselweg 182|22527||327|2kj|mo
+Ferienwohnungen auf dem Deich|ap|||Estedeich 86|21129||2l0|1dj|mo
+Golden Grey Loft|ap||||||2v1|29r|mo
+Homaris Apartments Winterhude|ap|||Heinrich-Hertz-Straße 103|22083||2vq|39w|mo
+Hôtel (nom non renseigné)|h||||||2mg|3fn|mo
+Hôtel (nom non renseigné)|h|||Châu-und-Lân-Straße 6|22113||2ew|3rq|mo
+Kapitänshaus|ap|||Estedeich 44|21129||2kg|1ci|mo
+Numa Hamburg Base|ap|||Kieler Straße 212|22525||2x0|2lr|mo
+OBERDECK Studio Apartments|ap|||Museumstraße 37|22765||2pe|2kx|mo
+Ronald McDonald Haus mit Oase|ap||||||2pr|2f7|mo
+The Green Chair|ap|||Geschwister-Scholl-Straße 37|||31j|2yv|mo
+TheoLoft 2&3|ap||||||2uw|2ad|mo
+smartments Hamburg Hamm|ap|||Luisenweg 9|20537||2qf|3h4|mo

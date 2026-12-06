@@ -1,0 +1,14 @@
+@de_waldkirch|47.9|7.8|de|Waldkirch
+Hotel zum Storchen|h||45|Runzweg 1|79183||1hv|18d|o
+Altersbach|h|||1|79183||1f6|1gk|o
+Artbau|h|||Kastelbergstraße 19|||1jl|1ai|o
+Bergwelt Kandel|h|||1|||19s|1nx|o
+Designhotel Kronjuwel|h|||Ringstraße 5|79183||1ht|18b|o
+Gasthof Suggenbad|h||||||1cp|yo|o
+Haus Rosemarie|mh|||Gustav-Vetter-Straße 1|79183||1hh|170|o
+Hirschenstube|h|||Schwarzwaldstraße 45|79183||1e9|wn|o
+Löwen|h|||Schwarzwaldstraße 34|79183||1ec|wj|o
+Appartement touristique (nom non renseigné)|ap||||||1m2|1b1|mo
+Bromhof|ap|||Kohlenbach 17|||1pe|19o|mo
+Ferienwohnung Schwendemann|ap|||Kohlenbach 2|79183||1lp|17g|mo
+Schwendemann Ferienwohnung|ap|||Kohlenbach 2|79183||1lp|17g|mo

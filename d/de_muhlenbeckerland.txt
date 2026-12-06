@@ -1,0 +1,6 @@
+@de_muhlenbeckerland|52.5|13.2|de|Mühlenbecker Land
+Businesshotel Mühlenbeck|h|||Försterstraße 6|16567||1ca|1cr|o
+Hotel My Schildow|h|||Mühlenbecker Straße 2|16552||12r|1d2|o
+Hotel-Restaurant Normandie|h|||Hermsdorfer Straße 8|16552||zv|19q|o
+Pension zum Lübarser Hufeisen|mh||||||wr|16m|o
+Ferienhaus Walter|ap|||Dammsmühler Straße 4C|16567||1gx|1b3|mo

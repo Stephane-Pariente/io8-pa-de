@@ -1,0 +1,6 @@
+@de_flossenburg|0|0|de|Flossenbürg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension St. Ötzener Hof|pe|||St. Ötzen 1|92696|||||1
+Ferienhaus Hildegard|ap|||Hildweinsreuth 6a + b|92696||||m|1
+Freizeit- und Campinganlage Gaisweiher|cp|||Gaisweiher 1|92696||||m|1
+Haus Torwiese|ap|||Buchenstraße 1|92696||||m|1

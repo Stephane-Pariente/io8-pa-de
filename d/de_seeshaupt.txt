@@ -1,0 +1,9 @@
+@de_seeshaupt|47.7|11.1|de|Seeshaupt
+CVJM Hof Magnetsried|ah|||Magnetsried 33|82402||y8|11g|o
+Hotel Garni Sterff|h|||Penzberger Straße 6|||yn|1jp|o
+Landgasthof zur Quelle|h|||Magnetsried 4|82402||yz|11a|o
+Pension Ott|mh|||Ellmann 1|||t1|1d5|o
+Seeresidenz Alte Post|h|||Alter Postplatz 1|82402||yl|1kk|o
+The Starnbergsee Hideaway|h|||St. Heinricher Straße 111|82402||xc|1p8|o
+Ferienwohnung Osterseen|ap|||Tiefentalweg 25|82402||xj|1jo|mo
+Zweilindenhof|ap|||61|82402||xe|11g|mo

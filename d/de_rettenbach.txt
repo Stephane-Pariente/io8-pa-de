@@ -1,0 +1,7 @@
+@de_rettenbach|48.8|12.3|de|Rettenbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Rettenbacher Hof|pe|||Dorfstraße 18|93191||22p|17h||1
+Zum Hirschenstein|h|||1|||1el|46m|o
+Ferienwohnung Groß|ap|||Aumbach 316|93191||||m|1
+Hofstube - Röhrenhof|ap|||Röhrenhof 1|93191||||m|1
+Panoramablick Höllbachtal|ap|||Postfelden 21|93191||||m|1

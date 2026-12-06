@@ -1,0 +1,4 @@
+@de_sondheimvorderrhon|50.3|10.0|de|Sondheim vor der Rhön
+Bahra-Mühle|mh|||Bahrastraße 29|97647||19u|171|o
+Alte Kläranlage in Stetten|ch||||||1fp|15b|mo
+Ferienhaus "Bahrablick"|ap||||||19v|17b|mo

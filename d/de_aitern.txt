@@ -1,0 +1,5 @@
+@de_aitern|47.7|7.7|de|Aitern
+Auerhahn|mh|||Unterrollsbach 3|79677||xk|1g5|o
+Belchenhotel Jägerstüble|h|||Obermulten 3|79677||xp|15m|o
+Haus Sonne|h|||Untermulten 6|79677||x1|17n|o
+Hotel-Restaurant "Belchen-Multen"|h|||Untermulten 3|79677||xe|16q|o

@@ -1,0 +1,4 @@
+@de_rommerskirchen|50.9|6.5|de|Rommerskirchen
+Hotel Garni|h||13|Venloer Straße 56|41569||11b|1fr|o
+Hotel Gasthof Kaufmann|h|||Monschauer Weg 2|41569||14a|19c|o
+Hotel-Restaurant Zur Linde|h|||Markt 6|41569||11b|1ep|o

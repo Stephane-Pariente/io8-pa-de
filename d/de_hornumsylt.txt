@@ -1,0 +1,15 @@
+@de_hornumsylt|54.6|8.1|de|Hörnum (Sylt)
+Fünf-Städte-Heim|ah|||Heimstraße 5|25997||1bx|1gk|o
+Hotel 54° Nord|h|||Strandstraße 2|25997||175|1gl|o
+Hotel Budersand|h|||Am Kai 3|25997||18v|1in|o
+Jugendherberge Hörnum|ah|||Friesenplatz 2|25997||1b4|1gj|o
+sonnenscheinsylt.com|ap||4|Gurtdeel 8|25997||1bm|1f7|mo
+Asmö|ch|||Gurtdeel 4|25997||1bi|1f7|mo
+Atair|ch|||Gurtdeel 3|25997||1bb|1f7|mo
+Chalet (nom non renseigné)|ch|||Gurtdeel 13c|25997||1bl|1f0|mo
+Hapimag Resort Hörnum|ap|||Rantumer Straße 23a|25997||17z|1f8|mo
+Haus Delphin|ap|||Strandweg 37|25997||17u|1eh|mo
+Seeblick|ap|||Gurtdeel 5|25997||1bd|1f5|mo
+Stroenhues|ch|||Hangstraße 28|25997||18a|1h6|mo
+Sylt-Meeresrauschen|ap|||Kressen-Jacobs-Tal 19a|25997||1b9|1f5|mo
+Üüs Hüs|ch|||Gurtdeel 1|25997||1b9|1fc|mo

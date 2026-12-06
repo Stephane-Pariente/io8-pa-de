@@ -1,0 +1,13 @@
+@de_hochenschwand|47.6|8.0|de|Höchenschwand
+Restrante Da Vinci|h||14|Hauptstraße 9|79862||117|19o|o
+Bio- und Wellnesshotel Alpenblick|h|||St.-Georg-Straße 9|79862||118|1ak|o
+Das Landhaus|mh|||Tiefenhäusern 14|79862||si|14r|o
+Dorfschmiede|h|||Hebelweg 4|79862||11e|1ao|o
+Ferienhaus Brehmer|mh|||Heppenschwand 10|79862||yf|196|o
+FitalHotel|h|||Sebastian-Kneipp-Straße 5|79862||11w|1bo|o
+Landgasthaus Engel|mh|||Frohnschwand 15|79862||xd|15v|o
+Pension Linde|mh|||St.-Georg-Straße 4|79862||11h|1ad|o
+Wander und Wellnesshotel Nägele|h|4||Bürgermeister-Huber-Straße 11|79862||11u|1au|o
+Haus Panoramasicht|ap|||Haldenweg 21|79862||103|1a8|mo
+Haus Waltraut|ap|||Hauptstraße 6|79862||117|19u|mo
+Schneiderhaus|ch|||Natursportzentrum 1|79862||118|18b|mo

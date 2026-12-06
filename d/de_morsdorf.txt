@@ -1,0 +1,4 @@
+@de_morsdorf|50.0|7.2|de|Mörsdorf
+Pension Hildegart Platten|mh||||||sg|147|o
+Pension Wickert|mh||||||sk|141|o
+Ferienwohnung Brachtendorf|ch|||Ringelweg 5|56290||sb|14o|mo

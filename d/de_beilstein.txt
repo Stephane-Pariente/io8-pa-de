@@ -1,0 +1,21 @@
+@de_beilstein|48.9|7.1|de|Beilstein
+Gute Quelle|h||13|Marktplatz 34|56814||9c7|12n|o
+Alte Stadtmauer|h||7|Weingasse 8-12|56814||9ca|12n|o
+Villa Beilstein|mh||6|Fürst-Metternich-Straße 6/7|56814||9c8|12m|o
+Burgfrieden|h|3||Im Mühlental 19|56814||9bk|131|o
+Burgschenke Altes Winzerhaus|mh|||Im Mühlental 2|56814||9bx|133|o
+Ferien- und Seminarhaus Krone|mh|||Prevorster Straße 2|71543||1az|ht0|o
+Freizeitheim Magdalenenkirche|ah|||Schlossstraße 42|71717||13d|h3g|o
+Haus Burg Metternich|h|||Moselstraße 2|56814||9c3|12i|o
+Haus Johanna|mh|||Alte Wehrstraße 23|56814||9ca|12x|o
+Haus Lipmann|h|||Marktplatz 3|56814||9c6|12l|o
+Hotel Langhans|h|||Bahnhofstraße 2|71717||13e|h2n|o
+Hotel Lipmann "Altes Zollhaus"|h|3||Moselstraße 26|56814||9cc|12l|o
+Hotel Lipmann "Am Klosterberg"|h|3||Auf dem Teich 8|56814||9c0|138|o
+Klapperburg|h|||Bachstraße 33|56814||9c7|12r|o
+Pension Bottwartal|mh||||||13g|h8e|o
+Winzerschenke an der Klostertreppe|mh|||Klostertreppe 29|56814||9c9|12r|o
+Altes Spukhaus|ch|||Bachstraße 51|56814||9c2|131|mo
+Ferienwohnung Beilstein|ap|||Bahnhofstraße 3|||13b|h2k|mo
+Gästehaus Jobelius|ap|||Auf dem Teich 4|56814||9bw|13b|mo
+Haus Kein Moselblick|ch||||||9c1|130|mo

@@ -1,0 +1,9 @@
+@de_wingst|53.6|8.8|de|Wingst
+Genusshotel Peters|h||31|Bahnhofstraße 1|21789||146|2an|o
+Forsthaus Ferienhotel am Dobrock|h|||Hasenbeckallee 39|21789||10z|279|o
+Jugendherberge Wingst|ah|||Molkereistraße 11|21789||13o|27l|o
+Parkhotel|h|||Wassermühle 7|21789||13o|275|o
+Schullandheim|ah|||Alter Postweg 48|21789||11w|260|o
+Blaue Hytte|ch|||J.A.-Meyer-Weg 26|21789||y2|24h|mo
+Chalet (nom non renseigné)|ch|||Oppelner Geest 2|21789||w6|1dv|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16h|2ox|mo

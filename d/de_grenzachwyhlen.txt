@@ -1,0 +1,8 @@
+@de_grenzachwyhlen|47.4|7.5|de|Grenzach-Wyhlen
+ART Hotel|h|||Güterstraße 5|79639||15y|192|o
+Hotel Eckert|h|||Basler Straße 20|79639||16l|17y|o
+Hotel Viletta|h||||||16j|18d|o
+Hotel Zum Ziel|h|||Markgrafenstraße 2|79639||16e|18u|o
+Palast|h||||||16g|18b|o
+Rührberger Hof|h|||Inzlinger Straße 1|79639||1ax|1l3|o
+Three Corners - Pension Im Dreiländereck|mh||||||161|18q|o

@@ -1,0 +1,32 @@
+@de_hagen|51.1|7.3|de|Hagen
+Bentheimer Hof|h||27|Stennertstraße 20|58119||1xy|21z|o
+Amical Hotel|h||20|Am Hauptbahnhof 3b|58089||217|198|o
+Alt Reher Stübchen|h|||Alter Reher Weg 40|58119||23c|1y3|o
+Arcadeon|h|||Lennestraße 91|58093||25s|1p5|o
+Beckmann auf der Heide|mh|||Berchumer Straße 6|58093||226|1jh|o
+Bei Tony|mh|||Prioreier Straße 84|58091||1g4|1p4|o
+Bürgerkrug|h||||||21b|193|o
+Campus Hotel|h|||Feithstraße 131|58097||24a|1hk|o
+City Hotel Deutsches Haus|h||||||20e|19t|o
+DJH Jugendherberge Hagen|ah|||Eppenhauser Straße 65a|58093||20w|1iw|o
+Dresel|h|||Rummenohler Straße 31|58091||1db|1r2|o
+Ev. Jugendbildungsstätte Berchum|ah|||Ergster Weg 59|58093||29r|1uo|o
+Haus Schürmann|mh|||Hagener Straße 12|58099||29p|1bb|o
+Haus Teimann|mh|||Eppenhauser Straße 195|58093||213|1nt|o
+Hotel Art Ambiente|h||||||20a|197|o
+Hotel Lex|h||||||1zy|1a0|o
+Inselglück|mh|||Stubbenkammerstraße 33|18551||qqe|1cr0|o
+Jugendbildungsstätte Don Bosco|ah||||||1dd|1s2|o
+Jugendgästehaus Holthausen|ah|||Holthauser Straße 67|58093||1ya|1wu|o
+Jugendgästehaus Marienhof|ah|||Brunsbecke 5|58091||1r1|1pw|o
+Mercure Hotel|h|||Wasserloses Tal 4|58093||1yh|1fg|o
+Panoramahotel Auf'm Kamp|h|||Selbecker Stieg 26|58091||1sw|1a4|o
+Pension Zur Heide|mh|||Zur Heide 31|58097||24s|1d1|o
+Quartier 82 by ARCADEON|h|||Berchumer Straße 82|58093||258|1p0|o
+Reher Hof|h|||Alter Reher Weg 13|58119||23f|1xz|o
+Samtpfötchen Hotel|h|||Eugen-Richter-Straße 36|58089||1xn|17i|o
+Saxx Hotel "Am Theater Karree"|h|||Bahnhofstraße 7|58095||205|1av|o
+Villa Stubnitz|mh||||||qqn|1cq6|o
+Waldlust|h|||Pelmkestraße 111|58089||1vx|18t|o
+Waldlust Gästehaus|h|||Pelmkestraße 115|58089||1vs|18t|o
+Zur Priorlinde|mh|||Zur Priorlinde 14|58091||1gb|1or|o

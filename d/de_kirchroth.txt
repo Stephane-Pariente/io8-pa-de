@@ -1,0 +1,9 @@
+@de_kirchroth|48.8|12.4|de|Kirchroth
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Bachhof Resort Straubing - Hotel - SPA - GOLF|h|4||Bachhof 10|94356|||||1
+Gashaus zur Post|h||||||16i|13h|o
+Gasthaus zur Post|h|||Dekan-Seitz-Straße 7|94356||16j|13g|o
+Gasthof Zur Lacke|h||||||16m|13l|o
+Gästehaus Groß|pe|||Straubinger Straße 23|94356||hfk|b47||1
+Pension Groß|mh|||Straubinger Straße 23|94356||zh|16f|o
+Bachhof Resort Appartements|ap||||||13v|17p|mo

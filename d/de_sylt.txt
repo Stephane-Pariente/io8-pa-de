@@ -1,0 +1,140 @@
+@de_sylt|54.6|8.1|de|Sylt
+Aarnhoog|h|||Gaat 13|25980||28i|23g|o
+Airport Hotel One|h|||Kiarwai 9|25980||2bv|1s2|o
+Alte Strandvogtei|h|||Merret-Lassen-Wai 6|25980||1wa|1in|o
+Benen-Diken-Hof|h|||Keitumer Süderstraße 3|25980||298|22a|o
+Campomar|mh|||Hörnumer Straße 6|25980||22g|1i6|o
+Dorint|h||||||2c4|1jg|o
+Dünenhotel Alt Rantum|h|||Hörnumer Straße 10|25980||1xu|1h2|o
+Dünental|mh|||Schützenstraße 6|25980||2cl|1ji|o
+Fasten-Sylt Frank Ahlers e.K.|h|3||Fichtenweg 6|25980||2hu|1nm|o
+Fährhaus Sylt|h|5||Bi Heef 1|25980||2hb|20j|o
+Germanja|mh|||Gartenstraße 7|25980||2dp|1o7|o
+Gästehaus Orth|h|||Friedrichstraße 30|25980||2di|1k8|o
+Gästehaus Rüm Hart|mh|||Skellinghörn 10|25980||23h|2i6|o
+Hanseat|h|||Maybachstraße 1|25980||2dl|1ld|o
+Haus Borstelmann|mh||||||2b5|22m|o
+Haus Hanseat|h|||Dünem Wai 2|25980||1x2|1h6|o
+Haus Traulsen Appartement|h||||||2a5|1mo|o
+Hiidhus|mh||||||2ic|1o6|o
+Hotel Albrecht|h|||Kirchenweg 23|25980||2df|1n5|o
+Hotel Christiansen|h|||Zur Eiche 32-34|25980||2at|1u5|o
+Hotel Duene|h|||Stiindeelke 1|25980||1wz|1hf|o
+Hotel Dünenburg|h|||Elisabethstraße 9|25980||2dc|1jy|o
+Hotel Gutenberg|h|3||Friedrichstraße 27|25980||2df|1k4|o
+Hotel Hof Galerie|h|||Serkwai 1|25980||231|2kc|o
+Hotel Niedersachsen|h|||Margarethenstraße 5|25980||2d9|1jm|o
+Hotel Restaurant Morsum Kliff|h|||Nösistig 13|25980||241|2rw|o
+Hotel Roth|h|||Strandstraße 31|25980||2dv|1jm|o
+Hotel Stadt Hamburg|h|||Strandstraße 2|25980||2dw|1l1|o
+Hotel Sylter Zollhaus|h|||Boysenstraße 16|25980||2cw|1l0|o
+Hotel Uthland Sylt|h|4||Elisabethstraße 12|25980||2d7|1jq|o
+Hotel von Stephan|h|||Friedrichstraße 25|25980||2df|1k9|o
+Jugendherberge Westerland "Dikjen Deel"|ah|||Lorens-de-Hahn-Straße 44-46|25980||25x|1hr|o
+Kamps|h|||Gurtstig 41|25980||28v|24m|o
+Kristall|h|||Kjeirstraße 14|25980||2dy|1mj|o
+Lüüvhoog|h|||Osterweg 8|25980||28i|24c|o
+Marin Hotel|h|||Elisabethstraße 1|25980||2dr|1k1|o
+Mimosa Collection|h|||Bomhoffstraße 3|25980||2e1|1ka|o
+Miramar|h|5||Friedrichstraße 43|25980||2de|1j5|o
+Monbijou|h|4||Andreas-Dirks-Straße 6|25980||2ds|1je|o
+Mühlenhof|mh|||Alter Kirchenweg 29|25980||2b7|229|o
+Parkhotel am Südwäldchen|h|||Fischerweg 45|25980||2aj|1jw|o
+Pension Lassen|mh|||Boysenstraße 14|25980||2cy|1ky|o
+Puan Klent|ah|||Hörnumer Straße 83|25980||1ji|1ho|o
+Schullandheim|ah|||Am Torbogen 7|25980||1ze|1is|o
+Severin's Resort & Spa|h|||Am Tipkenhoog 18|25980||28t|25f|o
+Strandhotel Sylt|h|||Margarethenstraße 9|25980||2d9|1jc|o
+Strandhörn Golfhouse|h|||Munkhoog 53|25980||2in|1z3|o
+Sylt Motel|mo|||Keitumer Chaussee 6|25980||2d6|1n7|o
+Sylt liebt Dich|mh||||||2ca|1jh|o
+Sylter Blaumuschel|h|||Bötticherstraße 13|25980||2d2|1k3|o
+Sylter Hof|h|||Norderstraße 9|25980||2e7|1kx|o
+Söl'ring Hof|h|5||Am Sandwall 1|25980||1yk|1g9|o
+Südwind|h|||Lorens-de-Hahn-Straße 55|25980||2ap|1m0|o
+TUI blue Sylt|h|||Hafenstraße 1A|25980||1zz|1il|o
+Tui|h|||Hafenstraße 1a|25980||206|1ia|o
+Watthof|h|||Raanwai 42|25980||1w1|1hv|o
+Wiking Hotel|h|||Steinmannstraße 11|25980||2e6|1k3|o
+Windhuk|h|||Brandenburger Straße 6|25980||2em|1ko|o
+Wyn. Strandhotel Sylt|h|||Brandenburger Straße 13|25980||2el|1jx|o
+Wünschmann|h|||Andreas-Dirks-Straße 4|25980||2dt|1jl|o
+Zephir|mh||||||2dc|1na|o
+Haus Metropol|ap||336|Andreas-Dirks-Straße 6|25980||2dq|1je|mo
+Sylter Kobel|ch||5|Steinmannstraße 58B|25980||2fu|1lf|mo
+Appartement Leif|ap||2|Kiebitzweg 16|25980||2bc|1ll|mo
+ALte Strandvogtei, Haus Synnöve|ch||||||1w3|1i4|mo
+ART'hüs|ch||||||2cq|1l8|mo
+Adrian|ap|||Andreas-Nielsen-Straße 4b|25980||2dt|1lz|mo
+Ailöns Freer|ap|||Theodor-Storm-Straße 8|25980||2fq|1mq|mo
+Alte Strandvogtei, Haus Eastside|ap||||||1w3|1i0|mo
+Alte Strandvogtei, Meret-Lassen-Hof|ch||||||1w5|1ij|mo
+Alte Strandvogtei, Merret-Lassen-Wai|ap|||Merret-Lassen-Wai 4|25980||1w9|1if|mo
+Alte Strandvogtei, Merrets Hüs Nr.2|ch|||Merret-Lassen-Wai 2|25980||1w8|1i9|mo
+Alte Strandvogtei, Watt-Höfe A-D|ch|||Raanwai 30|25980||1w8|1i1|mo
+Alte Strandvogtei, Watt´n Blick|ch||||||1w7|1ir|mo
+Anna|ap|||Deckerstraße 20|25980||2e5|1o2|mo
+Appartement touristique (nom non renseigné)|ap|||Steinmannstraße 46|25980||2f4|1ku|mo
+Appartement touristique (nom non renseigné)|ap||||||2dc|1no|mo
+Appartement touristique (nom non renseigné)|ap|||Horstweg 3|25980||2cx|1ok|mo
+Birgit|ap|||Hoogenkamp 36|25980||2hy|1po|mo
+Bundiswung|ch|||Bismarckstraße 18a|25980||2c4|1ka|mo
+Chalet (nom non renseigné)|ch||||||1w6|1io|mo
+Dünem Hüüs|ap|||Dünem Wai 11|25980||1x2|1gd|mo
+Eva|ap||||||2e5|1nz|mo
+Ferienhaus Nordhedig 13|ch|||Nordhedig 13|25980||2fm|1ky|mo
+Ferienwohnung Guttschuß|ap|||Alter Kirchenweg 17|25980||2au|22q|mo
+Feskerhüs|ap|||Fischerweg 1-3|25980||2bw|1jw|mo
+Green Teft|ap|||Westerhörn 76|25980||294|210|mo
+Grenzhof|ap|||Am Grenzkrug 3|25980||2d2|1oi|mo
+Grünhof Ferienwohnungen|ap|||Keitumer Süderstraße 72|25980||27z|24d|mo
+Gästehaus Funke|ap|||Maybachstraße 15|25980||2ct|1lm|mo
+Hapimag Aalborg|ap|||Bismarckstraße 6-8|25980||2d7|1k9|mo
+Hapimag Margarethenhof|ap||||||2cv|1ma|mo
+Hapimag Resort Westerland Dünenblick|ap||||||2ay|1m5|mo
+Haus Andersen|ch|||Gurtstig 24|25980||29v|225|mo
+Haus Carolin|ap|||Theodor-Heuss-Straße 29|25980||2aa|1kl|mo
+Haus Heising|ap|||Friedrichstraße 22|25980||2di|1km|mo
+Haus Hilligenley|ap|||Am Sandwall 42|25980||1z6|1gu|mo
+Haus Jacobsen|ap|||Lorens-de-Hahn-Straße 79|25980||2a1|1lx|mo
+Haus Norden|ap|||Am Torbogen 3|25980||1yv|1ia|mo
+Haus Seeschwalbe|ap|||Gorch-Fock-Straße 29|25980||2g4|1mx|mo
+Haus Silke|ap|||Boy-Truels-Straße 18|25980||2g9|1mr|mo
+Haus Steinum|ch|||Raanwai 81|25980||1v3|1ho|mo
+Haus Strandläufer|ch|||Westerhörn 50b|25980||29l|21c|mo
+Haus Traulsen|ap|||Halemdüür 35|25980||2a5|1mn|mo
+Haus Westerland|ap|||Friedrichstraße 33|25980||2df|1jy|mo
+Haus am Meer|ap|||Andreas-Dirks-Straße 14|25980||2dl|1jh|mo
+Haus am Südwäldchen|ap|||Fischerweg 47|25980||2af|1jv|mo
+Hoppel|ap|||Dünem Wai 12|25980||1x2|1gk|mo
+Hüs Puan-Stöven|ap|||Fischerweg 25|25980||2b4|1jt|mo
+Idyll|ap|||Strandweg 20|25980||1wv|1gs|mo
+Immenhof|ch||||||2a9|1mb|mo
+Immenhus|ap|||Am Torbogen 5|25980||1z2|1ik|mo
+Kapitänshaus am Watt|ch|||Alter Kirchenweg 20|25980||2al|230|mo
+Keitumer Hafenhaus - Hüs bi Heef|ch|||Alter Kirchenweg 28a|25980||2ay|22x|mo
+Kiek in|ap|||Deckerstraße 24|25980||2e6|1o9|mo
+Klabautermann|ap|||Kolberger Straße 5|25980||2ad|1m6|mo
+Kleinschmidt|ap|||Dünem Wai 18|25980||1xc|1ge|mo
+Klenterhof|ap|||Kirchenweg 29|25980||2df|1nh|mo
+Landhaus Benen Stinn|ch|||Boy-Peter-Möller-Wai 5|25980||29r|21u|mo
+Lazy Dolphin|ap|||Dünem Wai 5|25980||1wy|1gl|mo
+Louise-Schroeder-Haus|ch|||Am Kliff 6|25980||29k|24a|mo
+Lugi|ap|||Stiindeelke 6|25980||1x2|1hc|mo
+Maison d'hôtes (nom non renseigné)|mh|||Trift 26|25980||2c5|1lx|mo
+Meerblick|ap|||Dünem Wai 8|25980||1x1|1gy|mo
+Meeresblick|ap|||Dünem Wai 3|25980||1wy|1gr|mo
+Pua Moders|ap|||Kolberger Straße 5A|25980||2ad|1m9|mo
+Raanhus|ap|||Am Torbogen 2|25980||1yw|1hy|mo
+Reet Residence|ch|||Keitumer Süderstraße 64a|25980||283|23s|mo
+Ruusenhoog|ap|||Dünem Wai 1a|25980||1wy|1gx|mo
+Southbeach|ap|||Bismarckstraße 46|25980||2c8|1k6|mo
+St. Nicolai-Park|ap||||||2cy|1m8|mo
+Steger-Hüs|ap|||Am Torbogen 4|25980||1yz|1if|mo
+Strandresidenz Sylt|ap|||Nordhedig 20|25980||2fp|1kw|mo
+Strauch-Hütte|ap|||Kolberger Straße 8A|25980||2a9|1mh|mo
+Süderhof|ap||||||299|20v|mo
+Süderhof|ap|||Uaster Reeg 23|25980||22j|28s|mo
+Viktoria Residenz|ap|||Viktoriastraße 6|25980||2d8|1lp|mo
+Villa Gudrun|ap|||Boysenstraße 4|25980||2db|1kp|mo
+Watthaus|ch|||Hoyerstig 7|25980||2a9|23k|mo

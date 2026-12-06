@@ -1,0 +1,20 @@
+@de_telgte|51.8|7.6|de|Telgte
+Hotel Marienlinde|h||18|Münstertor 1|48291||1fl|1ec|o
+Hotel zur Bever|h||14|Grevener Straße 26|48291||1pu|1e7|o
+Gasthof Gerversmann|h||||||1ib|1lk|o
+Heidehotel Waldhütte|h|||Im Klatenberg 19|48291||1jq|1hr|o
+Hotel Telgter Hof|h|||Münsterstraße 29|48291||1ff|1er|o
+Pension am Markt|h|||Münsterstraße 2|48291||1fa|1fg|o
+Ferienwohnung Nachtigallengrund|ap||2||||1g4|1eg|mo
+Beverlodge Ferienwohnung|ap|||Grevener Straße 32|48291||1q9|1e1|mo
+Ferienwohnung Am Münstertor|ap||||||1f9|1dz|mo
+Ferienwohnung Familie Heumann|ap|||Von-Weber-Straße 15|48291||1dn|1ib|mo
+Ferienwohnung Feuerbach|ap||||||1d2|1is|mo
+Ferienwohnung Greiwe|ap|||Grabenstraße 21|48291||1f2|1ei|mo
+Ferienwohnung Hochfeld|ap|||Haydnstraße 17|48291||1dy|1i3|mo
+Ferienwohnung Jürgens|ap|||Klatenbergweg 6|48291||1ge|1gi|mo
+Ferienwohnung Teichrose|ap||||||1gr|1d3|mo
+Ferienwohnung Wülner|ap|||Einener Straße 61|48291||1fd|1l0|mo
+Ferienwohnung am Emsradweg Telgte|ap|||Einener Straße 37|48291||1fn|1jv|mo
+Ferienwohnung am Radweg|ap|||Friedrich-Silcher-Weg 10a|48291||1c2|1hx|mo
+Ferienwohnungen Altstadtresidenz Fichna|ap|||Emsstraße 10|48291||1f2|1ft|mo

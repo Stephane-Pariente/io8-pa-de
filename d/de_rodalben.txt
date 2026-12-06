@@ -1,0 +1,5 @@
+@de_rodalben|49.1|7.5|de|Rodalben
+Bold's Hotel Restaurant Zum Grünen Kranz|h||20|Pirmasenser Straße 2|66976||12f|12m|o
+Peterhof|mh|||Hauptstraße 184|66976||12l|11w|o
+Pfälzer Hof|h|||Hauptstraße 108|66976||132|101|o
+Villa Bruderfels Hotel garni|h|||Baumbuschstraße 58|66976||11y|11r|o

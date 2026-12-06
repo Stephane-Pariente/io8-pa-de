@@ -1,0 +1,3 @@
+@de_schnackenburg|52.9|11.4|de|Schnackenburg
+Hof Elsbusch 1|ap|||Holtorf 71|29493||108|ve|mo
+Hof Elsbusch 2|ap|||Holtorf 71|29493||108|vd|mo

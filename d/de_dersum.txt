@@ -1,0 +1,4 @@
+@de_dersum|52.8|7.1|de|Dersum
+Bed and Breakfast J & J|mh|||Walchumerstraße 3|26906||16h|1bo|o
+Bed en Breakfast Emsland|mh|||Grenzweg 5|26906||1aa|x1|o
+Hotel zur Silbernen Gans|h||||||189|1cl|o

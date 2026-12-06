@@ -1,0 +1,20 @@
+@de_nittenau|47.3|7.8|de|Nittenau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Bauernhof-Pension Denk|pe|||Tiefenbach 2|93149|||||1
+Bio-Erlebnisbauernhof Doll - Haflingerhof|pe|||Harthöfl 1|93149|||||1
+Brauereigasthof Jakob|h|||Hauptstraße 10|93149||en9|yia||1
+Denk|mh||||||ejs|ywe|o
+Ferienhof Dirnberger GbR - Urlaub am Regen|pe|||Muckenbach 6|93149|||||1
+Hotel-Gaststätte Pirzer|h|||Brauhausstraße 3|93149||en2|yio|o
+Landgasthof Schmidbauer|pe|||Muckenbach 9|93149|||||1
+Pension & Ferienwohnung Eger|pe|||Obermainsbach 9|93149|||||1
+Schmidbauer|h||||||ens|yqy|o
+Appartementhaus Angelika|ap|||Regenstaufer Weg 23|93149||||m|1
+Bellevue Ferienbungalow Nittenau|ap|||Walderbacher Straße 50|93149||||m|1
+Campingplatz Nittenau|cp|||Lärchenweg 13|93149||eo7|yi8|m|1
+Ferienwohnung Aumann|ap|||Bodenstein 42|93149||68b|hti|m|1
+Ferienwohnung Fellner|ap|||Überfuhr 7|93149||||m|1
+Ferienwohnung Maria|ap|||Kreuzweg 15|93149||17bp|16b|m|1
+Ferienwohnung Schindler|ap|||Forsting 2|93149||ntg|108h|m|1
+Ferienwohnung Sonja|ap|||Brunn 26a|93149||1i9|qo8|m|1
+Ferienwohnungen Seebauer|ap|||Neuhaus 89|93149||||m|1

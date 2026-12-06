@@ -1,0 +1,4 @@
+@de_thaleischweilerfroschen|49.1|7.4|de|Thaleischweiler-Fröschen
+Gästehaus Raquet|mh|||Höheinöder Straße 11|66987||19o|1e0|o
+Holzmühle|mh|||Gutenbergstraße 24|66987||19z|1gc|o
+Landgasthof Weihermühle|h|||Weihermühle 1|66987||1h0|1ci|o

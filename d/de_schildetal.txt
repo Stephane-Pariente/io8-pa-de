@@ -1,0 +1,5 @@
+@de_schildetal|53.5|10.9|de|Schildetal
+Gutshaus Badow|h|||Söhringer Straße 1|19209||um|1o0|o
+Scharfe Kurve|h|||Dorfmitte Lützow 15|||16y|252|o
+Zietzling|ah||||||16r|24n|o
+Ferienwohnung am Schaalsee|ap||||||vk|yk|mo

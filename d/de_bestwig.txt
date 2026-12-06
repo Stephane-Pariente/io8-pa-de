@@ -1,0 +1,14 @@
+@de_bestwig|51.1|8.2|de|Bestwig
+Hengsbach|h||4|Bundesstraße 126|59909||20b|1hm|o
+Bungalowpark Haus Aurora|mo||||||1od|1ug|o
+Flair Hotel Nieder|h|||Hauptstraße 19|59909||20s|1o8|o
+Hotel,Restaurant-Cafe der Holländer|mh||||||1qh|1s4|o
+Ramsbecker Hof|h|||Heinrich-Lübke-Straße 30|59909||1mg|1k6|o
+Reitschule Berger / IsOtel Berlar|h|||Bastenstraße 17|59909||1ni|1e7|o
+Chalet (nom non renseigné)|ch||||||1sl|1ds|mo
+Chalet (nom non renseigné)|ch|||Föckinghausen 25|59909||24x|1ho|mo
+Chalet (nom non renseigné)|ch||||||1kb|1t6|mo
+Ferienhaus Tränenburg|ch||||||1iw|1j8|mo
+Ferienwohnung "Ruhrtalblick"|ap|||Am Kreuzfelsen 2|59909||20z|1pg|mo
+Ferienwohnung Müller|ap||||||23s|1qn|mo
+Landhaus Sauerland-Blick|ch||||||1jo|1sq|mo

@@ -1,0 +1,20 @@
+@de_bedburghau|51.6|6.0|de|Bedburg-Hau
+Bed & Breakfast "Giesen"|mh|||Friedenstraße 24|47551||1h0|1se|o
+Berg und Tal|h|||Uedemer Straße 23|47551||1bi|1ap|o
+Gästehaus "Drushof"|mh|||Holzstraße 42|47551||1bs|1my|o
+Hotel Till-Moyland|h|||Kloster 3|47551||18a|1zr|o
+Ferienwohnung "Am Deich"|ap|||Am Deich 7|47551||1fm|1f9|mo
+Ferienwohnung "Bedburg-Hau"|ap|||Cranenkamp 10|47551||17w|1ji|mo
+Ferienwohnung "Birkenweg"|ap|||Birkenweg 11|47551||180|1j2|mo
+Ferienwohnung "Eichelkamp"|ap|||Eichelkamp 4|47551||15z|1hr|mo
+Ferienwohnung "Kavcic"|ap|||Wiesenstraße 5|47551||1ac|13q|mo
+Ferienwohnung "Kornkammer"|ap|5||Hauptstraße 52|47551||10l|1qu|mo
+Ferienwohnung "Mohn"|ap|||Hauptstraße 40|47551||zw|1rw|mo
+Ferienwohnung "Paula"|ap|4||Moyländer Straße 49|47551||10x|1na|mo
+Ferienwohnung "Till"|ap|||Katharinenweg 10|47551||194|1yf|mo
+Ferienwohnung "Villemont"|ap|||Querallee 84|47551||1ai|118|mo
+Ferienwohnung "Waldsaum"|ap|3||Waldsaum 15|47551||179|1m5|mo
+Ferienwohnung "Zeitlos"|ap|||Mühlenstraße 48a|47551||175|1l5|mo
+Ferienwohnung Reetdach-Feeling|ap|||Antoniterstraße 26|47551||18c|19f|mo
+Ferienwohnungen|ap|||Gocher Landstraße 24b|47551||19k|13y|mo
+Ferienwohnungen und Appartement "Westerhoff"|ap|||Moyländer Straße 49|47551||10x|1na|mo

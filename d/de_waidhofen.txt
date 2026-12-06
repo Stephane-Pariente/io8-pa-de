@@ -1,0 +1,3 @@
+@de_waidhofen|48.4|11.2|de|Waidhofen
+SOB Hotel|h||21|Am Schmidbach 5|86579||1dy|158|o
+Hotel Bogenrieder|h||13||||1e0|11k|o

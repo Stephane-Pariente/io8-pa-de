@@ -1,0 +1,6 @@
+@de_lutjensee|53.5|10.2|de|Lütjensee
+Fischerklause|h|||Am See 1|22952||14h|1bi|o
+Forsthaus Seebergen|h|||Seebergen 15|||131|1do|o
+Jugendgästehaus Lütjensee|mh||||||17p|1de|o
+Schleushörn|h||||||zz|19k|o
+Seehof|h|||Seeredder 22-25|||16k|1d1|o

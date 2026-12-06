@@ -1,0 +1,7 @@
+@de_barby|51.8|11.7|de|Barby
+Augustusgabe Barby|h||||||19o|1fp|o
+Hotel und Restaurant "Am Colphus"|h|||Otto-Beckmann-Straße 14|39249||1ae|1cu|o
+Pension "Zur Galerie"|mh||||||19w|1go|o
+Zu Haus in Barbogi|mh||||||1ba|1e4|o
+Gasthof zum Rautenkranz|ap|||Schloßstraße 29|39249||1b3|1fh|mo
+Grüner Anker|ap||||||1ab|1fw|mo

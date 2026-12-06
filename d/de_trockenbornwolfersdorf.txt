@@ -1,0 +1,5 @@
+@de_trockenbornwolfersdorf|50.6|11.6|de|Trockenborn-Wolfersdorf
+Gasthof Schüsselgrund|h|||Wolfersdorf 12|07646||1g6|u3|o
+Herberge am Wald|mh||||||1je|sp|o
+Hotel "Am Kellerberg"|h|||Wolfersdorf 18|07646||1fx|u8|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1je|st|mo

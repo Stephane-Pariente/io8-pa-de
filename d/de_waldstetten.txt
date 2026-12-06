@@ -1,0 +1,7 @@
+@de_waldstetten|48.6|9.7|de|Waldstetten
+Hölzle|h|||Waldstetter Straße 19|73550||14v|12q|o
+Schwarzhornhaus|ah|||Tannweiler 14|73550||10c|11i|o
+Ferienwohnung Braunhof|ap|||Braunhof 1|73550||157|vp|mo
+Ferienwohnung Fuchsia Lodge|ap|||Gartenstraße 52|73550||1af|10k|mo
+Ferienwohnung Lange|ap|||Stuifenstraße 9|73550||1am|w7|mo
+Sonneck-Hütte|ch||||||11b|14h|mo

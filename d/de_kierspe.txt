@@ -1,0 +1,4 @@
+@de_kierspe|51.0|7.3|de|Kierspe
+Haus Berkenbaum|h|3||Berkenbaum 1|58566||1a7|24p|o
+Hotel - Restaurant Halvra|h||||||1eo|1ht|o
+Hotel unter den Linden|h|||Friedrich-Ebert-Straße 372|58566||129|27u|o

@@ -1,0 +1,4 @@
+@de_simmelsdorf|49.5|11.2|de|Simmelsdorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Naturfreundehaus Am Kreuzfelsen|mh|||Am Kreuzfelsen 4|91245||11z|184|o
+Ferienwohnung Körber|ap|||Itling 8a|91245||||m|1

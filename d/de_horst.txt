@@ -1,0 +1,5 @@
+@de_horst|53.4|10.6|de|Horst
+Der Neuberhof|mh|||Am Wall 15|23883||1kt|1bx|o
+Landgasthof Meincke|mh||||||1fi|1gc|o
+Seminarhaus Hof Kranichmoor|ah|||Am Wall 19|23883||1kn|1ce|o
+Appartement touristique (nom non renseigné)|ap||||||1hz|14f|mo

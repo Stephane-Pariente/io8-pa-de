@@ -1,0 +1,27 @@
+@de_oberhausen|48.5|6.7|de|Oberhausen
+Hotel Residenz Oberhausen|h|3|103|Hermann-Albertz-Straße 69|46045||mw6|15w|o
+Akzent|h|3||Buschhausener Straße 84|46049||mzr|14s|o
+B&B Hotels|h|||Brammenring 119|46047||n2i|1fs|o
+City Lounge Hotel|h|||Nohlstraße 88|46045||mwa|17r|o
+Garner Hotel Oberhausen by IHG|h|4||Max-Planck-Ring 6|46049||n1b|178|o
+Garni|h||||||mws|17m|o
+Gasthof Harlos|h||||||n9e|13c|o
+Haus Union|h|||Schenkendorfstraße 13|46047||mzp|19r|o
+Holiday Inn Express Oberhausen|h|||Centroallee 266|||n23|1em|o
+Hotel Oberhausen Neue Mitte|h|4||Centroallee 280|46047||n1y|1cl|o
+Hotel Schmachtendorf|h|4||Buchenweg 14|46147||ngw|xf|o
+Hotel Waldgasthof St. Wolfgang|h||||||1dd|xz5|o
+Hotel zum Rathaus|h|||Freiherr-vom-Stein-Straße 41|46045||my8|18z|o
+In Hostel Veritas|ah|||Essener Straße 259|46047||n0l|1ff|o
+InnSel26|h|||Inselstraße|46149||nbs|14x|o
+Kispet Hotel|h|||Dieckerstraße 25|46047||my4|1cs|o
+LiRo Hotel|h|||Mellinghofer Straße 172|46047||my3|1fz|o
+NH Oberhausen|h||||||mxn|18j|o
+Parkhotel Oberhausen|h|||Teutoburger Straße 156|46119||n9p|1ca|o
+Stundenhotel|h||||||na0|z5|o
+Super 8|h|||Brammenring 111|46047||n2t|1g0|o
+Zum weißen Hirsch|h||||||n89|11e|o
+elaya Hotel Oberhausen|h|||Paul-Reusch-Straße 38|46045||mx0|16b|o
+zum Eisenhammer|h|||Zum Eisenhammer 8|46049||n0k|14a|o
+zur Bauernstube|h|||Lothringer Straße 162|46045||mum|168|o
+Oberhausener Ferienwohnung|ap|||Am Ringofen 32|46147||nj5|zr|mo

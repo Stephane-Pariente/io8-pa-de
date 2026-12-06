@@ -1,0 +1,5 @@
+@de_versmold|51.9|7.9|de|Versmold
+Appartement touristique (nom non renseigné)|ap|||Seenstraße 25a|33775||vs|1gk|mo
+Appartement touristique (nom non renseigné)|ap|||Seenstraße 60|33775||t3|1gm|mo
+Appartement touristique (nom non renseigné)|ap||||||wf|1k0|mo
+Ferienhof Houben|ch||||||te|1po|mo

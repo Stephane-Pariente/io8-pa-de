@@ -1,0 +1,3 @@
+@de_eibelstadt|49.6|9.8|de|Eibelstadt
+Altstadthotel|h|||Hauptstraße 37|97246||yh|1ju|o
+Hotel Kapellenberg|h|||Am Kapellenberg 2|97246||10l|1hv|o

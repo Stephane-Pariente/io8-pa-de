@@ -1,0 +1,4 @@
+@de_weilerbach|49.3|7.5|de|Weilerbach
+Bauer Schmidt|mh|||Hauptstraße 45|67685||1e1|11a|o
+Hotel Degen|h|||Mackenbacher Straße 14|67685||1ea|100|o
+TLA Office|ap|||Schellenbergerstraße 16|67685||1db|10a|mo

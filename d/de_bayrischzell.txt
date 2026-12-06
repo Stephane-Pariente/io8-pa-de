@@ -1,0 +1,108 @@
+@de_bayrischzell|47.5|11.8|de|Bayrischzell
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Alpenrose|h||35|Schlierseer Straße 6|83735||1ch|1n2|o
+Bergcafé Siglhof|mh|||Hochkreuth 3|83735||1fb|1l5|o
+Berggasthaus Walleralm|mh|||1|83735||19k|1u7|o
+Berghotel Sudelfeld|h|||4|83735||1dk|1tk|o
+Das Bayrischzell Familotel|h|||Kranzerstraße 6|83735||1cv|1n8|o
+Der Alpenhof|h||||||1f9|1gd|o
+Fremdenheim Haus Michael|mh|||Schlierseer Straße 17|83735||1ck|1mi|o
+Gasthaus-Pension Aiplspitz|mh||||||1g9|18p|o
+Gästehaus Angela|mh|||Tannerhofstraße 39|83735||1cm|1pt|o
+Gästehaus Breitenberger|mh|||Osterhofen 34|83735||1g2|1gh|o
+Gästehaus Buschmann|mh|||Krapfen 9|83735||1c3|1mw|o
+Gästehaus Charlotte|mh|||Tiroler Straße 17|83735||1bs|1nm|o
+Gästehaus Effland|h|||Tannermühlstraße 14|83735||1d9|1mf|o
+Gästehaus Gabriela|mh|||Bahnhofstraße 1|83735||1cl|1mq|o
+Gästehaus Rachinger|mh||||||1c7|1n1|o
+Gästehaus Regina|mh|||Professor-Kleiber-Straße|83735||1cy|1lw|o
+Haus Andrea|mh|||Geitau 37|83735||1gs|18p|o
+Haus Annamirl|mh|||Von-Schönborn-Weg 1|83735||1ci|1no|o
+Haus Bergfried|mh|||Sudelfeldstraße 42|83735||1d2|1pu|o
+Haus Berta|mh|||Tannerhofstraße 41|83735||1co|1pq|o
+Haus Brigitte|mh|||Von-Schönborn-Weg 3|83735||1ci|1ns|o
+Haus Broni|mh|||Professor-Kleiber-Straße|83735||1da|1mv|o
+Haus Bschorer|mh|||Tiroler Straße 2|83735||1c9|1nd|o
+Haus Christl|mh|||Tiroler Straße 16|83735||1bs|1ni|o
+Haus Demmel|mh|||Seebergstraße 9|83735||1bv|1mq|o
+Haus Elisabeth|mh|||Tannerhofstraße 43|83735||1cr|1pm|o
+Haus Elisabeth|mh|||Professor-Kleiber-Straße|83735||1cu|1m7|o
+Haus Emslander|mh||||||1cl|1o1|o
+Haus Enzian|mh||||||1fz|1gz|o
+Haus Glück am Bach|mh|||Professor-Kleiber-Straße|83735||1da|1n0|o
+Haus Harm|mh|||Tannerhofstraße 37|83735||1ck|1pv|o
+Haus Heidi|mh|||Tannerhofstraße 21|83735||1bz|1pn|o
+Haus Karin|mh|||Osterhofen 8|83735||1fi|1gj|o
+Haus Lena|mh||||||1dg|1oh|o
+Haus Löweneck|mh||||||1g4|1gq|o
+Haus Mayr|mh||||||1gh|18p|o
+Haus Mira|mh|||Mühlleitenstraße 9|83735||1cw|1ny|o
+Haus Oberbrunner|mh|||Schlierseer Straße 13|83735||1d9|1l6|o
+Haus Posteck|mh|||Schlierseer Straße 29|83735||1cx|1m2|o
+Haus Pöllinger|mh|||Sudelfeldstraße 24|83735||1cp|1p2|o
+Haus Reisberger|mh|||Alpenstraße 12|83735||1ev|1hi|o
+Haus Ruseler|mh|||Schlierseer Straße 29½|83735||1cw|1ly|o
+Haus Scharmann|mh|||Tiroler Straße 8|83735||1c1|1ne|o
+Haus Schneestern|mh|||Streinweg 7|83735||1cn|1m1|o
+Haus Schneider|mh|||Sudelfeldstraße 13|83735||1ck|1o9|o
+Haus Schwaben|mh|||Im Larchfeld 9|83735||1c9|1pr|o
+Haus Sonnenblick|mh|||Wendelsteinstraße 3|83735||1d1|1on|o
+Haus Sonn’eck|mh|||Tannermühlstraße 9|83735||1da|1m4|o
+Haus Sydfox|mh|||Im Larchfeld 10|83735||1cg|1pr|o
+Haus Tanneneck|mh|||Professor-Kleiber-Straße|83735||1d4|1mp|o
+Haus Theresia|mh|||Ursprungstraße 13|83735||1bz|1nt|o
+Haus Thier|mh|||Sudelfeldstraße 36|83735||1cy|1pn|o
+Haus Traudl|mh|||Ursprungstraße 17|83735||1bs|1nw|o
+Haus Unterbrunner|mh|||Schlierseer Straße 56|83735||1dd|1l2|o
+Haus Ursula|mh||||||1di|1oe|o
+Haus Waldeck|mh|||Tiroler Straße 26|83735||1b5|1nn|o
+Haus Weiger|mh|||Sudelfeldstraße 2|83735||1ca|1nk|o
+Haus Weingärtner|mh|||Brunnererweg 3|83735||1cs|1lx|o
+Haus Wendelsteinblick|mh|||Schlierseer Straße 19|83735||1cl|1mf|o
+Haus am Kurgarten|mh|||Michael-Meindl-Straße 3|83735||1cj|1nj|o
+Hotel Alpenhof|h||||||1fa|1gk|o
+Hotel Alpenhof Bayrischzell|h|||Osterhofen 1|83735|||||1
+Hotel Deutsches Haus|h||||||1cm|1mk|o
+Hotel garni Königslinde|h|||Schlierseer Straße 2|83735||1cd|1na|o
+Huberhof|mh|||Hochkreuth 1|83735||1fe|1ke|o
+Jugendherberge Bayrischzell-Sudelfeld|ah|||9|83735||1ek|1sl|o
+Klosterhof Zur Post|h|||Schulstraße 3|83735||1c4|1n6|o
+Landhaus Alpina|mh|||Tannermühlstraße 17|83735||1dd|1mf|o
+Landhaus Antretter|mh|||Tiroler Straße 11|83735||1by|1nj|o
+Landhaus Edelweiss|mh|||Streinweg 6|83735||1cr|1m3|o
+Landhaus Katharina|mh|||Tannermühlstraße 13|83735||1dc|1mb|o
+Landhaus Mali|mh|||Im Larchfeld 11|83735||1ca|1po|o
+Landhaus Renata|mh|||Im Larchfeld 12|83735||1cc|1pr|o
+Landhaus Rillermann|mh|||Professor-Kleiber-Straße|83735||1d0|1ly|o
+Landhaus Schelle|mh|||Sudelfeldstraße 11|83735||1ci|1o4|o
+MF-Media Bayrischzell TV|mh||||||1cm|1nc|o
+Oberlarchhof|mh|||Sudelfeldstraße 26|83735||1co|1p8|o
+Pension Mühlbauer|mh|||Sudelfeldstraße 19|83735||1cp|1oi|o
+Pension Vogelsang|mh||||||1cf|1mu|o
+Postgasthof Hotel Rote Wand Bayrischzell|h|||Geitau 15|83735|||||1
+Sonnenalm|mh|||1|83735||1bs|1uy|o
+Speck-Alm|mh|||2|83735||19o|1uf|o
+Streinhof|mh|||Schlierseer Straße 26|83735||1cw|1m3|o
+Tannerhof|h|||Tannerhofstraße 32|83735||1c4|1q2|o
+Wildstein Steakhaus|mh|||Osterhofen 13|83735||1fp|1gb|o
+Zellerhof|mh|||Sudelfeldstraße 10|83735||1cd|1o3|o
+Zur Guten Einkehr|mh|||Wendelsteinstraße 18|83735||1dh|1op|o
+Alpenchalet Bayrischzell|ch|||Ursprungstraße 3|83735||1c5|1nz|mo
+Butz|ap|||Krapfen 7|83735||1c6|1mz|mo
+Ferienwohnanlage Haus Schönbrunn|ap|||Sudelfeldstraße 23|83735||1ct|1ov|mo
+Ferienwohnung Heißenplatte|ap|||Geitau 31|83735||1gn|18u|mo
+Ferienwohnung Schmitz|ap|||Mühlleitenstraße 13½|83735||1cz|1nt|mo
+Ferienwohnungen "Am Ganglbach"|ap|||Sudelfeldstraße 33|83735||1cx|1p8|mo
+Gästehaus Justi|ap|||Sudelfeldstraße 7|83735||1ce|1nx|mo
+Haus Barbara|ap|||Michael-Meindl-Straße 4|83735||1cm|1no|mo
+Kurmittelhaus|ap|||Sudelfeldstraße 35|83735||1cv|1pc|mo
+Landhaus am Bergfeld|ap|||Bergfeld 7|83735||1d9|1ow|mo
+Maison d'hôtes (nom non renseigné)|mh|||Professor-Kleiber-Straße|83735||1d7|1m3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1d5|1lg|mo
+Maison d'hôtes (nom non renseigné)|mh|||Professor-Kleiber-Straße|83735||1cp|1m1|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1fa|1gq|mo
+Maison d'hôtes (nom non renseigné)|mh|||Osterhofen 36|83735||1g7|1gm|mo
+Maison d'hôtes (nom non renseigné)|mh|||Osterhofen 21|83735||1fj|1ft|mo
+Maison d'hôtes (nom non renseigné)|mh|||Geitau 36|83735||1gs|18t|mo
+Maison d'hôtes (nom non renseigné)|mh|||Tannerhofstraße 27|83735||1by|1pt|mo
+Zipflwirt|ap|||Tiroler Straße 80|83735||11e|1mz|mo

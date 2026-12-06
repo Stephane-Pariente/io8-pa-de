@@ -1,0 +1,17 @@
+@de_letschin|52.5|14.2|de|Letschin
+Pension "Zur Schmiede"|mh||2|Poststraße 8|15324||1ju|1kg|o
+Erlenhof im Oderbruch|mh|||Kienitzer Oderstraße 51|15324||1d5|1mp|o
+Familie Marth|mh|||Kienitzer Oderstraße 20|15324||1d0|1jb|o
+Gasthof zum Hafen|h|||Deichweg 20|15324||1cg|1vd|o
+Jugendherberge "Rehkitz"|ah|||Schulstraße 16|15324||1by|1vh|o
+Kienitz|ah|||Deichweg 21|15324||1c9|1vg|o
+Landfrauen Café & Pension|mh|||Straße der Freundschaft 12|15324||1js|1m0|o
+Landheim Wilhelmsaue|mh|||Wilhelmsauer Dorfstraße 19|15324||197|155|o
+Maschinenhaus - Restaurant, Hotel, Galerie|h|||Hafenstraße 2|15324||1jn|1mk|o
+Pension & Seminarhof »An der Mühle«|mh||||||199|14c|o
+Pension am Fluss|mh|||Deichweg 1|15324||1e5|1ru|o
+Radler's Hof|h|||Straße durch Zelliner Loose 4|15324||1td|15s|o
+Verladeturm|h|||Hafenstraße 1|15324||1ju|1mp|o
+Vier Jahreszeiten|mh|||Straße der Befreiung 44|15324||1cj|1tk|o
+Bahnwaggons|ap||||||1k0|1ml|mo
+Pension Oderradweg KM 39|ap|||Schulstraße 12|15324||1bq|1w1|mo

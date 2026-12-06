@@ -1,0 +1,3 @@
+@de_wiedemar|51.3|12.1|de|Wiedemar
+Belmondo|h|||Junkersstraße 1|04509||1bs|uk|o
+Grünes Hotel|h|||Zeppelinstraße 16|04509||1ad|tw|o

@@ -1,0 +1,9 @@
+@de_linzamrhein|50.4|7.1|de|Linz am Rhein
+Alt Linz|h|||Mittelstraße 15|53545||1ad|1eb|o
+Burgklause|h|||Burgplatz 11|53545||1a0|1dr|o
+Hotel Bucheneck|h|||Linzhausenstraße 1|53545||1a3|1db|o
+Hotel Garni Gut Frühscheid|h||||||1bo|1le|o
+Pension Erna|mh|||Im Ellig 33|53545||1av|1gk|o
+Pension Pan y Vino|mh|||Hundelsgasse 8|53545||1ag|1eb|o
+Zum Alten Stern|h||||||1cl|1i3|o
+Appartement touristique (nom non renseigné)|ap|||Petrus-Sinzig-Straße 3|53545||1am|1fe|mo

@@ -1,0 +1,4 @@
+@de_harthausen|49.1|8.2|de|Harthausen
+Landgasthof Schwanen|h||||||1im|15b|o
+Ferienwohnungen Bellavita|ap||5|Am Pfaffensee 19|67376||1k2|15t|mo
+Ferienwohnung am Pfaffensee|ap||||||1k5|15s|mo

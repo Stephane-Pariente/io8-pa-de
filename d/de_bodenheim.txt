@@ -1,0 +1,5 @@
+@de_bodenheim|49.8|8.2|de|Bodenheim
+Gästehaus Kirchgarten|h|||Wormser Straße 93|55294||yg|x0|o
+Hotel Janssen|h||||||yn|wg|o
+Landhotel Battenheimer Hof|h|||Rheinstraße 2|55294||zu|uu|o
+Hof am Eichelsbach|ch||||||tg|yh|mo

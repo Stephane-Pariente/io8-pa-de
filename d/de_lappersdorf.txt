@@ -1,0 +1,6 @@
+@de_lappersdorf|0|0|de|Lappersdorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Landgasthof Prößl|pe|||Lorenzer Str. 2|93138|||||1
+Feriendomizil Schwärz|ap|||Schwärz 1 1/2|93138||||m|1
+Ferienwohnung Familie Bittner|ap|||Einhauser Straße 26 a|93138||||m|1
+Ferienwohnung Pielmühle|ap|||Pielmühler Straße 34b|93138||||m|1

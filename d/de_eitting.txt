@@ -1,0 +1,11 @@
+@de_eitting|48.2|11.7|de|Eitting
+Pension Lenz|mh||8|Reisener Straße 27|85462||16z|1ge|o
+Alter Wirt|mh|||Eittinger Straße 10|85462||1lt|1b2|o
+Gasthaus Strasserwirt|h|||Obere Hauptstraße 2|85462||18e|1gs|o
+Gasthaus Zur Post|h|||Sankt-Georg-Straße 4|85462||18m|1gt|o
+Haus Willer|mh|||Von-Eberspeck-Straße 25|85462||13p|19g|o
+Hotel Am Moosrain|h|||Erdinger Straße 42|85462||174|1ie|o
+Hotel Claro garni|h|||Reisener Straße 23a|85462||171|1g8|o
+Gästehaus Brunnerhof|ap|||Reisener Straße 23|85462||175|1g9|mo
+Huberhof Eitting|ap|||Hofmarkstraße 10|85462||187|1gd|mo
+Landhaus Erding|ap|||Feldstraße 8a|85462||16q|1hr|mo

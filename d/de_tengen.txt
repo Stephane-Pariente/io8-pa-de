@@ -1,0 +1,4 @@
+@de_tengen|47.7|8.5|de|Tengen
+Ferienwohnung Hall|ap|||Im Wiesengrund 28|78250||wf|12l|mo
+Hôtel (nom non renseigné)|h||||||vk|1e9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||13b|ug|mo

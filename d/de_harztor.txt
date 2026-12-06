@@ -1,0 +1,30 @@
+@de_harztor|51.4|10.6|de|Harztor
+Ausflugs- und Ferienhotel Hufhaus-Harzhöhe|h|||Hufhausstraße|99768||1j8|1xd|o
+Baar's Ferienwohnungen im Harz|mh|||Burggasse 18|99768||1en|1fg|o
+Braugasthof Brauner Hirsch|h|||16|99768||1t9|1h4|o
+Gästehaus Sauermann|mh|||Lindenallee 31|99768||1cg|1g0|o
+Gästehaus Tröbs|mh|||Burggasse 11|99768||1eo|1fk|o
+H. Knop Gästehaus|mh|||Schröderstraße 4|99768||1da|1fm|o
+Haus Steinberg|mh|||Steinberg 1|||1e8|1g2|o
+Hotel "Am Kloster"|h|||Neanderplatz 6|99768||1f7|1fy|o
+Hotel Harzparadies|h|||Ilgerstraße 8|99768||1dh|1g5|o
+Pension "Harztor"|mh|||Steinstraße 7|99768||16b|1bf|o
+Pension "Haus Ibe"|mh|||Burgstraße 28|99768||19f|1t1|o
+Pension & Café am Mühlberg|mh|||Vorderstraße 6|99768||17a|1a3|o
+Pension Arree-Bettchen|mh|||Rudolf-Breitscheid-Straße 3|99768||16d|1ad|o
+Pension Bierwisch & Koch|mh|||Nordhäuser Straße|99768||14v|1as|o
+Pension Ibe|mh|||Burgstraße 28|99768||19g|1t0|o
+Pension Lavendel|mh|||Nordhäuser Straße 17|99768||14e|1as|o
+Pension Schützensmühle|mh|||Sägemühle 3|99768||15l|26p|o
+Restaurant Hufhaus|h|||Hufhausstraße 1|99768||1j6|1xf|o
+"Am Roland"|ap|||Burgstraße 7|99768||18r|1ta|mo
+"Burgblick"|ap|||Burgstraße 7|99768||18r|1ta|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1as|1rw|mo
+Bergbauernhaus|ch|||21|99768||1t1|1h3|mo
+Chalet (nom non renseigné)|ch||||||1sz|1gi|mo
+Ferienhaus Lulaj|ap|||Schafgasse 4|99768||19x|1sj|mo
+Ferienhof Gebhardt|ch|||Hauptstraße 7|99768||14d|251|mo
+Ferienhäuser Lausekuppe|ch|||An der Lausekuppe|||199|1v9|mo
+Ferienwohnung "Am Kurpark"|ap|||Schafgasse 2|99768||1a1|1sn|mo
+Ferienwohnung Seidemann|ap|||Kirchplatz 6|99768||18h|1ti|mo
+Wiesenhaus|ch||||||1t0|1h7|mo

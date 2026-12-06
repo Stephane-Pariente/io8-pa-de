@@ -1,0 +1,4 @@
+@de_gundelfingenaddonau|48.4|10.2|de|Gundelfingen a.d.Donau
+Gasthof Sonne (Bett+Bike)|h||17||||168|19v|o
+Gasthaus zum bayerischen Hof|mh|||Medlinger Straße 20|89423||171|19n|o
+Gasthof zum Schützen|mh|||Bahnhofstraße 24|89423||15j|1bg|o

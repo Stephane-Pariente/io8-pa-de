@@ -1,0 +1,17 @@
+@de_eschborn|50.0|8.4|de|Eschborn
+Leonardo Hotel Eschborn Frankfurt|h||234||||10u|1b8|o
+Mercure Hotel Frankfurt Eschborn Ost|h||224||||12e|1ev|o
+H+ Hotel Frankfurt Eschborn|h||215||||10t|19z|o
+Mercure Hotel Frankfurt Eschborn Helfmann Park|h||179||||12s|1fb|o
+Moxy Frankfurt Eschborn|h||176||||10n|1al|o
+Mercure Hotel Frankfurt Eschborn Süd|h||125||||11u|1bw|o
+Hotel Bommersheim|h|3|35|Hauptstraße 418|65760||184|14r|o
+Central Hotel|h|||Berliner Straße|65760||139|197|o
+Gästehaus Eichfeld|mh|||Eichfeldstraße 37|65760||1a8|14p|o
+Gästehaus Strenz|mh|||Schwalbacher Straße 66|65760||140|17l|o
+Hotel Adam|h|||Hauptstraße 241|65760||16q|15r|o
+Hotel Rodem|h|||Hauptstraße 82|65760||13w|19d|o
+Hyatt House|h|||Frankfurter Straße 77|65760||11y|1br|o
+Pension Rowoldt|mh||||||13s|18h|o
+mk hotel|h|||Hauptstraße 189|65760||15s|16k|o
+the niu Belt|h|||Mergenthalerallee 23-25|65760||11a|1a3|o

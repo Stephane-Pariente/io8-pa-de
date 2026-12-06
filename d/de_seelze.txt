@@ -1,0 +1,5 @@
+@de_seelze|52.2|9.4|de|Seelze
+Bahnhofshotel|h||||||1hr|1fk|o
+Hotel Galerie|h|||Bonhoefferstraße 3|30926||1ih|1i4|o
+Hotel Gaststätte Zur Krone|h|||Berliner Straße 12|30926||1ij|1va|o
+Landgasthof Velber|h|||Schusterbrink 5|30926||1bh|1xt|o

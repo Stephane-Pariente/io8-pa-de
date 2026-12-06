@@ -1,0 +1,163 @@
+@de_rostock|53.9|11.9|de|Rostock
+ScanHotels City|h||251|Lange Straße 40|18055||1gm|1rv|o
+a-ja Warnemünde|h||233|Zur Promenade 2|18119||259|1cr|o
+Hotel Warnemünder Hof|h|4|113|Stolteraer Weg 8|18119||22e|15l|o
+Dock Inn|ah||64|Zum Zollamt 4|18119||232|1fo|o
+Ostseehotel Warnemünde|h||22|Kurhausstraße 1|18119||25b|1dm|o
+Backpackers‘ Inn|ah||8||||1mf|1di|o
+Stadtvilla An der Viergelindenbrücke|h||8||||1fx|1w2|o
+Aalreuse|h||||||1gc|1uc|o
+Alabama|mh|||Alexandrinenstraße 80|18119||25u|1fp|o
+Altes Hafenhaus|h|||Strandstraße 93|18055||1he|1um|o
+Altstadt Pension|mh|||Faule Straße 7|18055||1h9|1w5|o
+Am Alten Strom|h|3|||||24x|1g8|o
+Am Hopfenmarkt|h||||||1g7|1u2|o
+Ankes Pension|mh||||||225|11s|o
+Antik-Pension Birnbom|mh|||Alexandrinenstraße 30|18119||24s|1g1|o
+Aparthotel Strandhafer|h|||Am Stolteraer Ring 1|18119||22t|11s|o
+Aparthotel Versteck am Strom|mh||||||246|1gk|o
+Apartmenthaus "Strandnähe"|mh|||Anastasiastraße 11|18119||25b|1f8|o
+Apartmenthaus Unterwegs|mh|||Carl-Hopp-Straße 20a|18069||1jc|1ib|o
+Apartmentvilla "Am Likedeeler"|mh||||||1tx|1g1|o
+Appartement-Hotel|h||||||1ds|1sa|o
+B & B Hotel Rostock HBf|h|||Erich-Schlesinger-Straße 33|18059||1cn|1q5|o
+B&B Hotel Rostock City-West|h|||Lübecker Straße 31|18057||1hp|1m9|o
+B&B Hotel Rostock-Hafen|h|||Gaffelschonerweg 1|18055||1hb|1y0|o
+Baltic Hideaway|h|||Seestraße 6|18119||25x|1f5|o
+Belvedere|h|3||Am Strom 58|18119||24t|1g8|o
+Burg Freienstein|h|||Parkstraße 30|18119||24u|1ao|o
+Casita Maria|h|||Beginenberg 2|18055||1g0|1vk|o
+City-Pension|h||||||1h9|1ud|o
+CityMaxx|h|||Dierkower Damm 50|18146||1hj|1zj|o
+DJH Jugendherberge Warnemünde|ah|3||Parkstraße 47|18119||24j|17y|o
+Die kleine Sonne|h|3||Steinstraße 7|18055||1g5|1ur|o
+Dünenhotel|h|||Dünenweg 28|18146||2ab|1w5|o
+Elaya Hotel Rostock|h|||Lübecker Straße 30|18057||1hq|1m5|o
+Fischerjung|mh||||||1mp|1f6|o
+Forstfuhrmannshof|h||||||29c|1yx|o
+Fürst Borwin|mh||||||29h|1w7|o
+Germania|h||||||25x|1fu|o
+Godewind|h|||Warnemünder Straße 5|18146||290|1xm|o
+Gästehaus Rostock/Lütten-Klein|ah||||||1uf|14x|o
+Gästehaus Villa "S"|mh|||Südring 76|18059||1bw|1lb|o
+Gästehaus am Fischereihafen|ah|||Am Fischereihafen 3|18069||1mc|1fd|o
+Haus Meerkultur|mh||||||24h|1d7|o
+Hotel "Am Fischereihafen"|h|||Am Fischereihafen 113|18069||1n4|1em|o
+Hotel Am Leuchtturm|h|3||Am Leuchtturm 16|18119||261|1ff|o
+Hotel Asia Palast|h||||||24p|1fi|o
+Hotel Bellevue|h|3||Seestraße 7|18119||25w|1f1|o
+Hotel Brinckmansdorf|h||||||1ef|27j|o
+Hotel Denkmal 13|h|||Große Wasserstraße 30|18055||1g5|1vo|o
+Hotel Fischerhus|h|||Alexandrinenstraße 17|18119||24k|1g1|o
+Hotel Garni "Am Überseehafen"|h||||||1ql|1vj|o
+Hotel Garni, City Pension und "Kleiner Stadtspeicher"|h||||||1hb|1uc|o
+Hotel Greifennest|h|||August-Bebel-Straße 49b|18055||1fm|1re|o
+Hotel Neptun|h|5||Seestraße 19|18119||25h|1dc|o
+Hotel Ostseeland|h|3||Stolteraer Weg 47|18119||24g|u4|o
+Hotel Rostock West im Kritzmow Park|h||||||15s|14m|o
+Hotel Sanddorn|h||||||254|1aw|o
+Hotel Sportforum|h|||Kopernikusstraße 17a|18057||1f8|1gy|o
+Hotel Stadthalle|h|||Platz der Freundschaft 3|18059||1d3|1qv|o
+Hotel Stadtperle|mh|||Rosa-Luxemburg-Straße 32|18055||1e3|1tl|o
+Hotel Stolteraa|h||||||253|1a9|o
+Hotel Verdi|h|||Wollenweberstraße 28|18055||1h0|1wc|o
+Hotel Warnow|h|1||Bei der Knochenmühle 1|18146||1ij|1yg|o
+Hotel Yachthafenresidenz Hohe Düne|h|||Am Yachthafen 1|18119||25n|1j7|o
+Hotel im AFZ|h|||Alter Hafen Süd 334|18069||1m9|1g4|o
+Hr. Ober|h||||||25i|1fy|o
+IntercityHotel Rostock|h|||Herweghstraße 51|18055||1df|1sr|o
+Jugendschiff "Likedeeler"|ah|||Schmarl-Dorf 20|18106||1u0|1gd|o
+Kurparkhotel Warnemünde|h|4||Kurhausstraße 4|18119||255|1dn|o
+Landhaus Dierkow|h|3||Gutenbergstraße 5|18146||1jg|23w|o
+Landhotel Ostseetraum|h||||||22t|10q|o
+Motel One|h|||Schröderplatz 2|18055||1g2|1r2|o
+Nikolaikirche|mh|||Bei der Nikolaikirche 1|18055||1g6|1we|o
+Ostsee Art Hotel|h|||Alexandrinenstraße 124|18119||24m|1g6|o
+Ostseehotel Wilhelmshöhe|h|3||Wilhelmshöhe 1|18119||24l|ze|o
+Park-Hotel Hübner|h|||Heinrich-Heine-Straße 31|18119||25o|1em|o
+Parkhotel Seeblick|h||||||254|1as|o
+Pension Arielle|mh||||||24q|1fl|o
+Pension Captain Hook|mh||||||25q|1fr|o
+Pension Dräger|mh|||Doberaner Straße 145|18057||1gj|1pl|o
+Pension Gestrandet|h|||Waldsiedlung 11a|18146||2a2|1we|o
+Pension Nielsen|mh|||Lindenbergstraße 10|18055||1d9|1tf|o
+Pension Ostseeurlaub|mh|||Schmarl-Dorf 17d|18106||1u5|1fn|o
+Pension Troja|mh|||Kurhausstraße 9|18119||24x|1dq|o
+Pension Zum Strand|h|||Luisenstraße 4|18119||25s|1f6|o
+Pension am Doberaner Platz|mh|||Doberaner Straße 158|18057||1gi|1q4|o
+Pension am Petridamm|mh|||Petridamm 7|18146||1hd|210|o
+Pension an der Werft|mh|||Carl-Hopp-Straße 14a|18069||1ik|1j2|o
+Pentahotel Rostock|h|||Schwaansche Straße 6|18055||1g5|1tf|o
+Prize by Radisson, Rostock City|h|||Warnowufer 42-43|18057||1hk|1op|o
+Residenz Aquarama|h|||Am Yachthafen 6|18119||257|1j0|o
+Residenz Ariston|h|||Am Yachthafen 4|18119||25h|1is|o
+Residenz Olympic|h|||Am Yachthafen 5|18119||25c|1iw|o
+Ringelnatz|h|||Alexandrinenstraße 60|18119||25e|1fq|o
+Rittmeister|h|||Biestower Damm 1|18059||19d|1kn|o
+Rostock-Übernachtung|mh|||Augustenstraße 49|18055||1f7|1ro|o
+ScanHotels Stadthafen|h|4||Am Strande 6|18055||1hj|1wh|o
+Schinkenkrug|mh|||Markgrafenheider Straße 1|18146||27v|2dh|o
+Stadtpension Lotte|mo|||Wismarsche Straße 1a|18057||1g6|1q2|o
+Strandhotel Hübner|h|4||Seestraße 12|18119||25t|1et|o
+Susewind|h|||Warnemünder Straße 1|18146||29h|1w1|o
+TEEK Hostel|ah|||Warnemünder Straße 8|18146||290|20a|o
+Trihotel|h|||Tessiner Straße 103|18055||1ea|23r|o
+Twee Linden Gästehaus|mh|||Alexandrinenstraße 127a|18119||24k|1g7|o
+Ursprung Apartments|h||||||1gy|1wj|o
+Vienna House Sonne|h|4||Neuer Markt 2|18055||1g8|1v2|o
+Villa Ostseegruss|h|||Fritz-Reuter-Straße 4|18119||24m|1fc|o
+WIRO Jugend-Wohnheim|ah|||Erich-Schlesinger-Straße 37b|18059||1ck|1rg|o
+WIROtel Mittelmole|ah|||Am Bahnhof 3a|18119||25m|1gk|o
+Wohnschiffe Severa|mh|||Alter Hafen Süd 10|18069||1mp|1h1|o
+Zum Alten Strom|mh|||Alexandrinenstraße 128|18119||24j|1g8|o
+Zum Kater|h|||Alexandrinenstraße 115/116|18119||251|1fy|o
+Zum alten Fährhaus|h|||Fährberg 1|18147||1ii|1r7|o
+blue doors Hostel|ah|||Doberaner Straße 96|18057||1hk|1mg|o
+blue doors hostel Altstadt|ah|||Beginenberg 25|18055||1g0|1v6|o
+grünblau Vitalpension|mh|||Groß Kleiner Weg 11|18119||23a|16p|o
+rostock apartment|h|||Große Wasserstraße 10|18055||1g9|1va|o
+Ferienwohnung Seraphine|ap||1|Am Strom 30a|18119||242|1gj|mo
+Ahoi|ap||||||25l|1ff|mo
+Appartement touristique (nom non renseigné)|ap||||||29o|1x0|mo
+Appartement touristique (nom non renseigné)|ap||||||1nv|19l|mo
+Appartement touristique (nom non renseigné)|ap|||Alexandrinenstraße 12|18119||24g|1g4|mo
+Chalet (nom non renseigné)|ch||||||295|1yx|mo
+Deck 10 / Kajüte 10|ap|||Alexandrinenstraße 10|18119||24g|1g6|mo
+Dünenvilla 101|ch||||||2c3|1yn|mo
+Dünenvilla 102|ch||||||2c4|1yo|mo
+Dünenvilla 103|ch||||||2c5|1yq|mo
+Dünenvilla 104|ch||||||2c5|1yq|mo
+Dünenvilla 105|ch||||||2c7|1ys|mo
+Dünenvilla 106|ch||||||2c7|1yr|mo
+Felix|ap|||Alexandrinenstraße 68|18119||25l|1fr|mo
+Ferienhaus Deich|ch||||||24p|1jw|mo
+Ferienwohnung Nr. 31|ap||||||25o|1fe|mo
+Ferienwohnung der kurzen Wege|ap||||||255|1fm|mo
+Ferienwohnungen Neumann|ap||||||25o|1fq|mo
+Ferienwohnungen Viola Arndt|ap|||Hohe Düne 12a|18119||25g|1np|mo
+Ferienwohnungen Warnemünde|ap||||||24t|1fp|mo
+Fröhlich|ap|||Alexandrinenstraße 68|18119||25l|1fr|mo
+Gästehaus Evershagen|ap|||Bertolt-Brecht-Straße 22|18106||1r2|17k|mo
+Hafenapartments|ap|||Zum Zollamt 6|18119||23e|1gq|mo
+Hummer|ap||||||25m|1fe|mo
+Hôtel (nom non renseigné)|h|||Biestower Damm 1a|18059||19e|1kp|mo
+Hôtel (nom non renseigné)|h|||Wilhelmshöhe 1|18119||24m|zd|mo
+Johouse|ap|||Am Strom 109|18119||25v|1fu|mo
+Landhaus Immenbarg|ch|||Groß Kleiner Weg 19|18109||20w|17a|mo
+Luv und Lee|ap||||||24t|1b0|mo
+Maison d'hôtes (nom non renseigné)|mh|||Doberaner Straße 146|18057||1gj|1pm|mo
+Nikolai Appartements|ap|||Lohgerberstraße 37|18055||1g8|1wq|mo
+Ostseekiesel|ap|||Mühlenstraße 24|18119||24w|1ev|mo
+Ostseeurlaub Warnemünde|ch||||||24e|1f4|mo
+Residenz Seestern|ap|||Mühlenstraße 38|18119||24r|1ed|mo
+SeeTang|ap|||Parkstraße 31|18119||24u|1am|mo
+Seelenstreichler|ap||||||25g|1fg|mo
+Sonnensegler|ap||||||25g|1fg|mo
+Strandliebe Markgrafenheide|ap|||Dünenweg 26|18146||2ab|1vx|mo
+Surfkajüte|ap||||||25g|1fg|mo
+TeePott|ap|||Parkstraße 31|18119||24u|1ak|mo
+Tom|ap|||Alexandrinenstraße 68|18119||25l|1fr|mo
+Villa Fortuna|ch|||Parkstraße 2|18119||24m|1dd|mo
+Villa Hübner|ap||||||25t|1ek|mo
+Villa La Mer|ap|||Alte Bahnhofstraße 20|18119||241|1g9|mo
+Warnemünder Strandfieber|ch||||||256|1fj|mo

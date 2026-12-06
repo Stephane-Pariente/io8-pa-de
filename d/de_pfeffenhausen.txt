@@ -1,0 +1,6 @@
+@de_pfeffenhausen|0|0|de|Pfeffenhausen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienhaus Liedl|ah|||Engelsdorf 1|84076|||||1
+Apartment Hallertau|ap|||Ringstraße 13|84076||||m|1
+Ferienhaus Liedl|ap|||Engelsdorf 1|84076||||m|1
+Ferienwohnung Mirlach|ap|||Ebenhausen 6|84076||||m|1

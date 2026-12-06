@@ -1,0 +1,6 @@
+@de_rosdorf|51.3|9.7|de|Rosdorf
+Hotel A7 Raststätte Göttingen West|h||51|6|37124||1hu|1cp|o
+Zum Anger|mh||||37124||1f5|1ae|o
+Ferienhaus|ap||||||1lf|1jm|mo
+Gasthaus Schrader|ap|||Steintorstraße 2|37124||19n|1nn|mo
+Zur Mühle|ap|||Mühlenhof 2|37124||188|1ox|mo

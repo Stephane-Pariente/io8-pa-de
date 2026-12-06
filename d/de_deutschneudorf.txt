@@ -1,0 +1,10 @@
+@de_deutschneudorf|50.5|13.3|de|Deutschneudorf
+Hotel und Pension Zum Einsiedler|h||34|Neuhausener Straße 15a|09548||10q|1ht|o
+Erzgebirgspension Thomas|h|||Reihe 2|09548||zu|1h4|o
+Familienpension Weinhold|mh|||14|09548||wq|yp|o
+Oberlochmühle|h||||||xd|yx|o
+Paulshof|mh|||Salzweg 2|09548||sy|195|o
+Pension Talschänke|h|||Talstraße 27|09548||sl|19o|o
+Appartement touristique (nom non renseigné)|ap||||||tu|194|mo
+Appartement touristique (nom non renseigné)|ap||||||111|1hc|mo
+Ferienwohnung im Morgengründ`l Christian Reichelt|ap|||Deutschkatharinenberg 32|09548||vr|14n|mo

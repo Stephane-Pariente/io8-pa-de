@@ -1,0 +1,9 @@
+@de_memmelsdorf|49.8|10.8|de|Memmelsdorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Brauerei-Gasthof Höhn|h|||Hauptstraße 11|96117||10u|16f|o
+Drei Kronen|h|||Hauptstraße 19|96117||10z|16i|o
+Hotel & Brauereigasthof Drei Kronen|pe|3||Hauptstraße 19|96117|||||1
+Ferienwohnung Akazienblüte|ap||||||14d|1ck|mo
+Ferienwohnung Hummel|ap|||Lindenstraße 11|96117||18c|185|mo
+Ferienwohnung Lessner|x|||Merkendorf, Lindenstraße 35|96117||||m|1
+b1 WaldQuartier|ap|||Pfarrer-Karl-Straße 11|96117||113|193|mo

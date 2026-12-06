@@ -1,0 +1,4 @@
+@de_unkel|50.4|7.1|de|Unkel
+Gästehaus Korf|mh|2|||||1jj|w0|o
+Rheinhotel Schulz|h|4||Vogtsgasse 4-7|53572||1jk|vu|o
+Scheurener Hof|h||||||1l4|y4|o

@@ -1,0 +1,4 @@
+@de_calden|51.2|9.2|de|Calden
+Landgasthaus Koch|mh|||Mittelstraße 6|34379||1lz|1kj|o
+Pension Landhaus Fricke|mh|||Lipsberger Weg 5|34379||1ft|1af|o
+Schlosshotel Wilhelmsthal|h|||3|34379||1h1|1nq|o

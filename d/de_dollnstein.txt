@@ -1,0 +1,13 @@
+@de_dollnstein|48.7|10.9|de|Dollnstein
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Altmühlklause|h||5|Schulstraße 19|91795||1ci|1k5|o
+Gasthof zum Kirchenschmied|mh||5|Papst-Viktor-Straße 21|91795||1cv|1cj|o
+Blaue Traube|mh||3|Tafernplatz 2|91795||1c6|1c0|o
+Privatpension Klaußner|mh||3|Wiesenweg 11|91795||1c3|1dj|o
+Gasthof-Pension Zur Post|mh|||Marktplatz 3|91795||1co|1ca|o
+Pension Bittl Maria|mh|||Wellheimer Straße 23|91795||1ar|1cn|o
+Pension Bublak Paul|mh|||Am Gänsbuck 23|91795||1an|1d3|o
+Pension Eberl Hanna|mh|||Thorgasse 8|91795||1d4|1cd|o
+Ferienwohnungen Haus Annemarie|ap|||Schulstraße 7|91795||1c4|1kg|mo
+Haus Christine Bittl|ap|||Untere Talleite 5|91795||||m|1
+Monikas Ferienwohnung|ap|||Untere Dorfstraße 14|91795||1h2|1tq|mo

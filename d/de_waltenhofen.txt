@@ -1,0 +1,20 @@
+@de_waltenhofen|47.5|10.1|de|Waltenhofen
+Allgäu Schullandheim|ah||||||125|10f|o
+Bauernhof Hörmann|mh||||||133|15h|o
+Ferienhof Hieble|mh||||||17k|1bx|o
+Ferienhof Hörmann|mh||||||132|15b|o
+Ferienhof Kilger|mh||||||12u|152|o
+Ferienhof Rietzler|mh||||||18m|1c6|o
+Ferienhof am See|mh||||||zx|148|o
+Haus Seeblick|mh|||Am Letten 5|87448||11b|133|o
+Haus der Familie|mh|||68|87448||172|18p|o
+Kugler‘s Landhaus|mh|||Widdum 4|87448||10b|1it|o
+Landhaus Geratser Hof|mh|||Gerats 21|87448||163|1fd|o
+Seehof|h||||||11r|1eb|o
+Bergbauernhof Meßmang|ap|||6|87448||10d|sq|mo
+Ferienhof Bader|ap|||Rieggis 9|87448||10v|tc|mo
+Ferienhof Klöck|ap|||Werdensteiner Weg 1|87448||z3|1bc|mo
+Ferienhof Singer|ap|||Helen 91|87448||1a4|14l|mo
+Ferienhof und Kinderbauernhof Gast|ap||||||126|13b|mo
+Ferienhof Ücker|ap|||10|87448||108|su|mo
+Kinderferienhof Hagspiel|ap|||7|87448||10c|sz|mo

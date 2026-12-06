@@ -1,0 +1,18 @@
+@de_bodolz|47.4|9.5|de|Bodolz
+Ferien- und Obsthof Sonnenhalde|mh||||||1bu|170|o
+Gästehaus Erath|mh||||||1c8|161|o
+Häuschen am Weiher|mh||||||1c6|19y|o
+Köberle|h||||||1br|18v|o
+Ferienhaus Lienhardt|ap||||||1c7|18e|mo
+Ferienhof „Zur Apfelblüte“|ap||||||1cj|17s|mo
+Ferienwohnung Fam. Höscheler|ap||||||1bh|195|mo
+Ferienwohnungen Resi|ap||||||1aw|18q|mo
+Gästehaus Witzigmann|ap||||||1bd|18t|mo
+Haus Bania|ap||||||1cj|167|mo
+Haus Höscheler|ap||||||1bg|198|mo
+Obst- & Ferienhof Meßmer|ap||||||1e3|18o|mo
+Obst- und Ferienhof Franz|ap||||||1c8|19o|mo
+Obst- und Ferienhof Schäfler|ap||||||1ea|19b|mo
+Obst- und Ferienhof Thierheimer|ap|||Grundstraße 27|88131||1cd|17y|mo
+Tante Ida's Apartements|ap||||||1e4|19b|mo
+seestar|ap||||||1ce|15x|mo

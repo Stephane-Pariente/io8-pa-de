@@ -1,0 +1,6 @@
+@de_wittenbeck|54.0|11.6|de|Wittenbeck
+Nasse Ecke|mh||||||118|1gl|o
+Wittenbeck Resort|h|||Straße zur Kühlung 21a|18209||zz|1gm|o
+Ferienwohnung Villa am Grün|ap||3||||ww|1fl|mo
+Chalet (nom non renseigné)|ch||||||zn|1ni|mo
+Haus Sanddorn|ap||||||11t|1hs|mo

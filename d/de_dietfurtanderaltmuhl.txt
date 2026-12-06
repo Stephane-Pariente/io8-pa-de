@@ -1,0 +1,15 @@
+@de_dietfurtanderaltmuhl|48.8|11.4|de|Dietfurt an der Altmühl
+Landgasthof zum Wolfsberg|h||59|Riedenburger Straße 1|92345||1q2|1ns|o
+Hotel und Gasthof "Zum Bräu-Toni"|h||32|Hauptstraße 4|92345||1te|1fp|o
+Zum Schlosswirt|h||19|Beilngrieser Straße 14|92345||1pw|18y|o
+Gasthof Meier "Zu den drei Heiligen"|h||14|Griesstetter Straße 11|92345||1qp|1ei|o
+Agathe Gierl|mh|||Alte Salzstraße 18|||1p0|ws|o
+Gasthaus Porschert|h|||Dorfstraße 15|92345||1eo|1io|o
+Gasthof Bacherl|mh||||||13z|1aa|o
+Hackbarth|mh|||Im Hub 2|||1o0|x1|o
+Historischer Gasthof Stirzer|h||||||1t1|1h0|o
+Max und Maria Bunzel|mh|||Wildensteiner Weg 20|92345||1ti|1j7|o
+Am Bergl|ap|||Am Bergl 4|||1o2|wn|mo
+Appartement touristique (nom non renseigné)|ap|||Amselweg 8|92345||1uk|1da|mo
+Casa Rosita|ap|||Am Bergl 7|||1nu|wt|mo
+Ferienwohnung traubenparadies|ap|||Eichenweg 4|92363||282|1r1|mo

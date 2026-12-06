@@ -1,0 +1,8 @@
+@de_sohren|49.8|7.2|de|Sohren
+Berghof|h|||Bergstraße 10|55487||zx|tz|o
+Felsenkeller|h|||Hauptstraße 29|55487||10b|tw|o
+Gretenhof|h||||||wa|te|o
+Hotel Pizzeria Venezia|h|||Niedersohrener Straße 12|55487||10l|ur|o
+Hotel-Garni-Viktoria|h||||||10e|tv|o
+Schinderhannes|h||||||115|ur|o
+Reit- & Ferienhof Zu den Linden|ch|||Laufersweilerstraße 21|55487||yt|tr|mo

@@ -1,0 +1,24 @@
+@de_kranenburg|51.6|5.8|de|Kranenburg
+Wolfsberg e.V. Jugendtagungsstätte|ah||11|Wolfsbergstraße 10|47559||1d0|20g|o
+GreenLine Hotel Lindenhof|h|||Landstraße 6|47559||1le|24k|o
+Gästezimmer A. Winkmann|mh|||Beeckscher Weg 24|47559||1gz|22w|o
+Hünnekes|mh||||||1es|1q4|o
+Kazemi|ah||||||1jj|1co|o
+Nimweger Tor|h|||Nimweger Straße 4|47559||1h1|1ko|o
+Bed & Breakfast "Die Weiße Mühle"|ap|||Scheffenthum 29|47559||1e5|1os|mo
+Bed & Breakfast / Ferienwohnung "Hesseltchen"|ap|||Hesseltchen 4|47559||1dd|1lk|mo
+Ferienhaus "51°Nord 6°Ost"|ch|||Mergelkamp 22|47559||1b1|1w0|mo
+Ferienhaus "Auszeit"|ch|||Auf dem Poll 2|47559||1g8|23n|mo
+Ferienhaus "Siebenquellen"|ch|||Römerstraße 20 b|47559||1ft|249|mo
+Ferienwohnung "Am Waldesrand"|ap|||Römerstraße 12|47559||1fw|24u|mo
+Ferienwohnung "Die kleine Farm"|ap|||Wibbeltstraße 45|47559||1mm|1yf|mo
+Ferienwohnung "Eren"|ap|||Binnenfeld 21|47559||1g3|21f|mo
+Ferienwohnung "Kranich"|ap|||Mühlenstraße 6|47559||1gj|1lo|mo
+Ferienwohnung "Reintjes"|ap|||Bomshofstraße 20|47559||1fi|1zu|mo
+Ferienwohnung "Wildgans"|ap|||Sieben Quellen 20|47559||1gq|229|mo
+Ferienwohnung "de Duffeltse Dames"|ap|||Zum Querdamm 11|47559||1q9|1bk|mo
+Ferienwohnung Vossberghof "Op de Deele"|ap|||Schmelendriß 29|47559||1ha|25n|mo
+Ferienwohnungen "Auf dem Hogefeld"|ap|||Hogefeld 9|47559||1ou|1y7|mo
+Ferienwohnungen "Schoofs"|ap|||Frasselter Straße 7|47559||1be|1u8|mo
+Ferienwohnungen "Wiesenhof"|ap|||Bruchsche Straße 2|47559||1il|20h|mo
+Peerenboomshof Ferienwohnunen|ap|||Tutweg 33a|47559||1n3|1zn|mo

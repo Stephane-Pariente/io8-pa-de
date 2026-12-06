@@ -1,0 +1,14 @@
+@de_molln|53.4|10.5|de|Mölln
+Pension Seeschlösschen|h||11|Auf den Dämmen 11|23879||1rf|1iz|o
+Haus Luisenhof|h|||Birkenweg 3a|23879||1qn|1hx|o
+Hotel Restaurant Quellenhof|h|||Hindenburgstraße 16|23879||1qs|1h5|o
+Hotel Waldhalle|h||||||1pa|1mf|o
+Jugendherberge Mölln|ah|||Am Ziegelsee 2|23879||1se|1dc|o
+Kurhotel Waldlust|h|||Lindenweg 1|23879||1r7|1in|o
+Pension Seidenstraße|mh|||Ratzeburger Straße 1|23879||1sm|1hj|o
+Schwanenhof|h||||||1rx|1jr|o
+Tannenhof Mölln|mh|||Görlitzer Ring 7|23879||1h3|1lj|o
+Waldhof auf Herrenland|h||||||1so|1qd|o
+Zum Weißen Ross|h|2||Hauptstraße 131|23879||1sc|1hj|o
+Chalet (nom non renseigné)|ch||||||1ib|1k5|mo
+Waldstadtdomicil|ap|||Posener Straße 34|23879||1ib|1k5|mo

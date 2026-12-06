@@ -1,0 +1,3 @@
+@de_schulpbnortorf|54.0|9.7|de|Schülp b. Nortorf
+Landhotel Möllhagen|h||21|Möllhagen 5|24589||19n|1dt|o
+Haus am Moor|ch|||Looper Weg 81|24589||19y|1md|mo

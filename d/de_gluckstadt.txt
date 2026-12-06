@@ -1,0 +1,13 @@
+@de_gluckstadt|53.6|9.3|de|Glückstadt
+Anno 1617|h|||Am Markt 5-6|25348||1ge|yh|o
+Best Pension|mh|||Herrenfeld 34|25348||19n|12i|o
+Brückenhaus|mh|||Am Rethövel 8|25348||1fe|y5|o
+Cafe Klingbeil|mh||||||1ge|yk|o
+Christian IV|h|||Am Markt 3|25348||1gb|ya|o
+DJH Jugendherberge Glückstadt|ah|3||Am Rethövel 14|25348||1fc|wx|o
+Glücks-Griff|mh|||Große Deichstraße 28|25348||1fu|y8|o
+Pension "Am Neuendeich"|mh|||Am Neuendeich 15|25348||1i0|x5|o
+Pension Glückstadt|mh||||||1jr|ws|o
+Pension am Hafen|mh|||Am Hafen 19|25348||1fm|xq|o
+Tiessen´s Hotel|h|||Kleine Kremper Straße 18|25348||1gk|yt|o
+Ferienwohnung am Burggraben Glückstadt|ap|||Friedrich-Ebert-Straße 1b|25348||1gw|y7|mo

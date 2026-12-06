@@ -1,0 +1,12 @@
+@de_eberbach|49.3|8.7|de|Eberbach
+Eberbacher Hof|h|||Bahnhofsplatz 1|69412||19s|273|o
+Gasthof Stern|mh|||Brombacher Straße 45|69434||1gf|1ag|o
+Hotel Zum Karpfen|h|||Alter Markt 1|69412||18x|27a|o
+Schönheitsfarm Haus Waldesruh|h|||Höllgrundstraße 3|69412||1gy|2om|o
+Zur Linde|h|||Dr.-Mantel-Weg 3|69412||177|25e|o
+Bauernhof Seib|ap|||Im Oberdorf 1|69434||1gr|1as|mo
+Chalet (nom non renseigné)|ch|||Krösselbachweg 2|69412||wv|2bc|mo
+Ferienwohnung Wartner|ap|||Am Steinbusch 11|69412||we|2dz|mo
+Landhaus Henn|ap|||Tiefklingenweg 14|69412||1oo|2q1|mo
+Landhaus Neckarblick|ap|||Breitenstein A 1|69412||16y|2bu|mo
+Seip|ap||||||1fw|199|mo

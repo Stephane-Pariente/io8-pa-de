@@ -1,0 +1,8 @@
+@de_ilmtalweinstrae|50.9|11.2|de|Ilmtal-Weinstraße
+Hotel Pfiffelburg|h||44|Apoldaer Straße 4|99510||192|1v4|o
+Pension 1a am Burghof|mh|||Karl-Marx-Straße 1a|99510||rx|1f8|o
+Pension Eilenstein|mh|||Karl-Marx-Straße 1c|99510||rw|1fd|o
+Pension Lindenhof|mh|||Bei der Kirche 22|99510||rv|1bm|o
+Chalet (nom non renseigné)|ch||||||191|1us|mo
+Ferienwohnung Brink|ap|||Thomas-Müntzer-Siedlung 15a|99510||wp|1q8|mo
+La Suite Anfora|ap|||Hinter dem Dorfe 4|99510||ut|1ol|mo

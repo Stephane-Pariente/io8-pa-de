@@ -1,0 +1,10 @@
+@de_hardheim|49.5|9.2|de|Hardheim
+Gasthaus der Ochsen|mh||||||u0|24c|o
+Hildegard und Berthold Ditter|mh||||||10p|25s|o
+Landgasthof Roß|h|||Königheimer Straße 23|74736||xc|2h5|o
+Waldhotel Wohlfahrtsmühle|h|||Wohlfahrtsmühle 1|74736||wf|1x9|o
+Zum Hirschen|mh||||||1b2|1i7|o
+Ferienbauernhof Schmitt|ap|||Vollmersdorfer Straße 1|74736||11b|1jb|mo
+Ferienhof Ditter|ch|||Rüdentaler Straße 13|74736||10o|25l|mo
+Freizeit- und Ferienreiterhof Odenwald|ap|||Steinigweg 1|74736||zc|1rd|mo
+Schlempertshof Fa. Gerig|ch||||||vz|1nj|mo

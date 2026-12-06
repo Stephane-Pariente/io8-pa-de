@@ -1,0 +1,5 @@
+@de_breitengubach|49.8|10.7|de|Breitengüßbach
+Hotel-Gasthof Vierjahreszeiten|h|3||Am Sportplatz 6|96149||1bw|1hb|o
+Lautermühle|mh||||||1f5|155|o
+Pension Karin|mh|||Bühlstraße 35|96149||1bd|1eq|o
+Chalet (nom non renseigné)|ch||||||1fc|11x|mo

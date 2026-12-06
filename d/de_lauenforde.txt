@@ -1,0 +1,7 @@
+@de_lauenforde|51.5|9.2|de|Lauenförde
+Haus Einklang|h|||Lange Straße 45|37697||19a|1dz|o
+Hotel vier Spitzen|h|||Lange Straße 6|37697||18z|1e6|o
+Karins Gästezimmer|mh|||Bahnhofstraße 28|37697||18l|1g0|o
+Villa Löwenherz|h||||||18b|1g1|o
+Ferienwohnanlage "Auf der Walme"|ap|||Zum Forsthaus 4|||ty|18k|mo
+Haus am See|ch|||Würgasser Straße 19|37697||167|1gn|mo

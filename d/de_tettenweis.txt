@@ -1,0 +1,5 @@
+@de_tettenweis|48.3|13.1|de|Tettenweis
+Gasthaus zur Post|h|||Hauptstraße 5|94167||13v|1ar|o
+Ferienwohnung Eichlseder|ap|||1|94167||10s|1hr|mo
+Ferienwohnung Schuberth|ap|||2|94167||10v|1hw|mo
+Guggenberger|ch||||||vt|18s|mo

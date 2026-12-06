@@ -1,0 +1,11 @@
+@de_dernbach|49.1|7.4|de|Dernbach
+Hotel Dernbachtal|h||12|Am Berg 3a|||15i|4oi|o
+Zum Belzenikel|mh||4||||14q|4of|o
+Gästehaus Müller|mh||3||||154|4o3|o
+Country-Hotel|h|||Hauptstraße 16|56307||b53|1j2|o
+Vogelstockerhof|mh||||||10s|4mf|o
+FeWo Smolicz|ap|||In den Dreimorgen 15|76857||14m|4nw|mo
+Ferienhaus am Pfalzhof|ch||||||13u|4oi|mo
+Fewo Koch|ap|||Am Pfalzhof 3|76857||147|4oc|mo
+Fewo Sonnenaufgang|ap||||||14p|4oa|mo
+Haus Scharfeneck|ap||||||14p|4od|mo

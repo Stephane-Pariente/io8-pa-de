@@ -1,0 +1,9 @@
+@de_meuselwitz|50.9|12.1|de|Meuselwitz
+Lindenhof B180|mh||8|Altenburger Straße 43|04610||12p|1m4|o
+Hotel "Zur Börse"|h||6|Friedrich-Naumann-Straße 1|04610||13s|1j7|o
+Hotel "Ententeich"|h|||Am Ententeich 6|04610||156|1iz|o
+Hotel Garni|h|||Hainbergsee 1|04610||11i|1hg|o
+Zimmervermietung Sprungala|mh|||Wirtschaftsweg 1|04610||149|1wm|o
+Ferienwohnung Meuselwitz|ap|||Friedrich-List-Straße 2|04610||12p|1j8|mo
+Maison d'hôtes (nom non renseigné)|mh|||Altenburger Straße 72|04610||12c|1nj|mo
+Wendler's Haus|ap|||Zirndorfer Straße 7|04610||178|1xs|mo

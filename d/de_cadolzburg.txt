@@ -1,0 +1,9 @@
+@de_cadolzburg|49.3|10.7|de|Cadolzburg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension Claudia Böttcher|pe|||Bauhofstr. 9|90556|||||1
+Sporcher Nest|h|||Haffnersgartenstraße 1|90556||17q|16n|o
+Ferienwohnung Berntgen|x||||90556||||m|1
+Ferienwohnung Familie Beiersdorfer|x|||Kupfersgarten 60|90556||||m|1
+Ferienwohnung am Pleikershof|x|||Pleikershof 1|90556||||m|1
+Sporcher Häusla|x|||Cadolzburg|90556||||m|1
+Wohnmobilstellplatz "Am Höhbuck"|x|||Am Höhbuck|90556||||m|1

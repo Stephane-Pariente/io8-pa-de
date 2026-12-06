@@ -1,0 +1,9 @@
+@de_rieneck|49.9|9.5|de|Rieneck
+Burg Rieneck|ah|||Schloßberg 1|97794||1i0|14m|o
+Gut Dürnhof|h|||Burgsinner Straße 3|97794||1jv|15g|o
+Pension Ulrich|mh|||Am Mühlrain 1|97794||1i4|13m|o
+Ferienwohnung Antonia|ap|||Trockenbachstraße 5|97794||1ie|12b|mo
+Ferienwohnung Bender|ap|||Am Heilig Blut 4|97794||1gi|190|mo
+Ferienwohnung Burgblick|ap|||Hettingerstraße 8|97794||1hv|13o|mo
+Ferienwohnung Schöne Aussicht|ap|||Karl-Keßler-Weg 14|97794||1ho|11y|mo
+Haus Talblick|ap|||Karl-Keßler-Weg 9|97794||1hl|12d|mo

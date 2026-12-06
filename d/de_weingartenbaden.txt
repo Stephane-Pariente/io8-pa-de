@@ -1,0 +1,4 @@
+@de_weingartenbaden|48.9|8.4|de|Weingarten (Baden)
+Gasthaus zur Krone|h||||||161|10i|o
+Kärcherhalle|h|||Bahnhofstraße 150|76356||182|xp|o
+Walk'sches Haus|h||||||164|10r|o

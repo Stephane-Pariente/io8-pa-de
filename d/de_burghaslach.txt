@@ -1,0 +1,15 @@
+@de_burghaslach|49.6|10.4|de|Burghaslach
+Ferienbauernhof Köstner|mh||||||107|19d|o
+Hotel Restaurant Steigerwaldhaus|h|||2|96152||zs|131|o
+Steigerwaldhöhe|mh|||15|96152||129|1j6|o
+Frankenhöhe|ap||||||13g|190|mo
+Frankenstube|ap||||||13g|193|mo
+Mittelfranken|ap||||||13g|193|mo
+Oberfranken|ap||||||13g|192|mo
+Teichblick 3|ch||||||13i|18s|mo
+Teichblick 4|ch||||||13j|18r|mo
+Unterfranken|ap||||||13h|192|mo
+Waldblick 5|ch||||||13k|18u|mo
+Waldblick 6|ch||||||13k|18v|mo
+Wiesenblick 1|ch||||||13i|18v|mo
+Wiesenblick 2|ch||||||13i|18u|mo

@@ -1,0 +1,12 @@
+@de_eschwege|51.0|9.9|de|Eschwege
+Müllers Weiden|h||14|Bremer Straße 23|37269||1gr|16t|o
+Alte Schule|mh|||Auer Straße 15|37269||1dk|1i4|o
+Blaue Kuppe|mh|||Blaue Kuppe 1|37269||16t|131|o
+Hotel Garni am Heuberg|h|||Platz der Deutschen Einheit 1|37269||1gd|yh|o
+Hotel Stadthalle Eschwege|h|||Wiesenstraße 9|37269||1fp|19g|o
+Hotel zur Struth|h|||Struthstraße 7a|37269||1g0|135|o
+Jugendherberge Eschwege|ah|||Jardin-de-Saint-Mandé 1|37269||1g9|19z|o
+Pension Frankfurter Hof|mh|||Alter Steinweg 34|37269||1fi|186|o
+Villa Ponte Wisera|h|||Brückenstraße 33-35|37269||1h1|17h|o
+Zur Krone Altstadtgasthof|mh|||Stad 9|||1fy|171|o
+Maison d'hôtes (nom non renseigné)|mh||||||1f0|174|mo

@@ -1,0 +1,11 @@
+@de_lohne|52.0|8.5|de|Löhne
+Mühlenwerk 1857|h||27||||1fz|1bc|o
+Appartement Büchel|mh||||||1nn|230|o
+Brockmeier Werre Hotel Gaststätten GmbH|h|||Vogteistraße 1|32584||1le|208|o
+Deutsches Haus|h|||Weihestraße 32|32584||1ip|1zp|o
+Dorfstuben|h|||Buschweg 12|32584||1rc|1jz|o
+Hoffmann's Hotel Garni|h||||||1mt|20w|o
+NFH Carl Schreck|ah|||In den Tannen 63|32584||1e5|20w|o
+Pension Casa Ambiente|h||||||1i9|1n9|o
+Pension zur Helle Hotel- und Gaststätte|h|||Zur Helle 2b|32584||1vb|1kv|o
+Schewe|h|||Dickendorner Weg 48|32584||1g3|1iw|o

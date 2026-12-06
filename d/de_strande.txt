@@ -1,0 +1,4 @@
+@de_strande|54.3|10.0|de|Strande
+ACQUA Strande Yachthotel|h|||Strandstraße 15|24229||128|1by|o
+Ostseehaus Bünger|h|||Dorfstraße 7|24229||12h|1cb|o
+Strandhotel|h|||Strandstraße 21|24229||128|1c9|o

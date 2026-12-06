@@ -1,0 +1,4 @@
+@de_birkenwerder|52.5|13.1|de|Birkenwerder
+Andersen Hotel|h||||||1g1|1g5|o
+Birkenhof|h|||Clara-Zetkin-Straße 12|16547||1g2|1gc|o
+Hotel Birkenwerder|h||||||1g5|1fz|o

@@ -1,0 +1,89 @@
+@de_butjadingen|53.4|8.1|de|Butjadingen
+Zur Fischerklause - Hotel, Restaurant, Café & Meer|h||20|Sielstraße 16|26969||1ib|1yl|o
+AWO SANO Ferienzentrum am Deich|ah|||Am Deich 39|26969||1c4|26i|o
+Butjadinger Hof|h|||Butjadinger Straße 60|26969||1ch|214|o
+Deichläufer|h|||Nordseeallee 46|26969||1de|154|o
+Gästehaus Krüger|mh|||Tossenser Deich 12|26969||1cd|13x|o
+Hotel Am Friesenstrand|h|||Rhynsweg 1|26969||1di|150|o
+Kurhotel Strandhof|h|||Nordseeallee 35|26969||1dd|14r|o
+Land-gut-Hotel Nordsee, Hotel Schild|h||||||1h8|1d7|o
+Pension Buchholz|mh|||Am Deich 19|26969||1g7|212|o
+Pension Nordseeklause|mh|||Rhynsweg 3|26969||1dj|153|o
+Ruhwarder Mühle|mh|||Alte Bahnhofstraße 19|26969||1fq|1ez|o
+Strandhof|h||||||1db|158|o
+Zoller Haus am Meer|h|||Am Deich 26|26969||1e2|24m|o
+Altes Internat|ch|||Tossenser Straße 34|||1bp|19z|mo
+Angelas Ferienland|ch|||Achtern Diek 36|26969||1et|21s|mo
+Ankes Huus|ch|||Deichgräfenstraße 156|26969||1ci|14n|mo
+Blick up de Kohjen|ch|||Achtern Diek 24|26969||1ez|21a|mo
+Bungalow Schulze|ch|||Deichgräfenstraße 16|26969||1cx|14j|mo
+Butjenter Haus Lackner-Weber|ch|||Deichgräfenstraße 189|26969||1cb|14m|mo
+Chalet (nom non renseigné)|ch|||Achtern Diek 25|26969||1ez|218|mo
+Chalet (nom non renseigné)|ch||||||1hz|1yr|mo
+Chalet (nom non renseigné)|ch||||||1bu|19f|mo
+Chalet (nom non renseigné)|ch||||||1dk|22e|mo
+Dat Ferienhuus Optatzi|ch|||Deichgräfenstraße 159|26969||1ch|14t|mo
+Die Kleine Auszeit|ch||||||1f3|21j|mo
+Dünenröschen|ch||||||1f3|21x|mo
+Ein Haus Am Deich|ch|||Am Yachthafen 49|26969||1hn|1z5|mo
+Ferienhaus Abendroth|ch|||Deichgräfenstraße 135|26969||1cm|14u|mo
+Ferienhaus Achterndiek 66|ch|||Achtern Diek 66|26969||1eg|227|mo
+Ferienhaus Ahlers|ch|||Deichgräfenstraße 109|26969||1cp|14s|mo
+Ferienhaus Balk|ch|||Deichgräfenstraße 10|26969||1d1|14m|mo
+Ferienhaus Behrens|ch|||Deichgräfenstraße 182|26969||1ce|14g|mo
+Ferienhaus Bender|ch|||Achtern Diek 20|26969||1ex|21a|mo
+Ferienhaus Bock|ch|||Deichgräfenstraße 126|26969||1cp|14o|mo
+Ferienhaus DEICHLÄUFER|ch||||||1cg|14a|mo
+Ferienhaus Esch|ch|||Deichgräfenstraße 190|26969||1cc|14m|mo
+Ferienhaus Fahrland|ch|||Deichgräfenstraße 161|26969||1cf|14t|mo
+Ferienhaus Fleischer|ch|||Deichgräfenstraße 49|26969||1cv|151|mo
+Ferienhaus Freitag|ch|||Deichgräfenstraße 149|26969||1cm|14k|mo
+Ferienhaus Guhl|ch|||Deichgräfenstraße 194|26969||1cf|14o|mo
+Ferienhaus Hecht|ch|||Deichgräfenstraße 137|26969||1cl|14w|mo
+Ferienhaus Heußner 21|ch|||Achtern Diek 21|26969||1ex|21f|mo
+Ferienhaus Heußner 22|ch|||Achtern Diek 22|26969||1ey|21e|mo
+Ferienhaus Ida|ch|||Deichgräfenstraße 25|26969||1cz|14t|mo
+Ferienhaus Niederstadt|ch|||Wangeroogestraße 22|26969||1cz|16h|mo
+Ferienhaus Nordsee|ch|||Am Yachthafen 30|26969||1hr|1yh|mo
+Ferienhaus Nordseewattwurm|ch|||Deichgräfenstraße 139|26969||1ck|14y|mo
+Ferienhaus Otter|ch|||Deichgräfenstraße 155|26969||1ci|14l|mo
+Ferienhaus PIER 3|ch|||Am Kutterhafen 3|26969||1i3|1yi|mo
+Ferienhaus Pauly|ch|||Deichgräfenstraße 47|26969||1cx|151|mo
+Ferienhaus Pecher|ch|||Deichgräfenstraße 116|26969||1cn|153|mo
+Ferienhaus Piratenhöhle|ch|||Deichgräfenstraße 117|26969||1cl|152|mo
+Ferienhaus Romina|ch||||||1ej|21s|mo
+Ferienhaus Sacher|ch|||Deichgräfenstraße 114|26969||1co|151|mo
+Ferienhaus Sauerland|ch|||Deichgräfenstraße 1|26969||1d6|14p|mo
+Ferienhaus Schulze|ch|||Deichgräfenstraße 165|26969||1cg|14l|mo
+Ferienhaus Stange|ch|||Deichgräfenstraße 181|26969||1cf|14e|mo
+Ferienhaus Tempel|ch|||Deichgräfenstraße 169|26969||1cj|14d|mo
+Ferienhaus Villa Gräftje|ch|||Achtern Diek 64|26969||1ed|225|mo
+Ferienhaus Waltraud|ch|||Deichgräfenstraße 140|26969||1ci|14x|mo
+Ferienhaus Westphal|ch|||Deichgräfenstraße 150|26969||1cm|14i|mo
+Ferienhaus Wurtenhäuschen|ch|||Burwischweg 18|26969||190|25c|mo
+Ferienwohnung Bernabe-Fries|ap|||Blumenstraße 7|26969||1cq|21i|mo
+Ferienwohnung Zur alten Schule|ap|||Kirchweg 3|26969||151|2f8|mo
+Fischersienhuus|ap|||Hermann-Onken-Straße 4|26969||1jc|1xm|mo
+Gut Tossens|ch||||||1ee|14h|mo
+Haus AIDA|ch|||Deichgräfenstraße 103|26969||1ct|14t|mo
+Haus Albatros|ap|||Helgolandstraße 4|26969||1cn|16k|mo
+Haus Altendeich|ch|||Potenburger Weg 4|26969||17r|12x|mo
+Haus Deichblick|ch|||Mellumring 18|26969||1e2|23w|mo
+Haus Lillebo|ch|||Deichgräfenstraße 51|26969||1cw|156|mo
+Haus Luise|ch|||Achtern Diek 42|26969||1et|21p|mo
+Haus Nordseeschwalbe|ch|||Deichgräfenstraße 192|26969||1cd|14q|mo
+Haus Panoramablick|ch|||Deichgräfenstraße 191|26969||1cc|14o|mo
+Haus Seeadler|ap|||Helgolandstraße 2|26969||1cq|16e|mo
+Haus Seestern|ap|||Deichgräfenstraße 202|26969||1cs|14g|mo
+Karenhall|ch||||||1f2|21u|mo
+Küste 33 - Haus 1|ap|||Nordseeallee 33e|||1d7|153|mo
+Küste 33 - Haus 2|ap|||Nordseeallee 33f|||1d5|14z|mo
+Meerhaus Tossens|ch|||Deichgräfenstraße 120|26969||1cn|14y|mo
+Paradies an der Nordsee|ch|||Achtern Diek 67|26969||1eh|228|mo
+Schwalbennest|ch|||Achtern Diek 23|26969||1ez|21c|mo
+Strandperle Burhave|ch|||Achtern Diek 41|26969||1eu|21o|mo
+Sturmfine02|ch|||Deichgräfenstraße 35|26969||1cv|14n|mo
+Windrose-Erika|ap||||||114|18q|mo
+dat roode hus|ch|||Achtern Diek 40|26969||1dq|23h|mo
+dat roode hus|ch|||Achtern Diek 29|26969||1ex|21l|mo
+useMomme|ch|||Ferienpark Jade A21|26969||111|123|mo

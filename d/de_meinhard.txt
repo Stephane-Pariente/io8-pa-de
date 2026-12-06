@@ -1,0 +1,9 @@
+@de_meinhard|51.1|9.9|de|Meinhard
+Integrationshotel Kochsberg***|h|||Kochsberg 1|37276||u2|1ba|o
+Naturhotel Hessische Schweiz|h|||Auf dem Gänseland 2|37276||13v|17f|o
+Pension Gimpel|mh|||Eschweger Straße 14|37276||sd|194|o
+Schloss Hotel Wolfsbrunnen|h|||Am Berg 1|37276||st|1li|o
+Seidenbergers Bahnstation|mh||||||ta|1hu|o
+Villa Velo|mh|||Hauptstraße 18|37276||vc|x7|o
+Ferienhaus am Wald|ch|||Kellaer Straße 37|37276||td|1jb|mo
+Naturfreundehaus Haus am Meinhard|ch|||Meinhardsruh 3|37276||xc|19m|mo

@@ -1,0 +1,16 @@
+@de_simonswald|47.9|7.9|de|Simonswald
+Gasthof Sonne|mh|||Talstraße 37|||1iw|18s|o
+Grüner Baum|h|||Neuenweg 1|79263||1fz|1fb|o
+Hirschen|h|||Talstraße 11|79263||1jo|17k|o
+Krone-Post|h|||Talstraße 8|79263||1jp|17e|o
+Schingerhof|mh||||||1gn|1i7|o
+Simonshof|mh|||Wehrleweg 3|79263||16l|1k9|o
+Tannenhof|h|||Talstraße 13|||1jl|17o|o
+Chalet (nom non renseigné)|ch|||Zweribachweg 9|79263||14d|1lj|mo
+Ferienparadies Ochsen|ap||||||1j7|18h|mo
+Ferienwohnung Mooshof|ap|||An der Niederbruck 20|||1mz|12g|mo
+Haldenmühle|ch||||||149|1li|mo
+Haldenschwarzhof|ch||||||13l|1ky|mo
+Maison d'hôtes (nom non renseigné)|mh|||Untertalstraße 24|79263||1k5|15d|mo
+Vitztinerhof|ap|||Am Sommerberg 19|||1lw|1b3|mo
+Weisbauernhof|ap|||Höfeweg 8|79263||1lf|11j|mo

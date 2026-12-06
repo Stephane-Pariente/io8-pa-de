@@ -1,0 +1,9 @@
+@de_meinerzhagen|50.9|7.5|de|Meinerzhagen
+Landhaus Nordhelle|h||65|Zum Koppenkopf 3|58540||1py|1w4|o
+Haus am Ebbehang|ah||26|Zum Koppenkopf 10|58540||1qb|1wn|o
+Am Schnüffel|h||7|Heerstraße 10|58540||1iz|19r|o
+Bauer|h|||Willertshagen 10|58540||1lg|1df|o
+Freizeithaus Schoppen|ah|||1|58540||1dw|1rv|o
+Haus Eckern|h||||||1k5|1q3|o
+Haus Hahnenbecke|h||||||1mo|z0|o
+Hotel-Restaurant Fischerheim|h|||Seeuferstraße 1|58540||1dc|2fw|o

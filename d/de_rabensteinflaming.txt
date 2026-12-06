@@ -1,0 +1,6 @@
+@de_rabensteinflaming|51.9|12.4|de|Rabenstein/Fläming
+Ferien Hotel Fläming|h|||Zum Reiterhof 1|14823||15x|21r|o
+Gasthof Moritz|h||||||16s|1px|o
+Herberge|ah||||||11e|1ds|o
+Pension und Dorfsaal zum weißen Raben|mh|||Dorfstraße 10|14823||xg|20w|o
+Zimmervermietung Moritz|mh||||||12u|1e7|o

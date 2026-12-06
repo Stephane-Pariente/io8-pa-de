@@ -1,0 +1,7 @@
+@de_marktschwaben|48.0|11.7|de|Markt Schwaben
+Alowi-Immo|mh|||Geltinger Straße 7a|85570||1go|179|o
+CR-Apartment GmbH|mh|||Geltinger Straße 49c|||1hd|143|o
+Gästehaus am Turm|h|||Gschmeidmachergasse 2-4|85570||1gy|1ar|o
+Hotel Garni Eberherr|h||||||185|1jo|o
+Hotel Wandinger Hof|h||||||1gv|1b2|o
+Room'Z|mh||||||17o|1k9|o

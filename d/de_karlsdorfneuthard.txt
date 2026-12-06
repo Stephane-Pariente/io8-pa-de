@@ -1,0 +1,8 @@
+@de_karlsdorfneuthard|49.0|8.4|de|Karlsdorf-Neuthard
+Boardinghouse Karlsdorf-Neuthard|h||15|Im Klein Feld 10|76689||11l|yd|o
+B&B Hotels|h|||Neuwiesenstraße 2a|76689||15f|14o|o
+B&B Hotels|h|||Neuwiesenstraße 2a|76689||15e|14p|o
+Hotel Karlshof|h|||Bruchsaler Straße 1|||13o|153|o
+Hotel Karlshof - Gästehaus|h|||Lußhardtstraße 5|76689||157|14o|o
+Pension Betthupferl|mh||||||1f9|14f|o
+Hôtel (nom non renseigné)|h||||||11j|yc|mo

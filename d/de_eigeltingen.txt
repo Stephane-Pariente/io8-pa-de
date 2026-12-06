@@ -1,0 +1,10 @@
+@de_eigeltingen|47.7|8.7|de|Eigeltingen
+Freizeitheim Rorgenwies|ah||||||1kp|1pe|o
+Hotel und Erlebnishof Lochmühle|h||||||19u|1ho|o
+Landgasthaus Schwanen|h|||Alemannenstraße 26|78253||1g1|1lh|o
+Lochmühle|h|||Hinterdorfstraße 44|78253||19q|1hk|o
+Haus Slända|ap||4|Öhleweg 8|78253||1kq|1nv|mo
+Adventure Alpakas|ch|||Hochbuchstraße 15|78253||1hr|1r5|mo
+Ferienwohnung Riedel|ap|||Heudorfer Straße 12|78253||1kv|1pc|mo
+Ferienwohnungen Lamm|ap|||Hauptstraße 36|78253||17w|1ic|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1c0|19c|mo

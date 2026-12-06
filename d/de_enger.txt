@@ -1,0 +1,5 @@
+@de_enger|52.0|8.4|de|Enger
+Hotel Herzog Wittekind|h||12|Bünder Straße 3|32130||135|18h|o
+City Pension Enger|mh|||Meller Straße 199|32130||15u|114|o
+Liliencron I|ap|||Liliencronweg 14|32130||13r|xp|mo
+Liliencron II|ap|||Liliencronweg 14a|32130||13q|xo|mo

@@ -1,0 +1,4 @@
+@de_nusplingen|48.0|8.7|de|Nusplingen
+Gasthaus Stern - Fremdenzimmer|mh||||||10f|1h7|o
+Gästehaus Lukas|mh|||Uhlandstraße 25|72362||11o|1hf|o
+Wanderheim Nusplinger Hütte|mh||||||ye|1lj|o

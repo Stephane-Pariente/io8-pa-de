@@ -1,0 +1,7 @@
+@de_modautal|49.6|8.6|de|Modautal
+Haus an der kleinen Alm|mh|||Zum Eichwäldchen 20|64397||12v|1an|o
+Höhenhaus Odenwald|h|||Neunkirchen 37|64397||10s|1ch|o
+Landhotel Alte Mühle|h|||Mühlstraße 1|64397||1bn|134|o
+Pension|h|||Neunkirchen 45|64397||10z|1cl|o
+Spitzewirt|mh|||Brandauer Straße 3|64397||13e|1a9|o
+Zur Sonne|h||||||1c3|13q|o

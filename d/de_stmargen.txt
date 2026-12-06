@@ -1,0 +1,18 @@
+@de_stmargen|47.8|7.9|de|St. Märgen
+Alpina Löwen Hotel|h||36|Glottertalstraße 15|79274||1m7|1hh|o
+Gasthaus zum Kreuz|h||15|Hohlengraben 1|79274||1dy|1sz|o
+Der Hirschen|h|||Feldbergstraße 9|79274||1ly|1i1|o
+Felsenstüble|h|||Glashütte 17|||1jt|1tp|o
+Gästehaus Felsenstüble|mh|||Glashütte 16|||1jq|1ti|o
+Rössle|h|||Wagensteigstraße 7|79274||1lm|1hj|o
+Sonne Neuhäusle|mh|||Erlenbach 1|79274||1h8|1oi|o
+Steinbach-Hirschen|mh|||Mooshöhe 1a|||1k3|1n6|o
+Ferienwohnung Haus Loks|ap||3|Wagensteigstraße 20|79274||1li|1gw|mo
+Appartement touristique (nom non renseigné)|ap|||Hornberg 7|||1gy|1oo|mo
+Ferienhaus Alte Post|ch|||Wagensteigstraße 8|79274||1ln|1hc|mo
+Ferienwohnung Rössleweg|ap||||||1lx|1h8|mo
+Haus Ruf|ap|||Wagensteigstraße 24|79274||1lf|1gr|mo
+Heidbrunnenhütte|ch||||||1hx|1uw|mo
+Redeckhütte|ch||||||1hv|1te|mo
+Stuhlwaldhütte|ch||||||1jr|1j5|mo
+Süssen Häusle|ch||||||1cx|1sa|mo

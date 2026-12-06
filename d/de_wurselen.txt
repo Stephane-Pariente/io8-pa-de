@@ -1,0 +1,8 @@
+@de_wurselen|50.7|6.0|de|Würselen
+B&B Hotel|h|2||Adenauerstraße 27|52146||t2|16u|o
+Hotel Mennicken|h||||||100|1am|o
+Parkhotel|h||||||yr|zb|o
+Pauline85|ap||3|Paulinenstraße 85|52146||w3|wk|mo
+Ferienwohnungen Lamberts|ap|||Elchenrather Straße 28|52146||yn|109|mo
+Hôtel (nom non renseigné)|h||||||vs|16d|mo
+Kurzzeit- /Ferienwohnungen Lamberts|ap|||Birk 49|52146||13s|11c|mo

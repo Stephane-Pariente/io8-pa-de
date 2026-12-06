@@ -1,0 +1,21 @@
+@de_schwedtoder|52.8|14.0|de|Schwedt/Oder
+Turm Hotel|h|3|42|Heinersdorfer Damm 1|16303||1zr|22v|o
+StroamCamp Schwedt|mh||7|Regattastraße 1|16303||1zi|2aq|o
+AltstadtQuartier|h|||Fabrikstraße 2|16303||1z3|26w|o
+Andersen Hotel|h|||Gartenstraße 11|16303||1yu|26s|o
+Landgasthof Schönow|h|||Am Schloßpark 18|16303||2xm|171|o
+Landhotel Felchow|h|||Angermünder Ende 23b|16303||1so|tp|o
+Oder-Hotel|h|3||Apfelallee 2|16303||1sj|1qk|o
+Parkhotel Schwedt|h|||Bahnhofstraße 3|16303||1zs|27k|o
+Pension Am Viereck|mh|||Berkholzer Straße 20d|16303||1wb|1tx|o
+Pension Hilges|mh|||Louis-Harlan-Straße|16303||1zf|273|o
+Pension Moritz|h||||||1v5|1x7|o
+Pension Stahr|h|||Flinkenberg 12|16303||1z0|279|o
+Pension Storchennest|mh|||Bernd von Arnim Straße 15|16303||1n6|1qk|o
+Pension Zur Linde|mh|||Bernd von Arnim Straße 21|16303||1mn|1q7|o
+Zum Oderländer|mh||||||2ap|2a4|o
+Zum Winkel|h|||Zützener Dorfstraße 7|16303||1r5|1v6|o
+centraHOTEL Schwedt|h|||Ringstraße 18|16303||21y|22s|o
+Ferienhaus am Richterberg|ch|||Stützkower Fischerstraße 6|16303||1ho|1cv|mo
+Ferienwohung Stegmann|ch|||Stützkower Fischerstraße 10a|16303||1hj|1cf|mo
+Wildnisschule Teerofenbrücke|ch|||Teerofenbrücke 2|16303||2l1|2oo|mo

@@ -1,0 +1,18 @@
+@de_salem|47.6|9.1|de|Salem
+Gasthof Adler Beuren|h|||Schwedenstraße 17|88682||1jt|1q4|o
+Landgasthof Apfelblüte|h|||Markdorfer Straße 45|88682||17v|1n2|o
+Lindenbaum|mh||||||1cw|1g8|o
+Pension Busch|h|||Dorfstraße 3|88682||104|1jg|o
+Reck's Hotel Restaurant|h|||Bahnhofstraße 111|88682||182|1is|o
+Alte Schule|ap||||||16j|1tn|mo
+Dreher Hof|ap|||Mimmenhauser Straße 2|||10e|1iy|mo
+Ferienhof Hoher|ch||||||10p|1ia|mo
+Ferienwohnung Salemer See|ap|||Seestraße 19|23911||1aq3|db1|mo
+Ferienwohnung Storchennest|ap|||Hardtweg 2|88682||1cq|13i|mo
+Ferienwohnungen „Haus Sonja“|ap|||Dorfstraße 3|88682||103|1jg|mo
+Gästehaus Bäder|ch|||Waldstraße 6|88682||115|1hr|mo
+Gästehaus Sonnenstein|ap||||||15o|1ts|mo
+Haus Hildegard Böhler|ap||||||15v|1sp|mo
+Haus Irene|ap||||||150|1sz|mo
+Pilzhof Steidle|ch|||Dorfstraße 11|||107|1it|mo
+Ruhestifter Salem|ap|||Haldenweg 14|88682||194|1n5|mo

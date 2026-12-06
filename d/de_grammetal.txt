@@ -1,0 +1,11 @@
+@de_grammetal|50.8|11.0|de|Grammetal
+Kräuterhotel zur Klostergrotte|mh||10|Günthers Gasse 67|99428||191|1tf|o
+Pension Sonja Müller|mh|3|4||||18z|1te|o
+Hotel am Landschaftspark|h|||An der Erfurter Straße 40|99428||1ad|1wv|o
+Landpension und Reiterhof Fiala|mh|||Friedegasse 25|99428||1g0|1os|o
+Pension Schütze|mh|3|||||1i4|20z|o
+Zur Weintraube|h|||Tiefer Weg 18|99428||1fm|1ps|o
+ibis budget Weimar Nohra|h|||Steinbrüchenstraße 5|99428||1ae|1yy|o
+Ferienwohnung An der Gramme|ap|||Im Oberdorf 27|99428||1kw|1hs|mo
+Ferienwohnung Familie Jakob|ap||||||1cb|202|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1p1|1wy|mo

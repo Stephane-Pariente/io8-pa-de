@@ -1,0 +1,8 @@
+@de_userin|53.2|12.8|de|Userin
+Chalet (nom non renseigné)|ch|||Am Bauernberg 4|17237||13i|1d9|mo
+Ferienhaus Seeadler|ch|||Am Bauernberg 31|17237||13m|1d8|mo
+Ferienwohnung Lüdke|ap||||||12p|1e8|mo
+Ferienwohnung Userin|ap||||||12m|1dg|mo
+Ferienzentrum Useriner See|ch||||17237||13m|1d6|mo
+Haus Kormoran|ch|||Am Bauernberg 30|17237||13n|1d8|mo
+Haus Seebriese|ch|||Am Bauernberg 3|17237||13i|1db|mo

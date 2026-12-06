@@ -1,0 +1,12 @@
+@de_frankenblick|50.2|10.9|de|Frankenblick
+Pension ""Büchner"|mh||3|Steinheider Straße 7|96528||1lp|1od|o
+Gasthaus & Pension "Forsthaus Augustenthal"|mh|||Augustenthal 1|96528||1oi|1mw|o
+Gasthaus & Pension "Matthes"|mh|||Am Isaak 1|96528||1fy|1r7|o
+Gastwirtschaft "Büchner"|mh|||Steinheider Straße 7|96528||1lo|1oe|o
+Hotel "Mühlbergblick"|h|||Heidersberg 1|96528||1jh|1o5|o
+Jugendherberge Rauenstein|ah|||Schaumberger Platz 2|96528||1oq|16c|o
+Pension "Matzenhof"|mh|||Freiherr-vom-Stein-Straße 30|96528||1iu|1o5|o
+Pension "Zum alten Förscht"|mh|||Freiherr-vom-Stein-Straße 4|96528||1i4|1nw|o
+Pension Wagner|mh|||Schichtshöhner Straße 68|96528||1f8|1n0|o
+SV Schichtshöhn|mh||||||1fg|1og|o
+Triniushütte|mh||||||1pv|154|o

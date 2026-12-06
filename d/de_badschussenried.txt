@@ -1,0 +1,8 @@
+@de_badschussenried|47.9|9.5|de|Bad Schussenried
+Hotel Amerika|h|||Maybachstraße 14|88427||v1|171|o
+Hotel Barbara|h|||Georg-Kaeß-Straße 2|88427||t5|175|o
+Jugendgästehaus Bad Schussenried|mh|||Zellerseeweg 11|88427||sa|15i|o
+Landgasthof zur Linde|h|3||Ingoldinger Straße 2|88427||zk|1ic|o
+Landhotel zur Linde|mh||||||zg|1ib|o
+Löwen|h||||||11u|1m3|o
+Ferienwohnung "Am Kurpark" in Bad Schussenried|ap||4|Am Kurpark 5|88427||sl|165|mo

@@ -1,0 +1,8 @@
+@de_altefahr|54.2|13.0|de|Altefähr
+Sundblick|mh||9|Am Fährberg 8b|18573||105|yh|o
+Wohnung 03 / Anja|ap||2|Strandpromenade 1|18573||102|y6|mo
+Wohnung 07 / Southwest Beach|ap||2|Strandpromenade 1|18573||102|y7|mo
+Ferienhaus Achterblick|ch|||Sonnengarten 20|18573||10w|yj|mo
+Ferienhaus Mermaid / Poseidon|ap||||||10u|y8|mo
+Haus Putbus|ch|||Strandpromenade 1|18573||102|y8|mo
+Ostlicht|ap||||||148|153|mo

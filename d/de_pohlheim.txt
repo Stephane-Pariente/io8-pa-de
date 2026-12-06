@@ -1,0 +1,7 @@
+@de_pohlheim|50.4|8.6|de|Pohlheim
+Gasthaus "Grüner Baum"|mh||19|Gießener Straße 38|35415||11k|tz|o
+Hotel & Restaurant Goldener Stern|h|||Kreuzplatz 5|35415||11z|x4|o
+Pizzeria da Giovanni|mh|||Licher Straße 48a|35415||12a|173|o
+Ferienwohnung Gießen|ap|||Solweg 14|35415||10v|161|mo
+Hof Obersteinberg|ap||||||xl|s3|mo
+Reitzentrum Sames|ap|||Am Plattenberg 1|35415||zi|10r|mo

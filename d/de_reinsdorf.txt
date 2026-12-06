@@ -1,0 +1,5 @@
+@de_reinsdorf|50.5|12.4|de|Reinsdorf
+Hotel-Pension Wilhelmshöhe|h||19|Goethestraße 5|08141||1hk|13s|o
+Pension René|mh|||Höchstädter Straße 1|08141||1f2|17w|o
+Rüst- und Freizeitheim Lutherhöhe|ah|||Lutherhöhe 1|08141||1c8|116|o
+Maison d'hôtes (nom non renseigné)|mh||||||1co|xz|mo

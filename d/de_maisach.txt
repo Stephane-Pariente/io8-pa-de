@@ -1,0 +1,4 @@
+@de_maisach|48.1|11.1|de|Maisach
+Abasto Hotel Gernlinden / Maisach|h|||Maisacher Straße 61|82216||v9|1ep|o
+Hotel Abasto|h|3||Max-Rappenglitz-Ring 1|82216||v8|1ep|o
+Hotel Strobel Garni|h|||Josef-Sedlmayr-Straße 6|82216||wj|16v|o

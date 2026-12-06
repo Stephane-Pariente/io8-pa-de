@@ -1,0 +1,5 @@
+@de_mamming|48.5|12.4|de|Mamming
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel - Landgasthof Apfelbeck|h|||Hochgarten 2|94437||16z|1le||1
+Ferienhof Ransberger|ap|||Hof 1|94437||11e|1gq|mo
+Seehaus Mamming|cp|||Tödinger Straße 2|94437||||m|1

@@ -1,0 +1,9 @@
+@de_luckenwalde|51.9|13.0|de|Luckenwalde
+Hotel Stadt Magdeburg|h|3|||||1gf|19k|o
+Hotel Vierseithof|h|||Am Herrenhaus 1|14943||1gi|1b2|o
+Linden Café-Restaurant|h|||Zinnaer Straße 38|14943||1fq|1ap|o
+Luckenwalder Hof|h|||Dahmer Straße 34|14943||1fh|1dh|o
+Märkischer Hof|h|||Poststraße 8|14943||1h5|1ah|o
+Pension "Zur Tanne"|mh|||Kirchsteig 1|14943||18r|1a6|o
+Turmklause|h|||Baruther Straße 21|14943||1gu|1cq|o
+Zum Eichenkranz|h|3||Unter den Eichen 1|14943||18g|1a4|o

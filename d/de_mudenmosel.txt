@@ -1,0 +1,8 @@
+@de_mudenmosel|50.0|7.2|de|Müden (Mosel)
+Hotel Sewenig|h||28|Moselstraße 5|||1f6|12x|o
+Weingut Jakob Müller|mh||3|Silberstraße 20|56254||1fj|127|o
+Hotel Pension Balthasar|h||||||1ff|12c|o
+Hotelpension Sonnenhof|mh|||Silberstraße 33|56254||1fn|12h|o
+Weingut Dehen|mh|||Görresstraße 7|56254||1fo|12v|o
+Ferienwohnung Sewenig|ap|||Görresstraße 74|56254||1fx|14n|mo
+Weingut Sonneneck|ap|||Bachstraße 14|56254||1fs|12e|mo

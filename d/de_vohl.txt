@@ -1,0 +1,33 @@
+@de_vohl|51.0|8.7|de|Vöhl
+Landgasthof Elsebach|mh||18||||15l|1le|o
+Privathotels Dr. Lohbeck Hotel Freund|h||12|Sauerlandstraße 6|34516||11q|14m|o
+Gasthaus und Pension Eierdanz|mh||8|Kirchtalstraße 5|34516||184|1c1|o
+Bauernhofpension Büchsenschütz|mh||7|Seestraße 24|34516||1fb|1oo|o
+Anima im Carlshof|mh||3||||1mc|1wh|o
+Pension Sauer "Zum Aseltal"|mh||3|Lindenplatz 5|34516||1ia|1w2|o
+Hotel zur Igelstadt|h||||||1am|10k|o
+Idylle am Edersee|mh|||Seestraße 2|34516||1g2|1of|o
+Jugendherberge Burg Hessenstein|ah|||Burg Hessenstein 1|34516||x0|1fe|o
+Jugendherberge Hohe Fahrt am Edersee|ah|||Hohe Fahrt 1|34516||1d9|1vn|o
+Pension Krümmelbein|mh||||||136|14j|o
+Pension Lindenhof|mh|||Dorfstraße 10|34516||1f6|1om|o
+Seminarzentrum Edersee|ah||||||1hh|1xe|o
+Ferienwohnung Denhof|ap||4|Im Börnchen 20|34516||1ev|1j6|mo
+Grüne Haus|ch||4||||1nk|1nv|mo
+Appartement - Zur Sommerseite|ap||2|Zur Sommerseite 4|34516||11t|149|mo
+Aseler Sommerhaus|ch|||Unter der Hute 9|34516||1e7|1yi|mo
+Casa Verde|ap|||Arolser Straße 12|34516||1ll|1w1|mo
+Chalet (nom non renseigné)|ch||||34516||1cs|1gk|mo
+Ferienhaus "Am See"|ch|||Unter der Hute 5|34516||1ef|1y7|mo
+Ferienhaus Schöneweiß - Haus Eisvogel|ch|||Dorfstraße 23a|34516||1f5|1o9|mo
+Ferienhaus Schöneweiß - Haus Grünspecht|ch|||Dorfstraße 23b|34516||1f6|1o6|mo
+Ferienhaus Schöneweiß - Haus Rotmilan|ch|||Dorfstraße 23c|34516||1f8|1o3|mo
+Ferienhaus Tassius|ap|||Tannenweg 10|34516||1j8|1te|mo
+Ferienhof Döring|ap|||Zur Kirche 2|34516||11z|14p|mo
+Ferienhof Hannelore Stracke|ch||||||1le|1vp|mo
+Ferienwohnung Huhn|ap||||||1bj|122|mo
+Ferienwohnung Schäfer|ap|||Küchengartenweg 1|34516||1l7|1us|mo
+Ferienwohnung Stracke|ap||||||18m|1bg|mo
+Ferienwohnungen Wolf|ap|||Zum Obstrain 1a|34516||1ao|1j2|mo
+Gästehaus Hünemeier|ch||||||1bk|128|mo
+Steirer-Hof|ap||||||1hv|1vb|mo

@@ -1,0 +1,153 @@
+@de_norderney|53.6|7.0|de|Norderney
+New Wave|h||73|Luisenstraße 14|26548||tk|132|o
+Schullandheim des Märkischen Kreises|ah||32||||um|156|o
+Misan|h|4|29||||u4|12z|o
+MeerblickD21|h||16||||tk|12t|o
+Seesteg|h||16|Damenpfad 36a|26548||tu|12k|o
+Haus Neunaber|mh||14|Damenpfad 19|26548||ti|12u|o
+1884|h|||Am Weststrand 3-4|26548||sn|13a|o
+Apartmenthaus Ennen|mh|||Luisenstraße 19|26548||ts|12x|o
+Atlantic|h|||Strandstraße 15|26548||t9|12x|o
+Behrens Logierhaus|mh|||Moltkestraße 13|26548||uj|14l|o
+Boardinghouse Norderney|h|||Jann-Berghaus-Straße 22|26548||u0|15b|o
+Buten un Binnen - Ferienwohnungen auf Norderney|h||||26548||u0|14v|o
+DJH Jugendherberge Norderney|ah|||Mühlenstraße 1|26548||tu|17d|o
+DünenSonne|mh|||Emsstraße 16|26548||vk|19b|o
+Eilts|mh|||Benekestraße 38|26548||um|169|o
+Ferienhotel Haus Waldeck|h|||Kaiserstraße 21,22|26548||uo|142|o
+Ferienhäuser haus waterkant|h||||||u6|134|o
+Ferienwohnungen Peters|h|||Nordhelmstraße 18|26548||va|18x|o
+Germania|h|4||Kaiserstraße 1|26548||u0|12s|o
+Gästehaus Bakker|mh||||||u0|13o|o
+Gästehaus Caritas Inseloase|mh|||Marienstraße 18|26548||tc|16e|o
+Gästehaus Extra|mh|||Moltkestraße 14|26548||uk|14j|o
+Gästehaus Friesenhof Haus 1|mh|||Benekestraße 55|26548||uh|156|o
+Gästehaus Friesenhof Haus 2|mh|||Luciusstraße 31|26548||ui|155|o
+Gästehaus Klipper|h|||Jann-Berghaus-Straße 40|26548||u1|184|o
+Gästehaus König|mh|||Friedrichstraße 24|26548||u2|141|o
+Gästehaus Rass|mh|||Herrenpfad 15|26548||u2|149|o
+Hanseatic|h|||Gartenstraße 47|26548||tl|15s|o
+Haus Belvedere am Meer|h|||Viktoriastraße 13|26548||t7|12s|o
+Haus Henriette|h||||||u2|13m|o
+Haus Hubertus|mh|||Moltkestraße 12|26548||uh|14m|o
+Haus Justitia|mh|||Moltkestraße 11|26548||ug|14o|o
+Haus Marlies|mh|||Friedrichstraße 17|26548||u2|13w|o
+Haus Seeblick|h|||Damenpfad 18|26548||th|12v|o
+Haus Seeschwalbe|mh|||Moltkestraße 10|26548||uf|14l|o
+Haus Waterkant Norderney|h|||Kaiserstraße 9|26548||u7|136|o
+Haus am Meer Rodehuus|h|4||Damenpfad|26548||tz|12m|o
+Haus am Meer Wittehuus|h|4||Damenpfad 35|26548||u2|12v|o
+Haus am Weststrand|h|||Am Weststrand 1|26548||sg|13i|o
+Hotel Aquamarin|h|||Friedrichstraße 5|26548||tz|137|o
+Hotel Austernfischer|h|||Friedrichstraße 11|26548||tz|13l|o
+Hotel Ennen|h||||||tm|12s|o
+Hotel Friese|h|3||Friedrichstraße 34|26548||tx|13e|o
+Hotel Haus Norderney|h|||Janusstraße 6|26548||tg|14v|o
+Hotel König|h|4||Bülowallee 8|26548||tf|13v|o
+Hotel Künstlerhaus|h||||||tf|13l|o
+Hotel Meeresburg|h|||Viktoriastraße 14|26548||tc|12t|o
+Hotel Paula|h|||Bismarckstraße 10|26548||u7|141|o
+Hotel Restaurant Ennen|h|||Luisenstraße 16|26548||tn|131|o
+Hotel Sylvia|h||||||ua|14d|o
+Hotel Südblick|h||||26548||t3|15d|o
+Hotel Vier-Jahreszeiten|h|||Herrenpfad 25|26548||tm|14e|o
+Hotel am Rathaus|h|||Friedrichstraße 10|26548||tz|13i|o
+Inselhotel Bruns|h|||Langestraße 7|26548||tm|144|o
+Inselhotel Cornelius|h|||Luisenstraße 18|26548||tr|12y|o
+Inselhotel Ihnken|h|||Damenpfad 14|26548||tc|12y|o
+Inselloft Norderney|h|||Damenpfad 37-40|26548||tw|12m|o
+Jugendherberge Dünensender|ah|||Am Dünensender 3|26548||v2|1jw|o
+Kleine Auszeit|h||||||t2|13e|o
+Meyers Logierhaus|mh|||Moltkestraße 6|26548||uj|14f|o
+Nordstrand-Perle|h|||Moltkestraße|26548||un|149|o
+Pension Karma|mh|||Luisenstraße 20|26548||tt|12x|o
+Peters|h|||Nordhelmstraße 18|26548||va|18z|o
+Sophie's & Jann van Norderney|h||||||ua|13o|o
+Stranddistel|h||||||tf|12w|o
+Strandhotel Georgshöhe|h||||||ur|147|o
+Strandvilla Therese|h||||||u3|12x|o
+Strandvilla an der Kaiserwiese|h||||||u5|131|o
+Thalasso Hotel Nordseehaus|h|||Bülowallee 6|26548||sw|14q|o
+Villa Breeksee|h|||Damenpfad 20|26548||tj|12u|o
+Villa Ney|h|||Gartenstraße 59|26548||th|14r|o
+Villa Westend|mh||||||tx|12r|o
+Bäckerei Jacobs|ap||5|Luisenstraße 34|26548||t9|139|mo
+Townhouse Norderney|ch||4|Schulzenstraße 43|26548||un|15c|mo
+Admiral's Kap|ap||||||tp|139|mo
+Andersen|ch||||||tl|18i|mo
+Apartmenthaus Die Kogge|ap||||||to|12z|mo
+Apartmenthaus Seestern|ap|||Lippestraße 6|26548||vy|1c8|mo
+Appartementhaus Folkerts|ap|||Lippestraße 7a|26548||w1|1c4|mo
+Appartementhaus Meeresburg|ap|||Viktoriastraße 14|26548||tc|12q|mo
+Bei Emmi|ch|||Mainstraße 26|26548||vu|1ao|mo
+Bornheim|ch||||||t3|137|mo
+Die Barke|ap||||||to|12w|mo
+Ferienhaus Annika|ch|||Lippestraße 17|26548||w5|1cc|mo
+Ferienhaus Beneke 13|ap||||||ui|15s|mo
+Ferienhaus Christel|ap||||||tq|13f|mo
+Ferienhaus Gereke|ap||||||v1|1b8|mo
+Ferienhaus Harmening|ap|||Bogenstraße 10A|26548||tz|14m|mo
+Ferienhaus Papenfuß|ap|||Langestraße 8|26548||to|144|mo
+Ferienhaus Tordalk Norderney|ch|||Knyphausenstraße 40|26548||ux|15b|mo
+Ferienhaus von der Osten|ap|||Nordhelmstraße 21|26548||ve|194|mo
+Ferienschmiede|ap|||Schmiedestraße 8|26548||u0|142|mo
+Ferienwohnung 8 im Haus Seeadler|ap|||Heinrichstraße 5|26548||u9|13f|mo
+Ferienwohnung up Süderdün 53|ap|||Up Süderdün 53|26548||sr|163|mo
+Ferienwohnungen Haus Janssen|ap|||Winterstraße 9-10|26548||u2|14p|mo
+Ferienwohnungen Haus Wilhelm-Augusta|ap|||Marienstraße 14,15|26548||t9|160|mo
+Ferienwohnungen Lieke Deeler|ap|||Kirchstraße 24|26548||tl|14a|mo
+Fischer|ch|||Deichstraße 2|26548||u2|1a2|mo
+Fritz Norderney|ch|||Schmiedestraße 2|26548||tw|140|mo
+Ginsterhaus|ch|||Mainstraße 30|26548||vy|1ao|mo
+Gästehaus Hilde|ap|||Benekestraße 50|26548||ui|15h|mo
+Haus Arndt-Mosell|ch|||Langestraße 13|26548||tp|149|mo
+Haus Biggi|ch||||||u2|15g|mo
+Haus Busch|ap||||||tb|135|mo
+Haus Cramer|ap||||||ts|162|mo
+Haus Deichblick|ap|||Am Fischerhafen 11|26548||u6|1bd|mo
+Haus Dornröschen|ap||||||u1|13j|mo
+Haus Eden Ferienwohnungen|ap|||Maybachstraße 33|26548||u7|15l|mo
+Haus Gerrelts|ap||||||u6|15i|mo
+Haus Hillrichs|ap|||Damenpfad 31|26548||tt|12r|mo
+Haus Hoppe|ch|||Im Gewerbegelände 2a|26548||uo|1bc|mo
+Haus Kaiser Franz Josef|ap||||||tc|13p|mo
+Haus Kassen Eils|ap|||Damenpfad 28|26548||tq|12s|mo
+Haus Kluin|ap|||Luisenstraße 31|26548||tg|137|mo
+Haus Meyer-Field|ap||||||vh|1a7|mo
+Haus Mindermann|ap||||||tp|13b|mo
+Haus Nordhelm|ap|||Nordhelmstraße 71|26548||vm|1av|mo
+Haus Reinoldus|ap|||Friedrichstraße 2|26548||tz|12z|mo
+Haus Seekaiser|ap|||Kaiserstraße 15|26548||ue|13j|mo
+Haus Strandleben|ap|||Elbestraße 20|26548||vo|1ac|mo
+Haus Vita Nova|ap|||Damenpfad 41|26548||tq|12o|mo
+Haus Wellhausen|ch|||Roonstraße 2|26548||uf|144|mo
+Haus Westwind|ap||||||tq|131|mo
+Haus an der Mühle|ch||||||tq|189|mo
+Hausmanns FeWo|ap|||Luisenstraße 10|26548||te|134|mo
+Huus Nördernee|ap|||Ellernstraße 10|26548||ty|165|mo
+Inselhus|ap|||Damenpfad 29|26548||tr|12r|mo
+Kapitänshaus Stranddüne|ch|||Knyphausenstraße 30|26548||uu|155|mo
+Kleines Friesenhaus|ch|||Tollestraße 8|26548||tv|138|mo
+Kleines Haus|ch|||Kirchstraße 3|26548||ti|130|mo
+Louise am Meer|ap|||Luisenstraße 6|26548||t8|138|mo
+NeyMeer|ap|||Luisenstraße 6|26548||t8|138|mo
+Passpartout|ap||||||t9|13t|mo
+Regina Maris|ap||||||t5|13a|mo
+Residenz Windjammer|ch|||Kirchstraße 1|26548||th|12x|mo
+Sanddornhaus|ap||||||tf|134|mo
+Seemuschel|ap|||Schulzenstraße 13|26548||ub|15d|mo
+Seestern / Leuchtturm|ap||||||tq|15u|mo
+Seeteufel|ch||||||u2|1a5|mo
+Seeteufel Apartments|ap|||Wedelstraße 1|26548||te|141|mo
+Sommerloft|ch||||||tq|18f|mo
+Strandloft Zwei|ap||||||tr|14g|mo
+Strandvilla Germania|ap||||||u6|132|mo
+Tide|ch||||||tz|19z|mo
+Unser Haus|ch|||Nordhelmstraße 41|26548||vi|19w|mo
+Vermietservice Trost|ap|||Bülowallee 2|26548||sy|157|mo
+Villa Felicitas|ap||||||td|12x|mo
+Villa Fresena|ap|||Friedrichstraße 6|26548||tz|13c|mo
+Villa Mare|ap||||||te|12w|mo
+Zunftstuben|ch||||||u1|15g|mo
+filia maris|ap||||||t6|139|mo
+ney.land apartments|ch|||Bäckerstraße 5|26548||ti|142|mo

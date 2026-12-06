@@ -1,0 +1,16 @@
+@de_nordenham|53.3|8.3|de|Nordenham
+Komforthotel Butjadinger Tor|h|4|40|Butjadinger Straße 73|26954||1f0|13a|o
+Riverhouse|ah||35|Strandallee 12|26954||1bl|1e3|o
+Gästehaus Butjadinger Tor|h||10|Butjadinger Straße 62|26954||1eq|134|o
+Ellwürder Hof|ah|||Stadländer Straße 2|||1dg|16b|o
+Hotel Aits|h|2||Bahnhofstraße 120|26954||1gz|1bb|o
+Hotel Café Lohmann|h||||||1f7|1fr|o
+Hotel Küste|h|||Hansingstraße|26954||1f3|1f2|o
+Hotel Weserschlösschen|h|||Fährstraße 90|26954||1pc|1vo|o
+Landhotel Butjadinger Tor|h|3||Butjadinger Straße 67-69|26954||1eu|13a|o
+Pension Breitner|mh|||Wiemsdorfer Dorfstraße 14|27612||14r|1pl|o
+Ringhotel Hotel am Markt|h|||Marktstraße 12|26954||1fp|1f4|o
+bahjat home|mh||||||1m0|1i7|o
+Ferienhaus Weserbrandung|ch|||Schlengenstraße 1|26954||1tl|1ro|mo
+Ferienhaus Weserbrise|ch|||Wichernstraße 12|26954||1tb|1qa|mo
+Ferienwohnungen & Wohnmobil-Stellplätze|ap|||Deichstraße 156|26954||1uw|1m2|mo

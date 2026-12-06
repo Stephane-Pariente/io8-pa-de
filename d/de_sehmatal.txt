@@ -1,0 +1,12 @@
+@de_sehmatal|50.3|12.8|de|Sehmatal
+Fam. Böttcher|mh||||||1a3|1g9|o
+Hotel und Gästehaus|h|||Vierenstraße 20|09465||1ae|1as|o
+Hutzenstub|mh||||||1ap|1fr|o
+Jugendherberge Neudorf|ah|||Vierenstraße 26|09465||194|19j|o
+Pension Lisl|mh||||||1qq|1ns|o
+Ferienapartment Zur Alten Beyermühle|ap|||Karlsbader Straße 88|09465||1lp|1di|mo
+Ferienhaus Bergblick|ch|||Bärensteiner Straße 41|||1qm|1ny|mo
+Ferienwohnung Apartment Olive Rabac|ap|||Hintere Dorfstraße 1c|09465||1o5|1gy|mo
+Ferienwohnung Lindner|ap|||Dorfstraße 94c|09465||1ms|1fo|mo
+Ferienwohnungen Ebert & Green|ap|||Am Bahnhof 6|09465||1dn|1cc|mo
+Mummelhaus|ch|||Am Bahnhof 9|09465||1dg|1d1|mo

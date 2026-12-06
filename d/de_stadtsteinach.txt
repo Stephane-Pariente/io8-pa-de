@@ -1,0 +1,6 @@
+@de_stadtsteinach|50.0|11.3|de|Stadtsteinach
+Bikerhotel Martinshof|h|||5a|95346||1gt|1ir|o
+Landhotel Lindenhof|h|||Alte Pressecker Straße 49|95346||1bj|1ld|o
+Ratskeller|mh|||Marktplatz 6|95346||18w|1kt|o
+Ziegler's Raststübla|mh||||||1qn|1b7|o
+Ferien Geier|ap|||1|95346||1ew|1zf|mo

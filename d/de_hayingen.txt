@@ -1,0 +1,13 @@
+@de_hayingen|48.1|9.3|de|Hayingen
+Biohotel ROSE|h|||Aichelauer Straße 6|72534||1p4|10r|o
+Gasthof Hirsch|mh|||Wannenweg 2|72534||1hs|1hf|o
+Gasthof und Gästehaus Adler|mh||||||1cs|1dp|o
+Gästehaus Adler|mh||||||1h4|1jo|o
+Gästehaus Hirsch|mh||||||1hk|1hl|o
+Gästehaus Kloker am Ringwall|mh||||||1hg|1he|o
+Naturhotel Die Maise|h|||Maisenburg|72534||1fj|1ir|o
+Waldschulheim Indelhausen|ah|||Eichbühl 1|72534||1hu|1ia|o
+Ferienpark Lauterdörfle|ch||||||1dn|1gg|mo
+Schweglers Ferienhof|ap|||Mühlstraße 22|72534||1hm|1it|mo
+Selbstversorgerhaus "Ölmühle"|ch|||3|72534||1fq|1k2|mo
+Selbstversorgerhaus Rössle|ch||||||1cp|1dq|mo

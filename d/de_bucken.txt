@@ -1,0 +1,4 @@
+@de_bucken|52.6|8.9|de|Bücken
+Thöles Hotel Bücken|h|3|40|Hoyaer Straße 33|27333||1fh|1ss|o
+Pension Freiraum|mh|||Ostertorstraße 8|27333||1dy|1sp|o
+Bünkemühler Kuhliebe|ch||||||1bi|1ga|mo

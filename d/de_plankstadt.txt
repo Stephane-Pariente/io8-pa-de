@@ -1,0 +1,5 @@
+@de_plankstadt|49.2|8.4|de|Plankstadt
+Neumann’s|mh||17|Heinrich-Lanz-Straße 8|68723||1kj|1dv|o
+Am Ochsenhorn|mh|||Am Ochsenhorn 6|68723||1kc|1ct|o
+Gästehaus Rhein Neckar|mh|||Am Ochsenhorn 14|68723||1kl|1cg|o
+Plänkschder Stubb|mh|||Moltkestraße 28|68723||1hw|1hv|o

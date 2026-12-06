@@ -1,0 +1,23 @@
+@de_dormagen|50.9|6.6|de|Dormagen
+Hotel Schloss Friedestrom|h|4|44|Parkstraße 2|41541||1pz|1xm|o
+Kölner Hof|h|3|36|Kölner Straße 14|41539||1gm|1w5|o
+Vater Rhein|h||14|Oberstraße 4|41541||1uz|1o3|o
+Boxenstop|h||||||1n3|1co|o
+CityHotel Dormagen|h||||||1ik|1u4|o
+Ferien im Kutscherhaus|mh||||||1uo|1pm|o
+Flora|h||||||1ii|1su|o
+Gasthof Robens|h||||||1n9|1a3|o
+Hotel Garni St. Peter|mh|||Düsseldorfer Straße 131a|41541||1tj|1jt|o
+Hotel Gaststätte Destille|h|||Weilerstraße 10-12|41540||1j9|1mm|o
+Knechtstedener Hof|h|||Knechtstedener Straße 13|41540||1j9|1n1|o
+M&K Zimmer|h|||Robert-Bosch-Straße 2|41541||1tc|1j5|o
+Pension Augenblick Knechtsteden|h|||Knechtsteden 9|41540||1dc|160|o
+Ragusa|h|||Marktplatz 7|41539||1i1|1tv|o
+Rheinischer Hof|h|||Düsseldorfer Straße 131|41541||1tj|1jy|o
+Schloss Destille|h|||Mauerstraße 26a|41541||1po|1xb|o
+Schlossdestille|h||||||1pl|1xd|o
+Top Hotel Garni|h|||Weingartenstraße 5|41539||1ij|1tu|o
+Zum Anker|mh|||Schulstraße 82|41541||1u5|1p5|o
+Zum Anker|h|||Hindenburgstraße 5|41542||1na|1au|o
+em Höttche|h|||Kölner Straße 14|41539||1im|1u9|o
+Haus Rhein-Panorama|ap|||Unterstraße 41|41541||1v3|1n0|mo

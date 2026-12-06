@@ -1,0 +1,5 @@
+@de_kirschroth|49.6|7.4|de|Kirschroth
+Weingut Barth|mh||4|Meddersheimer Straße 14|||18x|1cb|o
+Pension Dann|mh|||Auf der Höh 11|55566||18m|1dc|o
+Schlarb|mh||||||18q|1bz|o
+Haus Weinbergsblick|ap|||Weinbergsblick 2|55566||18c|1d0|mo

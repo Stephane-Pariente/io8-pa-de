@@ -1,0 +1,25 @@
+@de_wegberg|51.0|6.0|de|Wegberg
+Hotel Burg Wegberg|h|4|32||||13l|24b|o
+Hotel Garni, Haus Hildegard|mh||12||||1sc|18p|o
+Hotel Haus Schüppen|h||12|Zum Thomeshof 1|41844||1bx|254|o
+Bauernhofpension Marga Hülsen|mh||||||zs|2jw|o
+DPSG Jugendbildungsstätte Haus St. Georg|ah|||Mühltalweg 7,9,11|41844||113|23k|o
+Haus Jacobs-Geneschen|mh|||Heiderstraße 103|41844||15e|1m5|o
+Heuhotel und Erlebnisbauernhof Böscherhof|ah|||In Venheyde 4|41844||1d1|21z|o
+Hotel Esser|h|3||Von-Agris-Straße 43|41844||104|2k0|o
+Hotel Esser - Seminaräume|h||||||101|2jy|o
+Hotel Heidehaus|h||||||1ca|27a|o
+Hotel-Restaurant Molzmühle|h|||In Bollenberg 41|41844||190|24d|o
+Hotel-Restaurant Rath|h||||||1nf|23m|o
+Landhotel Linden "am Venekotensee"|mh||||||1t1|12x|o
+Lenhsen|h||||||1mg|19l|o
+LiRo Hotel Haus Andrea|mh||||||1nb|1o7|o
+Pension Timmermanns|mh||||||1c1|24t|o
+Pension Zum Thomeshof|mh|||Zum Thomeshof 27|41844||1b0|249|o
+Zum alten Schlagbaum|h|||Am Alten Schlagbaum 33 - 35|41844||zy|2ha|o
+AlpacaView Lodge|ch||||||1ro|1m4|mo
+Ferienwohnung Finkam|ap|||Obere Bergstraße 5|41844||11y|239|mo
+Ferienwohnung Kohlen|ap|||Jagdfeld 34|41844||11k|1wv|mo
+Ferienwohnung Rixen "Am Wald"|ap|||Waldweg 15|41844||163|1eh|mo
+Klinkumer Stübchen|ap|||Alte Landstraße 5|41844||122|20b|mo
+Pension Quellenhof|ap||||||16b|1zw|mo

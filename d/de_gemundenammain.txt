@@ -1,0 +1,11 @@
+@de_gemundenammain|49.9|9.5|de|Gemünden am Main
+4 Elemente|h|||Mühltorstraße 15|97737||17t|1gy|o
+Fränkischer Gasthof Hotel "Zum Koppen"|h|||Obertorstraße 22|97737||176|1h0|o
+Gasthof "Zur Linde"|h|||Hafenstraße 1|97737||17z|1fy|o
+Hotel Imhof|h|3||Frankenstraße 1|97737||18o|1b3|o
+Hotel Schäffer|h||||||162|1jb|o
+Landgasthof Klingenmühle|h|||Massenbuch 32|97737||14d|1it|o
+Pension Goldener Anker|h|||Fabrikgasse 1|97737||18v|161|o
+Appartement touristique (nom non renseigné)|ap|||Sudetenstraße 30|97737||193|1k5|mo
+Ferienwohnung Amrhein|ap|||Langenprozeltener Straße 38|97737||18z|18b|mo
+Romantisches Main Erlebnis|ap||||||17b|1gs|mo

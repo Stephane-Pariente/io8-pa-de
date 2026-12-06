@@ -1,0 +1,9 @@
+@de_wiesenburgmark|51.9|12.2|de|Wiesenburg/Mark
+Familienhotel Brandtsheide|h|||Bahnhofsallee 8 c|14827||1gk|1w6|o
+Pension Stein|mh||||||1pk|1r1|o
+Zum Waldblick|mh|||Siedlung 49|14827||1b7|22z|o
+Zur Sauna|mh||||||1ae|1f7|o
+Chabua|ch|||Neue Dorfstraße 7|14827||1ad|20c|mo
+Chalet (nom non renseigné)|ch||||||1bd|232|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1d6|2is|mo
+Sensthof|ap||||||1mn|1b4|mo

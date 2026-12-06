@@ -1,0 +1,10 @@
+@de_olfen|51.5|7.2|de|Olfen
+Mutter Althoff|h|3|11|Hauptstraße 42|59399||1cy|1lp|o
+Gasthaus Steverstrand|h|||Lüdinghauser Straße 31|59399||1lz|1h7|o
+OlfenLodge|h|||Kanalstraße 9|59399||1l4|1f7|o
+Ferienhof Brömmelkamp|ap||||||1e3|1id|mo
+Ferienwohnung Ternscher See|ap||||||1n8|1r9|mo
+Seeblick I|ch||||||1n4|1rg|mo
+Seeblick II|ch||||||1n4|1re|mo
+Seeblick III|ch||||||1n6|1re|mo
+Seeblick IV+V|ch||||||1n3|1rd|mo

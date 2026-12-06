@@ -1,0 +1,36 @@
+@de_werderhavel|52.2|12.7|de|Werder (Havel)
+Hotel am Markt|h|3|7|Baderstraße 19|14542||1du|1vc|o
+Colonial Café Pension|mh||6|Brandenburger Straße 1|14542||1d1|1su|o
+Apfelhotel|h|||Glindower Chausseestraße 92|14542||1bk|1ip|o
+Country Inn Hotel|h||||||1pg|1hl|o
+Gästehäuser Insel Töplitz|mh|||Havelblick 6|14542||1ql|1m1|o
+Hotel zur Insel|h|3||Am Markt 6|14542||1ds|1vc|o
+KJBF-Zentrum Toeplitz gGmbH|ah||||||1ov|1qc|o
+Kinder- und Jugenderholungszentrum KiEZ Inselparadies|ah|||Grelle 12-15|14542||14r|1u5|o
+Lendelhaus & Historische Saftfabrik|h||||||1dq|1uk|o
+Mohrs Herzl Chalet|h||||||1sj|1n7|o
+Pension Am Alten Weinberg|mh|||Am Alten Weinberg 2|14542||1v0|1j8|o
+Porta Helena|h||||||19a|1nl|o
+Prinz Heinrich|h|3||Fischerstraße 48 B|14542||1dx|1w1|o
+Relais Bon Homme|h|||Fuchsberg 1a|14542||1my|1gv|o
+Sunday Resort Schwielowsee|h|||Am Schwielowsee 117|14542||16u|206|o
+Zum Rittmeister|h|||Seestraße 9|14542||1lz|1ah|o
+hotel am markt & fritz am markt|h|||Baderstraße|14542||1du|1vb|o
+Ferienhaus Kühn|ch||2||||1c6|1m4|mo
+Appartement touristique (nom non renseigné)|ap|||Zum Inselparadies 16|14542||14k|1u3|mo
+Das Gelbe Haus|ch|||Bergstraße 6|14542||1dh|1vm|mo
+Ferien-Appartement Carpe diem|ap|||Fischerstraße 48a|14542||1dx|1vy|mo
+Ferienhaus am Mühlenberg|ch|||Am Mühlenberg 6|14542||1da|1vc|mo
+Ferienwohnung Werder|ap|||Am Mühlenberg 21|14542||1cu|1vp|mo
+Ferienwohnungen Hagemeister|ap|||Baderstraße 3|14542||1du|1vh|mo
+Ferienwohnungen Haus am Havelbogen|ap|||Am Havelbogen 7|14542||1f0|1t0|mo
+Ferienwohnungen Inselhaus|ap|||Fischerstraße 29|14542||1db|1w2|mo
+Ferienwohnungen am Inselufer|ap|||Am Mühlenberg 18a|14542||1cz|1vb|mo
+Ferienwohung Villa Juarez|ap|||Fercher Straße 186|14542||16t|1x9|mo
+Ferienzimmer Kühn|ap||||||1c5|1m1|mo
+Fischerhaus|ap|||Am Mühlenberg 19|14542||1cz|1vf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1qm|1m4|mo
+Pfahlhaus|ch||||||16k|206|mo
+Riva Werder Maritim|ap|||Zum Großen Zernsee 4B|14542||1j8|1ol|mo
+Uferhaus|ap|||Mühlenstraße 6|14542||1dg|1v2|mo
+Winzerhof Werder|ap||||||1cj|1td|mo

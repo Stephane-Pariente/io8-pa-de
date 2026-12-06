@@ -1,0 +1,16 @@
+@de_badfeilnbach|47.6|11.8|de|Bad Feilnbach
+Kistlerwirt|h||20|Münchner Straße 21|83075||1cx|1mo|o
+Bayerisch Meran|h||||||1c6|1n3|o
+Gästehaus Funk|mh|||Nordweg 21|83075||1d8|1l3|o
+Gästehaus Kirner|h|||Waldweg 21|83075||1fa|1kv|o
+Haus Jenbachtal|mh||||||1bv|1mq|o
+Hotel zum Maximilian|h|||2|83075||1lq|1ow|o
+Kogl-Hof|mh||||||1ck|1gg|o
+Kriechbaumerhof|mh|||Münchner Straße 5|83075||1cc|1n0|o
+Pension Eisele|mh||||||1f2|1kz|o
+Pfeiffenthaler|mh|||Kufsteiner Straße 10|83075||1cg|1kz|o
+Ferienwohnungen Wendelstein|ap|||Breitensteinstraße 21a|83075||1c1|1kx|mo
+Gästehaus Embacher|ap||||||1bt|1ku|mo
+Haus Singer|ap|||Kohlbachstraße 5|83075||1jm|1fa|mo
+Tiroler Hof|ap|||Aiblinger Straße 95|83075||19o|1ua|mo
+Wachingerhof|ap|||Hocheckstraße 25|83075||1cc|1jx|mo

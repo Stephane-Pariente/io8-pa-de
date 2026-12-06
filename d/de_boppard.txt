@@ -1,0 +1,36 @@
+@de_boppard|50.0|7.4|de|Boppard
+Hotel Restaurant Ebertor|h||101|Heerstraße 172|56154||1sk|1fi|o
+Jakobsberg Nature Resort|h||97|Im Tal der Loreley|56154||1zb|1hg|o
+Hotel Bellevue|h||92|Rheinallee 41|56154||1sn|1gt|o
+besttime Hotel Boppard|h||84|Mainzer Straße 4|56154||1rf|1lp|o
+Rheinlust|h||82||||1so|1hx|o
+Baum's Rheinhotel|mh||40|Binger Straße 17|56154||1kx|1t5|o
+Baudobriga|h|3|35|Rheinallee 43|56154||1sn|1go|o
+Rheinhotel Lilie|h||27|Rheinallee 33|56154||1sn|1hg|o
+Bergschlößchen|h||24|Mühltal 45|56154||1tn|1bs|o
+Hunsrücker Hof|h||20|Steinstraße 26-28|56154||1s3|1hy|o
+Hotel garni Günther|h|3|19|Rheinallee 40|56154||1sn|1gy|o
+Bei Schinderhannes und Julchen|mh|3|15|Seminarstraße 9|56154||1sl|1hx|o
+Hotel Wein- & Gambashaus Ohm Patt|h||15|Steinstraße 30|56154||1s3|1i0|o
+Landgasthof Eiserner Ritter|h||13|Zur Peterskirche 10|56154||1hl|1sh|o
+Hotel Tannenheim|h||12|Bahnhof Buchholz 3|56154||1mu|16q|o
+Haus Adams - Pension|mh||9|Peter-Josef-Kreuzberg-Straße 15|56154||1rq|1f2|o
+Hotel Perle am Rhein|h||9|Rheinbabenallee 15|56154||1ls|1sn|o
+Gästehaus Neier|mh|3|4|Römerstraße 18|56154||1kv|1rx|o
+Pension Eisenhofer-Decker|mh|3|4|Steinstraße 17|56154||1s7|1hw|o
+Pension Pauly|mh|3|3|Humperdinckstraße 11|56154||1rx|1fq|o
+AWO Jugendgästehaus|mh|||Untere Marktstraße 3|56154||1sk|1hj|o
+Bad Salzig Park Hotel|h|4||Römerstraße 38|56154||1ko|1rc|o
+Gasthaus "Zum Rebstock"|mh|3||Rheinstraße 87|56154||1d2|1w8|o
+Haus Wilhelmsruh|mh||||56154||1q7|1bz|o
+Hotel Taccone|h|||Brodenbacher Straße 22|56154||1lp|108|o
+Hotel Zur Krone|h|||Rheinallee 36|56154||1sn|1h5|o
+Hotel und Restaurant Adriatic|h|||Hunsrückhöhenstraße 2|56154||1ne|15a|o
+Rheinvilla|h|||Rheinallee 51|56154||1sq|1ff|o
+Sonnenhof|h|||Kirchgasse 8|56154||1s8|1h2|o
+Spiegel Garten|h|||Rheinallee 34|56154||1sn|1hd|o
+Zur Fähre|h|||Rheinallee 31|56154||1so|1hl|o
+Zur Reblaus|h|||Untere Rheingasse 3-5|56154||1sk|1i2|o
+Ferienwohnungen Arnold|ap|||Bopparder Straße 30|56154||1lj|1s7|mo
+Fleck|ch|||Rheingoldstraße 8|56154||1f7|1kb|mo
+Haus Salzbornhöhe|ap|||Salzbornhöhe 2|56154||1ja|1rt|mo

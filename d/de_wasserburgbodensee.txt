@@ -1,0 +1,19 @@
+@de_wasserburgbodensee|47.4|9.5|de|Wasserburg (Bodensee)
+Caraleon|h|||Halbinselstraße 70|88142||1av|10i|o
+Fischerklause am See|h||||||1af|125|o
+Gästehaus Bezler|mh||||||1cu|yo|o
+Gästehaus Jennifer|mh||||||1b8|140|o
+Gästehaus Seemann|mh|||Uferstraße|88142||1al|11d|o
+Haus Eschbach|mh|||Bachweg 1a|88142||1b8|139|o
+Hotel Restaurant Lipprandt|h||||||1as|10h|o
+Hotel Seestern|h|||Halbinselstraße 60|88142||1at|10r|o
+Hotel Spezialitäten Restaurant Gierer|h||||||1cp|zm|o
+Obst- u. Ferienhof Hartmann|mh||||||1fd|ys|o
+Restaurant Da Salvatore|h||||||1ad|104|o
+SchlossHotel Wasserburg|h|||Halbinselstraße 78|88142||1ah|100|o
+Walserhof|h||||||1bf|11p|o
+Wasserburg-Hotel Sonnenhof|h||||||1ae|104|o
+Baumann´s Ferienhof am See|ap||||||18x|14u|mo
+Chalet (nom non renseigné)|ch|||13b|88142||1f4|yq|mo
+Ferienwohnung MEH18|ap|||Mittlere Ebenhalde 18b|88142||1c8|zc|mo
+Haus Wörle|ap||||||1bp|xf|mo

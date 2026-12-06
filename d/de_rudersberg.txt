@@ -1,0 +1,11 @@
+@de_rudersberg|48.7|9.4|de|Rudersberg
+Burg Waldenstein|h|||Waldenstein 8|73635||1gy|179|o
+Hotel "Zur Sonne"|h|4||Heilbronner Straße|73635||1d7|107|o
+Berghof Obersteinenberg|ap||||||1bn|19n|mo
+Ferienwohnung Baluch-Mestlik|ap|||Welzheimer Straße 56|73635||1gj|11v|mo
+Ferienwohnung Frank|ap|||Hofstattstraße 10|73635||18d|12c|mo
+Ferienwohnung Huttenlocher|ap|||Talblick 16|73635||1a0|s4|mo
+Ferienwohnung Pregizer|ap|||Eibenweg 12|73635||1iv|1bw|mo
+Ferienwohnung Wahl|ap|||Ringweg 15|73635||18x|13i|mo
+Ferienwohnung Wandrey|ap|||Lenzweg 6/1|73635||18e|15a|mo
+Ferienwohnung Wieslauftal|ap|||Fasanenweg 9|73635||186|105|mo

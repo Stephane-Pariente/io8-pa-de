@@ -1,0 +1,12 @@
+@de_bleckede|53.1|10.6|de|Bleckede
+Altes Kurhaus Elbblick|ah|||Hauptstraße 38|21354||19d|1lt|o
+Elbhof Harnisch|mh|||Wendischthuner Straße 15|21354||1f1|16i|o
+Elbhotel Bleckede|h|||Elbstraße 5|21354||1hw|11i|o
+Gästehaus Christa|mh||||||1f1|130|o
+Haus Lichtblick|mh||||||1g3|1ke|o
+Pension Soetbeer|mh|||Lauenburger Straße 3|21354||1hs|z9|o
+Radlerherberge "Alte Schule"|mh|||Neu Bleckeder Straße 6|19273||1kq|1eh|o
+Ökohaus Bleckede|mh|||Fritz-von-dem-Berge-Straße 25|21354||1ge|129|o
+Ferienwohnung Kastens|ap||5|Fritz-Reuter-Straße 6|21354||1ex|xk|mo
+Altes Deichvogthaus|ch||||||1jm|14c|mo
+Dat Göpelhus|ch||||||1bs|1s0|mo

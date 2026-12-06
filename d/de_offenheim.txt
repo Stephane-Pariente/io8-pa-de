@@ -1,0 +1,6 @@
+@de_offenheim|49.6|7.9|de|Offenheim
+Gästehaus Marx|mh||||||11s|199|o
+Pension Weingut Hirschhof|mh|||Alzeyer Straße 1|55234||z8|11h|o
+Apartment Weber|ap|||Alzeyer Straße 6|55234||zc|11g|mo
+Haus Sauer|ap|||Obergasse 3|55234||z7|118|mo
+Oma Else|ap||||||z5|10a|mo

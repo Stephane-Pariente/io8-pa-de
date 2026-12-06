@@ -1,0 +1,6 @@
+@de_wornitz|49.1|10.1|de|Wörnitz
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Auszeit Hotel|h||10|Hammerstatt 6|91637||188|13t|o
+Roatel Wörnitz (A7)|mo||8|Bastenauer Straße 8|91637||182|122|o
+Auszeithotel - Wörnitz|h|||Hammerstatt 6|91637|||||1
+Bed & Breakfast Apfelstern|x|||Georg-Ehnes-Platz 1|91637||173|142|m|1

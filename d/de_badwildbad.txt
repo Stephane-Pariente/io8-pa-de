@@ -1,0 +1,43 @@
+@de_badwildbad|48.5|8.4|de|Bad Wildbad
+Alte Linde|h|3||Wilhelmstraße 74|75323||1yf|15z|o
+Atina|h|||Bätznerstraße 28|75323||1xz|152|o
+Auerhahn|h|||Heermannsweg 4|75323||1xl|12j|o
+Barbara|mh|||Uhlandstraße 56|75323||1y4|16d|o
+Bellevue|mh|||Bätznerstraße 44|75323||1xu|152|o
+Bergfrieden|h|3||Bätznerstraße 78|75323||1xa|153|o
+Brigitte|mh|||Bismarckstraße 19|75323||1xz|15t|o
+Christa-Maria|h|||Eichenstraße 4|75323||27i|1ck|o
+Christiane|mh|||Hochwiesenstraße 47|75323||1v8|13l|o
+Eintracht|h|||Straubenbergstraße 11|75323||1xf|15d|o
+Goldenes Lamm|h|||Wilhelmstraße 1|75323||1xm|15m|o
+Gästehaus Hirzel|mh||||||1xg|12i|o
+Hirsch|h|||Christophstraße 26|75323||1io|s2|o
+Hochwiesenhof|mh|||Hochwiesenhof 4|75323||1u1|12h|o
+Kleinenzhof|h|||Kleinenzhof 1|75323||1ti|1cf|o
+Kühnle|mh|||Rathausgasse 18-22|75323||1xu|15r|o
+Landgasthof "Grüner Baum"|mh|||Freudenstädter Straße 42|75323||19i|y9|o
+Landhaus Gruden|mh|||Peter-Liebig-Weg 41|75323||1x0|11j|o
+Linder|mh|||Hauswiesenstraße 11|75323||1xu|158|o
+Mokni’s Palais Hotel & SPA (Badhotel)|h|4||Kurplatz 4-6|75323||1xh|15y|o
+Mokni’s Palais Hotel & SPA (Rossini)|h|4||Kurplatz 4-6|75323||1xh|15o|o
+Pension Silberburg|mh|||Straubenbergstraße 38|75323||1xc|158|o
+Pension Thilo|mh|||Straubenbergstraße 31|75323||1xd|15b|o
+Rothfuß|h|4||Olgastraße 47|75323||1wa|15o|o
+Schmid|mh|||Bätznerstraße 13|75323||1y8|15c|o
+Schmid|mh|||Peter-Liebig-Weg 20|75323||1xf|127|o
+Schwarzwald Panorama|h|||Uhlandstraße 40|75323||1xw|166|o
+Sommerberg|h|||Heermannsweg 5-7|75323||1xd|12o|o
+Sonne|h|3||Wilhelmstraße 29|75323||1xz|15h|o
+Sonnenbring|h|||Olgastraße 65|75323||1w1|158|o
+Sonnenhof|h|||Bismarckstraße 23|75323||1y2|15s|o
+Traube|h|||König-Karl-Straße 31|75323||1xr|15f|o
+Waldblick|mh|||Peter-Liebig-Weg 27|75323||1x7|121|o
+Waldesruh|mh||||||13k|zc|o
+Weingärtner|h|||Olgastraße 15-17|75323||1wv|160|o
+Wiesengrund|mh|||Bätznerstraße 49|75323||1xp|157|o
+Bergsonne|ch|||Schillerstraße 15|75323||1z9|14g|mo
+Ferienwohnungen Wildbadferien|ap|||Wilhelmstraße 5|75323||1xo|15m|mo
+Hechinger Hof|ch|||Bätznerstraße 132|75323||1we|142|mo
+Saline|ap||||||1x7|154|mo
+Tannblick|ch|||Goethestraße 8|75323||1yb|16h|mo
+Waldesruh|ch|||Panoramastraße 15|75323||1x8|14p|mo

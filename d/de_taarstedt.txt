@@ -1,0 +1,4 @@
+@de_taarstedt|54.4|9.5|de|Taarstedt
+Familienferienhof Taarstedt|mh|||Dörpstraat 1|24893||1a6|1f6|o
+Ferienhof Bahr|mh|||Alte Landstraße 6|||13l|1ld|o
+Schaalby Hof|ap|||Raiffeisenstraße 3|||142|11a|mo

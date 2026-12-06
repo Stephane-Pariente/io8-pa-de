@@ -1,0 +1,10 @@
+@de_drochtersen|53.5|9.2|de|Drochtersen
+Elbstrand Resort - Hotel|h|||Elbstraße 1|21706||1ye|1fv|o
+Hof Sand|mh|||Asselersand 5|21706||1jr|1xv|o
+Hotel am Rathaus|h|||Sietwender Straße 22|21706||1mp|1eq|o
+Kehdinger Landhotel|h|||Ritschermoor 14|21706||19x|1h5|o
+Arthuus|ap||5|Buschhörne 5|21706||1on|10y|mo
+Elbstrand Resort - Ferienwohnungen|ap|||Elbstraße 1A;1B|21706||1y7|1fx|mo
+Ferienhaus Elbtied|ch|||Krautsander Hafenstraße 5|21706||1yx|1er|mo
+Haus Lee|ap|||Elbstraße 1|21706||1y7|1g0|mo
+Haus Luv|ap|||Elbstraße 1|21706||1y7|1ft|mo

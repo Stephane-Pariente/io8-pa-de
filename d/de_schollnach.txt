@@ -1,0 +1,12 @@
+@de_schollnach|48.6|13.0|de|Schöllnach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienhaus Köster|mh||||||1ms|1sh|o
+Gästehaus Jodlbauer|mh|||Ölberg 24|94508||1lq|1oe|o
+Landgut Stetter|mh|||15|94508||1fy|1oq|o
+Pension Jodlbauer|pe|||Ölberg 24|94508|||||1
+Pension Michael Wimmer|h||||||1lu|1oc|o
+Reiterhof Habereder|mh||||||1fv|1oo|o
+Am Eselhof Ferienwohnung|ap|||Unterer Daxstein 24|94508||||m|1
+Ferienhof Stetter|ap|||Ilgering 7|94508||1gg|1kq|m|1
+Ferienwohnung Waldzauber|ap|||Herrnholz 29|94508||16u|1hg|mo
+Unterm Brotjackl|ap|||Ölberg 5b|94508||||m|1

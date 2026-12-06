@@ -1,0 +1,6 @@
+@de_ohlstadt|47.5|11.1|de|Ohlstadt
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+La Locanda Pension Garni|mh||||||118|10e|o
+Tagungshotel Alpenblick|h|3||Heimgartenstraße 8|82441|||||1
+Ferienwohnungen Alfons Rieger|ap|||Ledergasse 5|82441||10r|11b|mo
+Haus am Pool|ap||||||11x|118|mo

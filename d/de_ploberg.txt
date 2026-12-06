@@ -1,0 +1,6 @@
+@de_ploberg|0|0|de|Plößberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienwohnung Bauer|ap|||Dorfstraße 52|95703||||m|1
+Ferienwohnungen Peterbartl-Hof|ap|||Schönthan 7|95703||||m|1
+Hansmirtlhof|ap|||Liebenstein 19|95703||||m|1
+Schwarz-Hof|ap|||Honnersreuth 1|95703||||m|1

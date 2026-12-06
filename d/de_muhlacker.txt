@@ -1,0 +1,4 @@
+@de_muhlacker|48.8|8.7|de|Mühlacker
+Hotel/Restaurant Scharfes Eck|h||20|Konrad-Adenauer-Platz 2|75417||14p|12y|o
+Post|h|||Poststraße 7|75417||166|14j|o
+Zum Nachtwächter|h|||Knittlinger Straße 21|75417||1dc|18g|o

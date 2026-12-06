@@ -1,0 +1,54 @@
+@de_hohwacht|54.2|10.5|de|Hohwacht
+Das Ostseehotel|h|||Seestraße 9|24321||y0|191|o
+Ferienunterkunft Cottage Hohwaii|mh|||Ostpreußenstraße 3|24321||y7|19d|o
+Genueser Landhaus|h|||Hinter dem Deich 11|24321||z9|16w|o
+Groegers|h|||Nixenweg 1|24321||xe|1bk|o
+Haus Irene|h|||Ostpreußenstraße 1|24321||y3|19f|o
+Haus am Meer|h|||Dünenweg 1|24321||yp|19j|o
+Hohe Wacht|h|||Ostseering 5|24321||y4|19v|o
+Hohwachter Hof|h|||Strandstraße|||ww|1d9|o
+Hotel Garni freeSteil|h|3||Bickbeerenbrook 9|24321||xw|1ak|o
+Hüttfatt|mh|||Am Brackstock 3|24321||wl|1d3|o
+Malerhaus|mh|||Strandweg 4|24321||xn|1ar|o
+Malerhaus Kuhse|mh|||Strandweg 6|24321||xp|1as|o
+Pension Brötzmann|mh|||Strandweg 2|24321||xk|1aq|o
+Pension Neptun|mh||||||x8|1bv|o
+Seelust|h|||Strandstraße|||wx|1de|o
+Seeschlösschen|h|||Dünenweg 4|24321||yj|1a6|o
+Walbrecht|h|||Bickbeerenbrook 6|24321||xu|1af|o
+Waterkant|mh|||Strandstraße 16a|24321||x1|1dr|o
+Windrose|mh|||Möwenweg 14|24321||y1|1aw|o
+An der Ostsee|ap|||Möwenweg 10|24321||y2|1aq|mo
+Appartement touristique (nom non renseigné)|ap|||An den Tannen 2|24321||x6|184|mo
+Appartement touristique (nom non renseigné)|ap|||Strandstraße 1-6|||wz|1de|mo
+Chalet (nom non renseigné)|ch||||||x3|1ch|mo
+Chalet (nom non renseigné)|ch||||||t7|1jb|mo
+Das blaue Haus|ap|||Nixenweg 8|24321||xm|1bj|mo
+De ole School|ap|||Am Buchholz 1|24321||xc|17k|mo
+Deichhaus|ch|||Hinter dem Deich 13|24321||zh|16g|mo
+Ferienhaus "Kienappel"|ap|||Kiefernweg 1|||yw|16q|mo
+Ferienhaus Eggers|ch|4||Rögenkamp 19|24321||wr|17w|mo
+Ferienhaus Tilling|ch|||Finkenweg|24321||yi|17r|mo
+Ferienhaus freeSteil|ch|||Bickbeerenbrook 9|24321||xt|1ak|mo
+Ferienwohnung Familie Anker|ap|||Kiefernweg 2a|||yo|17z|mo
+Ferienwohnung Flunder/Seezunge|ap|||Am Brackstock 1a|24321||wo|1cy|mo
+Ferienwohnung Seesucht-Hohwacht|ap|||Kiefernweg 2a|||yp|181|mo
+Ferienwohnung Strandmuschel|ap|||Kiefernweg 2a|||yp|17y|mo
+Haus Hartberg|ap|||Neptunweg 14|||xl|1bx|mo
+Haus Wederheit|ap|||Neptunweg 7|||xb|1c3|mo
+Hohwachter Ankerplatz|ap|||Strandstraße 2|24321||wt|1d5|mo
+Huus Blomen|ap|||Am Buchholz 25-28|||xb|17i|mo
+Huus Brekers|ap|||Am Buchholz 4-9|||xd|17l|mo
+Huus Meven|ap|||Am Buchholz 16-17|||xa|17o|mo
+Huus Stranden|ap|||Am Buchholz 1-3|||xf|17j|mo
+Huus Walden|ap|||Am Buchholz 19-22|||xd|17g|mo
+Kiek in de See|ap|||Strandstraße 16|24321||x0|1dt|mo
+Kruses Küstenhus|ap|||Strandstraße 4|24321||wu|1d7|mo
+Kruses Meerhus|ap|||Strandstraße|24321||wr|1d5|mo
+Luv und Lee|ap|||Strandstraße 15|24321||wx|1dw|mo
+Lütt Hütt|ap|||Am Buchholz 2a|||wt|1cx|mo
+Meerblick|ap||||||ww|1dn|mo
+Primavera|ap|||Im Wiesengrund 4|||x4|1cb|mo
+Strandhaus Hohwacht|ch|||Strandweg 10|24321||xt|1at|mo
+Sturm|ch|||Möwenweg 22|||xx|1be|mo
+Villa Friederike|ch|||Möwenweg 20|24321||xy|1bb|mo

@@ -1,0 +1,9 @@
+@de_hohensteinernstthal|50.6|12.5|de|Hohenstein-Ernstthal
+Bethlehemstift Gästehaus|mh||||||1kx|1bp|o
+Hotel "Bürgerhof"|h|||Straße der Einheit 27|09337||1lv|1zn|o
+Hotel Drei Schwanen|h|4||Altmarkt 19|09337||1k2|1ls|o
+Hotel Schweizerhaus|h|||Weinkellerstraße 38|09337||1jb|1m5|o
+Langes Haus|mh|||Hüttengrund 49|09337||1ks|1bs|o
+Pension Kühler Grund|mh||||||1kp|1da|o
+Haus Margitta|ap||||||1ki|1f9|mo
+am Fuchsgrund|ap||||||1ku|1r6|mo

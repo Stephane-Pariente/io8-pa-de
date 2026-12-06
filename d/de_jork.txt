@@ -1,0 +1,68 @@
+@de_jork|53.4|9.5|de|Jork
+Hotel Restaurant Elb Blick|h|3|12|Lühe 40|21635||1be|11c|o
+Hotel Villa Altes Land|h||3|Hinterdeich 170|21635||12a|16g|o
+Hotel Villa Altes Land - Jagdhaus|h||1|Hinterdeich 170|21635||12c|16p|o
+Fährhaus Kirschenland|h|||Wisch 9|21635||18d|179|o
+Gasthaus Königreich|mh|||Obstmarschenweg 1|21635||xi|1qp|o
+Gästehaus Freiluftschule Wittenbergen|ah|||Wittenbergener Weg 110|||1aq|1za|o
+Hotel Altes Land|h|3||Schützenhofstraße 16|21635||10f|1el|o
+Hotel Deichgraf|h|||Am Elbdeich 27|21635||13m|1ed|o
+Hotel Restaurant Alte Schmiede|h|||Osterjork 24|21635||10n|1f4|o
+Hotel Vom Land zum Meer|h|||Am Elbdeich 27b|21635||13o|1e5|o
+Höft|mh||||||xo|1sr|o
+Lindemann|mh|||Groß Hove 10|21635||xc|1sf|o
+Stubbe's Gasthaus|mh|||Lühe 46|21635||1ay|113|o
+Alter Obsthof am Elbdeich|ap|||Hinterbrack 12|21635||14g|1yz|mo
+Altes Land Ferien - Herta Kruse|ap|||Westerladekop 163|21635||y5|133|mo
+Apartment-Fewo Kurzynsky|ap|||Estebrügger Straße 66|21635||v1|1rr|mo
+Apfelhof Wegener|ap|||Westerladekop 43|21635||xh|18v|mo
+Appartement touristique (nom non renseigné)|ap|||Hinterbrack 6|21635||14h|20r|mo
+Böhler|ap|||Tannenweg 4|21635||103|1b9|mo
+Deichkrönchsen - Ferienwohnung Altes Land|ap|||Moorende 20|21635||vb|1rx|mo
+Die Kirschenesserin|ap|||Schwarzer Weg 44|21635||sc|1ro|mo
+Ebbe und Flut Ferienwohnungen|ap||||||1af|131|mo
+Estevilla|ap|||Estebrügger Straße 72|21635||uw|1rw|mo
+Ferien im Obsthof|ap|||Hinterbrack 8|21635||14e|201|mo
+Ferien in der Apfelscheune|ap|||Neuenschleuse 33|21635||174|18a|mo
+Ferienappartment am Lühedeich|ap|||Lühe 62|21635||19y|122|mo
+Ferienappartments Lüheblick|ap|||Lühe 57a|21635||1a7|12f|mo
+Ferienhaus Aussendeck|ap|||Lühe 61|21635||19z|125|mo
+Ferienhaus Lühe|ap|||Lühe 18a|21635||1am|13n|mo
+Ferienhaus Porter|ap|||Hinter der Mühle 6|21635||12p|1i3|mo
+Ferienhaus Tina|ap|||Kiefernstieg 8a|21635||10j|1bg|mo
+Ferienhof Altes Land|ap|||Westerjork 75|21635||11t|19z|mo
+Ferienhof Altes Land|ap|||Kleine Seite 3-4|21635||12t|1gs|mo
+Ferienhof-tomDiek|ap|||Königreicher Straße 14b|21635||xl|1rt|mo
+Ferienwohnung "Hus and de Est"|ap|||Schwarzer Weg 11|21635||t1|1s7|mo
+Ferienwohnung Auszeit|ap|||Groß Hove 9|21635||xn|1sh|mo
+Ferienwohnung Bewarder|ap|||Birkenstraße 13|21635||10c|1at|mo
+Ferienwohnung Fiegen|ap|||Lühe 60c|21635||19u|12a|mo
+Ferienwohnung Grünblick|ap|||Osterladekop 64a|21635||vy|1en|mo
+Ferienwohnung Günther Gerdt|ap|||Gehrden 42|21635||14t|17f|mo
+Ferienwohnung Immengarten|ap|||Groß Hove 82|21635||zb|1uw|mo
+Ferienwohnung Lüders|ap|||Brauerstegel 8|21635||x4|1r8|mo
+Ferienwohnung Lühebogen|ap|||Lühe 35|21635||1b3|11y|mo
+Ferienwohnung Regina Busch|ap|||Hinterbrack 5b|21635||149|21i|mo
+Ferienwohnung Schlüsselburg|ap|||Osterjork 147|21635||yy|1lt|mo
+Ferienwohnung Ulla|ap|||Schulstraße 6|21635||11d|1do|mo
+Ferienwohnung Vandre|ap|||Gartenstraße 3|21635||10k|1cs|mo
+Ferienwohnung Wunder - Altes Land|ap|||Schwarzer Weg 40|21635||si|1ru|mo
+Ferienwohnung am Elbwasser|ap|||Hinterbrack 17|21635||14g|1x6|mo
+Ferienwohnung am Estedeich|ap|||Groß Hove 36|21635||y1|1sx|mo
+Ferienwohnung im Obsthof|ap|||Neuenschleuse 6b|21635||14u|1b2|mo
+Ferienwohnung-nilson-jork|ap|||Heckenweg 7|21635||z5|1k0|mo
+Ferienwohnungen Werner|ap|||Westerminnerweg 15|21635||10d|1d2|mo
+Geheimtipp Jork|ap|||Wisch 6|21635||181|17e|mo
+Gästehaus Am alten Hafen|ap|||Yachthafenstraße 1|21635||15n|19u|mo
+Gästehaus Rieper|ap|||Osterjork 80|21635||zz|1hv|mo
+Gästehaus Ruegila|ap|||Osterminnerweg 37|21635||z6|1jn|mo
+Gästehaus Tordalk|ap|||Westerjork 103|21635||12b|17m|mo
+Gästezimmer im Obstgarten|ap|||Westerladekop 128b|21635||yq|15n|mo
+Heinz Meyer|ch||||||xv|1tm|mo
+Lisa Wegener|ap|||Westerladekop 43a|21635||xe|18p|mo
+Lütt Sommerhus|ap||||||12n|1i2|mo
+Monteuer- und Ferienwohnungen|ap|||Osterladekop 83|21635||vy|1fr|mo
+Obsthof Matthies|ap|||Am Elbdeich 31|21635||142|1co|mo
+Reiherhof|ap|||Gehrden 29|21635||143|17e|mo
+Rudis Obstgarten|ap|||Westerminnerweg 28|21635||10r|1cj|mo
+Zwischendeck|ap|||Lühe 27|21635||1au|12x|mo

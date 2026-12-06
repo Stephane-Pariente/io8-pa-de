@@ -1,0 +1,29 @@
+@de_baddurkheim|49.3|7.9|de|Bad Dürkheim
+Kurparkhotel|h||113|Schlossplatz 1a|67098||19d|22l|o
+Mercure Hotel Bad Dürkheim An den Salinen|h|4|99|Kurbrunnenstraße 30-32|67098||1a1|241|o
+Gartenhotel Heusser|h|4|93|Seebacher Straße 50|67098||16w|226|o
+Achat Premium|h||89|Kurgartenstraße 17|67098||193|230|o
+Fronmühle|h||21|Salinenstraße 15|67098||19k|248|o
+Hotel Weingarten|h||17|Triftweg 11a|67098||19k|25l|o
+Pfälzer Hof|h||10|Kaiserslauterer Straße 2|67098||18i|21p|o
+Marktschänke|h||8|Marktgasse 1|67098||18b|22e|o
+NaturFreundeHaus Groß-Eppental - Naturzauber der Drei Eichen|ah||8|Großes Eppental 212A|67098||15i|1s0|o
+Pension/ Gästehaus Hanewald Schwerdt|mh||8|Pochelstraße 37|67098||1i3|1y3|o
+Restaurant Waldschlöss'l|h||8||||19k|1ot|o
+Pension Fink|mh||4|Freinsheimer Straße 7a|67098||1hs|1zt|o
+7 Raben|mh||3|Jägertal 8|67098||167|179|o
+Dürkheimer Weineck|mh||||||185|22t|o
+Fitz Ritter|mh|||Weinstraße Nord 51|67098||19u|22h|o
+Hotel Annaberg|h|||Annabergstraße 1|67098||1ej|212|o
+Hotel Bad Dürkheim|h|||Seebacher Straße 95|67098||15z|208|o
+Hotel Restaurant Fronmühle|h|||Salinenstraße 15|67098||19k|248|o
+Hotel Weinstube Bettelhaus|h|||Weinstraße 89|67098||1e9|25f|o
+Hotel an der Therme|h||||||19v|255|o
+Martin-Butzer-Haus - Jugendbildungsstätte der Evangelischen Kirche der Pfalz|ah|||Martin-Butzer-Straße 36|67098||157|1we|o
+Pension Helga|mh|||Waldstraße 6|67098||1hm|1zf|o
+Ferienwohnung klein aber fein|ap||2|Gerberstraße 19 B, 19B, 19b, 19 b|67098||18m|21b|mo
+Appartement touristique (nom non renseigné)|ap||||||1i1|1z0|mo
+Ferienhaus Frieda|ap|||Hauptstraße 16|67098||1i2|1zb|mo
+Ferienwohnung Heidi|ap|||Limburgstraße 93|67098||175|1zx|mo
+Haus am Berg|ap|||Am Woogberg 1|67098||1gm|1yk|mo
+Weinstube Traminer-Klause|ap|||Hermann-Schäfer-Straße 15|67098||18p|1xi|mo

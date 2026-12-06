@@ -1,0 +1,27 @@
+@de_wertheim|49.6|9.3|de|Wertheim
+Eurohotel|h||91|Almosenberg 2|97877||1bk|282|o
+Bestenheider Stuben|h||20|Breslauer Straße 1|97877||1e7|1kv|o
+Am Malerwinkel|h|||Neuplatz 1|97877||18n|1nx|o
+B&B Hotel|h|||Bahnhofstraße 10|97877||19a|1mx|o
+Baunachshof|h|||Friedleinsgasse 2|97877||189|1o9|o
+Bronnbacher Hof|h|||Mainplatz 10|97877||18q|1o5|o
+FeWo Isolde Amend|mh|||St.-Georg-Straße 9|97877||zo|1tq|o
+FeWo Waltraud Friedlein|mh|||Am Felder 5|97877||za|1u4|o
+Ferienwohnung Silvaner|mh|||St.-Urban-Straße 4|97877||yu|1tz|o
+Gasthaus Klosterhof|mh|||1|97877||vj|1wj|o
+Hotel Kloster Bronnbach|h|||Bronnbach 10|97877||vd|1wi|o
+Hotel Schwan|h|2||Mainplatz 8|97877||18q|1nx|o
+Hotel Weißes Rößel|h|||Haagzaun 12|97877||1en|wj|o
+Landgasthof Waldeck|h||||||1lb|ue|o
+Löwensteiner Hof|h||||||18p|1n8|o
+Mainperle|h|||Robert-Bunsen-Weg 39|97877||1ep|1k8|o
+Martha|h|||Am Felder 11|97877||z3|1uc|o
+Tauberhotel Kette|h|||Lindenstraße 14|97877||189|1nw|o
+Wertheimer Stuben|h|||Rechte Tauberstraße 2|97877||18h|1nu|o
+Winzerhof Baumann|mh|||Dorfgrabenweg 4|97877||1a0|2fy|o
+Zum Roß|h|||Nassiger Straße 7|97877||15j|1g4|o
+m Hotel|mh|||Maingasse 1-5|97877||18j|1o5|o
+Ferienhof Ebenmühle|ch|||Ebenmühle 2|97877||uj|1nx|mo
+Ferienwohnung Fam. Hollenbach|ap|||Rittergasse 12|97877||17y|1oc|mo
+Gästehaus Arnold|ap|||Kaiseräckerstraße 6|97877||1c5|20f|mo
+Tauberterrasse|ap|||Lindenstraße 18|97877||183|1o2|mo

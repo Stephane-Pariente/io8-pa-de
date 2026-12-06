@@ -1,0 +1,15 @@
+@de_pommern|50.0|7.1|de|Pommern
+Ferienweingut Michels-Kaufmann|mh||3|Moselweinstraße 4|56829||1b0|1bo|o
+Gästezimmer "beim Ewermilla"|mh||3|Im Bachtal 4|56829||1c0|1c4|o
+Weingut Jakob Zenzen Erben|mh||3|Zehnthofstraße 2|56829||1b5|1c3|o
+Onkel Otto|h|||Lindenstraße 13|56829||1bc|1ce|o
+Pension Weinhaus Schneiders|mh|||Moselweinstraße 5|56829||1az|1bk|o
+Sonnenuhr|h|||Burgstraße 26|56829||1b7|1b9|o
+Weingut Henerichs|mh|||Hauptstraße 43|56829||1bb|1di|o
+Weingut Michels|mh||||||1bf|1ci|o
+Weingut Zenzen|mh|||Bahnhofstraße 7|56829||1b3|1am|o
+Weinpension Birkenbeil|mh|||Bachstraße 16|56829||1br|1c4|o
+Ferienwohnung Hammes|ap|3|1|Im Bachtal 2|56829||1bw|1c2|mo
+Ferienwohnung Merker|ap||1|Bachstraße 14|56829||1bp|1c3|mo
+Ferienhaus Lenz|ch|||Moselweinstraße 7|56829||1b0|1bi|mo
+Ferienwohnung Friedrich|ap|||Lindenstraße 9|56829||1bd|1cc|mo

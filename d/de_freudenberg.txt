@@ -1,0 +1,22 @@
+@de_freudenberg|49.3|7.7|de|Freudenberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Waldhotel|h||24|Krumme Birke 7|57258||cf0|1m8|o
+Boardinghouse Wildbachtal|mh||||||3la|d54|o
+Flecker Hotel|h|||Marktstraße 2|57258||cbu|1cb|o
+Gasthof Schlossbräu Lintach|mh||||||1bh|wq0|o
+Gasthof Schloßbräu Lintach|pe|||Amberger Straße 16|92272|||||1
+Gasthof Schumacher - Hotel garni|h|||Achenbachweg 8|57258||cjv|1su|o
+Gasthof zum Steinköppl|pe|||Am Forsterbach 3|92272|||||1
+Goldenes Fass|h||||||3eu|ciw|o
+Haus Althaus|h||||||cal|1ks|o
+Hotel zur Altstadt|h|4||Oranienstraße 41|57258||cbr|1cd|o
+Hotel-Restaurant-Café Haus Freiheit|h|||Siegener Straße 623|57258||c9t|1vl|o
+Landgasthof Dotzler|pe|||Hauptstraße 16|92272|||||1
+Landhotel Aschenbrenner|h|||Schmiedgaß 5|92272|||||1
+Pension Stern|mh|||Raubachstraße 16|||3ei|czw|o
+Rose|h|||Hauptstraße 230|97896||3fj|cjs|o
+Siegerland-Hotel Köhler's Haus im Walde|h|||Schützenstraße 31|57258||cab|1ak|o
+Zum Alten Flecken|h|||Marktstraße 11|57258||cbx|1c5|o
+Zur Rose|h|||Kirchstraße 15|97896||3l7|d4h|o
+Biehlerhof|ap|||Schwand 7|92272||1gm|wox|m|1
+Maison d'hôtes (nom non renseigné)|mh|||Maingasse 3|||3oy|cye|mo

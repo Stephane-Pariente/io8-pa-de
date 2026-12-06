@@ -1,0 +1,19 @@
+@de_neumagendhron|49.7|6.7|de|Neumagen-Dhron
+Hotel Zur Post|h||16|Römerstraße 79|54347||16n|1i8|o
+Hotel-Restaurant Lekker|h||11|Grafenweg 1|54347||15n|1hu|o
+Gästehaus Warsberger Weinhof|mh||5|Römerstraße 129|54347||166|1i3|o
+Gästehaus Römerweinhof|mh||4|Römerstraße 1|54347||17y|1is|o
+Moselherberge|mh||4|Moselstraße 12|54347||16q|1ht|o
+Gästehaus Voyage|mh||3|Hinterburg 34|54347||155|1hw|o
+Gasthaus "Zum Hofberg"|mh||||||19c|1l7|o
+Gästehaus Karin Spieles|mh||||||17o|1mn|o
+Gästehaus Weingut Konstantinhöhe|mh|||Konstantinshöhe 1-2|54347||14m|1k5|o
+Gästehaus Weingut Schmitz|mh|||Im Lampertsgarten 8|54347||15t|1in|o
+Gästehaus Weingut Stephan Kohl|mh||||||19e|1lg|o
+Gästehaus Weinschröterhof|mh|||Metschert 39|54347||18n|1mc|o
+Hotel Zum Anker|h|3|||||16j|1ht|o
+Hotel am Römerweinschiff|h||||||16a|1i2|o
+Landgasthof Altes Weingut|mh|||Römerstraße 9|54347||17j|1im|o
+Pension Stüberl|mh|||Burgstraße 21|54347||15o|1ii|o
+Weingut Stephan Kohl|mh||||||19e|1lf|o
+Gästehaus "Haus Berghof"|ap|||Bergstraße 10|54347||166|1j2|mo

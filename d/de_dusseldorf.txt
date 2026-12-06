@@ -1,0 +1,247 @@
+@de_dusseldorf|51.0|6.6|de|Düsseldorf
+Clayton Hotel Düsseldorf|h|4|393|Immermannstraße 41|40210||1px|1gd|o
+Hilton Dusseldorf|h|5|375|Georg-Glock-Straße 20|40474||1xp|1b5|o
+Tulip Inn Düsseldorf Arena - Hotel|h||288|Arena-Straße 3|40474||20h|11a|o
+Lindner Hotel Dusseldorf Seestern|h|4|264|Lütticher Straße 130|40547||1vz|12r|o
+H2 Hotel Düsseldorf City|h||250|Toulouser Allee 11a|40211||1sw|1ih|o
+Me and All Hotel Dusseldorf Oberkassel|h|4|249|Hansaallee 1a|40549||1su|142|o
+Renaissance Düsseldorf Hotel|h||244|Nördlicher Zubringer 6|40470||1y3|1jp|o
+Lindner Hotel Dusseldorf Airport|h|4|241|Unterrather Straße 108|40468||240|1dv|o
+Courtyard Düsseldorf Seestern|h||221|Am Seestern 16|40547||1vc|12h|o
+Hampton by Hilton Dusseldorf City Centre|h||219|Harkortstraße 12|40210||1os|1h3|o
+Lindner Congress Hotel|h||215|Lütticher Straße 130|40547||1w1|12n|o
+25hours Hotel|h||200|Louis-Pasteur-Platz 1|40211||1s7|1if|o
+Sheraton Düsseldorf Airport Hotel|h||198|Terminal Ring 4|40474||25b|1aj|o
+Carathotel Düsseldorf City|h||191|Oststraße 155|40210||1p0|1f2|o
+Me and All Hotel Dusseldorf|h|4|177|Immermannstraße 23|40210||1q7|1fx|o
+Premier Inn Düsseldorf City Ost|h||164|Am Wehrhahn 80|40211||1rr|1i4|o
+Mercure Hotel Düsseldorf City Center|h|4|163|Am Stresemannplatz 1|40210||1oz|1g5|o
+Innside|h|4|160|Derendorfer Allee 8|40476||1ya|1es|o
+MOXY Düsseldorf Süd|h||159|Bonner Straße 59|40589||1c6|1tj|o
+B & B Hotel Düsseldorf Hbf|h||148|Ludwig-Erhard-Allee 2|40227||1p9|1j6|o
+Courtyard Düsseldorf Hafen|h||139|Speditionstraße 11|40221||1ns|15v|o
+Radisson Blu Media Harbour Hotel|h|4|135|Hammer Straße 23|40219||1nf|16p|o
+Steigenberger Parkhotel|h|5|130|Königsallee 1a|40212||1r0|1dk|o
+the niu Seven|h||127|Heyestraße 221|40625||1pf|221|o
+B&B Hotel Düsseldorf-Mitte|h|2|124|Kettwiger Straße 6|40233||1pg|1m1|o
+Mercure Hotel Düsseldorf Süd|h||121||||1gl|219|o
+Leonardo Boutique Hotel|h||114|Oststraße 128|40210||1pd|1fh|o
+The Wellem, Dusseldorf|h|5|102|Mühlenstraße 34|40213||1rc|1cg|o
+DJH Jugendherberge Düsseldorf - City-Hostel|ah||96|Düsseldorfer Straße 1|40545||1r0|17r|o
+Hotel am Spichernplatz|h||71|Ulmenstraße 68|40476||1wn|1f2|o
+HK-Hotel Düsseldorf City|h|4|69|Varnhagenstraße 39|40225||1ja|1ew|o
+Mercure Hotel Duesseldorf Zentrum|h|3|68|Roßstraße 61|40476||1w6|1dy|o
+Sure Hotel by Best Western Ambassador Düsseldorf|h|3|62|Harkortstraße 9|40210||1ot|1gt|o
+Favor|h|4|46||||1qu|1e3|o
+Villa Viktoria|h||40|Blumenthalstraße 12|40476||1x4|1ed|o
+Hotel Fischerhaus|h||39|Bonifatiusstraße 35|40547||1xi|yv|o
+Rheingoldhotel|h|3|38|Oststraße 166|40210||1ox|1f6|o
+Hotel Hanseat|h|4|37|Belsenstraße 6|40545||1s6|14p|o
+The Fritz Hotel|h||31|Adersstraße 8|40215||1on|1de|o
+Hotel Ko|h|3|17|Bahnstraße 70|40210||1p0|1fg|o
+BienveniDUS|mh||4|Begonienstraße 16b|40474||20t|162|o
+Messezimmer Düsseldorf|mh||2|Eichendorffstraße 7|40474||200|17h|o
+A&O Hostel Düsseldorf|ah|||Corneliusstraße 9|40215||1o3|1en|o
+ADAM's Hostel|ah|||Bonner Straße 69|40589||1by|1tt|o
+AMANO Hotel Düsseldorf Mitte|h|||Graf-Adolf-Straße 60|40210||1ou|1fa|o
+Acora|h||||||1ew|21w|o
+Adina Apartment Hotel Dusseldorf|h|||Harkortstraße 10|40210||1ox|1h8|o
+Airhotel Wartburg|h|||Niederrheinstraße 59|40474||23p|14g|o
+Airport Messe Hotel|h|3||Lohauser Dorfstraße 29a|40474||246|12k|o
+Airporthotel Düsseldorf|h|4||Am Hülserhof 57|40472||25a|1lj|o
+Allie's Bed and Breakfast|mh|||Weidenweg 2|40474||201|15y|o
+Altstadt Hotel Barcelona|h|||Hunsrückenstraße 5|40213||1r1|1cp|o
+Am Rathaus|h|||Burgplatz 7|40213||1qu|1bw|o
+Am Wehrhahn|h|||Oststraße 18|40211||1r2|1gm|o
+Artol Numa|h|||Kaiserstraße 20|40479||1t3|1dp|o
+Ashley's Garden|h|4||Karl-Kleppe-Straße 20|40474||1yi|176|o
+Atomis Hotel Düsseldorf City|h|||Jahnstraße 33a|40215||1nv|1e5|o
+Auszeit Hotel|h|||Auf'm Hennekamp 71|40225||1l2|1gd|o
+Avidon Art & Design Hotel|h|||Unterrather Straße 42|40468||24h|1ft|o
+B&B Hotel|h|||Kruppstraße 32|40227||1ni|1jq|o
+B&B Hotel|h|||Toulouser Allee 2|40211||1s1|1ii|o
+B&B Hotel Düsseldorf-Airport|h|||Theodorstraße 285|40472||23c|1n4|o
+B-Hotel|h|||Jahnstraße 72|40215||1n8|1e9|o
+BLK Hostel|ah||||||1qg|1ff|o
+Backpackers Düsseldorf|h|||Fürstenwall 180|40215||1nh|1dw|o
+Bahn-Hotel|h|||Karlstraße 74|40210||1pk|1h1|o
+Bellevue|h|||Luisenstraße 98|40215||1ob|1fy|o
+Berliner Hof|h|||Ellerstraße 110|40227||1nw|1j2|o
+Berna|h||||||1p4|1jc|o
+Breidenbacher Hof|h|5||Königsallee 11|40212||1ql|1de|o
+Burns|h|4||Stephanienstraße 6|40211||1qt|1h9|o
+CVJM Düsseldorf Hotel & Tagung|h||||||1p3|1gr|o
+Carls Hotel|h|||Benrather Straße 7a|40213||1py|1c3|o
+Carlstadt Suites|h|||Hohe Straße 39-41|40213||1pc|1cc|o
+Centro Hotel Design Apart Düsseldorf|h|||Mertensgasse 2|40213||1r0|1c9|o
+City Apart Hotel|h|||Klosterstraße 53|40211||1qh|1g7|o
+City Hotel|h||||||1pi|1g5|o
+Concorde Hotel Ascot|h|||Schönaustraße 15|40625||1t5|207|o
+DEVIN Art Hotel|h||||||1ox|1fk|o
+DORMERO Düsseldorf|h|||Gerresheimer Landstraße 40|40627||1jp|2cu|o
+Derag Livinghotel De Medici|h|||Mühlenstraße 31|40213||1r5|1cg|o
+Derag Livinghotel Duesseldorf|h|||Kirchfeldstraße 59-61|40217||1mz|1cv|o
+Ellerforst|mh|||Vennhauser Allee 188|40627||1lu|1zp|o
+Engelbert|h|||Engelbertstraße 15|40233||1pp|1ly|o
+Essential by Dorint|h|||Herma-Körding-Straße 2|40468||20s|18s|o
+Familie Boden|mh|||Reiherweg 10|40468||21e|19b|o
+Familie Boden|mh|||Nordparksiedlung 16|40474||1zv|169|o
+Four Points by Sheraton|h|||Luisenstraße 44|40215||1oe|1eg|o
+Garden Hotel|h|||Suitbertusstraße 22|40223||1l9|1ag|o
+Garner Hotel|h||||||1p1|1gk|o
+Gildors Hotel|h||||||1vs|1eu|o
+Gut Moschenhof|h|||Am Gartenkamp 20|40629||1yy|247|o
+Gästehaus Gruppello|mh|||Grupellostraße 4|40210||1pg|1fp|o
+Gästehaus an der Messe|mh|||Sandweg 5a|40468||227|174|o
+Günnewig Hotel Esplanade|h|||Fürstenplatz 17|40215||1na|1fc|o
+H2 Hotel|h|||Emanuel-Leutze-Straße 4|40547||1vk|12m|o
+Hansa Hotel|h|||Nordstraße 7|40477||1tf|1dm|o
+Haus Litzbrück (ex)|h|||Bahnhofstraße 33|40489||2jm|1er|o
+Haus Mooren|h|||Witzelstraße 79|40225||1jq|1g7|o
+Haus Rheinblick|h|||Mühlenstraße 15|40213||1r4|1c4|o
+Helvetia Suites|h|||Herzogstraße 50|40215||1nx|1e4|o
+Henri|h|||Am Wehrhahn 86|40211||1rs|1ia|o
+Holiday Inn|h|4||Volmerswerther Straße 35|40221||1m4|18t|o
+Holiday Inn Dusseldorf City Toulouser Allee|h|4||Toulouser Allee 5|40211||1sl|1ii|o
+Holiday Inn Express|h|||E-Plus-Straße 3|40472||26u|1ex|o
+Holiday Inn Express Düsseldorf|h|||Moskauer Straße 30|40227||1pm|1kc|o
+Holiday Inn Express Düsseldorf Nord|h|||Mercedesstraße 14|40470||1xs|1ia|o
+Holthausen-Center|h|||Bonner Straße 7|40589||1cw|1sx|o
+Hotel Acon|h||||||1ol|1gi|o
+Hotel Adler|h|||Merowingerstraße 37|40223||1kx|1d2|o
+Hotel Alexsandra|h|||Kaiserswerther Straße 265|40474||1xw|199|o
+Hotel Alt-Heerdt garni|h|||Alt-Heerdt 96|40549||1rg|x9|o
+Hotel Am Ehrenhof|h|||Fischerstraße 25|40477||1tr|1d7|o
+Hotel Am Vogelsanger Weg|h|||Vogelsanger Weg 36|40470||1z5|1jy|o
+Hotel Arosa|h|3||Sonderburgstraße 48|40545||1s6|155|o
+Hotel Asahi|h|||Kurfürstenstraße 30|40211||1q4|1hp|o
+Hotel Astra|h|3||Ubierstraße 36|40223||1j9|1bw|o
+Hotel Barbarossa|h|||Niederrheinstraße 365|40489||29u|11u|o
+Hotel Batavia|h|||Bahnstraße 61|40210||1oz|1fc|o
+Hotel Berial|h|||Gartenstraße 30|40479||1sd|1f0|o
+Hotel Beyer|h|3||Scheurenstraße 57|40215||1ns|1fy|o
+Hotel Bismarck|h||||||1p8|1gt|o
+Hotel Burns|h|||Bahnstraße 64|40210||1p2|1fc|o
+Hotel Carlton|h|||Stockumer Kirchstraße 3|40474||207|16n|o
+Hotel Cascade|h|||Kaiserswerther Straße 59|40477||1uo|1cz|o
+Hotel Chrisma|h|||Auf der Böck 3d|40221||1jn|121|o
+Hotel Diana|h||||||1nz|1e6|o
+Hotel Domo|h||||||1or|1g7|o
+Hotel Doria|h|||Duisburger Straße 1a|40477||1tu|1du|o
+Hotel Elbroich|h|||Bonner Straße 7|40589||1cs|1sx|o
+Hotel Friends|h|||Worringer Straße 94-96|40210||1qd|1ii|o
+Hotel Fährhaus / km 734|h|||Volmerswerther Deich 151-155|40221||1f5|17j|o
+Hotel Garni Hein|h|||Niederrheinstraße 34|40474||238|14i|o
+Hotel Garni Landhaus Hamm|h|||Blasiusstraße 3|40221||1ls|12r|o
+Hotel Haus am Zoo|h|3||Sybelstraße 21|40239||1w8|1ko|o
+Hotel Heidelberger Hof|h|||Grafenberger Allee 103|40237||1s5|1kz|o
+Hotel Imperial|h|||Venloer Straße 9|40477||1tx|1dd|o
+Hotel Indigo DÜSSELDORF - VICTORIAPLATZ|h|||Kaiserswerther Straße 20|40477||1u5|1df|o
+Hotel Kaiserswerth|h|||Arnheimer Straße 37|40489||2ch|13b|o
+Hotel Karolinger|h||||||1l5|1da|o
+Hotel Kleine Oase Im Treibhaus GmbH|h||||||25w|1eh|o
+Hotel Kö59|h|||Königsallee 59|40215||1pa|1de|o
+Hotel Lessing|h|||Volksgartenstraße 6|40227||1my|1hu|o
+Hotel Lindenhof|h|||Oststraße 124|40210||1pf|1fj|o
+Hotel MAX Garni|h||||||1oi|1fn|o
+Hotel Maritim|h|||Maritim-Platz 1|40474||24p|1as|o
+Hotel Meliã|h|||Inselstraße 2|40479||1sq|1dj|o
+Hotel Metropol|h|||Brunnenstraße 20|40223||1lg|1dl|o
+Hotel Mingarden|h|||Kaiserswerther Straße 22|40477||1u7|1dd|o
+Hotel Monopol|h|||Oststraße 135|40210||1pf|1fd|o
+Hotel Moon|h|||Friedrichstraße 93|40217||1mv|1d1|o
+Hotel MutterHaus|h|||Geschwister-Aufricht-Straße 1|40489||2b7|144|o
+Hotel National Düsseldorf|h|||Schwerinstraße 16|40477||1uf|1dp|o
+Hotel Orangerie|h|||Bäckergasse 1|40213||1ps|1bc|o
+Hotel Palm Premium|h|||Karlstraße 4|40210||1p1|1g8|o
+Hotel Restaurant Pigage|h|||Benrather Schloßallee 28|40597||192|1zg|o
+Hotel Rubin|h|||Corneliusstraße 118|40215||1mc|1et|o
+Hotel Ruby Luna|h|||Kasernenstraße 39|40213||1ps|1cp|o
+Hotel St. Andreas|h|||Andreasstraße 13|40213||1r2|1cf|o
+Hotel Ufer|h||||||1sg|1fi|o
+Hotel Villa Verde|mh|3||Bockumer Straße 26|40489||2h2|13d|o
+Hotel Waldesruh|h|||Am Wald 6|40597||19y|27b|o
+Hotel Westfälischer Hof|h|||Elisabethstraße 52|40217||1nj|1cr|o
+Hotel Windsor|h|||Grafenberger Allee 36|40237||1rz|1j8|o
+Hotel Wurms|h||||||1og|1g2|o
+Hotel am Hofgarten|h||||||1t4|1de|o
+Hotel am Volksgarten|h|||Flügelstraße 46|40227||1mx|1ju|o
+Hyatt Regency Dusseldorf|h|5||Speditionstraße 19|40221||1o5|16f|o
+Ibis|h||||||26q|1ff|o
+Im kuehlen Grund|mh|||Lohauser Dorfstraße 41|40474||241|123|o
+Innside Düsseldorf Hafen|h||||||1nr|15q|o
+Innside Düsseldorf Seestern|h|4||Niederkasseler Lohweg 18a|40547||1v9|11f|o
+Jupa's Hotel|h||||||2k1|1fq|o
+Kempe Comfort|h|||Birkenstraße 14|40233||1rk|1ja|o
+Kersting|mh||||||2fy|wr|o
+Lady Astor|h||||||1qg|1hn|o
+Leonardo Hotel : Düsseldorf|h|||Ludwig-Erhard-Allee 3|40227||1pd|1j1|o
+Leonardo Royal Hotel|h||||||1or|1da|o
+Limehome Düsseldorf Stresemannstraße|h|||Stresemannstraße 15|40210||1pe|1f3|o
+Lindentor|h|||Werstener Dorfstraße 75|40591||1gw|1pg|o
+Max Brown Düsseldorf|h|||Kreuzstraße 19a|40210||1q8|1fj|o
+McDreams Hotel|h|||Karl-Geusen-Straße 167|40231||1li|1pk|o
+Messe-Hotel Lohauser Hof|h|||Lohauser Dorfstraße 53|40474||23j|11v|o
+Messeapartment Stockum|mh|||Amsterdamer Straße 21|40474||20z|16f|o
+Messehotel Medici|h|||Lohauser Dorfstraße 3|40474||23y|13z|o
+Meteora Restaurant/Gästehaus|mh|||Niederrheinstraße 65|40474||23u|14d|o
+Minerva|h||||||1r2|1h5|o
+Motel One|h|||Immermannstraße 54|40210||1pr|1h9|o
+Muze|h|||Prinz-Georg-Straße 126|40479||1sf|1g3|o
+NH Düsseldorf City|h|||Kölner Straße 188|40227||1od|1ke|o
+NH Düsseldorf City Nord|h|||Münsterstraße 234|40470||1x1|1in|o
+NH Düsseldorf Königsallee|h|4||Adersstraße 29|40215||1ok|1eb|o
+Neues Hotel an der Oper|h|||Heinrich-Heine-Allee 15|40213||1r4|1d1|o
+Novotel|h|||Wanheimer Straße 78|40468||26o|1fb|o
+Novotel Düsseldorf City West|h|||Niederkasseler Lohweg 179|40547||1v0|11v|o
+Novum Hotel Flora|h|||Auf'm Hennekamp 37|40225||1kh|1f4|o
+Novum Hotel Maxim Düsseldorf City|h|||Fürstenplatz 3|40215||1ni|1fg|o
+Novum Hotel an der KÖ|h|||Talstraße 9|40217||1o9|1dm|o
+Pars|h|3||Stresemannstraße 20|40210||1pd|1fa|o
+Pension Melcher|h|||Dechenweg 67|40591||1fu|1mh|o
+Premier Inn Düsseldorf City Friedrichstadt|h|||Harkortstraße 14|40210||1on|1gz|o
+Prinz Anton|h||||||1qm|1hj|o
+Radisson Blu Scandinavia Hotel|h|||Karl-Arnold-Platz 5|40474||1wn|1b3|o
+Radisson Düsseldorf City Center|h||||||1rb|1h2|o
+Residenz Hotel Eurostar|h|||Merowingerstraße 84|40225||1jy|1d4|o
+Ruby Leni Hotel & Bar|h|||Jahnstraße 3|40215||1of|1e3|o
+SONNEN HOTEL garni|mh|||Bockumer Straße 4|40489||2gp|13o|o
+Schloß Hotel Benrath|h|||Erich-Müller-Straße 2|40597||19i|239|o
+Schnellenburg|h|||Rotterdamer Straße 120|40474||1yt|13o|o
+Schumacher|h||||||1qx|1ij|o
+Sir Astor|h||||||1qf|1hr|o
+Stadt München|h|||Pionierstraße 6|40215||1op|1fn|o
+Stadthotel Düsseldorf|h|||Blücherstraße 6|40477||1us|1er|o
+Stage 47|h|||Graf-Adolf-Straße 47|40210||1or|1f8|o
+Sunday Hotel Düsseldorf City Nord|h|||Nördlicher Zubringer 7|40470||1yi|1ji|o
+The Cloud One Hotel KöBogen|h|||Joachim-Erwin-Platz 1|40212||1qy|1ei|o
+Tobi‘s Place|mh||||||1ni|17q|o
+Townhouse Düsseldorf|h||||||1pb|1c1|o
+Tribe|h|||Graf-Adolf-Straße 81-87|40215||1ox|1gl|o
+Trip Inn Hotel Schuhmann|h|||Bonner Straße 15|40589||1co|1t8|o
+Uebachs|h||||||1qt|1go|o
+Victoria Altstadt Hotel|h|||Hunsrückenstraße 50|40213||1qr|1cu|o
+Villa Achenbach|h|||Achenbachstraße 17|40237||1sn|1lk|o
+Villa Falkenberg|h||||||2cn|13a|o
+Villa Oberkassel - Boutique Hotel|h|||Düsseldorfer Straße 93|40545||1rg|15i|o
+Villa Sarah|h|||Niederrheinstraße 270|40489||27v|129|o
+Waldhotel|h|||Rathelbeckstraße 319|40627||1lh|26r|o
+Wieland|h|3|||||1rl|1hf|o
+Wyndham Garden Düsseldorf City Centre Königsallee|h|||Luisenstraße 42|40215||1oe|1ee|o
+Zum Hasen|h||||||2gb|v7|o
+Zum neuen Rathaus|h|||Benrather Rathausstraße 1|40597||19g|21f|o
+b'mine|h|4||Höherweg 90|40233||1py|1ms|o
+ibis Hotel Düsseldorf Hbf|h|||Konrad-Adenauer-Platz 14|40210||1p9|1hm|o
+moxy Düsseldorf City|h|||Oststraße 86|40210||1pv|1g1|o
+the niu Hub|h|||Vogelsanger Weg 155|40470||20b|1ib|o
+the niu Tab|h|||Moskauer Straße 29|40227||1pj|1k5|o
+voco Düsseldorf Seestern|h|||Fritz-Vomfelde-Straße 38|40547||1uu|126|o
+zum Tönnchen|h||||||1r8|1l1|o
+Apartment H2 Düsseldorf|ap|||Herborner Weg 2|||1ii|1qj|mo
+Appartement touristique (nom non renseigné)|ap||||||1n9|1e9|mo
+Chalet (nom non renseigné)|ch||||||1q3|1vh|mo
+Devin Apartment|ap||||||1pg|1g7|mo
+Ferienwohnung Töller|ap|||Graudenzer Straße 9|40599||1e3|239|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1om|1g1|mo
+Square Rooms|ap||||||1qp|1cb|mo
+The Red|ap||||||1on|19y|mo

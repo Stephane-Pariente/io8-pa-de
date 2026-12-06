@@ -1,0 +1,13 @@
+@de_mittweida|50.8|12.8|de|Mittweida
+DH Hotel Deutsches Haus|h|3|23|Rochlitzer Straße 5|09648||1fm|1dx|o
+Hotel Eintracht|h||15|Gartenstraße 24|09648||1et|1f7|o
+Pension Hechtblick|mh||7|Seeblickstraße 1F|09648||1rl|1kr|o
+Abenteuercamp Lauenhain / Gruppenherberge|ah|||An der Talsperre 5|09648||1la|1fj|o
+Baumhaushotel Kriebelland|h||||||1th|1m5|o
+Deutsches Jugendherbergswerk|ah|||Talsperrenstraße 16|09648||1rh|1ik|o
+Ferienhof Schöne|mh||||||1jz|19u|o
+Holzwurm|mh|||Hauptstraße|||1ad|17m|o
+Hotel Rossau|h||||||1is|1zr|o
+Hotel Waldhaus|h|||An der Talsperre 10|09648||1l4|1e8|o
+Moritzburg|mh|||Rößgener Straße 50|09648||1gz|1eb|o
+Pension am Inselteich|mh|||Hauptstraße 5|09648||1l2|1j1|o

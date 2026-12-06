@@ -1,0 +1,15 @@
+@de_frauenstein|50.6|13.3|de|Frauenstein
+Gasthof zum Fürstenthal|h|3|28|Freitaler Straße 18|09623||1p0|1ui|o
+Hotel Haus Gaia|h||14|Dorfstraße 116|09623||1az|1oq|o
+Frauensteiner Hof|h|||Freiberger Straße 25|09623||1k1|1t7|o
+Goldener Stern|h|4|||||1k4|1tt|o
+Jugendherberge Frauenstein|ah|||Walkmühlenstraße 13|09623||1j9|1sm|o
+Kummermühle|mh|||Gimmlitztal 6|09623||1ep|1y0|o
+Postschänke|mh|||Frauensteiner Straße 107|09623||1pd|1h8|o
+Erzhof|ap|||Kalkstraße 5|09623||15g|22g|mo
+Ferienhäuser am Waldpark|ch||||||1bc|1nc|mo
+Ferienwohnung Börner|ap||||09623||1no|1fb|mo
+Ferienwohnung Göhler|ap|||Wiesenweg 3|09623||162|21a|mo
+Ferienwohnung Thiele|ap|||Dorfstraße 4|09623||15n|225|mo
+Ferienwohung Kohl|ch|||Ölmühle 6|09623||1bm|1f7|mo
+Sporthütten am "Alten Forsthaus"|ch||||||15c|21k|mo

@@ -1,0 +1,23 @@
+@de_merseburg|51.2|11.8|de|Merseburg
+Radisson Blu Hotel|h||133|Oberaltenburg 4|06217||18k|1j8|o
+Best Western Hotel Halle-Merseburg|h|4|74|Christianenstraße 25|06217||191|1hh|o
+MER Hotel Merseburg|h||21|Ikarusstraße 16|06217||17w|1dq|o
+Second Home|h||15||||1by|1gm|o
+Check-Inn|h|||Dorfstraße 12|06217||18p|1nc|o
+Hotel "Am Stadtstadion"|h||||||1cy|1gf|o
+Hotel Merseburger Rabe|h|||Ottoweg 19|06217||16n|1dv|o
+Hotel am Park|h|||Gutenbergstraße 18|06217||162|1fy|o
+Merseburger Schlosshotel|h|||Oberaltenburg 4|06217||18o|1jc|o
+Pension|mh||||||vw|z7|o
+Pension Am Rosental|mh||||||18v|1j4|o
+Pension Lord|mh||||||18b|1h7|o
+Pension Michael Reißmann|mh||||||17i|1k3|o
+Pension Regina Hoppe|mh|||Parkstraße 5|06217||19f|1go|o
+SKYHOTEL Merseburg|h|3||Thüringer Weg 28|06217||10w|1ho|o
+Schloß Frankleben (Pilgerherberge)|mh||||||vm|10n|o
+SeeTime Apartments|mh||||||15u|1gx|o
+Zum goldenen Löwen|h|||Von-Harnack-Straße 3|06217||17m|1g7|o
+Appartements Neef|ap||||||18a|1hp|mo
+Ferienhaus Domblick|ch||||||17m|1kh|mo
+Ferienwohnung Fröhlich|ap||||||157|1hu|mo
+Maison d'hôtes (nom non renseigné)|mh|||Preußerstraße 18, 20|||16w|1ir|mo

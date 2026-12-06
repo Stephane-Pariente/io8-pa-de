@@ -1,0 +1,59 @@
+@de_meersburg|47.5|9.1|de|Meersburg
+Flair Hotel Zum Schiff|h||54|Bismarckplatz 5|88709||1hp|1b1|o
+JUFA Meersburg|ah||50|Vorburggasse 1-3|88709||1hz|1c2|o
+Gasthof 'Zum Bären'|h||20|Marktplatz 11|88709||1i4|1bz|o
+Hotel Seepromenade|h||18||||1hh|1bj|o
+Gästehaus Sommertal|mh||10|Schützenstraße 4|88709||1iq|1b4|o
+Hotel Aurichs|h||10|Steigstraße 28|88709||1hy|1b6|o
+3 Stuben|h||||||1i5|1br|o
+Boutique Hotel Max am See|h|||Seepromenade 8|88709||1hj|1bc|o
+Cafe Gross|mh|||Unterstadtstraße 22|88709||1hl|1bf|o
+Gasthaus Zum letzten Heller|mh|||Daisendorfer Straße 41|88709||1k6|1at|o
+Gästehaus Am Hafen|mh|||Spitalgasse 4|88709||1hj|1bi|o
+Gästehaus Flach|mh|||Kronenstraße 6a|88709||1i5|1dz|o
+Gästehaus Hecht|mh|||Unterstadtstraße 39|88709||1hk|1br|o
+Gästehaus in der Unterstadt|mh|||Unterstadtstraße 33|88709||1hk|1bo|o
+Hote Bengel|h|||Unterstadtstraße 30|88709||1hk|1bj|o
+Hotel Alte Post|h|||Seepromenade 15|88709||1hg|1bl|o
+Hotel Bacchaus|h|||Seepromenade 10-11|88709||1hj|1be|o
+Hotel Bären|h|||Marktplatz 11/1|88709||1i5|1c1|o
+Hotel Fischerhaus garni|h|||Unteruhldinger Straße 10|88709||1ip|19a|o
+Hotel Garni EDEN|h|||Menizhoferweg 4|88709||1hf|1dg|o
+Hotel Iris|h|||Unterstadtstraße 26|88709||1hl|1bh|o
+Hotel Rauchfang|h|||Unterstadtstraße 27|88709||1hl|1bm|o
+Hotel Restaurant Schützen|h|||Daisendorfer Straße 7|88709||1iq|1bf|o
+Hotel Seehof|h|3||Unterstadtstraße 36|88709||1hi|1bq|o
+Hotel Strandcafé|h|||Seepromenade 13|88709||1hi|1bi|o
+Hotel Villa Seeschau|h|||von-Laßberg-Straße 12|88709||1io|1c1|o
+Hotel Weinstube Löwen|h|||Marktplatz 2|88709||1i1|1bz|o
+Hotel Wilder Mann|h|||Bismarckplatz 2|88709||1hu|1av|o
+Hotel Zum lieben Augustin|h|||Unterstadtstraße 35|88709||1hk|1bp|o
+Hotel la Perla|h|||Seepromenade 8|88709||1hk|1bb|o
+Ins Fischernetz|mh|||Unterstadtstraße 32|88709||1hk|1bj|o
+Kohler am See|mh|||Seepromenade 2|88709||1hm|1b5|o
+Markgräflich Badische Weinstube|h|||Unterstadtstraße 17|88709||1hn|1bj|o
+Pension Säntisblick|h|||von-Laßberg-Straße 1|88709||1j2|1bj|o
+Pension Ödenstein|mh||||||1il|1aa|o
+Residenz am See|h|||Uferpromenade 13|88709||1h4|1d8|o
+Seehotel Off|h|4||Uferpromenade 51|88709||1gb|1ej|o
+Seehotel zur Münz|h|||Seepromenade 7|88709||1hk|1ba|o
+Sporthotel Schönblick|h|||von-Laßberg-Straße 8|88709||1iv|1bs|o
+Viktoria|h|||Stefan-Lochner-Straße 1|88709||1i3|1c7|o
+Atelier Probst|ap||4|Spitalgasse 2|88709||1hj|1bj|mo
+ABC Ferienwohnungen|ap||||||1hu|1dg|mo
+Appartement touristique (nom non renseigné)|ap||||||1ht|1do|mo
+Ferienhaus Homburger|ch|||Lehrenweg 9a|88709||1j6|1c1|mo
+Ferienhof Mohr|ch|||Stettener Straße 59|88709||1hq|1en|mo
+Ferienwohnung Hofreite|ap|||Unterstadtstraße 13|88709||1hn|1bh|mo
+Ferienwohnung Lang|ap|||Unterstadtstraße 12|88709||1ho|1ba|mo
+Ferienwohnung Villa Romantica|ap||||||1ia|1cd|mo
+Ferienwohnungen Altstadtblick|ap|||Im Weinberg 2|88709||1ic|1cj|mo
+Ferienwohnungen Haus Burgund|ap|||Unterstadtstraße 4|88709||1hp|1b4|mo
+Ferienwohnungen Schwarz|ap|||Sonnhalde 30b|88709||1hr|1e0|mo
+Ferienwohnungen Sonnenhaus Erika|ap|||von-Laßberg-Straße 7|88709||1j0|1bs|mo
+Ferienwohnungen am Altstadttor|ap||||||1i7|1cn|mo
+Haus Rosenhof|ap|||Sonnhalde 30a|88709||1hs|1e1|mo
+Lebenswert Ferienwohnungen|ap|||Unterstadtstraße 15|88709||1hn|1bi|mo
+Maison d'hôtes (nom non renseigné)|mh|||Uferpromenade 15|88709||1h3|1db|mo
+Seeschlößle Ferienwohnungen mit Ambiente|ap|||Bismarckplatz 1|88709||1ht|1b2|mo
+Weinhaus Hanser|ch|||Unterstadtstraße 28|88709||1hk|1bh|mo

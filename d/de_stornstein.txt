@@ -1,0 +1,6 @@
+@de_stornstein|50.7|10.1|de|Störnstein
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Pension Kartoffelkäfer|mh||2||||vy|11s|o
+Monteurs Pension Haus Elli Christine|mh||||||w0|11n|o
+Ferienwohnung Helene|ap||2|Reiserdorf 27|92721||vy|11s|mo
+Ferienwohnung Spitzner|ap|||Marderweg 9|92721||||m|1

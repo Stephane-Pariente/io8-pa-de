@@ -1,0 +1,8 @@
+@de_marpingen|49.3|6.9|de|Marpingen
+BiberBurg Berschweiler|ah|||In der Meulwies 1|66646||10z|13y|o
+Gästehaus Schu|ah|||Kapellenweg 3|66646||15r|192|o
+Zum Dorfkrug|ah||||||117|10q|o
+Ferienwohnung Marianne und Heinz|ap|||Königstraße 2|66646||zd|1eu|mo
+Ferienwohnung Schorr|ap|||Buchwaldstraße 5|66646||110|1ch|mo
+Ferienwohnung Teichmann|ap|||Am Biehl 55|66646||14z|18f|mo
+Sonja's Feriendomizil|ch|||Remmesweilerstraße 16a|66646||104|1fi|mo

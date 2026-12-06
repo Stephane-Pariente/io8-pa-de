@@ -1,0 +1,11 @@
+@de_schweigenrechtenbach|48.9|7.8|de|Schweigen-Rechtenbach
+Amelie No.3|h|||Bacchusstraße 1|76889||16u|17w|o
+Gästehaus Stefan Ehrhardt|mh||||||17j|18j|o
+Gästerhaus Reither|mh|||Friedhofstraße 1|76889||17i|17p|o
+Haus Hilde und Otto Grimm|mh|||Paulinerstraße 16|76889||15y|15t|o
+Landhaus Müller|h|||Hauptstraße 32|76889||15n|169|o
+Pension Walther|mh||||||17m|18h|o
+Schweigener Hof|h||||||15w|178|o
+Stichel Fritz|mh|||Längelsstraße 34|||169|174|o
+Appartement touristique (nom non renseigné)|ap|||Weinstraße 21|76889||16y|18g|mo
+Weinkeller Erwin Becker|ap||||||161|16j|mo

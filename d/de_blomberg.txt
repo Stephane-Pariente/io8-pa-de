@@ -1,0 +1,5 @@
+@de_blomberg|51.8|8.9|de|Blomberg
+Altstadt Hotel|h|||Neue Torstraße 3|32825||13v|1h5|o
+Am Niederntor|h||||||136|1h8|o
+Burg Blomberg|h|4|||||13j|1gp|o
+Turp Residenz|h|||Ulmenallee 40|32825||15y|1nk|o

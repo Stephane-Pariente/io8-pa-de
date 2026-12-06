@@ -1,0 +1,4 @@
+@de_cursdorf|50.4|11.0|de|Cursdorf
+Haus Talmühle|ah|||Talweg 2|98744||1aa|uc|o
+Hotel & Restaurant Im Kräutergarten|h|3||Ortsstraße 29a|98744||1bw|z4|o
+Pension Koch|mh|||Schulstraße 87|98744||1be|xn|o

@@ -1,0 +1,5 @@
+@de_muglitztal|50.8|13.7|de|Müglitztal
+Gasthof Maxen|mh|||Maxener Straße 69b|01809||yk|s6|o
+Kaiserstüb'l|mh|||Altenberger Straße 12|01809||113|19b|o
+Ferienwohnung Zielke|ap|||Schulstraße 8|01809||114|18l|mo
+Ulmenhof Burkhardswalde|ch|||Burkhardswalder Straße 26|01809||x6|17v|mo

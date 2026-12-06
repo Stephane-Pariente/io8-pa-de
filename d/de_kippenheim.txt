@@ -1,0 +1,4 @@
+@de_kippenheim|48.1|7.7|de|Kippenheim
+Burger's Hotel|h|||Poststraße 16|||1hm|yr|o
+Gästehaus Müller|mh|||Keltenstraße 11|||1kk|x2|o
+Apartment Stabel|ap|||Zehnthof 2|77971||1i5|yb|mo

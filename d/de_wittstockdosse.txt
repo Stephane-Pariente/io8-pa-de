@@ -1,0 +1,14 @@
+@de_wittstockdosse|53.0|12.3|de|Wittstock/Dosse
+Haus am Waldsee|mh||||||10x|203|o
+Hotel Röbler Thor|h|||Am Dosseteich 1|16909||19y|1gq|o
+Hotel Stadt Wittstock|h|||Röbeler Straße 21|16909||1aa|1i8|o
+Land.Gut Berlinchen|h|||Berlinchener Dorfplatz 3|16909||1p2|267|o
+Zum alten Schweden|mh|||Burgstraße 44|16909||18t|1fe|o
+Bioranch Zempow|ch|||Birkenallee 12|16909||1my|3b3|mo
+Ferienbauernhof Bergmann|ch||||||1m4|3do|mo
+Ferienhaus am Langhagensee|ch|||Zum Vogelberg 84|16909||1w8|2uz|mo
+Ferienhof Brune|ch||||||1mu|3bj|mo
+Ferienlandhaus Zempow|ch|||Zempower Dorfstraße 27|16909||1lp|3f1|mo
+Feriensiedlung Am Grundlossee|ch||||||1w1|2tg|mo
+Ginkgo|ch||||||1lz|3e5|mo
+Hüttenhainhof|ch||||||1lz|3dg|mo

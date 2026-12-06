@@ -1,0 +1,5 @@
+@de_burgwald|50.8|8.5|de|Burgwald
+Landgasthof Zur Linde|mh||16||||1bt|1en|o
+Gasthaus Goa|mh|||Marburger Straße 19a|35099||1ei|1sx|o
+Heuhotel Burgwald|mh|||Rotlehm 18|35099||1rm|2fq|o
+Ferienwohnung "Linnermühle"|ap|||3|35099||1qj|2iz|mo

@@ -1,0 +1,25 @@
+@de_groenhain|51.1|13.3|de|Großenhain
+Gästehaus Zabeltitz|h||40|Am Park 1a|01561||1yq|1ie|o
+Hotel Stadt Dresden|h||30|Kupferbergstraße 3c|01558||1ed|1sx|o
+Faust|mh||27|Meißner Straße 36|01558||1gn|1r6|o
+Hotel Kupferberg|h||13|Kupferbergstraße 6|01558||1e8|1vi|o
+Pension Peukert|mh||11||||1ek|1s2|o
+Amalieneck|mh||8|Amalienstraße 2|01558||1hw|1sd|o
+Staude "Garni"|mh||7||||1lw|1dc|o
+Alte Schmiede|mh||5|Frauenmarkt 16|01558||1h5|1sm|o
+Pension "Zum Löwen"|mh||4|Baudaer Hauptstraße 10|01561||1qv|1b8|o
+Pension Alte Schmiede|mh||4|Waldaer Straße 2|01561||1y9|1jc|o
+Pension Schuster|mh||4|Mittelstraße 19|01558||1ig|1kh|o
+McGoodnight|ah||3|Rahmenplatz 17|01558||1hn|1tl|o
+Pension Rafelt|mh||2|Martin-Scheumann-Straße 6|01558||1gb|1vl|o
+Degenkolb|mh|||Öhringer Straße 13|01558||1el|1rx|o
+Gasthof Zabeltitz|mh|||Hauptstraße 21|01561||1yh|1jb|o
+McGoodnight|ah|||Gabelsbergerstraße 10|01558||1hn|1rv|o
+Meyer Gaststätte|mh||||||1gg|1rb|o
+Pension Kronau|mh||||||16d|1lv|o
+Pension Müllers Mühle|mh|||Mühlenweg 3|01558||1j7|28e|o
+Pension Slabina|mh|||Schulgasse 9|01558||1f3|27r|o
+Ferien- und Gästewohnung Schmidt|ap|||Öhringer Straße 34|01558||1dc|1sn|mo
+Ferienwohnung "Haus Hilde"|ap||||||1yi|1jm|mo
+Ferienwohnung Floß|ap|||Weßnitzer Straße 5|01558||1ft|1tb|mo
+Ferienwohnung am Stadtpark|ap|||Am Stadtpark 36a|01558||1hp|1ma|mo

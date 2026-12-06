@@ -1,0 +1,17 @@
+@de_kirchzarten|47.8|7.8|de|Kirchzarten
+Föhrenbacher|mh||18|Hauptstraße 18|79199||19r|16o|o
+Bike Hostel|ah|||Bahnhofstraße 17|79199||1ac|178|o
+Die Krone|h|||Hauptstraße 44|79199||18x|16e|o
+Fortuna|h||||||19o|16u|o
+Gasthaus zur Birke|h|||Höllentalstraße 48|79199||199|1e7|o
+Hofgut Himmelreich|h|||Himmelreich 37|79199||186|1gv|o
+Hotel Löwen|h|||Bahnhofstraße 16|79199||1af|17i|o
+Rainhof Scheune|h|||Höllentalstraße 96|79199||18z|1fq|o
+Schlegelhof|h|||Höfener Straße 94|||18u|1cm|o
+Wanderreitstation Familie Reese|mh||||||zk|yu|o
+Chalet (nom non renseigné)|ch|||Himmelreich 33|79199||17q|1gp|mo
+Ferienwohnung Schelb|ap|||16|||13d|11a|mo
+Hugenhof|ap||||||15s|11h|mo
+Jungbauernhof|ap||||||16s|14g|mo
+Pfisterhof|ch|||6a|79199||17b|146|mo
+Ruhbauernhof|ap||||||16u|12v|mo

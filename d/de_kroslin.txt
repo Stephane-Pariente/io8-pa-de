@@ -1,0 +1,12 @@
+@de_kroslin|54.0|13.6|de|Kröslin
+Hotel Leuchtfeuer|h|||Dorfstraße 1|17440||10z|10r|o
+Appartement Uns Schün|ap|||Bahnhofstraße 38|17440||w7|16e|mo
+Appartement touristique (nom non renseigné)|ap||||||x7|17f|mo
+Appartement touristique (nom non renseigné)|ap||||||xz|16s|mo
+Appartement touristique (nom non renseigné)|ap||||||y7|17d|mo
+Bootshaus Freest|ch|||Dorfstraße 8a|17440||11k|114|mo
+Ferienanlage Freest|ch|||Inselblick 8|17440||102|13e|mo
+Ferienhaus Geli|ch|||Schulstraße 7|17440||ws|15p|mo
+Ferienhaus mit maritimer Einrichtung|ch|||Bahnhofstraße 1a|17440||un|176|mo
+Ferienwohnung Kröslin|ap|||Bahnhofstraße 7a|17440||vv|16g|mo
+Ferienwohnung Kröslin|ap|||Kirchsteig 1|17440||wr|16o|mo

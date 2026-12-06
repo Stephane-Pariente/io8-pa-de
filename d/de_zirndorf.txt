@@ -1,0 +1,33 @@
+@de_zirndorf|48.1|8.1|de|Zirndorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+PLAYMOBIL-Aparthotel|h||28|Brandstätterstraße 5|90513||aa6|lxu|o
+CineHotel Maroni|h|||Marktplatz 1b|||acm|m1k|o
+Condos Zirndorf|h|||Volkhardtstraße 18|90513|||||1
+Der kleine Grieche|mh|||Rathausplatz 3|90513||acn|m1f|o
+Gasthaus Blume|mh||||||1ac|12m|o
+Gasthof Zur Kurve|mh||||||aak|lv5|o
+Hotel Knorz|h|||Volkhardtstr. 18|90513||abx|m0z||1
+Hotel Restaurant Adria|h|||Albrecht-Dürer-Straße 47|90513||ab6|m3b|o
+Hotel Ristorante Regina|h|||Ansbacher Straße 28|90513||a8n|loo|o
+Park-Hotel Zirndorf|h|3||Am Achterplätzchen 5|90513||afw|lz4|o
+Parkhotel Zirndorf|h|||Achterplätzchen 5|90513|||||1
+Reubel|h|4||Banderbacher Straße 27|90513||acu|lzn|o
+Ringhotel Reubel - Zirndorf|h|||Banderbacher Str. 27|90513|||||1
+Appartement touristique (nom non renseigné)|ap||||||ac5|m1z|mo
+Appartement touristique (nom non renseigné)|ap||||||abw|lol|mo
+Campingplatz Zur Mühle|cp|||Seewaldstr. 75|90513||1ap|129|m|1
+Condos|ap|||Volkhardtstraße 14|90513||ac0|m0y|mo
+Ferienwohnung Baiersdorfer|x|||Schulstr. 2|90513||||m|1
+Ferienwohnung Bornschein|x|||Falkenstr. 3|90513||||m|1
+Ferienwohnung Hablowetz|x|||Seewaldstr. 16|90513||||m|1
+Ferienwohnung Hegenauer|x|||Vestner Str. 35|90513||||m|1
+Ferienwohnung Keßler|x|||Wachendorfer Str. 2|90513||||m|1
+Ferienwohnung Scheidig|x|||Weinstr. 12|90513||||m|1
+Ferienwohnung Sörgel|x|||Schulstr. 1|90513||||m|1
+Ferienwohnungen Alte Gendarmerie|x|||Banderbacher Str. 16|90513||||m|1
+Ferienwohnungen Eder|ap||||||acj|m1g|mo
+Ferienwohnungen Kiel|x|||Brücknerstr. 5|90513||||m|1
+Gästehaus zur Kurve|x|||Schwabacher Str. 155|90513||||m|1
+Hatzels Häuschen|ch|||Volkhardtstraße 26|90513||abm|m0u|mo
+Haus Babette|x|||Winkelstr. 5|90513||||m|1
+WeCo Ferienwohnungen|ap|||Ansbacher Straße 19|||a8k|lpt|mo

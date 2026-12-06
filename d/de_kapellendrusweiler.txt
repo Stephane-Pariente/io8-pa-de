@@ -1,0 +1,5 @@
+@de_kapellendrusweiler|48.9|7.9|de|Kapellen-Drusweiler
+Gästehaus No31 im Rosengarten|mh||4|Obere Hauptstraße 31|76889||1ka|zi|o
+Eichenhöfe|mh|||Eichenhof 3|76889||1g3|zm|o
+Ferienhof Wüst|mh||||||1k3|116|o
+Kapeller Hopfestubb|mh|||Obere Hauptstraße 8|76889||1kd|109|o

@@ -1,0 +1,21 @@
+@de_eltvilleamrhein|49.9|7.9|de|Eltville am Rhein
+Kloster Eberbach|h||28||65346||13w|14a|o
+Hotel Frankenbach "Mainzer Hof"|h||21|Wilhelmstraße 13|65343||zc|1pk|o
+Parkhotel Tillmanns Garni & Eventlocation|h||18|Hauptstraße 2|65346||xv|1in|o
+Weinhaus Engel|h||10|Hauptstraße 12|65345||188|1mj|o
+Krone Martinsthal|h||9|Hauptstraße 27|65344||16h|1pf|o
+Gasthaus Zum Engel|h||8|Markt 2|65346||xf|1i4|o
+Eltvinum|h||7|Schmittstraße 2|65343||yr|1ov|o
+Bistro & Cafe "Das Spritzenhaus"|h||6|Platz der Deutschen Einheit 1|65343||z1|1p4|o
+Gutsausschank und Gästehaus Rheinblick|mh||6|Hauptstraße 55|65347||vi|17l|o
+Gutshotel Baron Knyphausen|h||6|Erbacher Straße 26-28|65346||y4|1ky|o
+Gästehaus Engelman-Schlepper|mh|||Hauptstraße 55|65344||15x|1pk|o
+Hotel Schloss Reinhartshausen|h|||Schlossplatz 1|65346||x2|1hf|o
+Kleine Villa Rose|h|||Grabengasse 4|65343||yr|1oz|o
+Kronenschlösschen|h|||Rheinallee 1|65347||vh|18v|o
+Parkhotel Sonnenberg|h|||Friedrichstraße 65|65343||10g|1re|o
+Alte Schule|ch||||||146|146|mo
+Ferienhaus Annemarie|ap|||Ringstraße 29|65346||y7|1hc|mo
+Hofgut Sturm|ch|||Schwalbacher Straße 109|65343||146|1po|mo
+Maditas Herberge|ap|||Crevestraße 5|65343||108|1pw|mo
+Weingut Wilhelm Klein|ap|||Hauptstraße 17|65344||16j|1pd|mo

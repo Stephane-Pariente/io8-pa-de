@@ -1,0 +1,6 @@
+@de_niederfell|50.1|7.3|de|Niederfell
+Linkemühle|mh||3|Bachstraße 22|56332||1hl|1b5|o
+Cafe Sander|mh|||Moselstraße 15|56332||1he|19d|o
+Gasthaus Traube|mh|||Moselstraße 27|56332||1h9|19a|o
+Restaurant und Hotel Bella Italia|h|||Moselstraße 37|56332||1h1|191|o
+Ulla's Ferienwohnungen|ap|||Bergstraße 20|56332||1hm|19l|mo

@@ -1,0 +1,4 @@
+@de_midlum|54.6|8.4|de|Midlum
+Landhaus Midlumer Krog|h|||Dörpstraat 50|25938||vz|xb|o
+An de Marsch|ch|||An de Marsch 65|25938||w3|wn|mo
+Andelhof|ap||||||144|uz|mo

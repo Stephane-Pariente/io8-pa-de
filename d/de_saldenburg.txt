@@ -1,0 +1,16 @@
+@de_saldenburg|48.6|11.1|de|Saldenburg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Burg Saldenburg|ah|||Ritter-Tuschl-Straße 20|94163||1cc|hec|o
+Jugendherberge Saldenburg|ah|||Ritter-Tuschl-Str. 20|94163|||||1
+Pension Bergstub`n|pe|||Seldenstraße 56|94163||1cv|hbu||1
+Ferienhaus Am Goldhügel|ap|||Senging 5|94163||||m|1
+Ferienhaus Behringer|ap|||Lanzenreuth 34|94163||||m|1
+Ferienhaus Ilztal|ap|||Zur Mauth 10|94163||||m|1
+Ferienhof Dreiburgenland|ap|||Unteröd 2|94163||17q|heb|m|1
+Ferienhof Rauscher|ch||||||17n|hef|mo
+Ferienhof, Feriensportzentrum und Gestüt Landgut Dreiburgenland|ap|||Unteröd 1|94163||||m|1
+Ferienwohnung Binder|ap|||Pandurenweg 6|94163||4wk|tx|m|1
+Ferienwohnung Brunner|ap|||Sonnenwaldstraße 6|94163||||m|1
+Ferienwohnung Neues Forsthaus|ap|||Alte Poststraße 10|94163||||m|1
+Ferienwohnung Trautmannsdorf|ap|||Dreisesselstraße 20|94163||||m|1
+Privatpension Thurnreiter|x|||Brunnhügelstraße 5|94163||||m|1

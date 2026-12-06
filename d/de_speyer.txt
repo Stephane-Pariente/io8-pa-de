@@ -1,0 +1,29 @@
+@de_speyer|49.2|8.3|de|Speyer
+Hotel Postgalerie Speyer|h|3|110|Bahnhofstraße 6|67346||wx|10k|o
+Hotel Speyer am Technik Museum|h||108|Am Technik Museum 1|67346||v4|15x|o
+ibis Styles Speyer|h|3|87|Karl-Leiling-Allee 6|67346||va|13i|o
+Hotel Löwengarten|h|4|64|Schwerdstraße 14|67346||vh|zt|o
+Hotel Domhof|h|3|49|Bauhof 3|67346||wu|132|o
+GuestHouse Speyer|mh||44|Bahnhofstraße 41|67346||xx|zv|o
+Hotel Pension Gust Klaer|h||36|Nußbaumweg 56|67346||14w|10n|o
+Hotel Am Wartturm|h||25|Landwehrstraße 28|67346||12e|z0|o
+Hotel 1735|h|3|21|Rheintorstraße 5|67346||x6|140|o
+Hotel Kurpfalz|h||13|Mühlturmstraße 26|67346||wr|zs|o
+Hotel Sperling|h||11|Im Neudeck 34a|67346||12v|10i|o
+Hotel Trutzpfaff|h|2|9|Webergasse 5|67346||wa|12f|o
+DJH Kurpfalz-Jugendherberge Speyer|ah|||Geibstraße 5|67346||vn|16e|o
+Gasthaus zum Halbmond|mh|||Nikolausgasse 4|67346||wx|13l|o
+Gästehaus Maximilian|mh|||Korngasse 14|67346||wr|10w|o
+Hotel Alt Speyer|h|||Große Gailergasse 1a|67346||wb|10b|o
+Hotel Goldener Engel|h|||Mühlturmstraße 5-7|67346||wo|10a|o
+Hotel La Grotta|h|||Gutenbergstraße 12|67346||x3|10q|o
+Hotel Residenz am Königsplatz|h|4||Ludwigstraße 6|67346||w7|11l|o
+Hotel zum Augarten|h|||Rheinhäuser Straße 52|67346||tv|13t|o
+Hotel-Restaurant-Linde|h||||||1b7|15z|o
+Maximilian Gästehaus|h||||||wg|10q|o
+Albertushaus Speyer|ap|4||Kutschergasse 23|67346||wg|11w|mo
+Ferienhaus an der Klostermauer|ch|||Bärengasse 8|67346||xd|139|mo
+Ferienwohnung Reinhard|ap|||Rotkehlchenweg 24|67346||15d|y4|mo
+Rheintor Apartment|ap|||Rheintorstraße 2|67346||x4|13t|mo
+Villa Mayer|ap|||Prinz-Luitpold-Straße 4|67346||yj|zz|mo
+Zwischen Rhein und Reben|ap|||Rheintorstraße 4a|67346||x4|13x|mo

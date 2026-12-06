@@ -1,0 +1,8 @@
+@de_marktschellenberg|47.5|12.9|de|Marktschellenberg
+Gästehaus Datz|mh|||Salzburger Straße 36|83487||1iu|14c|o
+Haus Schnöllnlehen|mh|||Unterettenberg 7|83487||1h1|10k|o
+Hotel & Chalets Lampllehen|h|||Kedererweg 8|83487||1d7|146|o
+Amerosen|ap|||Götschenweg 4|83487||1gp|18h|mo
+Michinglehen Ferienwohnungen|ap|||Nesseltalweg 5|||1bh|19p|mo
+Pension Frech|ap|||Marktplatz 7|83487||1i5|14w|mo
+Pfeffererlehen|ap||||||1hm|152|mo

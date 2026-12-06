@@ -1,0 +1,7 @@
+@de_sontra|50.9|9.7|de|Sontra
+Gasthaus Kirschtraum|h|||Schulstraße 5|36205||1c0|1u2|o
+Gasthof Gonnermann|mo|||Unterdorf 11|36205||17y|1gp|o
+Hotel Bergstation Schmeddn-Alm|h|||Seesenweg 8|36205||1ae|2bz|o
+Hotel Link|h||||||1az|1rc|o
+Hotel zur Linde|h|||Heßberg 7|36205||us|2cx|o
+Pension zur breiten Aue|mh||||||19o|2b1|o

@@ -1,0 +1,5 @@
+@de_hemmelzen|50.5|7.4|de|Hemmelzen
+HausDreiklang|ah|||Im Sanig 1|||1kz|1cn|o
+Hotel Im Heisterholz|h||||||1ie|1fc|o
+Landhaus Stähler|h||||||1gz|1dg|o
+Ferienwohnungen Heisterholz|ap|||Heisterholzstraße 8|57612||1ib|1f4|mo

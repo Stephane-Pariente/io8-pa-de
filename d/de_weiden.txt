@@ -1,0 +1,4 @@
+@de_weiden|0|0|de|Weiden
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+FerienWohnenSieglinde|ap|||Brehmstraße 4|92637||||m|1
+Modern Art Apartment im Zentrum Weiden|ap|||Ringstraße 17a|92637||||m|1

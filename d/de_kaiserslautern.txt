@@ -1,0 +1,43 @@
+@de_kaiserslautern|49.2|7.5|de|Kaiserslautern
+Holiday Inn Express Kaiserslautern|h||146|Straßburger Allee 10|67657||1z3|2ba|o
+Hampton by Hilton Kaiserslautern|h||140|Fischerstraße 78|67655||1va|26z|o
+Stadthotel|h||21|Friedrichstraße 39|67655||1vi|24n|o
+City Hotel|h||16|Rosenstraße 28|67655||1vc|21m|o
+Gästehaus Lutrina|mh||8||||1ua|23x|o
+Adler|mh|||Pariser Straße 99|67655||1vk|1yu|o
+Appartmenthaus Kaiserslautern|h||||||1w2|283|o
+Art Hotel Lauterbach|h|3|||||1w6|231|o
+B&B Hotel|h|||Barbarossastraße 2|67655||1u1|23s|o
+Barbarossahof|h|||Eselsfürth 10|67657||204|2hh|o
+Best Western Kaiserslautern|h||||||1sc|26a|o
+Blechhammer|h|||Am Hammerweiher 1|67659||1y1|1uq|o
+Bremerhof|h|||Bremerhof 1|67663||1o8|217|o
+Burgschänke|h|||Burgherrenstraße 99|67661||1mt|1j2|o
+City Apartments|h|||An der Lokhalle 1|67663||1um|1r3|o
+Gasthof Fröhlich|h|||Dansenberger Straße 10|67661||1lb|1q8|o
+Hotel Alcatraz|h|||Morlauterer Straße 1|67657||1wx|226|o
+Hotel Altes Zollamt|h||||||1sr|20d|o
+Hotel Barth|h|3||Mühlstraße 31|67659||1w8|212|o
+Hotel Hasselberg|h|||Otterbacher Straße 11|67659||22m|20w|o
+Hotel Heymann|h|3||Mühlstraße 6|67659||1w2|21q|o
+Hotel Landgasthof Burgschänke|h|||Schlossstraße 1|67661||1n1|1j9|o
+Hotel Schulte|h|||Malzstraße 7|67663||1tl|246|o
+Hotel Seelord|h|||Pfaffplatz 1|67655||1vm|1zu|o
+KL Hotel|h||||||1yb|2fb|o
+Kansakar|mh|||Stahlstraße 12|67655||1uy|268|o
+Pension Bobot|h|||Nordbahnstraße 40|67657||1wa|28i|o
+Residenz am See|h|||Gelterswoog 21|67661||1h9|1hn|o
+SAKS Urban Design Hotel|h|4||Stiftsplatz 11|67655||1w2|23r|o
+Schweizer Stubb|h|||Königstraße 9|67655||1vo|21p|o
+Seehotel Gelterswoog|h|||Gelterswoog 20|67661||1ha|1ht|o
+Waldesruh|ah|||Mölschbacher Straße 1|67661||1en|2f3|o
+Zum deutschen Michel|h|||Richard-Wagner-Straße 47|67655||1uq|224|o
+youpartments|h|||Rudolf-Breitscheid-Straße 7|67655||1tz|220|o
+66b|ap||||||1s0|1zo|mo
+Ferienwohnung Gugel|ap|||An der Schanz 12e|67659||231|20i|mo
+Ferienwohnungen Kallmayer|ch|||Salzstraße 12|67657||1ws|23s|mo
+TLA Office|ap|||Basteigasse 9|67655||1vc|23h|mo
+TLA Office|ch|||Finkenstraße 59a;59c|67661||20v|1h9|mo
+TLA Office|ap|||Brüchling 1|67661||22p|1fk|mo
+TLA Office|ch|||Keltenweg 41b|67663||1tm|1qv|mo
+TLA Office|ch|||Ramsteiner Straße 52|67661||1t4|18q|mo

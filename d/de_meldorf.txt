@@ -1,0 +1,5 @@
+@de_meldorf|53.9|8.9|de|Meldorf
+Dithmarscher Bucht|h|||Helgolandstraße 2|25704||1hx|11x|o
+Miele-Park|ah|||Otto-Nietsch-Weg 3|25704||1j3|1an|o
+Restaurant-Hotel Zur Linde|h|||Südermarkt 1|25704||1gv|1bx|o
+Haus der Möven|ch||||||1hc|1ww|mo

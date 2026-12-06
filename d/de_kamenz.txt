@@ -1,0 +1,11 @@
+@de_kamenz|51.1|13.9|de|Kamenz
+Flair Hotel Kamenz|h||18|Weststraße 10-12|01917||1bo|1hm|o
+Eintracht|mh|||An der Dorfaue 2|01917||1gu|1ht|o
+Gasthof Thonberg|mh|||Bautzner Straße 288|01917||16a|1v6|o
+Goldner Hirsch|h|||Markt 10|01917||1ba|1id|o
+Hostel jo-si|ah|||Garnisonsplatz 4|01917||1ek|1k7|o
+Kiautschau Pension|h|||Macherstraße 10|||1di|1ka|o
+Pilgerherberge|ah|||Am Hutberg 27|01917||1bs|1dg|o
+Sporthotel|mh|||Sportplatzstraße 13|01917||1h2|1xc|o
+Villa Weiße|h|||Poststraße 17|01917||1by|1ho|o
+Wendt|mh||||||1fz|14c|o

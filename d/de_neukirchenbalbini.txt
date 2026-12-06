@@ -1,0 +1,4 @@
+@de_neukirchenbalbini|0|0|de|Neukirchen-Balbini
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienwohnung Fürstenhof Zehmann|ap|||Goppoltsried 6|92445||||m|1
+Landhaus Stadlhof|ap|||Stadlhof 2|92445||||m|1

@@ -1,0 +1,5 @@
+@de_larz|53.1|12.5|de|Lärz
+Seehotel Ichlim|h|||Am Nebelsee 1|17248||157|1dm|o
+Maison d'hôtes (nom non renseigné)|mh||||||14v|1pj|mo
+Rpw4|ch|||Richard-Perlia-Weg 4|17248||1jo|1wg|mo
+Saw10|ap|||Sergej-Arapow-Weg 10|17248||1jc|1y8|mo

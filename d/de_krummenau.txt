@@ -1,0 +1,4 @@
+@de_krummenau|49.7|7.1|de|Krummenau
+Christmann|mh||||||1c8|v5|o
+Schlossmühle|h||||||1g9|16t|o
+Romantikmühle Heartlandranch|ap|||Weylandsmühle 1|55483||1ff|16b|mo

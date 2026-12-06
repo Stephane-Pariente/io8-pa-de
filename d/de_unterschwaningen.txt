@@ -1,0 +1,9 @@
+@de_unterschwaningen|48.9|10.5|de|Unterschwaningen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gästehaus König|mh||||||1hs|zx|o
+Schlicker|mh||||||1i0|z4|o
+Schlosshof|mh|||Schloßstraße 4|91743||1er|xs|o
+Zur Rose|mh||||||1hp|zv|o
+Campingplatz Dennenloher See|cp|||Dennenloher See 1|91743||||m|1
+Maison d'hôtes (nom non renseigné)|mh|||44a|91743||1h3|10k|mo
+Urlaub auf Schloss Dennenlohe - Ferienhaus & Appartements im Grünen|x|||Dennenlohe 1|91743||||m|1

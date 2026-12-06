@@ -1,0 +1,8 @@
+@de_grunhainbeierfeld|50.4|12.6|de|Grünhain-Beierfeld
+Berggasthof Haus Fürstenberg|mh|||Am Fürstenberg 9|08344||16g|1po|o
+Hollandheim|mh|||Am Fürstenberg 1|08344||162|1r4|o
+Köhlerhütte|h|||Am Fürstenberg 7|08344||15x|1q4|o
+Landhotel und Gasthof Osterlamm|h|||Talstraße 32|08344||1af|1sz|o
+Ansimali Ferienunterkünfte|ap|||Frankstraße 6|08344||19i|1fb|mo
+Ferienhaus Fichtelbergblick|ch||||||1b9|1mm|mo
+Ferienwohnungen "Am Fürstenberg"|ap|||Alte Straße 17|08344||16j|1rz|mo

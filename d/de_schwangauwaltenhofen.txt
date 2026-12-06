@@ -1,0 +1,36 @@
+@de_schwangauwaltenhofen|47.4|10.4|de|Schwangau-Waltenhofen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Gasthof am See|h|3|25|Forggenseestr. 81|87645||1g3|2je||1
+Maximilian Appartements|x||21|Marienstr. 16|87645||1g0|2kc|m|1
+Cafe-Pension-Gerlinde Schneidberger e.K.|x||19|Forggenseestr. 85|87645||||m|1
+Haus Kristall|x||9|Kreuzweg 24|87645||1f6|2jg|m|1
+Gästehaus Moarhof|x||8|Moarweg 24|87645||1fv|2jp|m|1
+Landhaus Sillmann|x||6|König-Ludwig-Str. 74|87645||||m|1
+Landhaus Ziller|x||6|Forggenseestr. 57|87645||||m|1
+Ferienwohnung Guggemos|x||2|Moarweg 23|87645||1c5|261|m|1
+Gästehaus Sepp|x||2|Kreuzweg. 20|87645||||m|1
+Haus Renftle|x||2|König-Ludwig-Str. 62|87645||||m|1
+Landhaus "Beim Sepp"|x||2|Georgstr. 26|87645||||m|1
+Ferienhaus Sommer|x||1|König-Ludwig-Str. 61|87645||||m|1
+Ferienidyll am Forggensee|x||1|Afrastraße 6|87645||||m|1
+Ferienwohnung "Königlicher Schloss & Alpenblick"|x|4|1|Ulrichstr. 28|87645||||m|1
+Ferienwohnung Allgäuglück|x|4|1|Afrastr. 6|87645||||m|1
+Ferienwohnung Biechteler|x||1|Martinstr. 6|87645||||m|1
+Ferienwohnung Brebeck|x||1|Forggenseestr. 93|87645||||m|1
+Ferienwohnung Eichhorn|x||1|Forggenseestr. 93|87645||||m|1
+Ferienwohnung Forggensee/ Bilgram|x||1|Marienstr. 10|87645||||m|1
+Ferienwohnung Fussenegger|x||1|König-Ludwig-Str. 63|87645||1f9|2k5|m|1
+Ferienwohnung Guggemos|x||1|Moarweg 23|87645||1c5|261|m|1
+Ferienwohnung Janine|x||1|Forggenseestr. 50|87645||||m|1
+Ferienwohnung Schluttenhofer|x|3|1|Im Buigen 22|87645||||m|1
+Ferienwohnung Tegelbergblick 2|x||1|Tossoweg 9 / Whg. 3|87645||||m|1
+Ferienwohnung Walz|x||1|Martinstr. 8|87645||||m|1
+Ferienwohnung Weizbauer|x||1|König-Ludwig Str. 65|87645||||m|1
+Ferienwohnung in Schwangau/EG|x||1|Forggenseestr. 50|87645||||m|1
+Galerie- Ferienwohnung König Otto|x|5|1|Forggenseestr. 60|87645||||m|1
+Gästezimmer am Forggensee|x||1|Ulrichstr. 10|87645||||m|1
+Haus Kiefer|x||1|Kreuzweg 16|87645||||m|1
+Haus Loni Schäfer|x||1|Martinstr. 11|87645||||m|1
+Haus Sontheim|x||1|Martinstr. 14|87645||1co|189|m|1
+Landhaus Christopherus|x|3|1|Georgstr. 3|87645||||m|1
+Ferienwohnungen Krehl|ap||||||1f5|2j2|mo

@@ -1,0 +1,9 @@
+@de_schwanau|48.2|7.6|de|Schwanau
+Erbprinzen|mh||||||1fc|17h|o
+Hauck|mh||||||19d|1d8|o
+Schwanau|h|3||Waldweg 43|77963||17z|1dm|o
+Seehotel Europa|h|||Gewerbestraße 5|||18t|1ck|o
+Bio Benno|ap||||||1gd|156|mo
+Hôtel (nom non renseigné)|h|||Am See 1|77963||193|1ci|mo
+Meyerhof - Gästehaus|ch|||Hauptstraße 4|77963||102|16o|mo
+Sonnenhostel|ap|||Nonnenweierer Hauptstraße 18|||15m|196|mo

@@ -1,0 +1,5 @@
+@de_rauhenebrach|49.7|10.3|de|Rauhenebrach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gästehaus Leonie|mh||||||154|1hm|o
+Maison d'hôtes (nom non renseigné)|mh||||||1c1|22r|mo
+Schlafstaelle|x|||Am Spreubach 10|96181||1g7|1jn|m|1

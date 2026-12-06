@@ -1,0 +1,11 @@
+@de_pfungstadt|49.6|8.4|de|Pfungstadt
+Bistro Pension Prestige|mo||||||1ks|1hw|o
+Geibel|mh|||Gernsheimer Straße 73a|64319||1i3|17k|o
+Hotel Zum Lamm|h|||Darmstädter Straße 51|64319||1mt|1ab|o
+Hotel absolute Golfresort Gernsheim|h||||||1ff|10c|o
+Hotel-Restaurant Rheinischer Hof|h||||||1ju|1hn|o
+PFU Hotel Pfungstadt|mo|||Retfordstraße 4|64319||1lz|1gf|o
+Pension Feldblick|mh||||||1o3|19z|o
+Zimmervermietung Bokrant|mh|||Industriestraße 7b|64319||1o4|1a1|o
+Motel (nom non renseigné)|mo||||||1mr|1e1|mo
+Naturfreundehaus Moorhaus|ch|||Bergstraße 180|64319||1dm|1lu|mo

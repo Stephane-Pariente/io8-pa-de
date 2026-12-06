@@ -1,0 +1,12 @@
+@de_badoldesloe|53.6|10.2|de|Bad Oldesloe
+Good Morning Hotel|h||140|Sandkamp 12|23843||1iz|12v|o
+Haus Emmaus|ah|||Glinde 23|||1mb|u4|o
+Haus St. Ansgar|h||||||1pw|yl|o
+Hotel Hinz|h|||Hamburger Straße 17|23843||1lr|1ay|o
+Hotel Oldesloer Hof|h||||||1lt|1b0|o
+Jugendhaus St. Benedikt|ah|||Schloßstraße 35|||1q4|z6|o
+Landhaus Nütschau|h||||||1qg|wn|o
+Restaurant Wiggers|h|||Bahnhofstraße 33|23843||1lr|1ec|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1q9|z1|mo
+Chalet (nom non renseigné)|ch||||||1qm|112|mo
+Meins Ferienwohnung|ap||||||1sy|12c|mo

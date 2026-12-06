@@ -1,0 +1,4 @@
+@de_elmenhorst|53.6|10.1|de|Elmenhorst
+Dorfkrug Grabau|mh||6||||1kh|1ch|o
+Alte Trocknung|mh|||Bargfelder Straße 8|23869||1a5|193|o
+Pension Elmenhorst|mh||||||19t|19e|o

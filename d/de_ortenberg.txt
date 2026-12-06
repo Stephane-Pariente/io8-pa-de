@@ -1,0 +1,7 @@
+@de_ortenberg|48.3|7.8|de|Ortenberg
+Landgasthof Rotlipp|h||10|Rotlippstraße 53|63683||fte|9kp|o
+Jugendherberge Schloss Ortenberg|ah|||Burgweg 21|77799||13v|1c6|o
+Pension Schlözer|mh|||Sudetenstraße 9|63683||fvd|9mg|o
+Schauer|mh|||Hauptstraße 60|63683||fr5|9jy|o
+Amaostays|ap||||||12t|14r|mo
+Ferienwohnungen Brunnenhöfe|ap|||Brunnenstraße 37|63683||fx0|a6e|mo

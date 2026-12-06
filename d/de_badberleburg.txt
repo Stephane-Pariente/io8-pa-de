@@ -1,0 +1,31 @@
+@de_badberleburg|50.8|8.1|de|Bad Berleburg
+Altes Museum|h||20|Goetheplatz 3|57319||1xl|28g|o
+Hotel Fliegendes Klassenzimmer|h|3|18|Goetheplatz 2|57319||1xi|289|o
+Landgasthof Restaurant Laibach|h||12|Auf dem Laibach 1|57319||22h|2o1|o
+Hotel-Pension "Haus Erna"|mh||11|Hochstraße 7|57319||1yc|288|o
+Pension Hof Dambach|mh||10|Hof Dambach 1|57319||2d1|2vh|o
+Bauernhofpension Steffes Hof|mh||9|Weidenhäuser Straße 8|57319||1hp|21w|o
+Café Hof Klingelbach|mh||8|Am Sengelsberg 20|57319||1wf|26d|o
+Berleburger Hof|h||7|Ederstraße 18|57319||1wc|28c|o
+Gästehaus Schwarzenauer Mühle|mh||6|Gasse 7|57319||1ph|2un|o
+Pension Haus Langenbach|mh|3|6|Trufterhainstraße 1|57319||1zu|29e|o
+Landgasthof "Jagdstuben Grünewald"|mh||5|Grünewald 1|57319||1x1|1qw|o
+Landhaus Elisabeth|mh||5|Hochstraße 52|57319||1zr|29f|o
+Gasthof & Pension Hof Schalsbach|h||4|Im Scharlsbach 3|57319||22h|37c|o
+Haus Waldland|mh||4|Am Klingelbach 32|57319||1vo|27a|o
+Landgasthof Wittgensteiner Schweiz|mh||3|Teiche 2|57319||22j|2xm|o
+Reiter- und Ponyhof Klein|mh||3|Weidenhäuser Straße 5|57319||1hp|22a|o
+Dienst|mh||2|Ulmenweg 3|57319||1vw|278|o
+Gasthof Renno|mh||2||||1op|2w7|o
+Alte Schule|h|3||Goetheplatz 1|57319||1xj|28g|o
+Bed & Breakfast Forellenhof|mh|||Hellweg 11|57319||259|1e3|o
+Berggasthof Didoll|mh|||Didoll 1|57319||1bt|2ui|o
+Gasthof Schöne Aussicht|h|||Zur Aussicht 1|57319||1i5|29k|o
+Gasthof-Pension Kassel|mh|||Alexander-Mack-Straße 7|57319||1pk|2v9|o
+Gasthof-Pension Schmelzhütte|mh|||Schmelzhütte 1|57319||2m1|2r6|o
+Haus Sandkuhl|mh|||Im Gunzetal 19|57319||1vq|26y|o
+Hof Dödesberg|mh|||Dödesberg 2|57319||2bb|2kp|o
+Hof Kilbe|mh|||Am Kilbe 1|57319||1vb|1r0|o
+Schäferhütte|h|||Burbachweg 2|57319||29h|2i3|o
+Cafe Hainbach|ap|||Hainbachweg 3|57319||1l2|2hn|mo
+Ferienwohnung Wisentsteig|ap|||An der Helle 14|57319||239|1g2|mo

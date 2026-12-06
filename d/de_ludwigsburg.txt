@@ -1,0 +1,26 @@
+@de_ludwigsburg|48.7|9.0|de|Ludwigsburg
+Auszeit Sport - Hostel Ludwigsburg|ah|||Fuchshofstraße 66|71638||1hg|1o3|o
+Best Western Favorit|h|3||Gartenstraße 18|71638||1ic|1fo|o
+Campuszwei|h||||||1hr|1hv|o
+City Hotel Ludwigsburg|h|||Keplerstraße 2|71636||1gt|1f3|o
+City Oase Lb|h|||Friedrichstraße 43|71638||1gm|1hu|o
+Goldener Pflug|h|4||Dorfstraße 4|71636||1fk|18n|o
+Gästezimmer Ute Bauer|h|||Steinheimer Straße 42|71642||1my|21i|o
+HARBR. hotel|h|||Leonberger Straße 6|71638||1gy|1gc|o
+Harbr Boardinghouse|h|||Wilhelm-Bleyle-Straße 6|||1ho|1ex|o
+Hotel Bergamo|h|||Bauhofstraße 4|71634||1jo|1gz|o
+Hotel Kronen Stuben|h|||Kronenstraße 2|71634||1jd|1gy|o
+Hotel Mörike|h|||Mörikestraße 126|71636||1i1|1a4|o
+Hotel Westend|h|||Friedrich-List-Straße 26|71636||1ge|1cj|o
+Hotel ibis budget Ludwigsburg|h|||Pflugfelder Straße 18|||1hj|1ez|o
+Jugendherberge Ludwigsburg|ah|||Gämsenbergstraße 21|71640||1la|1pa|o
+Komfort Hotel|h|||Schillerstraße 19|71638||1hw|1fb|o
+Kronenstuben|h|||Kronenstraße 2|||1jc|1gz|o
+NH Hotel Ludwigsburg|h|3||Pflugfelder Straße 36|71636||1h3|1ex|o
+Pension Kleinle Bühler|h||||||1mh|21j|o
+Poseidon|h|||August-Bebel-Straße 1|71634||1ks|1cx|o
+Rössle|h|||Eglosheimer Straße 1-3|71636||1fp|18r|o
+Schlosshotel Monrepos|h|4||Monrepos 22|||1pc|1a9|o
+Siebenschläfer|mh|||Thuner Straße 1|71636||1h7|1ee|o
+Villa Joret|h|||Friedrichstraße 76|71638||1gk|1jo|o
+nestor Hotel|h||||||1h7|1ig|o

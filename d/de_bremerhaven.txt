@@ -1,0 +1,40 @@
+@de_bremerhaven|53.3|8.4|de|Bremerhaven
+Atlantic Hotel Sail City|h|4|120|Am Strom 1|27568||1vg|1c9|o
+nordsee Hotel Bremerhaven Fischereihafen|h||116|Am Schaufenster 7|27572||1pt|1fn|o
+The Liberty|h|4|98||||1wc|1c5|o
+B&B Hotel Bremerhaven|h|2|88|Barkhausenstraße 3|27568||1x4|1bt|o
+Arthotel ANA Nautic|h|3|86||||1yn|1hw|o
+Hotel Haverkamp|h|4|85|Prager Straße 34|27568||1vo|1ea|o
+Hotel Amaris|h||48|Elbestraße 18|27570||1tt|1gq|o
+City Hotel Bremerhaven|h|3|42|Schillerstraße 8|27570||1t7|1hk|o
+Schulschiff Deutschland|h||30|Lloydplatz|27568||1wi|1bu|o
+Atlantic Hotel am Flötenkiel|h|||Nordstraße 80|27580||23d|1i7|o
+Best Western Plus Hotel|h|||Fischkai 2|27572||1pt|1en|o
+Columbus|h|||Lange Straße 141-145|27580||21a|1g7|o
+Hanseat|mh|||Neuelandstraße 18|||20y|1gg|o
+Haverkamp Suites|h||||||1vk|1e5|o
+Hotel Adena|h|||Am Leher Tor 2|27568||1xy|1dy|o
+Hotel Wurster Kroog|h|||Wurster Straße 64|27580||24j|1hf|o
+Hotel am Theaterplatz|h|||Schleswiger Straße 3|27568||1va|1ei|o
+Hotel an der Karlstadt|h|||An der Karlstadt 35|27568||1us|1f5|o
+Landhaus|h|||Weserstraße 2|27572||1fk|1k9|o
+Metropol|h||||||20r|1el|o
+Nordsee Hotel|h|||Theodor-Heuss-Platz 14-18|27568||1v5|1eg|o
+Nordstern|mh|||Schifferstraße 53|27568||1x4|1c1|o
+Premier Inn Bremerhaven|h|||Schleusenstraße 3|27568||1xm|1a4|o
+havenhostel Bremerhaven|ah|||Bürgermeister-Smidt-Straße 209|27568||203|1ah|o
+im jaich boardinghouse bremerhaven|mh|||Am Leuchtturm 1|27568||1wq|1b1|o
+im-jaich hotel bremerhaven|h|||Am Neuen Hafen 19|27568||1x3|1as|o
+limehome|h|||Kantstraße 4|27568||1zw|1ar|o
+Alberts Huus|ch|||An der Königsheide 17|27578||29q|1jn|mo
+Appartement touristique (nom non renseigné)|ap|||Rickmersstraße 58|27568||20k|1d9|mo
+Ferienhaus Fishtown|ch|||Kattowitzer Straße 24|27578||23v|1lf|mo
+Ferienwohnung "Melissa"|ch|||Goethestraße 59|27576||201|1e3|mo
+Ferienwohnung Antje|ap||||||1os|1hv|mo
+Ferienwohnungen am Weserdeich|ap|||Verdener Straße 26|27570||1tb|1ew|mo
+Ferienwohnungen an der Weser|ap||||||1wm|1ca|mo
+Haus am Park|ch|||Mathilde-Lehmann-Straße 3|27574||1t8|1mw|mo
+Maison d'hôtes (nom non renseigné)|mh|||Weserstraße 224|||1o7|1ha|mo
+Ventana|ap||||||1vl|1e7|mo
+Weserperle|ap|||Nelkenstraße 9|||1t1|1hf|mo
+apartmenthouse Fährbrücke|ap||||||1uk|1g4|mo

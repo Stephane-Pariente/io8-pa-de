@@ -1,0 +1,21 @@
+@de_eschlkam|47.4|8.4|de|Eschlkam
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof zur Post|pe|||Waldschmidtstraße 14|93458|||||1
+Hotel Böhmerwald|h|||Siegmund-Adam-Straße 54|93458|||||1
+Parkhotel Böhmerwald|h|||Siegmund-Adam-Straße 54|93458||enl|zd7|o
+Schwarzbauernhof|pe|||Rohrweg 5|93458|||||1
+Schützenhof|ap|3|12|Hahnenbergweg 6|93458||lg1|un|mo
+Bauernhof Fischer|ap|||Hauptstraße 22|||eln|z1w|mo
+Breu Elisabeth|ap|||Leming 3|93458||||m|1
+Ferienhaus Späth|ap|||Gaishof 32|93458||1cl|9c9|m|1
+Ferienhof Heuhofermühle|ap|||Heuhofermühle 1|93458||||m|1
+Ferienwohnung Wollinger|ap|||Am Pfarrhang 1|93458||||m|1
+Grislhof|ap|||Tradtweg 12|93458||||m|1
+Gästehaus Fischer Erika|x|||Am Sommerturm 18|93458||||m|1
+Gästehaus Meier Ferienwohnung und Camping|cp|||Hauptstraße 24|93458||||m|1
+Mirtl-Hoarl-Hof|ap|||Hauptstraße 22|93458||||m|1
+Ponyhof Adam - Urlaub auf dem Bauernhof|x|||Lehmgrubenstraße 34 a|93458||||m|1
+Roßadamhof|x|||Seugenhofer Straße 5|93458||||m|1
+Stuiberhof|ap|||Hinterbuchbergstraße 25|93458||||m|1
+Wofahanslhof|x|||Neumarker Straße 58|93458||||m|1
+Zimmermann Thomas|ap|||Jägershofer Straße 7|93458||||m|1

@@ -1,0 +1,4 @@
+@de_essenbach|0|0|de|Essenbach
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus Flori Bergmüller|pe|||Dorfstr. 60|84051|||||1
+Ferienwohnungen Heckinger|ap|||Mittelstraße 8a|84051||||m|1

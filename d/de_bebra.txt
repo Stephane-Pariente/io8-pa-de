@@ -1,0 +1,13 @@
+@de_bebra|50.8|9.6|de|Bebra
+Handwerker Hotel Bebra|ap|||Hessische Straße 2|36179||179|1lf|o
+Hessischer Hof|h|||Kasseler Straße 4|36179||1bw|1h1|o
+Hotel Röse|h|||Hersfelder Straße 1|36179||1ac|1im|o
+Landgasthaus Breitenbacher Hof|mh|||Hersfelder Straße 116|36179||17n|1ex|o
+Ferienhaus Else|ch|||Hersfelder Straße 120|36179||17l|1eu|mo
+Haus Bebra II|ch|||Berliner Ring 15a|36179||1km|26q|mo
+Haus Erika|ap|||Bachseite 19|36179||17q|1cx|mo
+Haus Nils|ch|||Breslauer Straße 39|36179||1bz|1mq|mo
+Haus Normann|ap|||Im Hopfengarten 1|36179||1qc|1s3|mo
+Haus Schmidt|ap|||Am Höberück 2|36179||17s|1dy|mo
+Hôtel (nom non renseigné)|h||||||168|1sh|mo
+Maison d'hôtes (nom non renseigné)|mh|||Am Tiefenbach 14|36179||13j|1cy|mo

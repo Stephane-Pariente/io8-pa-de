@@ -1,0 +1,5 @@
+@de_muhlhausenimtale|48.4|9.5|de|Mühlhausen im Täle
+Bodoni|h|||Bahnhofstraße 4|73347||1d1|17f|o
+Gasthof Falken|h|||Wiesensteiger Straße 18|73347||1co|172|o
+Gasthof Hirsch|h|||Gosbacher Straße 4|73347||1ct|17f|o
+Höhenblick|h||||||1e0|17m|o

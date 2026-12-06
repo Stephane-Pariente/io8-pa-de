@@ -1,0 +1,13 @@
+@de_burglengenfeld|49.0|11.9|de|Burglengenfeld
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Birkenblatt Hotel|h||||||1m3|131|o
+Das Kleine Stadthotel|h||||||1m4|12w|o
+Gasthof-Hotel-Café 3 Kronen|h|||Hauptstraße 1 und 19|93133||1m3|12s||1
+Reiterhof Schwanzlhof|mh||||||1qx|12v|o
+Simmernhof Mossendorf|pe|||Mossendorf 4|93133|||||1
+Antikpalais Burglengenfeld|ap|||Bahnhofplatz 4|93133||||m|1
+Bartlhof-Ferienwohnungen-Zimmer|ap|||Mossendorf 2|93133||||m|1
+Ferienwohnung Gubernath|ap|||Oberer Mühlweg 15|93133||||m|1
+Ferienwohnung Jurastein|ap|||Josefine-Haas-Straße 7a|93133||||m|1
+Ferienwohnung Popp|ap|||Pilsheim 23|93133||||m|1
+Ferienwohnung Rittger|ap||||||1ih|12l|mo

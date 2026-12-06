@@ -1,0 +1,12 @@
+@de_rothenburgoberlausitz|51.1|14.8|de|Rothenburg/Oberlausitz
+Pension Cubana|mh||13|Görlitzer Straße 15|02929||1sq|1be|o
+Baumhaushotel|h||||||1ic|1ox|o
+Pension Schnieber|mh|||Grabenstraße 15|||1sx|1am|o
+Preussischer Hof|h|||Marktplatz 15|02929||1t8|1b1|o
+Zimmervermietung Küchler|mh|||Töpferweg 10|02929||1te|18c|o
+Zum alten Pfarrhaus|mh|||Badergasse 4|02929||1tc|1bp|o
+Weinlaube|ap||2||||1id|1ol|mo
+Baumbett|ap||||||1ij|1o8|mo
+Dichte Fichte|ap||||||1ig|1od|mo
+Erdhaus|ap||||||1i9|1ot|mo
+Verruchte Buche|ap||||||1ii|1oe|mo

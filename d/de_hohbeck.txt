@@ -1,0 +1,8 @@
+@de_hohbeck|52.9|11.3|de|Höhbeck
+Gasthaus Zum See|mh|||Schmiedestraße 1|29478||133|14o|o
+Hütten-Hotel Elbhöhe|h|||Am Elbufer 9|29478||1bi|v7|o
+Kastanienhof|mh|||Bergstraße 36|29478||1ax|uh|o
+Kutscher Ulli|mh||||||13d|143|o
+Lindenkrug|mh|||Fährstraße 30|29478||18v|17n|o
+Wanderreitstation Höhbeck|mh||||||178|z8|o
+Schräges Haus Vietze|ch||||||1ar|v3|mo

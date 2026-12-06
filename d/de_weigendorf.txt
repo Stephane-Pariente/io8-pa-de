@@ -1,0 +1,9 @@
+@de_weigendorf|49.3|11.4|de|Weigendorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Zum Bayerischen Johann|h||13|Lehentalstraße 16|91249||1lr|1bb|o
+Hotel-Pension "Haus Hubertus"|h|||Hubertussteig 3|91249|||||1
+Landhotel Sternwirt|h|||Schlossplatz 2-4|91249||1hf|1ks||1
+Pension Hubertus|mh||||||1j4|1bm|o
+Sternwirt Spa & Gästehaus|mh||||||1he|1kp|o
+Zum Alten Fritz|pe|||Hauptstraße 39 + 41|91249|||||1
+Naturfreundehaus Ernhüll|ch|||32|91249||1l7|1fl|mo

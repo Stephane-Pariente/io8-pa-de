@@ -1,0 +1,4 @@
+@de_goldkronach|49.9|11.5|de|Goldkronach
+Meister BÄR HOTEL|h|||Bernecker Straße 4|95497||v4|1g6|o
+Haus Annemarie|ap|||Sickenreuther Straße 61|95497||t8|1kh|mo
+Schwarzes Roß|ch||||||zd|1fp|mo

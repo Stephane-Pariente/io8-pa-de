@@ -1,0 +1,5 @@
+@de_petershausen|48.2|11.3|de|Petershausen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Hotel Poellners|h|||Fraunhoferring 5|85238|||||1
+Landgasthof Ostermeier|h||||||1hl|1f5|o
+Pöllners|h|||Fraunhoferring 5|85238||1og|1bn|o

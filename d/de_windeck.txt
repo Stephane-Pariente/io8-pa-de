@@ -1,0 +1,12 @@
+@de_windeck|50.6|7.4|de|Windeck
+DJH Jugendherberge Windeck-Rosbach - Wald-Jugendherberge|ah||42|Herbergsstraße 19|51570||1kc|1p3|o
+Bergischer Hof|h||8|Elmoresstraße 8|51570||1lf|1gz|o
+Hotel Restaurant Burgcafé|h|||Hauptstraße 82|51570||1ki|18h|o
+Hotel Willmeroth|h|||Preschlin-Allee 11|51570||1kl|1jr|o
+Landhaus Friedental|h|||Irsertalstraße 4|51570||13v|1hm|o
+PeSo's Landhaus|mh||||||18f|18k|o
+Pension Eulenhof|mh|||Im Eulenbruch 12|51570||1gg|1pm|o
+Werfener Hof|mh|||Zum Werferstein 57|51570||1c0|10i|o
+Baumhaus|ap||||||1md|1fk|mo
+Schäferwagen|ap||||||1m7|1fr|mo
+Villa Schöneck|ch|||Schönecker Weg 10|51570||1jy|1fr|mo

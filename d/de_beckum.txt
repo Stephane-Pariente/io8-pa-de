@@ -1,0 +1,9 @@
+@de_beckum|51.6|7.8|de|Beckum
+Alt Vellern|h|4|31|Dorfstraße 21|59269||1fn|23i|o
+Casino Hotel|h||||||1k1|1q1|o
+Haus Wiese|h|||Wiesenstraße 7|59269||1kf|1q5|o
+Hotel dreams Beckum|h|||Soestwarte 1|59269||11d|204|o
+Ponyhof Hesseler|ah|||Hesseler 12a|59269||1iq|29p|o
+Pöpsel|h||||||12a|22g|o
+bei Kliewe im Westfälischen Hof|h|||Weststraße 33|59269||170|1tv|o
+Huxels-Kotten|ch||||||19v|1bp|mo

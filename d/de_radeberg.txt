@@ -1,0 +1,17 @@
+@de_radeberg|50.9|13.8|de|Radeberg
+108 (Gästehaus)|mo|||Bautzner Landstraße 398|||199|15c|o
+AaRa Hotel|h|||Robert-Blum-Weg 8a|01454||1ki|t1|o
+Hostel 47|ah||||||19z|139|o
+Kaiserhof|h|||Hauptstraße 62|01454||1ny|wk|o
+Lindenhof|mh|||Dr.-Rudolf-Friedrichs-Straße 32|01454||1py|wg|o
+Müllers Gasthof|mh|||Alte Hauptstraße 21|01454||1gf|xv|o
+Pension Leuthold|mh|||Badstraße 44|01454||1qd|wf|o
+Pension am Heiderand|mh||||||1ht|wc|o
+Sportwelt|h|||Am Sandberg 2|01454||1rs|wt|o
+Zum Goldbach|mh|||Alte Hauptstraße 10b|01454||1gp|x8|o
+Appartement touristique (nom non renseigné)|ap||||01454||1mt|xd|mo
+Ferienwohnung|ap|||Dr.-Albert-Dietze-Straße 5|||1nb|x5|mo
+Ferienwohnung Beyer|ap|||Pillnitzer Straße 30|||1lh|xv|mo
+Ferienwohnung Hofeditz|ap|||Wiesenweg 10|01454||1l6|we|mo
+Ferienwohnung Radeberg|ap|||Lessingstraße 11|||1lp|w1|mo
+Rittergut Leppersdorf|ap|||Röderstraße 6|||1x9|17j|mo

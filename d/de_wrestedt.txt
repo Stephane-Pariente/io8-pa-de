@@ -1,0 +1,4 @@
+@de_wrestedt|52.8|10.4|de|Wrestedt
+Pension Schulze|mh|||Emerner Straße 3|29559||zg|1vk|o
+Wiesenblick|ap||1|Borner Weg 6b|29559||sl|1at|mo
+Maison d'hôtes (nom non renseigné)|mh||||||s5|1th|mo

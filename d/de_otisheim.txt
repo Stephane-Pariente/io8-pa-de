@@ -1,0 +1,5 @@
+@de_otisheim|48.8|8.7|de|Ötisheim
+Gasthaus Krone|h|||Maulbronner Straße 11|75443||18j|sa|o
+Gästehaus Sonnenblume|ap|||Quellenstraße 8|75443||17u|102|mo
+Gästewohnung Ötisheim|ap|||Am Brunnenhäusle 4|75443||187|sp|mo
+Hôtel (nom non renseigné)|h||||||193|t0|mo

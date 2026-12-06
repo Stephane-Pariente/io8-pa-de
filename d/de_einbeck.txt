@@ -1,0 +1,22 @@
+@de_einbeck|51.6|9.7|de|Einbeck
+Haus des Jugendrotkreuzes|ah||33|Borntal 3|37574||1tt|1dq|o
+Haus Johanna|mh||15|Bürgermeisterwall 8|37574||1ox|1bq|o
+Haus des Jugendrotkreuzes Einbeck Stadthaus|ah||10|Kohnser Weg 3A|37574||1pi|17o|o
+TangoBrücke|mh||3|Lange Brücke 1|37574||1ol|1at|o
+Bierstadt Hotel|h||||||1or|1a8|o
+Einbecker Hof|h|||Neuer Markt 20|37574||1ow|1bc|o
+Einbecker Sonnenberg|h||||||1s6|1n5|o
+Gästehaus Huldersun|mh|||Dorfstraße 10|||1me|xz|o
+Gästehaus Niedersachsen|h||||||1vz|14p|o
+Gästehaus am Mühlenwall|mh|||Benser Straße 28|37574||1nk|19v|o
+Hotel FREIgeist|h|||Tiedexer Tor 5|37574||1p7|18c|o
+Hotel Goldener Löwe|h|||Möncheplatz 10|37574||1ok|1ba|o
+Hotel Hasenjäger|h|||Hubeweg 119|37574||1sn|1c0|o
+Hotel Panorama|h|||Mozartstraße 2|37574||1q5|1e9|o
+InnStadthotel|h|||Tiedexer Straße 1|37574||1or|1a3|o
+Landhaus Greene|h|||Steinweg 5|37574||1zx|1vq|o
+Fewo Teutsch (Wohnung I)|ap||4|Ahlshäuser Endestraße 19|37574||1hg|252|mo
+Fewo Teutsch (Wohnung II)|ap||2|Ahlshäuser Endestraße 25|37574||1h8|24x|mo
+Chalet (nom non renseigné)|ch|||Clusweg 2a|37574||1vv|18k|mo
+Ferienhaus im Wehrturm|ch|||Hullerser Mauer 17|37574||1oq|19h|mo
+Fischers Ferienwohnung|ap||||||1mh|s7|mo

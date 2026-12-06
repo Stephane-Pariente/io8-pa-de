@@ -1,0 +1,3 @@
+@de_reichertshausen|48.3|11.4|de|Reichertshausen
+Gasthof Fuchs|mh|||Pfaffenhofener Straße 8|85293||1am|u5|o
+Hotel Lindermeir|h|||Münchener Straße 4|85293||1a1|tw|o

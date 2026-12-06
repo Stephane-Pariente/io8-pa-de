@@ -1,0 +1,3 @@
+@de_adelsheim|49.2|9.2|de|Adelsheim
+Schloss Sennfeld|h||11|Schloßstraße 14|74740||1ef|1fi|o
+Landgasthof Krone|mh||||||179|1jb|o

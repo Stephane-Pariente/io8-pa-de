@@ -1,0 +1,7 @@
+@de_eschede|52.5|10.0|de|Eschede
+Freizeitheim Marwede|ah||9|Bargfelder Weg 34|||1sp|2mx|o
+Deutsches Haus|h|||Albert-König-Straße 8|29348||1ss|1u2|o
+Gästehaus Schaper|mh|||Südstraße 1|29348||1sj|1uf|o
+Wassermühle Eldingen|mh|||Im Brande 4|||1gl|2l0|o
+Heidegut Eschede|ch||||||1x5|1tw|mo
+Voigtshof|ap|||Heuweg 5|29348||1ue|1b1|mo

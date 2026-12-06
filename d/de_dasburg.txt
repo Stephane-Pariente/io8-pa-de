@@ -1,0 +1,5 @@
+@de_dasburg|49.9|6.0|de|Dasburg
+Bei Jul|mh||||||15b|111|o
+Hotel Daytona|h|||Hauptstraße 3|54689||159|10s|o
+Waldjugendheim Dasburg|ah|||Hauptstraße 25|54689||14y|11y|o
+Chalet (nom non renseigné)|ch||||||16b|12p|mo

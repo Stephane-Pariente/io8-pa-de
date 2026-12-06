@@ -1,0 +1,6 @@
+@de_gerstetten|48.4|9.8|de|Gerstetten
+Engel|h||||||1eh|1qn|o
+Hotel Hirsch|h|||Marktstraße 1|89547||1v0|17p|o
+Landgasthof Ochsen|mh|||Molkereistraße 7|89547||1kz|21v|o
+Chalet (nom non renseigné)|ch||||||1uh|1yb|mo
+Ferienwohnung Weilerbauer|ap|||Weilerstraße 21|89547||1io|2k8|mo

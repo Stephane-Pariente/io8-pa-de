@@ -1,0 +1,6 @@
+@de_embsen|53.0|10.2|de|Embsen
+Gasthaus Kruse|mh|||Im Dorfe 6|21409||1hp|zv|o
+Gasthof Stumpf|h||||||1dl|138|o
+Pension Fricke|mh|||Parkstraße 24|21409||1ci|16l|o
+Ferienhaus Embsen Yanic & Felix|ch||3|Häcklinger Weg 17|21409||1ep|17u|mo
+Appartement touristique (nom non renseigné)|ap|||Im Winkel 45|21409||1cd|14o|mo

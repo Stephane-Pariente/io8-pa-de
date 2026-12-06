@@ -1,0 +1,20 @@
+@de_trittenheim|49.7|6.7|de|Trittenheim
+Weingut Ansgar Clüsserath|mh||4||||ya|1je|o
+Ferienweingut Monzel|mh|4||Im Weingarten 5|54349||xs|1ie|o
+GEORG CLÜSSERATH - Weingut & Gästehaus|h|||Moselweinstraße 35|54349||xu|1jh|o
+Gästehaus Bollig|mh|||Moselweinstraße 8|54349||x5|1j4|o
+Gästehaus Lentes|mh||||||xi|1j8|o
+Gästehaus Norbert Sermann|mh|||Am Kreuzweg 5|54349||xw|1i6|o
+Gästehaus Spieleshof|mh|||Spielesstraße 5|54349||yc|1j8|o
+Hotel Krone|h|||Moselpromenade 9|54349||y2|1kf|o
+Hotel-Pension "Zum Dhrontal"|h||||||zd|1vf|o
+Seminarshof|mh||||||xt|1jl|o
+Weingut Gästehaus Moselkloster|mh|||Moselweinstraße 55|54349||y7|1jo|o
+Weingut Hubertus Clüsserath|mh||||||xa|1j3|o
+Weingut Ulrich Bollig|h||||||z6|1jb|o
+Weinhof Edgar Hermes|mh|||Brückenstraße 1|54349||xx|1jo|o
+Gästehaus Arnold und Helga Kirsten|ap|||Im Gospert 20|54349||zc|1it|mo
+Gästehaus Cabinett 1876|ap|||Laurentiusstraße 17|54349||y6|1io|mo
+Gästehaus Moselkloster|ch|||Moselweinstraße 55|54349||y9|1ji|mo
+Wein und Bett|ap||||||zq|1iy|mo
+Weingut Claes Schmitt Erben|ap|||Moselweinstraße 43|54349||y0|1ji|mo

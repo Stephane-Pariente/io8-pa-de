@@ -1,0 +1,5 @@
+@de_edingenneckarhausen|49.3|8.4|de|Edingen-Neckarhausen
+Heidelberger Land|h||||||10l|1sl|o
+Hotel-Restaurant Neckarperle|h|||Hauptstraße 449|68535||1ac|1jh|o
+Top Hotel|h|||Bismarckstraße 21|68535||15k|1lk|o
+Ferienwohnungen Baurenhof Koch|ap|||Bahnhofstraße 50|68535||12f|1mh|mo

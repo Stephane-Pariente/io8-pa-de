@@ -1,0 +1,39 @@
+@de_tettnang|47.5|9.4|de|Tettnang
+Apflauer Landliebe|h|||Apflauer Straße 11|88069||z2|1ne|o
+Berthold Birkle|mh||||||14g|1sh|o
+Ferienhof Egger|mh|||2|88069||yw|1pq|o
+Ferienwohnungen Riedmühle Tettnang|mh|||6|88069||1aj|1kb|o
+Gasthof Krone|h|||Bärenplatz 7|88069||1bn|1gh|o
+Gasthof Traube|h|||Storchenstraße 1|88069||1bn|1gr|o
+Gästehaus Schühle|mh|||Kirchstraße 23|88069||1bz|1gb|o
+Hotel Bären|h|||Bärenplatz 1|88069||1bp|1go|o
+Hotel Rad|h|||Lindauer Straße 2|88069||1bh|1gp|o
+Panorama|h|||Weinstraße 5|88069||1bz|1fw|o
+Ritter|h|3||Karlstraße 2-4|88069||1b0|1g7|o
+Südwind|mh|||Hochstraße 8|88069||1bp|1hp|o
+albergo24|mh|||Loretostraße 42|88069||19y|1gy|o
+Kathans Ferienwohnungen|ap||3|Krumbacher Straße 21|88069||1a1|1w4|mo
+Appartement touristique (nom non renseigné)|ap||||||yp|1zr|mo
+Carola’s Ferienwohnungen|ap|||Klosterstraße 14|88069||104|1zx|mo
+Ferien im Auszeithaus|ch|||Argentalstraße 7/1|88069||11t|1rn|mo
+Ferienhaus Hilebrand|ap|||Sputtenwinkelstraße 5|88069||19g|15v|mo
+Ferienhaus im Argental|ch|||Unterlangnau 20|88069||zp|1xl|mo
+Ferienhof Biegger|ap|||Biggenmoos 11|88069||1bc|1qd|mo
+Ferienhof Lanz|ap|||4|88069||z7|1tu|mo
+Ferienwohnung Bentele|ap|||12|88069||x8|1yq|mo
+Ferienwohnung Bucher|ap|||Hagenbuchen 5/1|88069||174|1du|mo
+Ferienwohnung Carli|ap|||Fünfkirchener Straße 43|88069||17v|1c7|mo
+Ferienwohnung Kiechle|ap|||2|88069||1ip|1lf|mo
+Ferienwohnung Längl|ap|||Argentalstraße 23|88069||11v|1s2|mo
+Ferienwohnung Nerz|ap|||9|88069||137|20k|mo
+Ferienwohnung Weishaupt|ap|||Dietmannsweiler 3|88069||17p|1zv|mo
+Ferienwohnung Zipfelglück|ap|||Dietmannsweiler 15|88069||17s|204|mo
+Ferienwohnungen Erath|ap|||1/1|88069||vy|1vt|mo
+Ferienwohnungen Weishaupt-Steffelin|ap|||1|88069||1dn|1og|mo
+Haus Schramm|ap|||10|88069||12q|1yx|mo
+Hofgut Willburger|ap|||8|88069||134|20m|mo
+Hopfenhof Locher|ap|||1|88069||1au|1kn|mo
+Kirschhof am Bodensee|ap|||22|88069||wt|1yh|mo
+Maison d'hôtes (nom non renseigné)|mh||||||18z|1rp|mo
+SmartApart Julia|ap|||Montfortstraße 17|88069||1bo|1g1|mo
+Zapfs Bauernhof|ap||||||ym|23i|mo

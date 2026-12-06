@@ -1,0 +1,8 @@
+@de_anklam|53.7|13.5|de|Anklam
+Am Stadtwall|h||18|Demminer Straße 5|17389||179|1el|o
+1A-Hotel|h|||Friedländer Landstraße 2|17389||15c|1gk|o
+Am Flugplatz|mh||||||11t|1dv|o
+Anklamer Hof|h||||||173|1gr|o
+Hotel Pommernland|h|||Friedländer Landstraße 20c|17389||139|1f2|o
+Hotel Schwarz|h|||Eckstraße 1a|17389||15n|1hq|o
+Vis a Vis|mh||||||178|1he|o

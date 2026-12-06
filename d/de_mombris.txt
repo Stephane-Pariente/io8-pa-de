@@ -1,0 +1,4 @@
+@de_mombris|49.9|9.0|de|Mömbris
+Die Pension Hauhof|mh||9|Hauhof 4|63776||17v|1iu|o
+Inge Bathon|mh|||Böhmerlandstraße 45|63776||188|1jw|o
+Landhotel Ölmühle|h|||Im Markthof 2|||1b0|1a8|o

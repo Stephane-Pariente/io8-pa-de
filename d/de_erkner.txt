@@ -1,0 +1,4 @@
+@de_erkner|52.3|13.6|de|Erkner
+Seminar- und Tagungshotel Bildungszentrum Erkner|h||250||||xb|15k|o
+Zimmer Erkner|mh||5|Neu Zittauer Straße 60|15537||wb|16x|o
+Fremdenzimmer|mh||||||zn|15h|o

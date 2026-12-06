@@ -1,0 +1,4 @@
+@de_monchweiler|48.0|8.3|de|Mönchweiler
+Adler|h||||||sx|xp|o
+Gasthaus Sonne (Hotel)|h||||||t0|1ap|o
+Zum Hirschen|h|||Herdstraße 23|78087||sj|yu|o

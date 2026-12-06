@@ -1,0 +1,6 @@
+@de_bernsdorf|50.6|12.5|de|Bernsdorf
+Deutsches Haus|h|||Kamenzer Straße 48|02994||5xm|c2t|o
+Goldener Stern|mh|||Untere Hauptstraße 50|09337||1ff|12z|o
+Landgasthof und Pension "Zur Ausspanne"|mh|||Kamenzer Straße 16|02994||5ti|c3a|o
+Pension "Zum Sonneneck"|mh|||Friedhofsweg 2|02994||5rs|bo3|o
+Pension Müller|mh||||||1fe|xe|o

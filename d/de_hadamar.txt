@@ -1,0 +1,3 @@
+@de_hadamar|50.3|7.9|de|Hadamar
+Hotel Lochmühle|h|||Lochmühler Weg|65589||1f9|15s|o
+Zur Sonne|h|||Mainzer Landstraße 119|65589||10x|119|o

@@ -1,0 +1,39 @@
+@de_stadtwehlen|50.8|13.8|de|Stadt Wehlen
+Wehlener Hof|mh||18|Markt 3|01829||17o|1so|o
+Pension Am Nationalpark|mh||15|Hofewiese 19|01829||184|1xg|o
+Pension und Gasthaus "Zur Alten Säge"|mh||11|Schustergasse 8a|01829||185|1lc|o
+Hotel Cafe Richter|h||10|Karl-Marx-Platz 4|01829||17h|1sn|o
+Haus Wehlen|mh||4|Pirnaer Straße 36|01829||18h|1ky|o
+Zur Fähre|mh||4|Fährstraße 4|01829||170|1sx|o
+Herrenhaus Orangella|mh||3|Pirnaer Straße 163|01829||16e|1ou|o
+Bed & Breakfast Wehlen|mh|||Lohmener Straße 2|01829||17p|1sk|o
+Elbruh|mh|||Mennickestraße 28|01829||180|1uf|o
+Manufakturhotel|h|||Markt 9|01829||17j|1su|o
+Pension "Stettin"|mh|||Pirnaer Straße 3|01829||197|1jd|o
+Pension & Gasthaus Bauernhäus'l|mh|||Bahnhofstraße 4|01829||16x|1sq|o
+Pension Elbterrasse|mh|||Kirchstraße 6|01829||17o|1t6|o
+Pension Eugenie|mh|||Pirnaer Straße 132|01829||17e|1r9|o
+Pension Fährblick|mh|||Fährstraße 3|01829||16z|1st|o
+Pension Haus Ruth|mh|||Pirnaer Straße 118|01829||17j|1rw|o
+Pension Prietzel|mh|||Pirnaer Straße 12|01829||193|1jw|o
+Pension Taubennest|mh|||Bahnhofstraße 6|01829||170|1t5|o
+Schützenhaus|ah|||Hausberg 10|01829||17m|1r9|o
+Alles Gute Wehlen|ap||||||170|1sz|mo
+Chalet (nom non renseigné)|ch|||Hofewiese 4|01829||18b|1vs|mo
+Elbresidenz|ch|||Mennickestraße 29|01829||180|1uh|mo
+Fahrradverleih und Ferienwohnungen Langer|ap||||01829||16w|1sy|mo
+Ferienhaus Elbblick|ch|||Hofewiese 18|01829||186|1xd|mo
+Ferienhaus Frohberg|ch|||Mennickestraße 26|01829||17y|1ub|mo
+Ferienhaus Heinrich|ch|||Pirnaer Straße 62|01829||182|1me|mo
+Ferienhaus Mehnert|ch|||Bahnhofstraße 2|01829||16w|1sj|mo
+Ferienhaus „Bei Hempels“|ch|||Pirnaer Straße 35|01829||18o|1kv|mo
+Ferienwohnung Lange|ap|||Pirnaer Straße 51|01829||18f|1lk|mo
+Ferienwohnung Liebezeit|ap|||Hofewiese 9|01829||18a|1we|mo
+Ferienwohnung Wiesenblume|ap|||Mittelweg 12|||18l|1lm|mo
+Haus Cosel|ch|||Mennickestraße 37|01829||187|1v6|mo
+Hof Sonnhild|ch|||Teichweg 5|01829||18p|1jz|mo
+Mathe|ap||||||173|1t7|mo
+Villa Elbestrand|ap|||Pirnaer Straße 156|01829||16m|1p4|mo
+Wehlener Landhaus|ch|||Hausberg 6|01829||17l|1rn|mo
+Wehlener Stadtgut|ap|||Lohmener Straße 41|01829||185|1o7|mo
+Zu Gast bei Onkel Fritz|ap|||Pirnaer Straße 13|01829||19b|1k4|mo

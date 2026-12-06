@@ -1,0 +1,12 @@
+@de_auebadschlema|50.4|12.5|de|Aue-Bad Schlema
+Blauer Engel|h|4|39|Altmarkt 1|08280||1fu|1jw|o
+Altes Huthaus|mh|||Schwarzenberger Straße 96|08280||1cn|1o4|o
+Hotel am Kurhaus|h|||Richard-Friedrich-Straße 16|08280||1ji|18r|o
+Kurhotel|h|||Markus-Semmler-Straße 73|08280||1j8|18i|o
+Pension Edelhof|mh|||An den Teichen 7d|08280||1rm|1nr|o
+Pension Eitler|h|||Zechenweg 2|08280||1mu|1dt|o
+Pension Hähnel|mo|||Sonnenleithe 2|08280||1gp|1n5|o
+Pension Siegmar|h||||||1jb|196|o
+Sachsenhof|mh||||||1js|16s|o
+Ferienwohnung Andrea|ap|||Am Kohlweg 1|08280||1m5|1fo|mo
+Motel (nom non renseigné)|mo||||||1fl|1ln|mo

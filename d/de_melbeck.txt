@@ -1,0 +1,5 @@
+@de_melbeck|53.0|10.2|de|Melbeck
+Amethyst|h||||||1ic|1ox|o
+Hotel Lüneburg Süd|mo|||Am Alten Werk 4|21406||1f4|1bj|o
+Zum Lindenhof|h|||Uelzener Straße 19|21406||1dp|1mz|o
+Chalet (nom non renseigné)|ch||||||1b1|1t5|mo

@@ -1,0 +1,4 @@
+@de_buch|49.9|7.2|de|Buch
+Hotel & Restaurant Zum Mühlental|h|2||Mühlenweg 2a|56290||1h3|1g1|o
+Hotel Zum Mühlental - Gästehaus Hanna|h|2||Im Dorf 8|56290||1h0|1g4|o
+Ferienwohnungen Zum Mühlental|ap|||Am Steinacker 6|56290||1h9|1gl|mo

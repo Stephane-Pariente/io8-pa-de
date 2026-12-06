@@ -1,0 +1,4 @@
+@de_haigerloch|48.2|8.7|de|Haigerloch
+Hotel Café Leda|h|||Marktplatz 2|72401||1aa|t0|o
+Hotel Restaurant Krone|h|||Oberstadtstraße 47|72401||19w|sg|o
+Pension Kohle|mh|||Sattelackerweg 3|72401||181|wt|o

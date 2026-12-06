@@ -1,0 +1,9 @@
+@de_nottuln|51.7|7.2|de|Nottuln
+Annette-von-Droste-Hülshoff-DJH Jugendherberge Nottuln|ah|||Sankt-Amand-Montrond-Straße 6|48301||1qf|15z|o
+Drachenhaus|mh|||Lindenstraße 8|48301||1j7|1q6|o
+Gasthaus Stevertal|h||||||1v7|1eg|o
+Hotel Gasthof Kruse|h|||Hagenstraße 50|48301||1ss|178|o
+Landgasthaus Arning|h||||||1tu|1fw|o
+Marienhof|h|||Baumberg 19|48301||20a|1d8|o
+Rosenboom|h||||||1sc|17r|o
+Zur Alten Post|h|||Roxeler Straße 5|48301||1tk|1ng|o

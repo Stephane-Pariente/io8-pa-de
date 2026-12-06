@@ -1,0 +1,17 @@
+@de_flintsbachaminn|47.6|12.0|de|Flintsbach am Inn
+Bauernhof Moarhof|mh|||Meierfeldweg 1|83126||zt|z2|o
+Berghupferl-Alm|mh||||||yi|yz|o
+Dannerwirt|h|||Kirchplatz 4|83126||zb|y3|o
+Falkenstein|h|||Kufsteiner Straße 6|83126||y2|yx|o
+Gasthaus Heubergstüberl|mh|||Kufsteiner Straße 155|83126||sj|16s|o
+Pension Petersklause|mh|||Kufsteiner Straße 72|83126||vq|12p|o
+Ferienwohnung Hilpert|ap||2||||vt|12n|mo
+Ferienwohnung Fanese|ap|||Markbachstraße 8|83126||v6|12x|mo
+Ferienwohnung Wolfsgrube|ap|||Wolfsgrubenweg 15|83126||yw|vc|mo
+Finkl-Hof|ap|||Maiwandstraße 1|83126||xj|z7|mo
+Fischer|ap|||Tatzelwurmstraße 27|83126||yj|v5|mo
+Fleischmann|ap|||Riesenbergweg 3|83126||x7|y6|mo
+Hinterhafnacher|ap|||Wildbarrenweg 20|83126||ta|157|mo
+Oberschopper|ap|||Petersbergweg 1|83126||xe|z2|mo
+Rieder|ap|||Ried bei Einöden 13|83126||s3|15o|mo
+Vorderhafnach|ap|||Wildbarrenweg 18|83126||td|155|mo

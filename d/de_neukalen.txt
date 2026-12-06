@@ -1,0 +1,14 @@
+@de_neukalen|53.7|12.6|de|Neukalen
+Chalet (nom non renseigné)|ch||||||yt|1hs|mo
+Chalet (nom non renseigné)|ch|||An der Peene 1|17154||yx|1ik|mo
+Gutshaus Schwarzenhof|ap||||||19q|1jl|mo
+Haus 1|ch||||||15f|1n7|mo
+Haus 2|ch||||||15e|1n9|mo
+Haus 3|ch||||||15e|1na|mo
+Haus 4|ch||||||15c|1na|mo
+Haus 5|ch||||||15c|1n9|mo
+Haus 6|ch||||||15b|1n8|mo
+Haus 7|ch||||||15a|1n7|mo
+Haus 8|ch||||||159|1n6|mo
+Haus 9|ch||||||15d|1nb|mo
+Rote Mühle|ap|||Salemer Weg|17154||wa|1is|mo

@@ -1,0 +1,12 @@
+@de_seelbach|48.1|7.8|de|Seelbach
+Gästehaus Martha|mh||||||1ov|12l|o
+Landgasthof Ochsen|h|||Schuttertalstraße 5|77960||1h2|15v|o
+Schmieders Ochsen|h|||Hauptstraße 100|77960||1om|12c|o
+Schwarzwälder Hof|h|||Tretenhofstraße 76|77960||1jg|13y|o
+'s Baumhaus Dörfle|ap||||||1jp|145|mo
+Augensteins Burgzimmer|ch||||||1sn|1dj|mo
+Bechererhof Prinzbach|ap||||||1nx|1ii|mo
+Ferienhof Lenzlisberg|ch|||Lenzlisberg 1|77960||1he|17b|mo
+Haghof Glatz|ap||||||1oj|17h|mo
+Haus Sonnenstrahl|ap||||||1qr|17j|mo
+Schlossberg-Ranch|ch||||||1t0|1dz|mo

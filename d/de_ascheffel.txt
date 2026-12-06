@@ -1,0 +1,6 @@
+@de_ascheffel|54.2|9.5|de|Ascheffel
+Seminarzentrum Panorama-Hotel Aschberg|h||30|Aschberg 3|24358||1ob|1gz|o
+Jugendgästehaus Aschberg|ah|||Aschberg 1|24358||1o9|1hc|o
+Waldjugend|mh||||||1v3|1ho|o
+Haus 1|ch||||||1is|1mr|mo
+Haus 2|ch||||||1iq|1ms|mo

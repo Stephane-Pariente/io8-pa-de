@@ -1,0 +1,5 @@
+@de_schierling|48.5|13.2|de|Schierling
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Bräustüberl Schierling|h|||Rathausplatz 11|84069|||||1
+Hotel VIVO|h|||Hauptstraße 13|84069|||||1
+Kirchenwirt|h|||Hauptstraße 32|84069||1g0|1fg||1

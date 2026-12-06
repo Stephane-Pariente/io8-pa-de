@@ -1,0 +1,3 @@
+@de_trollenhagen|53.4|13.1|de|Trollenhagen
+Hotel Hellfeld|h|||Hellfelder Straße 15|17039||1j3|1e0|o
+Waldhotel Podewall|h|||Fuchsberg 1|17039||1q2|1bt|o

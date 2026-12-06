@@ -1,0 +1,16 @@
+@de_osterburgaltmark|52.6|11.4|de|Osterburg (Altmark)
+Pension "Am Großen Markt"|mh||4|Großer Markt 13|39606||1h5|2qd|o
+Ferien-, Monteur- und Gästehaus Rossau|mh||2||||1h2|1vj|o
+Hundepension vom Biesegrund|mh|||60|39606||1ut|2xy|o
+Landhotel Keck|h|4||Kosterende 16|39606||1a2|313|o
+Meseberger Krug|mh|||Maierbuscher Straße 1|39606||1le|352|o
+Osterburger Zimmerservice|mh|||Am Bültgraben 4|39606||1dl|2qh|o
+Pension "Zum Kanzler"|h|||Stendaler Straße 10|39606||1fs|2qd|o
+Pension Grube|h|||Breite Straße 26|39606||1gn|2q2|o
+Pensionbetrieb und Reiterstation Gut Dobbrun|mh|||Dobbrun 7|39606||1s3|2xn|o
+Zimmervermietung Weidner|mh|||Breite Straße 31|39606||1gk|2py|o
+Monteur- und Gästewohnung Böllstorf GbR|ap||3|Bismarker Straße 12|39606||1g8|2ph|mo
+Gäste-, Biker- und Ferienwohnung Böllstorf|ap||2||||1fp|2qz|mo
+Ferien-, Gäste- und Monteurzimmer Böllstorf|ap||||||1fs|2qm|mo
+Ferienhaus Hexenhäuschen|ap|||Gladigauer Dorfstraße 43|39606||1c1|1cd|mo
+Privat- und Monteurzimmer 4 you|ap||||||1fs|2qp|mo

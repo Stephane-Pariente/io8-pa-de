@@ -1,0 +1,4 @@
+@de_nordwalde|51.9|7.3|de|Nordwalde
+Hotel zur Krone by Daniel|h||||||1fc|1e6|o
+Parkhotel Nuyken|h|||Bahnhofstraße 121|48356||1dn|18v|o
+Restaurant Hotel Oliva|h|||Mühlenweg 2|48356||1dj|1bg|o

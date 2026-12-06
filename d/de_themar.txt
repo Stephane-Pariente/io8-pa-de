@@ -1,0 +1,5 @@
+@de_themar|50.4|10.5|de|Themar
+Evangelisches Einkehrhaus Bischofrod|mh||||||12g|197|o
+Pension "Grüner Baum"|mh|||Markt 9|98660||ss|vs|o
+Ferien- und Monteurwohnung Nette|ap||2|Bahnhofstraße 8|98660||sv|vz|mo
+Wohlfühl-Villa|ap|||Meininger Straße 7|98660||tg|vx|mo

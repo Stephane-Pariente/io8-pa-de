@@ -1,0 +1,8 @@
+@de_rothenbachallgau|47.5|9.8|de|Röthenbach (Allgäu)
+Biker-Betten|ah||||||yc|1bv|o
+Landgasthof Post|mh|||Lindauer Straße 1|88167||y5|1c0|o
+Ferienhof Maurus|ap|||In der Höll 1|88167||169|19n|mo
+Ferienwohnung Kleeblatt|ap||||||y9|15o|mo
+Ferienwohnung Müller|ap||||||12p|1cb|mo
+Ferienwohnung Reich|ap||||||185|1jf|mo
+Prestelhof Pension|ap||||||yp|1gl|mo

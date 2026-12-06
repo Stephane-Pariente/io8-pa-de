@@ -1,0 +1,4 @@
+@de_gehrden|52.1|9.5|de|Gehrden
+Gerlach's Gästehaus|h|||Bröhnrehr 2|||1gt|tx|o
+Hotel Ratskeller Gehrden|h|||Am Markt 6|30989||1n3|s1|o
+Hotel Stadt Gehrden|h|||Schulstraße 18|30989||1mb|u0|o

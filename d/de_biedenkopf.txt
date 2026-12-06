@@ -1,0 +1,9 @@
+@de_biedenkopf|50.7|8.4|de|Biedenkopf
+DJH Jugendherberge Biedenkopf|ah|2|37|Am Freibad 15|35216||1nl|wp|o
+Lahn Hotel|h|3|14|Mühlweg 23|35216||1lv|zi|o
+Reich der Mitte|h||8|Hainstraße 1|35216||1mp|106|o
+Zur grünen Au|mh||5|Biedenkopfer Straße 17|35216||1tt|1h0|o
+mein Kleinhotel|ch||1|Nikolauskirchstraße 8|35216||1o9|xt|o
+Der Katzenbacher|mh|||Ortsstraße 12|35216||1jc|1bt|o
+Pension Margarethe|mh|||Auf dem Radeköppel 1|35216||1mi|11g|o
+Maison d'hôtes (nom non renseigné)|mh||||||1oe|v2|mo

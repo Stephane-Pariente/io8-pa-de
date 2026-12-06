@@ -1,0 +1,12 @@
+@de_langenau|48.3|9.9|de|Langenau
+Gasthof zum Bad|h|||Burghof 11|89129||1jm|1qc|o
+Grüner Baum|mh|||Herwigstraße 35|89129||1fk|10q|o
+Hotel Garni Pflug|h||||||1if|1oc|o
+Hotel Krone|h|||Robert-Bosch-Straße 13|89129||1eh|170|o
+Hotel-Gasthof Linde|h||||||1hb|1ol|o
+Jägerhaus|h|||Bahnhofstraße 16|89129||1it|1pt|o
+Lamm|h||||||1kc|ym|o
+Lobinger Hotel Weisses Ross|h|||Hindenburgstraße 29-31|89129||1ii|1ov|o
+Lonetal Lodge|h||||||1kb|yk|o
+Waldhorn|h||||||1le|xu|o
+iQ-Hotel|h|||Magirusstraße 16|89129||1jr|1ek|o

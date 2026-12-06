@@ -1,0 +1,8 @@
+@de_schwarmstedt|52.5|9.5|de|Schwarmstedt
+Ringhotel Bertram|h|3|37|Moorstraße 1|29690||1dv|xc|o
+Gästehaus Schloss Bothmer|h||9|Alte Dorfstraße 15|29690||1j6|ry|o
+Gästehaus Antiquitäten Café|h||6|Am Hohen Ufer 1|29690||1f7|s4|o
+Gästezimmer im Zeisigbusch|mh||||||1gw|13i|o
+Tepe´s Gasthof|h|2||Kirchstraße 12|29690||1dz|vx|o
+Ferienwohnung "Bei Lotte"|ap|||Fliederstraße 7|29690||1gp|tr|mo
+Ferienwohnung Maschblick|ap|||Meisenweg 6|29690||1bq|ue|mo

@@ -1,0 +1,12 @@
+@de_waldenburg|49.0|9.5|de|Waldenburg
+Panoramahotel Waldenburg|h||120|Hauptstraße 86|74638||1fr|135|o
+Hotel Bergfried|h||15|Hauptstraße 30|74638||1gc|13m|o
+Denkmalhof Schlagwitz|h|||Bachstraße 18|08396||emw|o4y|o
+Gasthaus Deutsche Eiche|ah||||||ehf|nyd|o
+Glänzelmühle|mh||||||ebb|o0f|o
+Hotel-Café Mainzer Tor|h|||Marktplatz 8|74638||1gk|13o|o
+Nägele|h||||||1gf|13p|o
+Otto-Weinmann-Haus|ah|||Im Ort 60|74638||177|t4|o
+Villa Blum|h|||Haller Straße 12|74638||1fi|13g|o
+Denkmalhof Franken|ch|||Dorfstraße 4|||enu|nzn|mo
+Ferienpark Waldenburg|ch|||Bungalowsiedlung 1|08396||ehf|nsb|mo

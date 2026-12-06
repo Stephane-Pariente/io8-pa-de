@@ -1,0 +1,65 @@
+@de_schonauamkonigssee|47.4|12.8|de|Schönau am Königssee
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Königssee|h|3|42|Seestraße 29|83471||1ge|1go|o
+Aiglerlehen|mh|||Löslerstraße 11|83471||1n4|1az|o
+Almhotel Grünsteinblick|h|||Hochbahnstraße 16|83471||1h1|1jy|o
+Alpeltalhütte|mh|||Scharitzkehlstraße 30|||1is|1pl|o
+Alpenpension Bergidyll|mh|||Bienenweg 2|||1iz|1ed|o
+BSW-Hotel Hubertus-Park|h||||||1k6|1fn|o
+Bergheimat|h|||Brandnerstraße 16|||1hg|1ic|o
+Bio-Pension Krennleiten|mh|||Krennstraße 9|83471||1lf|1fd|o
+Bärenstüberl|h|3|||||1ly|18n|o
+Explorer Hotel Berchtesgaden|h|3||Hofreitstraße 7|83471||1j2|1fb||1
+Gästehaus Almblick|mh|||Löslerstraße 31|83471||1nh|1a0|o
+Gästehaus Alpenblick|h|||Untersteiner Straße 18|83471||1kx|1ft|o
+Gästehaus Feldkofel Fam. Hofreiter|mh||||||1nq|1f2|o
+Gästehaus Pension Nestle|mh|||Am Duftwald 14|83471||1mw|17t|o
+Gästehaus Schwaiger|mh|||Am Duftwald 19|83471||1mn|17q|o
+Gästehaus Siegllehen|mh|||Sieglweg 6|83471||1hp|1gr|o
+Gästehaus Stöckl|mh|||Am Duftwald 21|83471||1mq|17t|o
+Haus Friedenstal|mh|||Friedbichlweg 2|83471||1nc|1jk|o
+Haus Wartheim|mh|||Vorbergstraße 5|83471||1kr|1bf|o
+Hofreit|mh|||Hofreitstraße 35|83471||1hy|1el|o
+Hotel Garni Landhaus Sonnenstern|mh||||||1jy|1dl|o
+Hotel Hanauerlehen|h|3||Hanauer Weg 6|83471||1kl|1f2|o
+Hotel Köppeleck|h|||Am Köppelwald 15|||1l5|1dv|o
+Hotel und Restaurant Brunneck|h||||||1k6|1f4|o
+Höhbrandlehen|mh|||Höhbrandweg 12|83471||1li|1b7|o
+Jugend- und Freizeiteinrichtungen Buchenhaus|ah||||||1lw|1e9|o
+Kohlhiasl-Höh|mh||||||1nr|1eu|o
+Königsforst|mh|||An der Stangermühle 14|||1ix|1fz|o
+Königsseer Hof|h|||Seestraße 6|83471||1h1|1fy|o
+Mooslehen Fam. Hofreiter|mh||||||1nh|1f6|o
+Pension Berganemone|h|||Grünsteinstraße 37|83471||1l7|1ai|o
+Pension Gregory|mh||||||1ny|1ep|o
+Pension Hochfeld|mh||||||1it|1f0|o
+Pension Hochödlehen|mh|||Hochödweg 7|83471||1l8|17f|o
+Pension Schwöblehen Bauernhof|mh|||Schwöbgasse 14|83471||1nj|1j5|o
+Pension Windstill|mh|||Schwöbgasse 2|||1ny|1je|o
+Schiffmeister|h|||Seestraße 34|83471||1gd|1gi|o
+Seehaus|h|||Seestraße 30|83471||1gj|1gm|o
+Sporthotel Schönau|h|1|||||1mo|1dn|o
+Wiesenlehen|mh||||||1na|147|o
+Zechmeisterlehen|h|4||Wahlstraße 35|83471||1nu|1cz|o
+Gästehaus Schwab - Ferienwohnungen|ap||4|Duftberg 29|83471||1mv|17y|mo
+Appartement touristique (nom non renseigné)|ap||2|Vorderbrandstraße 71|83471||1ls|1mx|mo
+Broslerlehen|ap||||||1ju|1g3|mo
+FeWo Altes Tradenlehen|ap|||Am Tradenlehen 6|83471||1ki|1gj|mo
+FeWo Rasp|ap||||||1j1|1fw|mo
+Ferienhaus Lochner|ch|4||Grabenweg 3|83471||1m1|1gb|mo
+Ferienwohnung Hell|ap|||Grünsteinstraße 33|83471||1l6|1am|mo
+Ferienwohnung Z15|ap|||Zulehenweg 15|83471||1j8|1da|mo
+Ferienwohnungen Familie Reich|ap|||Storchenstraße 12|83471||1ms|1bb|mo
+Ferienwohnungen Grafenlehen|ch|||Königsseer Straße 80|||1id|1ga|mo
+Ferienwohnungen Grünsteineck|ap|||Grünsteinstraße 66|83471||1m1|18w|mo
+Ferienwohnungen Obergöbllehen|ap|||Göblweg 20|83471||1nu|1gt|mo
+Gästehaus Grafenlehen|ch|||Königsseer Straße 84|||1ia|1gd|mo
+Haus Ferienglück|ap|||Graf-Arco-Straße 13|83471||1kh|1fz|mo
+Haus Hochbahn|ap|||Hochbahnstraße 14|||1h1|1ju|mo
+Haus Rosenblüte|ap|||Artenreitweg 20|||1j0|1dy|mo
+Haus Silbertann|ap|||Hammerstielstraße 4|83471||1md|186|mo
+Haus am Hang|ap|||Jennerbahnstraße 50|83471||1h8|1j9|mo
+Hôtel (nom non renseigné)|h||||||1l5|1dv|mo
+Jagdhäusl|ap|||Hubertuspark 5|83471||1jn|1fm|mo
+Ludmillas Zimmervermietung in Schönau am Königssee|ap|||Artenreitring 9|83471||1jm|1e7|mo
+Mooslehen-Klause|ap|||Moosweg 11|83471||1nr|1fa|mo

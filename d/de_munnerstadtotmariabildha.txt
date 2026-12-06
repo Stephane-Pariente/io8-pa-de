@@ -1,0 +1,6 @@
+@de_munnerstadtotmariabildha|0|0|de|Münnerstadt OT Maria Bildhausen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Zelt-Schullandheim Kloster Maria Bildhausen|ah|||Maria Bildhausen 1|97702|||||1
+KlosterGasthof Maria Bildhausen|x|||Maria Bildhausen 2|97702||||m|1
+Rindhof Appartments|x|||Rindhof 1|97702||||m|1
+Wohnmobilstellplatz Rindhof|x|||Rindhof 1|97702||||m|1

@@ -1,0 +1,12 @@
+@de_geiselwind|49.6|10.3|de|Geiselwind
+BRK-Datscha|ah||||||1eb|15l|o
+CVJM Haag|ah|||28 1/2|96160||151|1cg|o
+Gaststube Krone|h|||Kirchplatz 2|96160||1c0|1bi|o
+Hotel Krone|h|||Kirchplatz 2|96160||1c0|1bi|o
+Hotel Stern|h||||||1bz|1b6|o
+Hotel-Gasthof Lamm|h|||Marktplatz 8|96160||1c1|1bd|o
+Landhotel Geiselwind|h|||Friedrichstraße 10|96160||1dl|1bj|o
+VHC Hotel Strohofer|h||||||1a5|1b3|o
+Appartement touristique (nom non renseigné)|ap||||||1h8|122|mo
+Chalet (nom non renseigné)|ch||||||1dx|16l|mo
+Ferienwohnung Jüstel "Igel"|ap||||||1a3|10o|mo

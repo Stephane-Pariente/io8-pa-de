@@ -1,0 +1,5 @@
+@de_harthpollnitz|50.6|11.8|de|Harth-Pöllnitz
+Adler Golf-& Tagungshotel|h|3|41|Großebersdorf 22|07570||1fp|184|o
+Gästehaus "Zum weißen Ross"|mh|||Großebersdorf 15|07570||1fm|171|o
+Pension Ziermann|mh|||Birkhausen 15|07570||1dw|wm|o
+Brückenhof Rohna|ap|||Rohna 18|07570||167|1er|mo

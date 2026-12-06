@@ -1,0 +1,11 @@
+@de_moosburgadisar|48.3|11.8|de|Moosburg a.d. Isar
+Hotel-Garni am Kastulus-Münster|h||29|Seifensiedergäßchen 1|85368||1ap|129|o
+Drei Rosen|h||24|Fronängerstraße 10|85368||1be|10n|o
+Zur Länd|h||18|Lände 1|85368||1a3|14i|o
+Drei Tannen|h|||Thalbacher Straße 53|85368||1bt|117|o
+Hotel Gasthaus Huber|h|||Viehmarktstraße 5|85368||1a7|12y|o
+Hotel Moosburger Hof|h|||Landshuter Straße 14|85368||1a4|12d|o
+Pension Irene|mh|||Münchener Straße 5|85368||1a6|11d|o
+Pension Staudinger Keller|mh|||Münchener Straße 25|85368||19i|10i|o
+Pension Thalmeier|mh||||||12q|121|o
+Haus am See|ap|||Sempt 20|85368||1df|1iy|mo

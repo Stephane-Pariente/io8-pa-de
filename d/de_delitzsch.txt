@@ -1,0 +1,9 @@
+@de_delitzsch|51.4|12.1|de|Delitzsch
+Vlachos Hotel|h|3|28||||yb|1vx|o
+Schenkenberger Hof|h||26|Hofegasse 3|04509||12x|1np|o
+Grüne Linde|h||20|Eilenburger Straße 58|04509||yi|1v0|o
+Hotel zum Weißen Ross|h|||Roßplatz 3|04509||yi|1tn|o
+Zimmervermietung Harnisch|mh|||Sausedlitzer Straße 19|04509||18i|27l|o
+Zur Schloßwache|mh||||||y5|1rt|o
+Hôtel (nom non renseigné)|h||||||105|1m2|mo
+Hôtel (nom non renseigné)|h||||||10y|1gm|mo

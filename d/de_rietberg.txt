@@ -1,0 +1,9 @@
+@de_rietberg|51.6|8.2|de|Rietberg
+Adelmann|h|||Lippstädter Straße 5|33397||17e|1gr|o
+Bed'n'Breakfast|mh||||||1ol|1tp|o
+Hotel Gasthof Zur Post|h|||Bahnhofstraße 5|33397||1mr|1rh|o
+Hotel Vogt|h|||Rathausstraße 24|33397||1lx|1r4|o
+Lind Hotel|h|||Am Nordtor 1|33397||1mm|1r7|o
+Motel24|mo|||Tiergartenweg 7|33397||1kp|1na|o
+Seppel Kreutzheide|h|||Westerwieher Straße 205|33397||1nx|26f|o
+Appartement touristique (nom non renseigné)|ap|||Rathausstraße 7|33397||1m8|1ra|mo

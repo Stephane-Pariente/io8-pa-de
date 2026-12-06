@@ -1,0 +1,14 @@
+@de_schlitz|50.5|9.4|de|Schlitz
+Hotel Vorderburg|h||28|An der Vorderburg 1|36110||1cb|18f|o
+Landgasthof Porta|mh||16|Im Ort 5-7|36110||17r|1ja|o
+Gasthof Pension Lenk "Zum Auerhahn"|mh||8|Untergasse 1|36110||1cs|17y|o
+Gästehaus Valta|mh||8|Hersfelder Straße 2|36110||1lt|1dy|o
+Hofgut Rimbach|h||8|Auf dem Rasen 8|36110||1rm|1ei|o
+Braustübchen|mh||6|Brauhausstraße 18|36110||1c5|194|o
+Pension Sippel|mh||2|Mühlstraße 14|36110||1ey|1fs|o
+Schachtenburg-Hotel|h||||||1c4|18t|o
+Ferienbauernhof Trier|ch|||Salzschlirfer Straße 98|36110||1an|15i|mo
+Ferienwohnung Jungblut|ap||||||1c6|18t|mo
+Ferienwohnung Oma Anni|ap||||||1c6|18v|mo
+Gräfliches Forstmeisterhaus|ap|||An der Hinterburg 3|36110||1c1|18l|mo
+Reiterurlaubshof Köhl|ch|||Mühlstraße 10|36110||1f0|1fq|mo

@@ -1,0 +1,6 @@
+@de_wonneberg|47.7|12.5|de|Wonneberg
+Gasthof Alpenblick|h|||Traunsteiner Straße 21|83379||1jf|1h5|o
+Hof Urban|h||||||1jo|1h6|o
+Schweizerhof|h||||83379||1kb|1so|o
+Bauernhof Helminger|ap|||1|83379||1mp|1rb|mo
+Schusterhof|ap|||3|83379||1h1|1kr|mo

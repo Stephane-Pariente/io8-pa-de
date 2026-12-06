@@ -1,0 +1,9 @@
+@de_visbek|52.7|8.1|de|Visbek
+Gasthaus Hogeback|h|||7|49429||z4|1ft|o
+Hof Hubbermann|mh|||Hubertusmühle 4|||155|1qk|o
+Hotel Stüve|h|||Hauptstraße 20|49429||11t|1mk|o
+Kutscherhaus|mh|||Dorfstraße 20|49429||13g|283|o
+Mensing|h|||Hauptstraße 8|49429||11m|1mg|o
+Visbeker Deern|h|||Rechterfelder Straße 11|49429||127|1np|o
+Hôtel (nom non renseigné)|h|||Hauptstraße 16|49429||11t|1mg|mo
+Maison d'hôtes (nom non renseigné)|mh|||19|49429||18n|1kk|mo

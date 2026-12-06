@@ -1,0 +1,7 @@
+@de_lommatzsch|51.0|13.1|de|Lommatzsch
+Zieger|mh||15|Barmenitz 1|01623||1ob|1cn|o
+Lommatzscher Bauernstube|h|||Am Markt 22|01623||1is|1mc|o
+Schwäbe|mh|||Trogen 6|01623||1qz|193|o
+Ferienwohnung Gentemann|ap||||||1i4|1nj|mo
+Ferienwohnung Schwager|ap||||||1jh|1li|mo
+Müllerwiese|ch|||Trogen 1|01623||1qv|18h|mo

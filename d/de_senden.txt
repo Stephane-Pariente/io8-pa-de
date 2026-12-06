@@ -1,0 +1,12 @@
+@de_senden|48.2|7.3|de|Senden
+Hofhotel Grothues-Potthoff|h||60|Hof Grothues-Potthoff 10|48308||s86|1jb|o
+Gasthof zur goldenen Traube|h||13|Dahlienstraße 2|89250||w3|ln0|o
+Feyrer|h||||||yd|l7v|o
+Landhotel Sendes|h|||Kley 43|48308||sld|167|o
+Montana|h|3||Am Dorn 3|48308||sks|1gy|o
+Niemeyers|h|||Herrenstraße 4|48308||s7e|1g4|o
+Parkhotel Senden|h|||Industriestraße 19|48308||s4j|1c9|o
+Rössle|h||||||11w|lcx|o
+Venner Moor|h|||Venne 3|48308||s71|1wi|o
+Vier Jahreszeiten|h||||||zf|l5k|o
+Zum Ausspann|h||||||sqr|1q6|o

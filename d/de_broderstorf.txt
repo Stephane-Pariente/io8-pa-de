@@ -1,0 +1,7 @@
+@de_broderstorf|53.9|12.1|de|Broderstorf
+B&B Hotel|h|||Am Handelspark 5|18184||1ff|rs|o
+Hotel Pension Pastow|h|||Alte Schulstraße 36a|18184||1h5|11e|o
+M&H Pension|mh|||Rostocker Straße 2|18184||1ea|sr|o
+Pension Rooms|mh|||Rostocker Chaussee 11|18184||1du|1ar|o
+Uschi´s Gasthof|h||||||1gp|ur|o
+Appartement touristique (nom non renseigné)|ap||||||1dv|196|mo

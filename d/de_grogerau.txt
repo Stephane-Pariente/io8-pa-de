@@ -1,0 +1,4 @@
+@de_grogerau|49.8|8.3|de|Groß-Gerau
+Gästehaus Schröder mit Glockenstübchen|mh|||Helwigstraße 36|64521||xr|1fh|o
+Hotel & Ristorante Gino|h|||Darmstädter Straße 28|64521||xa|1fm|o
+Hotel Adler|h|||Frankfurter Straße 11|64521||xr|1em|o

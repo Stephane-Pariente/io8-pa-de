@@ -1,0 +1,10 @@
+@de_schwarzburg|50.5|11.0|de|Schwarzburg
+Friedrichsthal|mh|||Brückengasse 1|07427||144|1hh|o
+Hotel SchwarzaBurg|h|||Friedrich-Ebert-Platz 16|07427||13q|1h5|o
+Hotel Weißer Hirsch|h|||Friedrich-Ebert-Platz 13|07427||13l|1gp|o
+Hotel Zum Wildpark|h|||Straße der Jugend 22|07427||12t|1ib|o
+Landhaus Staller|mh||||||12t|1ie|o
+Quartier am Fluss|mh|||Straße der Jugend 20|||12y|1ib|o
+Schlossberg-Hotel|h|||Am Schloßberg 3|07427||13k|1hp|o
+Ferienhaus Reißmann|ch|||Am Buschbach 19|07427||12t|1jd|mo
+Reittouristik Schwarzburg|ch|||Fasanerie 1|07427||15c|1b7|mo

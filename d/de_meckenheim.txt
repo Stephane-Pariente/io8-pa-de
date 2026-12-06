@@ -1,0 +1,8 @@
+@de_meckenheim|49.3|6.8|de|Meckenheim
+Hotel "Konoba"|h||9||||a81|1uf|o
+Fewo Meckenheim|mh||2|Kleppergasse 8|67149||tg|b4g|o
+City Hotel Bonn / Meckenheim|h|||Bonner Straße 25|53340||a98|1pz|o
+Ohm Hein|h|||Ahrstraße 16|53340||9yw|1no|o
+TIN INN Meckenheim|h|||Kalkofenstraße 2b|53340||a8s|1n8|o
+Zur Tomburg|mh||||||a37|1g8|o
+Zwei Linden|h|3|||||a80|1pe|o

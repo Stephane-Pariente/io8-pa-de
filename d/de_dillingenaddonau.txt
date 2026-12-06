@@ -1,0 +1,8 @@
+@de_dillingenaddonau|48.4|10.3|de|Dillingen a.d.Donau
+SleepySleepy|h||76|Kapuzinerstraße 35|89407||1dk|1in|o
+Apart Hotel Dillinger Schwabennest|h|||Wittislinger Straße 7|89407||1eh|1ac|o
+Hotel Dillinger Hof|h||||||1fr|1n0|o
+Hotel Garni Trumm|h|||Donauwörther Straße 62|89407||1f3|1ko|o
+Landgasthof zur Sonne|h|||Wittislinger Straße 9|89407||1en|1aa|o
+Stadthotel & Restaurant Convikt|h|3|||||1dn|1hl|o
+Blumenwiese|ap|||Kaspar-Fuchs-Straße 16a|||1h9|1f0|mo

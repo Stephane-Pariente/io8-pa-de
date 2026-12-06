@@ -1,0 +1,10 @@
+@de_leer|53.1|7.3|de|Leer
+Gästehaus "An der Fehnroute"|mh|4|4|Ritterstraße 10|26789||11i|1iy|o
+Café Kuchenliebe|mh||1|Am Bingumer Deich 36|26789||y4|vu|o
+Hotel Ostfriesen-Hof|h|||Groninger Straße 109|26789||w5|132|o
+Hotel Waldkur|h|||Zoostraße 14|26789||171|1rc|o
+Hotel-Restaurant Lange|h|||Zum Schöpfwerk 1,3|26789||um|1d6|o
+Pension Bolland|mh|||Stettiner Straße 14|26789||xk|12f|o
+Appartement touristique (nom non renseigné)|ap||||||124|1if|mo
+Appartement touristique (nom non renseigné)|ap|||Domänenweg 1|26789||1e5|1rf|mo
+Chalet (nom non renseigné)|ch||||||yx|220|mo

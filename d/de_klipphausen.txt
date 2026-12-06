@@ -1,0 +1,16 @@
+@de_klipphausen|50.9|13.2|de|Klipphausen
+Historischer Gasthof Alma Kasper|h||5|Markt 5|01665||1c4|1sj|o
+Ferienhaus Weser|h||3||||1e2|1hb|o
+Barth-Mühle|mh|||Meißener Straße 2|01665||1rr|1t9|o
+Garni bei Meissen|h|||Ullendorfer Straße 7d|01665||1nj|261|o
+Helmmühle|h|||Helmmühlenweg 1|01665||1nh|1y9|o
+Meißner Blick|mh|||Meißner Blick 11|01665||1ee|1wt|o
+Motel bei Meissen|mo|||Ullendorfer Straße 5|01665||1nj|265|o
+Pension Horn|mh|||Bergwerkstraße 27|01665||1oi|2gv|o
+Pension Kümmel|mh|||Baeyerhöhe 8|01665||1dh|26j|o
+Pension am Rasthof 'Dresdner Tor'|mh|||Am Rasthof 4|01665||19c|2u8|o
+Raststättenhotel Dresdner Tor Süd|mo||||||18f|2vi|o
+Schloss Scharfenberg|h|||Schloßweg 1|01665||1qk|2iy|o
+Sächsischer Landgasthof Rothschönberg|mh|||Am Schenkberg 6|01665||1ag|1hn|o
+Western-Inn|mh|||Fährweg 3|01665||1qt|2jz|o
+Zur Ausspanne|h|||An der Silberstraße 2|01665||1d8|2d6|o

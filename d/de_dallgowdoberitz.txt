@@ -1,0 +1,15 @@
+@de_dallgowdoberitz|52.4|12.9|de|Dallgow-Döberitz
+Madler|mh||9|Hauptstraße 20a|14624||13v|16y|o
+Deutsches Haus|mh|||Hauptstraße 17|14624||13t|17a|o
+Gp 3|mh||||||14m|19r|o
+Hotel Berliner Hof|h|||Bahnhofstraße 2|14624||11j|1ea|o
+Hotel-Pension Sperlingshof|mh|||Sperlingshof 28|14624||10p|16i|o
+Parkhotel Dallgow|h|||Johann-Sebastian-Bach-Straße 7|14624||11m|1es|o
+Pension Dallgow|mh|||Wilmsstraße 48|14624||136|18w|o
+Pension Ziewitz Dallgow|mh|||Gotenstraße 9|14624||12i|1al|o
+Schlösschen|h|||Wilmsstraße 98|14624||15i|187|o
+Zimmervermietung Dallgow|mh|||Kurmarkstraße 28|14624||12h|19l|o
+Apartments Falkensee|ap||||||16y|1bu|mo
+Appartement touristique (nom non renseigné)|ap||||||15v|1cb|mo
+Appartement touristique (nom non renseigné)|ap||||||13k|1a5|mo
+Ferienhaus-Dallgow|ch|||Charlottenstraße 9 A|14624||144|1a6|mo

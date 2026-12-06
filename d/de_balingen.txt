@@ -1,0 +1,12 @@
+@de_balingen|48.1|8.7|de|Balingen
+Hotel Bahnhof Balingen|h||9|Bahnhofsplatz 1|72336||1dk|15t|o
+An An 3|h|||Gratweg 2|72336||1cp|16n|o
+Hamann|h|3||Neue Straße 11|72336||1cd|16a|o
+Haus der Volkskunst|mh|||Ebinger Straße 54|72336||12x|1g7|o
+Hostel Balingen|ah|||Ebertstraße 15|72336||1b6|15p|o
+Hotel Thum|h|||Klausenweg 20|72336||1d1|17w|o
+Jugendgästehaus Balingen|ah||||||1bl|162|o
+Pension Luipold|mh||||||12v|1gc|o
+Pfeffermühle|h|||Wilhelm-Kraut-Straße 52|72336||1am|160|o
+Stadt Balingen|h|3||Hirschbergstraße 48|72336||1bt|187|o
+Ferienwohnungen "Ferien auf der Au"|ap||||||1dr|17m|mo

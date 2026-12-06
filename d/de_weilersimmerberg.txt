@@ -1,0 +1,8 @@
+@de_weilersimmerberg|47.4|9.8|de|Weiler-Simmerberg
+Gasthof Adler|h|||Neideggstraße 1|88171||1js|18b|o
+Hotel Tannenhof Residenz|h||||||1fd|un|o
+Barrierefreies Ferienhaus Allgäuwinkel|ch||||||1ds|we|mo
+Ferienhaus Wetzel|ap|||Jakob-Huber-Straße 12|88171||1dx|wd|mo
+Ferienhof Bader|ap||||||1jx|194|mo
+Gästehaus Katrin|ch||||||1fk|yz|mo
+Pension Cafe Katharina|ap||||||1g4|1ai|mo

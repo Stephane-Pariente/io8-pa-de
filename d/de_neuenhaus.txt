@@ -1,0 +1,6 @@
+@de_neuenhaus|52.3|6.8|de|Neuenhaus
+"Fiets Inn" Bed & Breakfast|mh||||||1az|190|o
+1860 Hotel|h||||||1iv|19d|o
+Brünemann|h||||||1j9|19y|o
+Domicil Lebensart|h|||Veldhausener Straße 30|49828||1jj|1al|o
+Hotel Nest|h|||Frensdorfer Straße 3|49828||1bs|1lm|o

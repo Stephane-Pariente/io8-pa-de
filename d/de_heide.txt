@@ -1,0 +1,5 @@
+@de_heide|54.0|8.9|de|Heide
+Hotel Berlin|h|4|70|Österstraße 18|25746||1hi|1n7|o
+DJH Jugendherberge Heide|ah|||Poststraße 4|25746||1jd|1g3|o
+Gästehaus Geli|mh|||Vereinsstraße 7|25746||1fw|1i0|o
+Iska Vermietung|ap||||||1gw|1gn|mo

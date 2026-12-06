@@ -1,0 +1,7 @@
+@de_hamburginselneuwerk|53.8|8.3|de|Hamburg-Insel Neuwerk
+Schullandheim Meereswoge|ah||19|14|27499||wj|1l5|o
+Nige Hus|h|4|16||||xm|1if|o
+Schullandheim Neuwerk am Turm|ah||7|2|27499||vz|1im|o
+Das alte Fischerhaus|h||||||vq|1gl|o
+Haus Seeblick|h|||7|27499||xc|1h2|o
+Hus achtern Diek|h|||8|27499||xu|1hz|o

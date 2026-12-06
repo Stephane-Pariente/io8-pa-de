@@ -1,0 +1,5 @@
+@de_neufraunhofen|0|0|de|Neufraunhofen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Ferienwohnungen Eglhuber|pe|||Hinterskirchen 47|84181|||||1
+Ferienwohnung Landersdorfer|ap|||Hohenwart 3|84181||||m|1
+Ferienwohnung Landersdorfer|ap|||Hohenwart 3|84181||||m|1

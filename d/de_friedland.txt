@@ -1,0 +1,19 @@
+@de_friedland|51.3|9.7|de|Friedland
+Alter Forsthof Mollenfelde|ah|||Berlepscher Straße 27|37133||s1|135|o
+Gasthaus Schwielochsee|mh|||Niewisch 27|15848||5zg|yxk|o
+Landhaus Biewald|h|||Weghausstraße 20|37133||x0|1oo|o
+Landhaus Dorotheenhof Boutiquehotel Garni|h|||Deideröder Straße 2|37133||ul|142|o
+Mecklenburger Hof|h|||Rudolf-Breitscheid-Straße 110|17098||i9c|toa|o
+Michel's Landgasthaus|h|||Bahnhofstraße 1|37133||xf|1nu|o
+Pension & Restaurant "Friedländer Hof"|mh|||Lindenstraße 1|15848||67x|z79|o
+Pension Traumfänger|mh|||Ahornallee 3|15848||63y|10g6|o
+Pension am Birkenfeld|ah|||Am Birkenfeld 6|37133||12r|1tr|o
+Schillingshof|h|||Lappstraße 14|37133||125|1sf|o
+Bungalowanlage Zur Jagdhütte|ch|||Am Muckrower Weg 1|15848||62d|10jk|mo
+Chalet (nom non renseigné)|ch||||||66i|10ii|mo
+Ferienhaussiedlung am Chossewitzer See|ch|||Ahornallee 18|15848||63x|10dy|mo
+Gästehaus Große|ap|||Landstraße 9|37133||121|1rq|mo
+Hôtel (nom non renseigné)|h||||||tg|1sy|mo
+Im Tale|ap|||Talstraße 6|37133||u8|243|mo
+Maison d'hôtes (nom non renseigné)|mh||||||tn|1su|mo
+Pension Marika|ap|||Landstraße 23|37133||110|1rv|mo

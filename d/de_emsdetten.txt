@@ -1,0 +1,9 @@
+@de_emsdetten|52.0|7.4|de|Emsdetten
+Altes Gasthaus Lanvers Gier|h|||Dorfstraße 11|48282||15u|1m7|o
+Hotel Restaurant Pötter|h|3||Grevener Damm 50|48282||1b4|12z|o
+Lindenhof|h|||Alte Emsstraße 7|48282||1di|10k|o
+Waldhotel Schipp-Hummert|h|||Veltrup 17|48282||1j1|154|o
+Wefers Hotel|h||||||1cx|104|o
+X-Hotel|h||||||1c0|12g|o
+Hôtel (nom non renseigné)|h||||||1g2|1bm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1l3|yg|mo

@@ -1,0 +1,9 @@
+@de_unterwellenborn|50.5|11.3|de|Unterwellenborn
+Güldene Gabel|h|||Preßwitzer Straße 24|07333||112|1he|o
+Hotel Saalestrand|h|||Saalthal 6|07333||x3|1oi|o
+Pension Zum Schlupfwinkel|mh|||August-Bebel-Straße 12|07333||182|11y|o
+Waldhotel am Stausee|h|3|||||x2|1j0|o
+Chalet (nom non renseigné)|ch||||||ug|1qh|mo
+Ferienhaus Gruner|ch|||Am Bornlauf 13|07333||17o|1fz|mo
+Ferienwohnung Müller|ap|||August-Bebel-Straße 62|07333||182|14c|mo
+Ferienwohnung zur großen Bucht|ap||||||vk|1zi|mo

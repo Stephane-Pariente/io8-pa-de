@@ -1,0 +1,7 @@
+@de_oppenheim|49.7|8.2|de|Oppenheim
+Amtsgericht's Blick|h||43|Am Wattengraben 14|55276||13x|18e|o
+Altes Amtsgericht Oppenheim|h||15|Amtsgerichtsplatz 1|55276||16b|169|o
+Gästehaus Schroeder|mh||3||||16j|16w|o
+Pension amMarkt|mh||2|Am Markt 3|55276||16k|16y|o
+Hotel Gold'ne Krone|mh|||Am Markt 4|||16g|16x|o
+Merian-Hotel|h||||||16f|17f|o

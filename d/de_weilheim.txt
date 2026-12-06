@@ -1,0 +1,6 @@
+@de_weilheim|47.5|8.1|de|Weilheim
+Gasthof Kranz|mh|||Fohrenbachstraße 12|79809||1ho|vh|o
+Landgasthof Ebner|mh||||||1id|xd|o
+Pfadfinderhaus Nöggenschwiel|ah|||Im Loh 1|79809||1jc|xn|o
+Ferienwohnung am Bächle|ap|||Kapellenstraße 2|79809||1c6|14d|mo
+Gret-Stube|ap|5||Fohrenbachstraße 5|79809||1hh|vh|mo

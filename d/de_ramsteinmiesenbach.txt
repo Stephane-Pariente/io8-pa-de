@@ -1,0 +1,17 @@
+@de_ramsteinmiesenbach|49.3|7.4|de|Ramstein-Miesenbach
+Air Force Inns (Pet Friendly TLF)|h||||||16h|1dp|o
+Amerika|h||||||13l|1ah|o
+Anna|h|||Steinwendener Straße 33|66877||157|15e|o
+Atlantis|h|||Ziegelhütte 1|66877||zz|172|o
+Circle Inn|h|||Kindsbacher Straße 58|66877||12z|19l|o
+Hotel Europa|h|||Auf der Pirsch 4|66877||12p|17l|o
+Hotel Michaela|h||||||157|19r|o
+Landgasthof Pirsch|h|3||Auf der Pirsch 12|66877||12z|18b|o
+Ramstein Inn|h|||3336|||146|1g7|o
+Ramsteiner Hof|h|||Miesenbacher Straße 26|66877||15i|18c|o
+Stay Eden CORAL|ap|||Buchenstraße 24|66877||15n|168|mo
+Stay Eden RUBY|ap|||Finkenstraße 15|66877||18g|18r|mo
+TLA Office|ap|||Miesenbacher Straße 12|66877||155|183|mo
+TLA Office|ap|||Am Kiefernkopf 17|66877||180|161|mo
+TLA Office|ap|||Ramsteiner Straße 46b|66877||17p|17r|mo
+TLA Office|ap|||Meisenweg 2|66877||192|18n|mo

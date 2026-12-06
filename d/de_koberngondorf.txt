@@ -1,0 +1,17 @@
+@de_koberngondorf|50.1|7.3|de|Kobern-Gondorf
+Hotel Simonis|h|3|14|Marktplatz 4|56330||1ma|18f|o
+Landhotel Höreth im Wald|mh||14|Mühlental 6|56330||1nq|161|o
+Weinhaus-Hotel-Restaurant Heinrich Haupt|h|3|10|Marktstraße 12|56330||1ms|18g|o
+Altes Winzerhaus Moselschänke|mh||9|Marktplatz 20|56330||1ml|18d|o
+Pension Marienhof|mh||8|Römerstraße 7|56330||1hm|18p|o
+Gästehaus "Alte Kellerei"|mh||7|Marktstraße 20|56330||1mt|18m|o
+Landgasthof "Zur Post"|mh||5|Auf der Boursch 27|56330||1gl|y8|o
+Fremdenzimmer Vogt|mh||4|Münsterberg 10|56330||1h0|16p|o
+Pension Löhr|mh||4|Lubentiusstraße 5|56330||1nb|18g|o
+Winzerhaus am Brunnen|mh||4||||1me|18i|o
+Altes Landhaus Villa Provence|mh|4|3|18|56330||1n0|12f|o
+Fremdenzimmer Raupach|mh||3|Im Vogelsang 17|56330||1iw|18d|o
+Ferienhaus Therese|mh|||St.-Matthias-Straße 14|56330||1lz|17t|o
+Landgasthaus "Zur Kupferkanne"|mh|||Lutzstraße 20|56330||1mv|17z|o
+Landhaus Julia|mh|4||Im Geispfad 13|56330||1l2|17h|o
+Weingut Dötsch-Haupt|ap|||Lennigstraße 38|56330||1n3|17z|mo

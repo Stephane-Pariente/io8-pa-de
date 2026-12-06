@@ -1,0 +1,5 @@
+@de_erbmuhle|48.9|11.4|de|Erbmühle
+Erbmühle|mh|||2|||1i9|12t|o
+Gaststätte Schuster|h|||Raitenbuch F 8|||1f7|x1|o
+Schneeberger|h||||||1qn|uu|o
+Aurbach Hof|ap|||Unterdorf 9|||1rl|1is|mo

@@ -1,0 +1,11 @@
+@de_rottenburgamneckar|48.3|8.8|de|Rottenburg am Neckar
+Bad-Cafe|mh||||||176|s8|o
+Gästehaus Am linken Ufer|mh|||Hammerwasen 9|72108||1a8|x4|o
+Hotel Anker Garni|h|||Tübinger Straße 15|72108||1ca|120|o
+Landgasthof Löwen|h|||Hechinger Straße 36|72108||11q|11c|o
+Limehome|h||||72108||1by|11m|o
+Löwen|h||||72108||11r|11d|o
+Martinshof|h|3||Eugen-Bolz-Platz 5|72108||1do|11u|o
+Rössle|mh|||Poltringer Straße 14/1|72108||1r2|10c|o
+Württemberger Hof|h|||Tübinger Straße 14|72108||1c7|122|o
+Jugend- und Freizeithaus Kalkweil|ch|||Kalkweil 2|72108||1bh|um|mo

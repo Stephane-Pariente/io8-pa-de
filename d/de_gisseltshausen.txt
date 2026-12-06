@@ -1,0 +1,3 @@
+@de_gisseltshausen|48.5|11.8|de|Gisseltshausen
+Forstner|h|||Max-von-Müller-Straße 76|84056||1md|1ok|o
+Gasthof Burger|mh||||||1gr|1in|o

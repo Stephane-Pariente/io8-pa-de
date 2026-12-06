@@ -1,0 +1,34 @@
+@de_badhersfeld|50.7|9.5|de|Bad Hersfeld
+Hotel am Kurpark|h|4|94|Am Kurpark 19-21|36251||197|1j9|o
+B&F Hotel am Neumarkt|h||64||||1a6|1ld|o
+Hotel Zum Stern|h|4|45|Linggplatz 11|36251||1al|1lb|o
+Hotel Sleep & Go|h||44|Carl-Benz-Straße 3|36251||17z|1q1|o
+Hotel Jägerhof|h||22|Homberger Straße 93|36251||1dy|1h0|o
+HEF Hotel|h||21|Hermann-Kirchner-Straße 4|36251||19e|1rn|o
+Hotelpension Vitalis|h||13|Johannes-Klein-Straße 37|36251||191|1h9|o
+Gasthof Heinrich Herzog|mh||6|Alsfelder Straße 50|36251||10m|1a0|o
+Haus am Stadtring|mh||1|Meisebacher Straße 13|36251||1b7|1jw|o
+Alpen-Appartements Hotel Garni|h|||Elisabeth-Selbert-Straße 7|36251||1aj|1j1|o
+B&B Hotel|h|||Benno-Schilde-Straße 20|36251||1ba|1lp|o
+Boarding House Herbart|mh|||Am Rehgarten 8|36251||1e1|243|o
+DJH Jugendherberge Bad Hersfeld|ah|3||Lutherstraße 2|36251||195|1kq|o
+Der Stern|h||||||1ag|1le|o
+Ev. Jugendbildungsstätte Frauenberg|ah|||Alter Kirchweg 37|36251||1by|1ia|o
+Falkenheim Bad Hersfeld|ah|||Abteiweg 5|36251||1a1|1ka|o
+Gästehaus Otto|mh|||Hof Wehneberg 7|36251||1fz|1lu|o
+Gästehaus Reinhardt|mh|||Wehneberger Straße 31|36251||1du|1lv|o
+Haus Hardt|mh|||Fuldablick 16|36251||11z|1aj|o
+Haus Kromm|mh|||Sturmiusstraße 3|36251||199|1i4|o
+Haus Wohlrab|mh|||Fuldablick 12|36251||11v|1ah|o
+Haus am Frauenberg|mh|||Am Frauenberg 68|36251||1co|1ig|o
+Hotel Haus am Park|h|||Am Hopfengarten 2|36251||193|1iv|o
+Hotel am Johannesberg|h|||Ahornweg 2|36251||15u|1je|o
+Keins wie meins|mh|||Johannesstraße 15|||1ab|1l6|o
+Parkhotel Green Garden|h|||Am Kurpark 10|36251||18q|1jh|o
+Waldhotel Glimmesmühle|h|||Homberger Straße 172c|36251||1f4|1b6|o
+Appartements Am Kurpark 13 Christa Wagner|ap||||||19h|1jj|mo
+Chalet (nom non renseigné)|ch||||||16o|1e5|mo
+Homebase Vacation Catenan Apartments|ap|||Johannes-Klein-Straße 39|||18z|1h8|mo
+Hôtel (nom non renseigné)|h|||Linggplatz 11|36251||1al|1lb|mo
+PrimeBnb Bad Hersfeld|ap||||||1b5|1kz|mo
+Zuse AimWay|ap||||||1av|1m9|mo

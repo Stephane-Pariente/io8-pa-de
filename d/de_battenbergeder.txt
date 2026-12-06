@@ -1,0 +1,9 @@
+@de_battenbergeder|50.8|8.4|de|Battenberg (Eder)
+Hotel Sassor|h|2|36|Berliner Straße 17|35088||1qp|1in|o
+Hotel Ederblick|h||26|Ederblick 1|35088||1s1|1dw|o
+Landgasthof Arnold|h||13|Berliner Straße 19|35088||1qq|1iq|o
+Pension Noll|mh||2|Drosselstraße 1|35088||1qj|1is|o
+Berghotel Waidsmannsheil|h|||Jahnstraße 7|35088||1q5|1jj|o
+Hotel Roastineer Restaurant|h|||Berliner Straße 20|35088||1qp|1ih|o
+Am Schwanenteich|ch|||Auf der Hänge 6|35088||1ik|1qc|mo
+Im Sonnenpark|ch|||Auf der Hänge 6|35088||1ik|1qd|mo

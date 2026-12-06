@@ -1,0 +1,4 @@
+@de_durach|47.5|10.2|de|Durach
+Gästehaus Sonja|mh|||Am Sonnenhang 8|87471||1ja|12j|o
+Hotel Garni zur Post|ah||||||1ik|14r|o
+Landgasthof zum Schwanen|h|||Füssener Straße 26|87471||1ik|14j|o

@@ -1,0 +1,28 @@
+@de_neuruppin|52.7|12.6|de|Neuruppin
+Resort Mark Brandenburg|h|4|121|An der Seepromenade 20|16816||1q6|1n9|o
+Hotel & Hof Neuruppin|mo||65|Bechliner Chaussee 25g|16816||1mx|1ah|o
+Hotel & Restaurant Am Alten Rhin|h|3|35|Friedrich-Engels-Straße 12|16827||1xi|1va|o
+Sporthotel Neuruppin|h|3|27|Trenckmannstraße 14|16816||1o1|1kv|o
+Prima Inn Pension|h||6|An der Seepromenade 3|16816||1qp|1nv|o
+B&B Fiddler's Inn|mh||5|Siechenstraße 1b|16816||1qi|1n8|o
+Altes Kasino|h|||An der Seepromenade 11-12|16816||1pj|1m7|o
+Boltenmühle|h||||||2lq|1kj|o
+City Hotel Neuruppin|h|||Karl-Marx-Straße 56|16816||1pu|1k4|o
+Ferienhof am Ruppiner See|mh||||||168|20i|o
+Hotel Waldfrieden|h|||Lindenallee 48|16816||1oj|1qc|o
+Jugenddorf am Ruppiner See|h|||Gutsstraße 23|||1g1|1sv|o
+Motel Q|h|||Neumühle 4|16827||205|1tr|o
+Pension Mühle|mh|||Fehrbelliner Straße 9b|16816||1o4|1jn|o
+Pension Oelke|mh||||||1pu|1lt|o
+Pension Vogler|mh|||Erich-Dieckhoff-Straße 44a|16816||1gz|1l8|o
+Pension am Kalksee|mh|||Seestraße 8|16818||2q8|1ii|o
+Pension im Klosterhof|mh|||Poststraße 31|16816||1q6|1m2|o
+Reeck|mh||||||19k|20e|o
+Seeperle|h|||Rutscherweg 6|16816||1rc|1od|o
+Up-Hus-Idyll|h|||Siechenstraße 4|16816||1q4|1mj|o
+Zur Kastanie|h|||Lange Straße 22|16818||18t|20w|o
+Bed & Breakfast Wagner im alten Pfarrhaus|ap|||Friedrich-Engels-Straße 42|16816||1qq|1md|mo
+Ferienwohnung Waldschenke Stendenitz|ap|||Försterei Stendenitz 13|16827||2d0|1p7|mo
+Ferienwohnung Wohnen im Fachwerkhaus|ap||||||1pn|1m1|mo
+Ferienwohnungen Kleinod|ap|||Siechenstraße 5|16816||1q3|1mh|mo
+Luisenhof Molchow|ap|||Dorfplatz 6|16827||24y|1qp|mo

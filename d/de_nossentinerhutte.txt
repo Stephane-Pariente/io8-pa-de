@@ -1,0 +1,4 @@
+@de_nossentinerhutte|53.4|12.2|de|Nossentiner Hütte
+Hotel Gutshof Sparow|h|||Sparow 8|||vr|1fa|o
+Van der Valk Naturresort Drewitz|h|||Am Drewitzer See 1|17214||183|160|o
+Van der Valk Naturresort Drewitz|ch||||||18f|16i|mo

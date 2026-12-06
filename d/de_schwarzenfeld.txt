@@ -1,0 +1,5 @@
+@de_schwarzenfeld|49.2|12.0|de|Schwarzenfeld
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Landhotel Holzwurm|h|||Hohenirlach 10|92521|||||1
+Schloss Schwarzenfeld|h||||||1gr|13c|o
+Ferienwohnung Schatz|ap|||Forstweg 5 · Irrenlohe|92521||||m|1

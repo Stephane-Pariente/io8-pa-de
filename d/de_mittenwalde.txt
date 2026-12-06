@@ -1,0 +1,5 @@
+@de_mittenwalde|52.1|13.4|de|Mittenwalde
+Alte Schmiede|mh||||||19x|11n|o
+Hotel Flamingo|h|||Yorckstraße 14|15749||19q|11p|o
+Waldschlösschen|h|3|||||1bf|un|o
+Urlaubshaus-Uckermark|ch|||Dorfstraße 12|17268||8cv|212|mo

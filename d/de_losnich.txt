@@ -1,0 +1,11 @@
+@de_losnich|49.8|6.9|de|Lösnich
+Hotel Heil|h||40|Hauptstraße 15|54492||1cs|12t|o
+Hotel "Zum Treppchen"|h||11|Fischergasse 5|54492||1cb|14g|o
+Gästehaus Sonnenhof|mh||4||||1bl|14c|o
+Bikershaus-Mosel|h|||Hauptstraße 53|54492||1cb|144|o
+Gästehaus Moselblick|mh|||Gestade 10|54492||1cg|146|o
+Wein- und Gästehaus Conen|mh|||Hauptstraße 52|54492||1c7|149|o
+Weingut Albert Arns-Ehlen|mh|||Hauptstraße 71|54492||1c2|14s|o
+Weingut Peter Simon|mh|||Hauptstraße 75|54492||1by|150|o
+Weinhaus Orthmann|mh|||Hauptstraße 29-31|54492||1cm|138|o
+Ferienhaus zur alten Burg Loesenich|ap|||Fährstraße 1|54492||1cp|13k|mo

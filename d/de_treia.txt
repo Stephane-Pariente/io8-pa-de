@@ -1,0 +1,4 @@
+@de_treia|54.4|9.1|de|Treia
+Felsenburg|h||||||10x|1d7|o
+Osterkrug|h|||Treenestraße 30|24896||w1|1ps|o
+Ferienwohnung Christine Oehmigen|ap|||Grüner Weg 32|24896||tm|1mw|mo

@@ -1,0 +1,4 @@
+@de_baesweiler|50.8|6.0|de|Baesweiler
+Haus der Begegnung Schönstattwerk im Bistum Aachen e.V.|mh|||Schönstattstraße 19|52499||131|1mg|o
+Hotel in Baesweiler|h||||||uq|1do|o
+Klein|h||||||us|1h0|o

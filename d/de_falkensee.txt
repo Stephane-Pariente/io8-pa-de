@@ -1,0 +1,18 @@
+@de_falkensee|52.4|12.9|de|Falkensee
+Tinas Quartier|mh||3|Fehrbelliner Straße 18|14612||1c6|1gr|o
+Casa Monika|mh||||||1bt|1bd|o
+Ferien- und Freizeitobjekt Sterntal Havelland|mh|||Elbeallee 10|14612||1c5|1dz|o
+Horn Apartements|mh|||Falkenhagener Straße 60-60a|14612||1b8|1i9|o
+Hotel Falkensee|h|||Spandauer Straße 6|14612||19v|1ms|o
+Hotel Falkenseer Hof|h|||Straße der Einheit 90|14612||16i|1i2|o
+Kronprinz|h|||Friedrich-Engels-Allee 127|14612||1d0|190|o
+Landhaus Falkensee|h|||Seegefelder Straße 120|14612||174|1mv|o
+Pension Falkenhöh|mh||||||179|1ve|o
+Pension Sommerfeld|mh|||Kaulbachstraße 3|14612||1ao|13m|o
+Pension am See|mh||||||1cb|1mb|o
+Appartement touristique (nom non renseigné)|ap||||||19p|165|mo
+Appartement touristique (nom non renseigné)|ap||||||191|163|mo
+Appartement touristique (nom non renseigné)|ap||||||1dr|1bq|mo
+Chalet (nom non renseigné)|ch||||||1ds|1bx|mo
+Chalet (nom non renseigné)|ch||||||17y|1vl|mo
+Zimmervermietung Herrmann|ap||||||176|1nl|mo

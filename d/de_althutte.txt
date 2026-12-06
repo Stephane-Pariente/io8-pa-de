@@ -1,0 +1,10 @@
+@de_althutte|48.8|9.4|de|Althütte
+Haus Lutzenberg|ah||35||||vn|165|o
+Naturfreundehaus Sechselberg|mh||8|Maiäcker 1|71566||13q|13q|o
+Eddi´s Biker-Residenz|mh|||Ebniseestraße 27|71566||xa|1cd|o
+Strohbecks|mh|||Voggenhof 5/1|71566||xn|1gn|o
+Auberge de jeunesse (nom non renseigné)|ah||35|Haus-Lutzenberg-Straße 4|71566||vn|166|mo
+Agi's Ferienwohnung|ap|||Im Sommerfeld 14|71566||um|1ec|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||13t|13r|mo
+Fereinwohnung Sommerhalde|ap|||Sommerhaldenstraße 21|71566||v1|1bf|mo
+Ferienwohnung Bree|ap|||Jägerstraße 7|71566||10p|18w|mo

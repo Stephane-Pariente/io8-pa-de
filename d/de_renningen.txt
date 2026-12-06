@@ -1,0 +1,6 @@
+@de_renningen|48.6|8.8|de|Renningen
+Hotel zur Schwaben-Schänke|h||11|Weil der Städter Straße 47-49|71272||18t|10d|o
+Gasthof Zehn Brunnen|h|||Brunnenfeldstraße 46|71272||1az|ui|o
+Hotel Campo|h|||Raitestraße 26|71272||1e2|z4|o
+Hotel Logis|h|||Bahnhofstraße 18|71272||1ap|11q|o
+Zur Eisenbahn|h|||Bahnhofstraße 72|71272||1ch|10y|o

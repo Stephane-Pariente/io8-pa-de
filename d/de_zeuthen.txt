@@ -1,0 +1,6 @@
+@de_zeuthen|52.2|13.5|de|Zeuthen
+Apartmenthaus Zeuthen|mh|||Goethestraße 28|15738||15i|zk|o
+Gästehaus Zeuthen|mh|||Seestraße 85|15738||185|112|o
+Leutloff's am See|mh|2||Schulzendorfer Straße 5-6|15738||12q|sw|o
+Zeuthen|mh|||Straße der Freiheit 1b|15738||130|wh|o
+Appartement touristique (nom non renseigné)|ap|||Amselstraße 23|15738||15m|ub|mo

@@ -1,0 +1,20 @@
+@de_aschheim|48.0|11.5|de|Aschheim
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+B&B Hotel München Messe|h|||Otto-Hahn-Straße 11|85609||151|1ex|o
+Boardinghouse MDS|mh|||Industriestraße 30|85609||1cx|1p1|o
+FOUR Points by Sheraton Munich Messe|h|4||Humboldtstraße 12|85609||162|1ep|o
+Gästehaus Gross|h|||Ismaninger Straße 9a|85609||1c5|1ns|o
+Hotel Gasthof Schäfflerwirt|pe|||Feldkirchner Straße 16|85609||1ax|1oi||1
+Hotel Heigerhof (Garni)|h|||Martin-Festl-Ring 5|85609||171|1gm|o
+Hotel SchreiberHof|h|||Erdinger Straße 2|85609||1bh|1ol|o
+Ibis Budget München Ost Messe|h|||Bahnhofstraße 4|85609||14v|1f5|o
+Maseven|h|||Bahnhofstraße 6|85609||14o|1ez|o
+Münchner Hof|h|||Münchner Straße 10|85609||1bc|1nj|o
+NH Hotel München Ost Conference Center|h|||Einsteinring 20|85609||14v|1fy|o
+Pension Carl|mh||||||1cz|1on|o
+Wieserhof|h|||Feldkirchner Straße 7|85609||1b1|1ok|o
+Zu den Linden|h|||Ismaninger Straße 15|85609||1cd|1nn|o
+Zur Post|h|4||Ismaninger Straße 11|85609||1c8|1nr|o
+moxy munich messe|h|||Otto-Hahn-Straße 21|85609||153|1eo|o
+the niu Fury|h|||Otto-Hahn-Straße 1|85609||14x|1f1|o
+Hôtel (nom non renseigné)|h||||||1av|1oc|mo

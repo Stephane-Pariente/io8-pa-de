@@ -1,0 +1,12 @@
+@de_dornburgcamburg|50.9|11.5|de|Dornburg-Camburg
+Alt-Deutsche Bierstube|mh|||Naumburger Straße 30|07774||176|1mg|o
+Hotel Garni Ausspanne zum Graf|mh|||Schulstraße 23|07774||t9|1cl|o
+Pension Hildebrandt|mh||||||17r|1ka|o
+Pension Rittergut|mh||||||1bx|1hi|o
+Restaurant und Pension Schlossberg|mh||||||t6|19n|o
+Rittergut Stöben|mh||||||1cc|1hp|o
+Zimmervermietung Schloßblick|mh|||Bürgelsche Straße 2a|07774||tc|1c9|o
+Ferienwohnungen und Pension Töpfer|ap|||Bahnhofstraße 21|07774||169|1lb|mo
+Schwalbennest|ap|||Burgstraße 17|07774||16s|1mu|mo
+Villa Levin|ap||||||uk|1h3|mo
+Zwei Linden Hof|ap|||Tümpling 15|07774||19f|1kk|mo

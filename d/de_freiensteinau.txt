@@ -1,0 +1,10 @@
+@de_freiensteinau|50.3|9.2|de|Freiensteinau
+Landgasthof zur Post|mh||5|Zum See 10|36399||1bx|1eg|o
+Edgar Seipel|mh|||Steinauer Straße 17|36399||yw|1jz|o
+Gaestezimmer Vogelsberg|h|||Kiesslersweg 1|36399||yz|1lc|o
+Haus Maison Pierrot|mh|||Am Pflaster 19|||1d1|1e0|o
+Hofgut am Ziegelteich|mh|||Höhenstraße 3|36399||18o|1rk|o
+Hotel – Restaurant Jöckel|h|||Zum See 5|36399||1c3|1ed|o
+Ferienwohnungen Altes Schulhaus|ap||5||||vd|12w|mo
+Ferienwohnungen Cäcilienhof|ap||||||v5|139|mo
+Maison d'hôtes (nom non renseigné)|mh|||Moosbachstraße 9|36399||1c2|1ev|mo

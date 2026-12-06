@@ -1,0 +1,10 @@
+@de_mespelbrunn|49.8|9.1|de|Mespelbrunn
+Gasthof zum Löwen|mh||||||xj|1fm|o
+Hotel der Hobelspan|h|||Hauptstraße 49|63875||yt|1fa|o
+Hotel zum Engel|h||||63875||ti|1iz|o
+Müller's Landhotel|h||||||109|1g8|o
+Rügers Forstgut|h|4||Schlossallee 25|63875||tp|1kn|o
+Schöne Aussicht|mh||||||ze|1fu|o
+Waldhaus|h||||||111|1ii|o
+Zum Spessart Hotel & Restaurant|h|||Würzburger Straße 4|63875||109|1h2|o
+Appartement touristique (nom non renseigné)|ap||||||xv|1ft|mo

@@ -1,0 +1,4 @@
+@de_hohenburg|49.1|11.7|de|Hohenburg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthof Burggarten|mh|||3|92277||1h9|wv|o
+Pension Stauber|pe|||Marktplatz 28|92277||1hw|s0||1

@@ -1,0 +1,12 @@
+@de_konigsfeld|49.8|7.0|de|Königsfeld
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Kastanienhof|mh||4|Kastanienhof 1|19217||uox|utj|o
+Alter Gutshof|h|||Zum Gutshof 14|19217||ufi|urq|o
+Brauerei Grasser|mh|||25|96167||10r|w0s|o
+Heuhotel|mh||||||ugt|v55|o
+Appartement touristique (nom non renseigné)|ap|||Weiersweg 11|53426||5ep|1dm|mo
+Ferienhaus am Jakobsberg|x|||Jakobsberg 16|96167||||m|1
+Ferienwohungen Biohof Buschmühle|ap|||Dorfstraße 31|09306||9of|18gz|mo
+Gästehaus Königsfeld|ch|||Carlower Straße 10|19217||ukx|uoe|mo
+Maison d'hôtes (nom non renseigné)|mh||||||ugt|v5a|mo
+Spreer's Ferienhaus|ch||||||9ms|18bz|mo

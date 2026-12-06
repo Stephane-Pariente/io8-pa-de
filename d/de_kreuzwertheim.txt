@@ -1,0 +1,5 @@
+@de_kreuzwertheim|49.6|9.4|de|Kreuzwertheim
+Hotel-Restaurant-Weinhaus Lindenhof|h|||Lindenstraße 41|97892||1ck|10z|o
+Ferienwohnung Markgraf|ap||||97892||1br|zr|mo
+Ferienwohnung Rösch|ap|||Gemeindedinger Straße 19|97892||1c3|113|mo
+Ferienwohnung Wertheim Eichel|ap|||Vordere Gasse 5|97877||1a3|13a|mo

@@ -1,0 +1,6 @@
+@de_schliengen|47.6|7.4|de|Schliengen
+Haus am Blauenbach|h|||Schallsingen 1|79418||19g|1zb|o
+Hochblauen Hotel|h|||Hochblauen 1|79418||1d4|2bm|o
+Hotel Sonne|h||||||17a|1da|o
+Ferienwohnungen Kutzmühle|ap|||Kutzmühle 1|79418||15v|1nd|mo
+Hofhansl|ch||||||166|1mb|mo

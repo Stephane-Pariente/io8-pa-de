@@ -1,0 +1,13 @@
+@de_konigswusterhausen|52.1|13.4|de|Königs Wusterhausen
+Hotel Garni Brandenburg|h|||Eichenallee 10|15711||1i9|1rt|o
+Hotel Sophienhof|h|||Kirchplatz 3|||1jp|1qt|o
+Pension Michaelis|mh|||Zernsdorfer Straße 1|15713||1mw|1x9|o
+Pension Ulmenhof|h||||||1hf|2gx|o
+Pension am Krossinsee|mh|||Jovestraße 23|15713||21m|296|o
+Pension am Schloß|h|||Schloßstraße 2|15711||1j7|1q8|o
+Sascha Hähnel Einsame Pappel|mh||||||202|2a5|o
+Tagungshaus Wernsdorf|mh|||Neu Zittauer Straße 10|15713||243|2ed|o
+Zeesener Hof|mh|||Karl-Liebknecht-Straße 107|15711||1e3|1se|o
+Zur Eiche|h||||||1i8|1ft|o
+Ferienhaus Fuhrmann|ch|4|4|Ahornweg 2|15711||1ik|1zs|mo
+Wassermühle am Schloss|ap|||Schlossstraße 7|15711||1iy|1qh|mo

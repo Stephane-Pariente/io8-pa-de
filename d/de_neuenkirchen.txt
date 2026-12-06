@@ -1,0 +1,68 @@
+@de_neuenkirchen|52.1|7.2|de|Neuenkirchen
+Alfah|mh||||||76t|j8o|o
+Am Osterfeld|mh||||||7gy|izl|o
+Anneliese Baden|mh||||||76g|j8k|o
+Bödefeld|mh||||||76s|jc8|o
+Böhling|mh||||||75l|jdn|o
+Bölter|mh||||||7be|j5s|o
+Café & Pension Blohm|mh|||Wampener Straße 1|17498||fkq|1bns|o
+Carmina|mh||||||76l|jaw|o
+Cohrshof - Brochdorf|mh||||||7b0|j6n|o
+Cohrshof Hertel|mh||||||77a|j32|o
+Da Toni|h||||||76z|jco|o
+FW Küsel|mh||||||7eh|jlv|o
+Ferien- & Gästehaus Harms|mh||||||78b|jjg|o
+Ferienhäuser Hof Limbeck|mh||||||771|jkk|o
+Ferienwohnungen An der Medem|mh|||Brüninghemm 3|21763||cyl|d2z|o
+Freytag|mh||||||7b6|j41|o
+Gut Tribbevitz|h||||||io2|1bc4|o
+Haus Wesseloh|mh||||||76c|ja7|o
+Heideparadies|mh|||Lindenstraße 1|29643||76i|jat|o
+Hof Wilkens|mh||||||77i|jco|o
+Hotel Restaurant Welling|h|||Lindenstraße 31|49586||2gq|4x0|o
+Hotel Stettiner Hof|h|||Theodor-Körner-Straße 20|17498||fjb|1bno|o
+Jelen|mh||||||763|jbp|o
+Johanneshof|h||||||7a4|jdg|o
+Kleine Heide|mh||||||75p|j89|o
+Krischanshof|mh||||||7aq|jdh|o
+Kämmer|mh||||||76r|jbk|o
+Landgasthaus Leverenz|h||||||7a1|jd9|o
+Landgasthaus Müller|mh|||Pedingworth 9|21763||cwk|d8s|o
+Landhaus Lüneburger Heide|mh||||||762|j8y|o
+Landhaus Tewel|h||||||7gh|j0p|o
+Landhotel Garni - Gut Lebbin|h||||||j1s|1biu|o
+Landschulheim ,,De ole Schoolhof"|mh||||||777|jld|o
+Lüdemann|mh||||||772|j6z|o
+Lüders|mh||||||79e|jbo|o
+Lühmannshof|mh||||||778|j2l|o
+Lütjen|mh|||Am Kleinbahnhof 14|29643||78e|jdu|o
+Meyer|mh||||||7ly|j05|o
+Neuenkirchener Hof|h||||||776|jb9|o
+Nickchen|mh||||||7gd|jmh|o
+Precht|mh|||Rotenburger Straße 38|29643||7bj|j5y|o
+Rosemarie|mh||||||75v|jpr|o
+Rüsch´s Sommergarten|mh||||||cnh|d9k|o
+Schröder's Hof|mh||||||7eb|jlp|o
+Stöckmann|mh||||||76m|jb7|o
+Urlaub auf dem Mühlenhof|mh|||Rutenmühle 8|29643||79n|iw1|o
+Von Wieding|mh||||||789|je1|o
+Wilminks Parkhotel|h|||Wettringer Straße 46|48485||11h|18i|o
+Zur Alten Mühle|mh||||||7gs|j1r|o
+Zur Linde|mh|||Lindenstraße 11|29643||76s|jak|o
+Ferienwohnung Tribbevitz|ap||2|Tribbevitz 15|18569||ioh|1bdq|mo
+Ferienwohnung Zimmermann|ap||2|Grauener Straße 10|29643||7gy|j19|mo
+Appartement touristique (nom non renseigné)|ap|||Bahnhofstraße 11|29643||77i|jco|mo
+Appartement touristique (nom non renseigné)|ap|||Schwalinger Straße 1|29643||7gs|j1r|mo
+Boddenblick|ch|||Grubnow 1g|18569||ix4|1be3|mo
+Boddenbrise|ch|||Am Breetzer Bodden 4b|18569||j1d|1b9o|mo
+Ferienhaus Haus 10|ch||||||j11|1b98|mo
+Ferienhof Brockmann|ch|||Vahlzen 7|29643||7f6|juv|mo
+Ferienpark Vieregge|ch|||Vieregge 2|18569||j0x|1bax|mo
+Ferienwohnung Tiede|ap|||Altenschleuse 11|21640||b25|imn|mo
+Ferienwohnung und Zimmer Familie Eggermann|ap||||||w3|10n|mo
+Ferienwohnungen Küsel|ap|||Ilhorn 3|29643||7eh|jlv|mo
+Gut Grobnow - Ferienwohnungen|ap||||||ixx|1bgr|mo
+Haupthaus|ap|||Rutenmühle 4|29643||79r|iwm|mo
+Hôtel (nom non renseigné)|h||||||7md|ik0|mo
+Ruschmeyer-Haus|ap|||Rutenmühle 2|29643||7a7|iwq|mo
+Schiemann-Haus|ap|||Rutenmühle 6|29643||79o|iwd|mo

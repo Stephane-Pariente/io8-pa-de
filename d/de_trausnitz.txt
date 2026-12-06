@@ -1,0 +1,10 @@
+@de_trausnitz|49.4|12.1|de|Trausnitz
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Das Landhaus|h|||Friedrichstraße 1|92555||xn|19h|o
+JGH Trausnitz|ah|||Burggasse 2|92555||xf|19t|o
+Jugendherberge Trausnitz|ah|||Burggasse 2|92555|||||1
+Pension Burgblick|mh|||Ludwigstraße 11|||xu|1ax|o
+„Zur Alm" Gasthaus Heuberger|h|||Atzenhof 44|92555||vx|1dj|o
+Campingplatz Trausnitz|cp|||Campingplatz 1|92555||xk|1dk|m|1
+Ferienhaus am See|ap|||Am Campingplatz|92555||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||vy|1dj|mo

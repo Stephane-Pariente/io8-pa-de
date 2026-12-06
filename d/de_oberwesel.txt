@@ -1,0 +1,23 @@
+@de_oberwesel|49.9|7.6|de|Oberwesel
+Burghotel Schönburg|h|4|25|Auf Schönburg|55430||1jv|10s|o
+Gasthaus Stahl|h|3|20||||1g8|yz|o
+Zum Kronprinzen|h||12|Rheinhöhenstraße 45|55430||1gi|yf|o
+Rheingoldschänke|mh|2|7|Damscheider Weg 1|55430||1js|sa|o
+Haus Goldemund|mh||6|Rieslingstraße 84|55430||1il|us|o
+Pension Café Bonsch|mh|3|6|Liebfrauenstraße 45-47|55430||1lj|za|o
+Landpension Bappert|mh||5||||1fp|ye|o
+Altdeutsche Weinstube Zum Lamm|mh|3|4|Schönauergasse 4|55430||1lg|zm|o
+Gästehaus Karbach|mh||2|Hardtweg 9|55430||1km|zd|o
+DJH Jugendherberge Oberwesel|ah|||Auf dem Schönberg|55430||1jf|118|o
+Gasthaus Pension Weisbarth|mh|||Rieslingstraße 25|55430||1ij|vq|o
+Goldener Pfropfenzieher|h|3||Am Plan 1|55430||1mo|xs|o
+Gutsschänke Sennerhof|mh|3||Rieslingstraße 1|55430||1j4|yk|o
+Hotel Das Wesel|h|||Rathausstraße 2|55430||1lq|z4|o
+Römerkrug|h|||Marktplatz 1|55430||1lw|yy|o
+Weingut und Brennerei Christof Persch|mh|||Rieslingstraße 64|55430||1ig|uu|o
+Weingut und Gästehaus Gutsschänke Sennerhof|mh|||Rieslingstraße 1|55430||1j4|yn|o
+Appartement touristique (nom non renseigné)|ap|||Koblenzer Straße 51|55430||1mj|xq|mo
+Ferienhof Hardthöhe|ap|||Hardtweg|55430||1jz|yh|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1js|s9|mo
+Rhine Pearl|ap|||Kirchstraße 44|55430||1lf|zb|mo
+Weingut und Ferienwohnungen Lithos|ap|||Am Weinberg 78|55430||1g1|ry|mo

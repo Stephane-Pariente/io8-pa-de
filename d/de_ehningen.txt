@@ -1,0 +1,7 @@
+@de_ehningen|48.5|8.8|de|Ehningen
+Aparthotel Feckl|h|||Altdorfer Weg 2|71139||17c|149|o
+DJO Freizeitheim Südmähren|ah|||Im Tal 1|71139||19l|14k|o
+Hirsch|h|||Dagersheimer Straße 11|71139||18i|12y|o
+Hotel-Restaurant Landhaus Feckl|h|1||Keltenweg 1|71139||18s|16z|o
+Landhotel Alte Mühle|h|||Mauren 2|71139||15y|1by|o
+Zeisignest|ah||||||zg|1ch|o

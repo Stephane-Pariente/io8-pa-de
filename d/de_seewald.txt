@@ -1,0 +1,9 @@
+@de_seewald|48.4|8.3|de|Seewald
+Familienhotel Bären|h|4|||72297||15h|1cc|o
+Hotel Gasthof Pferdekoppel|h|||Kniebisstraße 65|72297||1hf|xm|o
+Konradshof|h|||Freudenstädter Straße 65|72297||1h9|xa|o
+Landhotel Traube|h|||Altensteiger Straße 15|||1e4|1bq|o
+Naturfreundehaus Urnagold|ah|||Glashäuserstraße 2|72297||1jp|13z|o
+Oberwiesenhof|h|||Freudenstädter Straße 60|72297||1h4|wo|o
+Sonnenblick|h||||||1hz|w2|o
+Landhaus Seewald|ch|||Haldenweg 10|72297||18t|1gj|mo

@@ -1,0 +1,4 @@
+@de_kodersdorf|51.1|14.7|de|Kodersdorf
+Fehrienwohnung und Pension Anders|mh|||Straße der Einheit 75|02923||13k|1gd|o
+Ferienwohnung Familie Fohl|mh|||Untere Dorfstraße 15|02923||xy|1i3|o
+Zur Alten Apotheke|mh|||Straße der Einheit 12|02923||100|1i5|o

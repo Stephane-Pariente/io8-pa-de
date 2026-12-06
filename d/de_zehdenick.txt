@@ -1,0 +1,12 @@
+@de_zehdenick|52.8|13.1|de|Zehdenick
+Gartenhaus|mh|||Ziegelei 12|16792||1sq|1mo|o
+Gasthaus & Pension Alter Hafen|mh|||Ziegelei 11|16792||1sn|1mq|o
+Haus Am See|mh|||Siedlung 1 11|||1p5|1nl|o
+Havelschloß Zehdenick|h|||Schleusenstraße 15b|16792||1f7|1so|o
+Herberge am Dock|h||||||1f5|1tc|o
+Hotel Klement|h|||Berliner Straße 29|16792||1e3|1sv|o
+Kormoran Resort Zehdenick|h|||Am Ziegeleistich 1|16792||1hj|1ts|o
+Neues Vaterland|mh|||Berliner Straße 31|16792||1e0|1ss|o
+Zur Fähre|mh|||Havelstraße 50|16792||1x7|1j9|o
+Chalet (nom non renseigné)|ch||||||1j2|1ty|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1bz|1ue|mo

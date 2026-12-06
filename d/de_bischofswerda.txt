@@ -1,0 +1,6 @@
+@de_bischofswerda|51.0|14.0|de|Bischofswerda
+Butterberg Berggasthof|h|||Butterberg 1|01877||178|1f6|o
+Evabrunnen|h|||Altmarkt 30|01877||zk|1dp|o
+Gästehaus Sächsische Steinmetzschule|mh||||||149|1w5|o
+Pension Bänsch|mh|||Geißmannsdorfer Straße 47|01877||147|1af|o
+Ferienwohnung “Rüdenbergblick”|ap|||Neustädter Straße 63|01877||vd|1ha|mo

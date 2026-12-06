@@ -1,0 +1,20 @@
+@de_dahn|49.0|7.6|de|Dahn
+Ferienbahnhof Reichenbach|h||20|An der Reichenbach 6a|66994||12j|1jj|o
+Bergvillen by Felsenland|mh|||Hasenbergstraße 48|66994||152|1ci|o
+DJH Jugendherberge Dahn|ah|||Am Wachtfelsen 1|66994||14q|1cd|o
+Guest House The Spirit of Felsenland|mh|||Hasenbergstraße 34|66994||157|1cv|o
+Gästehaus Leonhart|mh||||||17z|1ff|o
+Haus Zwölf|mh|||Am Bubenrech 12|66994||17c|1cc|o
+Hotel Eyberg|h|||Eybergstraße 2|66994||13b|1bc|o
+Hotel Felsenland|h|4||Im Büttelwoog 2|||149|1b1|o
+Pfalzblick Wald Spa Resort|h|4||Goethestraße 1|66994||14h|1di|o
+Wachtfels-Lodge|ap||4|Am Wachtfelsen 8|66994||14e|1cp|mo
+Ferienbahnhof Reichenbach - Ferienwaggon 1|ap||||||12j|1jq|mo
+Ferienbahnhof Reichenbach - Ferienwaggon 2|ap||||||12j|1jr|mo
+Ferienbahnhof Reichenbach - Ferienwaggon 3|ap||||||12i|1jt|mo
+Ferienbahnhof Reichenbach - Ferienwaggon 4|ap||||||12i|1jv|mo
+Ferienbahnhof Reichenbach - Ferienwaggon 5|ap||||||12h|1jw|mo
+Ferienbahnhof Reichenbach - Ferienwohnung im Bahnhofsgebäude|ap||||||12j|1jo|mo
+Ferienwohnung Felsenlandblick|ap|||Talstraße 35|66994||14a|1ee|mo
+Luna|ap|||Äußermühlstraße 59|66994||175|1aw|mo
+Rad- und Wanderheim "Haus am Schwalbenfelsen"|ch|||Schillerstraße|66994||15i|1c6|mo

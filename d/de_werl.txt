@@ -1,0 +1,9 @@
+@de_werl|51.4|7.7|de|Werl
+Sporthotel Maifeld|h|4|58|Hammer Landstraße 4|59457||1a9|1hg|o
+Lindenschänke|h||8|Werler Straße 80|59457||1dj|19c|o
+Der WienerHof|h|||Hammer Straße 1|59457||17f|1me|o
+Hotel Melstergarten|h|||Belgische Straße 10|59457||19v|1p8|o
+Pension Sommer|h|||Zwischen den Kämpen 16|59457||1a9|244|o
+Pilgerkloster Marienwallfahrt Werl|ah||||||16t|1nv|o
+Ponyhof Hilbeck|ah|||Höhenweg 4|59457||1cy|1a1|o
+Stadt-Hotel Bartels|h|||Walburgisstraße 6|59457||17a|1mv|o

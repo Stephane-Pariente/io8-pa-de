@@ -1,0 +1,5 @@
+@de_poing|48.0|11.7|de|Poing
+Gasthof Pension Ascherl|mh|||Neufarner Straße 110|85586||17r|wg|o
+Poinger Hof|h|4||Gruber Straße 40|85586||1bx|tj|o
+Schererhof|mh|||Melchior-Huber-Straße 25|85652||1er|u2|o
+Maison d'hôtes (nom non renseigné)|mh||||||1eu|u4|mo

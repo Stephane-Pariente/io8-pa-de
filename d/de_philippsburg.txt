@@ -1,0 +1,4 @@
+@de_philippsburg|49.1|8.3|de|Philippsburg
+BürgerhausLöwen|mh||14|Hauptstraße 40|76661||10z|ue|o
+Gästehaus Rotes Tor|h|||Rote-Tor-Straße 52|76661||10w|17j|o
+Philippsburger Hof|h|||Söternstraße 1|76661||125|171|o

@@ -1,0 +1,22 @@
+@de_wittenberge|52.8|11.6|de|Wittenberge
+Apartment-Hotel|h|3|||||1jv|189|o
+Bootshaus WSV Wittenberge OT Garsedow|mh|||Garsedower Dorfstraße 12|19322||1eu|1cj|o
+Deichhof Garsedow|h||||||1eh|1c7|o
+Elbe Resort Alte Ölmühle|h||||||1go|17z|o
+Hotel Germania|h||||||1id|17a|o
+Hotel Haus Singer|h|||Friedrich-Ebert-Straße 9|19322||1j2|17g|o
+Jugendgästehaus|ah|||Perleberger Straße 64|19322||1m2|17y|o
+Pension Bärbel Schwesig|mh||||||1jz|z8|o
+Pension Goldener Anker|mh|||Elbstraße 11|19322||1gr|15q|o
+Pension Kuhn|mh||||||1gr|15t|o
+Pension König|mh||||||1h5|191|o
+Pension Tollhaus|mh||||||1j2|16y|o
+Pension zum Tivoli|mh||||||1hd|192|o
+Prignitz|h|||Bismarckplatz 2|19322||1ja|17m|o
+Zur Elbaue|h|||Bahnstraße 107|19322||1he|16c|o
+Zur Möwe|mh||||||1h1|14n|o
+Ferienwohnung Elbblick|ap|||Elbstraße 13|19322||1gs|15g|mo
+Funk|ap||||||1mr|132|mo
+Lilly|ap|||Bäckerstraße 7|19322||1i2|17d|mo
+Selle|ap||||||1mn|180|mo
+Zur alten Bäckerei|ap|||Franzstraße 36|19322||1ko|14q|mo

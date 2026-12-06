@@ -1,0 +1,17 @@
+@de_bernbeuren|47.5|10.6|de|Bernbeuren
+Landjugendhaus Kienberg|ah||12|7|86975||21g|1aw|o
+Gästehaus Geisenhof|mh||3|Weidachweg 19|86975||1uc|1bg|o
+Käsküche Bernbeuren|mh||||||1td|1dp|o
+Panorama-Gasthof Auf dem Auerberg|h|3|||||1td|11v|o
+Pilgerherberge Pfaffenwinkel|mh||||||1ui|1dg|o
+Bergbauernhof Berkmüller|ap||||||1ud|144|mo
+Bergbauernhof Echtler|ap||||||1s9|12s|mo
+Chalet (nom non renseigné)|ch|||3|86975||1rx|14z|mo
+Ferienwohnung Gerberhof|ap||||||1sx|1bs|mo
+Ferienwohnung Margerite|ap||||||1t1|1fr|mo
+Ferienwohnung Möst|ap||||||1ts|15f|mo
+Ferienwohnung Wohlfahrt|ap||||||1wf|17k|mo
+Gästehaus Herb|ap||||||1fc|16c|mo
+Langegger Alm - Ferienwohnungen|ap|||Hinterlangegg 3|86975||1l7|13s|mo
+Mächlerhof|ap||||||1qo|yg|mo
+Panorama-Ferienhof „Beim Bischof“|ap||||||1o7|182|mo

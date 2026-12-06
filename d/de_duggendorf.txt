@@ -1,0 +1,6 @@
+@de_duggendorf|48.9|11.7|de|Duggendorf
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+BRN Hotel|h||||||1h9|1gj|o
+Gasthaus Hummel|pe|||Heitzenhofener Str. 16|93182|||||1
+Hotel Schlossresidenz Heitzenhofen|h|||Naabstraße 5a|93182||1qa|1uw|o
+Hôtel (nom non renseigné)|h||||||1q9|1uv|mo

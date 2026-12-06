@@ -1,0 +1,15 @@
+@de_spalt|49.0|10.7|de|Spalt
+Gasthof Brombachsee|mh||5|Freiherr-von-Harsdorf-Straße 30|91174||14x|1o5|o
+Gästehaus Beate|mh||3|Höhenweg 7|91174||158|1nd|o
+Amendes Haus am See|h|||Seeweg 2|91174||149|1oa|o
+Bayerischer Hof|h|3||Albrecht-Achilles-Straße 2|91174||1c4|1qv|o
+CVJM Burg Wernfels|ah|||Burgweg 7 - 9|91174||1j0|1do|o
+Hotel Gasthof Krone|h|||Hauptstraße 23|91174||1cq|1qh|o
+Hotel Zum Lindenwirt|h|||Stirner Straße 2|91174||19o|1u5|o
+Landgasthof Zum Schnapsbrenner|mh|||Dorfstraße 67|91174||1az|1vj|o
+Appartement touristique (nom non renseigné)|ap||||||14j|1qd|mo
+Ferienhaus Eitel|ch|||11|91174||17y|1ip|mo
+Ferienhaus Selz|ap||||||152|1oe|mo
+Noudlsberger Hof|ap|||12|91174||14k|1qv|mo
+Wirth Ferienwohnungen|ap|||Schusterweg 3|91174||159|1o7|mo
+Zum Hochreiter|ap|||Seeweg 1|91174||14d|1ny|mo

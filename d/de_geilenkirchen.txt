@@ -1,0 +1,7 @@
+@de_geilenkirchen|50.8|5.9|de|Geilenkirchen
+City Hotel|h|3||Theodor-Heuss-Ring 15|52511||18z|1q9|o
+Cremerhof|h|||Am Mühlenhof 27|52511||1es|28q|o
+Hotel-Restaurant Jabusch|h|||Markt 3|52511||19l|1ph|o
+Alte Schule Kraudorf|ap||||||1jx|20o|mo
+Bauernhaus Thelen|ch|||Flahstraß 12|52511||1kc|25d|mo
+Ferienwohnung zur Selfkantbahn|ap|||Strippenweg 4|52511||1er|1bp|mo

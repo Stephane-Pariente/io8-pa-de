@@ -1,0 +1,17 @@
+@de_sinsheim|49.0|8.7|de|Sinsheim
+Hotel Wincent|h||40|Augrund 2|74889||1wa|12x|o
+Freund|mh|||Parkstraße 5|74889||1sr|1ng|o
+Gasthaus Sonne|mh|||Ehrenstraße 6|74889||1vp|25v|o
+Gästehaus Ruth|mh|||Bruchstraße 5|74889||1y2|1kq|o
+Gästehaus-Schick|mh||||||1lq|1ct|o
+Hotel - Restaurant - Weingut Küferschänke|h|3||Kaiserstraße 85|74889||1mt|1c9|o
+Hotel Bär|h|3||Hauptstraße 131|74889||1y8|1e7|o
+Hotel Hirsch|h|3||Kraichgaustraße 32|74889||1ih|17p|o
+Hotel Sinsheim|h|4||In der Au 25|74889||1uw|1i6|o
+Hotel Zum Prinzen|h|||Hauptstraße 22|74889||1yo|1be|o
+Kamps Hotel Restaurant|h|||Schlossstraße 19|74889||1vj|24s|o
+Landgasthof Grüner Baum|h|||Heilbronner Straße 34|74889||1xo|1ks|o
+Landgasthof Zum Ochsen|mh|||Steinsfurter Straße 52|74889||1uh|1m8|o
+Zehntscheune|h||||||1hz|186|o
+Am Weinberg|ap||||||1n6|1cp|mo
+Gästehaus am Burgplatz|ap||||||1yc|1cg|mo

@@ -1,0 +1,26 @@
+@de_gifhorn|52.3|10.3|de|Gifhorn
+Morada Hotel Isetal|h||137|Bromer Straße 4|38518||1id|1zp|o
+Gästehaus Höfermann|mh||3|Görlitzer Straße 7a|38518||1nu|1tq|o
+Alte Münze|h||||||1el|1w8|o
+City Hotel Gifhorn|h|||Braunschweiger Straße 20|38518||1dv|1vr|o
+Dependance Hotel Deutsches Haus|h||||||1g0|1vi|o
+Ev. Jugendheim|ah|||Schnepfenweg 15|38518||18b|1hc|o
+Gasthaus Schaper|mh|||Hamburger Straße 29|38518||1mb|1up|o
+Haus Fenske|mh|||Mittelweg 5a|38518||169|1jr|o
+Hotel Deutsches Haus|h|||Torstraße 11|38518||1g5|1vm|o
+Hotel Heidesee|h|||Celler Straße 159|38518||1fa|1ln|o
+Morada Hotel|h|||Isenbütteler Weg 56|38518||19f|1za|o
+Pensionsbetrieb Klosterhof|mh|||Klosterstraße 7|38518||1h0|1bu|o
+Ratsschänke|h|||Steinweg 33|38518||1fl|1wr|o
+Villa Fuchs|h|3||Am Tappenberg 5|38518||17u|1jf|o
+Zum Deutschen Heinrich|h|||Im Achtertor 2|38518||1lo|1ef|o
+Brunswig|ch|||Krümmeweg 44|38518||1s0|1hv|mo
+Campingplatz Buten Born|ch|||Krümmeweg 54|38518||1se|1iv|mo
+Chalet (nom non renseigné)|ch||||||1sx|1hg|mo
+Erlengrund|ch|||Krümmeweg 32|||1ph|1h6|mo
+Ferienwohnung Sottke|ap|||Am Hahnenberg 10|38518||1mu|1f7|mo
+Henne|ch||||||1sr|1hq|mo
+Seerosenteich|ch||||||1pv|1f0|mo
+Sternsee|ch|||Krümmeweg 34|||1pi|1ht|mo
+Waldesruh|ch||||||1qo|1e7|mo
+Zur Eiche|ch|||Krümmeweg 30|||1pf|1gr|mo

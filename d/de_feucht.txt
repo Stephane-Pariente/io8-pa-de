@@ -1,0 +1,5 @@
+@de_feucht|49.2|11.1|de|Feucht
+Serways|mo||67|An der A9|90537||17f|t3|o
+Gästehaus Jacqueline Garni|mh|||Bogenstraße 39a|90537||1bd|un|o
+Hotel Bernet|h|||Marktplatz 6|90537||1cn|vt|o
+Pension Lange|mh|||Gsteinacher Straße 31|90537||19k|u3|o

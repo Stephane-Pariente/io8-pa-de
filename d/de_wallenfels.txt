@@ -1,0 +1,6 @@
+@de_wallenfels|50.1|11.3|de|Wallenfels
+Gasthaus "Erlabrück"|mh||||||1dw|10a|o
+Gasthof Roseneck|h||||||1br|19i|o
+Hammermühle|mh||||||1cn|16q|o
+Wagners Hotel + Restaurant im Frankenwald|h||||||1gw|15k|o
+Hôtel (nom non renseigné)|h|||Schützenstraße 46|96346||1br|19i|mo

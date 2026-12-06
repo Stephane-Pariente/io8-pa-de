@@ -1,0 +1,5 @@
+@de_pfofeld|49.0|10.7|de|Pfofeld
+Strandhotel Seehof|h|4||Seestraße 33|91738||ze|198|o
+Appartement touristique (nom non renseigné)|ap||||||z8|176|mo
+Gästehaus Meyer|ap|||Dorfstraße 15|91738||wg|184|mo
+Zum Brombachsee|ch||||||xh|181|mo

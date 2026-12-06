@@ -1,0 +1,7 @@
+@de_nievern|50.2|7.5|de|Nievern
+Hotel Lahneck|h|||Hauptstraße 2|56132||12k|1ec|o
+Zur Alten Brauerei Diefenbach|mh||||||122|1dz|o
+Ferienwohnung & Pension Haus Klar|ap|||Waldstraße 14|||11l|1ds|mo
+Ferienwohnung Birkenhof|ap|||2|56132||106|1dd|mo
+Ferienwohnung Hein|ap|||Lahnstraße 5|||12i|1dw|mo
+Nievern|ap|||Lahnstraße 1|56132||12b|1dl|mo

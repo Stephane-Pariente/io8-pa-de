@@ -1,0 +1,6 @@
+@de_nonnweiler|49.4|6.8|de|Nonnweiler
+Parkschenke Simon|h||17|Auensbach 68|66620||1lu|199|o
+Gasthaus Feid|h|||Im Unterdorf 2|66620||1kf|xp|o
+Landhaus Spanier|h|||Hochwaldstraße 40|66620||1ko|1g6|o
+Primstaler Hof|mh|||Tholeyer Straße 11|66620||12o|1dl|o
+Ferienwohnung Casa-Bola|ap||4|Trierer Straße 10|66620||1lb|1bb|mo

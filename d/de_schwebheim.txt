@@ -1,0 +1,4 @@
+@de_schwebheim|49.8|10.1|de|Schwebheim
+Gästehaus am Schloss|mh|||Neue Gasse 2|97525||1ha|16a|o
+Hirschkopf Schlosshotel Schwebheim|h||||||1he|160|o
+Wiesengrund|ap|||An den Wehrwiesen 12|97525||1ie|15n|mo

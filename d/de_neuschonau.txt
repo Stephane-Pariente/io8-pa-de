@@ -1,0 +1,40 @@
+@de_neuschonau|48.7|7.0|de|Neuschönau
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Berggasthof Lusen|mh|||Lusenstraße 17|94556||1ra|1dux|o
+Euler|h|||Schönangerstraße 6b|94556||1er|1dyn|o
+Hotel Dreisonnenberg|h|||Säumerweg 16|94556||1el|1dxc||1
+Hotel Fohlenhof|h||||94556||1jj|1dx6|o
+Hotel Vitalesca|h|||Am Hansenhügel 5|94556||1fd|1dz0|o
+Jugendherberge Waldhäuser|ah|||Herbergsweg 2|94556||1qr|1dw8|o
+Landgasthof Euler|h|3||Kaiserstraße 10|94556||1f4|1dyy|o
+Pension Draxlerhof|pe|||Lusenstr. 50|94556||1qo|1dvx||1
+Pension Stromeier|mh|||Zum Alten Forsthaus 6|94556||1re|1dw2|o
+Salzsäumer|mh|||Guldensteig 23|94556||1r4|1dvv|o
+Am Nationalpark|ch||||||1eg|1dze|mo
+Blockhaus am Baumwipfelpfad|ap|||Im Neubruch 3|94556||1g8|1dzx|m|1
+Bäckerwiese|ch||||||1eo|1dze|mo
+Chalet (nom non renseigné)|ch||||||1f6|1dyp|mo
+Chalet (nom non renseigné)|ch|||Guldensteig 27|94556||1r6|1dw3|mo
+FeWo Baumgärtner|ap|||Lerchenweg 14|94556||||m|1
+Ferienhaus Hütter|ap|||Amselweg 34|94556||||m|1
+Ferienhaus Rübenthal|ap|||Kiesweg 21|94556||||m|1
+Ferienhaus Zum kleinen Lusen|ap|||Zum Alten Forsthaus 6|94556||||m|1
+Ferienw. Scheibenzuber Armin|ap|||Säumerweg 49|94556||||m|1
+Ferienwohnung "Haus Franziska"|ap|||Böhmstr. 24|94556||||m|1
+Ferienwohnung Boxleitner|ap|||Herbergsweg 15|94556||1rh|1dwt|mo
+Ferienwohnung Christine|ap|||Schulstraße 14|94556||||m|1
+Ferienwohnung Gottal Christine|ap|||Schönangerstr. 25|94556||||m|1
+Ferienwohnung Josef Zarham|ap|||Elmberger Str. 10|94556||||m|1
+Ferienwohnung Obermaier|ap|||Hangweg 14|94556||qsq|1jx2|m|1
+Ferienwohnung Späth|ap|||Amselweg 32|94556||||m|1
+Ferienwohnung Zum Bäckersepp|ap|||Kaiserstraße 14|94556||||m|1
+Ferienwohnungen "Haus Rachel"|ap|||Hochfeldstr. 31|94556||||m|1
+Haus Edeltraud|ap|||Hangweg 7|94556||b3k|1dv|m|1
+Haus Panoramablick|ap|||Hochfeldstr. 35|94556||||m|1
+Jugendwaldheim|ch||||||1du|1edg|mo
+Marias Fewo|ap|||Schulstr. 16|94556||||m|1
+Privatpension Brunnhölzl|x|||Hüttenweg 8|94556||||m|1
+Schreinerhäusl|ap|||Lusenstr. 29|94556||1r9|1dvs|m|1
+Sigi`s Waldhaus|ap|||Lusenstraße 46|94556||1qs|1dvw|mo
+Woidpanorama|ap|||Lerchenweg 12|94556||||m|1
+Zum Bäckersepp|ap|||Kaiserstraße 14|94556||1f4|1dz6|mo

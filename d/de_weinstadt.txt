@@ -1,0 +1,15 @@
+@de_weinstadt|48.6|9.2|de|Weinstadt
+Lamm|mh||20||||1gz|1kk|o
+Fässle|mh|||Lenzhalde 35|71384||1g6|1mg|o
+Gästehaus König|h|||Strümpfelbacher Straße 10|71384||1n4|19w|o
+Haaus|mh|||Forststraße 17|71384||19y|1p7|o
+Hirsch|mh||||||1hi|1k7|o
+Hotel Gasthof Lamm|h|3||Hindenburgstraße 16|71384||1dx|1az|o
+Hotel Landgut Burg|h|3||Landgut Burg 1|71384||1hx|1dj|o
+Krone|h||||||1rs|1cl|o
+Weinstadt Hotel|h||||||1ku|1gf|o
+Zum guten Tröpfle|h||||||1rn|1cg|o
+Ferienwohnung Seyfert|ap||2|Endersbacher Straße 27|71384||1gl|19d|mo
+Ferienwohnung Dlapal|ap|3||Rechbergstraße 6|71384||1lq|1a2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||156|1ig|mo
+Weingut Staib|ap|||Schönfelderstraße 40|71384||1jk|1d7|mo

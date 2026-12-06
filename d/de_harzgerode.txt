@@ -1,0 +1,21 @@
+@de_harzgerode|51.4|10.8|de|Harzgerode
+Morada Hotel Alexisbad|h||166|Kreisstraße 10|06493||1xj|2g0|o
+Harzhotel Güntersberge|h||24|Marktstraße 24|06493||1vk|1dd|o
+Hotel Waldoase|mh|||Hirschbüchenkopf 1|06493||1tu|1qi|o
+Hotel zur Linde|h|||Hinterdorf|06493||1gq|2m5|o
+Landhaus Jägerstube|h|||Markt 114|06493||1gz|2lu|o
+Panorama Ferien Hotel Harz|h|||Heimbergsiedlung 15|06493||1wn|1gr|o
+Pension Wolfshof|h|||Schloßberg 2|||1vb|2my|o
+Schiefergraben|ah||||||1em|2ya|o
+Cafe Carl|ap|||Dritter Hammer 29|06493||225|2oh|mo
+Ferienhaus "Untere Mühle"|ch|||2|06526||1hi|304|mo
+Ferienhaus Harz-Auszeit|ch|||Anger 189c|06493||1o9|1un|mo
+Ferienhaus Hüttenblick|ch|||Freiheit 156|06493||1oc|1xe|mo
+Ferienhaus Rödelbach|ch|||Hauptstraße 201|06493||1on|1wh|mo
+Ferienhaus Schlößchen|ch|||Neustadt 72|06493||1vy|1e5|mo
+Ferienwohnanlage Thomas Drexler|ap|||Am Krausenbaumweg 8|06493||1kc|324|mo
+Ferienwohnung Buchmann|ap|||Hauptstraße 218|06493||1nw|1x0|mo
+Ferienwohnung mit Herz im Harz|ap|||Obere Kreisstraße 3|06493||1wf|2eq|mo
+Naturschutz- und Erholungsverein e. V.|ch||||||1b4|33n|mo
+Selketaler Waldgasthof|ap|||Vierter Hammer 33|06493||22m|2u2|mo
+Vakantiehuis De Harzer Hoeve|ap||||||1oa|1wn|mo

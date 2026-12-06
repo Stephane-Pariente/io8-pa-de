@@ -1,0 +1,19 @@
+@de_gutersloh|51.7|8.2|de|Gütersloh
+Appelbaum|h|4|65|Neuenkirchener Straße 59|33332||1ir|1dx|o
+7rooms|h|||An der Bleiche 1|33330||1km|1ck|o
+Altdeutscher Hof Beckord|h|||Carl-Bertelsmann-Straße 208|33335||1ld|1my|o
+B & B Hotel|h|||Holzstraße 41|33332||1lk|1hh|o
+Flussbett-Hotel|h|||Wiesenstraße 40|33330||1js|19j|o
+Gasthaus Am Mohnspark|h|||Jahnstraße 48|33330||1p4|1e8|o
+Holiday Inn Express|h|3||Berliner Straße 106|33330||1ma|1eg|o
+Hotel Busch|h|||Carl-Bertelsmann-Straße 127|33332||1l4|1ke|o
+Hotel Stadt Hamburg|h|||Feuerbornstraße 9|33330||1j7|1cz|o
+Isselhorster Landhaus|h|||Haller Straße 139|33334||1wl|1lp|o
+Limehome|h|||Eickhoffstraße 30|33330||1lw|1es|o
+Lindenkrug|h|||Carl-Bertelsmann-Straße 267|33335||1mg|1pk|o
+Parkhotel|h|||Kirchstraße 27|33330||1l1|1ea|o
+Pölter bei Markus T|h|||An der Manufaktur 7|33334||1wc|1mf|o
+Stadt Gütersloh|h|||Kökerstraße 23|33330||1l8|1ej|o
+Waldklause|h|||Spexarder Straße 205|33334||1it|1x1|o
+Appartement touristique (nom non renseigné)|ap|||Münsterlandstraße 474|33334||1zd|yy|mo
+Stayery|ap|||Langer Weg 5|33332||1l4|1f9|mo

@@ -1,0 +1,6 @@
+@de_oberbillig|49.6|6.4|de|Oberbillig
+Reza's Gästehaus|mh||7|Moselstraße 45|54331||v4|tc|o
+Ferienwohnung Bratanovic|ap|||Am Rosenberg 5|54331||ty|u1|mo
+Ferienwohnung Dostert|ap|||Am Rosenberg 6|54331||u0|tx|mo
+Ferienwohnung Steinbach|ap|||An der Schlicht 15|54331||ug|uk|mo
+Landsitz Römerberg|ap|||Auf Spieß 2|54331||tw|s4|mo

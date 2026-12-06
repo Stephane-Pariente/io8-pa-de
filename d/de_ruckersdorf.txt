@@ -1,0 +1,7 @@
+@de_ruckersdorf|49.3|11.1|de|Rückersdorf
+D1|h||||||1f0|130|o
+Hotel am Steinberg|h||||||1e4|16r|o
+Pension Waldsiedlung|mh|||Waldsiedlung 8|||hh4|j4r|o
+Schullandheim Täubertsmühle|ah|||Täubertsmühle 4|03238||hed|ix9|o
+Sportlereck Gorden|mh||||||h85|jgc|o
+Wilder Mann|h|||Hauptstraße 37|90607||1ht|13e|o

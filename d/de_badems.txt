@@ -1,0 +1,23 @@
+@de_badems|50.2|7.6|de|Bad Ems
+Emser ThermenHotel|h|4|84|Viktoriaallee 24|56130||10w|uw|o
+Park Hotel|h|3|31|Malbergstraße 7|56130||zj|z0|o
+Alter Kaiser|h|3|11|Koblenzer Straße 36|56130||11i|up|o
+Prinz Eitel|h||11||||11l|u4|o
+Wintersberg - Berghotel am Limes|h|3|8|Wintersberg 1|56130||y8|ze|o
+Golfhotel Denzerheide|h||6|Denzerheide 3|56130||18m|t4|o
+Jorgos‘ Restaurant|h||6|Denzerheide 3|56130||18m|t4|o
+Pension Garni Haus Bismarckhöhe|mh|3|5|Adolf-Reichwein-Straße 18|56130||11p|ym|o
+Pension Haus Rheingau|mh||5|Bahnhofstraße 4|56130||zo|zr|o
+BSW Ferienhotel Lindenbach|h|||Lindenbach 28|56130||zz|sy|o
+DJH Lahntal-Jugendherberge|ah|||Alte Kemmenauer Straße 41|56130||121|x2|o
+Ferienwohnung & Pension Wittler|mh|3||Pfahlgraben 7|56130||10g|10h|o
+Ferienwohnung Wallgässchen|mh|||Wallgasse 4|56130||116|v6|o
+Hotel Bad Emser Hof|h|||Lahnstraße 6-7|56130||102|107|o
+Hotel Monet|h|||Villenpromenade 3|56130||zv|ym|o
+Hotel Restaurant Adria Kroatien|h|3||Koblenzer Straße 1|56130||11i|vn|o
+Häcker's Grand Hotel|h|||Römerstraße 1-3|56130||10a|zp|o
+Pension Schützenhaus|mh|3||Schützenhaus 1|56130||w6|10q|o
+Villa Alexander|mh|4||Villenpromenade 7|56130||zt|yd|o
+Ferienwohnungen Haus Maria-Anna|ap|||Adolf-Bach-Promenade 16|56130||11h|zm|mo
+Gasthaus "Alt Ems"|ap|||Marktstraße 13-14|56130||121|va|mo
+Haus Lahntalblick|ap||||||12e|uj|mo

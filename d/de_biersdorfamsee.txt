@@ -1,0 +1,5 @@
+@de_biersdorfamsee|49.9|6.3|de|Biersdorf am See
+Hotel Berghof|h|||Ferienstraße 3|54636||xa|12d|o
+Hotel Kornmarkt|h||||||wt|15w|o
+Resorthotel Waldhaus Seeblick|h||||||x6|12i|o
+Theis-Mühle|h|||Mühlenstraße 4|54636||wp|14e|o

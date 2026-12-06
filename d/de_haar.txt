@@ -1,0 +1,7 @@
+@de_haar|48.0|11.6|de|Haar
+Arthotel Haar|h|3|32|Waldluststraße 25|85540||sr|103|o
+Almwirt|h|||Wasserburger Straße 29|85540||tn|11d|o
+Garner Hotel Munich - Messe by ihg|h|||Johann-Karg-Straße 45-48|85540||10e|wd|o
+Gästehaus Waldtrudering|mh||||||ve|ti|o
+Premier Inn München Messe hotel|h|||Münchener Straße 33|85540||uu|w7|o
+Quality Hotel & Suites Muenchen Messe|h|||Johann-Karg-Straße 3|85540||zs|w6|o

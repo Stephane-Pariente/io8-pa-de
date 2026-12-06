@@ -1,0 +1,25 @@
+@de_immenstadtimallgau|47.4|10.0|de|Immenstadt im Allgäu
+Schullandheim Alpseehof|ah||14||||1cc|18e|o
+Bergpension Christine|mh||||||1aa|1fg|o
+Bollwerk Lifestyle Hotel|h|||Bahnhofstraße 30|87509||18b|1nv|o
+Drei König|h|||Marienplatz 11|87509||18i|1ou|o
+Ferienhof Göhl|mh||||||1e2|1ny|o
+Goldener Adler|h|||Marienplatz 14|87509||18c|1or|o
+Goldiger Hirsch|mh||||||1fc|1i2|o
+Gschwender Hof|ah|||Gschwend 1|87509||19l|1bw|o
+Gästehaus Moin Allgäu|mh|||Marienplatz 13|87509||18c|1op|o
+Haus Enzian|mh||||||1a8|1g9|o
+Haus Mörtl|mh||||||1bd|1it|o
+Hotel Lamm|h|||Kirchplatz 2|87509||186|1p6|o
+Krone|h|||Rottachbergstraße 1|87509||1da|1ut|o
+Riederalp|mh||||||15p|1si|o
+Rothenfels Hotel & Panorama Restaurant|h|||Missener Straße 60|87509||1bu|1js|o
+Ferienwohnung Hirtenbichel|ap||2|Hirtenbichel 15|87509||18t|1uq|mo
+Ferienhof Hegele|ap|||Diepolz 13|87509||1mi|1a7|mo
+Ferienhof Westenried|ch|||12|87509||1iq|1dv|mo
+Ferienwohnung Alpenbriese|ap|||Äußere Welzereute 10|87509||18p|1kj|mo
+Ferienwohnung Tasler|ch|||Flurstraße 14|87509||16v|1pb|mo
+Gästehaus Alpseeblick|ap||||||1aa|1f8|mo
+Haus Käser|ch||||||1e0|1uw|mo
+Hierlhof|ap||||||1ax|1hd|mo
+Maison d'hôtes (nom non renseigné)|mh||||||18z|1kn|mo

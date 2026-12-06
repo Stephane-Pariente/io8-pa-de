@@ -1,0 +1,24 @@
+@de_frickingen|47.7|9.1|de|Frickingen
+Dorfgasthaus zum Löwen|h|||Dorfstraße 2|88699||tx|1i5|o
+Gäste- und Seminarhaus im Elfengrund|mh|||Landstraße 22|88699||td|1hc|o
+Landgasthof Paradies|mh|||Kirchstraße 8|88699||ve|1c6|o
+Landsitz SinnReich|mh|||Rickenwiesen 14|88699||y1|1em|o
+Privatzimmer Christa Endres|mh|||Öschweg 1|88699||u6|1c2|o
+Ferienwohnung - Haus Sonntag|ap||3|Zieglerösch 26|88699||u9|1ix|mo
+Chalet (nom non renseigné)|ch|||Birkenweiler 2|88699||zg|1bz|mo
+Ferien- und Obsthof Müller|ch|||Kirchstraße 22|88699||vv|1c4|mo
+Ferienbahnhof Bodensee|ch|||Bahnhofstraße 1|88699||uo|1by|mo
+Ferienhaus Frickingen-Bruckfelden|ch|||Felderstraße 6|88699||vk|12v|mo
+Ferienwohnung Annemarie Braunwarth|ap|||Finkenweg 1|88699||z5|185|mo
+Ferienwohnung Christa Strehl|ap|||Wiesenweg 4|88699||y4|16u|mo
+Ferienwohnung Fam. Eschbach|ap|||Gartenstraße 2|88699||vo|1cu|mo
+Ferienwohnung Fam. Großhardt|ap|||In Betzen 10|88699||xf|1ca|mo
+Ferienwohnung Fam. Grundler|ap|||Lindenstraße 4|88699||v3|1c2|mo
+Ferienwohnung Fam. Kling|ap|||Amselring 16|88699||z3|17x|mo
+Ferienwohnung Fam. Pfaff|ap|||Hauptstraße 41|88699||z4|16z|mo
+Ferienwohnung Fam. Sommerfeld|ap|||1|88699||ui|15m|mo
+Ferienwohnung Fam.Jürgensen|ap|||Saudstraße 21|88699||yj|15w|mo
+Ferienwohnung Haus Hoefele|ap|||Pirolweg 10|88699||zb|17j|mo
+Ferienwohnung Heinz Boos|ap|||Leustetter Straße 21|88699||vd|1db|mo
+Ferienwohnung Renate Heilig|ap|||Bergstraße 7|88699||u4|1hr|mo
+Ferienwohnung Schäuble|ap|||Zieglerösch 22|88699||ud|1it|mo

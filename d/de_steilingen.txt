@@ -1,0 +1,5 @@
+@de_steilingen|47.6|8.7|de|Steißlingen
+Hotel Restaurant Schinderhannes|h|||Singener Straße 45|78256||1hy|1pi|o
+Hotel Sättele|h|||Schillerstraße 9|78256||1j7|1ow|o
+Appartement touristique (nom non renseigné)|ap|||7b|78256||1it|1iy|mo
+Casa Maria Ferienwohnungen|ap|||Singener Straße 35a|78256||1il|1pn|mo

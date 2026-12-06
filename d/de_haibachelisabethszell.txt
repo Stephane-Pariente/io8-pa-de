@@ -1,0 +1,17 @@
+@de_haibachelisabethszell|48.8|12.5|de|Haibach-Elisabethszell
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Gasthaus Dirscherl|pe|||Maierhofen 6|94353||1va|1ph||1
+Landgasthof "Zur alten Post"|h||||||1cv|4d9|o
+Landhotel Weingarten|h|||Weingarten 3|94353|||||1
+Musik - und Wellnesshotel Mariandl Singender Wirt|h|||Azoplatz 3|94353|||||1
+Pension Diana Elisabethszell|pe|||Pfarrerbergweg 8|94353|||||1
+Pension Johanna - Fahrradfreundlicher Gastbetrieb|pe|||Sommerbergstraße 4|94353|||||1
+Zum Oberen Wirt|pe|||Kirchplatz 6|94353||1d0|4di||1
+Bauernhof Schedlbauer|ch||||||1xy|1dz|mo
+Ferienhof Christa|ap|||Kufhäusern 1 a|94353||||m|1
+Ferienwohnung Wiesmüller|ap|||Sollerwies 4|94353||||m|1
+Ferienwohnung alte Dorfmühle|ap|||Azoplatz 5|94353||||m|1
+Ferienwohnungen Helga|ap|||Bühl 6|94353||||m|1
+Freizeit- und Erlebnishof Schötz|ap|||Schuhchristleger 1|94353||||m|1
+Pension Hubertus|ap|||In der Pointen 2|94353||||m|1
+Zum Kramerwirt|ap|||Kirchplatz 4|94353||1x9|3p6|m|1

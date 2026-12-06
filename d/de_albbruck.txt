@@ -1,0 +1,4 @@
+@de_albbruck|47.4|8.0|de|Albbruck
+Fahrradhotel Zollhaus Albbruck|mh||1|Schwaderlocherweg 2|79774||1gj|11s|o
+Brunnmatthof|mh|||Waldshuter Gass 9|79774||1vy|11u|o
+Martiburhof|mh||||||1wa|1av|o

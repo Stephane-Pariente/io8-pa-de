@@ -1,0 +1,6 @@
+@de_bruckberg|47.6|11.6|de|Bruckberg
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Eberlwirt|h|||Landshuter Straße 32|84079||71j|35x|o
+Fremdenzimmer & Ferienwohnung Strasser|mh||||||74x|31m|o
+Gasthof Strasser|pe|||Bergstr. 17|84079||ua|185||1
+Gästehaus Hutzenthaler|h|||Plantagenstraße 2a,|84079||72b|37l|o

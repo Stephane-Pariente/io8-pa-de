@@ -1,0 +1,4 @@
+@de_bergawunschendorf|50.6|11.9|de|Berga-Wünschendorf
+Elsterperle|h|||Wendenplatz 5|07980||1i1|1ia|o
+Landhotel am Fuchsbach|h|||Wolfersdorf Hauptstraße 37|07980||1f3|24x|o
+Pension Müller|mh|||12b|07980||1nb|1lt|o

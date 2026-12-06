@@ -1,0 +1,15 @@
+@de_neumarktinderoberpfalz|49.1|11.3|de|Neumarkt in der Oberpfalz
+N+S City Hotel Neumarkt GmbH|h||43|Nürnberger Straße 48|92318||1gl|13j|o
+AlmRefugio|h|4||Am Höhenberg 5|92318||1c0|1hz|o
+Hotel Berggasthof Sammüller|h|||Schafhofstraße 25|92318||1gx|1g7|o
+Hotel Feihl|h|||Pöllinger Hauptstraße 50|92318||1ho|wh|o
+Hotel Nürnberger Hof|h|||Nürnberger Straße 28a|92318||1g4|14u|o
+Hotelgasthof Dietmayr|h||||||1cw|189|o
+Pension Am Maierbach|mh||||||1gx|13g|o
+Pension Tanne|mh|||Sportheimstraße 8|92318||1hz|w8|o
+Schönblick|h|3||Am Höhenberg 12|92318||1c3|1he|o
+Wittmann°s|h|||Bahnhofstraße 21|92318||1ch|183|o
+Apartments Neumarkt|ch|||Bühlerstraße 26-28|92318||1e0|11x|mo
+Ferienwohnung Am Wolfstein|ap||||||1fg|1ew|mo
+Ferienwohnung Möck|ap||||||1c7|13q|mo
+Tim's Wohnhaus|ap|||Kirchengasse 6|92318||1dm|17y|mo

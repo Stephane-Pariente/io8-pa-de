@@ -1,0 +1,50 @@
+@de_waldkirchen|48.5|11.0|de|Waldkirchen
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Boxleitenmühle|pe|||Werenain 47|94065|||||1
+Hauserhof|mh|||Stocking 13|94065||1jg|jzt|o
+Hotel Gottinger|h|||Hauzenberger Str. 10|94065||1qv|k3b||1
+Hotel Herzstück|h|||Marktplatz 19|94065||1s2|k2n|o
+Hotel Herzstück Waldkirchen|h|||Marktplatz 19|94065|||||1
+Hotel-Restaurant am See|h|||Hubertusstr. 2|94065|||||1
+Magdalena-Günther-Haus|mh|||29|94065||1xs|jyp|o
+Pension Schuster|mh||||||1q1|k37|o
+Roomingston Waldkirchen City|h|||Hauzenberger Straße 48|94065||1p4|k3l|o
+Roomington Waldkirchen Karoli|h|||VdK-Heim-Straße 26|94065||1q1|k1y|o
+Haus an der Bergwiese|ap||4|Dickenbüchel 27|94065||1f2|kkx|mo
+Appartement touristique (nom non renseigné)|ap|||Marchwiesenweg 12|||235|jv0|mo
+Bayerwald Auszeit|ap|||Böhmerwaldstraße 5a|94065||||m|1
+Camping Resort Bayerwald|cp|||Frauenwaldstraße 2|94065||1nn|kai|m|1
+Chalet (nom non renseigné)|ch||||||1p9|keb|mo
+Der Breinhof- Euer Urlaubsbauernhof|ap|||Breinhof 1|94065||||m|1
+Die Gerti|ap||||||1q3|k4l|mo
+FW Schmid II|ap|||Holzfreyung 48a|94065||||m|1
+Ferienhaus Meister Eder|ap|||Hohe Buchen 4|94065||||m|1
+Ferienhof Schätzl|ap|||Ödhof 5|94065||||m|1
+Ferienpark Jägerwiesen|ap|||Hubertusstr. 1|94065||1pa|kex|m|1
+Ferienwohnung Gumminger|ap|||Dorfwiesenstr. 8|94065||||m|1
+Ferienwohnung Poxleitner|ap|||Reitäckerstraße 3a|94065||||m|1
+Ferienwohnung Theresa|ap|||Dorfwiesenstr. 14|94065||||m|1
+Ferienwohnung Waldkirchen / Penthouse|ap|||Erlenhain 52|94065||1pp|k0k|mo
+Ferienwohnung Waldliebe|ap|||Marktrichterstraße 4|94065||||m|1
+Ferienwohnung am Woid|ap|||Unholdenberg 15|94065||||m|1
+Ferienwohnungen Wald und Wiese|ap|||Stadl 31|94065||||m|1
+Fewo Karoli|ap|||Hauzenberger Str. 25|94065||||m|1
+Fewo Mintbraun|x|||Saßbach 68|94065||||m|1
+Fewo Schauberger|ap|||Erlauzwiesler Str. 2|94065||||m|1
+FrongaHOF|ap|||Böhmzwiesel 1|94065||||m|1
+Haus Ambros|ap|||Marchwiesenweg 12, Karlsbach|94065||||m|1
+Haus Barnefske|ap|||Stocking 7|94065||||m|1
+Haus Biebl|ap|||Stocking 4|94065||||m|1
+Haus Koblizek|ap|||Hopfengartenweg 10|94065||||m|1
+Haus Pollak|ap|||Hopfengartenweg 2|94065||||m|1
+Mein Haus am See|ap|||Otternsteg 8a|94065||||m|1
+Penthouse Waldkirchen|ap|||Erlenhain 52|94065||||m|1
+Ranzinger Hof - Der Erlebnis- und Wohlfühlbauernhof|ap|||Schlößbach 1|94065||||m|1
+Scholler Hof|ap|||Pilgramsberg 1|94065||||m|1
+Spa Residence Seibold|ap|||Stocking 5|94065||72z|1im|m|1
+Staindlhof 1680|ap|||Oberfrauenwald 29|94065||1f9|kkl|mo
+Urlaub auf dem Weberhof|ap|||Böhmzwiesel 28|94065||||m|1
+Wald und Wiese|ap|||Stadl 31|94065||1xd|ke3|mo
+Wellness Hauser Hof|ap|||Stocking 13|94065||||m|1
+Wellnessappartments Seibold|ap|||Stocking 5|94065||1jw|k08|mo
+Wohnmobilstellplätze in Waldkirchen|cp|||Marktplatz 17|94065||||m|1

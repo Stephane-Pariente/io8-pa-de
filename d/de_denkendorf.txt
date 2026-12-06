@@ -1,0 +1,7 @@
+@de_denkendorf|48.5|9.2|de|Denkendorf
+Hotel Schlüssel|h|||Mörikestraße 16|73770||1j6|x5|o
+Jurahausferien|mh||||||3ay|hed|o
+Mozartstuben|h|||Mozartstraße 12|85095||3bk|hfu|o
+Pension Jura-Cafe|mh|||Riedenburger Straße 9|85095||3eh|hjd|o
+Sonnenhang|h|||Riedenburger Straße 8|85095||3ed|hjg|o
+a2|h||||||1ka|vn|o

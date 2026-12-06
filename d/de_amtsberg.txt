@@ -1,0 +1,3 @@
+@de_amtsberg|50.6|12.9|de|Amtsberg
+Dittersdorfer Höhe|h|||Höhenweg 2|09439||18z|ti|o
+Villa Wilisch|h|||An der Schlösselmühle 1|09439||102|13x|o

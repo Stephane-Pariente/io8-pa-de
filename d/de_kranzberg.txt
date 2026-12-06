@@ -1,0 +1,5 @@
+@de_kranzberg|48.3|11.5|de|Kranzberg
+Apparthotel Ampertal|h||24|Am Pflegergrund 6|85402||ud|ru|o
+Gasthof Kohlmeier Metzgerwirt|h|||Obere Dorfstraße 36-38|85402||tg|wk|o
+Jugendhaus St. Anna|ah||||||zr|1ag|o
+Zum Forst|h|||An der Lahn 4|85402||ya|196|o

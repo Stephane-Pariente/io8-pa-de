@@ -1,0 +1,34 @@
+@de_binz|54.2|13.4|de|Binz
+Binz-Therme|h|4|137|Dollahner Straße 76|18609||1nk|1i5|o
+Loev Hotel Rügen|h|4|77|Hauptstraße 20-22|18609||1jt|1ng|o
+Aparthotel Binzer Sterne|ap|||Klünderberg 21|18609||1hn|1mv|o
+Arkona Strandresidenzen|h|4|||||1lm|1km|o
+Binz Hotel Landhaus Wächter|h|||Rabenstraße 5a|18609||1hl|1lu|o
+Ferienanlage Hapimag|h|||Strandpromenade 66|18609||1ma|1jw|o
+Haus Jakob|mh||||||1ik|1n2|o
+IFA Rügen Hotel & Ferienpark|h|||Strandpromenade 74|18609||1mv|1j6|o
+Pension Am Klünderberg|mh|||Klünderberg 8|18609||1ih|1nq|o
+Pension Marion|mh|||Bahnhofstraße 42|18609||1i8|1lh|o
+Rugard Strandhotel|h|||Strandpromenade 62|18609||1lw|1kk|o
+Ferienwohnung Rabennest|ap||3|Rabenstraße 11|18609||1h8|1la|mo
+Appartement touristique (nom non renseigné)|ap||||||1gs|1nf|mo
+Appartement-Villa Steinfurth|ap|||Strandpromenade 63|18609||1m0|1kg|mo
+Appartmentanlage Dünenpark|ap|||Dollahner Straße 55|18609||1ng|1hr|mo
+Appartmenthaus Anne|ap|||Bahnhofstraße 44|18609||1i5|1lh|mo
+Bungalowvermietung Familie Peter|ap|||Klünderberg 13a|18609||1hs|1n4|mo
+Campingpark Prora|ch|||Südstrand 96|18609||1pl|1g3|mo
+Chalet (nom non renseigné)|ch||||18609||1nr|1hf|mo
+Chalet (nom non renseigné)|ch||||18609||1n9|1hs|mo
+Ferienhaus Binz|ch|||Rabenstraße 80b|18609||1hm|1le|mo
+Ferienhaus Lohmann|ch|||Kiefernweg 7|18609||1gx|1os|mo
+Ferienwohnung Haase|ap|||Finkenweg 7|18609||1i5|1ne|mo
+Haus Kaja|ap|||Bahnhofstraße 21|18609||1i6|1ln|mo
+Haus Klünderberg|ch|||Klünderberg 12|18609||1i6|1ng|mo
+Haus Lydia|ch|||Bahnhofstraße 25|18609||1i1|1lr|mo
+Haus Waldperle|ap|||Klünderberg 3|18609||1hj|1n3|mo
+Parkresidenz Klünderberg|ap|||Klünderberg 39|18609||1i3|1nl|mo
+Strandhaus Seeblick|ap|||Strandpromenade 44a|18609||1l2|1ll|mo
+Villa Hygge|ap|||Klünderberg 5|18609||1hh|1n2|mo
+Villa Jasmund|ap|||Klünderberg 37|18609||1i7|1no|mo
+Villa Mönchsgut|ap|||Klünderberg 32|18609||1hz|1no|mo
+Villa Venske|ch|||Bahnhofstraße 41|18609||1hg|1mu|mo

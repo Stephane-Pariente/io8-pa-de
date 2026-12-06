@@ -1,0 +1,4 @@
+@de_wiesenthau|49.6|11.0|de|Wiesenthau
+Ehrenbürg|h|||68|91369||tl|17i|o
+Gasthof Schüpferling|mh|||30|91369||ts|15r|o
+Schlosshotel Wiesenthau|h|||Schloßplatz 1|91369||v7|11d|o

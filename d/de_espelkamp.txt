@@ -1,0 +1,8 @@
+@de_espelkamp|52.2|8.4|de|Espelkamp
+Schloss Benkhausen|h||38||||149|1cq|o
+Albersmeyer "Im Loh" Hotel und Restaurant|h|||Diepenauer Straße 53|32339||16k|23n|o
+Hotel "Alte Schule"|h|||Vehlager Straße 24|32339||1al|16z|o
+Hotel Dreimädelhaus|h|||Hauptstraße 28|32339||15j|1th|o
+Landhotel zum Entlebucher|h|||Schmiedestraße 4|32339||17q|24t|o
+Landhotel zum grünen Kranze|h|||Tonnenheider Straße 80|32339||1ix|1yg|o
+Mittwald Hotel MCM Restaurant|h|||Ostlandstraße 23|32339||1d3|1p3|o

@@ -1,0 +1,8 @@
+@de_ettal|47.4|10.9|de|Ettal
+#1|BayernCloud Tourismus, Unterkünfte in Bayern (Open Data Accomodations, JSON-LD) (30/11/2026)
+Alphotel Ettal|h|||Alte Bergstraße 10|||19h|1k3|o
+Blaue Gams|h|||Vogelherdweg 12|82488||1bc|1gy|o
+Fischer's Postresidenzen|h|3||Kaiser-Ludwig-Platz 18|82488||1ap|1hz|o
+Gästehaus Ethiko|mh|||Werdenfelser Straße 8|82488||1ad|1ig|o
+Klosterhotel "Ludwig der Bayer"|h|3||Kaiser-Ludwig-Platz 10-12|82488||1as|1hl|o
+Klosterhotel Ettal "Ludwig der Bayer"|x|4||Kaiser-Ludwig-Platz 10|82488|||||1

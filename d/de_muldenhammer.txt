@@ -1,0 +1,5 @@
+@de_muldenhammer|50.3|12.3|de|Muldenhammer
+Weltraumbahnhof Rautenkranz Pension & Bistro|h||6|Dr.-Sigmund-Jähn-Straße 8|08262||19g|1ho|o
+Landhotel Pyratal|h|||Pyratalstraße 40|08262||12w|1no|o
+Ferienhof Glöckner|ap||||||197|1gu|mo
+Maison d'hôtes (nom non renseigné)|mh||||||wm|1sd|mo

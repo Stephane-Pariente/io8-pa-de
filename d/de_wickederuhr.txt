@@ -1,0 +1,5 @@
+@de_wickederuhr|51.3|7.7|de|Wickede (Ruhr)
+Gasthaus Schulte|mh|||Ruhrstraße 52|58739||1ii|1i5|o
+Haus Gerbens|h||||||1lr|1d1|o
+hofladen landverliebt|mh||||||1ii|1jt|o
+Ferienwohnung Ruhrblick|ap|||Am Ufer 4|58739||1j0|1l0|mo

@@ -1,0 +1,11 @@
+@de_karben|50.1|8.6|de|Karben
+Gasthof Ratsschänke|mh|||Frankfurter Straße 12|61184||10m|14d|o
+Gaststätte zur Ludwigshöhe|h|||Rendeler Straße 26|61184||yu|1cn|o
+Luxstay|h|||Brunnenstraße 7|61184||127|17m|o
+We Rooms|h|||Franz-Krug-Straße 10|61184||11o|170|o
+Chalet (nom non renseigné)|ch||||||15z|101|mo
+Ferienwohnung Taunusblick|ap|||Steingasse 18|61184||13o|v0|mo
+Ferienwohnungen Pfennig|ap|||Mühlgasse 2|61184||12u|1bk|mo
+Gästewohnung Zuber|ap|||Am Hain 1a|61184||vp|1gl|mo
+Luxstay|ap||||||118|16z|mo
+Privatzimmer - Familie Ohmeis|ap|||Eckhardsgraben 3-5|61184||zy|vm|mo

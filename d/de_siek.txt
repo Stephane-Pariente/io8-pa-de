@@ -1,0 +1,3 @@
+@de_siek|53.5|10.1|de|Siek
+"Alte Schule"|h|||Hauptstraße 44|22962||10p|1it|o
+Hotel & Restaurant Miranda|h|||Hauptstraße 1|22962||12l|1fz|o

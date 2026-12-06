@@ -1,0 +1,10 @@
+@de_allersberg|49.1|11.1|de|Allersberg
+Gästehaus Endres|mh||||||yl|xx|o
+Gästehaus Hasenbruck|mh|||3|90584||zu|sm|o
+Gästehaus Sperling|mh||||||15z|zb|o
+Hotel Gasthof Seehof|h|||Hilpoltsteiner Straße 1|90584||160|119|o
+Kattenbeck|h|||Marktplatz 12|||160|11d|o
+Marga|h|||Schulstraße 13|90584||16f|101|o
+Weißes Lamm|h|||Marktplatz 15|90584||160|11h|o
+Chalet (nom non renseigné)|ch|||63|90584||121|um|mo
+Maison d'hôtes (nom non renseigné)|mh|||33|90584||11s|u0|mo

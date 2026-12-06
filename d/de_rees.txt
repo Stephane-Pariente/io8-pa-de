@@ -1,0 +1,70 @@
+@de_rees|51.6|6.2|de|Rees
+Hotel Restaurant Jonkhans|h|2|18|Bruchstraße 69|46459||1pg|1fi|o
+B & B Ravelin|mh|||Wildenborgweg 1a|46459||yh|23n|o
+Bed & Breakfast "Plus"|mh|||Groiner Kirchweg 5|46459||1at|1m2|o
+Doppeladler|h|||Bahnhofstraße 48|46459||1cl|204|o
+Ferienwohnungen Rheinpark Hotel|ap|||Vor dem Rheintor 15|46459||17s|1hg|o
+Gasthof Tepfert|h|||Klosterstraße 33|46459||1c9|21e|o
+Haus Dorothee|mh|||Klückenhofstraße 12|||zv|24i|o
+Hotel Dresen|h|||Markt 6|46459||17n|1iq|o
+Hotel Rheinpark Rees|h|4||Vor dem Rheintor 15|46459||17t|1hg|o
+Häuschen am Turm|mh||||||185|1hj|o
+Insel Gasthof Nass|h|||Grietherort 1|46459||1h6|yd|o
+Logierhaus RheintorEins Hotel & Bistro "Leni & Theo"|ap|||Vor dem Rheintor 1|46459||17r|1hx|o
+Pension Drostenhof|mh|4||Drostendick 24|46459||1dr|202|o
+Villa Seerosenteich|mh||||||185|1hg|o
+Apartment "Unterm Tulpenbaum"|ap|||Finkenschlagweg 5a|46459||10p|23t|mo
+Appartement touristique (nom non renseigné)|ap|||Burgweg 10|46459||1h6|1nn|mo
+Das Reeser Schatzkästchen|ap|||An der Friedburg 8a|46459||1a9|1l1|mo
+Ferienbunglow am Rheindeich|ap|||Mühlensteg 53|46459||18u|1g6|mo
+Ferienhaus "Boßmann"|ap|||Jülkesweg 28|46459||1lr|1lw|mo
+Ferienhaus "Haus Mehrblick"|ch|5||Staelweg 11|46459||y5|239|mo
+Ferienhaus "Hohe Rheinstraße 9"|ap|||Hohe Rheinstraße 9|46459||17q|1i4|mo
+Ferienhaus "Villa Dragona Dufti-Kuss"|ch|4||Westring 5a|46459||18m|1i1|mo
+Ferienhaus "Wallstraße"|ap|||Wallstraße 6|46459||18k|1i4|mo
+Ferienhaus Haldern|ch|||Lohstraße 22a|46459||1cj|24c|mo
+Ferienhaus Haus Kiepenelf|ch|||Groiner Kirchweg 56|46459||1c1|1l0|mo
+Ferienhäuschen "Brauhof"|ap|||Brauhof 11|46459||18a|1hx|mo
+Ferienpark Wolfssee|ch||||||1pn|1sf|mo
+Ferienwohnung "Alt Luisendorf"|ap|||Alt Luisendorf 51a|46459||1jq|1j2|mo
+Ferienwohnung "Am Bach"|ap|||Am Bach 3|46459||1d3|1t2|mo
+Ferienwohnung "Am Halderner Wald"|ap|4||Turmallee 32|46459||1ai|22r|mo
+Ferienwohnung "Bauth"|ap|||Kreuzbaumstraße 6|46459||1kd|1b7|mo
+Ferienwohnung "Bunte Idylle"|ap|||Op de Schapdick 30|46459||1dv|20u|mo
+Ferienwohnung "Die Gemütliche"|ap|||Grüner Weg 10|46459||1c5|1lq|mo
+Ferienwohnung "Erika"|ap|||Melatenweg 46|46459||19k|1kw|mo
+Ferienwohnung "Exclusive Apartment"|ap|||Sauerbruchstraße 10|46459||193|1jp|mo
+Ferienwohnung "Hei-Huck"|ap|||Schaffeld 23|46459||1ng|1ls|mo
+Ferienwohnung "Hülkenberg"|ap|||Fischerstraße 42|46459||1k6|1jr|mo
+Ferienwohnung "Janssen"|ap|||Reeser Feld 24|46459||1an|1lh|mo
+Ferienwohnung "Kreulich"|ap|||Forellenstraße 28|46459||1kj|1jk|mo
+Ferienwohnung "Lina"|ap|||Empeler Straße 8|46459||19o|1jl|mo
+Ferienwohnung "Rheinblick"|ap|||Wardstraße 17|46459||180|1gd|mo
+Ferienwohnung "Rhinkieker"|ap|||Wardstraße 25|46459||180|1ge|mo
+Ferienwohnung "Rose Cottage"|ap|4||An der Friedburg 8|46459||1a8|1l0|mo
+Ferienwohnung "Schlüter"|ap|||An der Landwehr 2|46459||1ik|1ny|mo
+Ferienwohnung "Schumacher"|ap|||Finkenschlagweg 2|46459||111|215|mo
+Ferienwohnung "Schöner Niederrhein"|ap|||Knollenkampsweg 7|46459||112|1zu|mo
+Ferienwohnung "Schürmann"|ap|||Reeser Landstraße 55|46459||1if|1oc|mo
+Ferienwohnung "Sonnenblume"|ap|||Wedumshof 6|46459||11r|1xp|mo
+Ferienwohnung "Stenzel"|ap|3||Maria-Susanna-Straße 44|46459||190|1ge|mo
+Ferienwohnung "Vriendshof"|ap|||Grietherbusch 7|46459||1hm|13q|mo
+Ferienwohnung "van den Berg 1 & 2"|ap|3||Wittenhorster Weg 9|46459||1ca|2eb|mo
+Ferienwohnung Casa Mandelartz|ap|||Miststräßchen 1|46459||17x|1i0|mo
+Ferienwohnung Deichkrone|ap|4||Lohrwardtstraße 13|46459||wu|1u9|mo
+Ferienwohnung Nachtwächter|ap|||Fallstraße 18|46459||185|1j9|mo
+Ferienwohnung beim Oldtimer|ap|||Steinofenweg 40|46459||1k9|1j9|mo
+Ferienwohnung „Am Holdschlagweg“|ap|||Holdschlagweg 11|46459||1fj|1xo|mo
+Ferienwohnungen|ap|5||Plentenhof 7|46459||1c2|203|mo
+Ferienwohnungen|ap|3||Hohe Rheinstraße 18|46459||17o|1i4|mo
+Ferienwohnungen "Am schönen Niederrhein"|ap|||Orffstraße 8|46459||1aj|21j|mo
+Ferienwohnungen "Schloss Hueth"|ap|||Alter Deichweg 1|46459||1nf|1ca|mo
+Ferienwohnungen "Winterkamp"|ap|||Winterkamp 4|46459||1j0|1cg|mo
+Haus Sternbusch|ap|||Schwarzer Weg 45|46459||1kg|1of|mo
+Hof Scholl|ap|||Beendscher Weg 1|46459||yv|1u2|mo
+Häuschen am Turm Ferienwohnung "Sonnenburg"|ap|||Am Weißen Turm 4|46459||185|1hj|mo
+Logierhaus RheintorEINS – Appartements|ap|||Markt 6|46459||17m|1iq|mo
+Logierhaus RheintorEins No. 14|ap|||Hohe Rheinstraße 14|46459||17p|1i2|mo
+Mühlenwohnung am Niederrhein|ap||||||1h5|2h8|mo
+Pension Drostenhof Ferienhaus "Remise"|ch|5||Drostendick 24|46459||1dr|201|mo
+Pension Drostenhof Ferienwohnungen|ap|4||Drostendick 24|46459||1ds|202|mo

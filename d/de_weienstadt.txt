@@ -1,0 +1,10 @@
+@de_weienstadt|49.9|11.7|de|Weißenstadt
+Pension Birkenhof|mh||4|29|95163||1f7|198|o
+Bayreuther Tor|mh||||||1jw|1f1|o
+Gasthaus Wunderlich|mh|||Grub 16|95163||1ka|1rp|o
+Gesundheitshotel Weißenstadt am See|h|||Im Quellenpark 1|95163||1j7|1ba|o
+Hotelunterkunft "Zum Waldstein"|h|||Kirchenlamitzer Straße 8|95163||1k4|1fn|o
+Landpension Heidi Machold|mh|||3a|95163||1f4|192|o
+Naturfreundehaus Zigeunermühle|ah|||7|95163||1q6|1gd|o
+Schullandheim Oberfranken|ah||||||1ox|1dc|o
+Hôtel (nom non renseigné)|h|||Thermenallee 1|95163||1hw|1b6|mo

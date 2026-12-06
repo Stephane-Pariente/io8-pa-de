@@ -1,0 +1,7 @@
+@de_weinsberg|49.0|9.1|de|Weinsberg
+Rappenhof|h|3|39|Rappenhof 1|74189||12r|1k3|o
+Adler|h|||Hauptstraße 36|74189||162|1g9|o
+Hotel Lorca|h|||Hauptstraße 25|74189||165|1g7|o
+Hotel Weibertreu|h|||Bahnhofstraße 17|74189||15p|1gb|o
+Krone|mh||||||1dx|1pg|o
+Weingut Supp|h|||Weinsberger Straße 16|74189||1dq|1i6|o

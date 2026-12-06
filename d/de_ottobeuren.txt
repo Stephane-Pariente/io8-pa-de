@@ -1,0 +1,9 @@
+@de_ottobeuren|47.8|10.1|de|Ottobeuren
+Hotel Hirsch|h||||||13g|1jk|o
+Hotel St. Ulrich|h|3||Bannwaldweg 10|87724||12o|1h4|o
+Hotel am Mühlbach|h|||Luitpoldstraße 57|87724||12e|1j4|o
+JGH Ottobeuren|ah|||Kaltenbrunnweg 11|87724||117|1ii|o
+Parkhotel Maximilian|h||||||127|1h2|o
+Pension Mozart|mh|||Mozartstraße 22|87724||11p|1hz|o
+otto - bed & breakfast|h|||Schützenstraße 2|87724||13a|1kc|o
+Auberge de jeunesse (nom non renseigné)|ah|||Kaltenbrunnweg 11|87724||11a|1ij|mo

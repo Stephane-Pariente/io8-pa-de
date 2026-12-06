@@ -1,0 +1,4 @@
+@de_romhild|50.3|10.4|de|Römhild
+Hotel Waldhaus|h|||Waldhaussiedlung 10|||rw|1h9|o
+Zum Hirsch|h|||Heurichstraße 32|98630||s3|13h|o
+Gleichbergblick|ap||||||sd|13w|mo

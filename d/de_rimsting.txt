@@ -1,0 +1,11 @@
+@de_rimsting|47.7|12.1|de|Rimsting
+Erzbischof-Hefter-Haus|ah|||Wendelsteinstraße 3|83253||1by|1ui|o
+Hotel Aiterbach am Chiemsee Seminare und Freizeit|h|||2|83253||1gg|1yo|o
+Hotel Garni Georgenhof|h|||Greimharting 26|83253||1b4|1o9|o
+Schererhof|mh|||Oberdorfstraße 11|83253||1dm|1ti|o
+Zur Sonne|h|||Endorfer Straße 27|||1en|1tn|o
+Chalet (nom non renseigné)|ch|||2|83253||19z|1gs|mo
+Ferienwohnung Brandl|ap|||Westernacher Straße 1|83253||1dn|1uc|mo
+Gästehaus Nigglhof|ap|||Hochstätt 5|83253||1gg|20r|mo
+Heißenhof|ap|||Ratzing 3|83253||1c5|1ii|mo
+Lamplhof|ap||||||1a1|1gp|mo

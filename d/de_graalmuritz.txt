@@ -1,0 +1,32 @@
+@de_graalmuritz|54.1|12.1|de|Graal-Müritz
+Ferienhof Kleine Hexe|mh||4|Rostocker Straße 20|18181||14f|10s|o
+Apartmenthotel Residenz|h||||||17x|13v|o
+Familienferienstätte St. Ursula|h|||Ribnitzer Straße 1|||17m|16b|o
+Haus Birkenallee|mh|||Birkenallee 16|18181||16k|166|o
+Haus am Meer|h|||Zur Seebrücke 36|18181||184|13w|o
+Hotel Heiderose|h|||Kurstraße 15|18181||15j|10u|o
+Hotel Kähler|h|||Zur Seebrücke 18|18181||17b|157|o
+Hotel Ostseewoge|h|||Zur Seebrücke 35|18181||180|13g|o
+Hotel Störtebeker|h|||Zur Seebrücke 22|18181||17e|14y|o
+IFA Graal-Müritz Hotel, Spa & Tagungen|h|4||Waldstraße 1|18181||17k|12q|o
+Ostsee Apartmenthotel|h|||Zur Seebrücke 34|18181||17q|148|o
+Pension Harder|h|||Zur Seebrücke 24|18181||17g|14u|o
+Pension Idylle|mh||||||17r|17q|o
+Pension Waldner|mh|||Ribnitzer Straße 15|18181||17e|16y|o
+Seehotel Düne|h|||Strandstraße 64|18181||1ad|1a1|o
+Strandhotel|h|||Zur Seebrücke 28|18181||17k|14m|o
+Strandhotel Deichgraf|h|||Strandstraße 61|18181||1a8|19z|o
+Waldhotel|h|||Parkstraße 5|18181||15q|zi|o
+Waldperle|h|||Parkstraße 9|18181||15u|zm|o
+Ferienwohnung „ruhig Meer“|ap||4|Friedhofsweg 2b|18181||16z|15f|mo
+Chalet (nom non renseigné)|ch||||||168|15i|mo
+Ferienhaus Anna und Piet|ap|||Ribnitzer Straße 41|18181||17v|18h|mo
+Haus Bucheneck|ap|||Friedhofsweg 1|18181||173|15j|mo
+Haus Idyll|ap||||||17s|18c|mo
+Haus Kiebitzweg|ap|||Kiebitzweg 2|18181||15w|13o|mo
+Haus Odin|ap|||Richard-Wossidlo-Straße 29|18181||163|10i|mo
+Residenz Lausitz|ap|||Ribnitzer Straße 5b|18181||17f|16e|mo
+Strandpark|ap|||Strandparkallee 3-18|18181||181|14s|mo
+Villa Christiana|ap|||Kurstraße 12|18181||15m|116|mo
+Villa Mare|ap|||Strandstraße 60|18181||1aa|1a6|mo
+Villa Wenden|ap|||Parkstraße 1|18181||15l|zh|mo

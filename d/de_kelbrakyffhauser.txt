@@ -1,0 +1,11 @@
+@de_kelbrakyffhauser|51.3|10.8|de|Kelbra (Kyffhäuser)
+Kaiserhof|h||38|Frankenhäuser Straße 1|06537||11k|1vq|o
+Barbarossa Hotel Kelbra|h|3|||06537||ya|1n7|o
+DJH Kelbra|ah|||Forsthaus 90A|06537||xf|2bg|o
+Naturschutzstation Numburg|ah||||||yi|1fe|o
+Weidemühle|h|||Nordhäuser Straße 3|06537||12o|1ta|o
+Ferienhaus Krämer|ch|||Breite Straße 79|06537||119|1t1|mo
+Ferienwohnung Aberle|ap|||Ziegelhüttenstraße 3|06537||12k|1uv|mo
+Ferienwohnung Meyer|ap|||Ernst-Thälmann-Straße 18|06537||x9|2ls|mo
+Ferienwohnung Tegtmeier|ap|||Neue Siedlung 17|06537||wi|2o5|mo
+Ferienwohnungen Sittendorf|ap|||Neue Sorge 77|06537||11r|2bm|mo

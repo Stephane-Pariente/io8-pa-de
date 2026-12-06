@@ -1,0 +1,16 @@
+@de_vechta|52.6|8.1|de|Vechta
+Hotel Awen|h||20|Lohner Straße 22|49377||vk|1fc|o
+Boutique Hotel Melchers|h||16|Markt 2|49377||zk|1fh|o
+Am Dom|h||||||1fa|16x|o
+Am Kaponier|h|3||Große Straße 47|49377||zi|1f7|o
+BDKJ-Jugendhof Vechta|ah|||Moorkamp 21|49377||t1|1li|o
+Blömer|h|||Hauptstraße 4|49377||1f7|174|o
+DH Hotel VEC|h|||Bremer Straße 1|49377||10k|1go|o
+Gästehaus Gut Welpe|mh|||5|49377||vp|1ju|o
+Gästehaus am Bahnhof|h|||Neuer Markt 20|49377||101|1ee|o
+Ibis Styles Vechta|h|||An der Gräfte 37|||zq|1eb|o
+M24|h|||Münsterstraße 24|||y5|1fq|o
+Schäfers Hotel|h|||Große Straße 115|49377||109|1gk|o
+Studentenwohnheim Am Sonnenkamp|mh|||Universitätsstraße 9|49377||ws|1i6|o
+Villa Linda|h|||Bremer Straße 19|49377||10w|1h1|o
+Zum Tannenhof|h||||||vf|1hb|o
